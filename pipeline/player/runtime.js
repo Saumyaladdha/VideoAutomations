@@ -297,8 +297,8 @@ function answerHTML(L, part){
         (it.rows || []).forEach(r => { if (r[1] != null && r[1] !== "") g.sm += MVAL(r[1]); }); continue; }
       if (it.type === "slots") { if (ord) g.slots.push(`<div class="sheetp slt">${hw("", esc(it.title || "Write it like this in the exam"), "sm")}`
           + (ord.lines || []).map((l, j) => `<div class="srow sls"><span class="sln">${j + 1}</span>${hw("", MX(l.t), "pen2 eq")}</div>`).join("") + `</div>`); continue; }
-      if (!it.mark || it.type === "mark") continue;
-      g.m += MVAL(it.mark);
+      if (it.type === "mark" || (!it.mark && !it.answer)) continue;      // "answer": true puts an unmarked line of the copy (an opening or closing sentence, the line that names the case) into the model answer too
+      if (it.mark) g.m += MVAL(it.mark);
       const tgt = it.type === "reveal" ? byId[it.ref] : it; if (!tgt || used.has(tgt)) continue;   // a table written row by row is shown once, whole, with the marks of every row
       used.add(tgt); g.marked.push(block(tgt)); }
   }

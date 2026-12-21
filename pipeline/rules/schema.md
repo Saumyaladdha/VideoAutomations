@@ -272,7 +272,7 @@ The teachers' review (`rules/teacher-review.md`) added three fields. `validate.p
 
 `answerHTML` and `endHTML` in `pipeline/player/runtime.js` draw the model answer on the end board. `validate.py` now reports a rules-2 lesson without `"end": {"answer": true}` as an error (C8).
 
-1. Between the end title and the remember points: a block headed "Model answer". Under it, every board item that has a `mark`, in lesson order, as it was written on the copy (lines, points, tables, journal entries, accounts, marked figures), each with its marks, under its part's heading. A table written row by row is shown once, whole.
+1. Between the end title and the remember points: a block headed "Model answer". Under it, every board item that has a `mark`, in lesson order, as it was written on the copy (lines, points, tables, journal entries, accounts, marked figures), each with its marks, under its part's heading. A table written row by row is shown once, whole. A board item with `"answer": true` and no mark is shown too, in its place and without a marks chip: use it for a line of the copy that earns no mark of its own but belongs to the answer (the opening and closing sentence of a long answer, the verdict line, the line that names which case is which).
 2. A part (or a lesson without parts) that has a `sheet` shows the filled sheet instead of the marked lines. A part whose only answer is a `slots` sheet filled by an order ask shows that sheet.
 3. A total line: "Marks: 4 of 4" (shown when the lines or the sheet rows carry marks).
 4. Of an OR pair, only the part the student did is shown.
