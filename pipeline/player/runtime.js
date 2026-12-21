@@ -322,8 +322,8 @@ function endHTML(L, p, part){
   const e = L.end || {};
   return hwOn(MX(e.title || "You solved this yourself!"), "b") + (e.figure && L.figures && L.figures[e.figure] ? `<div class="tank">${L.figures[e.figure]}</div>` : "")
     + (e.answer ? answerHTML(L, part) : "")
-    + (L.remember || []).map((t, i) => hwOn(`${i + 1}. ` + MX(t), (i % 2 ? "g sm" : "sm") + " erem wait").replace('class="hw on ', 'class="hw ')).join("")
-    + (e.card && e.card_at != null ? hwOn(MX(e.card), "b sm erem wait").replace('class="hw on ', 'class="hw ') : "")   // a challenge or tip, written as Sir says it
+    + (L.remember || []).map((t, i) => hwOn(`${i + 1}. ` + MX(t), (i % 2 ? "g sm" : "sm") + " erem wait wr").replace('class="hw on ', 'class="hw ')).join("")
+    + (e.card && e.card_at != null ? hwOn(MX(e.card), "b sm erem wait wr").replace('class="hw on ', 'class="hw ') : "")   // a challenge or tip, written as Sir says it
     + `<div class="xpl"><b>${p.xp || 0} XP</b> in this question</div>`;
 }
 /* The remember points are written one by one while Sir says the end line: point i at end.remember_at[i] (sentence index + fraction,
