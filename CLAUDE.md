@@ -43,7 +43,7 @@ Each step has a folder `pipeline/steps/stepNN_name/` with its guide (`README.md`
 5. **Review (before voice, so no voice is wasted on words that will change).** `python3 pipeline/steps/step09_review/export_script.py <id>`, then `examiner`, `content-reviewer` and `screen-reviewer` in parallel (fresh agents, never the writer).
    - Each writes `review/round-<N>-<name>.md`. You append the round summary to `review.md`, ending `Verdict: PASS` or `Verdict: FIX` with numbered fixes. The last Verdict line counts.
    - On FIX: `lesson-writer` applies the fixes and reruns the checks; review again with fresh reviewers. **At most 3 rounds**, then stop and show the user the remaining issues.
-6. **Voice, build, test:** `python3 pipeline/run.py <ids…> --from voice --to test`.
+6. **Voice, build, test:** `python3 pipeline/run.py <ids…> --from voice --to test`. Then the **final check**: a fresh agent that neither wrote nor reviewed the lesson follows `pipeline/steps/step09_review/final-check.md` and writes `review/final-check.md` (`Verdict: PASS | FIX`). On FIX a writer fixes (never writing a verdict) and a new fresh agent re-checks. You never write a verdict yourself. Only a PASS lesson goes to a teacher or the review page (`build_hub.py --finished`).
    - `voice.py` records up to 5 clips per request and cuts the take at the pauses, so the daily quota (about 90 requests) covers roughly 25 lessons. Only changed clips are recorded again.
    - If `voice` stops for quota, continue other lessons and tell the user which ones need voice tomorrow.
 7. **Video.** `python3 pipeline/run.py <id> --from video --to videocheck`. One lesson at a time: recording runs in real time.

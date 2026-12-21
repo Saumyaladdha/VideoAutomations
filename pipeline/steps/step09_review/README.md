@@ -40,3 +40,14 @@ Add `variety-checker` too when the chapter already has other lessons.
 3. Review again with fresh reviewers (round N+1). They read the earlier rounds, check that every earlier fix landed, and look for new problems.
 
 A lesson goes to video only with `Verdict: PASS`.
+
+## The final check (added 21 December 2026, after the teachers' review)
+
+The three reviewers above judge a draft. Before a lesson is shown to a teacher or put on the review page, one more fresh agent, which neither wrote nor reviewed the lesson, does the **final check**: it follows `pipeline/steps/step09_review/final-check.md` (every ask against the outsider test and "ask before the answer is on the screen"; every screen at 360x640, including the end screen; every number recomputed) and writes `review/final-check.md`, ending `Verdict: PASS` or `Verdict: FIX` with the fixes written out in full.
+
+- On FIX, a writer applies the fixes (it never writes a verdict and never edits `final-check.md`; its notes go to `review/writer-notes.md`), then `python3 pipeline/run.py <id> --to test`.
+- Then a NEW fresh agent re-checks and appends `## Re-check after the fixes` ending with its own `Verdict:` line. The last `Verdict:` line counts.
+- The orchestrator never writes a verdict itself. A lesson whose `lesson.json` changed after its PASS needs a new check.
+- `python3 pipeline/tools/build_hub.py --finished …` offers only lessons whose `final-check.md` is newer than `lesson.json` and ends `Verdict: PASS`, with three clean screen tests newer than the page.
+
+What the final checks caught on 21 December 2026, so the writers avoid them from the start: asks a person who never studied could answer ("4 × 12", "divide by 3", the only sensible option); the answer shown before the ask (a figure label, the hook, a nudge that says "swap the two terms"); a model answer on the end card missing the unmarked lines (verdict, opening, working lines: flag them `"answer": true`); a pinned figure or card covering a formula; empty boxes and cartoon faces in figures; English subtitles that did not match the screen.
