@@ -250,7 +250,7 @@ ASKX.bet = async (A, sc, c) => {
 
 /* ---------- cell: tap the right cell of a grid (where an entry goes in a matrix or adj A, a Punnett square, a column of an account) ----------
    ask fields: rows, cols, ok: [row, col] (from 1), fill?: {"1,1": "4", …} cells already written, value?: what appears in the cell when found,
-   name?: written before the grid ("adj A ="), bracket?: "mat" | "det" | "none", rowh?/colh?: row and column heads, wrong?: [{cell:[r, c], say}] nudges */
+   label?: the small line that says what to tap, name?: written before the grid ("adj A ="), bracket?: "mat" | "det" | "none", rowh?/colh?: row and column heads, wrong?: [{cell:[r, c], say}] nudges */
 ASKX.cell = async (A, sc, c) => {
   const R = +A.rows || 3, K = +A.cols || 3, ok = (A.ok || [1, 1]).join(","), fill = A.fill || {}, W = A.wrong || [], no = {}; let errs = 0, done = false;
   const cellHTML = (r, k) => { const kk = r + "," + k;
@@ -260,7 +260,7 @@ ASKX.cell = async (A, sc, c) => {
   const grid = () => `<div class="celw">${A.name ? `<span class="celn">${MX(A.name)}</span>` : ""}<div class="cel ${A.bracket || "mat"}"><div class="celg" style="grid-template-columns:${A.rowh ? "auto " : ""}repeat(${K},minmax(38px,1fr))">`
     + (A.colh ? (A.rowh ? `<i></i>` : "") + A.colh.map(h => `<i class="ch">${MX(h)}</i>`).join("") : "")
     + Array.from({ length:R }, (_, r) => (A.rowh ? `<i class="rh">${MX(A.rowh[r] || "")}</i>` : "") + Array.from({ length:K }, (_, k) => cellHTML(r + 1, k + 1)).join("")).join("") + `</div></div></div>`;
-  const sheet = () => setSheet({ q:c.prompt, sz:R > 2 ? "l" : "", label:done ? "" : "Tap the empty cell where it goes", body:grid() });
+  const sheet = () => setSheet({ q:c.prompt, sz:R > 2 ? "l" : "", label:done ? "" : (A.label || "Tap the empty cell where it goes"), body:grid() });
   sheet();
   window.ASKPLAN = which => { const w = W.map(x => x.cell.join(",")).find(k => !no[k]) || Array.from({ length:R * K }, (_, i) => `${Math.floor(i / K) + 1},${i % K + 1}`).find(k => k !== ok && fill[k] == null && !no[k]);
     return [{ tap:`.card [data-act="cell"][data-v="${which === "wrong" && w ? w : ok}"]` }]; };
