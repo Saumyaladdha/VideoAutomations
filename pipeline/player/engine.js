@@ -15,6 +15,7 @@ const IC = {
   pause:`<svg viewBox="0 0 24 24"><rect x="6" y="5" width="4.2" height="14" rx="1.5" fill="currentColor"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.5" fill="currentColor"/></svg>`,
   play:`<svg viewBox="0 0 24 24"><path d="M8 5.6v12.8a1 1 0 0 0 1.5.86l10.3-6.4a1 1 0 0 0 0-1.72L9.5 4.74A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg>`,
   replay:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></svg>`,
+  prev:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5.5v13"/><path d="M18.5 6.2v11.6L9.8 12z" fill="currentColor"/></svg>`,
   skip:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.5 4.5v4h-4"/></svg>`,
   mic:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>`,
   kbd:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="18" height="11" rx="2.5"/><path d="M6.5 10h.01M9.5 10h.01M12.5 10h.01M15.5 10h.01M17.5 10h.01M6.5 13h.01M17.5 13h.01M9 14h6"/></svg>`,
@@ -96,7 +97,7 @@ function progress(){
 }
 function renderHead(){
   if (!elH || !Q) return; const nw = Math.max(0, P.words.size - P.wseen);
-  elH.innerHTML = `<button class="hx" data-act="back" aria-label="Back to topic">${IC.down}</button><div class="ht"><b>${esc(Q.title)}</b><small>${subTitle()}</small></div>`
+  elH.innerHTML = `<button class="hx" data-act="back" aria-label="Back to topic">${IC.down}</button><div class="ht"${MODE === "guided" ? ` data-act="steps" role="button" tabindex="0" aria-label="Steps of this lesson: go back to one"` : ""}><b>${esc(Q.title)}</b><small>${subTitle()}</small></div>`
     + `<span class="xp" aria-label="${P.xp || 0} XP"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2.5L5 13.5h5.5L9.5 21.5 19 10h-5.8z" fill="currentColor"/></svg>${P.xp || 0} XP</span>`
     + `<button class="hb2" data-act="ques" aria-label="See the full question">${IC.doc}</button>`
     + `<button class="hb2" data-act="words" aria-label="Word help: the meaning of any word">Aa${nw ? `<span class="bdg">${nw}</span>` : ""}</button>`
@@ -107,7 +108,8 @@ function renderHead(){
 function renderLz(){
   const s = (MODE === "guided" && Q.STEPS[STAGE]) || [];
   elSegs.innerHTML = s.length > 1 ? `<div class="sg">${s.map((_, i) => `<i class="${i < STEP ? "d" : i === STEP ? "c" : ""}"></i>`).join("")}</div><small>${STEP + 1}/${s.length} · ${s[STEP] || ""}</small>` : "";
-  elPc.innerHTML = `<button class="pcb" data-act="replay" aria-label="Hear this line again">${IC.replay}</button><button class="pcb main" data-act="pause" aria-label="${PAUSED ? "Resume" : "Pause"}">${PAUSED ? IC.play : IC.pause}</button>`
+  elPc.innerHTML = (MODE === "guided" ? `<button class="pcb" data-act="prev" aria-label="Previous step">${IC.prev}</button>` : "")
+    + `<button class="pcb" data-act="replay" aria-label="Hear this line again">${IC.replay}</button><button class="pcb main" data-act="pause" aria-label="${PAUSED ? "Resume" : "Pause"}">${PAUSED ? IC.play : IC.pause}</button>`
     + `<button class="pcb" data-act="skip" aria-label="Skip this line">${IC.skip}</button><div class="pbar"><i style="width:${(progress() * 100).toFixed(1)}%"></i></div>`
     + `<button class="pcb" data-act="cap" aria-label="Subtitles: ${!capOn() ? "off" : CAPL === "en" ? "English" : "Sir's words"}. Tap to change" aria-pressed="${capOn()}">${capOn() ? IC.cc : IC.ccoff}${capOn() && CAPL === "en" ? `<i class="cbg">EN</i>` : ""}</button>`
     + `<button class="pcb" data-act="snd" aria-label="${SOUND ? "Turn sound off" : "Turn sound on"}" aria-pressed="${SOUND}">${SOUND ? IC.son : IC.soff}</button>`;
@@ -333,20 +335,22 @@ function renderCard(isNew, slide){
     elDb.innerHTML = `<div class="irow"><textarea class="ti${o.text ? " big" : ""}" data-id="said" rows="${o.text ? 3 : 1}" maxlength="500" placeholder="${esc(t.ph || "Type your answer…")}" aria-label="Your answer">${esc(val)}</textarea><button class="cb send" data-act="send" aria-label="Send">${IC.send}</button></div><p class="fine">The mic works only when you tap it. Nothing is saved.</p>`; }
   else elDb.innerHTML = (o.chat ? chatHTML(o.chat) : "") + (o.body || "");
   if (isNew) { elDb.scrollTop = 0; replay1(elDb); } else elDb.scrollTop = top;
-  const pz = `<button class="cb" data-act="pause" aria-label="Pause">${IC.pause}</button>`;
+  const bk = MODE === "guided" ? `<button class="cb bk" data-act="prev" aria-label="Previous step">${IC.prev}</button>` : "", pz = `<button class="cb" data-act="pause" aria-label="Pause">${IC.pause}</button>`;
   if (o.foot === false) { elCf.hidden = true; elCf.innerHTML = ""; }
   else { elCf.hidden = false;
     if (o.foot && !TYPING && !CHK) { elCf.className = "cf act"; elCf.innerHTML = o.foot + pz; }
+    else if (o.ans) { elCf.className = "cf fin"; elCf.innerHTML = bk + `<div class="cfd">${o.ans}</div>` + pz; }      // answered: what the student did sits beside the controls, the bubble takes the rest of the card
     else if ((o.opts || o.text) && !CHK) { elCf.className = "cf";
-      elCf.innerHTML = (o.text ? "" : `<button class="cb${TYPING ? " on" : ""}" data-act="kbd" aria-label="${TYPING ? "Back to options" : "Type your answer"}">${TYPING ? IC.list : IC.kbd}</button>`)
+      elCf.innerHTML = bk + (o.text ? "" : `<button class="cb${TYPING ? " on" : ""}" data-act="kbd" aria-label="${TYPING ? "Back to options" : "Type your answer"}">${TYPING ? IC.list : IC.kbd}</button>`)
         + `<button class="cb micb${MIC && MIC.on ? " on" : ""}" data-act="mic" aria-label="Say your answer">${IC.mic}</button>` + pz; }
-    else { elCf.className = "cf"; elCf.innerHTML = pz; } }
+    else { elCf.className = "cf"; elCf.innerHTML = bk + pz; } }
+  elCf.classList.toggle("bkd", !!bk && !elCf.hidden);
 }
-const optsHTML = (list, st = {}, cls = "") => `<div class="opts ${cls}">${list.map(([v,t,sub], i) => {
+const optsHTML = (list, st = {}, cls = "") => `<div class="opts ${cls}">${list.map(([v,t,sub,lt], i) => {
   const multi = st.ok && typeof st.ok === "object";
   const no = st.no && st.no[v], ok = multi ? !!st.ok[v] : st.ok === v, pick = st.pick === v, cut = st.cut && st.cut[v];
   const dis = no || (multi ? ok : st.ok) || cut || st.lock;
-  return `<button class="opt${ok ? " ok" : ""}${no ? " no" : ""}${pick ? " pick" : ""}${cut ? " cut" : ""}" data-act="a" data-v="${v}"${dis ? " disabled" : ""}><span class="lt">${"ABCDEF"[i]}</span>`
+  return `<button class="opt${ok ? " ok" : ""}${no ? " no" : ""}${pick ? " pick" : ""}${cut ? " cut" : ""}${st.last === v && !st.ok ? " last" : ""}" data-act="a" data-v="${v}"${dis ? " disabled" : ""}><span class="lt">${lt || "ABCDEF"[i]}</span>`
     + `<span class="tx">${t}${sub ? `<small>${sub}</small>` : ""}${no && no !== true ? `<em class="why">${no}</em>` : ""}</span>`
     + `${ok ? `<span class="mk">✓</span>` : no ? `<span class="mk">✕</span>` : `<span class="go">${IC.right}</span>`}</button>`; }).join("")}</div>`;
 const plain = h => String(h).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -406,6 +410,7 @@ function capSet(ln){
   else if (SH && ln.tone === "hint") shown = disp.replace(/^((a |ek )?(small|quick|little|chhota sa) )?hint:\s*/i, "");
   const drop = disp.length - shown.length;
   if (shown !== disp) shown = shown.replace(/^./, c => c.toUpperCase());
+  if (ln.hfix) ln.head = ln.hfix;
   ln.ch = chunksOf(shown); ln.tot = ln.ch.reduce((a,c) => a + c.length, 0) || 1;
   /* where the subtitle should be: sentence k of the voice shows sentence k of the subtitle, so the two never drift apart */
   const hs = sentStarts(text), es = sentStarts(disp), same = hs.length === es.length, L = disp.length || 1, S = shown.length || 1;
@@ -418,13 +423,15 @@ function playLine(src, o = {}){
   stopLine(); clearTimeout(BUBT);
   /* text = the Hinglish line as spoken: it times the sentences and the board reveals, and by default it is also the subtitle */
   const isId = typeof src === "string", text = isId ? (CAP[src] || "") : src.text;
-  const ln = { src, text, soft:!!o.soft, tone:o.prompt ? "" : o.tone ? o.tone : isId ? TONE(src) : (src.tone || "say"), done:false, mode:"t", ms:isId ? Math.max(1200, (DUR[src] || text.length/13) * 1000) : readMs(text), left:0, run0:null, timer:0, guard:0, tick:0, ci:0 };
+  const ln = { src, text, soft:!!o.soft, tone:o.prompt ? "" : o.tone ? o.tone : isId ? TONE(src) : (src.tone || "say"), done:false, mode:"t", ms:isId ? Math.max(1200, (DUR[src] || text.length/13) * 1000) : readMs(text), left:0, run0:null, timer:0, guard:0, tick:0, ci:0, hfix:o.head || "" };
   capSet(ln);
   ln.onSent = o.onSent || null; ln.onProg = o.onProg || null; ln.so = sentStarts(text); ln.sn = -1; fireSent(ln, 0); if (ln.onProg) { try { ln.onProg(0); } catch (x) {} }
   ln.p = new Promise(r => { ln.res = r; });
   LINE = ln; LAST = src;
   elCt.classList.toggle("ai", !isId); setCt(ln.ch[0]); talkUI(true);
-  if (isId && SOUND && DUR[src]) { ln.mode = "a"; PRIME = false; AUD.muted = false; AUD.src = "audio/" + src + ".mp4"; if (!PAUSED) startAudio(ln); }
+  if (isId && SOUND && DUR[src]) { ln.mode = "a"; PRIME = false;
+    const go = () => { ln.hold = false; if (LINE !== ln || ln.done || ln.mode !== "a") return; AUD.muted = false; AUD.src = "audio/" + src + ".mp4"; if (!PAUSED) startAudio(ln); };
+    if (FADE) { ln.hold = true; FADEGO = go; } else go(); }                                   // the line before is still fading out (about 0.2 s): this one starts when it has gone
   else { ln.left = ln.ms / RATE; if (!PAUSED) startT(ln, ln.left); }
   ln.tick = setInterval(() => syncCap(ln), 150); capUI();
   return ln.p;
@@ -434,12 +441,13 @@ function armGuard(ln){ clearTimeout(ln.guard); const d = AUD.duration, rem = (d 
 function startT(ln, ms){ clearTimeout(ln.timer); ln.left = ms; ln.run0 = performance.now(); ln.timer = setTimeout(() => finish(ln), ms); }
 function toTimer(ln){
   if (!ln || ln.done || ln.mode !== "a") return;
-  const played = (AUD.currentTime || 0) * 1000, rem = Math.max(300, (ln.ms - played) / RATE);
-  try { AUD.pause(); } catch (e) {}
+  const played = ln.hold ? 0 : (AUD.currentTime || 0) * 1000, rem = Math.max(300, (ln.ms - played) / RATE);
+  if (ln.hold) { ln.hold = false; FADEGO = null; }
+  endFade(); try { AUD.pause(); } catch (e) {}
   clearTimeout(ln.guard); ln.mode = "t"; ln.left = rem; ln.run0 = null; if (!PAUSED) startT(ln, rem); capUI();
 }
 function syncCap(ln){
-  if (LINE !== ln) return; let f;
+  if (LINE !== ln || ln.hold) return; let f;
   if (ln.mode === "a") {
     // watchdog: a clip that does not start or stops moving must never hold the lesson
     const now = performance.now(), ct = AUD.currentTime;
@@ -459,17 +467,25 @@ function finish(ln){
     if (ln.tone) { clearTimeout(BUBT); BUBT = setTimeout(() => { if (!LINE && SH) bubQ(); }, ln.tone === "ok" ? 900 : 500); } }
   ln.res();
 }
-function stopLine(){ if (LINE) { const ln = LINE; if (ln.mode === "a") { try { AUD.pause(); } catch (e) {} } finish(ln); } }
-function pauseLine(){ const ln = LINE; if (!ln) return;
+/* A tap that cuts Sir off (a new answer while he is still nudging, or "skip") must not chop a word: the voice drops over about
+   0.2 s. One audio element plays every line, so the next line's voice waits for the fade (playLine: ln.hold, FADEGO). */
+let FADE = 0, FADEGO = null;
+function fadeOut(){
+  if (FADE) return; const v0 = AUD.volume, t0 = performance.now();
+  FADE = setInterval(() => { const k = 1 - (performance.now() - t0) / 200; if (k <= 0 || AUD.paused || AUD.ended) endFade(); else { try { AUD.volume = v0 * k; } catch (e) {} } }, 20);
+}
+function endFade(){ if (!FADE) return; clearInterval(FADE); FADE = 0; try { AUD.pause(); AUD.volume = 1; } catch (e) {} const go = FADEGO; FADEGO = null; if (go) go(); }
+function stopLine(fade){ if (LINE) { const ln = LINE; if (ln.mode === "a" && !ln.hold) { if (fade && !PAUSED && !AUD.paused && !AUD.muted) fadeOut(); else if (!FADE) { try { AUD.pause(); } catch (e) {} } } finish(ln); } }
+function pauseLine(){ endFade(); const ln = LINE; if (!ln) return;
   if (ln.mode === "a") { AUD.pause(); clearTimeout(ln.guard); }
   else { clearTimeout(ln.timer); if (ln.run0 != null) { ln.left = Math.max(0, ln.left - (performance.now() - ln.run0)); ln.run0 = null; } } }
 function resumeLine(){ const ln = LINE; if (!ln) return; if (ln.mode === "a") startAudio(ln); else startT(ln, ln.left); }
-AUD.addEventListener("ended", () => { if (LINE && LINE.mode === "a") finish(LINE); });
-AUD.addEventListener("error", () => { if (LINE && LINE.mode === "a") toTimer(LINE); });
+AUD.addEventListener("ended", () => { if (LINE && LINE.mode === "a" && !LINE.hold) finish(LINE); });      // (a line on hold is waiting for the one before to fade: that one ending is not its end)
+AUD.addEventListener("error", () => { if (LINE && LINE.mode === "a" && !LINE.hold) toTimer(LINE); });
 function replay(){
   if (PAUSED || !RUNNING) return;
   const ln = LINE;
-  if (ln) { ln.ci = -1; if (ln.mode === "a") { AUD.currentTime = 0; startAudio(ln); } else startT(ln, ln.ms / RATE); syncCap(ln); return; }
+  if (ln) { if (ln.hold) return; ln.ci = -1; if (ln.mode === "a") { AUD.currentTime = 0; startAudio(ln); } else startT(ln, ln.ms / RATE); syncCap(ln); return; }
   if (LAST) playLine(LAST, {soft:true});
 }
 function toggleSound(){
@@ -501,7 +517,7 @@ function sayBg(id){ if (QUEUE.length) return; playLine(id, {soft:true, prompt:tr
 function ask(){ if (QUEUE.length) return Promise.resolve(QUEUE.shift()); const tok = RUN; return new Promise((res, rej) => { PEND = {res, rej, tok}; }); }
 function answer(a){
   if (!RUNNING || PAUSED) return;
-  QUEUE.push(a); if (LINE && LINE.soft) stopLine();
+  QUEUE.push(a); if (LINE && LINE.soft) stopLine(true);
   if (PEND) { const p = PEND; PEND = null; p.res(QUEUE.shift()); }
 }
 async function askV(vals){ for (;;) { const a = await ask(); if (a.act === "a" && vals.includes(a.v)) return a.v; } }
@@ -509,7 +525,7 @@ async function askAct(act){ for (;;) { const a = await ask(); if (a.act === act)
 function flush(){ QUEUE = []; IDLE = null; SLIDE = null; }
 const idleT = ms => ({ms, left:ms});
 function cancelRun(){
-  RUN++; stopLine(); clearTimeout(BUBT); if (PEND) { const p = PEND; PEND = null; p.rej(CANCEL); }
+  RUN++; stopLine(); FADEGO = null; endFade(); clearTimeout(BUBT); if (PEND) { const p = PEND; PEND = null; p.rej(CANCEL); }
   flush(); stopMic(); PAUSED = false; RUNNING = false; if (elPov) elPov.hidden = true;
 }
 function setPaused(v){
@@ -537,10 +553,13 @@ async function mcq(mk, o){
     const a = await ask();
     if (a.act === "hint") { stopLine(); if (o.onHint) { o.onHint(st); setSheet(mk(st)); } if (o.hint) await say(o.hint, {soft:true, tone:"hint"}); continue; }
     if (a.act !== "a" || st.no[a.v] || st.cut[a.v]) continue; tries++;
-    if (a.v === o.ok) { st.ok = a.v; setSheet(mk(st)); if (o.xp) addXP(tries === 1 ? o.xp : o.xp / 2); if (o.onOk) o.onOk(); if (o.okLine) await say(o.okLine, {tone:"ok"}); return tries; }
+    const left = o.all && o.ok != null ? o.all.filter(v => !st.no[v] && !st.cut[v]).length : 9;
+    if (a.v === o.ok) { st.ok = a.v; st.last = null; setSheet(mk(st));
+      if (left === 1) o.revealed = true; else if (o.xp) addXP(tries === 1 ? o.xp : o.xp / 2);     // it was the only one left: no XP, and Sir's next line is not "Correct!"
+      if (o.onOk) o.onOk(); if (o.okLine) await say(o.okLine, {tone:left === 1 ? "say" : "ok"}); return tries; }
     st.no[a.v] = (o.why && o.why[a.v]) || true; setSheet(mk(st)); const wl = (o.wrong && o.wrong[a.v]) || o.wrongAny; if (wl) await say(wl, {soft:true, tone:"no"});
-    // only the right option is left: no second tap for the obvious one. The card marks it; no XP, and Sir's next line is not "Correct!"
-    if (o.all && o.ok != null && o.all.filter(v => !st.no[v] && !st.cut[v]).length === 1 && !st.no[o.ok]) { st.ok = o.ok; o.revealed = true; setSheet(mk(st)); if (o.onOk) o.onOk(); return tries; }
+    // only the right option is left: it glows and waits. The student makes the last tap too: nothing is ever answered for them (rules v2, R1)
+    if (left === 2 && !st.no[o.ok] && !st.ok) { st.last = o.ok; setSheet(mk(st)); }
   }
 }
 

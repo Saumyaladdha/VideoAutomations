@@ -72,26 +72,30 @@ function przGraph(pts, goal, S){ S = S || { a:25, b:75, lo:28, hi:54 }; const X 
 
 /* ---------- asks ---------- */
 ASKX.examine = async (A, sc, c) => {
+  /* the student is the examiner. Every line of the copy carries two buttons, a tick and a cross: nothing hides behind a second tap (rules v2, R4) */
   const box = lastIn(".cpy"); if (!box) return {};
-  const lines = A.lines || [], st = lines.map(() => ""), want = lines.map(l => l.ok ? "t" : "x"), cyc = ["", "t", "x"], marks = [...box.querySelectorAll("[data-mk]")];
-  marks.forEach((m, i) => { m.setAttribute("data-act", "mk"); m.setAttribute("data-v", i); m.setAttribute("role", "button"); m.setAttribute("tabindex", "0"); m.setAttribute("aria-label", "Mark line " + (i + 1)); });
-  const paint = bad => marks.forEach((m, i) => { m.textContent = st[i] === "t" ? "✓" : st[i] === "x" ? "✗" : ""; m.className = "cpm on" + (st[i] ? " " + st[i] : "") + (bad && bad.includes(i) ? " bad" : ""); });
-  setSheet({ q:c.prompt, label:"Tap each line: ✓, then ✗", sz:"s", body:`<button class="btn" data-act="done">Done marking</button>` }); paint(); box.classList.add("live"); ensure(box);
-  window.ASKPLAN = which => { const tgt = which === "wrong" ? lines.map(() => "t") : want, acts = [];
-    tgt.forEach((t, i) => { let k = (cyc.indexOf(t) - cyc.indexOf(st[i]) + 3) % 3; while (k--) acts.push({ tap:`[data-act="mk"][data-v="${i}"]` }); }); acts.push({ tap:'[data-act="done"]' }); return acts; };
+  const lines = A.lines || [], st = lines.map(() => ""), want = lines.map(l => l.ok ? "t" : "x"), marks = [...box.querySelectorAll("[data-mk]")];
+  const BT = [["t", "✓", "right"], ["x", "✗", "wrong"]], done = `<button class="btn" data-act="done">Done marking</button>`;
+  marks.forEach((m, i) => { m.className = "cpm two"; m.innerHTML = BT.map(([k, ch, w]) => `<button class="cpb ${k}" data-act="mk" data-v="${i}:${k}" aria-pressed="false" aria-label="Line ${i + 1} is ${w}">${ch}</button>`).join(""); });
+  const paint = () => marks.forEach((m, i) => { m.classList.toggle("set", !!st[i]); m.querySelectorAll(".cpb").forEach(b => { const on = b.classList.contains(st[i] || "-"); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); }); });
+  setSheet({ q:c.prompt, label:"Mark each line: ✓ right or ✗ wrong", sz:"s", body:done }); paint(); box.classList.add("live"); ensure(box);
+  /* the test's wrong answer: every line ticked (so the nudge for the line that is really wrong plays); if every line is right, line 1 crossed */
+  window.ASKPLAN = which => { const tgt = which !== "wrong" ? want : want.includes("x") ? lines.map(() => "t") : want.map((t, i) => i ? t : "x");
+    return tgt.map((t, i) => st[i] === t ? null : { tap:`[data-act="mk"][data-v="${i}:${t}"]` }).filter(Boolean).concat([{ tap:'[data-act="done"]' }]); };
   let tries = 0, nudged = false; IDLE = idleT(15000);
   for (;;) { const a = await ask();
     if (a.act === "idle") { if (!nudged && c.idleClip) { nudged = true; await say(c.idleClip, { soft:true, tone:"hint" }); } continue; }
-    if (a.act === "mk") { const i = +a.v; st[i] = cyc[(cyc.indexOf(st[i]) + 1) % 3]; paint(); continue; }
+    if (a.act === "mk") { const [i, k] = String(a.v).split(":"); st[+i] = k; paint(); continue; }
     if (a.act !== "done") continue;
     if (st.some(s => !s)) { if (CAP.g_markall) say("g_markall", { soft:true, tone:"hint" }).catch(() => {}); else bubTone("hint", "Mark every line first: ✓ or ✗."); continue; }
     tries++; const bad = lines.map((_, i) => st[i] !== want[i] ? i : -1).filter(i => i >= 0);
-    if (!bad.length) { paint(); break; }
+    if (!bad.length) break;
     // the wrong line is NOT highlighted: Sir's nudge says what to rethink, the student finds the line (highlighting it and then saying "phir socho" gave it away)
-    paint(); setSheet({ q:c.prompt, label:bad.length === 1 ? "One line is marked wrong: find it" : `${bad.length} lines are marked wrong: find them`, sz:"s", body:`<button class="btn" data-act="done">Done marking</button>` });
+    setSheet({ q:c.prompt, label:bad.length === 1 ? "One line is marked wrong: find it" : `${bad.length} lines are marked wrong: find them`, sz:"s", body:done });
     const cl = clipOr(sc.id + "_w" + bad[0], c.hintClip); if (cl) await say(cl, { soft:true, tone:"no" });
   }
-  IDLE = null; box.classList.remove("live"); marks.forEach(m => m.removeAttribute("data-act")); addXP(tries === 1 ? (A.xp || 15) : (A.xp || 15) / 2); c.onAns(); return {};
+  IDLE = null; box.classList.remove("live"); marks.forEach((m, i) => { m.className = "cpm " + st[i]; m.innerHTML = `<i class="cpf">${st[i] === "t" ? "✓" : "✗"}</i>`; });   // the marked copy stays on the board
+  addXP(tries === 1 ? (A.xp || 15) : (A.xp || 15) / 2); c.onAns(); return {};
 };
 ASKX.order = async (A, sc, c) => {
   const box = lastIn(".slt"), L = A.lines || [], n = L.length, need = L.map((l, i) => l.needs || (i ? [i - 1] : [])), done = [];
@@ -109,7 +113,7 @@ ASKX.order = async (A, sc, c) => {
     done.push(i); const row = box && box.querySelectorAll("[data-slot]")[done.length - 1];
     if (row) { row.insertAdjacentHTML("beforeend", hwOn(MX(L[i].t), "pen2 eq")); ensure(box); }
     if (done.length === n) break; sheet(); }
-  setSheet({ q:c.prompt, sz:"s", label:"Done", body:`<p class="ordd">✓ All ${n} in order</p>` });   // finished: a small card, so the board with the answer is in view
+  setSheet({ q:c.prompt, sz:"s", label:"", body:"", done:`✓ All ${n} in order` });   // finished: a small card, so the board with the answer is in view
   addXP(errs ? (A.xp || 15) / 2 : (A.xp || 15)); c.onAns(); return {};
 };
 ASKX.sort = async (A, sc, c) => {
@@ -143,9 +147,11 @@ ASKX.estimate = async (A, sc, c) => {
   SLIDE = v => { g = +v; const e = $a('[data-id="estv"]'); if (e) e.textContent = fmt(g); };
   window.ASKPLAN = which => [{ slide:'.card [data-act="slide"]', to:which === "wrong" ? lo : ans }, { tap:'[data-act="lock"]' }];
   for (;;) { const a = await ask(); if (a.act === "lock") break; }
-  SLIDE = null; locked = true; setSheet({ q:c.prompt, label:"", body:body() });
-  const near = Math.abs(g - ans) <= close + 1e-9; addXP(near ? (A.xp || 10) : (A.xp || 10) / 2); c.onAns();
-  return { clip:near ? c.okClip : clipOr(sc.id + "_far", c.okClip) };
+  const near = Math.abs(g - ans) <= close + 1e-9;
+  SLIDE = null; locked = true; setSheet({ q:c.prompt, label:"", body:body(), done:`<span class="${near ? "" : "nt"}">Your guess ${fmt(g)} · Answer ${fmt(ans)}</span>` });
+  addXP(near ? (A.xp || 10) : (A.xp || 10) / 2); c.onAns();
+  // a guess that was far off is never "Correct!": the bubble's heading is the answer itself (rules v2, R1)
+  return near ? { clip:c.okClip } : { clip:clipOr(sc.id + "_far", c.okClip), tone:"say", head:"Answer: " + fmt(ans) };
 };
 ASKX.circuit = async (A, sc, c) => {
   const box = lastIn(".cir"); if (!box) return {};
@@ -214,27 +220,31 @@ ASKX.lightning = async (A, sc, c) => {
       const ok = (a.v === "1") === !!C[k].true; if (ok) score++; const tr = !!C[k].true; k++; sheet();
       bubTone(ok ? "ok" : "no", ok ? YES[(k - 1) % YES.length] : (tr ? "Nahi, ye sach hai." : "Nahi, ye galat hai."), ok ? "+" + (A.xp_each || 5) + " XP" : "It was " + (tr ? "true" : "false")); if (k >= C.length) break; } }
   finally { IDLE = null; }
-  sheet(); addXP(score * (A.xp_each || 5)); c.onAns(); return {};
+  setSheet({ q:c.prompt, label:"", body:body(), done:`<span class="${score === C.length ? "" : "nt"}">${score} of ${C.length} right</span>` }); addXP(score * (A.xp_each || 5)); c.onAns();
+  return score === C.length ? {} : { tone:"say" };                                           // a round with a miss does not end on "Correct!"
 };
 ASKX.bet = async (A, sc, c) => {
-  const BET = [["Sure", 2], ["Think so", 1], ["Guessing", .5]], st = { no:{}, ok:null, pick:null }; let tries = 0;
+  const BET = [["Sure", 2], ["Think so", 1], ["Guessing", .5]], st = { no:{}, ok:null, pick:null }; let tries = 0, forced = false;
   // sentence-length options need the taller, denser card (the "how sure" row takes two more lines); the size stays the same through the ask
   const lines = c.opts.reduce((n, o) => n + Math.max(1, Math.ceil(plain(MX(o.t)).length / 30)), 0) + (plain(c.prompt).length > 40 ? 1 : 0) + 2;
   const sz = c.short ? "" : lines >= 7 ? "xl" : lines >= 5 ? "l" : "", ocl = c.short ? "h qk" : sz ? "dn" : "";
-  const sheet = () => setSheet({ q:c.prompt, sz, label:st.pick == null ? "Choose an answer" : "How sure are you?",
+  const sheet = () => setSheet({ q:c.prompt, sz, label:forced ? "One is left: tap it" : st.pick == null ? "Choose an answer" : "How sure are you?",
     body:optsHTML(c.list, st, ocl) + (st.pick != null && !st.ok ? `<div class="betr">${BET.map((b, i) => `<button class="opt betb" data-act="bet" data-v="${i}">${b[0]}</button>`).join("")}</div>` : "") });
   sheet();
   const okV = (c.opts.find(o => o.ok) || {}).v;
-  window.ASKPLAN = which => { const w = c.opts.find(o => !o.ok && !st.no[o.v]); const v = which === "wrong" && w ? w.v : okV; return [{ tap:`.card [data-act="a"][data-v="${v}"]` }, { tap:'[data-act="bet"][data-v="0"]' }]; };
+  window.ASKPLAN = which => { const w = c.opts.find(o => !o.ok && !st.no[o.v]); const v = which === "wrong" && w ? w.v : okV;
+    return forced ? [{ tap:`.card [data-act="a"][data-v="${okV}"]` }] : [{ tap:`.card [data-act="a"][data-v="${v}"]` }, { tap:'[data-act="bet"][data-v="0"]' }]; };
   for (;;) { const a = await ask();
-    if (a.act === "a") { if (st.no[a.v]) continue; st.pick = a.v; sheet(); continue; }
+    if (a.act === "a") { if (st.no[a.v]) continue;
+      if (forced) { if (a.v !== okV) continue; st.ok = okV; st.last = null; st.pick = null; forced = false; sheet(); c.onAns(); return { tone:"say" }; }   // the last one left: their tap, no bet, no XP, and not "Correct!"
+      st.pick = a.v; sheet(); continue; }
     if (a.act !== "bet" || st.pick == null) continue; const [, k] = BET[+a.v], v = st.pick; tries++;
     if (v === okV) { st.ok = v; st.pick = null; const won = Math.round((A.xp || 10) * k / (tries > 1 ? 2 : 1));
       setSheet({ q:c.prompt, sz, label:`${BET[+a.v][0]} · ×${k} XP`, body:optsHTML(c.list, st, ocl) }); addXP(won); c.onAns(); break; }   // the chosen bet stays on the card
     st.no[v] = true; st.pick = null; sheet();
-    if (+a.v === 0 && CAP[sc.id + "_sure"]) await say(sc.id + "_sure", { tone:"no" });              // sure and wrong: the short "so sure?" line first,
+    if (+a.v === 0 && CAP[sc.id + "_sure"]) await say(sc.id + "_sure", { tone:"no" });              // sure and wrong: the short "so sure?" line first, then the nudge that names this option's mistake
     const cl = c.wrong[v] || clipOr("", c.hintClip); if (cl) await say(cl, { soft:true, tone:"no" });
-    if (c.opts.filter(o => !st.no[o.v]).length === 1) { st.ok = okV; sheet(); c.onAns(); return { tone:"say" }; } }   // only the right one is left: no second tap             // then the nudge that names this option's mistake
+    if (c.opts.filter(o => !st.no[o.v]).length === 1) { forced = true; st.last = okV; sheet(); } }   // only the right one is left: it glows and waits for the student's own tap (rules v2, R1)
   return {};
 };
 

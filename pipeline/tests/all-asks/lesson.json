@@ -34,7 +34,9 @@
    "en": "Har naya ask ek baar aayega."
   }
  ],
- "figures": {},
+ "figures": {
+  "bars": "<svg viewBox=\"0 0 400 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two bars: interest due and profit\"><g data-p=\"due\" data-on><text class=\"lb sm t5\" x=\"20\" y=\"17\" text-anchor=\"start\">Interest due ₹ 1,50,000</text><rect class=\"ln s2 f2\" x=\"20\" y=\"23\" width=\"300\" height=\"26\"/><rect x=\"308\" y=\"26\" width=\"24\" height=\"20\" fill=\"transparent\" data-pick=\"p150\"/></g><g data-p=\"prof\" data-on><text class=\"lb sm t3\" x=\"20\" y=\"72\" text-anchor=\"start\">Profit ₹ 90,000</text><rect class=\"ln s3 f3\" x=\"20\" y=\"78\" width=\"180\" height=\"26\"/><rect x=\"188\" y=\"81\" width=\"24\" height=\"20\" fill=\"transparent\" data-pick=\"p90\"/></g></svg>"
+ },
  "remember": [
   "Parallel: R is less than the smallest",
   "δ = i + e − A"
@@ -42,6 +44,7 @@
  "words": [],
  "end": {
   "title": "All asks done",
+  "answer": true,
   "say": [
    {
     "hi": "Ho gaya.",
@@ -702,6 +705,127 @@
         "hi": "Sahi! Transpose ki wajah se row 2, column 1.",
         "dev": "Sahi! Transpose ki wajah se row 2, column 1.",
         "en": "Sahi! Transpose ki wajah se row 2, column 1."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tapsec",
+   "title": "Tap and choose",
+   "scenes": [
+    {
+     "id": "s30",
+     "title": "Pick",
+     "say": [
+      {
+       "hi": "Interest profit me se diya jaata hai.",
+       "dev": "Interest profit me se diya jaata hai.",
+       "en": "Interest profit me se diya jaata hai."
+      },
+      {
+       "hi": "To interest kahan rukega?",
+       "dev": "To interest kahan rukega?",
+       "en": "To interest kahan rukega?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "bars",
+       "at": 0.1
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "device": "tap-the-figure",
+      "prompt": "Tap where the interest allowed must stop",
+      "xp": 10,
+      "options": [
+       {
+        "v": "p150",
+        "t": "the end of the due bar",
+        "say": [
+         {
+          "hi": "Due zaroor hai, par galle me kitna hai? Phir socho.",
+          "dev": "Due zaroor hai, par galle me kitna hai? Phir socho.",
+          "en": "Due zaroor hai, par galle me kitna hai? Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "p90",
+        "t": "the end of the profit bar",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi! Profit se zyada interest nahi ho sakta.",
+          "dev": "Sahi! Profit se zyada interest nahi ho sakta.",
+          "en": "Sahi! Profit se zyada interest nahi ho sakta."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Profit wali bar dekho.",
+        "dev": "Profit wali bar dekho.",
+        "en": "Profit wali bar dekho."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s31",
+     "title": "Two options",
+     "say": [
+      {
+       "hi": "Ab ek seedha sawaal.",
+       "dev": "Ab ek seedha sawaal.",
+       "en": "Ab ek seedha sawaal."
+      },
+      {
+       "hi": "Interest on capital charge hai ya appropriation?",
+       "dev": "Interest on capital charge hai ya appropriation?",
+       "en": "Interest on capital charge hai ya appropriation?"
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Interest on capital: out of profit",
+       "at": 0.3
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "which-of-two",
+      "prompt": "Interest on capital is…",
+      "xp": 10,
+      "options": [
+       {
+        "v": "chg",
+        "t": "A charge",
+        "say": [
+         {
+          "hi": "Charge to loss me bhi dena padta hai. Phir socho.",
+          "dev": "Charge to loss me bhi dena padta hai. Phir socho.",
+          "en": "Charge to loss me bhi dena padta hai. Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "app",
+        "t": "An appropriation",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul! Profit me se hi diya jaata hai.",
+          "dev": "Bilkul! Profit me se hi diya jaata hai.",
+          "en": "Bilkul! Profit me se hi diya jaata hai."
+         }
+        ]
        }
       ]
      }

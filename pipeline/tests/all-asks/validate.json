@@ -1,5 +1,24 @@
 {
  "lesson": "test-all-asks",
+ "rules": 1,
+ "rules2": {
+  "marks": 3.0,
+  "row": 3,
+  "max_s": 150,
+  "voice_s": 65,
+  "voice_est_s": 65,
+  "recorded": 0,
+  "clips": 45,
+  "asks": 12,
+  "asks_allowed": [
+   2,
+   3
+  ],
+  "first_ask_s": 7,
+  "longest_talk_s": 8,
+  "choose_one": 4,
+  "alt_parts": []
+ },
  "errors": [
   "lesson: id \"test-all-asks\" must equal the folder name \"all-asks\"",
   "scene s03 ask option 0 sentence 0: \"hi\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
@@ -40,11 +59,23 @@
   "scene s08 ask line 3 sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
   "scene s20 ask ok_say sentence 0: \"hi\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
   "scene s20 ask ok_say sentence 0: \"dev\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
-  "scene s20 ask ok_say sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step"
+  "scene s20 ask ok_say sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s30 ask option 0 sentence 0: \"hi\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s30 ask option 0 sentence 0: \"dev\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s30 ask option 0 sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s30 ask option 1 sentence 0: \"hi\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s30 ask option 1 sentence 0: \"dev\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s30 ask option 1 sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s31 ask option 0 sentence 0: \"hi\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s31 ask option 0 sentence 0: \"dev\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s31 ask option 0 sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s31 ask option 1 sentence 0: \"hi\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s31 ask option 1 sentence 0: \"dev\" holds more than one sentence; give each sentence its own entry so the three languages stay in step",
+  "scene s31 ask option 1 sentence 0: \"en\" holds more than one sentence; give each sentence its own entry so the three languages stay in step"
  ],
  "warnings": [
   "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
-  "lesson: 8 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)",
+  "lesson: 9 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)",
   "intro sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
   "intro sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
   "end sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
@@ -103,9 +134,22 @@
   "scene s20 ask hint sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
   "scene s20 ask ok_say sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
   "scene s20 ask ok_say sentence 0: dev contains digits; spell numbers as spoken (e.g. सिक्स वोल्ट)",
-  "lesson: 10 asks (3 to 7 expected; ask only where marks are won or lost)",
-  "lesson: about 1.8 minutes of speech (3 to 8 minutes expected)",
-  "lesson: the lesson should open with Sir talking, not with an ask"
+  "scene s30 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s30 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s30 ask option 0 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s30 ask option 1 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s30 ask hint sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s31 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s31 sentence 0: \"seedha\" → say \"straight / directly / easy\" (use the everyday English word in Sir's speech)",
+  "scene s31 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s31 ask option 0 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s31 ask option 1 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "lesson: 12 asks (3 to 7 expected; ask only where marks are won or lost)",
+  "lesson: about 2.2 minutes of speech (3 to 8 minutes expected)",
+  "lesson: the lesson should open with Sir talking, not with an ask",
+  "lesson: no picture in the opening: show the situation as a figure within the first 10 seconds (pipeline/rules/visual-first.md)",
+  "rules 2: lesson: C6 12 asks for 3 marks; the table allows 2 or 3 (R6): s01 estimate, s02 circuit, s03 two, s04 examine, s05 aim, s06 sort, s07 mcq, s08 order, s09 lightning, s20 cell, s30 pick, s31 mcq",
+  "rules 2: the lesson: C8 the lesson does not end with its exam answer: the ask in s09, s20, s30, s31 comes after the last marked line (scene s08). The marked answer line is the last thing written (R10)"
  ],
  "asks": [
   [
@@ -147,9 +191,17 @@
   [
    "s20",
    "cell"
+  ],
+  [
+   "s30",
+   "pick"
+  ],
+  [
+   "s31",
+   "mcq"
   ]
  ],
- "pattern": "A:estimate A:circuit A:two A:examine A:aim A:sort A:mcq A:order A:lightning A:cell",
- "speech_minutes": 1.8,
- "clips": 38
+ "pattern": "A:estimate A:circuit A:two A:examine A:aim A:sort A:mcq A:order A:lightning A:cell A:pick A:mcq",
+ "speech_minutes": 2.2,
+ "clips": 45
 }

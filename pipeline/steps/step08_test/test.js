@@ -1,7 +1,12 @@
 #!/usr/bin/env node
 /* Step 8 · test. Plays a built lesson by itself in headless Chrome, answers every ask, and reports problems.
-   usage: node pipeline/steps/step08_test/test.js <lesson id or folder> [--size 390x844] [--wrong] [--rate 3] [--from N]
-   --wrong  answer each ask wrongly once before the right answer (this exercises every wrong-answer line)
+   usage: node pipeline/steps/step08_test/test.js <lesson id or folder> [--size 390x844] [--wrong] [--rate 3] [--from N] [--controls]
+   --wrong     answer each ask wrongly once before the right answer (this exercises every wrong-answer line)
+   --controls  also press the player's controls part-way (pause, hear again, skip, previous step, the list of steps); always on for tests/all-asks
+   Checks from the teachers' review (pipeline/rules/teacher-review.md):
+     C1  after a wrong answer the bubble is never the green "Correct!", and nothing is marked right before the student taps it
+     C4  every spot a pick ask lets the student tap is marked and at least 44 px (48 wanted) on a phone; the tick and cross of "mark a copy" too
+     C9  the controls work, and the lesson still reaches its end after going back a step
    Output: lessons/<subject>/<id>/test/<tag>/NN_*.png, sheet*.png (contact sheets) and report.json. Exit code 0 = finished with no errors. */
 const path = require('path'), fs = require('fs');
 const puppeteer = require(path.join(__dirname, '..', '..', 'node_modules', 'puppeteer-core'));
@@ -37,7 +42,42 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
   await takeSlot();
   const b = await puppeteer.launch({ executablePath: CHROME, headless: 'new', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
   const p = await b.newPage(); await p.setViewport({ width: W, height: H, deviceScaleFactor: 2 });
-  const rep = { lesson: L.id, size: `${W}x${H}`, wrongFirst: WRONG, finished: false, errors: [], overflow: [], hidden: [], sizeChanges: [], asks: [], seconds: 0 };
+  const CONTROLS = flag('controls') || (L.id === 'test-all-asks' && !WRONG && FROM === '0');
+  const rep = { lesson: L.id, size: `${W}x${H}`, wrongFirst: WRONG, finished: false, errors: [], overflow: [], hidden: [], sizeChanges: [], asks: [], seconds: 0, taps: [], tapWarnings: [], controls: null };
+  const fail = m => { if (!rep.errors.includes(m)) rep.errors.push(m); };
+  /* C1: a wrong answer is waiting to be put right in this scene (wrongAt = when it was given); final = the kinds whose whole result is then "not right" (a far guess, a round with a miss) */
+  let wrongIn = '', wrongAt = 0, wrongFinal = {};
+  /* C4: the size of what the student has to tap, measured once for each ask as it opens */
+  const measured = {};
+  const measure = async a => { if (measured[a.scene]) return; measured[a.scene] = 1;
+    const m = await p.evaluate(() => { const box = el => { const r = el.getBoundingClientRect(); return { w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 }; }, out = { pick: [], nomark: [], cpb: [], seg: [] };
+      for (const el of document.querySelectorAll('.bin [data-pick].pick[data-act]')) { const v = el.getAttribute('data-pick'), g = [...document.querySelectorAll('.bin .pkm')].find(x => x.getAttribute('data-pk') === v), h = g && g.querySelector('.pkh');
+        if (!g || !h || !g.querySelector('.pkr')) out.nomark.push(v); else out.pick.push(Object.assign({ v }, box(h))); }
+      for (const el of document.querySelectorAll('.bin .cpy.live .cpb')) out.cpb.push(box(el));
+      for (const el of document.querySelectorAll('.bin .seg[data-act]')) out.seg.push(box(el));
+      return out; }).catch(() => null);
+    if (!m) return; const phone = W <= 430;
+    for (const v of m.nomark) fail(`ask ${a.scene} (pick): the spot "${v}" has no marker on the figure, so a student cannot see where to tap`);
+    for (const t of m.pick) { rep.taps.push({ scene: a.scene, kind: 'pick', v: t.v, w: t.w, h: t.h }); const d = Math.min(t.w, t.h);
+      if (phone && d < 44) fail(`ask ${a.scene} (pick): the tap area of "${t.v}" is ${t.w}×${t.h} px, under 44 px (its neighbour is too close: move the spots apart in the figure)`);
+      else if (phone && d < 48) rep.tapWarnings.push(`ask ${a.scene} (pick): the tap area of "${t.v}" is ${t.w}×${t.h} px, under the 48 px wanted`); }
+    for (const t of m.cpb) { rep.taps.push({ scene: a.scene, kind: 'examine', w: t.w, h: t.h }); if (Math.min(t.w, t.h) < 44) fail(`ask ${a.scene} (examine): a tick or cross button is ${t.w}×${t.h} px, under 44 px`); }
+    if (a.kind === 'examine' && !m.cpb.length) fail(`ask ${a.scene} (examine): the copy shows no tick and cross buttons`);
+    for (const t of m.seg) { rep.taps.push({ scene: a.scene, kind: 'catch', w: t.w, h: t.h }); if (phone && t.h < 20) rep.tapWarnings.push(`ask ${a.scene} (catch): a phrase to tap is only ${t.h} px tall`); }
+  };
+  /* C9: the controls, pressed once while Sir is speaking in the third step (so there is a step to go back to) */
+  let ctlDone = !CONTROLS;
+  const controls = async () => { const c = {}; ctlDone = true; const st = () => p.evaluate(() => ({ paused: PAUSED, line: LINE && typeof LINE.src === 'string' ? LINE.src : '', stage: STAGE, step: STEP, mode: MODE, running: RUNNING, xp: P.xp || 0, board: !!document.querySelector('.bin').textContent.trim(), played: BACK.played.slice(), xpAt: Object.assign({}, BACK.xp) }));
+    const click = sel => p.evaluate(sel => { const e = document.querySelector(sel); if (!e) return false; e.dispatchEvent(new MouseEvent('click', { bubbles: true })); return true; }, sel);
+    const a = await st();
+    c.pause = (await click('.pc [data-act="pause"]')) && (await st()).paused === true; await sleep(250); c.resume = (await click('.pov [data-act="pause"], .pc [data-act="pause"]')) && (await st()).paused === false;
+    c.replay = (await click('.pc [data-act="replay"]')) && !!(await st()).running;
+    c.steps = (await click('.ht[data-act="steps"]')) && (await p.evaluate(() => document.querySelectorAll('.wm .stb').length)) >= 2 && (await click('.wm [data-act="wclose"]')); await sleep(200);
+    const b = await st(); c.skip = (await click('.pc [data-act="skip"]')); await sleep(500);
+    c.prev = await click('.pc [data-act="prev"]'); await sleep(1500); const d = await st();
+    c.prevTo = `step ${b.stage + 1} → step ${d.stage + 1}`;
+    c.prev = c.prev && d.running && d.mode === 'guided' && d.board && d.stage <= b.stage && b.played.includes(d.stage) && d.xp === (b.xpAt[d.stage] || 0);
+    rep.controls = c; for (const k of ['pause', 'resume', 'replay', 'steps', 'skip', 'prev']) if (!c[k]) fail(`controls: "${k}" did not work (was at step ${a.stage + 1}, line ${a.line})`); };
   p.on('pageerror', e => rep.errors.push('pageerror: ' + e.message));
   p.on('console', async m => { if (m.type() !== 'error') return; const a = await Promise.all(m.args().map(h => h.evaluate(v => v && v.stack ? v.stack : String(v)).catch(() => '?'))); const t = a.join(' '); if (!/favicon|fonts\.g/.test(t)) rep.errors.push('console: ' + t.slice(0, 600)); });
   await p.goto('file://' + path.join(dir, 'index.html') + '#' + L.id + '@' + FROM, { waitUntil: 'load' });
@@ -85,7 +125,9 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
         for (const el of cd.querySelectorAll('.db button, .db .opt, .db .tile')) { if (!el.offsetHeight) continue; const r2 = el.getBoundingClientRect(); if (r2.bottom > cb.bottom + 1) { cut = 'card: ' + ((el.textContent || '').trim().slice(0, 40) || el.className); break; } } }
       if (SH && cd && !cut) for (const el of cd.querySelectorAll('.db .opt .tx, .db .tile, .db .chp, .db .ordb .hw')) { if (el.offsetHeight && el.scrollWidth > el.clientWidth + 2) { cut = 'card: text does not fit its button: ' + (el.textContent || '').trim().slice(0, 40); break; } }
       if (!hid && cut) hid = cut;
-      return { mode: MODE, stage: STAGE, step: STEP, line: LINE && typeof LINE.src === 'string' ? LINE.src : '', card: !!SH, ask: window.ASKINFO || null, over, hid, fig: r ? Math.round(r.width) + 'x' + Math.round(r.height) : '', figName: f ? f.closest('[data-figname]').dataset.figname + '@' + STAGE : '', xp: P.xp };
+      const bub = document.querySelector('.card:not([hidden]) .bub'), bh = bub && bub.querySelector('b');
+      return { tone: LINE ? LINE.tone : '', bubOk: !!(SH && bub && (bub.classList.contains('ok') || (bh && /^correct/i.test(bh.textContent.trim())))), okMark: !!document.querySelector('.card:not([hidden]) .opt.ok, .card:not([hidden]) .tile.ok, .bin .pkm.ok, .bin .seg.ok[role="button"]'),   // only this ask's own marks: a spot or phrase found in an earlier ask keeps its tick
+        mode: MODE, stage: STAGE, step: STEP, line: LINE && typeof LINE.src === 'string' ? LINE.src : '', card: !!SH, ask: window.ASKINFO || null, over, hid, fig: r ? Math.round(r.width) + 'x' + Math.round(r.height) : '', figName: f ? f.closest('[data-figname]').dataset.figname + '@' + STAGE : '', xp: P.xp };
     });
     const key = s.mode + ':' + s.stage + ':' + s.step + ':' + s.line + ':' + (s.card ? 'card' : '');
     for (const o of s.over) if (!rep.overflow.includes(o)) rep.overflow.push(o);
@@ -96,22 +138,31 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
     if (key !== lastKey) { lastKey = key; if (Date.now() - lastShot > 900) await shot(`${s.stage}-${s.step}-${s.line || 'ask'}`); }
     else if (Date.now() - lastShot > 3200) await shot(`${s.stage}-${s.step}-${s.line || 'ask'}`);
     if (s.mode === 'end') { await sleep(3500); await shot('end'); rep.finished = true; rep.xp = s.xp; break; }
+    /* C1: after a wrong answer, never the green bubble, and nothing ticked until the student (the test) taps the right one */
+    if (wrongIn && (!s.ask || s.ask.scene !== wrongIn)) wrongIn = '';
+    if (wrongIn) { if (s.bubOk && Date.now() - wrongAt < 2500) fail(`ask ${wrongIn}: the bubble says "Correct!" right after a wrong answer`);
+      if (s.okMark) fail(`ask ${wrongIn}: an option was marked right after a wrong answer, without the student tapping it`); }
+    if (s.ask && wrongFinal[s.ask.scene] && s.tone === 'ok' && (s.line === s.ask.scene + '_ok' || s.line === s.ask.scene + '_far')) fail(`ask ${s.ask.scene} (${s.ask.kind}): the closing line has the green "Correct!" heading although the answer was not right`);
+    if (!ctlDone && s.mode === 'guided' && s.stage >= 2 && s.line && !s.card && !s.ask) await controls();
     if (s.ask && !s.line) {
-      await sleep(700); await shot('ask-' + s.ask.scene);
+      await sleep(700); await shot('ask-' + s.ask.scene); await measure(s.ask); wrongIn = '';
       if (s.ask.kind === 'slider') { for (let i = 0; i < 30; i++) { const done = await p.evaluate(g => { const e = document.querySelector('.card [data-act="slide"]'); if (!e || !window.ASKINFO) return true; const v = +e.value; if (v === g) { e.dispatchEvent(new Event('input', { bubbles: true })); return true; } e.value = v + (g > v ? 1 : -1); e.dispatchEvent(new Event('input', { bubbles: true })); return false; }, s.ask.goal); await sleep(350); if (done) break; } rep.asks.push({ scene: s.ask.scene, kind: 'slider' }); }
       else if (s.ask.plan) { const which = WRONG && !tried[s.ask.scene] ? 'wrong' : 'right'; tried[s.ask.scene] = 1;
         let acts = await p.evaluate(w => window.ASKPLAN ? window.ASKPLAN(w) : null, which); let used = which;
         if (which === 'wrong' && (!acts || !acts.length)) { acts = await p.evaluate(() => window.ASKPLAN ? window.ASKPLAN('right') : null); used = 'right'; }
         const ok = acts && acts.length ? await runPlan(acts) : false; rep.asks.push({ scene: s.ask.scene, kind: s.ask.kind, tapped: used + ' plan (' + (acts || []).length + ' steps)', wrong: used === 'wrong', found: ok });
+        if (used === 'wrong' && ok) { if (/^(estimate|lightning)/.test(s.ask.kind)) wrongFinal[s.ask.scene] = 1; else if (/^mcq/.test(s.ask.kind)) { wrongIn = s.ask.scene; wrongAt = Date.now(); } }
         if (!ok) rep.errors.push(`ask ${s.ask.scene} (${s.ask.kind}): its ${used} plan could not be carried out`); }
       else { const w = WRONG && !tried[s.ask.scene] && s.ask.wrong.length ? s.ask.wrong[0] : null; tried[s.ask.scene] = 1; const v = w || s.ask.ok;
-        const ok = await tap(v); rep.asks.push({ scene: s.ask.scene, kind: s.ask.kind, tapped: v, wrong: !!w, found: ok }); if (!ok) rep.errors.push(`ask ${s.ask.scene}: nothing to tap for "${v}"`); }
+        const ok = await tap(v); rep.asks.push({ scene: s.ask.scene, kind: s.ask.kind, tapped: v, wrong: !!w, found: ok }); if (!ok) rep.errors.push(`ask ${s.ask.scene}: nothing to tap for "${v}"`);
+        if (w && ok) { wrongIn = s.ask.scene; wrongAt = Date.now(); } }
       await sleep(800); await shot('after-' + s.ask.scene);
     }
     await sleep(300);
   }
   rep.seconds = Math.round((Date.now() - t0) / 1000);
   if (!rep.finished) rep.errors.push('the lesson did not reach the end (stuck at ' + lastKey + ')');
+  if (CONTROLS && !rep.controls) rep.errors.push('controls: never checked (the lesson has no third step with Sir speaking)');
   // contact sheets, 12 screens each
   const files = fs.readdirSync(out).filter(f => /^\d+_.*\.png$/.test(f)).sort();
   for (let i = 0, k = 0; i < files.length; i += 12, k++) { const part = files.slice(i, i + 12);
@@ -132,6 +183,6 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
   fs.writeFileSync(path.join(out, 'report.json'), JSON.stringify(rep, null, 1));
   const good = rep.finished && !rep.errors.length && !rep.overflow.length && !rep.hidden.length && !rep.sizeChanges.length;
   console.log(`${good ? 'PASS' : 'FAIL'} ${L.id} ${tag}: finished=${rep.finished} asks=${rep.asks.length} errors=${rep.errors.length} overflow=${rep.overflow.length} hidden=${rep.hidden.length} sizeChanges=${rep.sizeChanges.length} screens=${rep.screens} (${rep.seconds}s) → ${path.join(out, 'report.json')}`);
-  for (const e of rep.errors.slice(0, 6)) console.log('  error:', e.slice(0, 300)); for (const o of rep.overflow.slice(0, 6)) console.log('  too wide:', o); for (const o of rep.hidden) console.log('  cut off at the bottom / under the subtitles:', o); for (const o of rep.sizeChanges) console.log('  figure changed size:', o); for (const o of rep.figcut || []) console.log('  figure may be cut off (look at it):', o);
+  for (const e of rep.errors.slice(0, 6)) console.log('  error:', e.slice(0, 300)); for (const o of rep.overflow.slice(0, 6)) console.log('  too wide:', o); for (const o of rep.hidden) console.log('  cut off at the bottom / under the subtitles:', o); for (const o of rep.sizeChanges) console.log('  figure changed size:', o); for (const o of rep.figcut || []) console.log('  figure may be cut off (look at it):', o); for (const o of rep.tapWarnings) console.log('  small tap area:', o); if (rep.controls) console.log('  controls:', JSON.stringify(rep.controls));
   await b.close(); process.exit(good ? 0 : 1);
 })().catch(e => { console.error('test failed to run:', e.message); process.exit(2); });

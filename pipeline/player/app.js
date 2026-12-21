@@ -99,7 +99,7 @@ async function scExplain(){
 /* the end of a question: what next */
 function endBoard(how){
   if (how === "solved") return null;
-  if (Q.endBoard) return Q.endBoard(P);
+  if (Q.endBoard) return Q.endBoard(P, PART ? [...new Set([...PART.split(","), ...BACK.taught])].join(",") : null);   // the parts of this run: the model answer shows an OR part only if the student did it
   return `<div class="endc"><div class="chalkt">You did all this yourself</div><div class="er">${Q.endRows(P).map(([k,v]) => `<div><span>${k}</span>${esc(v)}</div>`).join("")}</div></div>`;
 }
 async function scEnd(how){
@@ -115,7 +115,7 @@ async function scEnd(how){
     body:`<button class="btn" data-act="guided">${IC.spark} Solve with Sir</button><button class="lnk" data-act="${nxAct}">${other ? "Try the next question" : "Back to the question"}</button>` };
   else o = { qt:"Question complete", q:how === "solved" ? `Full ${Q.marks} marks. Every step was in your copy.` : (Q.endCard || "Keep these points in mind."),
     body:(how === "guided" && !Q.endBoard ? rem : "") + `<button class="btn" data-act="${nxAct}">${nx}</button><button class="lnk" data-act="${how === "solved" ? "guided" : "again"}">${how === "solved" ? IC.spark + " Go through it with Sir too" : IC.replay + " Watch the lesson again"}</button>` };
-  o.label = `<span class="vk">${IC.okc} ${how === "solved" ? "Answer check done" : "Lesson complete"}</span>`; o.foot = false; o.fin = true;
+  o.label = `<span class="vk">${IC.okc} ${how === "solved" ? "Answer check done" : "Lesson complete"}</span>`; o.foot = false; o.fin = true; if (how !== "guided" || Q.endBoard) o.sz = "s";   // a line and two buttons: a small card, so the board keeps the room for the model answer
   setSheet(o);
   { const el = how === "guided" ? Q.endLine : full ? "mm_full" : "mm_part", has = !!(el && CAP[el]);
     // guided: Sir's closing words show in the card as he speaks, and the remember points on the board are written as he reaches them
@@ -134,16 +134,42 @@ async function scEnd(how){
 
 /* run one question. start: "q" (question screen) | 0–6 (a guided stage) | "check" | "end" */
 let PART = null;          // the one part being solved, or null for the whole question
-async function runQ(qid, start, part){
+/* Going back (rules v2, R5). A step of the lesson is one section; a section can always be started again from its first line
+   (the same safe path as "#<id>@N": the board is set afresh and the figure is put in the state the sections before left it).
+   BACK remembers, for the run in progress, which steps were played, the XP at the start of each (so a step done twice does not
+   pay twice), which parts the student asked to be taught after checking, and where a carry-over was shown. */
+let BACK = { played:[], xp:{}, taught:new Set(), carry:{}, t0:0 };
+function prevStep(to){
+  if (MODE !== "guided" || !RUNNING || !Q) return;
+  const pl = BACK.played, at = pl.lastIndexOf(STAGE); let k = to;
+  if (k == null) { const early = STEP === 0 && performance.now() - BACK.t0 < 5000;          // like a music player: at the very start of a step, "previous" means the step before
+    k = at < 0 ? (pl.length ? pl[pl.length - 1] : 0) : early && at > 0 ? pl[at - 1] : pl[at]; }
+  if (!pl.includes(k)) return;
+  for (const f of Object.keys(FIGSTATE)) delete FIGSTATE[f];                                // the figure is rebuilt for that step
+  const title = (Q.STAGES[k] || "").trim();
+  setTimeout(() => { runQ(QID, k, PART, true); toast(title ? "Back to: " + title : "Back one step"); }, 0);
+}
+function openSteps(){
+  if (MODE !== "guided" || !Q) return; const pl = [...new Set(BACK.played)]; if (!pl.length) return;
+  holdForModal();
+  elWm.innerHTML = `<div class="wcard" role="dialog" aria-modal="true" aria-label="Steps of this lesson"><div class="wmh"><span class="sk" style="margin:0">Steps so far</span>${xBtn}</div>`
+    + `<p class="stn">Tap a step to hear it again from its start.</p><div class="stl">`
+    + pl.map((k, i) => `<button class="opt stb${k === STAGE ? " cur" : ""}" data-act="gostep" data-v="${k}"><span class="lt">${i + 1}</span><span class="tx">${esc(Q.STAGES[k] || "Step " + (i + 1))}${k === STAGE ? `<small>You are here</small>` : ""}</span><span class="go">${IC.right}</span></button>`).join("")
+    + `</div></div>`;
+  elWm.hidden = false; const c = elWm.querySelector('[data-act="wclose"]'); if (c) c.focus();
+}
+async function runQ(qid, start, part, back){
   // start: "q" (question screen) | a scene number | "check" (answer check) | "end". Scenes are Q.scenes in order, then the explain step if Q.EX exists.
   cancelRun(); QID = qid; Q = QS[qid]; VIEW = qid; PART = part || null; useTopic(topicOf(qid).id); if (start === "q" || start === 0 || start === "check") P = fresh();
   MODE = start === "q" ? "q" : start === "check" ? "check" : start === "end" ? "end" : "guided"; STAGE = typeof start === "number" ? start : start === "q" ? -1 : 0; STEP = 0;
+  if (back && typeof start === "number") { const i = BACK.played.indexOf(start); BACK.played = i < 0 ? [] : BACK.played.slice(0, i); if (BACK.xp[start] != null) P.xp = BACK.xp[start]; }
+  else BACK = { played:[], xp:{}, taught:new Set(), carry:{}, t0:0 };
   mountLesson(); RUNNING = true; const tok = RUN;
   try {
     if (start === "q") { const v = await scQues(); check(tok); if (/^part:/.test(v)) { PART = v.slice(5); start = 0; } else start = v === "solved" ? "check" : 0; }
     if (start === "check") { await scMilao(); check(tok); await scEnd("solved"); return; }
     if (start === "end") { await scEnd("guided"); return; }
-    MODE = "guided"; const sel = PART ? new Set(PART.split(",")) : null;
+    MODE = "guided"; const sel = PART ? new Set([...PART.split(","), ...BACK.taught]) : null;
     const order = (sel ? Q.scenes.map((_, i) => i) : Q.plan ? Q.plan(null) : Q.scenes.map((_, i) => i)).filter(k => k >= start);
     let prev = start - 1, first = true;
     for (const k of order) {
@@ -152,11 +178,12 @@ async function runQ(qid, start, part){
         if (p.alt || k !== p.first) continue;                                               //   an OR alternative is skipped; otherwise
         if (!first) { await wait(450); check(tok); }
         const v = await Q.checkPart(pk)(); check(tok); first = false;                       //   its answer is shown to check their own; "teach me" plays it after all
-        if (v === "teach") sel.add(pk); else continue;
+        if (v === "teach") { sel.add(pk); BACK.taught.add(pk); } else continue;
       }
       if (!first) { await wait(450); check(tok); } first = false;                           // a breath between steps, so one never cuts into the next
-      const jump = k !== prev + 1;
-      if (p && k === p.first && jump && prev >= 0 && Q.partOf(prev) !== null) { await Q.carry(pk)(); check(tok); await wait(350); check(tok); }   // the part before was skipped: first what this one takes over
+      const jump = k !== prev + 1 || (!!back && k === start);
+      if (p && k === p.first && ((jump && prev >= 0 && Q.partOf(prev) !== null && !(back && k === start)) || (back && k === start && BACK.carry[k]))) { BACK.carry[k] = true; await Q.carry(pk)(); check(tok); await wait(350); check(tok); }   // the part before was skipped: first what this one takes over
+      BACK.played.push(k); BACK.xp[k] = P.xp || 0; BACK.t0 = performance.now(); renderHead();
       await Q.scenes[k](jump); check(tok); prev = k;
     }
     if (Q.EX) { await scExplain(); check(tok); }
@@ -243,7 +270,10 @@ APP.addEventListener("click", e => {
     case "speed": nextSpeed(); return;
     case "pause": if (RUNNING) setPaused(!PAUSED); return;
     case "replay": replay(); return;
-    case "skip": if (!PAUSED) stopLine(); return;
+    case "skip": if (!PAUSED) stopLine(true); return;
+    case "prev": prevStep(); return;
+    case "steps": openSteps(); return;
+    case "gostep": closeWords(); prevStep(+v); return;
     case "words": openWords(); return;
     case "ques": openQues(); return;
     case "wclose": closeWords(); return;
@@ -267,7 +297,7 @@ APP.addEventListener("click", e => {
 APP.addEventListener("input", e => { const el = e.target; if (el.dataset && el.dataset.act === "slide" && SLIDE) SLIDE(el.value); if (IDLE) IDLE.left = IDLE.ms; });
 document.addEventListener("keydown", e => {
   const t = e.target;
-  if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches('span[role="button"][data-act]')) { e.preventDefault(); t.click(); return; }
+  if ((e.key === "Enter" || e.key === " ") && t && t.matches && t.matches('span[role="button"][data-act], div[role="button"][data-act]')) { e.preventDefault(); t.click(); return; }
   if (e.key === "Escape" && elWm && !elWm.hidden) closeWords();
   if (e.key === "Enter" && t && t.dataset && t.dataset.id === "wq") { e.preventDefault(); askWord(); }
   if (e.key === "Enter" && !e.shiftKey && t && t.dataset && t.dataset.id === "said" && !(SH && SH.text)) { e.preventDefault(); const b = $a('[data-act="send"]'); if (b) b.click(); }

@@ -268,15 +268,18 @@ The teachers' review (`rules/teacher-review.md`) added three fields. `validate.p
 - So each part must end with its exam answer on the board: at least one marked line, the marks of a part adding up to the part's marks, and no ask after the last marked line of the part. A lesson with a separate exam sheet (`sheet` + `sheetrow`, or `slots` filled by an `order` ask) meets this with the sheet.
 - `end.say` stays at most 10 s: the one trap to remember. Sir does not read the answer out.
 
-### Proposed for the player
+### How the player draws it (implemented 21 December 2026)
 
-`end.answer` is not drawn yet: `endHTML` in `pipeline/player/runtime.js` shows the title, the figure and the remember points only. Until the player reads the field, `validate.py` reports a missing `end.answer` as advice, not as an error; it becomes an error for rules-2 lessons by itself once `runtime.js` reads `end.answer` (it looks for that name in the file). What the player needs:
+`answerHTML` and `endHTML` in `pipeline/player/runtime.js` draw the model answer on the end board. `validate.py` now reports a rules-2 lesson without `"end": {"answer": true}` as an error (C8).
 
-1. On the end board, between the title and the remember points: a block headed "Model answer". Under it, every board item that has a `mark`, in lesson order, as it was written on the copy (text, table rows, journal entries), with the marks chip beside it and the part heading above each part's lines. For an OR part, show only the part the student did.
-2. With a `sheet`, show the filled sheet instead of the marked lines.
-3. A total line: "Marks: 4 of 4".
-4. At 360×640 the block scrolls with the board; it must not push the end card off the screen. `remember_at` keeps timing the remember points; the answer block is on the board before Sir starts `end.say`.
-5. For a `"paper": true` card: keep the letters A to D by position and never shuffle (true today; it must stay true if shuffling is ever added).
+1. Between the end title and the remember points: a block headed "Model answer". Under it, every board item that has a `mark`, in lesson order, as it was written on the copy (lines, points, tables, journal entries, accounts, marked figures), each with its marks, under its part's heading. A table written row by row is shown once, whole.
+2. A part (or a lesson without parts) that has a `sheet` shows the filled sheet instead of the marked lines. A part whose only answer is a `slots` sheet filled by an order ask shows that sheet.
+3. A total line: "Marks: 4 of 4" (shown when the lines or the sheet rows carry marks).
+4. Of an OR pair, only the part the student did is shown.
+5. The block scrolls with the board; the end card is a small card so the answer keeps its room. `remember_at` still times the remember points, and the board follows them down under a long answer.
+6. A `"paper": true` card keeps the letters A to D by position; options are never shuffled.
+
+What a writer must do: put a `mark` on every exam-answer line (or use a `sheet` with marks in its rows), so the block has something to show and the total adds up to the lesson's marks.
 
 ## Files around `lesson.json` (all in `lessons/<subject>/<id>/`)
 

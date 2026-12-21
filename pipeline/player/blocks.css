@@ -209,3 +209,57 @@ i.it{font-style:italic}
 .qcd.qcmp.open .qmore{background:#fff;padding-top:7px;border-top:1px dashed #D3D9E2}
 /* students' answers and a student's copy are already written: no moving pen over them (two pens crossing the cards looked odd) */
 .stu .pen,.cpy .pen{display:none}
+
+/* ================= rules version 2 (teachers' review, 21 Dec 2026): pipeline/rules/teacher-review.md ================= */
+/* R1: the last option left glows and waits for the student's own tap */
+.opt.last,.tile.last{border-color:var(--pri);animation:ring 1.3s ease-in-out infinite}
+.seg.last{background:var(--tealT);border-bottom-color:var(--pri)}
+/* R4: a pick ask marks every spot that can be tapped, for as long as the ask is open (runtime.js pickAids) */
+.pkm .pkh{fill:transparent;stroke:none;pointer-events:all;cursor:pointer}
+.pkm .pkw,.pkm .pkr,.pkm .pkd{pointer-events:none;vector-effect:non-scaling-stroke}
+.pkm .pkw{fill:none;stroke:#fff;stroke-width:5;opacity:.85}
+.pkm .pkr{fill:none;stroke:#17A9BC;stroke-width:2.2;animation:pkp 1.6s ease-in-out infinite}
+.pkm rect.pkr{stroke-dasharray:7 5}
+.pkm .pkd{fill:#17A9BC;stroke:#fff;stroke-width:1.5}
+@keyframes pkp{50%{opacity:.3}}
+.pkm.no{display:none}
+.pkm.ok .pkr{stroke:#2E9B57;animation:none}.pkm.ok .pkd{fill:#2E9B57}
+.pkm.last .pkr{stroke-width:3.2;animation-duration:.9s}
+.cnote b{font-weight:600;color:var(--navy)}
+/* R12: an answered ask: the card is Sir's bubble and one line of what the student did, no empty body (one fixed height, so nothing jumps as Sir speaks) */
+.frame.asking[data-sz="xs"]:not(.qmode) .low{flex-basis:192px}
+.frame[data-sz="xs"]:not(.qmode) .db{display:none}
+.frame[data-sz="xs"]:not(.qmode) .lab{display:none}
+.frame[data-sz="xs"]:not(.qmode) .qb{flex:1;min-height:0;align-items:stretch;padding-bottom:8px}
+.frame[data-sz="xs"]:not(.qmode) .qb .av{align-self:flex-start}
+.frame[data-sz="xs"]:not(.qmode) .bub{height:auto;min-height:0;max-height:none}
+.cfd{flex:1;min-width:0;text-align:center;font:600 15px/1.25 var(--ui);color:var(--ok);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cfd .nt{color:var(--ink2)}
+/* R5: previous step. In the card it sits at the left of the foot, pause at the right; in Sir's strip it leads the row */
+.cf.bkd{justify-content:space-between;gap:10px}
+.cf.bkd.act{justify-content:center}
+.cb.bk{color:var(--ink2)}
+.pc .pbar{min-width:0}
+.ht[data-act]{cursor:pointer}
+.ht[data-act] small::after{content:" ▾";color:var(--muted)}
+.stn{margin:6px 0 10px;font-size:14px;color:var(--ink2)}
+.stl{display:flex;flex-direction:column;gap:8px}
+.stb.cur{border-color:var(--pri);background:var(--tealT)}
+@container phone (max-height:720px) or (max-width:375px){
+  .frame.asking[data-sz="xs"]:not(.qmode) .low{flex-basis:178px}
+  .pc{gap:4px} .pc .pbar{visibility:hidden}      /* five buttons leave no room for the small bar; the line along the bottom of the frame shows the progress */
+}
+@media (prefers-reduced-motion:reduce){ .pkm .pkr,.opt.last,.tile.last{animation:none} }
+
+
+/* ---- the model answer on the end board ("end": {"answer": true}): the exam copy, already written ---- */
+.ansb{display:flex;flex-direction:column;gap:3px;margin:4px 0 6px;padding:5px 10px 6px 11px;background:#fff;border:1.5px solid #B9C4D2;border-left:3px solid #E9A7A2;border-radius:8px;box-shadow:2px 3px 0 rgba(27,42,78,.08)}
+.ansb *{animation:none!important}
+.ansb .pen{display:none}
+.ansh{font:600 11.5px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:#44536A}
+.anst{align-self:flex-end;margin-top:2px;padding-top:3px;border-top:1.5px solid #D3D9E2;font:500 13px var(--ui);color:#44536A}
+.anst b{font-weight:700;color:var(--pr)}
+.ansb .slab.sb{margin-top:4px}
+.ansb .cln .hw{white-space:normal;width:auto}
+.ansb .sheetp{border:0;box-shadow:none;padding:0;background:none}
+.ansb .ansf .drws svg{display:block;max-width:100%;max-height:200px;margin:0 auto}

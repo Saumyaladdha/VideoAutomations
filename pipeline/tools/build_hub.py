@@ -3,6 +3,8 @@
 
 usage: python3 pipeline/tools/build_hub.py [--reworked] [--out output/all-subjects-trial] [--only <subject> …]
   --reworked   offer only the lessons that passed the visual rework; list the others as being improved
+  --finished   offer only lessons that are finished under rules version 2 (validated, voiced for their present words, three clean
+               test runs); a lesson still in work is left off the page
 Reads data/picks/<subject>.json (which lessons, in which order) and each lesson's built page and audio.
 Writes  index.html                       the hub: subjects, and under each its lessons (marks, pattern, format, what it had to solve)
         <subject>/<lesson id>/index.html  the playable lesson, with audio/ beside it (with --embed: the clips inside the page, one file per lesson)
@@ -13,6 +15,23 @@ from common import ROOT, DATA, LESSONS, load, verdict, picks
 import subjects
 
 ORDER = ['physics', 'chemistry', 'maths', 'biology', 'accountancy', 'business-studies', 'economics', 'history', 'geography', 'political-science']
+
+def finished(d, L):
+    """--finished: is this lesson ready to show a teacher? It declares rules 2, validate.json is newer than lesson.json and has no
+    errors, every clip of the lesson has a recording of its present words, the page is newer than the lesson and the last
+    recording, and the three test runs made after that page all finished clean."""
+    mt = lambda p: os.path.getmtime(p) if os.path.exists(p) else 0
+    lj, pg = mt(os.path.join(d, 'lesson.json')), mt(os.path.join(d, 'index.html'))
+    V = load(os.path.join(d, 'validate.json'), None)
+    if L.get('rules') != 2 or V is None or V.get('errors') or mt(os.path.join(d, 'validate.json')) < lj or pg < lj: return False
+    sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'steps', 'step06_voice')); import voice
+    from common import clips
+    meta = load(os.path.join(d, 'voice-meta.json'), {}) or {}; now = voice.current_hashes(L)
+    for k in clips(L):
+        if (meta.get(k) or {}).get('hash') != now.get(k) or not os.path.exists(os.path.join(d, 'audio', k + '.mp4')): return False
+    if pg < mt(os.path.join(d, 'dur.json')): return False
+    reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json')) if mt(f) >= pg]
+    return len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges')) for r in reps)
 
 def embed(page, d, to):
     """--embed: one file per lesson. The voice clips go inside the page (the player then plays them from memory), so a
@@ -52,6 +71,7 @@ def main():
                 rv = open(os.path.join(d, 'review.md'), encoding='utf8').read() if os.path.exists(os.path.join(d, 'review.md')) else ''
                 import re as _re
                 if not _re.search(r'## Visual rework check[\s\S]*?^Verdict: PASS', rv, _re.M): ready = False
+            if ready and '--finished' in a_args: ready = finished(d, L)                        # rules version 2, voiced for the words as they are now, three clean test runs
             main_clips = ['intro', 'end'] + [sc['id'] for sec in L.get('sections', []) for sc in sec.get('scenes', [])] + [sc['id'] + '_ok' for sec in L.get('sections', []) for sc in sec.get('scenes', []) if sc.get('ask')]
             secs = round(sum(dur.get(k, 0) for k in main_clips))
             if ready:
@@ -64,7 +84,8 @@ def main():
             if has_vid: shutil.copy(vid, os.path.join(out, slug, lid, 'video.mp4'))
             items.append({'vid': has_vid, 'tested': tested, 'id': q['lesson_id'], 'dir': f'{slug}/{q["lesson_id"]}', 't': L.get('title') or q['chapter'], 'ch': q['chapter'], 'm': q['marks'], 'pat': q['pattern'].replace('-', ' '), 'fmt': q['format'],
                           'ty': q.get('type') or '', 'ch_': q.get('challenge') or '', 'asks': asks, 'ready': ready, 'voice': n_clips > 0, 'len': f'{secs // 60}:{secs % 60:02d}' if secs else '', 'v': verdict(d) or ''})
-        S.append({'slug': slug, 'name': P['subject'], 'items': items})
+        if '--finished' in a_args: items = [i for i in items if i['ready']]                  # a lesson still in work is left off the page, not shown with a label
+        if items or '--finished' not in a_args: S.append({'slug': slug, 'name': P['subject'], 'items': items})
     # demo lessons that show what the pipeline can draw (silent): a section of their own at the end
     SHOW = [('explainer-demo', 'Riya, a car and a lightning bolt', 'Physics · Class 12 · Electric Charges and Fields', 'The standard every lesson is held to: one character, one story, a scene that changes, guess first, the surprise, an everyday analogy, then the exam lines'),
             ('heart-demo', 'Human heart, drawn part by part', 'Biology · Class 11 · Body Fluids and Circulation', 'Drawn as a student draws it in the exam: chambers, valves and vessels as Sir names them, blue and red blood flow, tap the chambers; it ends with the NCERT textbook figure'),
@@ -86,6 +107,7 @@ def main():
     if items: S.insert(0, {'slug': 'showcase', 'name': 'Start here: three samples', 'items': items})
     n = sum(1 for s in S for i in s['items'] if i['ready'])
     page = TEMPLATE.replace('/*DATA*/', json.dumps(S, ensure_ascii=False).replace('</', '<\\/')).replace('{{N}}', str(n)).replace('{{NS}}', str(len(S)))
+    page = page.replace('{{INTRO2}}', "  <p>These lessons follow the teachers' review of 21 December: length and the number of questions follow the marks, the first question comes within 20 seconds, feedback is one line, every step Sir speaks is written, and each part ends with the exam answer in points. Turn the sound on.</p>" if '--finished' in a_args else '  <p>Each subject has three questions of different marks and formats, one of them chosen because it is hard to show on a board. Turn the sound on.</p>')
     vu = a_args[a_args.index('--videos-url') + 1] if '--videos-url' in a_args else ''
     page = page.replace('{{VIDEOS}}', f'  <p><a href="{html.escape(vu)}" style="font-weight:600">Watch the recorded videos of these lessons →</a></p>\n' if vu else '')
     open(os.path.join(out, 'index.html'), 'w', encoding='utf8').write(page)
@@ -145,7 +167,7 @@ button.back{flex:none;border:0;background:var(--panel);color:var(--ink);font:600
 <main id="home">
   <h1>Guided lessons: all subjects</h1>
   <p>{{N}} lessons across {{NS}} subjects, made by one pipeline from the teachers' competency-based questions and model answers. In every lesson the board becomes the exam copy, with the marks beside the lines. Sir speaks in Hinglish; the screen is in English.</p>
-  <p>Each subject has three questions of different marks and formats, one of them chosen because it is hard to show on a board. Turn the sound on.</p>
+{{INTRO2}}
 {{VIDEOS}}  <nav id="nav" aria-label="Subjects"></nav>
   <div id="list"></div>
 </main>
@@ -155,7 +177,7 @@ button.back{flex:none;border:0;background:var(--panel);color:var(--ink);font:600
 const S = /*DATA*/;
 const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
 $("#nav").innerHTML = S.map(s => `<a href="#${s.slug}">${esc(s.name)}</a>`).join("");
-$("#list").innerHTML = S.map(s => `<section id="${s.slug}"><div class="sh"><h2>${esc(s.name)}</h2><span>${s.items.filter(i => i.ready).length} of ${s.items.length} ready</span></div><ul>` + s.items.map(i =>
+$("#list").innerHTML = S.map(s => `<section id="${s.slug}"><div class="sh"><h2>${esc(s.name)}</h2><span>${(r => r == s.items.length ? r + (r == 1 ? " lesson" : " lessons") : r + " of " + s.items.length + " ready")(s.items.filter(i => i.ready).length)}</span></div><ul>` + s.items.map(i =>
   `<li><div class="q"><b>${esc(i.t)}</b><span class="meta">${esc(i.ch)}${i.ty ? " · " + esc(i.ty) : ""}${i.len ? " · about " + i.len + " min" : ""}</span>`
   + (i.ch_ ? `<span class="ch">${esc(i.ch_)}</span>` : "")
   + `<div class="tags"><i class="m">${i.m} mark${i.m == 1 ? "" : "s"}</i><i>${esc(i.pat)}</i><i>copy: ${esc(i.fmt)}</i>${[...new Set(i.asks)].map(a => `<i>${esc(a)}</i>`).join("")}${i.voice ? `<i>with Sir's voice</i>` : ""}</div>`

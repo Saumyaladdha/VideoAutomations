@@ -963,15 +963,20 @@ svg.drag2:active{cursor:grabbing}
 .shk{animation:shk .38s}
 @keyframes shk{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
 /* a student's copy: lines + a mark box on each (examine) */
-.cpy{margin:6px 0;background:#fff;border:1px solid #DCE4EE;border-radius:10px;padding:6px 6px 6px 10px;background-image:repeating-linear-gradient(transparent 0 35px,#D3E2F2 35px 36px);background-position:0 26px}
-.cpyh{font:600 12.5px var(--ui);color:var(--muted);margin-bottom:2px}
-.cpl{display:flex;align-items:center;gap:8px;min-height:36px}
+.cpy{margin:6px 0;background:#fff;border:1px solid #DCE4EE;border-radius:10px;padding:6px 8px 2px 10px}
+.cpyh{font:600 12.5px var(--ui);color:var(--muted);margin-bottom:4px}
+/* one line of the copy: the writing, then the examiner's column. The column keeps its room before, during and after the ask, so no line moves */
+.cpl{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;column-gap:8px;min-height:50px;border-top:1px solid #D3E2F2}
 .cpl .hw{flex:1;color:#3B4A63}
-.cpm{flex:none;width:44px;height:34px;border-radius:10px;display:none;place-items:center;font:400 24px/1 var(--chalkf);background:#fff}
-.cpy.live .cpm,.cpm.t,.cpm.x{display:grid}
-.cpy.live .cpm{border:1.5px dashed #B9C6D3;cursor:pointer}
-.cpm.t{color:var(--ok);border:1.5px solid var(--okB)!important}.cpm.x{color:var(--red);border:1.5px solid var(--redB)!important}
-.cpm.bad{background:var(--redT);box-shadow:0 0 0 2px var(--redB)}
+.cpm{flex:none;display:flex;align-items:center;justify-content:flex-end;gap:6px;width:102px;height:52px;margin-left:auto;visibility:hidden}
+.cpm.two,.cpm.t,.cpm.x{visibility:visible}
+.cpb{flex:none;width:48px;height:48px;border-radius:12px;border:1.5px solid #B9C6D3;background:#fff;display:grid;place-items:center;padding:0;font:400 24px/1 var(--chalkf);color:#6F7E95;cursor:pointer;transition:background .15s,border-color .15s,color .15s,opacity .15s}
+.cpb:active{transform:scale(.95)}
+.cpb.t.on{background:var(--okT);border-color:var(--ok);color:var(--ok);box-shadow:0 0 0 2px var(--okB)}
+.cpb.x.on{background:var(--redT);border-color:var(--red);color:var(--red);box-shadow:0 0 0 2px var(--redB)}
+.cpm.set .cpb:not(.on){opacity:.5}
+.cpf{font:400 26px/1 var(--chalkf);font-style:normal;width:44px;height:36px;display:grid;place-items:center;border-radius:10px;border:1.5px solid}
+.cpm.t .cpf{color:var(--ok);border-color:var(--okB)}.cpm.x .cpf{color:var(--red);border-color:var(--redB)}
 /* two students side by side */
 .stu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0}
 .stc{background:#fff;border:1px solid #DCE4EE;border-radius:10px;padding:5px 8px}

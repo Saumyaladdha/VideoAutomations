@@ -46,7 +46,20 @@ What changed in this repository, newest first. Each entry says what changed, why
 
 ### Player
 
-See the entry "Player changes" below; it is filled in from the player's own test runs.
+All in `pipeline/player/`; tested on `pipeline/tests/all-asks` and `all-blocks` at the three sizes.
+
+| Change | Where |
+|---|---|
+| A far-off estimate is no longer headed "Correct!": the card shows "Your guess … · Answer …" | `asks.js` (`ASKX.estimate`) |
+| The player never makes the last tap for the student: the last option left glows and waits | `engine.js` (`mcq`), `asks.js` (`bet`) |
+| A tap while Sir is speaking fades his voice out over 0.2 s (no hard cut) | `engine.js` (`fadeOut`, `stopLine`) |
+| Marking a copy (examine ask): a tick and a cross button on every line, 48 px, no hidden second tap | `asks.js` (`ASKX.examine`), `player.css` |
+| Tap spots on a figure: a pulsing ring and dot on each spot, hit areas of 48 px, and the card names the choices | `runtime.js`, `blocks.css` |
+| A previous-step button beside pause and on the answer card; tapping the title opens "Steps so far" | `app.js` (`prevStep`, `openSteps`) |
+| The end board shows the model answer: every marked line by part with its marks and a total (`"end": {"answer": true}`) | `runtime.js` (`answerHTML`) |
+| The screen test measures tap sizes (C4), checks the label after a wrong answer (C1) and presses every control (C9) | `pipeline/steps/step08_test/test.js` |
+
+Open points are in `pipeline/KNOWN-ISSUES.md` (previous goes back by step, not by line; the fade has not yet been listened to on a phone).
 
 ### Data
 
@@ -57,6 +70,7 @@ See the entry "Player changes" below; it is filled in from the player's own test
 | Picking a question from the bank and turning it into a lesson folder | `pipeline/steps/step01_intake/pick.py --bank / --show / --draft / --make` |
 | What a question must carry before it can become a lesson, and how ready each subject's data is | `data/DATA-REQUIREMENTS.md` |
 | The review page and the voice list also read lessons picked from the chapter-wise bank | `pipeline/shared/common.py` (`picks`), `pipeline/tools/build_hub.py`, `voice_ready.py` |
+| `build_hub.py --finished`: the review page offers only lessons that are validated, voiced for their present words and tested clean | `pipeline/tools/build_hub.py` |
 
 ### Lessons
 
