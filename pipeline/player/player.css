@@ -702,7 +702,11 @@ html,body{overflow:hidden}
   .frame.asking:not(.qmode) .low{flex-basis:clamp(296px,55%,340px)}
   .frame.asking[data-sz="s"]:not(.qmode) .low{flex-basis:250px}
   .frame.asking[data-sz="l"]:not(.qmode) .low{flex-basis:clamp(330px,62%,390px)}
-  .frame.asking[data-sz="xl"]:not(.qmode) .low{flex-basis:clamp(370px,72%,440px)}
+  .frame.asking[data-sz="xl"]:not(.qmode) .low{flex-basis:clamp(370px,77%,470px)}
+  /* the paper's own long options (assertion and reason): all four must be whole on a small phone without scrolling the card */
+  .frame.asking[data-sz="xl"] .opts{gap:6px}
+  .frame.asking[data-sz="xl"] .opt{font-size:14px;line-height:1.25;padding:5px 10px;gap:8px}
+  .frame.asking[data-sz="xl"] .opt .go{display:none}
   .frame{border-width:4px}
   .bin{padding:26px 10px 4px}
   .spk{min-height:62px;gap:9px}
