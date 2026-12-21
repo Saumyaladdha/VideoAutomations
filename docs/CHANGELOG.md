@@ -81,7 +81,20 @@ Second round, same day, after the user opened the first reshaped lessons ("its c
 | Clearer instructions for pick ("Tap one of the N marked spots"), aim and cell asks | `asks.js`, `app.js` |
 | The screen test checks that every tappable phrase or spot is in view, uncovered and large enough | `pipeline/steps/step08_test/test.js` |
 
-Open points are in `pipeline/KNOWN-ISSUES.md` (previous goes back by step, not by line; the fade has not yet been listened to on a phone).
+Third round, same evening, from the independent final checks of each lesson (a lesson goes on the review page only after a reviewer who did not write it passes it):
+
+| Change | Where |
+|---|---|
+| End lines and the end card's tip wrap instead of being cut off at the right edge; the screen test measures them too | `runtime.js` (`endHTML`), `step08_test/test.js` |
+| A board line with `"answer": true` and no mark (a verdict, an opening or closing sentence) is part of the model answer | `runtime.js` (`answerHTML`), `rules/schema.md` |
+| When the last remember point is written, the board glides back so the model answer starts at the top of the view | `runtime.js` (`ansTop`) |
+| A grid (cell) ask shows its own `label` | `asks.js`, `rules/schema.md` |
+| Long paper options (A)-(D) and four-option cards fit at 360x640 and 1280x720 | `player.css` |
+| The true/false round's reactions are English on screen ("Right!", "Not quite.") | `asks.js` |
+| The screen test fails a board row whose text is cut off | `step08_test/test.js` |
+| Fewer asks than the marks table is a warning, not an error, when a further ask would fail the outsider test (R7) | `step05_validate/rules2.py` (C6) |
+
+Open points are in `pipeline/KNOWN-ISSUES.md` (previous goes back by step, not by line; the fade has not yet been listened to on a phone; the items "Found in the final checks").
 
 ### Data
 

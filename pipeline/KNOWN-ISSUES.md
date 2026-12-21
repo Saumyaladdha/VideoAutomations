@@ -61,3 +61,18 @@ These were found by reviewers during the first two lessons (2026-12-14). None of
 - **The button border touches a comma or full stop that follows the phrase** (the border is drawn outside the text so that lines do not move when the ask opens). Cosmetic.
 - **Tiles and slider asks are not in `tests/all-asks`**: their instruction lines ("Tap a tile", "Drag the slider") were checked on real lessons' screenshots, not by a test of their own. Add one scene of each to the test lesson.
 - **Pinned figure over the question while it grows** (seen in `c12-bst-nature-of-mgmt-01`, start of s03, 360×640): for a moment the new row of the figure and the case text behind it are both visible. Belongs to the figure work, not to the asks.
+
+## Found in the final checks (21 December 2026, evening)
+- **End board and the model answer** [player, FIXED the same evening]: the board followed the last remember line, so the top of the "Model answer" block (the verdict, the opening lines) sat above the top edge at 360×640 and 1280×720 (c12-pol-bipolarity-02, -03). Now, 1.4 s after the last remember point is written, the board glides back so the model answer starts at the top of the view (`ansTop` in runtime.js). Lessons built before this change show the old behaviour until rebuilt.
+- **XP chip half under the end card** [player]: "N XP in this question" at the bottom of the end board is half hidden by the end card at all three sizes (c12-chem-solutions-01, c12-phy-moving-charges-01, c12-phy-dual-nature-01). Put it at the top of the end board, or leave room under it.
+- **Model answer card is narrower than the board at 1280×720** [player]: units break across lines ("mol / L^{−1}", "256 g / mol^{−1}", "= / S_8") in c12-chem-solutions-01. Let the block use the full board width, or keep a value and its unit together with no-break spaces.
+- **`given` items are not drawn in the model answer** [player]: `answerHTML` has no case for `type: "given"`, so a numerical's Given box cannot appear in the end card.
+- **Section headings are upper-cased** [player CSS]: "(A) THE SALT BRIDGE", "(III) (A)". Chemistry and Maths symbols in headings read oddly in capitals; consider `text-transform:none` for headings that hold a formula.
+- **"Earlier boards" pill over a figure label while the board glides** [player]: still seen for a moment on part headings and figure titles (c12-hist-colonialism-countryside-01 `14_2-0-s03`, c12-chem-carbonyl-01 "NaOH + I₂", c12-bst-nature-of-mgmt-01/-02 "Planned: 6 months", "Slowly"). Writers add about 18 units of space above a figure's top label as a stop-gap.
+- **The answer card still says "Tap to answer" after a right answer** [player]: (c12-phy-dual-nature-01). Change it to the praise label or hide it once solved.
+- **Lightning (true/false) round has no reason line per card** [asks.js]: a wrong tap shows only "It was false". Writers put the reason in the `ok_say` line after the round. A per-card `why` would be better.
+- **Copy lines are written on a fixed clock** [asks.js, `BOARDX.copy`]: at 3× speed the last line of a copy finishes about 0.5 s after the card opens. Divide the delays by the playback speed.
+- **Handwriting delays at 3× test speed**: test screenshots can catch a line half written; reviewers must not fail a lesson for that alone (check at 1×).
+- **The view jumps to the top of a section at a scene start** when a scene re-pins a figure (several lessons). Cosmetic.
+- **`tests/all-asks` fails `validate.py`** (52 errors, mostly rules v2 budgets on a test lesson that is not a real lesson). Give the test lesson `"test": true` and skip the budget checks for it.
+- **Map note in test.js**: "figure may be cut off" on a full-width map is a false alarm (geography lessons); the screens are whole.

@@ -335,8 +335,19 @@ function endProg(L, clip){
   const at = ((L.end && L.end.remember_at) || Array.from({ length:npt }, (_, i) => n > 1 ? 1 + i * (n - 1) / npt : i * .3)).concat(cardAt);
   const thr = a => { const k = Math.floor(a), fr = a - k; if (!clip || k >= n) return 1; const a0 = so[k], b0 = k + 1 < n ? so[k + 1] : 1; return a0 + fr * (b0 - a0); };
   const list = els.map((el, i) => ({ el, t:thr(+at[i] || 0) }));
+  let back = 0;
   return f => { let last = null; for (const x of list) if (x.el.classList.contains("wait") && f >= x.t - 0.004) { x.el.classList.remove("wait"); x.el.classList.add("on"); last = x.el; }
-    if (last) ensure(last); };                                          // under a long model answer the points are further down: the board follows them
+    if (last) ensure(last);                                             // under a long model answer the points are further down: the board follows them
+    if (last && !back && !list.some(x => x.el.classList.contains("wait"))) back = setTimeout(ansTop, 1400); };
+}
+/* when the last point is written, the board glides back up so the model answer starts at the top of the view (under a pinned
+   figure, if there is one): the verdict and the opening lines are what a teacher reads first; the points stay one swipe below */
+function ansTop(){
+  if (!elBoard || !elBin || !LIVE) return;
+  const a = elBin.querySelector(".ansb"); if (!a) return;
+  const fig = elBin.querySelector(":scope > .figw, :scope > .tank"), br = elBoard.getBoundingClientRect();
+  const y0 = a.getBoundingClientRect().top - br.top + elBoard.scrollTop - binTop();
+  LIVEMIN = 0; LIVEY = Math.max(0, Math.min(y0 - (fig ? fig.offsetHeight + 10 : 8), maxY())); follow();
 }
 /* Parts of a long question (lesson.json "parts", each section's "part"): the student may solve all of them or only one.
    Sections without a "part" are the shared opening (read the question, Given): they always play. A part that needs an earlier
