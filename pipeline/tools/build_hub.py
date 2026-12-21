@@ -18,7 +18,7 @@ ORDER = ['physics', 'chemistry', 'maths', 'biology', 'accountancy', 'business-st
 
 def finished(d, L):
     """--finished: is this lesson ready to show a teacher? It declares rules 2, validate.json is newer than lesson.json and has no
-    errors, every clip of the lesson has a recording of its present words, review/ask-check.md (written after the last edit by a reviewer
+    errors, every clip of the lesson has a recording of its present words, review/final-check.md (written after the last edit by a reviewer
     who did not write the lesson) ends "Verdict: PASS", the page is newer than the lesson and the last
     recording, and the three test runs made after that page all finished clean."""
     mt = lambda p: os.path.getmtime(p) if os.path.exists(p) else 0
@@ -31,11 +31,20 @@ def finished(d, L):
     for k in clips(L):
         if (meta.get(k) or {}).get('hash') != now.get(k) or not os.path.exists(os.path.join(d, 'audio', k + '.mp4')): return False
     if pg < mt(os.path.join(d, 'dur.json')): return False
-    # the asks were checked by a reviewer who did not write the lesson, after its last edit (the outsider test, teacher-review.md R7)
-    ac = os.path.join(d, 'review', 'ask-check.md')
+    if silent(os.path.join(d, 'index.html'), L): return False                              # the built page itself must know every clip (dates alone were not enough: a page built mid-recording played silent)
+    # the asks (the outsider test, teacher-review.md R7) and every screen were checked by a reviewer who did not write the lesson, after its last edit
+    ac = os.path.join(d, 'review', 'final-check.md')
     if mt(ac) < lj or not open(ac, encoding='utf8').read().rstrip().splitlines()[-1].strip().startswith('Verdict: PASS'): return False
     reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json')) if mt(f) >= pg]
     return len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges')) for r in reps)
+
+def silent(page, L):
+    """The clips of the lesson that this built page would play without sound (they are missing from the page's DUR table)."""
+    from common import clips
+    h = open(page, encoding='utf-8').read(); i = h.find('const DUR = '); j = h.find('};', i)
+    try: D = json.loads(h[i + 12:j + 1])
+    except Exception: return list(clips(L))
+    return [k for k in clips(L) if not D.get(k)]
 
 def embed(page, d, to):
     """--embed: one file per lesson. The voice clips go inside the page (the player then plays them from memory), so a
@@ -48,6 +57,8 @@ def embed(page, d, to):
                      ('AUD.src = "audio/p_open.mp4"', 'AUD.src = AUDIOB.p_open || "audio/p_open.mp4"')):
         if clips and old not in h: sys.exit(f'--embed: the player no longer has `{old}` (update embed() in build_hub.py)')
         h = h.replace(old, new)
+    L = load(os.path.join(d, 'lesson.json')) or {}; miss = silent(page, L) if clips else []
+    if miss and '--finished' in a_args: sys.exit(f'--embed: {os.path.basename(d)} would play {len(miss)} clips without sound (run build.py for it): ' + ', '.join(miss[:8]))
     i = h.index('<script')
     open(to, 'w', encoding='utf-8').write(h[:i] + '<script>window.AUDIOB=' + json.dumps(clips, separators=(',', ':')) + ';</script>\n' + h[i:])
 
