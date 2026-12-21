@@ -1,0 +1,35 @@
+{
+ "lesson": "c12-math-determinants-01",
+ "errors": [],
+ "warnings": [
+  "scene s04 board[9]: \"A = [5 3 1], X = [x], B = [160\": three or more \"=\" on one line: one operation per line",
+  "scene s06 board[4]: \"A11 = −2, A12 = −5, A13 = 3\": three or more \"=\" on one line: one operation per line",
+  "scene s07 board[7]: \"A21 = −10, A22 = 19, A23 = −7\": three or more \"=\" on one line: one operation per line",
+  "scene s08 board[4]: \"A31 = 8, A32 = −13, A33 = −1\": three or more \"=\" on one line: one operation per line"
+ ],
+ "asks": [
+  [
+   "s02",
+   "estimate"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s07",
+   "mcq"
+  ],
+  [
+   "s09",
+   "pick"
+  ],
+  [
+   "s10",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:estimate A:mcq T T T A:mcq T A:pick A:mcq",
+ "speech_minutes": 7.4,
+ "clips": 32
+}

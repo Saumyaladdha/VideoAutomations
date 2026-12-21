@@ -1,0 +1,13 @@
+{
+ "lesson": "c12-acc-partnership-basics-03",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "compared_with": [
+  "c12-acc-partnership-basics-01",
+  "c12-acc-partnership-basics-02"
+ ],
+ "pattern": "T A:mcq A:two A:mcq T A:tiles T A:mcq T A:sort T A:cell A:tiles T",
+ "errors": [],
+ "warnings": [
+  "variety: sort asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
+ ]
+}

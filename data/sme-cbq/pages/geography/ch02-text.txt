@@ -1,0 +1,135 @@
+
+
+===== page 1 =====
+                                                 CBSE CLASS XII  | GEOGRAPHY
+    COMPETENCY BASED QUESTIONS
+              Chapter 2: The World Population -
+                 Distribution, Density and Growth
+
+A. Multiple-Choice Questions (1 Mark each)
+
+1. Study the given diagram. P, Q, R and S show the positions of four countries on
+the demographic transition curve.
+
+                  P       Q           R           S
+                                                        Birth rate
+                  35
+                                            CBR/CDR
+
+                  15                                        Death rate
+
+
+
+                                               Time
+
+
+Country Z is highly urbanised and literate. Its people deliberately control the
+family size and its population is almost stable. Which position on the diagram
+best represents Country Z?
+   (A) P
+   (B) Q
+   (C) R
+   (D) S
+
+  Ans. (D) S
+  Country Z is in the last stage, where both fertility and mortality have declined
+  considerably and the population is either stable or grows slowly.
+
+2. Four persons gave the following reasons for their migration:
+     I. Asha - "Floods destroyed our village again and again."
+    II. Bilal - "I chose this town because it is known for its peace and stability."
+    III. Charu - "Epidemics were common in the place where I lived."
+    IV. Deepak - "This city offered me better living conditions."
+Who among them migrated because of pull factors?
+   (A) Asha and Charu only
+   (B) Bilal and Deepak only
+   (C) Asha, Bilal and Deepak only
+   (D) Bilal, Charu and Deepak only
+
+  Ans. (B) Bilal and Deepak only
+ Peace and stability and better living conditions make the place of destination seem more
+  attractive. Natural disasters and epidemics are push factors as they make the place of
+  origin seem less attractive.
+
+===== page 2 =====
+3. Read the following statements - Assertion (A) and Reason (R). Choose the
+correct option.
+   Assertion (A): When a new industrial belt comes up near a town, shopkeepers,
+   bank employees, doctors and teachers also move there.
+   Reason (R): Industrial belts provide job opportunities to factory workers only.
+   (A) Both (A) and (R) are true and (R) is the correct explanation of (A).
+   (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+   (C) (A) is true, but (R) is false.
+   (D) (A) is false, but (R) is true.
+
+  Ans. (C) (A) is true, but (R) is false.
+  Industrial belts provide job opportunities not just to factory workers but also to transport
+  operators, shopkeepers, bank employees, doctors, teachers and other service providers.
+
+4. In one year, a town recorded 800 births and 500 deaths. In the same year, 100
+persons came to live in the town and 600 persons left it permanently. What was
+the actual growth of population of the town in that year?
+   (A) A decrease of 200 persons
+   (B) An increase of 300 persons
+   (C) A decrease of 500 persons
+   (D) An increase of 800 persons
+
+  Ans. (A) A decrease of 200 persons
+  Actual growth = Births - Deaths + In Migration - Out Migration = 800 - 500 + 100 - 600 =
+  -200. The figure of 300 is only the natural growth (Births - Deaths).
+
+B. Long Answer Questions (5 Marks each)
+
+5. Read the given case and answer the question that follows:
+
+ Region X is a flat river plain with loamy soil and a climate without much seasonal
+ variation. It is thickly populated.
+ Region Y is a mountainous area with very cold climate and poor soil. Only a few
+ people live here, but large deposits of copper have been found recently.
+
+Explain any four factors responsible for the high population of Region X. Why is
+the population of Region Y likely to increase in future?
+
+  Ans. Factors responsible for the high population of Region X:
+    1. Availability of water: People prefer to live in areas where fresh water is easily
+     available. It is used for drinking, bathing and cooking and also for cattle,
+     crops, industries and navigation. So, river valleys are among the most densely
+    populated areas of the world.
+   2. Landforms: People prefer living on flat plains and gentle slopes because such
+    areas are favourable for the production of crops and to build roads and
+     industries.
+   3. Climate: Areas with a comfortable climate, where there is not much seasonal
+     variation, attract more people.
+   4. Soils: Areas which have fertile loamy soils have more people living on them as
+    these can support intensive agriculture.
+
+===== page 3 =====
+ Reason for the likely increase in Region Y:
+   5. Minerals: Areas with mineral deposits attract industries. Mining and industrial
+     activities generate employment, so skilled and semi-skilled workers may move
+     to Region Y, as in the Katanga Zambia copper belt in Africa.
+  (4 marks for factors of Region X + 1 mark for Region Y)
+
+6. In Country K, sanitation and health conditions have improved in recent years.
+The death rate has fallen quickly, but most of the families still have many
+children. Identify the stage of demographic transition of Country K and explain
+why its population is growing rapidly. Suggest any three measures to control this
+growth.
+
+  Ans.
+    1. Stage: Country K is in the second stage (beginning) of demographic
+     transition. In the beginning of this stage fertility remains high, but it declines
+    with time.
+   2. Reason for rapid growth: Improvements in sanitation and health conditions
+    lead to decline in mortality. Because of the gap between the high birth rate
+    and the reduced death rate, the net addition to population is high.
+ Measures to control the growth:
+   3. Access to family planning services: Family planning is the spacing or
+    preventing the birth of children. Access to these services is a significant factor
+     in limiting population growth and improving women's health.
+   4. Propaganda and free availability of contraceptives: People can be made
+    aware of the benefits of a small family and contraceptives can be made
+     available to them free of cost.
+   5. Tax disincentives for large families: Such disincentives can discourage
+    people from having many children.
+  (1 mark for the stage + 1 mark for the reason + 3 marks for the measures)

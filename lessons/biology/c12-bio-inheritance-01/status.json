@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:12:42",
+  "note": "biology.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:20",
+  "note": "0 errors, 1 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T13:34:06",
+  "note": "2 peers, 0 errors, 6 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:54",
+  "note": "39 clips, 67 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T15:02:13",
+  "note": "39 of 39 clips, 490 s; speed far off: s05b"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:10:04",
+  "note": "5:31.10 · 16.7 MB · 19 voice clips · 7 answers · 1 warnings (see c12-bio-inheritance-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:14:41",
+  "note": "0 errors, 7 warnings"
+ },
+ "speech": {
+  "state": "failed",
+  "at": "2026-12-18T15:06:31",
+  "note": "5 wrong, 0 unchecked"
+ }
+}

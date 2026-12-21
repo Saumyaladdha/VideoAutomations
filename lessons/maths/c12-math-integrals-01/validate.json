@@ -1,0 +1,24 @@
+{
+ "lesson": "c12-math-integrals-01",
+ "errors": [],
+ "warnings": [
+  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "two"
+  ],
+  [
+   "s04",
+   "tiles"
+  ],
+  [
+   "s05",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:two T A:tiles A:mcq T",
+ "speech_minutes": 2.9,
+ "clips": 22
+}

@@ -1,0 +1,52 @@
+{
+ "validate": {
+  "state": "done",
+  "at": "2026-12-17T18:52:41",
+  "note": "0 errors, 3 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-15T19:25:43",
+  "note": "23 clips, 23 with audio"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-15T14:07:31",
+  "note": "1 peers, 0 errors, 1 warnings"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-15T17:04:03",
+  "note": "23 of 23 clips, 339 s"
+ },
+ "test": {
+  "state": "done",
+  "at": "2026-12-15T19:30:23",
+  "note": "3 sizes, wrong answers once"
+ },
+ "review": {
+  "state": "done",
+  "at": "2026-12-14T18:07:48",
+  "note": ""
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-15T16:47:07",
+  "note": "4:50.88 · 13.9 MB · 14 voice clips · 5 answers"
+ },
+ "package": {
+  "state": "done",
+  "at": "2026-12-15T19:30:48",
+  "note": "output/Video 02 - Class 12 Ray Optics - Equilateral prism, i = e"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-15T17:04:24",
+  "note": "0 errors, 0 warnings"
+ },
+ "videoreview": {
+  "state": "done",
+  "at": "2026-12-15T11:33:59",
+  "note": ""
+ }
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New ways to ask</title>
+<meta name="claude:search" content="A playground of nine new interactive question types for guided physics lessons: mark a student's answer as the examiner, order exam lines, guess before calculating, build a circuit, aim a ray through a prism, judge two students, sort given and asked, bet your confidence, and a true-false lightning round. Each is playable on a phone with a white lesson board and handwriting, and can be marked as a favourite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Caveat+Brush&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#E9EDF1,#0E151D);--ink:light-dark(#16263A,#E8EEF4);--ink2:light-dark(#44536A,#A9B6C6);--panel:light-dark(#FFFFFF,#18222E);--line:light-dark(#DCE3EA,#2A3644);
+  --pri:#26C6DA;--priD:#17A9BC;--teal:#0E6F80;--tealT:#E8F7FA;--nv:#16263A;--bl:#1F5FBF;--rd:#C62828;--gr:#1B6B45;--grT:#EEFAF2;--rdT:#FDF0EF;--hl:#FFE9A8;
+  --hand:"Caveat Brush","Comic Sans MS",cursive;--ui:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);overflow-x:clip}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+header{padding:28px max(4vw,16px) 8px;max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 8px;font-weight:700}
+header p{margin:0 0 14px;max-width:64ch;color:var(--ink2)}
+.nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px}
+.nav a.liked{border-color:var(--pri);background:light-dark(var(--tealT),#123A41)}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:20px;padding:12px max(4vw,16px) 28px;max-width:1240px;margin:0 auto;align-items:start}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.dh{display:flex;align-items:flex-start;gap:10px}
+.dh h2{margin:0;font-size:20px;line-height:1.2;flex:1}
+.dh small{display:block;font-size:14px;font-weight:400;color:var(--ink2);margin-top:3px}
+.like{flex:none;border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;min-height:40px;padding:0 12px;font-size:14px}
+.like[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+/* the phone part: always the light lesson look */
+.dev{color-scheme:light;background:#fff;color:var(--nv);border:1px solid #E3E8EE;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.bd{position:relative;padding:12px 14px 10px;min-height:150px;background-color:#fff;background-image:radial-gradient(#D6DEE8 1.1px,transparent 1.3px);background-size:18px 18px}
+.hw{font-family:var(--hand);font-size:21px;line-height:1.25;color:var(--nv)}
+.hw.b{color:var(--bl)}.hw.r{color:var(--rd)}.hw.g{color:var(--gr)}.hw.sm{font-size:18px}
+.wr{animation:wr .9s steps(24,end) both}
+@keyframes wr{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.tag{display:inline-block;font:600 12px/1 var(--ui);color:var(--teal);background:var(--tealT);border-radius:6px;padding:4px 7px;margin-bottom:6px}
+.sir{display:flex;gap:9px;align-items:flex-start;padding:10px 12px;border-top:1px solid #EEF2F6;background:#FAFCFD;min-height:64px}
+.av{flex:none;width:34px;height:34px;border-radius:50%;background:var(--nv);color:#fff;font:600 12px/34px var(--ui);text-align:center}
+.sb{font-size:15px;line-height:1.38;color:var(--nv)}
+.sb b{display:block;font-size:13px;margin-bottom:1px}
+.sb.ok b{color:var(--gr)}.sb.no b{color:var(--rd)}
+.cd{padding:10px 12px 12px;border-top:1px solid #EEF2F6;display:flex;flex-direction:column;gap:8px}
+.lab{font-size:13px;color:#6B778C}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.op{flex:1 1 0;min-height:46px;border:1.5px solid #D5DEE7;border-bottom-width:3px;background:#fff;color:var(--nv);border-radius:12px;padding:6px 10px;font-size:16px;font-weight:500}
+.op.sel{border-color:var(--pri);background:var(--tealT)}
+.op.ok{border-color:#7CC79F;background:var(--grT);color:var(--gr)}
+.op.no{border-color:#EAA39C;background:var(--rdT);color:var(--rd)}
+.op.h{font-family:var(--hand);font-size:21px;font-weight:400}
+.btn{min-height:46px;border:0;border-radius:12px;background:var(--pri);color:#fff;font-weight:600;font-size:16px;padding:0 16px}
+.btn:disabled{background:#BFE9EF}
+.ghost{min-height:40px;border:0;background:none;color:var(--teal);font-weight:600;font-size:14px;align-self:flex-start;padding:0 2px}
+.meta{font-size:14px;color:var(--ink2);display:grid;gap:2px}
+.meta span b{color:var(--ink);font-weight:600}
+.shake{animation:sh .38s}
+@keyframes sh{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+/* 1 examiner */
+.sheet{background:#fff;border:1px solid #E3E8EE;border-radius:8px;background-image:repeating-linear-gradient(transparent 0 37px,#D3E2F2 37px 38px);padding:4px 0}
+.sl{display:flex;align-items:center;min-height:38px;padding:0 8px 0 12px;gap:8px}
+.sl .hw{flex:1;color:#3B4A63}
+.mk{flex:none;width:44px;height:36px;border:1.5px dashed #C9D3DE;border-radius:10px;background:#fff;font:400 24px/1 var(--hand)}
+.mk.t{color:var(--gr);border-style:solid;border-color:#7CC79F}.mk.x{color:var(--rd);border-style:solid;border-color:#EAA39C}
+.sl.bad{background:var(--rdT)}.sl.good{background:var(--grT)}
+/* 2 order */
+.slot{min-height:36px;display:flex;align-items:center;gap:8px;padding:0 10px;border-bottom:1px dashed #D3E2F2}
+.slot i{font:600 12px var(--ui);color:#9AA7B6;font-style:normal;width:14px}
+.chips{display:flex;flex-direction:column;gap:7px}
+/* 3 guess */
+.track{position:relative;height:66px;margin:6px 8px 0;touch-action:none;cursor:pointer}
+.track .ax{position:absolute;left:0;right:0;top:30px;height:4px;background:#CFD8E3;border-radius:2px}
+.track .tk{position:absolute;top:38px;transform:translateX(-50%);font:12px var(--ui);color:#6B778C;white-space:nowrap}
+.track .tk::before{content:"";position:absolute;left:50%;top:-10px;width:1px;height:7px;background:#9AA7B6}
+.pin{position:absolute;top:8px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;font:600 13px var(--ui);transition:left .9s cubic-bezier(.2,.8,.2,1)}
+.pin::after{content:"";width:16px;height:16px;border-radius:50%;margin-top:2px;background:currentColor;box-shadow:0 0 0 3px #fff}
+.pin.me{color:var(--bl)}.pin.tr{color:var(--gr)}
+/* 4 circuit */
+svg{display:block;width:100%;height:auto}
+.wire{fill:none;stroke:var(--nv);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.flow{fill:none;stroke:#26C6DA;stroke-width:2.4;stroke-dasharray:3 13;stroke-linecap:round;animation:fl linear infinite}
+@keyframes fl{to{stroke-dashoffset:-32}}
+.res rect{fill:#fff;stroke:var(--nv);stroke-width:2}
+.res text,.lbl{font:20px var(--hand);fill:var(--nv)}
+.meter{font:600 15px var(--ui)}
+.rc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rc .op{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 4px}
+.rc .op small{font:500 12px var(--ui);color:#6B778C}
+/* 5 ray */
+.ray{touch-action:none}
+.prism{fill:#E3F1FB;stroke:var(--nv);stroke-width:2}
+.rin{stroke:var(--rd);stroke-width:2.6}.rmid{stroke:var(--rd);stroke-width:2.2}.rout{stroke:var(--rd);stroke-width:2.6}
+.nrm{stroke:#8FA0B5;stroke-width:1.2;stroke-dasharray:4 4}
+.grip{fill:#fff;stroke:var(--pri);stroke-width:3;cursor:grab}
+.read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.read div{background:#F3F6F9;border-radius:10px;padding:4px}
+.read b{display:block;font:22px var(--hand)}
+.read span{font-size:12px;color:#6B778C}
+.dot{fill:var(--bl)}.dot.min{fill:var(--gr)}
+.gax{stroke:#9AA7B6;stroke-width:1}.gt{font:11px var(--ui);fill:#6B778C}
+/* 6 two students */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.st{border:1px solid #E3E8EE;border-radius:10px;padding:6px 8px;background:#fff}
+.st .who{font:600 13px var(--ui);color:#6B778C}
+/* 7 sort */
+.qtext{font-size:15px;line-height:1.45;color:#2A3A52;font-family:Georgia,serif}
+.bins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bin{min-height:92px;border:2px dashed #C9D3DE;border-radius:12px;padding:6px;background:#fff;text-align:left;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.bin.ready{border-color:var(--pri);background:var(--tealT)}
+.bin>span{font:600 13px var(--ui);color:#6B778C}
+.chip{border:1.5px solid #D5DEE7;border-bottom-width:3px;background:#fff;border-radius:10px;padding:4px 9px;font:19px var(--hand);color:var(--nv);min-height:40px}
+.chip.sel{border-color:var(--pri);background:var(--tealT)}
+.chip.ok{border-color:#7CC79F;background:var(--grT)}
+/* 8 bet */
+.xp{font:600 13px var(--ui);background:#FFF6DF;color:#5A4500;border-radius:999px;padding:3px 10px;align-self:flex-start}
+/* 9 lightning */
+.deck{position:relative;height:150px;margin:4px 6px}
+.cardx{position:absolute;inset:0;background:#fff;border:1.5px solid #D5DEE7;border-radius:16px;display:grid;place-items:center;padding:14px;text-align:center;font:22px/1.25 var(--hand);color:var(--nv);touch-action:none;box-shadow:0 6px 18px rgba(20,32,58,.10);transition:transform .3s,opacity .3s}
+.cardx.back{transform:translateY(8px) scale(.96);opacity:.7}
+.timer{height:6px;background:#EEF2F6;border-radius:3px;overflow:hidden}
+.timer i{display:block;height:100%;background:var(--pri);width:100%}
+footer{max-width:1240px;margin:0 auto;padding:8px max(4vw,16px) 40px}
+footer h2{font-size:24px;margin:10px 0}
+.tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.picks{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <h1>New ways to ask</h1>
+  <p>Nine new interactions for the physics lessons, each with a real question from our two examples. Play with them on your phone, tap “I like this” on the ones that feel fun, then copy your picks.</p>
+  <nav class="nav" id="nav"></nav>
+</header>
+<main id="demos"></main>
+<footer>
+  <h2>At a glance</h2>
+  <div class="tbl"><table class="stack"><thead><tr><th>Interaction</th><th>The student</th><th>Teaches</th><th>Fits questions like</th><th>Build</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <div class="picks"><button class="btn" id="copy" type="button">Copy my picks</button><span id="cmsg" class="meta"></span></div>
+  <p class="meta">Sir's lines are shown as text here; in a lesson he says them. Content is from the two example lessons (resistors in parallel, prism at minimum deviation).</p>
+</footer>
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const LS = 'asks-playground-likes';
+let likes = {}; try { likes = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { likes = {}; }
+const shake = el => { el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); };
+const say = (box, text, tone, head) => { box.className = 'sb' + (tone ? ' ' + tone : ''); box.innerHTML = (head ? `<b>${head}</b>` : '') + text; };
+const line = (txt, c = '') => `<div class="hw ${c} wr">${txt}</div>`;
+const shell = (board, sirText, card) => `<div class="dev"><div class="bd">${board}</div><div class="sir"><div class="av" aria-hidden="true">Sir</div><div class="sb">${sirText}</div></div><div class="cd">${card}</div></div>`;
+
+const D = [
+ { id:'examiner', name:'Mark the copy', sub:'Be the examiner: tick or cross each line of a student’s answer.', does:'marks each line ✓ or ✗', teaches:'where marks are lost; checking own work', fits:'any numerical with a classic slip', build:'medium', from:'Class 10 · resistors in parallel',
+   render(el){
+     const L = [['1/R = 1/4 + 1/6 + 1/12','t'],['1/R = (3 + 2 + 1)/12 = 6/12','t'],['R = ½ Ω','x'],['I = V/R = 6 ÷ ½ = 12 A','x']];
+     el.innerHTML = shell(`<span class="tag">Aman’s answer</span><div class="sheet">${L.map((l,i)=>`<div class="sl" data-i="${i}"><span class="hw">${l[0]}</span><button class="mk" type="button" aria-label="Mark line ${i+1}"></button></div>`).join('')}</div><div id="fx"></div>`,
+       'Aaj tum examiner ho. Aman ki copy check karo: har line par tap karke tick ya cross lagao.', `<div class="lab">Tap a box: ✓, then ✗, then empty</div><button class="btn" type="button" data-go>Done marking</button>`);
+     const st = L.map(() => '');
+     $$('.mk', el).forEach((b, i) => b.onclick = () => { st[i] = st[i] === '' ? 't' : st[i] === 't' ? 'x' : ''; b.textContent = st[i] === 't' ? '✓' : st[i] === 'x' ? '✗' : ''; b.className = 'mk' + (st[i] ? ' ' + st[i] : ''); });
+     $('[data-go]', el).onclick = () => {
+       const sb = $('.sb', el), wrong = L.map((l, i) => st[i] !== l[1]);
+       $$('.sl', el).forEach((s, i) => s.className = 'sl' + (st[i] ? (wrong[i] ? ' bad' : ' good') : ''));
+       if (!wrong.includes(true)) { say(sb, 'Line 3 me Aman ne 1/R ko hi R likh diya: flip karna bhool gaya. Aur line 4 usi galat R se aayi, isliye wo bhi gayi.', 'ok', 'Sharp examiner!'); $('#fx', el).innerHTML = line('Fix: R = 2 Ω, so I = 6/2 = 3 A', 'g'); }
+       else if (st[2] !== 'x') say(sb, 'Line 3 dhyan se dekho: 6/12 = ½ to 1/R hai, R nahi. Phir socho.', 'no', 'Not yet');
+       else if (st[3] !== 'x') say(sb, 'Line 4 ka R kahan se aaya? Galat R se current bhi galat hoga. Phir socho.', 'no', 'Almost');
+       else say(sb, 'Line 1 aur 2 me formula aur LCM dono sahi hain. Unhe tick milna chahiye. Phir dekho.', 'no', 'Too strict');
+     };
+   } },
+ { id:'order', name:'Put it in order', sub:'Write the exam answer by tapping the lines in the right order.', does:'builds the exam answer line by line', teaches:'how to present for full marks', fits:'every “write in exam” part', build:'small', from:'Class 12 · prism, minimum deviation',
+   render(el){
+     const L = ['A = 60°, i = e = ¾ A', 'i = e = ¾ × 60° = 45°', 'δ = i + e − A', 'δ = 45° + 45° − 60° = 30°'], need = { 1:[0], 3:[1,2] };
+     const hint = { 1:'45° kahan se aaya? Pehle given likho: i = ¾ A. Phir socho.', 3:'Values rakhne se pehle formula aur i, dono likhne honge. Phir socho.' };
+     const done = []; const order = [2, 3, 0, 1];
+     el.innerHTML = shell(`<span class="tag">Exam copy</span><div class="sheet" id="sh">${[0,1,2,3].map(i => `<div class="slot"><i>${i+1}</i><span></span></div>`).join('')}</div>`,
+       'Answer to aa gaya, ab copy me likhna hai. Kaunsi line pehle aayegi? Ek-ek tap karke copy banao.', `<div class="lab">Tap the next line to write it</div><div class="chips">${order.map(i => `<button class="op h" type="button" data-i="${i}">${L[i]}</button>`).join('')}</div>`);
+     $$('[data-i]', el).forEach(b => b.onclick = () => {
+       const i = +b.dataset.i, sb = $('.sb', el);
+       if ((need[i] || []).some(j => !done.includes(j))) { shake(b); say(sb, hint[i], 'no', 'Not this one yet'); return; }
+       done.push(i); b.remove(); const slot = $$('.slot', el)[done.length - 1]; slot.lastElementChild.outerHTML = line(L[i] + (i === 3 ? '  ✓' : ''), i === 3 ? 'g' : 'b');
+       say(sb, done.length < 4 ? 'Haan. Ab agli line?' : 'Perfect copy: given, value of i, formula, then values and unit. Examiner ko har mark yahin milta hai.', done.length < 4 ? '' : 'ok', done.length < 4 ? '' : 'Full marks!');
+     });
+   } },
+ { id:'guess', name:'Guess first', sub:'Drag a guess on the number line before Sir calculates, then see how close you were.', does:'estimates, then compares', teaches:'number sense; a reason before the formula', fits:'numericals with a sensible range (current, focal length, speed)', build:'small',
+   from:'Class 10 · resistors in parallel',
+   render(el){
+     const max = 12; let g = 6, locked = false;
+     el.innerHTML = shell(`<span class="tag">Before we calculate</span>${line('4 Ω, 6 Ω, 12 Ω in parallel, 6 V battery', 'sm')}<div id="work"></div>`,
+       'Calculate karne se pehle ek guess: battery se total current lagbhag kitna niklega? Number line par drag karo.',
+       `<div class="track" id="tr"><div class="ax"></div>${[0,2,4,6,8,10,12].map(v => `<span class="tk" style="left:${v/max*100}%">${v} A</span>`).join('')}<div class="pin me" id="pm" style="left:50%">6 A</div></div><button class="btn" type="button" data-go>Lock my guess</button>`);
+     const tr = $('#tr', el), pm = $('#pm', el);
+     const set = x => { const r = tr.getBoundingClientRect(); g = Math.round(Math.min(max, Math.max(0, (x - r.left) / r.width * max)) * 2) / 2; pm.style.transition = 'none'; pm.style.left = g / max * 100 + '%'; pm.textContent = g + ' A'; };
+     tr.onpointerdown = e => { if (locked) return; tr.setPointerCapture(e.pointerId); set(e.clientX); tr.onpointermove = ev => set(ev.clientX); };
+     tr.onpointerup = () => { tr.onpointermove = null; };
+     $('[data-go]', el).onclick = ev => {
+       if (locked) return; locked = true; ev.target.disabled = true; const w = $('#work', el), sb = $('.sb', el);
+       w.innerHTML = line('1/R = 1/4 + 1/6 + 1/12 = ½  →  R = 2 Ω', 'b');
+       setTimeout(() => { w.insertAdjacentHTML('beforeend', line('I = 6/2 = 3 A', 'g')); tr.insertAdjacentHTML('beforeend', '<div class="pin tr" style="left:50%">3 A</div>'); requestAnimationFrame(() => requestAnimationFrame(() => $('.pin.tr', el).style.left = 3 / max * 100 + '%'));
+         const d = Math.abs(g - 3);
+         say(sb, d <= 0.5 ? 'Bilkul paas! Parallel me raaste badhte hain, to total resistance 4 Ω se bhi kam: current 1.5 A se zyada.' : d <= 1.5 ? `Sirf ${d} A door. Yaad rakho: parallel me R sabse chhote resistor (4 Ω) se bhi kam hota hai, isliye current 6/4 = 1.5 A se zyada.` : `Answer 3 A hai, tumhara guess ${g} A tha. Trick: parallel me R, 4 Ω se kam, to current 1.5 A se zyada; par 6 A jitna nahi, kyunki R 1 Ω tak nahi girta.`, d <= 1.5 ? 'ok' : 'no', d <= 0.5 ? 'Spot on!' : d <= 1.5 ? 'Close!' : 'Now you know why');
+       }, 900);
+     };
+   } },
+ { id:'circuit', name:'Build the circuit', sub:'Put each resistor in series or in parallel and watch the current change live.', does:'arranges parts, sees the effect at once', teaches:'series vs parallel by feel', fits:'combinations of resistors, cells, lenses in contact', build:'large',
+   from:'Class 10 · resistors in parallel',
+   render(el){
+     const R = [4, 6, 12], pos = ['s', 's', 's'], nm = { o:'not used', s:'in a line', p:'side by side' };
+     el.innerHTML = shell(`<span class="tag">Goal: make the ammeter read 3 A</span><svg viewBox="0 0 320 190" id="cv" role="img" aria-label="Circuit"></svg>`,
+       'Teeno resistors ko series ya parallel me lagao. Ammeter ko exactly 3 A tak le aao.',
+       `<div class="lab">Tap a resistor to change where it goes</div><div class="rc">${R.map((r, i) => `<button class="op" type="button" data-i="${i}"><span class="hw">${r} Ω</span><small>${nm[pos[i]]}</small></button>`).join('')}</div>`);
+     const draw = () => {
+       const s = R.filter((_, i) => pos[i] === 's'), p = R.filter((_, i) => pos[i] === 'p');
+       const Rs = s.reduce((a, b) => a + b, 0), Rp = p.length ? 1 / p.reduce((a, b) => a + 1 / b, 0) : 0, Rt = Rs + Rp, I = Rt ? 6 / Rt : 0;
+       const top = 40, bot = 160, xl = 40, xr = p.length ? 300 - (3 - p.length) * 0 : 290; let g = '';
+       const box = (x, y, v, vert) => vert ? `<g class="res"><rect x="${x-11}" y="${y-24}" width="22" height="48" rx="4"/><text x="${x+15}" y="${y+6}">${v}</text></g>` : `<g class="res"><rect x="${x-24}" y="${y-11}" width="48" height="22" rx="4"/><text x="${x-14}" y="${y-16}">${v}</text></g>`;
+       let path = `M${xl} ${bot} L${xl} ${top}`; const sx = s.map((_, i) => 80 + i * 58), pStart = 80 + s.length * 58 + (s.length ? 0 : 0);
+       path += ` L${p.length ? pStart : 290} ${top}`;
+       if (p.length) { const xs = p.map((_, i) => pStart + i * 52); path += ` L${xs[xs.length - 1]} ${top} M${xs[xs.length - 1]} ${bot} L${xl} ${bot}`; xs.forEach(x => g += `<path class="wire" d="M${x} ${top} L${x} ${bot}"/>`); xs.forEach((x, i) => g += box(x, 100, p[i] + ' Ω', 1)); }
+       else path += ` L290 ${bot} L${xl} ${bot}`;
+       sx.forEach((x, i) => g += box(x, top, s[i] + ' Ω'));
+       const open = !Rt;
+       const sp = open ? 0 : Math.max(0.35, 2.4 / I);
+       el.querySelector('#cv').innerHTML = `<path class="wire" d="${path}"/>${open ? '' : `<path class="flow" style="animation-duration:${sp}s" d="${path}"/>`}<g><rect x="${xl-12}" y="${(top+bot)/2-16}" width="24" height="32" fill="#fff"/><line x1="${xl-12}" y1="${(top+bot)/2-6}" x2="${xl+12}" y2="${(top+bot)/2-6}" stroke="#16263A" stroke-width="3"/><line x1="${xl-6}" y1="${(top+bot)/2+5}" x2="${xl+6}" y2="${(top+bot)/2+5}" stroke="#16263A" stroke-width="3"/><text class="lbl" x="${xl+16}" y="${(top+bot)/2+6}">6 V</text></g>${g}<g><circle cx="170" cy="${bot}" r="17" fill="#fff" stroke="#16263A" stroke-width="2"/><text class="lbl" x="164" y="${bot+6}">A</text><text class="meter" x="196" y="${bot+28}" fill="${Math.abs(I-3)<0.01?'#1B6B45':'#16263A'}">${open ? 'open circuit' : 'I = ' + (Math.round(I * 100) / 100) + ' A'}</text></g>`;
+       const sb = $('.sb', el);
+       if (Math.abs(I - 3) < 0.01) say(sb, 'Teeno side by side: R = 2 Ω, to I = 6/2 = 3 A. Har raasta poore 6 V leta hai, isliye current sabse zyada.', 'ok', 'You built it!');
+       else if (open) say(sb, 'Koi resistor nahi laga: circuit poora karo.', '');
+       else say(sb, `Abhi R = ${Math.round(Rt * 100) / 100} Ω, I = ${Math.round(I * 100) / 100} A. ${Rs ? 'Line me lage resistors resistance badhate hain.' : 'Side by side raaste resistance ghatate hain.'}`, '');
+     };
+     $$('[data-i]', el).forEach(b => b.onclick = () => { const i = +b.dataset.i; pos[i] = pos[i] === 's' ? 'p' : pos[i] === 'p' ? 'o' : 's'; b.querySelector('small').textContent = nm[pos[i]]; draw(); });
+     draw();
+   } },
+ { id:'ray', name:'Aim the ray', sub:'Drag the ray into the prism. Real refraction, live, and a graph that fills in as you explore.', does:'explores by hand, finds the minimum', teaches:'why i = e gives the least deviation', fits:'prism, lens object position, critical angle, mirrors', build:'large',
+   from:'Class 12 · prism, minimum deviation',
+   render(el){
+     const n = Math.SQRT2, A = 60, rad = Math.PI / 180, V = { a:[170,30], b:[70,30 + 100 * Math.sqrt(3)], c:[270,30 + 100 * Math.sqrt(3)] };
+     el.innerHTML = shell(`<span class="tag">Find where the ray bends least</span><svg viewBox="0 0 340 230" class="ray" id="rs" role="img" aria-label="Prism with a ray"></svg><svg viewBox="0 0 320 96" id="gr" role="img" aria-label="Deviation against incidence"></svg>`,
+       'Ray ka peeche wala end pakdo aur ghumao. Dekho deviation kab sabse kam hota hai.',
+       `<div class="read"><div><b id="vi">–</b><span>i</span></div><div><b id="ve">–</b><span>e</span></div><div><b id="vd">–</b><span>δ</span></div></div>`);
+     const sv = $('#rs', el), gr = $('#gr', el), pts = {};
+     const sub = (p, q) => [p[0] - q[0], p[1] - q[1]], add = (p, q) => [p[0] + q[0], p[1] + q[1]], mul = (p, k) => [p[0] * k, p[1] * k], dot = (p, q) => p[0] * q[0] + p[1] * q[1], nor = p => mul(p, 1 / Math.hypot(...p));
+     const P = add(V.a, mul(sub(V.b, V.a), .55)), tAB = nor(sub(V.b, V.a)), nIn = nor([-tAB[1], tAB[0]]);   // nIn points into the prism
+     const inward = dot(nIn, sub(V.c, P)) > 0 ? nIn : mul(nIn, -1);
+     const tAC = nor(sub(V.c, V.a)); let mOut = nor([tAC[1], -tAC[0]]); if (dot(mOut, sub(V.b, V.a)) > 0) mOut = mul(mOut, -1);
+     const rot = (v, ang) => [v[0] * Math.cos(ang) - v[1] * Math.sin(ang), v[0] * Math.sin(ang) + v[1] * Math.cos(ang)];
+     let i = 30, best = 99;
+     const draw = () => {
+       const ri = i * rad, din = rot(inward, -ri);                       // comes in from lower left
+       const r1 = Math.asin(Math.sin(ri) / n), d1 = rot(inward, -r1);
+       const den = d1[0] * (V.c[1] - V.a[1]) - d1[1] * (V.c[0] - V.a[0]);
+       const s = ((V.a[0] - P[0]) * (V.c[1] - V.a[1]) - (V.a[1] - P[1]) * (V.c[0] - V.a[0])) / den, Q = add(P, mul(d1, s));
+       const r2 = Math.acos(Math.min(1, dot(d1, mOut))), se = n * Math.sin(r2);
+       let out = '', e = null, dd = null;
+       if (se < 1) { e = Math.asin(se); const tang = nor(sub(d1, mul(mOut, dot(d1, mOut)))); const d2 = add(mul(mOut, Math.cos(e)), mul(tang, Math.sin(e))); out = `<line class="rout" x1="${Q[0]}" y1="${Q[1]}" x2="${Q[0]+d2[0]*120}" y2="${Q[1]+d2[1]*120}"/>`; dd = i + e / rad - A; }
+       const S = sub(P, mul(din, 150));
+       sv.innerHTML = `<polygon class="prism" points="${V.a} ${V.b} ${V.c}"/><text class="lbl" x="${V.a[0]-24}" y="${V.a[1]+4}">60°</text>`
+         + `<line class="nrm" x1="${P[0]-inward[0]*40}" y1="${P[1]-inward[1]*40}" x2="${P[0]+inward[0]*40}" y2="${P[1]+inward[1]*40}"/><line class="nrm" x1="${Q[0]-mOut[0]*40}" y1="${Q[1]-mOut[1]*40}" x2="${Q[0]+mOut[0]*40}" y2="${Q[1]+mOut[1]*40}"/>`
+         + `<line class="rin" x1="${S[0]}" y1="${S[1]}" x2="${P[0]}" y2="${P[1]}"/><line class="rmid" x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}"/>${out}<circle class="grip" cx="${S[0]}" cy="${S[1]}" r="12"/>`;
+       $('#vi', el).textContent = i.toFixed(0) + '°'; $('#ve', el).textContent = e == null ? 'TIR' : (e / rad).toFixed(1) + '°'; $('#vd', el).textContent = dd == null ? '–' : dd.toFixed(1) + '°';
+       if (dd != null) { pts[Math.round(i)] = dd; best = Math.min(best, dd); }
+       const X = v => 24 + (v - 25) / 50 * 286, Y = v => 84 - (v - 29) / 25 * 74;
+       gr.innerHTML = `<line class="gax" x1="24" y1="84" x2="312" y2="84"/><line class="gax" x1="24" y1="6" x2="24" y2="84"/><text class="gt" x="290" y="96">i →</text><text class="gt" x="0" y="12">δ</text>`
+         + Object.entries(pts).map(([k, v]) => `<circle class="dot${Math.abs(k - 45) < 1.5 ? ' min' : ''}" cx="${X(+k)}" cy="${Y(Math.min(54, v))}" r="3.2"/>`).join('');
+       const sb = $('.sb', el);
+       if (dd != null && Math.abs(i - 45) < 1.5) say(sb, 'Yahin! i = e = 45°, aur δ sabse kam: 30°. Andar ray base ke parallel chalti hai. Graph ka sabse neecha point yahi hai.', 'ok', 'Minimum deviation!');
+       else if (Object.keys(pts).length > 6) say(sb, i < 45 ? 'Graph dekho: abhi δ ghat raha hai. Aur ghumao.' : 'Ab δ phir badh raha hai: minimum peeche reh gaya. Thoda wapas aao.', '');
+     };
+     const grab = e => { const r = sv.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 340, y = (e.clientY - r.top) / r.height * 230;
+       const din = nor(sub(P, [x, y])); let ang = Math.acos(Math.max(-1, Math.min(1, dot(din, inward)))) / rad; if ((din[0] * inward[1] - din[1] * inward[0]) < 0) ang = -ang;
+       i = Math.max(28, Math.min(75, Math.round(Math.abs(ang)))); draw(); };
+     sv.onpointerdown = e => { sv.setPointerCapture(e.pointerId); grab(e); sv.onpointermove = grab; };
+     sv.onpointerup = () => sv.onpointermove = null;
+     draw();
+   } },
+ { id:'two', name:'Two students', sub:'Riya and Aman disagree. Who gets full marks: one of them, or neither?', does:'judges two worked answers', teaches:'the two most common mistakes, side by side', fits:'any question with two classic errors', build:'small', from:'Class 10 · resistors in parallel',
+   render(el){
+     el.innerHTML = shell(`<span class="tag">Part (a): find R</span><div class="two"><div class="st"><div class="who">Riya</div><div class="hw sm">R = 4 + 6 + 12</div><div class="hw sm">R = 22 Ω</div></div><div class="st"><div class="who">Aman</div><div class="hw sm">1/R = 1/4 + 1/6 + 1/12</div><div class="hw sm">= ½, so R = ½ Ω</div></div></div><div id="fx"></div>`,
+       'Riya aur Aman ke answers alag hain. Kisko poore marks milenge?', `<div class="lab">Tap one</div><div class="row">${['Riya','Aman','Neither'].map(v => `<button class="op" type="button" data-v="${v}">${v}</button>`).join('')}</div>`);
+     const fb = { Riya:['Riya ne seedha jod diya: wo series ka rule hai. Parallel me reciprocal add hote hain. Phir socho.','no','Not Riya'], Aman:['Aman ka 1/R sahi hai, par last step dekho: 1/R = ½ to R kya hoga? Phir socho.','no','Not Aman'], Neither:['Riya ne series ki tarah joda, aur Aman flip karna bhool gaya. Sahi answer R = 2 Ω hai.','ok','Well caught!'] };
+     $$('[data-v]', el).forEach(b => b.onclick = () => { const f = fb[b.dataset.v]; b.classList.add(f[1]); if (f[1] === 'no') shake(b); say($('.sb', el), f[0], f[1], f[2]); if (f[1] === 'ok') $('#fx', el).innerHTML = line('1/R = ½  →  R = 2 Ω ✓', 'g'); });
+   } },
+ { id:'sort', name:'Given or asked?', sub:'Sort the pieces of the question into two boxes before solving.', does:'reads the question actively', teaches:'stops “answered the wrong thing” (the prism trap)', fits:'long questions; trap words', build:'small', from:'Class 12 · prism, minimum deviation',
+   render(el){
+     const C = [['equilateral prism', 'g'], ['angle of deviation', 'a'], ['i = e', 'g'], ['each = ¾ of A', 'g']]; let sel = null, left = C.length;
+     el.innerHTML = shell(`<div class="qtext">A ray passes through an equilateral glass prism so that the angle of incidence equals the angle of emergence, and each is ¾ of the angle of the prism. Find the angle of deviation.</div>`,
+       'Solve karne se pehle sort karo: kya diya hai, aur kya poocha hai?', `<div class="lab">Tap a card, then its box</div><div class="row">${C.map((c, i) => `<button class="chip" type="button" data-i="${i}">${c[0]}</button>`).join('')}</div><div class="bins"><button class="bin" type="button" data-b="g"><span>Given</span></button><button class="bin" type="button" data-b="a"><span>To find</span></button></div>`);
+     $$('[data-i]', el).forEach(b => b.onclick = () => { $$('.chip', el).forEach(x => x.classList.remove('sel')); sel = b; b.classList.add('sel'); $$('.bin', el).forEach(x => x.classList.add('ready')); });
+     $$('[data-b]', el).forEach(bin => bin.onclick = () => {
+       if (!sel) return; const c = C[+sel.dataset.i], sb = $('.sb', el);
+       if (c[1] !== bin.dataset.b) { shake(sel); say(sb, c[1] === 'a' ? 'Ye question ne diya nahi, poocha hai: “Find the angle of deviation”. Phir socho.' : 'Ye to question ne bataya hai. Phir dekho.', 'no', 'Other box'); return; }
+       sel.classList.remove('sel'); sel.classList.add('ok'); bin.appendChild(sel); sel.onclick = null; sel = null; $$('.bin', el).forEach(x => x.classList.remove('ready'));
+       if (--left === 0) say(sb, 'Sirf ek cheez poochi hai: deviation. 45° par ruk gaye to marks gaye, kyunki 45° to i hai.', 'ok', 'Sorted!'); else say(sb, 'Haan. Agla card?', '');
+     });
+   } },
+ { id:'bet', name:'Bet your confidence', sub:'Choose an answer, then how sure you are. Sure and right: double XP. Sure and wrong: Sir notices.', does:'commits to a confidence level', teaches:'knowing what you know', fits:'any mcq; best on formulas students half-remember', build:'small', from:'Class 12 · prism, minimum deviation',
+   render(el){
+     let pick = null, xp = 0; const O = [['δ = i + e', 0], ['δ = i + e − A', 1], ['δ = (n − 1) A', 0]], B = [['Sure', 2], ['Think so', 1], ['Guessing', .5]];
+     el.innerHTML = shell(`<span class="tag">Which relation gives δ for a prism?</span>${line('i = e = 45°,  A = 60°', 'sm')}`, 'Answer chuno, phir batao kitne sure ho. Pakka sahi to double XP!',
+       `<span class="xp" id="xp">0 XP</span><div class="row">${O.map((o, i) => `<button class="op h" type="button" data-o="${i}">${o[0]}</button>`).join('')}</div><div class="lab">How sure are you?</div><div class="row">${B.map((b, i) => `<button class="op" type="button" data-b="${i}">${b[0]}</button>`).join('')}</div>`);
+     $$('[data-o]', el).forEach(b => b.onclick = () => { $$('[data-o]', el).forEach(x => x.classList.remove('sel', 'no')); b.classList.add('sel'); pick = +b.dataset.o; });
+     $$('[data-b]', el).forEach(b => b.onclick = () => {
+       const sb = $('.sb', el); if (pick == null) { say(sb, 'Pehle ek answer chuno.', ''); return; } const [nm, k] = B[+b.dataset.b], ok = O[pick][1];
+       if (ok) { xp += 10 * k; say(sb, `Andar ke do angles ka sum hamesha A hota hai, isliye δ = i + e − A. ${k === 2 ? 'Aur tum pakka the: double XP!' : k === 1 ? 'Agli baar pakka bolo!' : 'Guess sahi nikla, par formula yaad rakho.'}`, 'ok', `+${10 * k} XP`); $$('[data-o]', el)[pick].classList.add('ok'); }
+       else { shake(b); $$('[data-o]', el)[pick].classList.add('no'); say(sb, k === 2 ? 'Itna pakka? Prism ka angle A kahan gaya? Phir socho.' : 'Prism ka angle A bhi formula me aata hai. Phir socho.', 'no', k === 2 ? 'Over-confident!' : 'Not quite'); }
+       $('#xp', el).textContent = xp + ' XP';
+     });
+   } },
+ { id:'lightning', name:'Lightning round', sub:'A quick true-or-false recap at the end: swipe right for true, left for false.', does:'recalls fast against a timer', teaches:'the key facts, one last time', fits:'the end of any lesson', build:'medium', from:'Both lessons',
+   render(el){
+     const Q = [['In parallel, every resistor gets the full battery voltage.', true], ['Adding a resistor in parallel increases the total resistance.', false], ['At minimum deviation, i = e.', true], ['For a prism, δ = i + e.', false]];
+     let k = 0, score = 0, t0 = 0, raf = 0, over = false;
+     el.innerHTML = shell(`<span class="tag">20 seconds</span><div class="timer"><i id="tm"></i></div><div class="deck" id="dk"></div>`, 'Chalo, 20 second me 4 sawaal. Sahi ho to right swipe, galat ho to left!',
+       `<div class="row"><button class="op" type="button" data-a="0">✗ False</button><button class="op" type="button" data-a="1">✓ True</button></div><button class="ghost" type="button" data-r>Play again</button>`);
+     const dk = $('#dk', el), sb = $('.sb', el);
+     const show = () => { dk.innerHTML = Q.slice(k, k + 2).reverse().map((q, j, a) => `<div class="cardx${j === 0 && a.length > 1 ? ' back' : ''}">${q[0]}</div>`).join('') || `<div class="cardx">${score} / ${Q.length}</div>`; const c = dk.lastElementChild; if (k < Q.length) drag(c); };
+     const tick = () => { if (!t0) return; const f = Math.max(0, 1 - (performance.now() - t0) / 20000); $('#tm', el).style.width = f * 100 + '%'; if (f <= 0) return end('Time up!'); raf = requestAnimationFrame(tick); };
+     const end = h => { over = true; cancelAnimationFrame(raf); say(sb, score === Q.length ? 'Sab sahi! Ye chaar baatein ab pakki.' : `Score ${score}/${Q.length}. Jo galat hue, unhe ek baar lesson me phir dekh lo.`, score === Q.length ? 'ok' : 'no', h); k = Q.length; show(); };
+     const answer = (v, dir) => { if (over || k >= Q.length) return; if (!t0) { t0 = performance.now(); tick(); } const ok = v === Q[k][1]; score += ok ? 1 : 0;
+       say(sb, ok ? ['Sahi!', 'Bilkul!', 'Haan!', 'Wah!'][k] : 'Nahi: ' + (Q[k][1] ? 'ye sach hai.' : 'ye galat hai.'), ok ? 'ok' : 'no');
+       const c = dk.lastElementChild; c.style.transform = `translateX(${dir * 140}%) rotate(${dir * 18}deg)`; c.style.opacity = 0; k++; setTimeout(() => k >= Q.length ? end('Done!') : show(), 260); };
+     function drag(c) { let x0 = null; c.onpointerdown = e => { x0 = e.clientX; c.setPointerCapture(e.pointerId); c.style.transition = 'none'; };
+       c.onpointermove = e => { if (x0 == null) return; const dx = e.clientX - x0; c.style.transform = `translateX(${dx}px) rotate(${dx / 14}deg)`; };
+       c.onpointerup = e => { if (x0 == null) return; const dx = e.clientX - x0; x0 = null; c.style.transition = ''; if (Math.abs(dx) > 70) answer(dx > 0, Math.sign(dx)); else c.style.transform = ''; }; }
+     $$('[data-a]', el).forEach(b => b.onclick = () => answer(b.dataset.a === '1', b.dataset.a === '1' ? 1 : -1));
+     $('[data-r]', el).onclick = () => { k = 0; score = 0; t0 = 0; over = false; $('#tm', el).style.width = '100%'; say(sb, 'Phir se! 20 second, 4 sawaal.', ''); show(); };
+     show();
+   } },
+];
+
+const card = d => `<section class="demo" id="${d.id}"><div class="dh"><h2>${d.name}<small>${d.sub}</small></h2><button class="like" type="button" data-like="${d.id}" aria-pressed="${!!likes[d.id]}">${likes[d.id] ? 'Liked' : 'I like this'}</button></div><div data-stage></div>`
+  + `<div class="meta"><span><b>Teaches:</b> ${d.teaches}</span><span><b>Fits:</b> ${d.fits}</span><span><b>From:</b> ${d.from} · build: ${d.build}</span></div><button class="ghost" type="button" data-reset="${d.id}">Reset</button></section>`;
+$('#demos').innerHTML = D.map(card).join('');
+$('#tb').innerHTML = D.map(d => `<tr><td>${d.name}</td><td>${d.does}</td><td>${d.teaches}</td><td>${d.fits}</td><td>${d.build}</td></tr>`).join('');
+const nav = () => $('#nav').innerHTML = D.map(d => `<a href="#${d.id}" class="${likes[d.id] ? 'liked' : ''}">${d.name}</a>`).join('');
+const mount = d => { const st = $(`#${d.id} [data-stage]`); try { d.render(st); } catch (e) { st.textContent = 'This demo could not start.'; } };
+D.forEach(mount); nav();
+document.addEventListener('click', e => {
+  const l = e.target.closest('[data-like]'); if (l) { const id = l.dataset.like; likes[id] = !likes[id]; l.setAttribute('aria-pressed', likes[id]); l.textContent = likes[id] ? 'Liked' : 'I like this'; try { localStorage.setItem(LS, JSON.stringify(likes)); } catch (x) {} nav(); }
+  const r = e.target.closest('[data-reset]'); if (r) mount(D.find(d => d.id === r.dataset.reset));
+});
+$('#copy').onclick = async () => { const p = D.filter(d => likes[d.id]).map(d => d.name); const txt = p.length ? 'My picks: ' + p.join(', ') : '';
+  if (!txt) { $('#cmsg').textContent = 'Tap “I like this” on a few first.'; return; }
+  try { await navigator.clipboard.writeText(txt); $('#cmsg').textContent = 'Copied: ' + p.join(', '); } catch (x) { $('#cmsg').textContent = txt; } };
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "lesson": "c12-eco-national-income-02",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "examine"
+  ],
+  [
+   "s03",
+   "sort"
+  ],
+  [
+   "s06",
+   "mcq"
+  ],
+  [
+   "s07",
+   "tiles"
+  ],
+  [
+   "s08",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:examine A:sort T T A:mcq A:tiles A:mcq",
+ "speech_minutes": 6.7,
+ "clips": 35
+}

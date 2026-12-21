@@ -1,0 +1,17 @@
+{
+ "lesson": "c12-tir-three-liquids-01",
+ "chapter": "Ray Optics",
+ "compared_with": [
+  "c10-electricity-parallel-01",
+  "c12-lens-real-double-01",
+  "c12-prism-min-deviation-01",
+  "c12-tir-bulb-tank-01"
+ ],
+ "pattern": "T A:sort T A:tiles A:two",
+ "errors": [],
+ "warnings": [
+  "variety: s02: device \"why\" does not usually suit a sort ask (suits mcq)",
+  "variety: sort asks are in 2 of 5 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
+  "variety: two asks are in 2 of 5 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
+ ]
+}

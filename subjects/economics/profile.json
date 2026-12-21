@@ -1,0 +1,232 @@
+{
+ "name": "Economics",
+ "code": "eco",
+ "class": 12,
+ "teacher": {
+  "role": "Economics teacher who starts from a small everyday story (a farmer, a mill and a bakery; a bank; a household budget), then writes the formula in words, puts the figures in, and ends every answer with its unit or its verdict",
+  "terms": "economics terms said the way Indian commerce teachers say them: G D P at market price, N N P at factor cost, net factor income from abroad, depreciation, net indirect taxes, value added, intermediate consumption, M P C, M P S, multiplier, repo rate, C R R, fiscal deficit, balance of payments; amounts the Indian way with the unit (saat sau crore, pachaas hazaar rupaye), never 'million'",
+  "scene": "ticking the items of a data table one by one and writing a formula in words on the board"
+ },
+ "screen": {
+  "auto_fractions": false
+ },
+ "formats": {
+  "numerical": {
+   "marks_on": [
+    "write",
+    "point",
+    "table",
+    "reveal"
+   ]
+  }
+ },
+ "length": {
+  "1": [
+   40,
+   100,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "fit": [
+   "sort",
+   "mcq",
+   "tiles",
+   "catch",
+   "order",
+   "examine",
+   "two",
+   "lightning",
+   "pick",
+   "slider",
+   "estimate"
+  ],
+  "avoid": [
+   "circuit",
+   "aim"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "\\bRs\\.?\\s?\\d|\\bINR\\b",
+   "write the rupee sign and a space, as CBSE prints it: ₹ 550 crore"
+  ],
+  [
+   "₹\\d",
+   "leave a space after the rupee sign: ₹ 550 crore, ₹ 1,20,000"
+  ],
+  [
+   "(?<![\\d,])\\d{1,3},\\d{3},\\d{3}(?![\\d,])|(?<![\\d,])\\d{3},\\d{3}(?![\\d,])",
+   "Indian commas: 1,20,000 and 2,50,000, never 120,000 or 1,200,000"
+  ],
+  [
+   "\\d\\s?(?:crs?|Crs?)\\b\\.?|\\b\\d[\\d,.]*\\s?(?:lacs?|L)\\b",
+   "write the unit in full, as the paper's table heading does: ₹ 550 crore, ₹ 40 lakh"
+  ],
+  [
+   "\\d\\s?/-",
+   "no '/-' after an amount: ₹ 5,000"
+  ],
+  [
+   "\\b(?:GDP|GNP|NDP|NNP|GVA|NVA|GNDI|NNDI)\\s?(?:MP|FC|mp|fc)\\b",
+   "make MP and FC a subscript with an underscore: GDP_MP, NNP_FC, NVA_FC"
+  ],
+  [
+   "\\b[Dd]elta\\s?[A-Z]\\b|\\bd[YCIS]\\s?/\\s?d[YCIS]\\b",
+   "write a change with the symbol Δ: ΔY, ΔC, and the ratio as {ΔC/ΔY}"
+  ],
+  [
+   "\\d\\s-\\s\\d|=\\s?-\\d",
+   "use the minus sign − in a working, not a hyphen: 700 − 150"
+  ],
+  [
+   "\\d\\s?[xX*]\\s?\\d",
+   "use × for multiply: {840/120} × 100"
+  ],
+  [
+   "\\d\\s+%",
+   "no space before the percent sign: 10%"
+  ],
+  [
+   "->|=>",
+   "write the arrow as one character → (or the words 'leads to')"
+  ],
+  [
+   "\\bAns\\b\\s?[.:\\-]|\\bSol\\b\\s?[.:\\-]",
+   "write the full word: 'Answer:'"
+  ],
+  [
+   "\\b(?:b/w|w/o|w\\.r\\.t\\.?)(?![A-Za-z])",
+   "write the words in full: between, without, with respect to"
+  ],
+  [
+   "\\b[Dd]efecit\\b|\\b[Dd]epriciation\\b|\\b[Mm]ultiplyer\\b|\\b[Pp]ropencity\\b|\\b[Ss]ubsidary\\b|\\bKeynsian\\b|\\bKeynesion\\b",
+   "spell the term as NCERT does: deficit, depreciation, multiplier, propensity, subsidy, Keynesian"
+  ],
+  [
+   "\\b(?:[Ll]iberalization|[Pp]rivatization|[Gg]lobalization|[Ii]nformalization|[Cc]asualization)\\b",
+   "NCERT's spelling has an s: Liberalisation, Privatisation, Globalisation, Informalisation, Casualisation"
+  ]
+ ],
+ "patterns": {
+  "definition-or-statement": {
+   "format": "points",
+   "note": "21.8%: 'state / explain any two'. Term first (it earns ½), then its meaning in one or two sentences, one example at most; exactly as many points as asked. At 1 mark it is an MCQ: format mcq."
+  },
+  "direct-fact": {
+   "format": "mcq",
+   "note": "14.6%: a one-line MCQ or fill in the blank, often with statements (i) to (iv) and options that combine them. Judge each statement in a few words, then 'Answer: (D) full text of the option'."
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "11.1%: Assertion and Reason, or Statement 1 and Statement 2, 146 of 197 at 1 mark. Check each on its own; the Link step only when both are true and the paper says Assertion and Reason."
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "10.4%: 'why', 'how will a rise in repo rate affect...'. A cause-and-effect chain, one link per point, in order, ending on the variable the question names (Aggregate Demand, money supply, exchange rate)."
+  },
+  "multi-step-numerical": {
+   "format": "numerical",
+   "note": "8.8%, 90 of 155 in National Income: a data table in the question, some items not needed. Given and To find, the formula in words (with item numbers), one substitution line, the answer with ₹ and the table's unit; ½ mark a line in CBSE's scheme."
+  },
+  "formula-numerical": {
+   "format": "numerical",
+   "note": "6.4%: one formula (Real GDP, GDP deflator, MPC, multiplier, equilibrium income). Formula, substitution, answer with its unit; a ratio has no unit. At 1 mark it is an MCQ: format mcq with the working in two lines."
+  },
+  "identify-from-case": {
+   "format": "case",
+   "note": "5.9%: a short case or news line; name the concept first, alone (revenue or capital receipt, autonomous or accommodating, type of deficit), then the reason in the case's words. At 1 mark: format mcq."
+  },
+  "situation-application": {
+   "format": "case",
+   "note": "5.5%: 'how is it treated in national income', a debate between two students, a household's incomes to classify. Verdict first for each item (included / not included, factor / transfer), then one reason; one point per item."
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "4.6%: a compare table with 'Basis' as the first column, one basis per mark, an example in the last row (CBSE's scheme joins the two halves with 'whereas')."
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "4.0%: a table of India, China and Pakistan, a chart of workers by sector, a schedule or a curve to read. Quote the figures with their units in every point; a comparison without figures earns nothing."
+  },
+  "opinion-or-evaluation": {
+   "format": "points",
+   "note": "2.8%: 'defend or refute', 'do you agree', 'justify'. The verdict alone on the first line with its mark ('The given statement is refuted.'), then one reason per mark, each with an example or a figure."
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "1.2%, mostly Money and Banking: 'if the bank rate is increased...'. The direction first (rises, falls, no change), then the chain that leads to it."
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "1.2%: the 6-mark passage of each section (split 1 + 2 + 3 or 1 + 1 + 4). Answer part by part with its label; use the passage's figures and words, then the textbook idea."
+  },
+  "procedure-or-format": {
+   "format": "table",
+   "note": "1.1%: deposit (credit) creation and the working of the multiplier as a table of rounds with a total row, then one line with the formula: Money multiplier = {1/LRR}, K = {1/1 − MPC}."
+  },
+  "standard-derivation-or-proof": {
+   "format": "derivation",
+   "note": "0.5%, Income and Employment: the saving function from the consumption function, or S = I from AD = AS. One line per step with the reason beside it; the diagram is part of the answer."
+  },
+  "standard-diagram": {
+   "format": "diagram",
+   "note": "0.1%: 'show the inflationary gap using a well-labelled diagram'. The figure is computed in Python: axes named, 45° line, AD curves, the gap marked at full employment output; then the measures asked for as points."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "National Income and Related Aggregates"
+  },
+  {
+   "n": 2,
+   "name": "Money and Banking"
+  },
+  {
+   "n": 3,
+   "name": "Determination of Income and Employment"
+  },
+  {
+   "n": 4,
+   "name": "Government Budget and the Economy"
+  },
+  {
+   "n": 5,
+   "name": "Balance of Payments"
+  },
+  {
+   "n": 6,
+   "name": "Indian Economy on the Eve of Independence"
+  },
+  {
+   "n": 7,
+   "name": "Indian Economy 1950-1990"
+  },
+  {
+   "n": 8,
+   "name": "Liberalisation, Privatisation and Globalisation: An Appraisal"
+  },
+  {
+   "n": 9,
+   "name": "Human Capital Formation in India"
+  },
+  {
+   "n": 10,
+   "name": "Rural Development"
+  },
+  {
+   "n": 11,
+   "name": "Employment: Growth, Informalisation and Other Issues"
+  },
+  {
+   "n": 12,
+   "name": "Environment and Sustainable Development"
+  },
+  {
+   "n": 13,
+   "name": "Comparative Development Experiences of India and its Neighbours"
+  }
+ ]
+}

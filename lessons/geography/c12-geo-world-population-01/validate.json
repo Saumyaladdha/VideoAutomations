@@ -1,0 +1,24 @@
+{
+ "lesson": "c12-geo-world-population-01",
+ "errors": [],
+ "warnings": [
+  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "estimate"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s04",
+   "pick"
+  ]
+ ],
+ "pattern": "T A:estimate A:mcq A:pick T",
+ "speech_minutes": 2.9,
+ "clips": 19
+}

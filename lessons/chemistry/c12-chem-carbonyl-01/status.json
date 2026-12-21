@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:21:00",
+  "note": "chemistry.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:20",
+  "note": "0 errors, 1 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:16:49",
+  "note": "2 peers, 0 errors, 0 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:54",
+  "note": "27 clips, 55 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:20:34",
+  "note": "27 of 27 clips, 382 s"
+ },
+ "speech": {
+  "state": "needs-review",
+  "at": "2026-12-16T18:12:23",
+  "note": "0 wrong, 18 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:40:08",
+  "note": "4:40.30 · 16.1 MB · 16 voice clips · 6 answers · 1 warnings (see c12-chem-carbonyl-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:41:47",
+  "note": "0 errors, 1 warnings"
+ }
+}

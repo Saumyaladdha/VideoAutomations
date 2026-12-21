@@ -1,0 +1,11 @@
+{
+ "lesson": "c12-math-determinants-01",
+ "chapter": "Determinants",
+ "compared_with": [
+  "c12-math-integrals-01",
+  "c12-math-vectors-01"
+ ],
+ "pattern": "T A:estimate A:mcq T A:tiles T A:mcq T A:pick A:mcq",
+ "errors": [],
+ "warnings": []
+}

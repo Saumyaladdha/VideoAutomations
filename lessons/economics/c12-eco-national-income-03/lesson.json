@@ -1,0 +1,1288 @@
+{
+ "id": "c12-eco-national-income-03",
+ "class": 12,
+ "subject": "Economics",
+ "chapter": "National Income and Related Aggregates",
+ "topic": "Expenditure method precautions; GDP as an index of welfare",
+ "title": "Higher GDP, more per head?",
+ "marks": 6,
+ "pattern": "opinion-or-evaluation",
+ "format": "points",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "real-life",
+  "opening": "real-scene-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "what-if-challenge"
+ },
+ "question": {
+  "text": "(i) Explain [[two|any two precautions]] to be adopted while estimating National Income by [[exp|Expenditure method]]. (3)\n(ii) \"Higher Gross Domestic Product (GDP) [[alw|always]] means higher [[pc|per capita availability]] of goods in the economy.\" [[dor|Defend or refute]] the given statement as the [[wel|index of welfare]] of the people of that country. (3)"
+ },
+ "hook": {
+  "title": "Class 12 · National Income · 6 marks",
+  "text": "You are the officer adding up the nation's spending. What will you count?"
+ },
+ "intro": [
+  {
+   "hi": "Aaj tum national income officer ho, aur tumhari desk par poore saal ke spending ke bills aaye hain.",
+   "dev": "आज तुम नेशनल इनकम ऑफ़िसर हो, और तुम्हारी डेस्क पर पूरे साल के स्पेंडिंग के बिल्स आए हैं।",
+   "en": "Today you are the national income officer, and the whole year's spending bills have landed on your desk."
+  }
+ ],
+ "figures": {
+  "desk": "<svg viewBox=\"0 0 400 194\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"You, the officer, with three bills: a family buys a car, a car maker buys tyres, an old-age pension; a leader says GDP is up so everyone has more\"><g data-p=\"you\"><circle class=\"ln s1 f1 dep\" cx=\"74\" cy=\"32\" r=\"20\"/><path class=\"ln s1 f1\" d=\"M36 100C36 70 52 58 74 58C96 58 112 70 112 100Z\"/><text class=\"lb sm t1\" x=\"74\" y=\"120\" text-anchor=\"middle\">You: the officer</text></g><g data-p=\"ledger\"><rect class=\"ln s7 f7\" x=\"10\" y=\"130\" width=\"130\" height=\"54\" rx=\"6\"/><text class=\"lb sm\" x=\"75\" y=\"152\" text-anchor=\"middle\">Total spending</text><text class=\"lb sm t7\" x=\"75\" y=\"174\" text-anchor=\"middle\">(expenditure)</text></g><g data-p=\"b_car\" data-pick=\"car\"><rect class=\"ln s6 f6\" x=\"166\" y=\"6\" width=\"226\" height=\"40\" rx=\"7\"/><path class=\"ln s6\" d=\"M176 36V28L182 20H198L204 28V36Z\"/><circle class=\"ln s6\" cx=\"182\" cy=\"38\" r=\"3.5\"/><circle class=\"ln s6\" cx=\"198\" cy=\"38\" r=\"3.5\"/><text class=\"lb t6\" x=\"212\" y=\"33\">Family buys a car</text><rect x=\"166\" y=\"6\" width=\"226\" height=\"40\" fill=\"transparent\"/></g><g data-p=\"b_tyre\" data-pick=\"tyre\"><rect class=\"ln s2 f2\" x=\"166\" y=\"52\" width=\"226\" height=\"40\" rx=\"7\"/><circle class=\"ln s2 bold\" cx=\"190\" cy=\"74\" r=\"12\"/><circle class=\"ln s2\" cx=\"190\" cy=\"74\" r=\"4.5\"/><text class=\"lb t2\" x=\"212\" y=\"79\">Car maker buys tyres</text><rect x=\"166\" y=\"52\" width=\"226\" height=\"40\" fill=\"transparent\"/></g><g data-p=\"b_pen\" data-pick=\"pen\"><rect class=\"ln s5 f5\" x=\"166\" y=\"98\" width=\"226\" height=\"40\" rx=\"7\"/><rect class=\"ln s5\" x=\"177\" y=\"110\" width=\"26\" height=\"20\" rx=\"2\"/><path class=\"ln s5 thin\" d=\"M177 110L190 122L203 110\"/><text class=\"lb t5\" x=\"212\" y=\"125\">Old-age pension paid</text><rect x=\"166\" y=\"98\" width=\"226\" height=\"40\" fill=\"transparent\"/></g><g data-p=\"claim\"><circle class=\"ln s4 f4\" cx=\"172\" cy=\"152\" r=\"10\"/><path class=\"ln s4 f4\" d=\"M157 186C157 170 162 164 172 164C182 164 187 170 187 186Z\"/><path class=\"ln s4 f8\" d=\"M206 144H392V186H220L196 184L208 174Z\" /><text class=\"lb sm\" x=\"299\" y=\"161\" text-anchor=\"middle\">“GDP is up, so everyone</text><text class=\"lb sm\" x=\"299\" y=\"179\" text-anchor=\"middle\">has more goods!”</text></g><g data-p=\"added\"><path class=\"ln flow3 bold\" d=\"M166 26C146 26 150 110 132 128\"/><text class=\"lb t3\" x=\"146\" y=\"84\" text-anchor=\"middle\">✓</text></g></svg>",
+  "chain": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tyre maker sells tyres to car maker, car maker sells car to family; government pays a teacher a salary for classes, and an old person a pension with nothing in return\"><g data-p=\"tmaker\"><rect class=\"ln s2 f2\" x=\"8\" y=\"22\" width=\"100\" height=\"36\" rx=\"7\"/><text class=\"lb t2\" x=\"58\" y=\"46\" text-anchor=\"middle\">Tyre maker</text></g><g data-p=\"cmaker\"><rect class=\"ln s6 f6\" x=\"150\" y=\"22\" width=\"100\" height=\"36\" rx=\"7\"/><text class=\"lb t6\" x=\"200\" y=\"46\" text-anchor=\"middle\">Car maker</text></g><g data-p=\"family\"><rect class=\"ln s3 f3\" x=\"292\" y=\"22\" width=\"100\" height=\"36\" rx=\"7\"/><text class=\"lb t3\" x=\"342\" y=\"46\" text-anchor=\"middle\">Family</text></g><g data-p=\"a1\"><path class=\"ln s2\" d=\"M110.0 40.0L139.0 40.0\"/><path class=\"t2\" d=\"M148.0 40.0L139.0 45.0L139.0 35.0Z\"/><text class=\"lb sm t2\" x=\"129\" y=\"16\" text-anchor=\"middle\">tyres</text></g><g data-p=\"a2\"><path class=\"ln s6\" d=\"M252.0 40.0L281.0 40.0\"/><path class=\"t6\" d=\"M290.0 40.0L281.0 45.0L281.0 35.0Z\"/><g data-p=\"a2lbl\"><text class=\"lb sm t6\" x=\"271\" y=\"16\" text-anchor=\"middle\">car</text></g></g><g data-p=\"a2in\"><text class=\"lb sm t6\" x=\"271\" y=\"16\" text-anchor=\"middle\">car (tyres inside)</text></g><g data-p=\"twice\"><path class=\"ln s4 dash\" d=\"M58 60V68H342V60\"/><text class=\"lb r\" x=\"200\" y=\"86\" text-anchor=\"middle\">Add the tyres too: counted twice ✗</text></g><g data-p=\"govt\"><rect class=\"ln s1 f1\" x=\"8\" y=\"96\" width=\"84\" height=\"86\" rx=\"8\"/><text class=\"lb t1\" x=\"50\" y=\"145\" text-anchor=\"middle\">Govt</text></g><g data-p=\"teacher\"><rect class=\"ln s8 f8\" x=\"292\" y=\"96\" width=\"100\" height=\"36\" rx=\"7\"/><text class=\"lb t8\" x=\"342\" y=\"120\" text-anchor=\"middle\">Teacher</text></g><g data-p=\"sal\"><path class=\"ln s1\" d=\"M94.0 103.0L281.0 103.0\"/><path class=\"t1\" d=\"M290.0 103.0L281.0 108.0L281.0 98.0Z\"/><text class=\"lb sm t1\" x=\"150\" y=\"120\" text-anchor=\"middle\">₹ salary</text></g><g data-p=\"cls\"><path class=\"ln s8 dash\" d=\"M290.0 126.0L103.0 126.0\"/><path class=\"t8\" d=\"M94.0 126.0L103.0 121.0L103.0 130.9Z\"/><text class=\"lb sm t8\" x=\"240\" y=\"120\" text-anchor=\"middle\">classes</text></g><g data-p=\"old\"><rect class=\"ln s5 f5\" x=\"292\" y=\"146\" width=\"100\" height=\"36\" rx=\"7\"/><text class=\"lb t5\" x=\"342\" y=\"170\" text-anchor=\"middle\">Old person</text></g><g data-p=\"pen\"><path class=\"ln s5\" d=\"M94.0 156.0L281.0 156.0\"/><path class=\"t5\" d=\"M290.0 156.0L281.0 160.9L281.0 151.1Z\"/><text class=\"lb sm t5\" x=\"192\" y=\"150\" text-anchor=\"middle\">₹ old-age pension</text></g><g data-p=\"none\"><path class=\"ln s4 dash\" d=\"M290 174H100\"/><text class=\"lb sm r\" x=\"192\" y=\"192\" text-anchor=\"middle\">nothing in return</text></g></svg>",
+  "share": "<svg viewBox=\"0 0 400 188\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"This year GDP 100 and people 100, each gets 1; next year GDP 105 and people 107, each gets about 0.98\"><g data-p=\"y0\"><text class=\"lb b\" x=\"98\" y=\"18\" text-anchor=\"middle\">This year</text><path class=\"ln thin\" d=\"M16 136H182\"/></g><g data-p=\"g0\"><rect class=\"ln s7 f7\" x=\"34\" y=\"51.0\" width=\"52\" height=\"85.0\"/><text class=\"lb t7\" x=\"60\" y=\"45.0\" text-anchor=\"middle\">100</text><text class=\"lb sm t7\" x=\"60\" y=\"153\" text-anchor=\"middle\">GDP</text></g><g data-p=\"p0\"><rect class=\"ln s1 f1\" x=\"112\" y=\"51.0\" width=\"52\" height=\"85.0\"/><text class=\"lb t1\" x=\"138\" y=\"45.0\" text-anchor=\"middle\">100</text><text class=\"lb sm t1\" x=\"138\" y=\"153\" text-anchor=\"middle\">People</text></g><g data-p=\"y1\"><text class=\"lb b\" x=\"296\" y=\"18\" text-anchor=\"middle\">Next year</text><path class=\"ln thin\" d=\"M214 136H380\"/></g><g data-p=\"g1\"><rect class=\"ln s7 f7\" x=\"232\" y=\"46.8\" width=\"52\" height=\"89.2\"/><text class=\"lb t7\" x=\"258\" y=\"40.75\" text-anchor=\"middle\">105</text><text class=\"lb sm t7\" x=\"258\" y=\"153\" text-anchor=\"middle\">GDP</text><text class=\"lb sm t7\" x=\"258\" y=\"68.75\" text-anchor=\"middle\">+5%</text></g><g data-p=\"p1\"><rect class=\"ln s1 f1\" x=\"310\" y=\"45.0\" width=\"52\" height=\"91.0\"/><text class=\"lb t1\" x=\"336\" y=\"39.05\" text-anchor=\"middle\">107</text><text class=\"lb sm t1\" x=\"336\" y=\"153\" text-anchor=\"middle\">People</text><text class=\"lb sm t1\" x=\"336\" y=\"67.05\" text-anchor=\"middle\">+7%</text></g><g data-p=\"h0\"><text class=\"lb t3\" x=\"98\" y=\"178\" text-anchor=\"middle\">Each gets 1</text></g><g data-p=\"hq\"><text class=\"lb\" x=\"296\" y=\"178\" text-anchor=\"middle\">Each gets ?</text></g><g data-p=\"h1\"><text class=\"lb r\" x=\"296\" y=\"178\" text-anchor=\"middle\">105 ÷ 107 ≈ 0.98 ↓</text></g></svg>",
+  "village": "<svg viewBox=\"0 0 400 198\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A village of 100 homes; income rose by 10 lakh rupees, 99 homes the same, the average per home rose by 10,000 rupees, one home got all of it\"><g data-p=\"homes\" class=\"ln thin s1 f1\"><path d=\"M12 37V30L18.5 24L25 30V37Z\"/><path d=\"M29 37V30L35.5 24L42 30V37Z\"/><path d=\"M46 37V30L52.5 24L59 30V37Z\"/><path d=\"M63 37V30L69.5 24L76 30V37Z\"/><path d=\"M80 37V30L86.5 24L93 30V37Z\"/><path d=\"M97 37V30L103.5 24L110 30V37Z\"/><path d=\"M114 37V30L120.5 24L127 30V37Z\"/><path d=\"M131 37V30L137.5 24L144 30V37Z\"/><path d=\"M148 37V30L154.5 24L161 30V37Z\"/><path d=\"M12 54V47L18.5 41L25 47V54Z\"/><path d=\"M29 54V47L35.5 41L42 47V54Z\"/><path d=\"M46 54V47L52.5 41L59 47V54Z\"/><path d=\"M63 54V47L69.5 41L76 47V54Z\"/><path d=\"M80 54V47L86.5 41L93 47V54Z\"/><path d=\"M97 54V47L103.5 41L110 47V54Z\"/><path d=\"M114 54V47L120.5 41L127 47V54Z\"/><path d=\"M131 54V47L137.5 41L144 47V54Z\"/><path d=\"M148 54V47L154.5 41L161 47V54Z\"/><path d=\"M165 54V47L171.5 41L178 47V54Z\"/><path d=\"M12 71V64L18.5 58L25 64V71Z\"/><path d=\"M29 71V64L35.5 58L42 64V71Z\"/><path d=\"M46 71V64L52.5 58L59 64V71Z\"/><path d=\"M63 71V64L69.5 58L76 64V71Z\"/><path d=\"M80 71V64L86.5 58L93 64V71Z\"/><path d=\"M97 71V64L103.5 58L110 64V71Z\"/><path d=\"M114 71V64L120.5 58L127 64V71Z\"/><path d=\"M131 71V64L137.5 58L144 64V71Z\"/><path d=\"M148 71V64L154.5 58L161 64V71Z\"/><path d=\"M165 71V64L171.5 58L178 64V71Z\"/><path d=\"M12 88V81L18.5 75L25 81V88Z\"/><path d=\"M29 88V81L35.5 75L42 81V88Z\"/><path d=\"M46 88V81L52.5 75L59 81V88Z\"/><path d=\"M63 88V81L69.5 75L76 81V88Z\"/><path d=\"M80 88V81L86.5 75L93 81V88Z\"/><path d=\"M97 88V81L103.5 75L110 81V88Z\"/><path d=\"M114 88V81L120.5 75L127 81V88Z\"/><path d=\"M131 88V81L137.5 75L144 81V88Z\"/><path d=\"M148 88V81L154.5 75L161 81V88Z\"/><path d=\"M165 88V81L171.5 75L178 81V88Z\"/><path d=\"M12 105V98L18.5 92L25 98V105Z\"/><path d=\"M29 105V98L35.5 92L42 98V105Z\"/><path d=\"M46 105V98L52.5 92L59 98V105Z\"/><path d=\"M63 105V98L69.5 92L76 98V105Z\"/><path d=\"M80 105V98L86.5 92L93 98V105Z\"/><path d=\"M97 105V98L103.5 92L110 98V105Z\"/><path d=\"M114 105V98L120.5 92L127 98V105Z\"/><path d=\"M131 105V98L137.5 92L144 98V105Z\"/><path d=\"M148 105V98L154.5 92L161 98V105Z\"/><path d=\"M165 105V98L171.5 92L178 98V105Z\"/><path d=\"M12 122V115L18.5 109L25 115V122Z\"/><path d=\"M29 122V115L35.5 109L42 115V122Z\"/><path d=\"M46 122V115L52.5 109L59 115V122Z\"/><path d=\"M63 122V115L69.5 109L76 115V122Z\"/><path d=\"M80 122V115L86.5 109L93 115V122Z\"/><path d=\"M97 122V115L103.5 109L110 115V122Z\"/><path d=\"M114 122V115L120.5 109L127 115V122Z\"/><path d=\"M131 122V115L137.5 109L144 115V122Z\"/><path d=\"M148 122V115L154.5 109L161 115V122Z\"/><path d=\"M165 122V115L171.5 109L178 115V122Z\"/><path d=\"M12 139V132L18.5 126L25 132V139Z\"/><path d=\"M29 139V132L35.5 126L42 132V139Z\"/><path d=\"M46 139V132L52.5 126L59 132V139Z\"/><path d=\"M63 139V132L69.5 126L76 132V139Z\"/><path d=\"M80 139V132L86.5 126L93 132V139Z\"/><path d=\"M97 139V132L103.5 126L110 132V139Z\"/><path d=\"M114 139V132L120.5 126L127 132V139Z\"/><path d=\"M131 139V132L137.5 126L144 132V139Z\"/><path d=\"M148 139V132L154.5 126L161 132V139Z\"/><path d=\"M165 139V132L171.5 126L178 132V139Z\"/><path d=\"M12 156V149L18.5 143L25 149V156Z\"/><path d=\"M29 156V149L35.5 143L42 149V156Z\"/><path d=\"M46 156V149L52.5 143L59 149V156Z\"/><path d=\"M63 156V149L69.5 143L76 149V156Z\"/><path d=\"M80 156V149L86.5 143L93 149V156Z\"/><path d=\"M97 156V149L103.5 143L110 149V156Z\"/><path d=\"M114 156V149L120.5 143L127 149V156Z\"/><path d=\"M131 156V149L137.5 143L144 149V156Z\"/><path d=\"M148 156V149L154.5 143L161 149V156Z\"/><path d=\"M165 156V149L171.5 143L178 149V156Z\"/><path d=\"M12 173V166L18.5 160L25 166V173Z\"/><path d=\"M29 173V166L35.5 160L42 166V173Z\"/><path d=\"M46 173V166L52.5 160L59 166V173Z\"/><path d=\"M63 173V166L69.5 160L76 166V173Z\"/><path d=\"M80 173V166L86.5 160L93 166V173Z\"/><path d=\"M97 173V166L103.5 160L110 166V173Z\"/><path d=\"M114 173V166L120.5 160L127 166V173Z\"/><path d=\"M131 173V166L137.5 160L144 166V173Z\"/><path d=\"M148 173V166L154.5 160L161 166V173Z\"/><path d=\"M165 173V166L171.5 160L178 166V173Z\"/><path d=\"M12 190V183L18.5 177L25 183V190Z\"/><path d=\"M29 190V183L35.5 177L42 183V190Z\"/><path d=\"M46 190V183L52.5 177L59 183V190Z\"/><path d=\"M63 190V183L69.5 177L76 183V190Z\"/><path d=\"M80 190V183L86.5 177L93 183V190Z\"/><path d=\"M97 190V183L103.5 177L110 183V190Z\"/><path d=\"M114 190V183L120.5 177L127 183V190Z\"/><path d=\"M131 190V183L137.5 177L144 183V190Z\"/><path d=\"M148 190V183L154.5 177L161 183V190Z\"/><path d=\"M165 190V183L171.5 177L178 183V190Z\"/></g><g data-p=\"home1\"><path class=\"ln thin s1 f1\" d=\"M165 37V30L171.5 24L178 30V37Z\"/></g><g data-p=\"rich\"><circle class=\"glow\" cx=\"171.5\" cy=\"31\" r=\"12\" fill=\"none\"/><path class=\"ln s7 f7 bold\" d=\"M165 37V30L171.5 24L178 30V37Z\"/><text class=\"lb t7\" x=\"290\" y=\"168\" text-anchor=\"middle\">1 home got</text><text class=\"lb t7\" x=\"290\" y=\"189\" text-anchor=\"middle\">all ₹ 10 lakh</text></g><g data-p=\"ttl\"><text class=\"lb sm\" x=\"95\" y=\"15\" text-anchor=\"middle\">100 homes</text></g><g data-p=\"inc\"><text class=\"lb\" x=\"290\" y=\"22\" text-anchor=\"middle\">Village income</text><text class=\"lb\" x=\"290\" y=\"43\" text-anchor=\"middle\">+ ₹ 10 lakh</text></g><g data-p=\"same\"><text class=\"lb t1\" x=\"290\" y=\"70\" text-anchor=\"middle\">99 homes:</text><text class=\"lb t1\" x=\"290\" y=\"91\" text-anchor=\"middle\">income the same</text></g><g data-p=\"avg\"><text class=\"lb t3\" x=\"290\" y=\"119\" text-anchor=\"middle\">Average per home</text><text class=\"lb t3\" x=\"290\" y=\"140\" text-anchor=\"middle\">+ ₹ 10,000</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "desk",
+   "title": "You, the officer",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Your desk",
+     "say": [
+      {
+       "hi": "Ye national income ka 6 marks ka question hai; aaj tum national income officer ho, jo desh ka spending jodta hai.",
+       "dev": "ये नेशनल इनकम का सिक्स मार्क्स का क्वेश्चन है; आज तुम नेशनल इनकम ऑफ़िसर हो, जो देश का स्पेंडिंग जोड़ता है।",
+       "en": "This is a 6-mark question on national income; today you are the national income officer, who adds up the country's spending."
+      },
+      {
+       "hi": "Dekho, ye tum ho, aur saamne teen bills: family ki nayi car, car company ke tyres, aur ek old-age pension.",
+       "dev": "देखो, ये तुम हो, और सामने तीन बिल्स: फ़ैमिली की नई कार, कार कंपनी के टायर्स, और एक ओल्ड एज पेंशन।",
+       "en": "Look, this is you, and in front of you three bills: a family's new car, a car company's tyres, and an old-age pension."
+      },
+      {
+       "hi": "Total Expenditure method se banana hai; any two precautions matlab kaunse do bills bahar rakhoge?",
+       "dev": "टोटल एक्सपेंडिचर मेथड से बनाना है; एनी टू प्रिकॉशन्स मतलब कौनसे दो बिल्स बाहर रखोगे?",
+       "en": "The total is made by the Expenditure method; any two precautions means which two bills you will keep out."
+      },
+      {
+       "hi": "Phir ek neta kehta hai, GDP badha to sabke paas zyada goods; tumhe ise Defend or refute karna hai, index of welfare ke hisaab se.",
+       "dev": "फिर एक नेता कहता है, जीडीपी बढ़ा तो सबके पास ज़्यादा गुड्स; तुम्हें इसे डिफ़ेंड ऑर रिफ़्यूट करना है, इंडेक्स ऑफ़ वेलफ़ेयर के हिसाब से।",
+       "en": "Then a leader says GDP has risen, so everyone has more goods; you must defend or refute this, judging it as an index of welfare."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "desk",
+       "at": 0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "you"
+       ],
+       "at": 1.12
+      },
+      {
+       "type": "show",
+       "ids": [
+        "b_car"
+       ],
+       "at": 1.5
+      },
+      {
+       "type": "show",
+       "ids": [
+        "b_tyre"
+       ],
+       "at": 1.7
+      },
+      {
+       "type": "show",
+       "ids": [
+        "b_pen"
+       ],
+       "at": 1.88
+      },
+      {
+       "type": "question",
+       "at": 0.35,
+       "label": "CBQ · Teachers' bank"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ledger"
+       ],
+       "at": 2.08
+      },
+      {
+       "type": "mark",
+       "target": "exp",
+       "style": "highlight",
+       "at": 2.25
+      },
+      {
+       "type": "mark",
+       "target": "two",
+       "style": "underline",
+       "at": 2.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "claim"
+       ],
+       "at": 3.2
+      },
+      {
+       "type": "mark",
+       "target": "dor",
+       "style": "highlight",
+       "at": 3.66
+      },
+      {
+       "type": "mark",
+       "target": "wel",
+       "style": "highlight",
+       "at": 3.88
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "The easy bill",
+     "say": [
+      {
+       "hi": "Pehla bill to easy hai: family nayi car khud use karegi.",
+       "dev": "पहला बिल तो ईज़ी है: फ़ैमिली नई कार ख़ुद यूज़ करेगी।",
+       "en": "The first bill is easy: the family will use the new car itself."
+      },
+      {
+       "hi": "Ye final spending hai, isliye ye straight tumhare total me judega.",
+       "dev": "ये फ़ाइनल स्पेंडिंग है, इसलिए ये स्ट्रेट तुम्हारे टोटल में जुड़ेगा।",
+       "en": "This is final spending, so it goes straight into your total."
+      },
+      {
+       "hi": "Asli khel baaki do bills me hai: part (i) ke 3 marks unhi par tike hain.",
+       "dev": "असली खेल बाक़ी दो बिल्स में है: पार्ट वन के थ्री मार्क्स उन्हीं पर टिके हैं।",
+       "en": "The real game is in the other two bills: part (i)'s 3 marks rest on them."
+      }
+     ],
+     "board": [
+      {
+       "type": "show",
+       "ids": [
+        "added"
+       ],
+       "at": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "part1",
+   "title": "(i) What the method leaves out",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Final spending only",
+     "say": [
+      {
+       "hi": "Chalo, ab part (i), aur copy me sabse pehle uski heading.",
+       "dev": "चलो, अब पार्ट वन, और कॉपी में सबसे पहले उसकी हेडिंग।",
+       "en": "Right, now part (i), and first its heading in the copy."
+      },
+      {
+       "hi": "Yaad rakho, is method me saal bhar ka sirf final spending judta hai: consumption, investment, government spending, aur net exports.",
+       "dev": "याद रखो, इस मेथड में साल भर का सिर्फ़ फ़ाइनल स्पेंडिंग जुड़ता है: कंज़म्प्शन, इन्वेस्टमेंट, गवर्नमेंट स्पेंडिंग, और नेट एक्सपोर्ट्स।",
+       "en": "Remember, this method adds only the year's final spending: consumption, investment, government spending and net exports."
+      },
+      {
+       "hi": "Ab tyre wala bill dekho: tyre company tyres car company ko bechti hai, aur family wo car khareedti hai.",
+       "dev": "अब टायर वाला बिल देखो: टायर कंपनी टायर्स कार कंपनी को बेचती है, और फ़ैमिली वो कार ख़रीदती है।",
+       "en": "Now look at the tyre bill: the tyre company sells tyres to the car company, and the family buys that car."
+      },
+      {
+       "hi": "To batao, company ki tyre spending count hogi ya nahi?",
+       "dev": "तो बताओ, कंपनी की टायर स्पेंडिंग काउंट होगी या नहीं?",
+       "en": "So tell me, will the company's spending on tyres be counted or not?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "chain",
+       "at": 0
+      },
+      {
+       "type": "write",
+       "at": 0.6,
+       "text": "(i) Precautions in the expenditure method (any two)",
+       "wrap": true
+      },
+      {
+       "type": "show",
+       "ids": [
+        "family"
+       ],
+       "at": 1.4
+      },
+      {
+       "type": "show",
+       "ids": [
+        "tmaker"
+       ],
+       "at": 2.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "a1"
+       ],
+       "at": 2.45
+      },
+      {
+       "type": "show",
+       "ids": [
+        "cmaker"
+       ],
+       "at": 2.55
+      },
+      {
+       "type": "show",
+       "ids": [
+        "a2",
+        "a2lbl"
+       ],
+       "at": 2.8
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "a2lbl"
+       ],
+       "show": [
+        "a2in"
+       ],
+       "at": "ok:1.5"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "twice"
+       ],
+       "at": "ok:1.6"
+      },
+      {
+       "type": "point",
+       "n": "1)",
+       "head": "Expenditure on intermediate goods is not included",
+       "text": "Only final expenditure (consumption, investment, government and net exports) is counted. Adding spending on raw materials would count their value twice (double counting).",
+       "mark": "1½",
+       "at": "ok:2.3"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "predict-then-see",
+      "prompt": "A car maker buys tyres for its cars. Counted?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "firm",
+        "t": "Counted: it is spending by a firm",
+        "say": [
+         {
+          "hi": "Tumne socha ki har spending count hoti hai, chahe kisi ki bhi ho.",
+          "dev": "तुमने सोचा कि हर स्पेंडिंग काउंट होती है, चाहे किसी की भी हो।",
+          "en": "You assumed every spending is counted, whoever makes it."
+         },
+         {
+          "hi": "Company tyre ka kya karti hai, khud use karti hai ya car me laga ke bechti hai, phir socho.",
+          "dev": "कंपनी टायर का क्या करती है, ख़ुद यूज़ करती है या कार में लगा के बेचती है, फिर सोचो।",
+          "en": "What does the company do with the tyres, use them itself or fit them in cars and sell them; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "Not counted: its value is already in the car",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul sahi pakda!",
+          "dev": "बिल्कुल सही पकड़ा!",
+          "en": "Exactly right!"
+         },
+         {
+          "hi": "Dekho, car ke price me tyre pehle se baitha hai; tyre alag se bhi jodo to wo do baar ginega, yani double counting.",
+          "dev": "देखो, कार के प्राइस में टायर पहले से बैठा है; टायर अलग से भी जोड़ो तो वो दो बार गिनेगा, यानी डबल काउंटिंग।",
+          "en": "See, the tyre is already sitting inside the car's price; add the tyres separately too and they are counted twice: double counting."
+         },
+         {
+          "hi": "To copy me pehla point likho, reason ke saath, aur ye poore 1½ marks.",
+          "dev": "तो कॉपी में पहला पॉइंट लिखो, रीज़न के साथ, और ये पूरे डेढ़ मार्क्स।",
+          "en": "So write the first point in the copy, with its reason, and that is a full 1½ marks."
+         }
+        ]
+       },
+       {
+        "v": "final",
+        "t": "Counted: a tyre is a final good",
+        "say": [
+         {
+          "hi": "Tumne tyre ko uske naam se final good maan liya, par final ya intermediate uske use se tay hota hai.",
+          "dev": "तुमने टायर को उसके नाम से फ़ाइनल गुड मान लिया, पर फ़ाइनल या इंटरमीडिएट उसके यूज़ से तय होता है।",
+          "en": "You took the tyre as a final good by its name, but final or intermediate is settled by its use."
+         },
+         {
+          "hi": "Yahan company tyre ko kis kaam me le rahi hai, phir socho.",
+          "dev": "यहाँ कंपनी टायर को किस काम में ले रही है, फिर सोचो।",
+          "en": "Think again about what the company is using the tyres for here."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Family car ke liye jo price deti hai, us price ke andar kya kya chhupa hai?",
+        "dev": "फ़ैमिली कार के लिए जो प्राइस देती है, उस प्राइस के अंदर क्या क्या छुपा है?",
+        "en": "The price the family pays for the car: what is hidden inside that price?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "Pensions and scholarships",
+     "say": [
+      {
+       "hi": "Ab pension wala bill, par pehle ye dekho: government teacher ko salary deti hai, aur badle me classes milti hain.",
+       "dev": "अब पेंशन वाला बिल, पर पहले ये देखो: गवर्नमेंट टीचर को सैलरी देती है, और बदले में क्लासेज़ मिलती हैं।",
+       "en": "Now the pension bill, but first look at this: the government pays a teacher a salary and gets classes in return."
+      },
+      {
+       "hi": "Government old-age pension, scholarship aur unemployment allowance bhi deti hai, aur inhe transfer payments kehte hain.",
+       "dev": "गवर्नमेंट ओल्ड एज पेंशन, स्कॉलरशिप और अनएम्प्लॉयमेंट अलाउंस भी देती है, और इन्हें ट्रांसफ़र पेमेंट्स कहते हैं।",
+       "en": "The government also pays old-age pensions, scholarships and unemployment allowances, and these are called transfer payments."
+      },
+      {
+       "hi": "To batao, old-age pension national income me kyun nahi judti?",
+       "dev": "तो बताओ, ओल्ड एज पेंशन नेशनल इनकम में क्यों नहीं जुड़ती?",
+       "en": "So tell me: why is an old-age pension not added to national income?"
+      }
+     ],
+     "board": [
+      {
+       "type": "show",
+       "ids": [
+        "govt"
+       ],
+       "at": 0.46
+      },
+      {
+       "type": "show",
+       "ids": [
+        "teacher"
+       ],
+       "at": 0.53
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sal"
+       ],
+       "at": 0.62
+      },
+      {
+       "type": "show",
+       "ids": [
+        "cls"
+       ],
+       "at": 0.9
+      },
+      {
+       "type": "show",
+       "ids": [
+        "old"
+       ],
+       "at": 1.15
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pen"
+       ],
+       "at": 1.24
+      },
+      {
+       "type": "show",
+       "ids": [
+        "none"
+       ],
+       "at": "ok:1.4"
+      },
+      {
+       "type": "point",
+       "n": "2)",
+       "head": "Transfer payments are not included",
+       "text": "Expenditure such as old-age pensions, scholarships and unemployment allowances is not made in return for any good or service, so it is not part of national income.",
+       "mark": "1½",
+       "at": "ok:2.3"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "why",
+      "prompt": "Why is an old-age pension left out?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "govt",
+        "t": "By govt",
+        "say": [
+         {
+          "hi": "Government ka spending to expenditure method me judta hai, jaise teacher ki salary.",
+          "dev": "गवर्नमेंट का स्पेंडिंग तो एक्सपेंडिचर मेथड में जुड़ता है, जैसे टीचर की सैलरी।",
+          "en": "Government spending is added in the expenditure method, like the teacher's salary."
+         },
+         {
+          "hi": "To paisa kaun deta hai, ye reason nahi ho sakta, phir socho.",
+          "dev": "तो पैसा कौन देता है, ये रीज़न नहीं हो सकता, फिर सोचो।",
+          "en": "So who pays cannot be the reason; think again."
+         }
+        ]
+       },
+       {
+        "v": "tax",
+        "t": "From tax",
+        "say": [
+         {
+          "hi": "Tumne socha pension taxes se aati hai, to wo pehle hi gin li gayi.",
+          "dev": "तुमने सोचा पेंशन टैक्सेज़ से आती है, तो वो पहले ही गिन ली गई।",
+          "en": "You thought the pension comes from taxes, so it has already been counted."
+         },
+         {
+          "hi": "Par teacher ki salary bhi taxes se hi aati hai, aur wo judti hai; dono me farak kya hai, phir socho.",
+          "dev": "पर टीचर की सैलरी भी टैक्सेज़ से ही आती है, और वो जुड़ती है; दोनों में फ़र्क़ क्या है, फिर सोचो।",
+          "en": "But the teacher's salary also comes from taxes, and it is added; think again about what differs between the two."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "No return",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Spot on!"
+         },
+         {
+          "hi": "Pension ke badle koi good ya service nahi milti, kuch produce hi nahi hua.",
+          "dev": "पेंशन के बदले कोई गुड या सर्विस नहीं मिलती, कुछ प्रोड्यूस ही नहीं हुआ।",
+          "en": "Nothing, no good or service, comes back for a pension: nothing was produced."
+         },
+         {
+          "hi": "To copy me doosra point, aur ye bhi 1½ marks.",
+          "dev": "तो कॉपी में दूसरा पॉइंट, और ये भी डेढ़ मार्क्स।",
+          "en": "So that is the second point in the copy, another 1½ marks."
+         },
+         {
+          "hi": "Dhyan do, answer me old-age pension likha hai; retired employee ki pension pichle kaam ka payment hai, wo alag cheez hai.",
+          "dev": "ध्यान दो, आंसर में ओल्ड एज पेंशन लिखा है, रिटायर्ड एम्प्लॉयी की पेंशन पिछले काम का पेमेंट है, वो अलग चीज़ है।",
+          "en": "Note that the answer says old-age pension; a retired employee's pension is payment for past work, which is a different thing."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Teacher salary ke badle class leta hai; pension ke badle kisi ko kya milta hai?",
+        "dev": "टीचर सैलरी के बदले क्लास लेता है, पेंशन के बदले किसी को क्या मिलता है?",
+        "en": "The teacher takes classes for the salary; what does anyone get in return for a pension?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "title": "(ii) Defend or refute?",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "The word that decides",
+     "say": [
+      {
+       "hi": "Part (i) ke 3 marks pakke; ab chalo neta ke statement par, yani part (ii).",
+       "dev": "पार्ट वन के थ्री मार्क्स पक्के; अब चलो नेता के स्टेटमेंट पर, यानी पार्ट टू।",
+       "en": "Part (i)'s 3 marks are safe; now let's go to the leader's statement, that is, part (ii)."
+      },
+      {
+       "hi": "Per capita availability matlab GDP ko population me baanto, har ek ka hissa.",
+       "dev": "पर कैपिटा अवेलेबिलिटी मतलब जीडीपी को पॉपुलेशन में बाँटो, हर एक का हिस्सा।",
+       "en": "Per capita availability means GDP shared among the population: each person's share."
+      },
+      {
+       "hi": "Ab dhyan se padho: statement ka ek word aisa hai jise ek opposite case tod deta hai; kaunsa?",
+       "dev": "अब ध्यान से पढ़ो: स्टेटमेंट का एक वर्ड ऐसा है जिसे एक ऑपोज़िट केस तोड़ देता है; कौनसा?",
+       "en": "Now read carefully: one word in the statement can be broken by a single opposite case; which one?"
+      }
+     ],
+     "board": [
+      {
+       "type": "question",
+       "at": 0.4,
+       "label": "CBQ · Teachers' bank"
+      },
+      {
+       "type": "mark",
+       "target": "pc",
+       "style": "underline",
+       "at": 1.75
+      },
+      {
+       "type": "mark",
+       "target": "alw",
+       "style": "underline",
+       "at": "ok:0.5"
+      }
+     ],
+     "ask": {
+      "kind": "catch",
+      "device": "trap-word",
+      "prompt": "Which word does one counter-case break?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "alw",
+        "t": "always",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi pakda, always!",
+          "dev": "सही पकड़ा, ऑलवेज़!",
+          "en": "Well caught: always!"
+         },
+         {
+          "hi": "Always matlab har baar, to ek bhi saal jahan GDP badhe aur har ek ko kam mile, statement toot jaata hai.",
+          "dev": "ऑलवेज़ मतलब हर बार, तो एक भी साल जहाँ जीडीपी बढ़े और हर एक को कम मिले, स्टेटमेंट टूट जाता है।",
+          "en": "Always means every time, so a single year in which GDP rises and each person gets less breaks the statement."
+         }
+        ]
+       },
+       {
+        "v": "pc",
+        "t": "per capita availability",
+        "say": [
+         {
+          "hi": "Per capita to sirf hissa batata hai, koi daawa nahi karta.",
+          "dev": "पर कैपिटा तो सिर्फ़ हिस्सा बताता है, कोई दावा नहीं करता।",
+          "en": "Per capita only names the share; it makes no claim."
+         },
+         {
+          "hi": "Dekho statement kitna bada daawa kar raha hai, aur kis word se, phir socho.",
+          "dev": "देखो स्टेटमेंट कितना बड़ा दावा कर रहा है, और किस वर्ड से, फिर सोचो।",
+          "en": "See how big a claim the statement makes, and with which word; think again."
+         }
+        ]
+       },
+       {
+        "v": "dor",
+        "t": "Defend or refute",
+        "say": [
+         {
+          "hi": "Defend or refute tumhara kaam batata hai, statement ka daawa nahi.",
+          "dev": "डिफ़ेंड ऑर रिफ़्यूट तुम्हारा काम बताता है, स्टेटमेंट का दावा नहीं।",
+          "en": "Defend or refute names your task, not the statement's claim."
+         },
+         {
+          "hi": "Statement ke andar dekho, kaunsa word use itna bada daawa banata hai, phir socho.",
+          "dev": "स्टेटमेंट के अंदर देखो, कौनसा वर्ड उसे इतना बड़ा दावा बनाता है, फिर सोचो।",
+          "en": "Look inside the statement for the word that makes it such a big claim; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Statement kitni baar sach hone ka daawa karta hai?",
+        "dev": "स्टेटमेंट कितनी बार सच होने का दावा करता है?",
+        "en": "How often does the statement claim to be true?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "The verdict",
+     "say": [
+      {
+       "hi": "Ab exam ki baat: answer ki pehli line sirf verdict hoti hai, aur us par 1 mark hai.",
+       "dev": "अब एग्ज़ाम की बात: आंसर की पहली लाइन सिर्फ़ वर्डिक्ट होती है, और उस पर वन मार्क है।",
+       "en": "Now an exam point: the first line of the answer is only the verdict, and it carries 1 mark."
+      },
+      {
+       "hi": "Dekho, do students, Arjun aur Tanvi, ne apni pehli lines likhi hain.",
+       "dev": "देखो, दो स्टूडेंट्स, अर्जुन और तन्वी, ने अपनी पहली लाइन्स लिखी हैं।",
+       "en": "Look, two students, Arjun and Tanvi, have written their first lines."
+      },
+      {
+       "hi": "Kiski verdict line ko mark milega?",
+       "dev": "किसकी वर्डिक्ट लाइन को मार्क मिलेगा?",
+       "en": "Whose verdict line earns the mark?"
+      }
+     ],
+     "board": [
+      {
+       "type": "students",
+       "at": 1.3,
+       "students": [
+        {
+         "name": "Arjun",
+         "lines": [
+          "(ii) Defended.",
+          "GDP rises, so",
+          "each gets more."
+         ]
+        },
+        {
+         "name": "Tanvi",
+         "lines": [
+          "(ii) Partly true.",
+          "It may be true",
+          "in some years."
+         ]
+        }
+       ]
+      },
+      {
+       "type": "write",
+       "at": "ok:1.5",
+       "text": "(ii) Refuted"
+      },
+      {
+       "type": "write",
+       "at": "ok:2.6",
+       "text": "The statement is **refuted**: a higher GDP does not always mean more goods per person.",
+       "wrap": true,
+       "color": "green",
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Whose verdict line earns the mark?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "arjun",
+        "t": "Arjun",
+        "say": [
+         {
+          "hi": "Arjun ne always ko dhyan se nahi padha, aur statement defend kar diya.",
+          "dev": "अर्जुन ने ऑलवेज़ को ध्यान से नहीं पढ़ा, और स्टेटमेंट डिफ़ेंड कर दिया।",
+          "en": "Arjun did not read always carefully and defended the statement."
+         },
+         {
+          "hi": "GDP kitne logon me batta hai, aur kya wo number bhi badh sakta hai, phir socho.",
+          "dev": "जी डी पी कितने लोगों में बँटता है, और क्या वो नंबर भी बढ़ सकता है, फिर सोचो।",
+          "en": "Among how many people is GDP shared, and can that number grow too; think again."
+         }
+        ]
+       },
+       {
+        "v": "tanvi",
+        "t": "Tanvi",
+        "say": [
+         {
+          "hi": "Tanvi ne koi side nahi li; partly true ek safe jawab lagta hai.",
+          "dev": "तन्वी ने कोई साइड नहीं ली, पार्टली ट्रू एक सेफ़ जवाब लगता है।",
+          "en": "Tanvi took no side; partly true looks like a safe answer."
+         },
+         {
+          "hi": "Par question saaf kehta hai defend or refute, aur partly true koi side hi nahi, phir socho.",
+          "dev": "पर क्वेश्चन साफ़ कहता है डिफ़ेंड ऑर रिफ़्यूट, और पार्टली ट्रू कोई साइड ही नहीं, फिर सोचो।",
+          "en": "But the question clearly says defend or refute, and partly true is no side at all; think again."
+         }
+        ]
+       },
+       {
+        "v": "neither",
+        "t": "Neither",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Shabaash, dono ko sahi pakda!",
+          "dev": "शाबाश, दोनों को सही पकड़ा!",
+          "en": "Well done, you caught them both!"
+         },
+         {
+          "hi": "Always toot gaya, to statement refute hoga: Arjun ne defend kiya, aur Tanvi ne koi side nahi li.",
+          "dev": "ऑलवेज़ टूट गया, तो स्टेटमेंट रिफ़्यूट होगा: अर्जुन ने डिफ़ेंड किया, और तन्वी ने कोई साइड नहीं ली।",
+          "en": "Always is broken, so the statement is refuted: Arjun defended it, and Tanvi took no side."
+         },
+         {
+          "hi": "Exam me ise akela, pehli line par likho: the statement is refuted, aur ye 1 mark pakka.",
+          "dev": "एग्ज़ाम में इसे अकेला, पहली लाइन पर लिखो, द स्टेटमेंट इज़ रिफ़्यूटेड, और ये वन मार्क पक्का।",
+          "en": "In the exam, write it alone on the first line: the statement is refuted, and that 1 mark is yours."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Always: agar ek saal aisa ho jahan GDP badhe par har ek ko kam mile, to statement ka kya hoga?",
+        "dev": "ऑलवेज़, अगर एक साल ऐसा हो जहाँ जी डी पी बढ़े पर हर एक को कम मिले, तो स्टेटमेंट का क्या होगा?",
+        "en": "Always: if there is one year when GDP rises but each person gets less, what happens to the statement?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "reason1",
+   "title": "(ii) Reason 1: more people",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "More people at the table",
+     "say": [
+      {
+       "hi": "Verdict ka 1 mark copy me hai; ab reasons, ek ek mark ke.",
+       "dev": "वर्डिक्ट का वन मार्क कॉपी में है; अब रीज़न्स, एक एक मार्क के।",
+       "en": "The verdict's 1 mark is in the copy; now the reasons, one mark each."
+      },
+      {
+       "hi": "Maan lo is saal GDP sau aur log bhi sau, to har ek ko ek.",
+       "dev": "मान लो इस साल जीडीपी सौ और लोग भी सौ, तो हर एक को एक।",
+       "en": "Suppose this year GDP is 100 and there are 100 people too, so each gets 1."
+      },
+      {
+       "hi": "Agle saal GDP paanch percent badha, aur population saat percent.",
+       "dev": "अगले साल जीडीपी पाँच परसेंट बढ़ा, और पॉपुलेशन सात परसेंट।",
+       "en": "Next year GDP rose by five percent, and population by seven percent."
+      },
+      {
+       "hi": "Per head GDP ka kya hoga?",
+       "dev": "पर हेड जीडीपी का क्या होगा?",
+       "en": "What happens to GDP per head?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "share",
+       "at": 0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "y0"
+       ],
+       "at": 0.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "g0"
+       ],
+       "at": 1.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "p0"
+       ],
+       "at": 1.55
+      },
+      {
+       "type": "show",
+       "ids": [
+        "h0"
+       ],
+       "at": 1.85
+      },
+      {
+       "type": "show",
+       "ids": [
+        "y1"
+       ],
+       "at": 2.05
+      },
+      {
+       "type": "show",
+       "ids": [
+        "g1"
+       ],
+       "at": 2.35
+      },
+      {
+       "type": "show",
+       "ids": [
+        "p1"
+       ],
+       "at": 2.75
+      },
+      {
+       "type": "show",
+       "ids": [
+        "hq"
+       ],
+       "at": 2.95
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "hq"
+       ],
+       "show": [
+        "h1"
+       ],
+       "at": "ok:1.5"
+      },
+      {
+       "type": "point",
+       "head": "Population growth",
+       "text": "Per capita availability = GDP ÷ population. If population grows faster than GDP, each person gets fewer goods even though GDP has risen.",
+       "at": "ok:2.3"
+      },
+      {
+       "type": "write",
+       "at": "ok:2.75",
+       "text": "Example: GDP rises by 5% but population rises by 7%, so GDP per head falls.",
+       "wrap": true,
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "what-if",
+      "prompt": "GDP +5%, population +7%: GDP per head?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ok",
+        "t": "Falls",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Wah, sahi socha!",
+          "dev": "वाह, सही सोचा!",
+          "en": "Wonderful, well reasoned!"
+         },
+         {
+          "hi": "Ek sau paanch ko ek sau saat logon me baanto: har ek ko ek se kam, lagbhag do percent kam.",
+          "dev": "एक सौ पाँच को एक सौ सात लोगों में बाँटो: हर एक को एक से कम, लगभग दो परसेंट कम।",
+          "en": "Share 105 among 107 people: each gets less than one, about two percent less."
+         },
+         {
+          "hi": "Ab copy me population growth wala reason likho, aur neeche tumhara example: is par 1 mark hai.",
+          "dev": "अब कॉपी में पॉपुलेशन ग्रोथ वाला रीज़न लिखो, और नीचे तुम्हारा एग्ज़ाम्पल: इस पर वन मार्क है।",
+          "en": "Now write the population growth reason in the copy, and your example under it: that carries 1 mark."
+         }
+        ]
+       },
+       {
+        "v": "five",
+        "t": "+5%",
+        "say": [
+         {
+          "hi": "Tumne sirf GDP dekha, aur population ko bhool gaye.",
+          "dev": "तुमने सिर्फ़ जी डी पी देखा, और पॉपुलेशन को भूल गए।",
+          "en": "You looked only at GDP and forgot the population."
+         },
+         {
+          "hi": "Per head ka matlab GDP ko logon se divide karna, phir socho.",
+          "dev": "पर हेड का मतलब जी डी पी को लोगों से डिवाइड करना, फिर सोचो।",
+          "en": "Per head means dividing GDP by the number of people; think again."
+         }
+        ]
+       },
+       {
+        "v": "two",
+        "t": "+2%",
+        "say": [
+         {
+          "hi": "Tumne saat aur paanch ka difference to nikala, par direction opposite pakdi.",
+          "dev": "तुमने सात और पाँच का डिफ़रेंस तो निकाला, पर डायरेक्शन ऑपोज़िट पकड़ी।",
+          "en": "You found the difference of seven and five, but took the direction the wrong way round."
+         },
+         {
+          "hi": "Kaun tez badha, GDP ya population, phir socho.",
+          "dev": "कौन तेज़ बढ़ा, जी डी पी या पॉपुलेशन, फिर सोचो।",
+          "en": "Think again about which grew faster, GDP or population."
+         }
+        ]
+       },
+       {
+        "v": "same",
+        "t": "Same",
+        "say": [
+         {
+          "hi": "Dono badhe, to lagta hai cancel ho gaye.",
+          "dev": "दोनों बढ़े, तो लगता है कैंसल हो गए।",
+          "en": "Both went up, so it looks as if they cancel out."
+         },
+         {
+          "hi": "Par dono equal nahi badhe, phir socho.",
+          "dev": "पर दोनों इक्वल नहीं बढ़े, फिर सोचो।",
+          "en": "But they did not rise by equal amounts; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Ek sau paanch roti, ek sau saat logon me baanto: har ek ko ek se zyada milegi ya kam?",
+        "dev": "एक सौ पाँच रोटी, एक सौ सात लोगों में बाँटो, हर एक को एक से ज़्यादा मिलेगी या कम?",
+        "en": "Share 105 rotis among 107 people: does each get more than one, or less?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "reason2",
+   "title": "(ii) Reason 2: who gets it",
+   "scenes": [
+    {
+     "id": "s08",
+     "title": "Who gets the extra",
+     "say": [
+      {
+       "hi": "Ab tum soch rahe hoge: agar GDP population se tez badhe, tab to statement sahi hai na?",
+       "dev": "अब तुम सोच रहे होगे: अगर जीडीपी पॉपुलेशन से तेज़ बढ़े, तब तो स्टेटमेंट सही है ना?",
+       "en": "Now you might be thinking: if GDP grows faster than population, then the statement is right, isn't it?"
+      },
+      {
+       "hi": "Ye gaon dekho: sau ghar, aur saal bhar me gaon ki income das lakh rupaye badh gayi.",
+       "dev": "ये गाँव देखो: सौ घर, और साल भर में गाँव की इनकम दस लाख रुपये बढ़ गई।",
+       "en": "Look at this village: a hundred homes, and in a year the village's income rose by ten lakh rupees."
+      },
+      {
+       "hi": "Average per home das hazaar rupaye badha, par sau me se ninyanve gharon ki income wahi rahi.",
+       "dev": "एवरेज पर होम दस हज़ार रुपये बढ़ा, पर सौ में से निन्यानवे घरों की इनकम वही रही।",
+       "en": "The average per home rose by ten thousand rupees, but the income of ninety-nine of the hundred homes stayed the same."
+      },
+      {
+       "hi": "To batao, per head badha, phir bhi zyada tar ghar wahin ke wahin: kyun?",
+       "dev": "तो बताओ, पर हेड बढ़ा, फिर भी ज़्यादा तर घर वहीं के वहीं, क्यों?",
+       "en": "So tell me: per head went up, yet most homes stayed where they were; why?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "village",
+       "at": 0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ttl",
+        "homes",
+        "home1"
+       ],
+       "at": 1.25
+      },
+      {
+       "type": "show",
+       "ids": [
+        "inc"
+       ],
+       "at": 1.75
+      },
+      {
+       "type": "show",
+       "ids": [
+        "avg"
+       ],
+       "at": 2.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "same"
+       ],
+       "at": 2.75
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "homes"
+       ],
+       "at": 3.45
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "home1"
+       ],
+       "show": [
+        "rich"
+       ],
+       "at": "ok:1.5"
+      },
+      {
+       "type": "point",
+       "head": "Distribution of GDP",
+       "text": "If the extra GDP goes mainly to a small rich section, most people do not get more goods.",
+       "at": "ok:2.3"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "device": "confidence-bet",
+      "prompt": "Per head GDP rose; most got nothing more. Why?",
+      "xp": 10,
+      "sure_say": [
+       {
+        "hi": "Pakka laga tha na, par yahan ek kadam aur sochna tha.",
+        "dev": "पक्का लगा था ना, पर यहाँ एक कदम और सोचना था।",
+        "en": "You felt certain, but this needed one more step of thought."
+       }
+      ],
+      "options": [
+       {
+        "v": "popn",
+        "t": "Population grew faster than GDP",
+        "say": [
+         {
+          "hi": "Population wala reason abhi seekha, isliye wahi yaad aaya.",
+          "dev": "पॉपुलेशन वाला रीज़न अभी सीखा, इसलिए वही याद आया।",
+          "en": "We just learnt the population reason, so that is what came to mind."
+         },
+         {
+          "hi": "Par yahan average das hazaar badha hai, gira nahi; to ye reason yahan nahi chalega, phir socho.",
+          "dev": "पर यहाँ एवरेज दस हज़ार बढ़ा है, गिरा नहीं; तो ये रीज़न यहाँ नहीं चलेगा, फिर सोचो।",
+          "en": "But here the average rose by ten thousand, it did not fall, so this reason does not fit here; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "The extra GDP went mainly to a few rich people",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bahut badhiya, tumne average ke peeche dekha!",
+          "dev": "बहुत बढ़िया, तुमने एवरेज के पीछे देखा!",
+          "en": "Excellent, you looked behind the average!"
+         },
+         {
+          "hi": "Per head ek average hai; dekho, poora extra is ek ghar ko gaya.",
+          "dev": "पर हेड एक एवरेज है; देखो, पूरा एक्स्ट्रा इस एक घर को गया।",
+          "en": "Per head is an average; look, the whole extra went to this one home."
+         },
+         {
+          "hi": "To copy me ye reason bhi likho: distribution of GDP.",
+          "dev": "तो कॉपी में ये रीज़न भी लिखो: डिस्ट्रीब्यूशन ऑफ़ जीडीपी।",
+          "en": "So write this reason in the copy too: distribution of GDP."
+         }
+        ]
+       },
+       {
+        "v": "price",
+        "t": "Prices rose, so real income fell",
+        "say": [
+         {
+          "hi": "Story me prices ki koi baat hi nahi hai.",
+          "dev": "स्टोरी में प्राइसेज़ की कोई बात ही नहीं है।",
+          "en": "The story says nothing about prices."
+         },
+         {
+          "hi": "Ninyanve gharon ki income wahi rahi, to extra das lakh kahan gaye, phir socho.",
+          "dev": "निन्यानवे घरों की इनकम वही रही, तो एक्स्ट्रा दस लाख कहाँ गए, फिर सोचो।",
+          "en": "Ninety-nine homes' income stayed the same, so think again about where the extra ten lakh went."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Per head ek average hai: kya average batata hai ki extra kisko mila?",
+        "dev": "पर हेड एक एवरेज है, क्या एवरेज बताता है कि एक्स्ट्रा किसको मिला?",
+        "en": "Per head is an average: does an average tell us who got the extra?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s09",
+     "title": "What GDP leaves out",
+     "say": [
+      {
+       "hi": "Ab ek last baat, welfare ki: GDP sirf wahi ginta hai jiske liye paise diye jaate hain.",
+       "dev": "अब एक लास्ट बात, वेलफ़ेयर की: जीडीपी सिर्फ़ वही गिनता है जिसके लिए पैसे दिए जाते हैं।",
+       "en": "Now one last point, about welfare: GDP counts only what money is paid for."
+      },
+      {
+       "hi": "Chalo, chaar quick sawaal: GDP ise ginta hai ya nahi?",
+       "dev": "चलो, चार क्विक सवाल: जीडीपी इसे गिनता है या नहीं?",
+       "en": "Come on, four quick questions: does GDP count this or not?"
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "at": "ok:1.5",
+       "text": "Also GDP ignores non-monetary exchanges and harmful externalities (such as pollution),",
+       "wrap": true
+      },
+      {
+       "type": "write",
+       "at": "ok:2.35",
+       "text": "so it is not a perfect index of welfare.",
+       "wrap": true,
+       "indent": 1,
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "lightning",
+      "device": "quick-recall",
+      "prompt": "Does GDP count it? True or false!",
+      "seconds": 20,
+      "cards": [
+       {
+        "t": "GDP counts a homemaker's cooking.",
+        "true": false
+       },
+       {
+        "t": "GDP counts a family's new car.",
+        "true": true
+       },
+       {
+        "t": "GDP counts wheat swapped for cloth.",
+        "true": false
+       },
+       {
+        "t": "GDP counts the harm from factory smoke.",
+        "true": false
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Badhiya!",
+        "dev": "बढ़िया!",
+        "en": "Great!"
+       },
+       {
+        "hi": "Cooking aur barter non-monetary exchanges hain, smoke ek harmful externality, aur GDP teeno ko ignore karta hai.",
+        "dev": "कुकिंग और बार्टर नॉन मॉनेटरी एक्सचेंजेज़ हैं, स्मोक एक हार्मफ़ुल एक्सटर्नैलिटी, और जीडीपी तीनों को इग्नोर करता है।",
+        "en": "Cooking and barter are non-monetary exchanges, the smoke is a harmful externality, and GDP ignores all three."
+       },
+       {
+        "hi": "Isliye GDP welfare ka perfect index nahi hai; ye line mat chhodna, is par 1 mark hai, aur part (ii) ke 3 marks poore.",
+        "dev": "इसलिए जीडीपी वेलफ़ेयर का परफ़ेक्ट इंडेक्स नहीं है; ये लाइन मत छोड़ना, इस पर वन मार्क है, और पार्ट टू के थ्री मार्क्स पूरे।",
+        "en": "So GDP is not a perfect index of welfare; don't skip this line, it carries 1 mark, and part (ii)'s 3 marks are complete."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Leave out: intermediate goods, transfers",
+  "Verdict first; one case breaks “always”",
+  "Per head = GDP ÷ population"
+ ],
+ "words": [
+  [
+   "Precaution",
+   "A care taken so that national income is not overstated or understated.",
+   "Part (i) asks for two precautions of the expenditure method."
+  ],
+  [
+   "Intermediate goods",
+   "Goods bought by one producer to be used up in making another good.",
+   "The car maker's tyres: their spending is not counted."
+  ],
+  [
+   "Double counting",
+   "Counting the value of the same good more than once.",
+   "Adding the tyres at the car maker and again inside the car."
+  ],
+  [
+   "Transfer payment",
+   "A payment made with no good or service given in return.",
+   "Old-age pensions, scholarships, unemployment allowances."
+  ],
+  [
+   "Per capita",
+   "Per head: a total divided by the population.",
+   "Per capita availability = GDP ÷ population."
+  ],
+  [
+   "Defend / refute",
+   "To support a statement, or to prove it wrong.",
+   "Part (ii): the verdict is refuted, on its own line."
+  ],
+  [
+   "Index of welfare",
+   "A measure of how well off the people are.",
+   "GDP is not a perfect index of welfare."
+  ],
+  [
+   "Externalities",
+   "Good or bad effects of an activity on others that no one pays for.",
+   "Pollution from a factory: GDP ignores it."
+  ]
+ ],
+ "end": {
+  "title": "Two precautions, one verdict",
+  "card": "What if GDP grew 7% and population 5%?",
+  "card_at": 5.4,
+  "remember_at": [
+   1.3,
+   2.3,
+   3.3
+  ],
+  "say": [
+   {
+    "hi": "Dekha officer, har mark tumhare apne kisi faisle se aaya, aur ab ye answer tum khud likh sakte ho.",
+    "dev": "देखा ऑफ़िसर, हर मार्क तुम्हारे अपने किसी फ़ैसले से आया, और अब ये आंसर तुम ख़ुद लिख सकते हो।",
+    "en": "See, officer, every mark came from a decision of your own, and now you can write this answer yourself."
+   },
+   {
+    "hi": "To yaad rakho: expenditure method me intermediate goods aur transfer payments bahar, aur har ek apne reason ke saath.",
+    "dev": "तो याद रखो: एक्सपेंडिचर मेथड में इंटरमीडिएट गुड्स और ट्रांसफ़र पेमेंट्स बाहर, और हर एक अपने रीज़न के साथ।",
+    "en": "So remember: in the expenditure method, intermediate goods and transfer payments stay out, each with its reason."
+   },
+   {
+    "hi": "Defend or refute me pehli line par sirf verdict, aur ek hi counter-case always ko tod deta hai.",
+    "dev": "डिफ़ेंड ऑर रिफ़्यूट में पहली लाइन पर सिर्फ़ वर्डिक्ट, और एक ही काउंटर केस ऑलवेज़ को तोड़ देता है।",
+    "en": "In defend or refute, only the verdict goes on the first line, and a single counter-case breaks always."
+   },
+   {
+    "hi": "Per head GDP matlab GDP divided by population: population tez badhe to per head girta hai.",
+    "dev": "पर हेड जी डी पी मतलब जी डी पी डिवाइडेड बाय पॉपुलेशन, पॉपुलेशन तेज़ बढ़े तो पर हेड गिरता है।",
+    "en": "GDP per head means GDP divided by population: if population grows faster, per head falls."
+   },
+   {
+    "hi": "Aur per head bas ek average hai: gaon me ek ghar sab le gaya, baaki ninyanve ghar wahin ke wahin.",
+    "dev": "और पर हेड बस एक एवरेज है, गाँव में एक घर सब ले गया, बाक़ी निन्यानवे घर वहीं के वहीं।",
+    "en": "And per head is only an average: in the village one home took it all, and the other ninety-nine stayed where they were."
+   },
+   {
+    "hi": "Challenge: GDP saat percent badhe aur population paanch percent, to kya statement defend ho jayega?",
+    "dev": "चैलेंज: जीडीपी सात परसेंट बढ़े और पॉपुलेशन पाँच परसेंट, तो क्या स्टेटमेंट डिफ़ेंड हो जाएगा?",
+    "en": "A challenge: if GDP grew seven percent and population five percent, would the statement then be defended?"
+   },
+   {
+    "hi": "Hint: us gaon ko yaad karo.",
+    "dev": "हिंट: उस गाँव को याद करो।",
+    "en": "A hint: remember that village."
+   }
+  ]
+ }
+}

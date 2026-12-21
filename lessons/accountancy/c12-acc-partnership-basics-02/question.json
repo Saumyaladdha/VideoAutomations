@@ -1,0 +1,88 @@
+{
+ "id": "c12-acc-partnership-basics-02",
+ "class": 12,
+ "subject": "Accountancy",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "chapter_n": 1,
+ "marks": 4,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/accountancy.md (page images: data/sme-cbq/pages/accountancy/p001.png to p006.png)",
+ "qno": "Q5",
+ "pages": [
+  3,
+  4
+ ],
+ "type": "Case-based study",
+ "pattern": "situation-application",
+ "format": "case",
+ "why_picked": "The bank's only case: one firm seen at three profit levels (₹ 90,000, ₹ 2,40,000, a loss of ₹ 30,000), four 1-mark parts, each a different decision on interest on capital.",
+ "challenge": "Four MCQs in one question: the card must carry the case and 16 options, but the question card has options for one question only, so they are typed inside the parts. The right answers repeat (₹ 30,000 in (i) and (iii), Nil in (ii) and (iv)), so by part (iii) the answer is already on the board. Four parts in 200 to 320 s leaves about a minute each. The card shows the case box above the instruction line; the bank prints the instruction first.",
+ "question": {
+  "text": "Read the following hypothetical situation and answer the questions that follow.",
+  "source": {
+   "text": "Abha and Babita were partners in a clay toy making firm sharing profits in the ratio of 2 : 1. On 1st April, 2023, their capital accounts showed balances of ₹ 5,00,000 and ₹ 10,00,000 respectively. The partnership deed provides for interest on capital @ 10% p.a. The firm earned a profit of ₹ 90,000 during the year."
+  },
+  "parts": [
+   "(i) The amount of interest on capital allowed to Abha will be :\n(A) ₹ 50,000   (B) ₹ 1,00,000   (C) ₹ 60,000   (D) ₹ 30,000",
+   "(ii) Babita's share in profit will be :\n(A) ₹ 60,000   (B) ₹ 30,000   (C) Nil   (D) ₹ 1,00,000",
+   "(iii) If the firm's profit had been ₹ 2,40,000, Babita's share in the remaining profit (after interest on capital) would be :\n(A) ₹ 80,000   (B) ₹ 30,000   (C) ₹ 60,000   (D) ₹ 1,30,000",
+   "(iv) If the firm had suffered a loss of ₹ 30,000 during the year, interest on capital allowed to Abha would be :\n(A) ₹ 50,000   (B) ₹ 10,000   (C) Nil   (D) ₹ 16,667"
+  ]
+ },
+ "text": "Read the following hypothetical situation and answer the questions that follow.",
+ "model_answer": [
+  {
+   "part": "(i)",
+   "line": "**(i)** Interest on capital due: Abha = ₹ 5,00,000 × 10% = ₹ 50,000; Babita = ₹ 10,00,000 × 10% = ₹ 1,00,000. Total = ₹ 1,50,000."
+  },
+  {
+   "part": "(i)",
+   "line": "The profit is only ₹ 90,000, which is less than the interest due. Interest on capital is an appropriation, so it cannot exceed the profit. The whole profit is given as interest in the ratio of interest due, 50,000 : 1,00,000 = 1 : 2."
+  },
+  {
+   "part": "(i)",
+   "line": "Abha = ₹ 90,000 × {1/3} = **₹ 30,000**"
+  },
+  {
+   "part": "(i)",
+   "line": "**Answer:** (D) ₹ 30,000",
+   "mark": "1"
+  },
+  {
+   "part": "(ii)",
+   "line": "**(ii)** The entire profit of ₹ 90,000 is used up as interest on capital (Abha ₹ 30,000, Babita ₹ 60,000). Nothing is left to share in the profit sharing ratio, so Babita's share in profit is **nil**. (₹ 60,000 is her interest on capital, not her share of profit.)"
+  },
+  {
+   "part": "(ii)",
+   "line": "**Answer:** (C) Nil",
+   "mark": "1"
+  },
+  {
+   "part": "(iii)",
+   "line": "**(iii)** Profit ₹ 2,40,000 is more than the full interest of ₹ 1,50,000, so full interest is allowed."
+  },
+  {
+   "part": "(iii)",
+   "line": "Remaining profit = ₹ 2,40,000 – ₹ 1,50,000 = ₹ 90,000. Babita's share = ₹ 90,000 × {1/3} = **₹ 30,000**"
+  },
+  {
+   "part": "(iii)",
+   "line": "**Answer:** (B) ₹ 30,000",
+   "mark": "1"
+  },
+  {
+   "part": "(iv)",
+   "line": "**(iv)** Interest on capital is allowed only out of profits. In a year of loss no interest on capital is allowed, even if the deed provides for it. The loss is simply shared 2 : 1."
+  },
+  {
+   "part": "(iv)",
+   "line": "**Answer:** (C) Nil",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "Optional, not in the bank: a profit bar with three states (profit ₹ 90,000, profit ₹ 2,40,000, loss ₹ 30,000) against the interest due of ₹ 1,50,000, computed in Python to scale, for a slider ask. The answer itself needs no figure."
+ ],
+ "input_file": "data/picks/accountancy.json"
+}

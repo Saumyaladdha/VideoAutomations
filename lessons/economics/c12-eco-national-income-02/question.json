@@ -1,0 +1,108 @@
+{
+ "id": "c12-eco-national-income-02",
+ "class": 12,
+ "subject": "Economics",
+ "chapter": "National Income and Related Aggregates",
+ "chapter_n": 1,
+ "marks": 4,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/economics.md (page images: data/sme-cbq/pages/economics/p001.png to p004.png)",
+ "qno": "Q4",
+ "pages": [
+  2,
+  3
+ ],
+ "type": "Short answer (4 marks)",
+ "pattern": "multi-step-numerical",
+ "format": "numerical",
+ "why_picked": "The signature Economics numerical: a data table in the question and a chain of linked steps (multi-step-numerical is 8.8% of the past-year questions, 90 of 155 in this chapter), here with two firms that buy from each other.",
+ "challenge": "Hard to show on purpose. The question is a three-column data table of five items whose item text is up to 31 characters wide; each item belongs to firm X or firm Y and the student must sort them before any formula works (X's purchases from Y are X's intermediate consumption, not Y's). The formulas are in words and far longer than one board line (the longest bank line is 87 characters with three '=' on it), so each must be split into a formula line and an indented figures line without changing the teachers' steps. Every result needs ₹ and 'crore'. The last step rests on something the table does not say (firm Y has no exports and no change in stock), which the board must state as a sentence. Four results, 1 mark each, in about 5 minutes.",
+ "question": {
+  "text": "For a hypothetical economy, assuming there are only two firms (X and Y) with equal values of Gross Value Added (GVA). On the basis of the following data, estimate the value of Domestic Sales of both the firms (X and Y) :",
+  "table": {
+   "cols": [
+    "S. No.",
+    "Items",
+    "Amount (in ₹ crore)"
+   ],
+   "rows": [
+    [
+     "(i)",
+     "Value of Output of firm Y",
+     "700"
+    ],
+    [
+     "(ii)",
+     "Purchases by firm X from firm Y",
+     "200"
+    ],
+    [
+     "(iii)",
+     "Exports by firm X",
+     "100"
+    ],
+    [
+     "(iv)",
+     "Purchases by firm Y from firm X",
+     "150"
+    ],
+    [
+     "(v)",
+     "Additions to Stock of firm X",
+     "50"
+    ]
+   ]
+  }
+ },
+ "text": "For a hypothetical economy, assuming there are only two firms (X and Y) with equal values of Gross Value Added (GVA). On the basis of the following data, estimate the value of Domestic Sales of both the firms (X and Y) :",
+ "model_answer": [
+  {
+   "line": "**Formulas used**"
+  },
+  {
+   "line": "GVA = Value of Output – Intermediate Consumption"
+  },
+  {
+   "line": "Value of Output = Domestic Sales + Exports + Change in Stock"
+  },
+  {
+   "line": "**Step 1: GVA of firm Y**"
+  },
+  {
+   "line": "Intermediate consumption of Y = purchases from X = ₹ 150 crore"
+  },
+  {
+   "line": "GVA of Y = 700 – 150 = **₹ 550 crore**",
+   "mark": "1"
+  },
+  {
+   "line": "**Step 2: Output of firm X**"
+  },
+  {
+   "line": "GVA of X = GVA of Y = ₹ 550 crore (given equal). Intermediate consumption of X = purchases from Y = ₹ 200 crore"
+  },
+  {
+   "line": "Output of X = GVA + Intermediate consumption = 550 + 200 = **₹ 750 crore**",
+   "mark": "1"
+  },
+  {
+   "line": "**Step 3: Domestic sales**"
+  },
+  {
+   "line": "Domestic sales of X = Output – Exports – Change in stock = 750 – 100 – 50 = **₹ 600 crore**",
+   "mark": "1"
+  },
+  {
+   "line": "Firm Y has no exports and no change in stock, so all its output is sold at home."
+  },
+  {
+   "line": "Domestic sales of Y = Output of Y = **₹ 700 crore**",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "Optional, not in the bank: a flow picture of the two firms (two boxes, X and Y; an arrow X to Y marked ₹ 150 crore, an arrow Y to X marked ₹ 200 crore, an arrow out of X marked 'Exports ₹ 100 crore', a small stock box on X marked '+ ₹ 50 crore'), computed in Python as an SVG. The bank prints no figure for this question; the question's data table is not a figure, it goes on the question card."
+ ],
+ "input_file": "data/picks/economics.json"
+}

@@ -1,0 +1,22 @@
+{
+ "lesson": "heart-demo",
+ "errors": [],
+ "warnings": [
+  "lesson: 2 asks for 3 marks (expected 3 to 5)",
+  "scene s01: about 10 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "figure ncert152: the labels printed inside an NCERT picture are too small on a phone: cover the ones you teach with a white <rect> and write them again as <text class=\"lb\"> parts"
+ ],
+ "asks": [
+  [
+   "s05",
+   "order"
+  ],
+  [
+   "s06",
+   "pick"
+  ]
+ ],
+ "pattern": "T T T T A:order A:pick T T",
+ "speech_minutes": 5.0,
+ "clips": 21
+}

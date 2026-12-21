@@ -1,0 +1,30 @@
+{
+ "lesson": "c12-geo-human-settlements-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "lightning"
+  ],
+  [
+   "s03",
+   "pick"
+  ],
+  [
+   "s04",
+   "tiles"
+  ],
+  [
+   "s05",
+   "catch"
+  ],
+  [
+   "s07",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:lightning A:pick A:tiles A:catch T A:mcq",
+ "speech_minutes": 5.9,
+ "clips": 31
+}

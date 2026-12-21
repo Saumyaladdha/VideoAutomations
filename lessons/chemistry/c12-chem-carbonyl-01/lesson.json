@@ -1,0 +1,992 @@
+{
+ "id": "c12-chem-carbonyl-01",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+ "pattern": "identify-from-case",
+ "format": "reaction",
+ "topic": "Tests that identify a carbonyl compound",
+ "title": "Four clues name A, B and C",
+ "marks": 3,
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "surprise",
+  "opening": "recall-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "next-topic-link"
+ },
+ "question": {
+  "text": "An organic compound ‘A’ (molecular formula [[formula|C_8H_8O]]) [[dnp|gives the 2,4-DNP test]]. It [[tollens|does not give Tollens' test]], but gives a [[ppt|yellow precipitate ‘B’]] with [[iodo|NaOH and I_2]]. On [[drastic|drastic oxidation]], it gives a [[acid|carboxylic acid ‘C’]] with formula [[cformula|C_7H_6O_2]]. [[ask|Identify ‘A’, ‘B’ and ‘C’ and write the reactions involved.]]"
+ },
+ "hook": {
+  "title": "Class 12 · Aldehydes and Ketones · 3 marks",
+  "text": "A has 8 carbon atoms. The acid it gives has only 7. One carbon leaves, and the yellow precipitate shows which one."
+ },
+ "intro": [
+  {
+   "hi": "A me 8 carbon atoms hain, par uske acid C me sirf 7.",
+   "dev": "ए में एट कार्बन एटम्स हैं, पर उसके एसिड सी में, सिर्फ़ सेवन।",
+   "en": "A has 8 carbon atoms, but its acid C has only 7."
+  },
+  {
+   "hi": "Ek carbon kahan gaya, ye clues batayenge, to ghabrao mat, chalo saath me dekhte hain.",
+   "dev": "एक कार्बन कहाँ गया, ये क्लूज़ बताएँगे, तो घबराओ मत, चलो साथ में देखते हैं।",
+   "en": "Where that one carbon went, the clues will tell us, so don't worry, let's work it out together."
+  }
+ ],
+ "figures": {
+  "clues": "<svg viewBox=\"0 0 400 216\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four test tubes in a wooden rack on a lab bench, one for each test on compound A: 2,4-DNP, Tollens', NaOH and iodine, potassium permanganate\"><defs><linearGradient id=\"carbonyl-clues-wall\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F1F8FB\"/><stop offset=\"1\" stop-color=\"#DCEAF3\"/></linearGradient><radialGradient id=\"carbonyl-clues-light\" cx=\".22\" cy=\".1\" r=\".75\"><stop offset=\"0\" stop-color=\"#FFFFFF\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"carbonyl-clues-bench\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F1EADD\"/><stop offset=\"1\" stop-color=\"#D9CDBA\"/></linearGradient><linearGradient id=\"carbonyl-clues-woodtop\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3D6AC\"/><stop offset=\"1\" stop-color=\"#EAC595\"/></linearGradient><linearGradient id=\"carbonyl-clues-woodfront\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E2B682\"/><stop offset=\"1\" stop-color=\"#BC8A58\"/></linearGradient><linearGradient id=\"carbonyl-clues-post\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#BC8A58\"/><stop offset=\"0.35\" stop-color=\"#F3D6AC\"/><stop offset=\"1\" stop-color=\"#BC8A58\"/></linearGradient><linearGradient id=\"carbonyl-clues-glass\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#FFFFFF\" stop-opacity=\"0.75\"/><stop offset=\"0.22\" stop-color=\"#EAF5FB\" stop-opacity=\"0.3\"/><stop offset=\"0.7\" stop-color=\"#EAF5FB\" stop-opacity=\"0.22\"/><stop offset=\"1\" stop-color=\"#BFD8E8\" stop-opacity=\"0.6\"/></linearGradient><linearGradient id=\"carbonyl-clues-kmn\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8E3DB8\" stop-opacity=\"0.95\"/><stop offset=\"0.45\" stop-color=\"#B57BD6\" stop-opacity=\"0.8\"/><stop offset=\"1\" stop-color=\"#D9BCEB\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"carbonyl-clues-liq0\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F2B450\"/><stop offset=\"0.2\" stop-color=\"#FFD27A\"/><stop offset=\"0.42\" stop-color=\"#FFE9B0\"/><stop offset=\"0.78\" stop-color=\"#FFD27A\"/><stop offset=\"1\" stop-color=\"#F2B450\"/></linearGradient><radialGradient id=\"carbonyl-clues-ppt0\" cx=\".38\" cy=\".2\" r=\".85\"><stop offset=\"0\" stop-color=\"#F8A862\"/><stop offset=\"0.6\" stop-color=\"#E8772E\"/><stop offset=\"1\" stop-color=\"#BF5514\"/></radialGradient><linearGradient id=\"carbonyl-clues-liq1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#C6DCEC\"/><stop offset=\"0.2\" stop-color=\"#E2EFF8\"/><stop offset=\"0.42\" stop-color=\"#F3F9FD\"/><stop offset=\"0.78\" stop-color=\"#E2EFF8\"/><stop offset=\"1\" stop-color=\"#C6DCEC\"/></linearGradient><linearGradient id=\"carbonyl-clues-liq2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#E9D078\"/><stop offset=\"0.2\" stop-color=\"#FBEBA6\"/><stop offset=\"0.42\" stop-color=\"#FFF8D2\"/><stop offset=\"0.78\" stop-color=\"#FBEBA6\"/><stop offset=\"1\" stop-color=\"#E9D078\"/></linearGradient><radialGradient id=\"carbonyl-clues-ppt2\" cx=\".38\" cy=\".2\" r=\".85\"><stop offset=\"0\" stop-color=\"#FFE873\"/><stop offset=\"0.6\" stop-color=\"#F2C200\"/><stop offset=\"1\" stop-color=\"#C99A00\"/></radialGradient><linearGradient id=\"carbonyl-clues-liq3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#DCCBE8\"/><stop offset=\"0.2\" stop-color=\"#F1E8F7\"/><stop offset=\"0.42\" stop-color=\"#FBF7FD\"/><stop offset=\"0.78\" stop-color=\"#F1E8F7\"/><stop offset=\"1\" stop-color=\"#DCCBE8\"/></linearGradient><clipPath id=\"carbonyl-clues-panel\"><rect x=\"4\" y=\"30\" width=\"392\" height=\"144\" rx=\"12\"/></clipPath><clipPath id=\"carbonyl-clues-in0\"><path d=\"M37 42V148A15 15 0 0 0 67 148V42Z\"/></clipPath><clipPath id=\"carbonyl-clues-in1\"><path d=\"M135 42V148A15 15 0 0 0 165 148V42Z\"/></clipPath><clipPath id=\"carbonyl-clues-in2\"><path d=\"M235 42V148A15 15 0 0 0 265 148V42Z\"/></clipPath><clipPath id=\"carbonyl-clues-in3\"><path d=\"M333 42V148A15 15 0 0 0 363 148V42Z\"/></clipPath></defs><g data-p=\"bg\" data-on=\"\"><g clip-path=\"url(#carbonyl-clues-panel)\"><rect x=\"4\" y=\"30\" width=\"392\" height=\"120\" fill=\"url(#carbonyl-clues-wall)\"/><path d=\"M26 30V150M57 30V150M88 30V150M119 30V150M150 30V150M181 30V150M212 30V150M243 30V150M274 30V150M305 30V150M336 30V150M367 30V150M4 57H396M4 88H396M4 119H396\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" fill=\"none\" opacity=\".9\"/><path d=\"M26 30V150M57 30V150M88 30V150M119 30V150M150 30V150M181 30V150M212 30V150M243 30V150M274 30V150M305 30V150M336 30V150M367 30V150M4 57H396M4 88H396M4 119H396\" stroke=\"#B9D0DF\" stroke-width=\".5\" fill=\"none\" opacity=\".7\" transform=\"translate(1 1)\"/><rect x=\"4\" y=\"30\" width=\"392\" height=\"120\" fill=\"url(#carbonyl-clues-light)\"/><rect x=\"4\" y=\"150\" width=\"392\" height=\"24\" fill=\"url(#carbonyl-clues-bench)\"/><path d=\"M4 150H396\" stroke=\"#BDAF99\" stroke-width=\"1.4\"/><path d=\"M4 151.6H396\" stroke=\"#FFFFFF\" stroke-width=\"1.2\" opacity=\".8\"/><circle cx=\"30\" cy=\"154\" r=\"0.8\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"71\" cy=\"172\" r=\"0.9\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"112\" cy=\"153.5\" r=\"0.7\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"176\" cy=\"172.5\" r=\"0.8\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"205\" cy=\"154\" r=\"0.9\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"262\" cy=\"172\" r=\"0.7\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"301\" cy=\"153.6\" r=\"0.8\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"344\" cy=\"172.6\" r=\"0.9\" fill=\"#B8AA93\" opacity=\".55\"/><circle cx=\"372\" cy=\"154.2\" r=\"0.7\" fill=\"#B8AA93\" opacity=\".55\"/><ellipse cx=\"200\" cy=\"172\" rx=\"191.0\" ry=\"4.2\" fill=\"#1B2A4E\" opacity=\".16\"/></g><rect x=\"4\" y=\"30\" width=\"392\" height=\"144\" rx=\"12\" fill=\"none\" stroke=\"#C5D6E2\" stroke-width=\"1.4\"/><path d=\"M22 157H378L385 166H15Z\" fill=\"url(#carbonyl-clues-woodtop)\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><ellipse cx=\"52\" cy=\"162.1\" rx=\"16.0\" ry=\"2.9\" fill=\"#BC8A58\" opacity=\".75\"/><ellipse cx=\"150\" cy=\"162.1\" rx=\"16.0\" ry=\"2.9\" fill=\"#BC8A58\" opacity=\".75\"/><ellipse cx=\"250\" cy=\"162.1\" rx=\"16.0\" ry=\"2.9\" fill=\"#BC8A58\" opacity=\".75\"/><ellipse cx=\"348\" cy=\"162.1\" rx=\"16.0\" ry=\"2.9\" fill=\"#BC8A58\" opacity=\".75\"/><rect x=\"15\" y=\"166\" width=\"370\" height=\"5\" rx=\"1.5\" fill=\"url(#carbonyl-clues-woodfront)\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M24 167.3q17.5 -0.9 35 0t35 0M112 169.7q13 0.8 26 0t26 0M182 167.5q21 -0.7 42 0t42 0M286 169.6q15 0.9 30 0t30 0M58 170.1q10 -0.5 20 0t20 0M322 167.1q12.5 -0.6 25 0t25 0\" stroke=\"#8A5F38\" stroke-width=\".8\" fill=\"none\" opacity=\".55\" stroke-linecap=\"round\"/><path d=\"M17 167.3H383\" stroke=\"#FFFFFF\" stroke-width=\"1\" opacity=\".55\"/><path d=\"M22 63.5H378L385 70H15Z\" fill=\"url(#carbonyl-clues-woodtop)\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><ellipse cx=\"52\" cy=\"67\" rx=\"20.5\" ry=\"2.4\" fill=\"#8A5F38\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><ellipse cx=\"150\" cy=\"67\" rx=\"20.5\" ry=\"2.4\" fill=\"#8A5F38\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><ellipse cx=\"250\" cy=\"67\" rx=\"20.5\" ry=\"2.4\" fill=\"#8A5F38\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><ellipse cx=\"348\" cy=\"67\" rx=\"20.5\" ry=\"2.4\" fill=\"#8A5F38\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/></g><g data-p=\"t1\" data-pick=\"dnp\"><ellipse cx=\"52\" cy=\"165.5\" rx=\"14.0\" ry=\"2.2\" fill=\"#1B2A4E\" opacity=\".22\"/><path d=\"M35 44V148A17 17 0 0 0 69 148V44Z\" fill=\"#FFFFFF\" opacity=\".5\"/><rect x=\"35.0\" y=\"62.0\" width=\"34\" height=\"8.0\" fill=\"#EDF4F8\"/><g clip-path=\"url(#carbonyl-clues-in0)\"><g class=\"lq\"><rect x=\"35.0\" y=\"98\" width=\"34\" height=\"69\" fill=\"url(#carbonyl-clues-liq0)\"/><ellipse cx=\"52\" cy=\"98\" rx=\"15.5\" ry=\"2.8\" fill=\"#FFE9B0\" stroke=\"#F2B450\" stroke-width=\"1\"/></g></g><path d=\"M35 44V148A17 17 0 0 0 69 148V44Z\" fill=\"url(#carbonyl-clues-glass)\"/><path d=\"M40.5 51V144\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".9\" fill=\"none\"/><path d=\"M64.0 54V72\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".7\" fill=\"none\"/><path d=\"M41.5 151q2.5 7 8 9\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".75\" fill=\"none\"/><path class=\"ln\" d=\"M35 44V148A17 17 0 0 0 69 148V44\" fill=\"none\"/><ellipse cx=\"52\" cy=\"43\" rx=\"20.4\" ry=\"3.6\" fill=\"#F4FAFD\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><ellipse cx=\"52\" cy=\"43.3\" rx=\"15.8\" ry=\"1.7\" fill=\"#CFE2EE\"/><text class=\"lb sm t8\" x=\"52\" y=\"191\" text-anchor=\"middle\">2,4-DNP</text><rect x=\"6\" y=\"34\" width=\"92\" height=\"163\" fill=\"transparent\"/></g><text data-p=\"q1\" class=\"lb sm\" x=\"52\" y=\"22\" text-anchor=\"middle\">C=O ?</text><g data-p=\"r1\"><g clip-path=\"url(#carbonyl-clues-in0)\"><path d=\"M35.0 167V153q3 -5 6.5 -3.5q2.5 -6 7 -4.5q3 -4.5 7 -1.5q3.5 -3 6.5 1q4 -1 4.5 3.5l2.5 4V167Z\" fill=\"url(#carbonyl-clues-ppt0)\" stroke=\"#BF5514\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"154\" r=\"1.5\" fill=\"#F8A862\"/><circle cx=\"50\" cy=\"151.5\" r=\"1.3\" fill=\"#F8A862\"/><circle cx=\"57\" cy=\"153\" r=\"1.6\" fill=\"#F8A862\"/><circle cx=\"62\" cy=\"156\" r=\"1.2\" fill=\"#F8A862\"/><circle cx=\"47\" cy=\"159\" r=\"1.4\" fill=\"#BF5514\"/><circle cx=\"55\" cy=\"160\" r=\"1.5\" fill=\"#BF5514\"/><circle cx=\"60\" cy=\"161\" r=\"1.1\" fill=\"#BF5514\"/><circle cx=\"42\" cy=\"160\" r=\"1\" fill=\"#BF5514\"/><circle cx=\"52\" cy=\"156\" r=\"1.1\" fill=\"#BF5514\"/></g><circle cx=\"43\" cy=\"139\" r=\"2\" fill=\"#E8772E\"/><circle cx=\"55\" cy=\"135\" r=\"2.2\" fill=\"#E8772E\"/><circle cx=\"62\" cy=\"143\" r=\"1.6\" fill=\"#BF5514\"/><circle cx=\"49\" cy=\"128\" r=\"1.7\" fill=\"#E8772E\"/><circle cx=\"59\" cy=\"123\" r=\"1.4\" fill=\"#E8772E\"/><circle cx=\"44\" cy=\"117\" r=\"1.2\" fill=\"#F8A862\"/><circle cx=\"53\" cy=\"112\" r=\"1\" fill=\"#F8A862\"/><path d=\"M41.5 151q2.5 7 8 9\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".6\" fill=\"none\"/><circle cx=\"84\" cy=\"51.8\" r=\"10.5\" fill=\"#1B2A4E\" opacity=\".14\"/><circle cx=\"84\" cy=\"51\" r=\"10.5\" fill=\"#FFFFFF\" stroke=\"#C5D6E2\" stroke-width=\"1\"/><text class=\"lb g\" x=\"84\" y=\"57.5\" text-anchor=\"middle\">✓</text><text class=\"lb sm t2\" x=\"52\" y=\"208\" text-anchor=\"middle\">orange ppt</text></g><g data-p=\"t2\" data-pick=\"tol\"><ellipse cx=\"150\" cy=\"165.5\" rx=\"14.0\" ry=\"2.2\" fill=\"#1B2A4E\" opacity=\".22\"/><path d=\"M133 44V148A17 17 0 0 0 167 148V44Z\" fill=\"#FFFFFF\" opacity=\".5\"/><rect x=\"133.0\" y=\"62.0\" width=\"34\" height=\"8.0\" fill=\"#EDF4F8\"/><g clip-path=\"url(#carbonyl-clues-in1)\"><g class=\"lq\"><rect x=\"133.0\" y=\"98\" width=\"34\" height=\"69\" fill=\"url(#carbonyl-clues-liq1)\"/><ellipse cx=\"150\" cy=\"98\" rx=\"15.5\" ry=\"2.8\" fill=\"#F3F9FD\" stroke=\"#C6DCEC\" stroke-width=\"1\"/></g></g><path d=\"M133 44V148A17 17 0 0 0 167 148V44Z\" fill=\"url(#carbonyl-clues-glass)\"/><path d=\"M138.5 51V144\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".9\" fill=\"none\"/><path d=\"M162.0 54V72\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".7\" fill=\"none\"/><path d=\"M139.5 151q2.5 7 8 9\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".75\" fill=\"none\"/><path class=\"ln\" d=\"M133 44V148A17 17 0 0 0 167 148V44\" fill=\"none\"/><ellipse cx=\"150\" cy=\"43\" rx=\"20.4\" ry=\"3.6\" fill=\"#F4FAFD\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><ellipse cx=\"150\" cy=\"43.3\" rx=\"15.8\" ry=\"1.7\" fill=\"#CFE2EE\"/><text class=\"lb sm t8\" x=\"150\" y=\"191\" text-anchor=\"middle\">Tollens'</text><rect x=\"104\" y=\"34\" width=\"92\" height=\"163\" fill=\"transparent\"/></g><text data-p=\"q2\" class=\"lb sm\" x=\"150\" y=\"22\" text-anchor=\"middle\">–CHO ?</text><g data-p=\"r2\"><path class=\"ln thin dash\" d=\"M138.5 107V148A11.5 11.5 0 0 0 161.5 148V107\" fill=\"none\"/><circle cx=\"182\" cy=\"51.8\" r=\"10.5\" fill=\"#1B2A4E\" opacity=\".14\"/><circle cx=\"182\" cy=\"51\" r=\"10.5\" fill=\"#FFFFFF\" stroke=\"#C5D6E2\" stroke-width=\"1\"/><text class=\"lb r\" x=\"182\" y=\"57.5\" text-anchor=\"middle\">✗</text><text class=\"lb sm t6\" x=\"150\" y=\"208\" text-anchor=\"middle\">no mirror</text></g><g data-p=\"t3\" data-pick=\"iodo\"><ellipse cx=\"250\" cy=\"165.5\" rx=\"14.0\" ry=\"2.2\" fill=\"#1B2A4E\" opacity=\".22\"/><path d=\"M233 44V148A17 17 0 0 0 267 148V44Z\" fill=\"#FFFFFF\" opacity=\".5\"/><rect x=\"233.0\" y=\"62.0\" width=\"34\" height=\"8.0\" fill=\"#EDF4F8\"/><g clip-path=\"url(#carbonyl-clues-in2)\"><g class=\"lq\"><rect x=\"233.0\" y=\"98\" width=\"34\" height=\"69\" fill=\"url(#carbonyl-clues-liq2)\"/><ellipse cx=\"250\" cy=\"98\" rx=\"15.5\" ry=\"2.8\" fill=\"#FFF8D2\" stroke=\"#E9D078\" stroke-width=\"1\"/></g></g><path d=\"M233 44V148A17 17 0 0 0 267 148V44Z\" fill=\"url(#carbonyl-clues-glass)\"/><path d=\"M238.5 51V144\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".9\" fill=\"none\"/><path d=\"M262.0 54V72\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".7\" fill=\"none\"/><path d=\"M239.5 151q2.5 7 8 9\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".75\" fill=\"none\"/><path class=\"ln\" d=\"M233 44V148A17 17 0 0 0 267 148V44\" fill=\"none\"/><ellipse cx=\"250\" cy=\"43\" rx=\"20.4\" ry=\"3.6\" fill=\"#F4FAFD\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><ellipse cx=\"250\" cy=\"43.3\" rx=\"15.8\" ry=\"1.7\" fill=\"#CFE2EE\"/><text class=\"lb sm t8\" x=\"250\" y=\"191\" text-anchor=\"middle\">NaOH + I<tspan dy=\"4\" font-size=\"12\">2</tspan></text><rect x=\"204\" y=\"34\" width=\"92\" height=\"163\" fill=\"transparent\"/></g><text data-p=\"q3\" class=\"lb sm\" x=\"250\" y=\"22\" text-anchor=\"middle\">CH<tspan dy=\"4\" font-size=\"12\">3</tspan><tspan dy=\"-4\">CO– ?</tspan></text><g data-p=\"r3\"><g clip-path=\"url(#carbonyl-clues-in2)\"><path d=\"M233.0 167V153q3 -5 6.5 -3.5q2.5 -6 7 -4.5q3 -4.5 7 -1.5q3.5 -3 6.5 1q4 -1 4.5 3.5l2.5 4V167Z\" fill=\"url(#carbonyl-clues-ppt2)\" stroke=\"#C99A00\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"242\" cy=\"154\" r=\"1.5\" fill=\"#FFE873\"/><circle cx=\"248\" cy=\"151.5\" r=\"1.3\" fill=\"#FFE873\"/><circle cx=\"255\" cy=\"153\" r=\"1.6\" fill=\"#FFE873\"/><circle cx=\"260\" cy=\"156\" r=\"1.2\" fill=\"#FFE873\"/><circle cx=\"245\" cy=\"159\" r=\"1.4\" fill=\"#C99A00\"/><circle cx=\"253\" cy=\"160\" r=\"1.5\" fill=\"#C99A00\"/><circle cx=\"258\" cy=\"161\" r=\"1.1\" fill=\"#C99A00\"/><circle cx=\"240\" cy=\"160\" r=\"1\" fill=\"#C99A00\"/><circle cx=\"250\" cy=\"156\" r=\"1.1\" fill=\"#C99A00\"/></g><circle cx=\"241\" cy=\"139\" r=\"2\" fill=\"#F2C200\"/><circle cx=\"253\" cy=\"135\" r=\"2.2\" fill=\"#F2C200\"/><circle cx=\"260\" cy=\"143\" r=\"1.6\" fill=\"#C99A00\"/><circle cx=\"247\" cy=\"128\" r=\"1.7\" fill=\"#F2C200\"/><circle cx=\"257\" cy=\"123\" r=\"1.4\" fill=\"#F2C200\"/><circle cx=\"242\" cy=\"117\" r=\"1.2\" fill=\"#FFE873\"/><circle cx=\"251\" cy=\"112\" r=\"1\" fill=\"#FFE873\"/><path d=\"M239.5 151q2.5 7 8 9\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".6\" fill=\"none\"/><circle cx=\"282\" cy=\"51.8\" r=\"10.5\" fill=\"#1B2A4E\" opacity=\".14\"/><circle cx=\"282\" cy=\"51\" r=\"10.5\" fill=\"#FFFFFF\" stroke=\"#C5D6E2\" stroke-width=\"1\"/><text class=\"lb g\" x=\"282\" y=\"57.5\" text-anchor=\"middle\">✓</text><text class=\"lb sm t7\" x=\"250\" y=\"208\" text-anchor=\"middle\">yellow ppt B</text></g><g data-p=\"t4\" data-pick=\"kmn\"><ellipse cx=\"348\" cy=\"165.5\" rx=\"14.0\" ry=\"2.2\" fill=\"#1B2A4E\" opacity=\".22\"/><path d=\"M331 44V148A17 17 0 0 0 365 148V44Z\" fill=\"#FFFFFF\" opacity=\".5\"/><rect x=\"331.0\" y=\"62.0\" width=\"34\" height=\"8.0\" fill=\"#EDF4F8\"/><g clip-path=\"url(#carbonyl-clues-in3)\"><g class=\"lq\"><rect x=\"331.0\" y=\"98\" width=\"34\" height=\"69\" fill=\"url(#carbonyl-clues-liq3)\"/><ellipse cx=\"348\" cy=\"98\" rx=\"15.5\" ry=\"2.8\" fill=\"#FBF7FD\" stroke=\"#DCCBE8\" stroke-width=\"1\"/><rect x=\"331.0\" y=\"97\" width=\"34\" height=\"17\" fill=\"url(#carbonyl-clues-kmn)\"/><path d=\"M340 104q-3 7 1 12t-1 11M350 105q4 6 0 11t2 9M358 104q-2 5 1 9\" stroke=\"#9B5CC4\" stroke-width=\"1.5\" fill=\"none\" opacity=\".4\" stroke-linecap=\"round\"/><ellipse cx=\"348\" cy=\"98\" rx=\"15.5\" ry=\"2.8\" fill=\"#A765CC\" stroke=\"#7E35A6\" stroke-width=\"1\"/></g></g><path d=\"M331 44V148A17 17 0 0 0 365 148V44Z\" fill=\"url(#carbonyl-clues-glass)\"/><path d=\"M336.5 51V144\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".9\" fill=\"none\"/><path d=\"M360.0 54V72\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".7\" fill=\"none\"/><path d=\"M337.5 151q2.5 7 8 9\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".75\" fill=\"none\"/><path class=\"ln\" d=\"M331 44V148A17 17 0 0 0 365 148V44\" fill=\"none\"/><ellipse cx=\"348\" cy=\"43\" rx=\"20.4\" ry=\"3.6\" fill=\"#F4FAFD\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><ellipse cx=\"348\" cy=\"43.3\" rx=\"15.8\" ry=\"1.7\" fill=\"#CFE2EE\"/><text class=\"lb sm t8\" x=\"348\" y=\"191\" text-anchor=\"middle\">KMnO<tspan dy=\"4\" font-size=\"12\">4</tspan></text><rect x=\"302\" y=\"34\" width=\"92\" height=\"163\" fill=\"transparent\"/></g><text data-p=\"q4\" class=\"lb sm\" x=\"348\" y=\"22\" text-anchor=\"middle\">8 C → 7 C</text><g data-p=\"r4\"><g clip-path=\"url(#carbonyl-clues-in3)\"><path d=\"M337 158l3.4 -2.6l3.4 2.6l-3.4 2.6Z\" fill=\"#FFFFFF\" stroke=\"#9FB6C9\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M345 160.5l3.8 -2.8l3.8 2.8l-3.8 2.8Z\" fill=\"#FFFFFF\" stroke=\"#9FB6C9\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M353 158.5l3.2 -2.4l3.2 2.4l-3.2 2.4Z\" fill=\"#FFFFFF\" stroke=\"#9FB6C9\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M341 154l2.6 -2l2.6 2l-2.6 2Z\" fill=\"#FFFFFF\" stroke=\"#9FB6C9\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M349 155l2.8 -2.1l2.8 2.1l-2.8 2.1Z\" fill=\"#FFFFFF\" stroke=\"#9FB6C9\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M356 153.5l2.2 -1.8l2.2 1.8l-2.2 1.8Z\" fill=\"#FFFFFF\" stroke=\"#9FB6C9\" stroke-width=\".9\" stroke-linejoin=\"round\"/></g><text class=\"lb t2\" x=\"348\" y=\"144\" text-anchor=\"middle\">C</text><text class=\"lb sm t2\" x=\"348\" y=\"208\" text-anchor=\"middle\">acid C</text></g><g data-p=\"rack\" data-on=\"\" pointer-events=\"none\"><path d=\"M31.5 67A20.5 2.4 0 0 0 72.5 67V70H31.5Z\" fill=\"#EAC595\"/><path d=\"M31.5 67A20.5 2.4 0 0 0 72.5 67\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><path d=\"M129.5 67A20.5 2.4 0 0 0 170.5 67V70H129.5Z\" fill=\"#EAC595\"/><path d=\"M129.5 67A20.5 2.4 0 0 0 170.5 67\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><path d=\"M229.5 67A20.5 2.4 0 0 0 270.5 67V70H229.5Z\" fill=\"#EAC595\"/><path d=\"M229.5 67A20.5 2.4 0 0 0 270.5 67\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><path d=\"M327.5 67A20.5 2.4 0 0 0 368.5 67V70H327.5Z\" fill=\"#EAC595\"/><path d=\"M327.5 67A20.5 2.4 0 0 0 368.5 67\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><rect x=\"15\" y=\"70\" width=\"370\" height=\"8\" rx=\"1.5\" fill=\"url(#carbonyl-clues-woodfront)\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M24 72.8q17.5 -0.9 35 0t35 0M112 75.2q13 0.8 26 0t26 0M182 73q21 -0.7 42 0t42 0M286 75.1q15 0.9 30 0t30 0M58 75.6q10 -0.5 20 0t20 0M322 72.6q12.5 -0.6 25 0t25 0\" stroke=\"#8A5F38\" stroke-width=\".8\" fill=\"none\" opacity=\".55\" stroke-linecap=\"round\"/><path d=\"M17 71.3H383\" stroke=\"#FFFFFF\" stroke-width=\"1\" opacity=\".55\"/><rect x=\"8\" y=\"57\" width=\"10\" height=\"114\" rx=\"2.5\" fill=\"url(#carbonyl-clues-post)\" stroke=\"#1B2A4E\" stroke-width=\"1.5\"/><path d=\"M11.5 62V165M15 70V151\" stroke=\"#8A5F38\" stroke-width=\".7\" opacity=\".45\" fill=\"none\"/><rect x=\"382\" y=\"57\" width=\"10\" height=\"114\" rx=\"2.5\" fill=\"url(#carbonyl-clues-post)\" stroke=\"#1B2A4E\" stroke-width=\"1.5\"/><path d=\"M385.5 62V165M389 70V151\" stroke=\"#8A5F38\" stroke-width=\".7\" opacity=\".45\" fill=\"none\"/></g></svg>",
+  "b1": "<svg viewBox=\"0 0 407 113\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Acetophenone to CI3 ketone\"><g data-p=\"m1\" transform=\"translate(-33.8 -49.9)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s1' d='M 165.8,140.8 L 147.8,109.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 149.4,112.3 L 156.3,100.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 156.3,100.4 L 163.2,88.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 144.7,109.6 L 151.6,97.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 151.6,97.7 L 158.5,85.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-1 atom-3 s1' d='M 147.8,109.6 L 111.8,109.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 111.8,109.6 L 93.8,78.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 105.6,109.6 L 90.7,83.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-4 atom-4 atom-5 s1' d='M 93.8,78.5 L 57.8,78.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 57.8,78.5 L 39.8,109.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 60.9,83.9 L 46.0,109.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-6 atom-6 atom-7 s1' d='M 39.8,109.6 L 57.8,140.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 57.8,140.8 L 93.8,140.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 60.9,135.4 L 90.7,135.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-8 atom-8 atom-3 s1' d='M 93.8,140.8 L 111.8,109.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='s1' d='M 148.7,111.2 L 147.8,109.6 L 146.0,109.6' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 94.7,80.0 L 93.8,78.5 L 92.0,78.5' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 59.6,78.5 L 57.8,78.5 L 56.9,80.0' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 40.7,108.1 L 39.8,109.6 L 40.7,111.2' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 56.9,139.3 L 57.8,140.8 L 59.6,140.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 92.0,140.8 L 93.8,140.8 L 94.7,139.3' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='atom-2 t4' d='M 159.3 78.5\nQ 159.3 75.1, 161.0 73.2\nQ 162.7 71.3, 165.8 71.3\nQ 168.9 71.3, 170.6 73.2\nQ 172.3 75.1, 172.3 78.5\nQ 172.3 81.9, 170.6 83.9\nQ 168.9 85.8, 165.8 85.8\nQ 162.7 85.8, 161.0 83.9\nQ 159.3 82.0, 159.3 78.5\nM 165.8 84.2\nQ 168.0 84.2, 169.1 82.8\nQ 170.3 81.3, 170.3 78.5\nQ 170.3 75.7, 169.1 74.3\nQ 168.0 72.9, 165.8 72.9\nQ 163.7 72.9, 162.5 74.3\nQ 161.3 75.7, 161.3 78.5\nQ 161.3 81.4, 162.5 82.8\nQ 163.7 84.2, 165.8 84.2\n' fill='#C8384E'/></g><g data-p=\"a1\"><path d=\"M149.5 56.6H225.5\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M233.5 56.6l-11 -5.5v11z\" fill=\"#1B2A4E\"/><text class=\"t8\" x=\"191.5\" y=\"46.6\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">I<tspan dy=\"4\" font-size=\"12\">2</tspan><tspan dy=\"-4\"></tspan>, NaOH</text><text class=\"t8\" x=\"191.5\" y=\"77.6\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">3 H → 3 I</text></g><g data-p=\"m2\" transform=\"translate(208.0 -58.4)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1' d='M 39.7,73.7 L 51.3,85.4' style='fill:none;fill-rule:evenodd;stroke:#A01EEF;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-0 atom-0 atom-1 s7' d='M 51.3,85.4 L 63.0,97.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-1 atom-1 atom-2 s7' d='M 63.0,97.1 L 51.3,108.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-1 atom-1 atom-2' d='M 51.3,108.7 L 39.5,120.3' style='fill:none;fill-rule:evenodd;stroke:#A01EEF;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-2 atom-1 atom-3 s7' d='M 63.0,97.1 L 74.7,85.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-2 atom-1 atom-3' d='M 74.7,85.5 L 86.4,73.9' style='fill:none;fill-rule:evenodd;stroke:#A01EEF;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />\n<path class='bond-3 atom-1 atom-4 s7' d='M 63.0,97.1 L 88.3,122.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-4 atom-4 atom-5 s7' d='M 86.1,120.4 L 82.3,134.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-4 atom-4 atom-5 s4' d='M 82.3,134.4 L 78.5,148.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-4 atom-4 atom-5 s7' d='M 91.3,121.8 L 87.5,135.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-4 atom-4 atom-5 s4' d='M 87.5,135.8 L 83.8,149.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-5 atom-4 atom-6 s7' d='M 88.3,122.6 L 123.1,113.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-6 atom-6 atom-7 s7' d='M 123.1,113.4 L 148.5,139.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-6 atom-6 atom-7 s7' d='M 129.2,111.9 L 150.1,133.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-7 atom-7 atom-8 s7' d='M 148.5,139.0 L 183.3,129.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-8 atom-8 atom-9 s7' d='M 183.3,129.8 L 192.7,95.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-8 atom-8 atom-9 s7' d='M 178.9,125.4 L 186.7,96.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-9 atom-9 atom-10 s7' d='M 192.7,95.1 L 167.4,69.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-10 atom-10 atom-11 s7' d='M 167.4,69.5 L 132.6,78.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-10 atom-10 atom-11 s7' d='M 165.7,75.5 L 137.0,83.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='bond-11 atom-11 atom-6 s7' d='M 132.6,78.7 L 123.1,113.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#B8860B' />\n<path class='s7' d='M 87.1,121.4 L 88.3,122.6 L 90.1,122.2' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#B8860B' />\n<path class='s7' d='M 147.2,137.7 L 148.5,139.0 L 150.2,138.5' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#B8860B' />\n<path class='s7' d='M 181.6,130.3 L 183.3,129.8 L 183.8,128.1' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#B8860B' />\n<path class='s7' d='M 192.3,96.8 L 192.7,95.1 L 191.5,93.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#B8860B' />\n<path class='s7' d='M 168.6,70.8 L 167.4,69.5 L 165.6,70.0' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#B8860B' />\n<path class='s7' d='M 134.3,78.2 L 132.6,78.7 L 132.1,80.4' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#B8860B' />\n<path class='atom-0' d='M 36.6 64.4\nL 38.5 64.4\nL 38.5 78.7\nL 36.6 78.7\nL 36.6 64.4\n' fill='#A01EEF'/>\n<path class='atom-2' d='M 36.5 115.4\nL 38.4 115.4\nL 38.4 129.6\nL 36.5 129.6\nL 36.5 115.4\n' fill='#A01EEF'/>\n<path class='atom-3' d='M 87.6 64.6\nL 89.5 64.6\nL 89.5 78.8\nL 87.6 78.8\nL 87.6 64.6\n' fill='#A01EEF'/>\n<path class='atom-5 t4' d='M 72.4 157.4\nQ 72.4 154.0, 74.1 152.1\nQ 75.7 150.2, 78.9 150.2\nQ 82.0 150.2, 83.7 152.1\nQ 85.4 154.0, 85.4 157.4\nQ 85.4 160.9, 83.7 162.8\nQ 82.0 164.8, 78.9 164.8\nQ 75.8 164.8, 74.1 162.8\nQ 72.4 160.9, 72.4 157.4\nM 78.9 163.2\nQ 81.0 163.2, 82.2 161.7\nQ 83.4 160.3, 83.4 157.4\nQ 83.4 154.6, 82.2 153.2\nQ 81.0 151.8, 78.9 151.8\nQ 76.7 151.8, 75.5 153.2\nQ 74.4 154.6, 74.4 157.4\nQ 74.4 160.3, 75.5 161.7\nQ 76.7 163.2, 78.9 163.2\n' fill='#C8384E'/></g></svg>",
+  "r1": "<svg viewBox=\"0 0 477 153\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Acetophenone to Acetophenone 2,4-dinitrophenylhydrazone\"><g data-p=\"m1\" transform=\"translate(-29.3 -55.6)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s1' d='M 171.8,142.6 L 152.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 154.0,111.8 L 162.1,97.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 162.1,97.7 L 170.2,83.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 148.9,108.9 L 157.0,94.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 157.0,94.8 L 165.2,80.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-1 atom-3 s1' d='M 152.3,108.9 L 113.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 113.3,108.9 L 93.8,75.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 106.5,108.9 L 90.4,80.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-4 atom-4 atom-5 s1' d='M 93.8,75.1 L 54.8,75.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 54.8,75.1 L 35.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 58.2,80.9 L 42.0,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-6 atom-6 atom-7 s1' d='M 35.3,108.9 L 54.8,142.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 54.8,142.6 L 93.8,142.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 58.2,136.8 L 90.4,136.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-8 atom-8 atom-3 s1' d='M 93.8,142.6 L 113.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='s1' d='M 153.2,110.5 L 152.3,108.9 L 150.3,108.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 94.8,76.8 L 93.8,75.1 L 91.8,75.1' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 56.7,75.1 L 54.8,75.1 L 53.8,76.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 36.3,107.2 L 35.3,108.9 L 36.3,110.5' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 53.8,140.9 L 54.8,142.6 L 56.7,142.6' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 91.8,142.6 L 93.8,142.6 L 94.8,140.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='atom-2 t4' d='M 166.7 75.1\nQ 166.7 72.5, 168.0 71.0\nQ 169.3 69.5, 171.8 69.5\nQ 174.2 69.5, 175.5 71.0\nQ 176.8 72.5, 176.8 75.1\nQ 176.8 77.8, 175.5 79.3\nQ 174.2 80.8, 171.8 80.8\nQ 169.3 80.8, 168.0 79.3\nQ 166.7 77.8, 166.7 75.1\nM 171.8 79.6\nQ 173.5 79.6, 174.4 78.5\nQ 175.3 77.3, 175.3 75.1\nQ 175.3 72.9, 174.4 71.8\nQ 173.5 70.7, 171.8 70.7\nQ 170.1 70.7, 169.2 71.8\nQ 168.3 72.9, 168.3 75.1\nQ 168.3 77.3, 169.2 78.5\nQ 170.1 79.6, 171.8 79.6\n' fill='#C8384E'/></g><g data-p=\"a1\"><path d=\"M158.5 50.9H223.3\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M231.3 50.9l-11 -5.5v11z\" fill=\"#1B2A4E\"/><text class=\"t8\" x=\"194.9\" y=\"21.9\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">2,4-DNP</text><text class=\"t8\" x=\"194.9\" y=\"40.9\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">H<tspan dy=\"-7\" font-size=\"12\">+</tspan><tspan dy=\"7\"></tspan></text></g><text data-p=\"n1\" class=\"t1\" x=\"76.8\" y=\"123.0\" text-anchor=\"middle\" font-size=\"20\" fill=\"#1F6FB2\" font-family=\"Outfit,sans-serif\"><tspan x=\"76.8\" dy=\"0\">Acetophenone</tspan></text><g data-p=\"m2\" transform=\"translate(215.4 -64.1)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s5' d='M 164.8,144.5 L 156.4,125.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-1 atom-1 atom-2 s5' d='M 156.4,125.2 L 148.1,124.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-1 atom-1 atom-2 s6' d='M 148.1,124.3 L 139.7,123.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-1 atom-1 atom-2 s5' d='M 156.8,122.1 L 148.4,121.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-1 atom-1 atom-2 s6' d='M 148.4,121.1 L 140.1,120.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-2 atom-2 atom-3 s6' d='M 133.2,117.5 L 129.5,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-3 atom-3 atom-4 s6' d='M 123.0,103.1 L 114.6,102.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-3 atom-3 atom-4 s5' d='M 114.6,102.1 L 106.3,101.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-4 atom-4 atom-5 s5' d='M 106.3,101.2 L 97.9,81.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-5 atom-5 atom-6 s5' d='M 97.9,81.9 L 77.0,79.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-5 atom-5 atom-6 s5' d='M 95.7,84.8 L 78.4,82.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-6 atom-6 atom-7 s5' d='M 77.0,79.5 L 64.5,96.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-7 atom-7 atom-8 s5' d='M 64.5,96.4 L 72.9,115.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-7 atom-7 atom-8 s5' d='M 68.1,96.8 L 75.0,112.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-8 atom-8 atom-9 s5' d='M 72.9,115.7 L 93.8,118.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-9 atom-9 atom-10 s5' d='M 93.8,118.1 L 96.8,125.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-9 atom-9 atom-10 s6' d='M 96.8,125.1 L 99.8,132.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-10 atom-10 atom-11 s6' d='M 106.2,139.4 L 112.1,140.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-10 atom-10 atom-11 s4' d='M 112.1,140.1 L 118.0,140.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-10 atom-10 atom-11 s6' d='M 106.5,136.3 L 112.4,137.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-10 atom-10 atom-11 s4' d='M 112.4,137.0 L 118.3,137.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-11 atom-10 atom-12 s6' d='M 98.2,142.7 L 95.9,145.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-11 atom-10 atom-12 s4' d='M 95.9,145.8 L 93.6,148.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-12 atom-7 atom-13 s5' d='M 64.5,96.4 L 56.1,95.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-12 atom-7 atom-13 s6' d='M 56.1,95.5 L 47.8,94.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-13 atom-13 atom-14 s6' d='M 38.4,98.4 L 36.1,101.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-13 atom-13 atom-14 s4' d='M 36.1,101.5 L 33.8,104.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-13 atom-13 atom-14 s6' d='M 40.9,100.3 L 38.6,103.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-13 atom-13 atom-14 s4' d='M 38.6,103.4 L 36.3,106.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-14 atom-13 atom-15 s6' d='M 41.3,88.8 L 39.4,84.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#0E8C8C' />\n<path class='bond-14 atom-13 atom-15 s4' d='M 39.4,84.5 L 37.6,80.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-15 atom-1 atom-16 s5' d='M 156.4,125.2 L 168.9,108.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-16 atom-16 atom-17 s5' d='M 168.9,108.3 L 189.8,110.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-16 atom-16 atom-17 s5' d='M 171.1,105.4 L 188.4,107.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-17 atom-17 atom-18 s5' d='M 189.8,110.7 L 202.3,93.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-18 atom-18 atom-19 s5' d='M 202.3,93.8 L 194.0,74.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-18 atom-18 atom-19 s5' d='M 198.7,93.4 L 191.8,77.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-19 atom-19 atom-20 s5' d='M 194.0,74.5 L 173.1,72.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-20 atom-20 atom-21 s5' d='M 173.1,72.1 L 160.6,89.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-20 atom-20 atom-21 s5' d='M 174.5,75.5 L 164.2,89.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-21 atom-9 atom-4 s5' d='M 93.8,118.1 L 106.3,101.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-21 atom-9 atom-4 s5' d='M 92.3,114.8 L 102.6,100.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='bond-22 atom-21 atom-16 s5' d='M 160.6,89.0 L 168.9,108.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#7A4FB0' />\n<path class='s5' d='M 98.3,82.9 L 97.9,81.9 L 96.8,81.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 78.0,79.6 L 77.0,79.5 L 76.4,80.4' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 72.4,114.8 L 72.9,115.7 L 73.9,115.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 188.8,110.6 L 189.8,110.7 L 190.5,109.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 201.7,94.6 L 202.3,93.8 L 201.9,92.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 194.4,75.5 L 194.0,74.5 L 192.9,74.4' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 174.1,72.2 L 173.1,72.1 L 172.4,73.0' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='s5' d='M 161.2,88.2 L 160.6,89.0 L 161.0,90.0' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#7A4FB0' />\n<path class='atom-2 t6' d='M 133.5 118.2\nL 136.5 123.1\nQ 136.8 123.6, 137.3 124.5\nQ 137.8 125.3, 137.8 125.4\nL 137.8 118.2\nL 139.0 118.2\nL 139.0 127.4\nL 137.8 127.4\nL 134.5 122.1\nQ 134.2 121.5, 133.8 120.8\nQ 133.4 120.1, 133.3 119.8\nL 133.3 127.4\nL 132.1 127.4\nL 132.1 118.2\nL 133.5 118.2\n' fill='#0E8C8C'/>\n<path class='atom-3 t6' d='M 125.1 99.0\nL 128.1 103.8\nQ 128.4 104.3, 128.9 105.2\nQ 129.4 106.1, 129.4 106.1\nL 129.4 99.0\nL 130.7 99.0\nL 130.7 108.2\nL 129.4 108.2\nL 126.2 102.8\nQ 125.8 102.2, 125.4 101.5\nQ 125.0 100.8, 124.9 100.6\nL 124.9 108.2\nL 123.7 108.2\nL 123.7 99.0\nL 125.1 99.0\n' fill='#0E8C8C'/>\n<path class='atom-3 t6' d='M 132.4 99.0\nL 133.7 99.0\nL 133.7 102.9\nL 138.4 102.9\nL 138.4 99.0\nL 139.6 99.0\nL 139.6 108.2\nL 138.4 108.2\nL 138.4 103.9\nL 133.7 103.9\nL 133.7 108.2\nL 132.4 108.2\nL 132.4 99.0\n' fill='#0E8C8C'/>\n<path class='atom-10 t6' d='M 100.1 132.8\nL 103.1 137.6\nQ 103.4 138.1, 103.9 139.0\nQ 104.4 139.9, 104.4 139.9\nL 104.4 132.8\nL 105.6 132.8\nL 105.6 142.0\nL 104.4 142.0\nL 101.1 136.6\nQ 100.8 136.0, 100.4 135.3\nQ 100.0 134.6, 99.9 134.4\nL 99.9 142.0\nL 98.7 142.0\nL 98.7 132.8\nL 100.1 132.8\n' fill='#0E8C8C'/>\n<path class='atom-10 t6' d='M 107.4 134.4\nL 109.0 134.4\nL 109.0 132.7\nL 109.7 132.7\nL 109.7 134.4\nL 111.4 134.4\nL 111.4 135.0\nL 109.7 135.0\nL 109.7 136.8\nL 109.0 136.8\nL 109.0 135.0\nL 107.4 135.0\nL 107.4 134.4\n' fill='#0E8C8C'/>\n<path class='atom-11 t4' d='M 118.8 139.8\nQ 118.8 137.6, 119.9 136.3\nQ 121.0 135.1, 123.0 135.1\nQ 125.1 135.1, 126.2 136.3\nQ 127.3 137.6, 127.3 139.8\nQ 127.3 142.0, 126.2 143.3\nQ 125.1 144.5, 123.0 144.5\nQ 121.0 144.5, 119.9 143.3\nQ 118.8 142.0, 118.8 139.8\nM 123.0 143.5\nQ 124.5 143.5, 125.2 142.6\nQ 126.0 141.6, 126.0 139.8\nQ 126.0 138.0, 125.2 137.1\nQ 124.5 136.1, 123.0 136.1\nQ 121.6 136.1, 120.9 137.0\nQ 120.1 138.0, 120.1 139.8\nQ 120.1 141.6, 120.9 142.6\nQ 121.6 143.5, 123.0 143.5\n' fill='#C8384E'/>\n<path class='atom-12 t4' d='M 85.4 154.3\nQ 85.4 152.1, 86.5 150.9\nQ 87.6 149.6, 89.6 149.6\nQ 91.7 149.6, 92.8 150.9\nQ 93.9 152.1, 93.9 154.3\nQ 93.9 156.5, 92.8 157.8\nQ 91.7 159.1, 89.6 159.1\nQ 87.6 159.1, 86.5 157.8\nQ 85.4 156.6, 85.4 154.3\nM 89.6 158.0\nQ 91.1 158.0, 91.8 157.1\nQ 92.6 156.2, 92.6 154.3\nQ 92.6 152.5, 91.8 151.6\nQ 91.1 150.7, 89.6 150.7\nQ 88.2 150.7, 87.5 151.6\nQ 86.7 152.5, 86.7 154.3\nQ 86.7 156.2, 87.5 157.1\nQ 88.2 158.0, 89.6 158.0\n' fill='#C8384E'/>\n<path class='atom-12 t4' d='M 95.2 151.1\nL 98.3 151.1\nL 98.3 151.8\nL 95.2 151.8\nL 95.2 151.1\n' fill='#C8384E'/>\n<path class='atom-13 t6' d='M 41.5 89.5\nL 44.6 94.3\nQ 44.9 94.8, 45.3 95.7\nQ 45.8 96.6, 45.9 96.6\nL 45.9 89.5\nL 47.1 89.5\nL 47.1 98.7\nL 45.8 98.7\nL 42.6 93.3\nQ 42.2 92.7, 41.8 92.0\nQ 41.4 91.3, 41.3 91.1\nL 41.3 98.7\nL 40.1 98.7\nL 40.1 89.5\nL 41.5 89.5\n' fill='#0E8C8C'/>\n<path class='atom-13 t6' d='M 48.8 91.1\nL 50.4 91.1\nL 50.4 89.4\nL 51.1 89.4\nL 51.1 91.1\nL 52.8 91.1\nL 52.8 91.7\nL 51.1 91.7\nL 51.1 93.5\nL 50.4 93.5\nL 50.4 91.7\nL 48.8 91.7\nL 48.8 91.1\n' fill='#0E8C8C'/>\n<path class='atom-14 t4' d='M 26.9 111.0\nQ 26.9 108.8, 27.9 107.5\nQ 29.0 106.3, 31.1 106.3\nQ 33.1 106.3, 34.2 107.5\nQ 35.3 108.8, 35.3 111.0\nQ 35.3 113.2, 34.2 114.5\nQ 33.1 115.8, 31.1 115.8\nQ 29.1 115.8, 27.9 114.5\nQ 26.9 113.2, 26.9 111.0\nM 31.1 114.7\nQ 32.5 114.7, 33.2 113.8\nQ 34.0 112.8, 34.0 111.0\nQ 34.0 109.2, 33.2 108.3\nQ 32.5 107.4, 31.1 107.4\nQ 29.7 107.4, 28.9 108.3\nQ 28.2 109.2, 28.2 111.0\nQ 28.2 112.9, 28.9 113.8\nQ 29.7 114.7, 31.1 114.7\n' fill='#C8384E'/>\n<path class='atom-15 t4' d='M 31.0 74.8\nQ 31.0 72.6, 32.1 71.4\nQ 33.2 70.1, 35.2 70.1\nQ 37.2 70.1, 38.3 71.4\nQ 39.4 72.6, 39.4 74.8\nQ 39.4 77.0, 38.3 78.3\nQ 37.2 79.6, 35.2 79.6\nQ 33.2 79.6, 32.1 78.3\nQ 31.0 77.1, 31.0 74.8\nM 35.2 78.5\nQ 36.6 78.5, 37.3 77.6\nQ 38.1 76.6, 38.1 74.8\nQ 38.1 73.0, 37.3 72.1\nQ 36.6 71.2, 35.2 71.2\nQ 33.8 71.2, 33.0 72.1\nQ 32.3 73.0, 32.3 74.8\nQ 32.3 76.7, 33.0 77.6\nQ 33.8 78.5, 35.2 78.5\n' fill='#C8384E'/>\n<path class='atom-15 t4' d='M 40.7 71.6\nL 43.9 71.6\nL 43.9 72.3\nL 40.7 72.3\nL 40.7 71.6\n' fill='#C8384E'/></g><text data-p=\"n2\" class=\"t5\" x=\"330.0\" y=\"123.0\" text-anchor=\"middle\" font-size=\"20\" fill=\"#7A4FB0\" font-family=\"Outfit,sans-serif\"><tspan x=\"330.0\" dy=\"0\">Acetophenone</tspan><tspan x=\"330.0\" dy=\"23\">2,4-dinitrophenylhydrazone</tspan></text></svg>",
+  "r2": "<svg viewBox=\"0 0 437 121\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Acetophenone to Sodium benzoate\"><g data-p=\"m1\" transform=\"translate(-29.3 -60.0)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s1' d='M 171.8,142.6 L 152.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 154.0,111.8 L 162.1,97.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 162.1,97.7 L 170.2,83.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 148.9,108.9 L 157.0,94.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 157.0,94.8 L 165.2,80.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-1 atom-3 s1' d='M 152.3,108.9 L 113.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 113.3,108.9 L 93.8,75.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 106.5,108.9 L 90.4,80.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-4 atom-4 atom-5 s1' d='M 93.8,75.1 L 54.8,75.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 54.8,75.1 L 35.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 58.2,80.9 L 42.0,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-6 atom-6 atom-7 s1' d='M 35.3,108.9 L 54.8,142.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 54.8,142.6 L 93.8,142.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 58.2,136.8 L 90.4,136.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-8 atom-8 atom-3 s1' d='M 93.8,142.6 L 113.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='s1' d='M 153.2,110.5 L 152.3,108.9 L 150.3,108.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 94.8,76.8 L 93.8,75.1 L 91.8,75.1' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 56.7,75.1 L 54.8,75.1 L 53.8,76.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 36.3,107.2 L 35.3,108.9 L 36.3,110.5' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 53.8,140.9 L 54.8,142.6 L 56.7,142.6' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 91.8,142.6 L 93.8,142.6 L 94.8,140.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='atom-2 t4' d='M 166.7 75.1\nQ 166.7 72.5, 168.0 71.0\nQ 169.3 69.5, 171.8 69.5\nQ 174.2 69.5, 175.5 71.0\nQ 176.8 72.5, 176.8 75.1\nQ 176.8 77.8, 175.5 79.3\nQ 174.2 80.8, 171.8 80.8\nQ 169.3 80.8, 168.0 79.3\nQ 166.7 77.8, 166.7 75.1\nM 171.8 79.6\nQ 173.5 79.6, 174.4 78.5\nQ 175.3 77.3, 175.3 75.1\nQ 175.3 72.9, 174.4 71.8\nQ 173.5 70.7, 171.8 70.7\nQ 170.1 70.7, 169.2 71.8\nQ 168.3 72.9, 168.3 75.1\nQ 168.3 77.3, 169.2 78.5\nQ 170.1 79.6, 171.8 79.6\n' fill='#C8384E'/></g><g data-p=\"a1\"><path d=\"M158.5 46.5H238.4\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M246.4 46.5l-11 -5.5v11z\" fill=\"#1B2A4E\"/><text class=\"t8\" x=\"202.5\" y=\"36.5\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">NaOH + I<tspan dy=\"4\" font-size=\"12\">2</tspan><tspan dy=\"-4\"></tspan></text></g><text data-p=\"n1\" class=\"t1\" x=\"76.8\" y=\"114.2\" text-anchor=\"middle\" font-size=\"20\" fill=\"#1F6FB2\" font-family=\"Outfit,sans-serif\"><tspan x=\"76.8\" dy=\"0\">Acetophenone</tspan></text><g data-p=\"m2\" transform=\"translate(229.8 -68.5)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s4' d='M 141.6,144.3 L 135.8,130.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-0 atom-0 atom-1 s3' d='M 135.8,130.3 L 130.1,116.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-0 atom-0 atom-1 s4' d='M 146.5,142.2 L 140.7,128.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-0 atom-0 atom-1 s3' d='M 140.7,128.3 L 135.0,114.3' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-1 atom-1 atom-2 s3' d='M 133.1,116.7 L 141.5,105.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 141.5,105.8 L 149.8,95.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-2 atom-3 s4' d='M 160.5,89.4 L 172.7,91.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-2 atom-3 s3' d='M 172.7,91.0 L 184.9,92.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-3 atom-1 atom-4 s3' d='M 133.1,116.7 L 97.9,112.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-4 atom-4 atom-5 s3' d='M 97.9,112.0 L 84.4,79.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-4 atom-4 atom-5 s3' d='M 91.8,111.2 L 80.7,84.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-5 atom-5 atom-6 s3' d='M 84.4,79.2 L 49.3,74.5' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-6 atom-6 atom-7 s3' d='M 49.3,74.5 L 27.6,102.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-6 atom-6 atom-7 s3' d='M 51.6,80.1 L 33.7,103.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-7 atom-7 atom-8 s3' d='M 27.6,102.6 L 41.1,135.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-8 atom-8 atom-9 s3' d='M 41.1,135.4 L 76.3,140.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-8 atom-8 atom-9 s3' d='M 44.9,130.5 L 73.9,134.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='bond-9 atom-9 atom-4 s3' d='M 76.3,140.1 L 97.9,112.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1E8C5A' />\n<path class='s3' d='M 133.5,116.2 L 133.1,116.7 L 131.3,116.5' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1E8C5A' />\n<path class='s3' d='M 85.1,80.8 L 84.4,79.2 L 82.7,78.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1E8C5A' />\n<path class='s3' d='M 51.0,74.7 L 49.3,74.5 L 48.2,75.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1E8C5A' />\n<path class='s3' d='M 28.7,101.2 L 27.6,102.6 L 28.3,104.2' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1E8C5A' />\n<path class='s3' d='M 40.4,133.7 L 41.1,135.4 L 42.9,135.6' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1E8C5A' />\n<path class='s3' d='M 74.5,139.8 L 76.3,140.1 L 77.4,138.7' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1E8C5A' />\n<path class='atom-0 t4' d='M 142.0 149.5\nQ 142.0 147.1, 143.2 145.8\nQ 144.4 144.4, 146.6 144.4\nQ 148.8 144.4, 150.0 145.8\nQ 151.2 147.1, 151.2 149.5\nQ 151.2 152.0, 150.0 153.4\nQ 148.8 154.7, 146.6 154.7\nQ 144.4 154.7, 143.2 153.4\nQ 142.0 152.0, 142.0 149.5\nM 146.6 153.6\nQ 148.1 153.6, 149.0 152.6\nQ 149.8 151.5, 149.8 149.5\nQ 149.8 147.6, 149.0 146.6\nQ 148.1 145.6, 146.6 145.6\nQ 145.1 145.6, 144.2 146.6\nQ 143.4 147.5, 143.4 149.5\nQ 143.4 151.6, 144.2 152.6\nQ 145.1 153.6, 146.6 153.6\n' fill='#C8384E'/>\n<path class='atom-2 t4' d='M 150.1 88.6\nQ 150.1 86.2, 151.3 84.9\nQ 152.5 83.5, 154.8 83.5\nQ 157.0 83.5, 158.2 84.9\nQ 159.4 86.2, 159.4 88.6\nQ 159.4 91.1, 158.2 92.5\nQ 157.0 93.8, 154.8 93.8\nQ 152.5 93.8, 151.3 92.5\nQ 150.1 91.1, 150.1 88.6\nM 154.8 92.7\nQ 156.3 92.7, 157.1 91.7\nQ 158.0 90.6, 158.0 88.6\nQ 158.0 86.7, 157.1 85.7\nQ 156.3 84.6, 154.8 84.6\nQ 153.2 84.6, 152.4 85.6\nQ 151.6 86.6, 151.6 88.6\nQ 151.6 90.7, 152.4 91.7\nQ 153.2 92.7, 154.8 92.7\n' fill='#C8384E'/>\n<path class='atom-3 t3' d='M 187.7 88.3\nL 191.0 93.6\nQ 191.3 94.1, 191.9 95.1\nQ 192.4 96.0, 192.4 96.1\nL 192.4 88.3\nL 193.7 88.3\nL 193.7 98.3\nL 192.4 98.3\nL 188.8 92.5\nQ 188.4 91.8, 188.0 91.1\nQ 187.5 90.3, 187.4 90.0\nL 187.4 98.3\nL 186.1 98.3\nL 186.1 88.3\nL 187.7 88.3\n' fill='#1E8C5A'/>\n<path class='atom-3 t3' d='M 195.6 96.4\nQ 195.6 95.2, 196.5 94.6\nQ 197.5 93.9, 199.2 93.9\nL 200.3 93.9\nL 200.3 93.6\nQ 200.3 92.7, 199.9 92.3\nQ 199.5 92.0, 198.6 92.0\nQ 198.0 92.0, 197.6 92.1\nQ 197.1 92.2, 196.4 92.5\nL 196.0 91.6\nQ 197.3 90.9, 198.6 90.9\nQ 200.2 90.9, 200.9 91.6\nQ 201.6 92.2, 201.6 93.7\nL 201.6 98.3\nL 200.6 98.3\nQ 200.5 98.3, 200.5 98.1\nQ 200.5 97.8, 200.4 97.5\nQ 199.4 98.5, 198.0 98.5\nQ 196.9 98.5, 196.2 97.9\nQ 195.6 97.3, 195.6 96.4\nM 196.9 96.3\nQ 196.9 96.9, 197.3 97.2\nQ 197.6 97.5, 198.3 97.5\nQ 198.8 97.5, 199.4 97.2\nQ 199.9 96.9, 200.3 96.5\nL 200.3 94.9\nL 199.3 94.9\nQ 198.1 94.9, 197.5 95.3\nQ 196.9 95.6, 196.9 96.3\n' fill='#1E8C5A'/></g><text data-p=\"n2\" class=\"t3\" x=\"344.4\" y=\"114.2\" text-anchor=\"middle\" font-size=\"20\" fill=\"#1E8C5A\" font-family=\"Outfit,sans-serif\"><tspan x=\"344.4\" dy=\"0\">Sodium benzoate</tspan></text></svg>",
+  "r3": "<svg viewBox=\"0 0 427 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Acetophenone to Benzoic acid\"><g data-p=\"cutg\"><path class=\"glow\" d=\"M142.5 82.0L123.0 48.3\" stroke=\"#FFD24A\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-opacity=\".7\" fill=\"none\"/></g><g data-p=\"m1\" transform=\"translate(-29.3 -60.6)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s1' d='M 171.8,142.6 L 152.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 154.0,111.8 L 162.1,97.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 162.1,97.7 L 170.2,83.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-1 atom-1 atom-2 s1' d='M 148.9,108.9 L 157.0,94.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 157.0,94.8 L 165.2,80.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-1 atom-3 s1' d='M 152.3,108.9 L 113.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 113.3,108.9 L 93.8,75.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-3 atom-3 atom-4 s1' d='M 106.5,108.9 L 90.4,80.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-4 atom-4 atom-5 s1' d='M 93.8,75.1 L 54.8,75.1' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 54.8,75.1 L 35.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-5 atom-5 atom-6 s1' d='M 58.2,80.9 L 42.0,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-6 atom-6 atom-7 s1' d='M 35.3,108.9 L 54.8,142.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 54.8,142.6 L 93.8,142.6' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-7 atom-7 atom-8 s1' d='M 58.2,136.8 L 90.4,136.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='bond-8 atom-8 atom-3 s1' d='M 93.8,142.6 L 113.3,108.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#1F6FB2' />\n<path class='s1' d='M 153.2,110.5 L 152.3,108.9 L 150.3,108.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 94.8,76.8 L 93.8,75.1 L 91.8,75.1' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 56.7,75.1 L 54.8,75.1 L 53.8,76.8' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 36.3,107.2 L 35.3,108.9 L 36.3,110.5' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 53.8,140.9 L 54.8,142.6 L 56.7,142.6' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='s1' d='M 91.8,142.6 L 93.8,142.6 L 94.8,140.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#1F6FB2' />\n<path class='atom-2 t4' d='M 166.7 75.1\nQ 166.7 72.5, 168.0 71.0\nQ 169.3 69.5, 171.8 69.5\nQ 174.2 69.5, 175.5 71.0\nQ 176.8 72.5, 176.8 75.1\nQ 176.8 77.8, 175.5 79.3\nQ 174.2 80.8, 171.8 80.8\nQ 169.3 80.8, 168.0 79.3\nQ 166.7 77.8, 166.7 75.1\nM 171.8 79.6\nQ 173.5 79.6, 174.4 78.5\nQ 175.3 77.3, 175.3 75.1\nQ 175.3 72.9, 174.4 71.8\nQ 173.5 70.7, 171.8 70.7\nQ 170.1 70.7, 169.2 71.8\nQ 168.3 72.9, 168.3 75.1\nQ 168.3 77.3, 169.2 78.5\nQ 170.1 79.6, 171.8 79.6\n' fill='#C8384E'/></g><g data-p=\"a1\"><path d=\"M158.5 45.9H250.2\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M258.2 45.9l-11 -5.5v11z\" fill=\"#1B2A4E\"/><text class=\"t8\" x=\"208.3\" y=\"35.9\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">KMnO<tspan dy=\"4\" font-size=\"12\">4</tspan><tspan dy=\"-4\"></tspan></text><text class=\"t8\" x=\"208.3\" y=\"66.9\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">drastic</text><text class=\"t8\" x=\"208.3\" y=\"85.9\" text-anchor=\"middle\" font-size=\"17\" fill=\"#C2459A\" font-family=\"Outfit,sans-serif\">oxidation</text></g><text data-p=\"n1\" class=\"t1\" x=\"76.8\" y=\"112.9\" text-anchor=\"middle\" font-size=\"20\" fill=\"#1F6FB2\" font-family=\"Outfit,sans-serif\"><tspan x=\"76.8\" dy=\"0\">Acetophenone</tspan></text><g data-p=\"m2\" transform=\"translate(239.1 -60.6)\"><!-- END OF HEADER -->\n<path class='bond-0 atom-0 atom-1 s4' d='M 162.6,132.9 L 154.9,119.4' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-0 atom-0 atom-1 s2' d='M 154.9,119.4 L 147.1,106.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-1 atom-1 atom-2 s2' d='M 148.8,108.9 L 156.9,94.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 156.9,94.8 L 165.1,80.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-1 atom-1 atom-2 s2' d='M 143.7,106.0 L 151.9,91.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-1 atom-1 atom-2 s4' d='M 151.9,91.9 L 160.0,77.8' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#C8384E' />\n<path class='bond-2 atom-1 atom-3 s2' d='M 147.1,106.0 L 108.1,106.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-3 atom-3 atom-4 s2' d='M 108.1,106.0 L 88.6,72.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-3 atom-3 atom-4 s2' d='M 101.3,106.0 L 85.2,78.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-4 atom-4 atom-5 s2' d='M 88.6,72.2 L 49.6,72.2' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-5 atom-5 atom-6 s2' d='M 49.6,72.2 L 30.1,106.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-5 atom-5 atom-6 s2' d='M 53.0,78.0 L 36.8,106.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-6 atom-6 atom-7 s2' d='M 30.1,106.0 L 49.6,139.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-7 atom-7 atom-8 s2' d='M 49.6,139.7 L 88.6,139.7' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-7 atom-7 atom-8 s2' d='M 53.0,133.9 L 85.2,133.9' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='bond-8 atom-8 atom-3 s2' d='M 88.6,139.7 L 108.1,106.0' style='fill:none;fill-rule:evenodd;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' stroke='#D97706' />\n<path class='s2' d='M 147.5,106.6 L 147.1,106.0 L 145.1,106.0' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#D97706' />\n<path class='s2' d='M 89.6,73.9 L 88.6,72.2 L 86.6,72.2' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#D97706' />\n<path class='s2' d='M 51.5,72.2 L 49.6,72.2 L 48.6,73.9' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#D97706' />\n<path class='s2' d='M 31.1,104.3 L 30.1,106.0 L 31.1,107.7' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#D97706' />\n<path class='s2' d='M 48.6,138.1 L 49.6,139.7 L 51.5,139.7' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#D97706' />\n<path class='s2' d='M 86.6,139.7 L 88.6,139.7 L 89.6,138.1' style='fill:none;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' stroke='#D97706' />\n<path class='atom-0 t4' d='M 161.5 139.8\nQ 161.5 137.1, 162.8 135.6\nQ 164.1 134.2, 166.6 134.2\nQ 169.0 134.2, 170.4 135.6\nQ 171.7 137.1, 171.7 139.8\nQ 171.7 142.5, 170.3 144.0\nQ 169.0 145.5, 166.6 145.5\nQ 164.2 145.5, 162.8 144.0\nQ 161.5 142.5, 161.5 139.8\nM 166.6 144.3\nQ 168.3 144.3, 169.2 143.1\nQ 170.1 142.0, 170.1 139.8\nQ 170.1 137.6, 169.2 136.5\nQ 168.3 135.4, 166.6 135.4\nQ 164.9 135.4, 164.0 136.5\nQ 163.1 137.6, 163.1 139.8\nQ 163.1 142.0, 164.0 143.1\nQ 164.9 144.3, 166.6 144.3\n' fill='#C8384E'/>\n<path class='atom-0 t4' d='M 173.4 134.3\nL 174.9 134.3\nL 174.9 139.0\nL 180.5 139.0\nL 180.5 134.3\nL 182.0 134.3\nL 182.0 145.3\nL 180.5 145.3\nL 180.5 140.2\nL 174.9 140.2\nL 174.9 145.3\nL 173.4 145.3\nL 173.4 134.3\n' fill='#C8384E'/>\n<path class='atom-2 t4' d='M 161.5 72.2\nQ 161.5 69.6, 162.8 68.1\nQ 164.1 66.6, 166.6 66.6\nQ 169.0 66.6, 170.4 68.1\nQ 171.7 69.6, 171.7 72.2\nQ 171.7 74.9, 170.3 76.4\nQ 169.0 78.0, 166.6 78.0\nQ 164.2 78.0, 162.8 76.4\nQ 161.5 74.9, 161.5 72.2\nM 166.6 76.7\nQ 168.3 76.7, 169.2 75.6\nQ 170.1 74.4, 170.1 72.2\nQ 170.1 70.1, 169.2 69.0\nQ 168.3 67.9, 166.6 67.9\nQ 164.9 67.9, 164.0 69.0\nQ 163.1 70.0, 163.1 72.2\nQ 163.1 74.5, 164.0 75.6\nQ 164.9 76.7, 166.6 76.7\n' fill='#C8384E'/></g><text data-p=\"n2\" class=\"t2\" x=\"345.1\" y=\"112.9\" text-anchor=\"middle\" font-size=\"20\" fill=\"#D97706\" font-family=\"Outfit,sans-serif\"><tspan x=\"345.1\" dy=\"0\">Benzoic acid</tspan></text><g data-p=\"cut\"><path class=\"ln s4\" d=\"M124.8 73.4L143.9 62.4\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\" fill=\"none\"/><path class=\"ln s4\" d=\"M121.6 67.9L140.7 56.9\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\" fill=\"none\"/></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "name",
+   "title": "Four tubes name A, B and C",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "The bottle marked A",
+     "say": [
+      {
+       "hi": "Dekho, lab me ek bottle par bas A likha hai, formula C_8H_8O, aur uspar chaar tests hue.",
+       "dev": "देखो, लैब में एक बॉटल पर बस ए लिखा है, फ़ॉर्मूला, सी एट एच एट ओ, और उसपर चार टेस्ट्स हुए।",
+       "en": "Look, a bottle in the lab is marked just A, formula C_8H_8O, and four tests were run on it."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 0.42,
+       "type": "mark",
+       "target": "formula",
+       "style": "underline"
+      },
+      {
+       "at": 0.74,
+       "type": "mark",
+       "target": "dnp",
+       "style": "underline"
+      },
+      {
+       "at": 0.8,
+       "type": "mark",
+       "target": "tollens",
+       "style": "underline"
+      },
+      {
+       "at": 0.86,
+       "type": "mark",
+       "target": "iodo",
+       "style": "underline"
+      },
+      {
+       "at": 0.92,
+       "type": "mark",
+       "target": "drastic",
+       "style": "underline"
+      },
+      {
+       "at": 0.97,
+       "type": "mark",
+       "target": "ask",
+       "style": "highlight"
+      }
+     ]
+    },
+    {
+     "id": "s01a",
+     "title": "One carbon short",
+     "say": [
+      {
+       "hi": "Pehle card ke do formulas milao: A hai C_8H_8O, aur acid C hai C_7H_6O_2.",
+       "dev": "पहले कार्ड के दो फ़ॉर्मूले मिलाओ, ए है सी एट एच एट ओ, और एसिड सी है सी सेवन एच सिक्स ओ टू।",
+       "en": "First compare the two formulas on the card: A is C_8H_8O, and the acid C is C_7H_6O_2."
+      },
+      {
+       "hi": "Dhyan do: A me 8 carbon atoms hain, par C me sirf 7, to raste me ek carbon nikal gaya.",
+       "dev": "ध्यान दो, ए में एट कार्बन एटम्स हैं, पर सी में सिर्फ़ सेवन, तो रास्ते में एक कार्बन निकल गया।",
+       "en": "Notice: A has 8 carbon atoms but C has only 7, so one carbon left on the way."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.7,
+       "type": "mark",
+       "target": "cformula",
+       "style": "circle"
+      },
+      {
+       "at": 1.6,
+       "type": "write",
+       "text": "A : 8 C  →  C : 7 C  (one C lost)",
+       "color": "red",
+       "size": "sm"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Four tubes, four clues",
+     "say": [
+      {
+       "hi": "Ye tubes dekho: 2,4-DNP check karta hai ki C=O group hai ya nahi, aur yahan orange precipitate aaya.",
+       "dev": "ये ट्यूब्स देखो, टू फ़ोर डी एन पी चेक करता है कि सी डबल बॉन्ड ओ ग्रुप है या नहीं, और यहाँ ऑरेंज प्रेसिपिटेट आया।",
+       "en": "Look at these tubes: 2,4-DNP checks for a C=O group, and here an orange precipitate came."
+      },
+      {
+       "hi": "Tollens' check karta hai ki aldehyde hai ya nahi, par yahan silver mirror nahi bana.",
+       "dev": "टॉलेन्स चेक करता है कि एल्डिहाइड है या नहीं, पर यहाँ सिल्वर मिरर नहीं बना।",
+       "en": "Tollens' checks for an aldehyde, but no silver mirror formed here."
+      },
+      {
+       "hi": "NaOH aur I_2 dekhte hain ki CH_3CO– group hai ya nahi, aur yellow precipitate B aa gaya.",
+       "dev": "एन ए ओ एच और आई टू देखते हैं कि सी एच थ्री सी ओ ग्रुप है या नहीं, और येलो प्रेसिपिटेट बी आ गया।",
+       "en": "NaOH and I_2 check for a CH_3CO– group, and the yellow precipitate B appeared."
+      },
+      {
+       "hi": "Aur last, KMnO_4 wale tube me acid C bana.",
+       "dev": "और लास्ट, के एम एन ओ फ़ोर वाले ट्यूब में, एसिड सी बना।",
+       "en": "And last, the KMnO_4 tube gave the acid C."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "clues"
+      },
+      {
+       "at": 0.1,
+       "type": "show",
+       "ids": [
+        "t1"
+       ]
+      },
+      {
+       "at": 0.4,
+       "type": "show",
+       "ids": [
+        "q1"
+       ]
+      },
+      {
+       "at": 0.8,
+       "type": "show",
+       "ids": [
+        "r1"
+       ]
+      },
+      {
+       "at": 1.1,
+       "type": "show",
+       "ids": [
+        "t2"
+       ]
+      },
+      {
+       "at": 1.35,
+       "type": "show",
+       "ids": [
+        "q2"
+       ]
+      },
+      {
+       "at": 1.75,
+       "type": "show",
+       "ids": [
+        "r2"
+       ]
+      },
+      {
+       "at": 2.1,
+       "type": "show",
+       "ids": [
+        "t3"
+       ]
+      },
+      {
+       "at": 2.45,
+       "type": "show",
+       "ids": [
+        "q3"
+       ]
+      },
+      {
+       "at": 2.8,
+       "type": "show",
+       "ids": [
+        "r3"
+       ]
+      },
+      {
+       "at": 3.15,
+       "type": "show",
+       "ids": [
+        "t4"
+       ]
+      },
+      {
+       "at": 3.6,
+       "type": "show",
+       "ids": [
+        "r4"
+       ]
+      },
+      {
+       "at": 3.85,
+       "type": "show",
+       "ids": [
+        "q4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s02a",
+     "title": "Two students, one formula",
+     "say": [
+      {
+       "hi": "Do students, Riya aur Aman, ne do alag A likhe; dono ka formula C_8H_8O hai.",
+       "dev": "दो स्टूडेंट्स, रिया और अमन, ने दो अलग ए लिखे, दोनों का फ़ॉर्मूला, सी एट एच एट ओ है।",
+       "en": "Two students, Riya and Aman, wrote two different A’s; both have the formula C_8H_8O."
+      },
+      {
+       "hi": "To batao, kiska A har tube par fit hota hai?",
+       "dev": "तो बताओ, किसका ए, हर ट्यूब पर फ़िट होता है?",
+       "en": "So tell me, whose A fits every tube?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.5,
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "A = C_6H_5–CO–CH_3"
+         ]
+        },
+        {
+         "name": "Aman",
+         "lines": [
+          "A = C_6H_5–CH_2–CHO"
+         ]
+        }
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "pulse",
+       "ids": [
+        "r2"
+       ]
+      },
+      {
+       "at": "ok:1.5",
+       "type": "write",
+       "text": "C_8H_8O fits an aldehyde too: Tollens' decides",
+       "color": "red",
+       "size": "sm"
+      },
+      {
+       "at": "ok:2.2",
+       "type": "write",
+       "text": "A = C_6H_5–CO–CH_3 (Acetophenone)",
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Whose A fits every tube?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Kya baat hai!",
+          "dev": "क्या बात है!",
+          "en": "Brilliant!"
+         },
+         {
+          "hi": "Tollens' tube me mirror nahi bana, to A aldehyde nahi hai, aur Aman ka –CHO wala compound yahin bahar ho jaata hai.",
+          "dev": "टॉलेन्स ट्यूब में मिरर नहीं बना, तो ए एल्डिहाइड नहीं है, और अमन का, सी एच ओ वाला कंपाउंड, यहीं बाहर हो जाता है।",
+          "en": "No mirror formed in the Tollens' tube, so A is not an aldehyde, and Aman's –CHO compound is out right here."
+         },
+         {
+          "hi": "Yellow precipitate ka matlab CH_3CO– group, jo Riya ke A me hai, to A acetophenone hai.",
+          "dev": "येलो प्रेसिपिटेट का मतलब, सी एच थ्री सी ओ ग्रुप, जो रिया के ए में है, तो ए, एसिटोफ़ीनोन है।",
+          "en": "A yellow precipitate means a CH_3CO– group, which Riya's A has, so A is acetophenone."
+         }
+        ]
+       },
+       {
+        "v": "aman",
+        "t": "Aman",
+        "say": [
+         {
+          "hi": "Aman ka A formula me fit hai, usme C=O bhi hai, par wo –CHO par khatam hota hai.",
+          "dev": "अमन का ए फ़ॉर्मूला में फ़िट है, उसमें सी डबल बॉन्ड ओ भी है, पर वो, सी एच ओ पर ख़त्म होता है।",
+          "en": "Aman's A fits the formula and has a C=O too, but it ends in –CHO."
+         },
+         {
+          "hi": "Tollens' tube me kya hua, wo dekho, phir socho.",
+          "dev": "टॉलेन्स ट्यूब में क्या हुआ, वो देखो, फिर सोचो।",
+          "en": "Look at what happened in the Tollens' tube, then think again."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "Both",
+        "say": [
+         {
+          "hi": "Formula aur 2,4-DNP test, ye do clues to dono compounds pass kar lete hain.",
+          "dev": "फ़ॉर्मूला और टू फ़ोर डी एन पी टेस्ट, ये दो क्लूज़ तो दोनों कंपाउंड्स पास कर लेते हैं।",
+          "en": "The formula and the 2,4-DNP test: both compounds pass these two clues."
+         },
+         {
+          "hi": "Baaki do tubes bhi lagao, phir socho.",
+          "dev": "बाक़ी दो ट्यूब्स भी लगाओ, फिर सोचो।",
+          "en": "Apply the other two tubes too, then think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Tollens' tube me mirror bana kya, aur kis A me aldehyde group hai?",
+        "dev": "टॉलेन्स ट्यूब में मिरर बना क्या, और किस ए में एल्डिहाइड ग्रुप है?",
+        "en": "Did a mirror form in the Tollens' tube, and which A has an aldehyde group?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "Which product is B?",
+     "say": [
+      {
+       "hi": "Ab B dekho: NaOH aur I_2, CH_3CO– group ko do products me tod dete hain.",
+       "dev": "अब बी देखो, एन ए ओ एच और आई टू, सी एच थ्री सी ओ ग्रुप को, दो प्रोडक्ट्स में तोड़ देते हैं।",
+       "en": "Now look at B: NaOH and I_2 break the CH_3CO– group into two products."
+      },
+      {
+       "hi": "Pehle CH_3 ke teeno hydrogen, iodine se replace hote hain, phir wo carbon ring wale part se toot kar alag ho jaata hai.",
+       "dev": "पहले सी एच थ्री के तीनों हाइड्रोजन, आयोडीन से रिप्लेस होते हैं, फिर वो कार्बन, रिंग वाले पार्ट से टूट कर अलग हो जाता है।",
+       "en": "First all three hydrogens of the CH_3 get replaced by iodine, then that carbon breaks away from the ring part."
+      },
+      {
+       "hi": "To batao, yellow precipitate B kaun sa product hai?",
+       "dev": "तो बताओ, येलो प्रेसिपिटेट बी, कौन सा प्रोडक्ट है?",
+       "en": "So tell me, which product is the yellow precipitate B?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.15,
+       "type": "mark",
+       "target": "ppt",
+       "style": "highlight"
+      },
+      {
+       "at": 0.3,
+       "type": "pulse",
+       "ids": [
+        "r3"
+       ]
+      },
+      {
+       "at": 0.9,
+       "type": "write",
+       "text": "NaOH + I_2 : CH_3CO– → two products",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 1.3,
+       "type": "draw",
+       "fig": "b1"
+      },
+      {
+       "at": 2.4,
+       "type": "pulse",
+       "ids": [
+        "r3"
+       ]
+      },
+      {
+       "at": "ok:1.85",
+       "type": "write",
+       "text": "B = CHI_3 (Iodoform)",
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "Which product is the yellow precipitate B?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "salt",
+        "t": "C_6H_5COONa",
+        "say": [
+         {
+          "hi": "C_6H_5COONa ek sodium salt hai, aur sodium salts water me dissolve rehte hain.",
+          "dev": "सी सिक्स एच फ़ाइव सी ओ ओ एन ए, एक सोडियम सॉल्ट है, और सोडियम सॉल्ट्स, वॉटर में डिसॉल्व रहते हैं।",
+          "en": "C_6H_5COONa is a sodium salt, and sodium salts stay dissolved in water."
+         },
+         {
+          "hi": "Precipitate dissolve nahi hota, phir socho.",
+          "dev": "प्रेसिपिटेट डिसॉल्व नहीं होता, फिर सोचो।",
+          "en": "A precipitate does not dissolve; think again."
+         }
+        ]
+       },
+       {
+        "v": "one",
+        "t": "CH_3I",
+        "say": [
+         {
+          "hi": "CH_3I me us carbon par sirf ek iodine atom hai, aur teeno hydrogen atoms waise hi bache hain.",
+          "dev": "सी एच थ्री आई में, उस कार्बन पर सिर्फ़ एक आयोडीन एटम है, और तीनों हाइड्रोजन एटम्स, वैसे ही बचे हैं।",
+          "en": "CH_3I has only one iodine atom on that carbon, and all three hydrogen atoms are still there."
+         },
+         {
+          "hi": "Maine bataya tha, teeno hydrogen atoms ka kya hota hai, iodine atoms dobara gino, phir socho.",
+          "dev": "मैंने बताया था, तीनों हाइड्रोजन एटम्स का क्या होता है, आयोडीन एटम्स दोबारा गिनो, फिर सोचो।",
+          "en": "I told you what happens to all three hydrogen atoms; count the iodine atoms again, then think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "CHI_3",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ye hui na baat!",
+          "dev": "ये हुई ना बात!",
+          "en": "That's it!"
+         },
+         {
+          "hi": "Teen iodine atoms wala wo carbon ring se alag hote hi ek hydrogen le leta hai: CHI_3, yaani iodoform, aur yahi yellow precipitate B hai.",
+          "dev": "तीन आयोडीन एटम्स वाला वो कार्बन, रिंग से अलग होते ही, एक हाइड्रोजन ले लेता है, सी एच आई थ्री, यानी आयोडोफ़ॉर्म, और यही येलो प्रेसिपिटेट बी है।",
+          "en": "That carbon with three iodine atoms picks up one hydrogen as it leaves the ring: CHI_3, that is iodoform, and this is the yellow precipitate B."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Precipitate wo product hai jo water me dissolve nahi hota.",
+        "dev": "प्रेसिपिटेट वो प्रोडक्ट है, जो वॉटर में डिसॉल्व नहीं होता।",
+        "en": "A precipitate is the product that does not dissolve in water."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "C: where did the carbon go?",
+     "say": [
+      {
+       "hi": "Ab KMnO_4 wala tube: drastic oxidation ke baad acid C me sirf 7 carbon atoms bache.",
+       "dev": "अब के एम एन ओ फ़ोर वाला ट्यूब, ड्रास्टिक ऑक्सिडेशन के बाद, एसिड सी में सिर्फ़ सेवन कार्बन एटम्स बचे।",
+       "en": "Now the KMnO_4 tube: after drastic oxidation the acid C has only 7 carbon atoms left."
+      },
+      {
+       "hi": "Yaad hai, iodoform tube me bhi wahi CH_3 wala carbon gaya tha, aur ring par –COO– bacha tha.",
+       "dev": "याद है, आयोडोफ़ॉर्म ट्यूब में भी, वही सी एच थ्री वाला कार्बन गया था, और रिंग पर, सी ओ ओ बचा था।",
+       "en": "Remember, in the iodoform tube too that same CH_3 carbon left, and –COO– stayed on the ring."
+      },
+      {
+       "hi": "Yahan bhi wahi carbon nikalta hai, aur ring par –COOH bachta hai: C_6H_5–COOH, yaani benzoic acid.",
+       "dev": "यहाँ भी वही कार्बन निकलता है, और रिंग पर, सी ओ ओ एच बचता है, सी सिक्स एच फ़ाइव सी ओ ओ एच, यानी बेंज़ोइक एसिड।",
+       "en": "Here too that carbon leaves, and –COOH stays on the ring: C_6H_5–COOH, that is benzoic acid."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.2,
+       "type": "pulse",
+       "ids": [
+        "t4"
+       ]
+      },
+      {
+       "at": 0.8,
+       "type": "pulse",
+       "ids": [
+        "q4"
+       ]
+      },
+      {
+       "at": 1.3,
+       "type": "pulse",
+       "ids": [
+        "r3"
+       ]
+      },
+      {
+       "at": 2.2,
+       "type": "mark",
+       "target": "acid",
+       "style": "underline"
+      },
+      {
+       "at": 2.85,
+       "type": "write",
+       "text": "C = C_6H_5–COOH (Benzoic acid)",
+       "mark": "½"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dnp",
+   "title": "Reaction 1 · 2,4-DNP test",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "The C=N link",
+     "say": [
+      {
+       "hi": "Ab reactions likho: pehli me acetophenone ka C=O aur 2,4-dinitrophenylhydrazine ka –NH_2 end aamne-saamne hain.",
+       "dev": "अब रिएक्शन्स लिखो, पहली में एसिटोफ़ीनोन का सी डबल बॉन्ड ओ, और टू फ़ोर डाइनाइट्रोफ़िनाइलहाइड्राज़ीन का, एन एच टू एंड, आमने-सामने हैं।",
+       "en": "Now the reactions: in the first, the C=O of acetophenone faces the –NH_2 end of 2,4-dinitrophenylhydrazine."
+      },
+      {
+       "hi": "To ye dono milkar C=N kaise banate hain, teeno steps kis order me aayenge?",
+       "dev": "तो ये दोनों मिलकर सी डबल बॉन्ड एन कैसे बनाते हैं, तीनों स्टेप्स किस ऑर्डर में आएँगे?",
+       "en": "So how do these two make a C=N: in what order do the three steps come?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "r1"
+      },
+      {
+       "at": 0.08,
+       "type": "write",
+       "text": "Reactions :",
+       "color": "navy"
+      },
+      {
+       "at": 0.3,
+       "type": "show",
+       "ids": [
+        "m1",
+        "n1"
+       ]
+      },
+      {
+       "at": 0.55,
+       "type": "show",
+       "ids": [
+        "a1"
+       ]
+      },
+      {
+       "at": 0.75,
+       "type": "write",
+       "text": "C_6H_5COCH_3 + H_2N–NH–C_6H_3(NO_2)_2 \\to{H^{+}}{}",
+       "color": "blue"
+      },
+      {
+       "at": 1.55,
+       "type": "slots",
+       "n": 3,
+       "title": "How the C=N forms"
+      },
+      {
+       "at": "ok:0.55",
+       "type": "show",
+       "ids": [
+        "m2",
+        "n2"
+       ]
+      },
+      {
+       "at": "ok:0.85",
+       "type": "pulse",
+       "ids": [
+        "m2"
+       ]
+      },
+      {
+       "at": "ok:1.6",
+       "type": "write",
+       "text": "C_6H_5C(CH_3)=N–NH–C_6H_3(NO_2)_2 + H_2O",
+       "color": "blue",
+       "indent": 1,
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "order",
+      "device": "order-the-copy",
+      "prompt": "Put the three steps in order",
+      "xp": 10,
+      "shuffle": [
+       2,
+       0,
+       1
+      ],
+      "lines": [
+       {
+        "t": "C=O meets the –NH_2 end"
+       },
+       {
+        "t": "H_2O leaves",
+        "say": [
+         {
+          "hi": "H_2O ka O, C=O se aata hai, aur H, –NH_2 se, to pehle dono ko milna padega, phir socho.",
+          "dev": "एच टू ओ का ओ, सी डबल बॉन्ड ओ से आता है, और एच, एन एच टू से, तो पहले दोनों को मिलना पड़ेगा, फिर सोचो।",
+          "en": "The O of H_2O comes from the C=O and the H from the –NH_2, so the two must meet first; think again."
+         }
+        ]
+       },
+       {
+        "t": "C=N–NH forms",
+        "say": [
+         {
+          "hi": "Carbon abhi bhi O se double bond me hai, nitrogen se double bond tabhi banega jab O nikle, phir socho.",
+          "dev": "कार्बन अभी भी ओ से डबल बॉन्ड में है, नाइट्रोजन से डबल बॉन्ड तभी बनेगा, जब ओ निकले, फिर सोचो।",
+          "en": "The carbon is still double-bonded to O; it can double-bond to nitrogen only once the O leaves, so think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Bilkul sahi: pehle dono milte hain, phir H_2O nikalta hai, aur tab ye C=N–NH banta hai.",
+        "dev": "बिलकुल सही, पहले दोनों मिलते हैं, फिर एच टू ओ निकलता है, और तब ये, सी डबल बॉन्ड एन, एन एच बनता है।",
+        "en": "Exactly right: first the two meet, then H_2O leaves, and only then this C=N–NH forms."
+       },
+       {
+        "hi": "Aur exam me arrow par H^{+} likhna mat bhoolna, aur end me + H_2O.",
+        "dev": "और एग्ज़ाम में एरो पर, एच प्लस लिखना मत भूलना, और एंड में, प्लस एच टू ओ।",
+        "en": "And in the exam, don’t forget H^{+} on the arrow, and + H_2O at the end."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Pani banne ke liye O aur H ek saath kab aa sakte hain?",
+        "dev": "पानी बनने के लिए, ओ और एच एक साथ कब आ सकते हैं?",
+        "en": "When can the O and the H come together to make water?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "iodo",
+   "title": "Reaction 2 · the yellow precipitate",
+   "scenes": [
+    {
+     "id": "s06",
+     "title": "Count the sodium",
+     "say": [
+      {
+       "hi": "Ab NaOH aur I_2 wali reaction: ring wala part sodium benzoate banta hai, aur CH_3 wala carbon iodoform.",
+       "dev": "अब एन ए ओ एच और आई टू वाली रिएक्शन, रिंग वाला पार्ट, सोडियम बेंज़ोएट बनता है, और सी एच थ्री वाला कार्बन, आयोडोफ़ॉर्म।",
+       "en": "Now the NaOH and I_2 reaction: the ring part becomes sodium benzoate, and the CH_3 carbon becomes iodoform."
+      },
+      {
+       "hi": "Teen iodine atoms CHI_3 me jaate hain aur teen NaI me, isliye 3I_2 chahiye.",
+       "dev": "तीन आयोडीन एटम्स, सी एच आई थ्री में जाते हैं, और तीन, एन ए आई में, इसलिए, थ्री आई टू चाहिए।",
+       "en": "Three iodine atoms go into CHI_3 and three into NaI, so we need 3I_2."
+      },
+      {
+       "hi": "Ab right side ke sodium atoms gino: left me kitne NaOH chahiye?",
+       "dev": "अब राइट साइड के सोडियम एटम्स गिनो, लेफ़्ट में कितने एन ए ओ एच चाहिए?",
+       "en": "Now count the sodium atoms on the right: how many NaOH are needed on the left?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "r2"
+      },
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "m1",
+        "n1"
+       ]
+      },
+      {
+       "at": 0.4,
+       "type": "show",
+       "ids": [
+        "a1"
+       ]
+      },
+      {
+       "at": 0.62,
+       "type": "show",
+       "ids": [
+        "m2",
+        "n2"
+       ]
+      },
+      {
+       "at": 1.7,
+       "type": "status",
+       "text": "3I_2 + ?NaOH → C_6H_5COONa + CHI_3 + 3NaI",
+       "tone": "blue"
+      },
+      {
+       "at": "ok:1.45",
+       "type": "status",
+       "text": "Na : 1 + 3 = 4, so 4NaOH",
+       "tone": "green"
+      },
+      {
+       "at": "ok:1.85",
+       "type": "write",
+       "text": "C_6H_5COCH_3 + 3I_2 + 4NaOH →",
+       "color": "blue"
+      },
+      {
+       "at": "ok:2.1",
+       "type": "write",
+       "text": "C_6H_5COONa + CHI_3 + 3NaI + 3H_2O",
+       "color": "blue",
+       "indent": 1,
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "How many NaOH for the Na on the right?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "three",
+        "t": "3",
+        "say": [
+         {
+          "hi": "Teen NaOH sirf 3NaI ka sodium dete hain, jaise 3I_2 ke saath match kiya ho.",
+          "dev": "तीन एन ए ओ एच, सिर्फ़ थ्री एन ए आई का सोडियम देते हैं, जैसे थ्री आई टू के साथ मैच किया हो।",
+          "en": "Three NaOH give only the sodium of 3NaI, as if matched with 3I_2."
+         },
+         {
+          "hi": "Salt ka sodium bhi gino, phir socho.",
+          "dev": "सॉल्ट का सोडियम भी गिनो, फिर सोचो।",
+          "en": "Count the sodium in the salt too, then think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "4",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Shabaash!",
+          "dev": "शाबाश!",
+          "en": "Well done!"
+         },
+         {
+          "hi": "Ek sodium salt me aur teen NaI me, total chaar, isliye 4NaOH.",
+          "dev": "एक सोडियम सॉल्ट में, और तीन, एन ए आई में, टोटल चार, इसलिए फ़ोर एन ए ओ एच।",
+          "en": "One sodium in the salt and three in NaI, four in total, so 4NaOH."
+         },
+         {
+          "hi": "Saath me teen H_2O bante hain, aur yahi balanced line half mark dilati hai.",
+          "dev": "साथ में तीन एच टू ओ बनते हैं, और यही बैलेंस्ड लाइन, हाफ़ मार्क दिलाती है।",
+          "en": "Three H_2O form along with them, and this balanced line is what earns the half mark."
+         }
+        ]
+       },
+       {
+        "v": "one",
+        "t": "1",
+        "say": [
+         {
+          "hi": "Ek NaOH se sirf salt ka sodium aata hai, equation balanced nahi hoti.",
+          "dev": "एक एन ए ओ एच से, सिर्फ़ सॉल्ट का सोडियम आता है, इक्वेशन बैलेंस्ड नहीं होती।",
+          "en": "One NaOH supplies only the sodium of the salt; the equation is not balanced."
+         },
+         {
+          "hi": "NaI ka sodium bhi gino, phir socho.",
+          "dev": "एन ए आई का सोडियम भी गिनो, फिर सोचो।",
+          "en": "Count the sodium in NaI as well, then think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Right side me sodium do compounds me hai: salt me, aur NaI me.",
+        "dev": "राइट साइड में सोडियम, दो कंपाउंड्स में है, सॉल्ट में, और एन ए आई में।",
+        "en": "On the right, sodium is in two compounds: the salt and NaI."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "oxid",
+   "title": "Reaction 3 · drastic oxidation",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "The ring keeps one carbon",
+     "say": [
+      {
+       "hi": "Ab last reaction: ketone easily oxidise nahi hota, isliye question me drastic oxidation likha hai.",
+       "dev": "अब लास्ट रिएक्शन, कीटोन ईज़िली ऑक्सिडाइज़ नहीं होता, इसलिए क्वेश्चन में, ड्रास्टिक ऑक्सिडेशन लिखा है।",
+       "en": "Now the last reaction: a ketone is not oxidised easily, which is why the question says drastic oxidation."
+      },
+      {
+       "hi": "KMnO_4, C=O aur CH_3 ke beech ka bond tod deta hai, aur ring par –COOH reh jaata hai.",
+       "dev": "के एम एन ओ फ़ोर, सी डबल बॉन्ड ओ और सी एच थ्री के बीच का बॉन्ड तोड़ देता है, और रिंग पर, सी ओ ओ एच रह जाता है।",
+       "en": "KMnO_4 breaks the bond between the C=O and the CH_3, and –COOH is left on the ring."
+      },
+      {
+       "hi": "Exam me KMnO_4 arrow ke upar, aur drastic oxidation neeche likho.",
+       "dev": "एग्ज़ाम में, के एम एन ओ फ़ोर एरो के ऊपर, और ड्रास्टिक ऑक्सिडेशन नीचे लिखो।",
+       "en": "In the exam, write KMnO_4 above the arrow and drastic oxidation below it."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "r3"
+      },
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "m1",
+        "n1"
+       ]
+      },
+      {
+       "at": 1.1,
+       "type": "show",
+       "ids": [
+        "a1"
+       ]
+      },
+      {
+       "at": 1.45,
+       "type": "show",
+       "ids": [
+        "cut",
+        "cutg"
+       ]
+      },
+      {
+       "at": 1.8,
+       "type": "hide",
+       "ids": [
+        "cutg"
+       ]
+      },
+      {
+       "at": 1.8,
+       "type": "show",
+       "ids": [
+        "m2",
+        "n2"
+       ]
+      },
+      {
+       "at": 2.0,
+       "type": "write",
+       "text": "C_6H_5COCH_3 \\to{KMnO_4}{drastic oxidation} C_6H_5COOH",
+       "color": "blue",
+       "mark": "½"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Same formula? The tests decide",
+  "Yellow precipitate B is CHI_3, not the salt",
+  "Iodoform equation: 3I_2 and 4NaOH"
+ ],
+ "words": [
+  [
+   "2,4-DNP test",
+   "2,4-Dinitrophenylhydrazine gives a precipitate with an aldehyde or a ketone (their C=O group).",
+   "A gives this test."
+  ],
+  [
+   "Tollens' test",
+   "Ammoniacal silver nitrate solution; aldehydes reduce it, ketones do not.",
+   "The question says A does not give this test."
+  ],
+  [
+   "precipitate",
+   "A solid that separates out of a solution.",
+   "B is a yellow precipitate."
+  ],
+  [
+   "drastic oxidation",
+   "Oxidation by a strong oxidising agent, such as KMnO_4, that breaks a carbon–carbon bond.",
+   "This turns A into the acid C."
+  ],
+  [
+   "molecular formula",
+   "The number of atoms of each element in one molecule.",
+   "A is C_8H_8O and C is C_7H_6O_2."
+  ]
+ ],
+ "end": {
+  "title": "A, B, C and three reactions",
+  "card": "Next: acetophenone or benzophenone?",
+  "say": [
+   {
+    "hi": "To yaad rakho: formula same ho sakta hai, par tests decide karte hain.",
+    "dev": "तो याद रखो, फ़ॉर्मूला सेम हो सकता है, पर टेस्ट्स डिसाइड करते हैं।",
+    "en": "So remember: the formula can be the same, but the tests decide."
+   },
+   {
+    "hi": "Yellow precipitate B, CHI_3 hai, salt nahi, aur equation me 3I_2 ke saath 4NaOH.",
+    "dev": "येलो प्रेसिपिटेट बी, सी एच आई थ्री है, सॉल्ट नहीं, और इक्वेशन में, थ्री आई टू के साथ, फ़ोर एन ए ओ एच।",
+    "en": "The yellow precipitate B is CHI_3, not the salt, and the equation has 4NaOH with 3I_2."
+   },
+   {
+    "hi": "Aur suno, yahi tests distinguish wale questions me bhi aate hain, jaise acetophenone aur benzophenone.",
+    "dev": "और सुनो, यही टेस्ट्स, डिस्टिंग्विश वाले क्वेश्चन्स में भी आते हैं, जैसे एसिटोफ़ीनोन और बेंज़ोफ़ीनोन।",
+    "en": "And listen, these same tests also come up in 'distinguish between' questions, like acetophenone and benzophenone."
+   }
+  ],
+  "remember_at": [
+   0.5,
+   1.25,
+   1.75
+  ],
+  "card_at": 2.55
+ }
+}

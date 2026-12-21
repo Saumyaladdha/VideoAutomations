@@ -1,0 +1,49 @@
+{
+ "id": "c12-pol-bipolarity-01",
+ "class": 12,
+ "subject": "Political Science",
+ "chapter": "The End of Bipolarity",
+ "chapter_n": 1,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/cbqs.md, section 'Chapter 1: The End of Bipolarity' (page images: data/sme-cbq/pages/all-subjects/p135.png to p138.png; p139 to p142 repeat it)",
+ "qno": "Q1",
+ "pages": [
+  135
+ ],
+ "type": "One-Mark Question (MCQ: arrange in chronological order)",
+ "pattern": "direct-fact",
+ "format": "mcq",
+ "why_picked": "The time-order MCQ comes in almost every paper (about 30 past-year questions, 7 on these Soviet events alone); the answer is an order, not a fact, so it tests how the board shows arranging.",
+ "challenge": "Hard to show on purpose: four events must be arranged by the student before the options appear, but the only arranging tool is the 'order' ask on a 'slots' block, which takes taps in order and cannot show years or gaps. A time line to scale puts 1985, 1989 and 1991 within about 30 px of a 400 px figure (gaps 68, 4 and 2 years), so the axis must be broken. If the years are shown on the events, the ask is answered; if not, the copy line lacks them until Sir adds them. The four options are look-alike strings of roman numbers. All of it must fit 1 mark: about 100 seconds, 1 or 2 asks.",
+ "question": {
+  "text": "Arrange the following in chronological order and choose the correct option:",
+  "parts": [
+   "(i) Mikhail Gorbachev became General Secretary of the Communist Party",
+   "(ii) Socialist Revolution in Russia",
+   "(iii) The Berlin Wall was broken by the people",
+   "(iv) Disintegration of the USSR"
+  ],
+  "options": [
+   "(A) (i), (ii), (iv), (iii)",
+   "(B) (ii), (i), (iii), (iv)",
+   "(C) (ii), (iii), (i), (iv)",
+   "(D) (iii), (ii), (i), (iv)"
+  ]
+ },
+ "text": "Arrange the following in chronological order and choose the correct option:",
+ "model_answer": [
+  {
+   "line": "**Ans. (B) (ii), (i), (iii), (iv)**",
+   "mark": "1"
+  },
+  {
+   "line": "Socialist Revolution in Russia (1917); Gorbachev became General Secretary (1985); fall of the Berlin Wall (November 1989); disintegration of the USSR (December 1991)."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "Optional: a time line 1917 to 1991 with a broken axis between 1917 and 1985, as an SVG computed in Python (pipeline/rules/figure-guide.md). The four events are parts that appear as the student places them. Years come from the bank's answer line. No map."
+ ],
+ "input_file": "data/picks/political-science.json"
+}

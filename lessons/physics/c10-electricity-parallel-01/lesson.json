@@ -1,0 +1,1063 @@
+{
+ "id": "c10-electricity-parallel-01",
+ "class": 10,
+ "subject": "Physics",
+ "chapter": "Electricity",
+ "title": "Three resistors in parallel",
+ "marks": 3,
+ "source": {
+  "label": "Practice question"
+ },
+ "style": {
+  "hook": "trap",
+  "opening": "read-and-mark",
+  "skeleton": "explain-then-solve",
+  "exam": "student-orders",
+  "ending": "what-if-challenge"
+ },
+ "question": {
+  "text": "Three resistors of [[r|4 Ω, 6 Ω and 12 Ω]] are connected [[par|in parallel]] to a [[v|6 V battery]]. Calculate (a) [[req|the equivalent resistance]] of the combination, and (b) [[cur|the total current]] drawn from the battery."
+ },
+ "hook": {
+  "title": "Practice · Class 10 · Electricity · 3 marks",
+  "text": "One forgotten step in part (a) can cost marks in both parts. Try it yourself first!"
+ },
+ "intro": [
+  {
+   "hi": "Ye Class 10 Electricity ka question hai, teen marks ka.",
+   "dev": "ये क्लास टेन इलेक्ट्रिसिटी का क्वेश्चन है, तीन मार्क्स का।",
+   "en": "This is a Class 10 Electricity question, worth three marks."
+  },
+  {
+   "hi": "Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain.",
+   "dev": "देखने में ईज़ी लगता है, पर पार्ट ए के लास्ट स्टेप पर, बहुत बच्चों के मार्क्स कट जाते हैं।",
+   "en": "It looks easy, but many students lose marks at the last step of part (a)."
+  },
+  {
+   "hi": "Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na.",
+   "dev": "पहले अपनी कॉपी में ख़ुद ट्राई करो, और कहीं अटक जाओ, तो मैं हूँ ना।",
+   "en": "Try it yourself in your copy first, and if you get stuck, I'm here."
+  }
+ ],
+ "figures": {
+  "circuit": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A battery connected to three resistors in parallel\"><g data-p=\"base\" data-on><path class=\"ln\" d=\"M50 30V88M50 100V160M50 30H340M50 160H340\"/><path class=\"ln\" d=\"M36 88H64\"/><path class=\"ln\" style=\"stroke-width:5\" d=\"M43 100H57\"/></g><text data-p=\"bv\" class=\"lb b\" x=\"30\" y=\"100\" text-anchor=\"end\">6 V</text><g data-p=\"r1\" data-pick=\"b1\"><path class=\"ln dr\" pathLength=\"1\" d=\"M180 30V70l8 5l-16 8l16 8l-16 8l16 8l-16 8l8 5V160\"/><rect x=\"158\" y=\"34\" width=\"44\" height=\"122\" fill=\"transparent\"/><text class=\"lb\" x=\"194\" y=\"101\">4 Ω</text></g><g data-p=\"a1\"><path class=\"ray\" d=\"M180 40V58\"/><path class=\"arrow\" d=\"M180 64l-5 -9h10z\"/></g><text data-p=\"i1\" class=\"lb sm r\" x=\"171\" y=\"56\" text-anchor=\"end\">1.5 A</text><g data-p=\"r2\" data-pick=\"b2\"><path class=\"ln dr\" pathLength=\"1\" d=\"M260 30V70l8 5l-16 8l16 8l-16 8l16 8l-16 8l8 5V160\"/><rect x=\"238\" y=\"34\" width=\"44\" height=\"122\" fill=\"transparent\"/><text class=\"lb\" x=\"274\" y=\"101\">6 Ω</text></g><g data-p=\"a2\"><path class=\"ray\" d=\"M260 40V58\"/><path class=\"arrow\" d=\"M260 64l-5 -9h10z\"/></g><text data-p=\"i2\" class=\"lb sm r\" x=\"251\" y=\"56\" text-anchor=\"end\">1 A</text><g data-p=\"r3\" data-pick=\"b3\"><path class=\"ln dr\" pathLength=\"1\" d=\"M340 30V70l8 5l-16 8l16 8l-16 8l16 8l-16 8l8 5V160\"/><rect x=\"318\" y=\"34\" width=\"44\" height=\"122\" fill=\"transparent\"/><text class=\"lb\" x=\"354\" y=\"101\">12 Ω</text></g><g data-p=\"a3\"><path class=\"ray\" d=\"M340 40V58\"/><path class=\"arrow\" d=\"M340 64l-5 -9h10z\"/></g><text data-p=\"i3\" class=\"lb sm r\" x=\"331\" y=\"56\" text-anchor=\"end\">0.5 A</text><text data-p=\"vv\" class=\"lb sm b\" x=\"260\" y=\"18\" text-anchor=\"middle\">same 6 V across each branch</text><g data-p=\"at\"><path class=\"ray\" d=\"M84 30H112\"/><path class=\"arrow\" d=\"M120 30l-9 -5v10z\"/></g><text data-p=\"it0\" class=\"lb sm r\" x=\"100\" y=\"52\" text-anchor=\"middle\">I = ?</text><text data-p=\"it1\" class=\"lb sm r\" x=\"100\" y=\"52\" text-anchor=\"middle\">I = 3 A</text></svg>"
+ },
+ "sections": [
+  {
+   "id": "read",
+   "title": "Read",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Question",
+     "say": [
+      {
+       "hi": "Theek hai, to chalo ise saath me dekhte hain.",
+       "dev": "ठीक है, तो चलो, इसे साथ में देखते हैं।",
+       "en": "All right, let's look at this together."
+      },
+      {
+       "hi": "Ghabrao mat, hum ek-ek step karke chalenge.",
+       "dev": "घबराओ मत, हम एक-एक स्टेप करके चलेंगे।",
+       "en": "Don't worry, we'll go one step at a time."
+      },
+      {
+       "hi": "Pehle question ko aaram se padhte hain.",
+       "dev": "पहले क्वेश्चन को आराम से पढ़ते हैं।",
+       "en": "First, let's read the question calmly."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "What's given",
+     "say": [
+      {
+       "hi": "Teen resistors hain, 4 ohm, 6 ohm aur 12 ohm ke.",
+       "dev": "तीन रेज़िस्टर्स हैं, फ़ोर ओम, सिक्स ओम और ट्वेल्व ओम के।",
+       "en": "There are three resistors: 4 ohm, 6 ohm and 12 ohm."
+      },
+      {
+       "hi": "Ye teeno parallel me connected hain.",
+       "dev": "ये तीनों पैरेलल में कनेक्टेड हैं।",
+       "en": "All three are connected in parallel."
+      },
+      {
+       "hi": "Aur battery 6 volt ki hai.",
+       "dev": "और बैटरी सिक्स वोल्ट की है।",
+       "en": "And the battery is 6 volts."
+      },
+      {
+       "hi": "Hume do cheezein nikalni hain: equivalent resistance, aur battery se nikalne wala total current.",
+       "dev": "हमें दो चीज़ें निकालनी हैं, इक्विवेलेंट रेज़िस्टेंस, और बैटरी से निकलने वाला टोटल करंट।",
+       "en": "We have to find two things: the equivalent resistance, and the total current drawn from the battery."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.2,
+       "type": "mark",
+       "target": "r",
+       "style": "circle"
+      },
+      {
+       "at": 0.1,
+       "type": "fig",
+       "fig": "circuit",
+       "size": "s"
+      },
+      {
+       "at": 0.35,
+       "type": "show",
+       "ids": [
+        "r1"
+       ]
+      },
+      {
+       "at": 0.6,
+       "type": "show",
+       "ids": [
+        "r2"
+       ]
+      },
+      {
+       "at": 0.85,
+       "type": "show",
+       "ids": [
+        "r3"
+       ]
+      },
+      {
+       "at": 1.2,
+       "type": "mark",
+       "target": "par",
+       "style": "underline"
+      },
+      {
+       "at": 2.4,
+       "type": "mark",
+       "target": "v",
+       "style": "circle"
+      },
+      {
+       "at": 2.5,
+       "type": "show",
+       "ids": [
+        "bv"
+       ]
+      },
+      {
+       "at": 3.4,
+       "type": "mark",
+       "target": "req",
+       "style": "highlight"
+      },
+      {
+       "at": 3.75,
+       "type": "mark",
+       "target": "cur",
+       "style": "highlight"
+      },
+      {
+       "at": 3.5,
+       "type": "given",
+       "given": [
+        "4 Ω, 6 Ω, 12 Ω",
+        "parallel,  V = 6 V"
+       ],
+       "asked": [
+        "(a) R = ?",
+        "(b) I = ?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "title": "Think",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Parallel means",
+     "say": [
+      {
+       "hi": "Ab parallel ka matlab samjho.",
+       "dev": "अब पैरेलल का मतलब समझो।",
+       "en": "Now understand what parallel means."
+      },
+      {
+       "hi": "Har resistor ke dono ends same do points se connected hain, isliye har ek par poore 6 volt milte hain.",
+       "dev": "हर रेज़िस्टर के दोनों एंड्स, सेम दो पॉइंट्स से कनेक्टेड हैं, इसलिए हर एक पर, पूरे सिक्स वोल्ट मिलते हैं।",
+       "en": "Both ends of every resistor join the same two points, so each one gets the full 6 volts."
+      },
+      {
+       "hi": "Par current har branch me alag-alag jaata hai.",
+       "dev": "पर करंट हर ब्रांच में अलग-अलग जाता है।",
+       "en": "But the current is different in each branch."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "circuit"
+      },
+      {
+       "at": 1.5,
+       "type": "show",
+       "ids": [
+        "vv"
+       ]
+      },
+      {
+       "at": 1.7,
+       "type": "write",
+       "text": "parallel: same V across each = 6 V",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 2.3,
+       "type": "show",
+       "ids": [
+        "at",
+        "it0",
+        "a1",
+        "a2",
+        "a3"
+       ]
+      },
+      {
+       "at": 2.6,
+       "type": "write",
+       "text": "but the current is different in each branch",
+       "color": "blue",
+       "size": "sm"
+      }
+     ]
+    },
+    {
+     "id": "s04",
+     "title": "Most current?",
+     "say": [
+      {
+       "hi": "To batao, sabse zyada current kis branch me jaayega?",
+       "dev": "तो बताओ, सबसे ज़्यादा करंट, किस ब्रांच में जाएगा?",
+       "en": "So tell me, which branch will carry the most current?"
+      }
+     ],
+     "board": [
+      {
+       "at": "ans",
+       "type": "show",
+       "ids": [
+        "i1"
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "write",
+       "text": "I = {V/R}: least R → most current",
+       "color": "green",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "prompt": "Which branch carries the most current?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "b1",
+        "t": "4 Ω",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi pakda!",
+          "dev": "सही पकड़ा!",
+          "en": "Well caught!"
+         },
+         {
+          "hi": "Voltage same hai, to jahan resistance kam, wahan current zyada.",
+          "dev": "वोल्टेज सेम है, तो जहाँ रेज़िस्टेंस कम, वहाँ करंट ज़्यादा।",
+          "en": "The voltage is the same, so less resistance means more current."
+         },
+         {
+          "hi": "I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai.",
+          "dev": "आई इक्वल टू वी बाय आर से, फ़ोर ओम वाली ब्रांच में, वन पॉइंट फ़ाइव एम्पियर जाता है।",
+          "en": "From I = V/R, the 4 ohm branch carries 1.5 amperes."
+         }
+        ]
+       },
+       {
+        "v": "b2",
+        "t": "6 Ω",
+        "say": [
+         {
+          "hi": "6 ohm na sabse kam hai, na sabse zyada.",
+          "dev": "सिक्स ओम ना सबसे कम है, ना सबसे ज़्यादा।",
+          "en": "6 ohm is neither the least nor the most."
+         },
+         {
+          "hi": "Voltage teeno par same hai, to current sirf resistance se decide hoga, phir socho.",
+          "dev": "वोल्टेज तीनों पर सेम है, तो करंट सिर्फ़ रेज़िस्टेंस से डिसाइड होगा, फिर सोचो।",
+          "en": "The voltage is the same on all three, so only the resistance decides the current; think again."
+         }
+        ]
+       },
+       {
+        "v": "b3",
+        "t": "12 Ω",
+        "say": [
+         {
+          "hi": "12 ohm ka resistance sabse zyada hai, to wahan se current ka jaana sabse difficult hai.",
+          "dev": "ट्वेल्व ओम का रेज़िस्टेंस सबसे ज़्यादा है, तो वहाँ से करंट का जाना, सबसे डिफ़िकल्ट है।",
+          "en": "12 ohm is the highest resistance, so it is hardest for current to pass there."
+         },
+         {
+          "hi": "Phir socho.",
+          "dev": "फिर सोचो।",
+          "en": "Think again."
+         }
+        ]
+       }
+      ],
+      "device": "where-on-figure"
+     }
+    }
+   ]
+  },
+  {
+   "id": "req",
+   "title": "Solve (a)",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "Add the reciprocals",
+     "say": [
+      {
+       "hi": "Ab part (a), equivalent resistance.",
+       "dev": "अब पार्ट ए, इक्विवेलेंट रेज़िस्टेंस।",
+       "en": "Now part (a), the equivalent resistance."
+      },
+      {
+       "hi": "Parallel me resistance directly add nahi hote, unke reciprocal add hote hain.",
+       "dev": "पैरेलल में रेज़िस्टेंस डायरेक्टली ऐड नहीं होते, उनके रेसिप्रोकल ऐड होते हैं।",
+       "en": "In parallel, resistances are not added directly; their reciprocals are added."
+      },
+      {
+       "hi": "Values rakho: 1 by 4, plus 1 by 6, plus 1 by 12.",
+       "dev": "वैल्यूज़ रखो, वन बाय फ़ोर, प्लस वन बाय सिक्स, प्लस वन बाय ट्वेल्व।",
+       "en": "Put in the values: 1/4 plus 1/6 plus 1/12."
+      },
+      {
+       "hi": "Ab bas in teeno fractions ko add karna hai.",
+       "dev": "अब बस इन तीनों फ़्रैक्शन्स को ऐड करना है।",
+       "en": "Now we just have to add these three fractions."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "circuit",
+       "size": "s"
+      },
+      {
+       "at": 1.55,
+       "type": "write",
+       "text": "{1/R} = {1/R_1} + {1/R_2} + {1/R_3}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "text": "{1/R} = {1/4} + {1/6} + {1/12}",
+       "color": "blue",
+       "eq": true
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "title": "1/R",
+     "say": [
+      {
+       "hi": "To batao, 1 by R kitna aaya?",
+       "dev": "तो बताओ, वन बाय आर, कितना आया?",
+       "en": "So tell me, what does 1/R come to?"
+      }
+     ],
+     "board": [
+      {
+       "at": "ok:1.3",
+       "type": "write",
+       "text": "= {3/12} + {2/12} + {1/12}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ok:1.85",
+       "type": "write",
+       "id": "half",
+       "text": "{1/R} = {6/12} = {1/2}",
+       "color": "blue",
+       "eq": true
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "prompt": "{1/R} = ?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "half",
+        "t": "1/2",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
+         },
+         {
+          "hi": "LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai.",
+          "dev": "एल सी एम ट्वेल्व लो, तो थ्री बाय ट्वेल्व, प्लस टू बाय ट्वेल्व, प्लस वन बाय ट्वेल्व, यानी सिक्स बाय ट्वेल्व, जो वन बाय टू है।",
+          "en": "With LCM 12: 3/12 plus 2/12 plus 1/12 is 6/12, which is 1/2."
+         }
+        ]
+       },
+       {
+        "v": "num",
+        "t": "3/22",
+        "say": [
+         {
+          "hi": "Ye to numerators aur denominators alag-alag add kar diye.",
+          "dev": "ये तो न्यूमरेटर्स और डिनॉमिनेटर्स अलग-अलग ऐड कर दिए।",
+          "en": "That adds the numerators and the denominators separately."
+         },
+         {
+          "hi": "Fractions add karne se pehle denominator same karna padta hai, phir socho.",
+          "dev": "फ़्रैक्शन्स ऐड करने से पहले, डिनॉमिनेटर सेम करना पड़ता है, फिर सोचो।",
+          "en": "Before adding fractions, the denominators must be made the same; think again."
+         }
+        ]
+       },
+       {
+        "v": "direct",
+        "t": "1/22",
+        "say": [
+         {
+          "hi": "Ye to 4, 6 aur 12 ko directly add kar diya.",
+          "dev": "ये तो फ़ोर, सिक्स और ट्वेल्व को, डायरेक्टली ऐड कर दिया।",
+          "en": "That adds 4, 6 and 12 directly."
+         },
+         {
+          "hi": "Parallel me reciprocal add hote hain, phir socho.",
+          "dev": "पैरेलल में रेसिप्रोकल ऐड होते हैं, फिर सोचो।",
+          "en": "In parallel the reciprocals are added; think again."
+         }
+        ]
+       }
+      ],
+      "device": "compute"
+     }
+    },
+    {
+     "id": "s07",
+     "title": "Two answers",
+     "say": [
+      {
+       "hi": "To 1 by R = 1 by 2 mil gaya.",
+       "dev": "तो वन बाय आर इक्वल टू, वन बाय टू मिल गया।",
+       "en": "So we have 1/R = 1/2."
+      },
+      {
+       "hi": "Isi question ko Riya aur Aman ne bhi solve kiya, aur dono ke answers alag aaye.",
+       "dev": "इसी क्वेश्चन को रिया और अमन ने भी सॉल्व किया, और दोनों के आंसर्स अलग आए।",
+       "en": "Riya and Aman also solved this question, and they got different answers."
+      },
+      {
+       "hi": "Riya ne likha R = 22 ohm, aur Aman ne R = half ohm.",
+       "dev": "रिया ने लिखा, आर इक्वल टू ट्वेंटी टू ओम, और अमन ने, आर इक्वल टू हाफ़ ओम।",
+       "en": "Riya wrote R = 22 ohm, and Aman wrote R = half an ohm."
+      },
+      {
+       "hi": "To batao, in dono me se kiska R sahi hai?",
+       "dev": "तो बताओ, इन दोनों में से किसका आर सही है?",
+       "en": "So tell me, which of the two has the right R?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "Riya vs Aman"
+      },
+      {
+       "at": 0.34,
+       "type": "write",
+       "text": "{1/R} = {1/2}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 1.2,
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "R = 4 + 6 + 12",
+          "R = 22 Ω"
+         ]
+        },
+        {
+         "name": "Aman",
+         "lines": [
+          "{1/R} = {1/2}",
+          "so R = {1/2} Ω"
+         ]
+        }
+       ]
+      },
+      {
+       "at": "ok:2.78",
+       "type": "write",
+       "text": "R = 2 Ω  (< 4 Ω ✓)",
+       "color": "green",
+       "eq": true
+      },
+      {
+       "at": "ok:1.15",
+       "type": "write",
+       "text": "Riya: added like series ✗",
+       "color": "red",
+       "size": "sm"
+      },
+      {
+       "at": "ok:1.7",
+       "type": "write",
+       "text": "Aman: stopped at {1/R}, no flip ✗",
+       "color": "red",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Whose R is right?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya",
+        "say": [
+         {
+          "hi": "Riya ne 4 plus 6 plus 12 kiya, ye to series ka rule hai.",
+          "dev": "रिया ने फ़ोर प्लस सिक्स प्लस ट्वेल्व किया, ये तो सीरीज़ का रूल है।",
+          "en": "Riya did 4 plus 6 plus 12; that is the series rule."
+         },
+         {
+          "hi": "Ye resistors parallel me hain, wahan ye rule nahi chalta, phir socho.",
+          "dev": "ये रेज़िस्टर्स पैरेलल में हैं, वहाँ ये रूल नहीं चलता, फिर सोचो।",
+          "en": "These resistors are in parallel, where that rule does not work; think again."
+         }
+        ]
+       },
+       {
+        "v": "aman",
+        "t": "Aman",
+        "say": [
+         {
+          "hi": "Aman ka 1 by R = 1 by 2 tak sab theek hai, par wo wahin ruk gaya.",
+          "dev": "अमन का, वन बाय आर इक्वल टू वन बाय टू तक, सब ठीक है, पर वो वहीं रुक गया।",
+          "en": "Aman is fine up to 1/R = 1/2, but he stopped there."
+         },
+         {
+          "hi": "Question R poochta hai, 1 by R nahi, aur Aman flip karna bhool gaya, phir socho.",
+          "dev": "क्वेश्चन आर पूछता है, वन बाय आर नहीं, और अमन फ़्लिप करना भूल गया, फिर सोचो।",
+          "en": "The question asks for R, not 1/R, and Aman forgot to flip; think again."
+         }
+        ]
+       },
+       {
+        "v": "neither",
+        "t": "Neither",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Shabaash, dono ki galti pakad li!",
+          "dev": "शाबाश, दोनों की गलती पकड़ ली!",
+          "en": "Well done, you caught both mistakes!"
+         },
+         {
+          "hi": "Riya ne series ki tarah resistances directly add kar diye, aur Aman 1 by R par hi ruk gaya.",
+          "dev": "रिया ने सीरीज़ की तरह, रेज़िस्टेंसेज़ डायरेक्टली ऐड कर दिए, और अमन, वन बाय आर पर ही रुक गया।",
+          "en": "Riya added the resistances directly as in series, and Aman stopped at 1/R."
+         },
+         {
+          "hi": "1 by R = 1 by 2 hai, to ise flip karo, R = 2 ohm.",
+          "dev": "वन बाय आर इक्वल टू, वन बाय टू है, तो इसे फ़्लिप करो, आर इक्वल टू टू ओम।",
+          "en": "1/R = 1/2, so flip it: R = 2 ohm."
+         },
+         {
+          "hi": "Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai.",
+          "dev": "चेक भी हो गया, पैरेलल में आर, स्मॉलेस्ट रेज़िस्टर, फ़ोर ओम, से भी कम होना चाहिए, और टू ओम कम है।",
+          "en": "And it checks out: in parallel R must be less than the smallest resistor, 4 ohm, and 2 ohm is."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cur",
+   "title": "Solve (b)",
+   "scenes": [
+    {
+     "id": "s08",
+     "title": "Ohm's law",
+     "say": [
+      {
+       "hi": "Ab part (b), total current.",
+       "dev": "अब पार्ट बी, टोटल करंट।",
+       "en": "Now part (b), the total current."
+      },
+      {
+       "hi": "Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain.",
+       "dev": "बैटरी के लिए, तीनों रेज़िस्टर्स मिलकर, एक सिंगल टू ओम रेज़िस्टर जैसे हैं, जिस पर पूरे सिक्स वोल्ट हैं।",
+       "en": "For the battery, the three resistors together act like a single 2 ohm resistor with the full 6 volts across it."
+      },
+      {
+       "hi": "Is par Ohm's law lagao, to total current kitna aayega?",
+       "dev": "इस पर ओम्स लॉ लगाओ, तो टोटल करंट कितना आएगा?",
+       "en": "Apply Ohm's law to it: what will the total current be?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "circuit",
+       "size": "s"
+      },
+      {
+       "at": 1.8,
+       "type": "write",
+       "text": "V = 6 V,  R = 2 Ω",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "I = {V/R} = {6/2} = 3 A",
+       "color": "green",
+       "eq": true
+      },
+      {
+       "at": "ans",
+       "type": "swap",
+       "hide": [
+        "it0"
+       ],
+       "show": [
+        "it1"
+       ]
+      },
+      {
+       "at": "ok:2.3",
+       "type": "show",
+       "ids": [
+        "i2",
+        "i3"
+       ]
+      },
+      {
+       "at": "ok:2.6",
+       "type": "write",
+       "text": "check: 1.5 + 1 + 0.5 = 3 A ✓",
+       "color": "green",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "prompt": "So the total current is…",
+      "xp": 10,
+      "options": [
+       {
+        "v": "mul",
+        "t": "12 A",
+        "say": [
+         {
+          "hi": "Ye to V aur R ko multiply kar diya.",
+          "dev": "ये तो वी और आर को मल्टिप्लाई कर दिया।",
+          "en": "That multiplies V and R."
+         },
+         {
+          "hi": "Ohm's law V = I R hai; ise I ke liye rearrange karo, phir socho.",
+          "dev": "ओम्स लॉ वी इक्वल टू आई आर है, इसे आई के लिए रीअरेंज करो, फिर सोचो।",
+          "en": "Ohm's law is V = IR; rearrange it for I, then think again."
+         }
+        ]
+       },
+       {
+        "v": "inv",
+        "t": "{1/3} A",
+        "say": [
+         {
+          "hi": "Yahan R ko V se divide kar diya.",
+          "dev": "यहाँ आर को वी से डिवाइड कर दिया।",
+          "en": "Here R has been divided by V."
+         },
+         {
+          "hi": "V = I R ko I ke liye dhyan se rearrange karo, phir socho.",
+          "dev": "वी इक्वल टू आई आर को, आई के लिए ध्यान से रीअरेंज करो, फिर सोचो।",
+          "en": "Rearrange V = IR for I carefully, then think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "3 A",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bahut badhiya!",
+          "dev": "बहुत बढ़िया!",
+          "en": "Very good!"
+         },
+         {
+          "hi": "6 by 2, yaani 3 ampere.",
+          "dev": "सिक्स बाय टू, यानी थ्री एम्पियर।",
+          "en": "6/2 is 3 amperes."
+         },
+         {
+          "hi": "Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere.",
+          "dev": "और चेक भी कर लो, तीनों ब्रांचेज़ का करंट, वन पॉइंट फ़ाइव, प्लस वन, प्लस ज़ीरो पॉइंट फ़ाइव, पूरा थ्री एम्पियर।",
+          "en": "And check it too: the three branch currents, 1.5 plus 1 plus 0.5, make exactly 3 amperes."
+         }
+        ]
+       }
+      ],
+      "device": "compute"
+     }
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Build it",
+   "scenes": [
+    {
+     "id": "s09",
+     "title": "Build the circuit",
+     "say": [
+      {
+       "hi": "Ab wahi teen resistors aur 6 volt ki battery lekar, circuit khud banake dekhte hain.",
+       "dev": "अब वही तीन रेज़िस्टर्स, और सिक्स वोल्ट की बैटरी लेकर, सर्किट ख़ुद बनाके देखते हैं।",
+       "en": "Now let us take the same three resistors and the 6 volt battery, and build the circuit ourselves."
+      },
+      {
+       "hi": "Abhi teeno ek line me lage hain, to current ko teeno se ek ke baad ek guzarna padta hai.",
+       "dev": "अभी तीनों एक लाइन में लगे हैं, तो करंट को, तीनों से एक के बाद एक गुज़रना पड़ता है।",
+       "en": "Right now all three are in a line, so the current has to pass through them one after another."
+      },
+      {
+       "hi": "Resistors wahi hain, par unhe kaise lagaoge, usi se total resistance aur current decide hote hain.",
+       "dev": "रेज़िस्टर्स वही हैं, पर उन्हें कैसे लगाओगे, उसी से टोटल रेज़िस्टेंस और करंट डिसाइड होते हैं।",
+       "en": "The resistors are the same, but how you connect them decides the total resistance and the current."
+      },
+      {
+       "hi": "To batao, inhe kaise lagaoge ki ammeter wahi 3 ampere dikhaye jo humne calculate kiya tha?",
+       "dev": "तो बताओ, इन्हें कैसे लगाओगे, कि एमीटर वही थ्री एम्पियर दिखाए, जो हमने कैलकुलेट किया था?",
+       "en": "So tell me, how will you connect them so that the ammeter shows the same 3 amperes we calculated?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.61,
+       "type": "circuit",
+       "V": 6,
+       "R": [
+        4,
+        6,
+        12
+       ],
+       "start": [
+        "s",
+        "s",
+        "s"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "text": "same resistors: the arrangement decides I",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": "ok:1.3",
+       "type": "write",
+       "text": "side by side: R = 2 Ω, so I = 3 A",
+       "color": "green"
+      },
+      {
+       "at": "ok:2.25",
+       "type": "write",
+       "text": "in a line: R = 22 Ω, so I ≈ 0.27 A",
+       "color": "red",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "circuit",
+      "device": "build-it",
+      "prompt": "Make the ammeter read 3 A",
+      "goal": {
+       "I": 3
+      },
+      "ok_say": [
+       {
+        "hi": "Wah, ammeter ab poore 3 ampere dikha raha hai!",
+        "dev": "वाह, एमीटर अब पूरे थ्री एम्पियर दिखा रहा है!",
+        "en": "Wow, the ammeter now shows the full 3 amperes!"
+       },
+       {
+        "hi": "Teeno side by side lage, to R = 2 ohm bana, aur 6 by 2, yaani 3 ampere, bilkul hamara answer.",
+        "dev": "तीनों साइड बाय साइड लगे, तो आर इक्वल टू टू ओम बना, और सिक्स बाय टू, यानी थ्री एम्पियर, बिल्कुल हमारा आंसर।",
+        "en": "With all three side by side, R is 2 ohm, and 6/2 is 3 amperes, exactly our answer."
+       },
+       {
+        "hi": "Ek line me yahi resistors 22 ohm bana dete hain, aur current sirf 0.27 ampere ke aas-paas reh jaata hai.",
+        "dev": "एक लाइन में यही रेज़िस्टर्स, ट्वेंटी टू ओम बना देते हैं, और करंट सिर्फ़, ज़ीरो पॉइंट टू सेवन एम्पियर के आस-पास रह जाता है।",
+        "en": "In a line the same resistors make 22 ohm, and the current is only about 0.27 amperes."
+       },
+       {
+        "hi": "Isiliye parallel me resistors lagane se resistance kam hota hai, aur current increase hota hai.",
+        "dev": "इसीलिए पैरेलल में रेज़िस्टर्स लगाने से, रेज़िस्टेंस कम होता है, और करंट इंक्रीज़ होता है।",
+        "en": "That is why connecting resistors in parallel lowers the resistance and increases the current."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Socho, current ko ek hi path mile ya teen alag paths, kab zyada current jaayega?",
+        "dev": "सोचो, करंट को एक ही पाथ मिले, या तीन अलग पाथ्स, कब ज़्यादा करंट जाएगा?",
+        "en": "Think: one single path for the current, or three separate paths, which lets more current through?"
+       },
+       {
+        "hi": "Question me resistors kaise connected the, wahi yahan bana do.",
+        "dev": "क्वेश्चन में रेज़िस्टर्स कैसे कनेक्टेड थे, वही यहाँ बना दो।",
+        "en": "Build here the way the resistors were connected in the question."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Write in exam",
+   "scenes": [
+    {
+     "id": "s10",
+     "title": "Order the lines",
+     "say": [
+      {
+       "hi": "To dono parts ho gaye, ab ise exam ki copy me likhna hai.",
+       "dev": "तो दोनों पार्ट्स हो गए, अब इसे एग्ज़ाम की कॉपी में लिखना है।",
+       "en": "So both parts are done; now we have to write it in the exam copy."
+      },
+      {
+       "hi": "Examiner sirf last answer nahi dekhta, har step ke alag marks hote hain.",
+       "dev": "एग्ज़ामिनर सिर्फ़ लास्ट आंसर नहीं देखता, हर स्टेप के अलग मार्क्स होते हैं।",
+       "en": "The examiner does not look only at the final answer; every step has its own marks."
+      },
+      {
+       "hi": "Isliye steps usi order me chahiye jisme humne solve kiye, aur har answer ke saath uski unit.",
+       "dev": "इसलिए स्टेप्स उसी ऑर्डर में चाहिए, जिसमें हमने सॉल्व किए, और हर आंसर के साथ उसकी यूनिट।",
+       "en": "So the steps must come in the order we solved them, with its unit on every answer."
+      },
+      {
+       "hi": "Ye rahi chaar lines, to batao, inhe copy me kis order me likhoge?",
+       "dev": "ये रहीं चार लाइन्स, तो बताओ, इन्हें कॉपी में किस ऑर्डर में लिखोगे?",
+       "en": "Here are four lines; so tell me, in what order will you write them in your copy?"
+      }
+     ],
+     "board": [
+      {
+       "at": 1.53,
+       "type": "write",
+       "text": "marks for every step, not just the answer",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 3.12,
+       "type": "slots",
+       "n": 4,
+       "title": "Same order as we solved · units on answers"
+      },
+      {
+       "at": "ok:1.05",
+       "type": "write",
+       "text": "sample split: ½ + 1 + ½ + 1 = 3 marks",
+       "color": "green",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "order",
+      "device": "order-the-copy",
+      "prompt": "Write the answer in exam order",
+      "lines": [
+       {
+        "t": "{1/R} = {1/R_1} + {1/R_2} + {1/R_3}"
+       },
+       {
+        "t": "{1/R} = {1/4} + {1/6} + {1/12} = {1/2}",
+        "say": [
+         {
+          "hi": "Ye values kis formula me rakhi hain, wo formula abhi copy me aaya hi nahi, phir socho.",
+          "dev": "ये वैल्यूज़ किस फ़ॉर्मूला में रखी हैं, वो फ़ॉर्मूला अभी कॉपी में आया ही नहीं, फिर सोचो।",
+          "en": "The formula these values go into is not in the copy yet; think again."
+         }
+        ]
+       },
+       {
+        "t": "(a) R = 2 Ω",
+        "say": [
+         {
+          "hi": "R = 2 ohm kahan se aaya, wo working abhi copy me nahi hai.",
+          "dev": "आर इक्वल टू टू ओम कहाँ से आया, वो वर्किंग अभी कॉपी में नहीं है।",
+          "en": "Where R = 2 ohm came from, that working is not in the copy yet."
+         },
+         {
+          "hi": "Bina working ke sirf answer par examiner poore marks nahi deta, phir socho.",
+          "dev": "बिना वर्किंग के, सिर्फ़ आंसर पर, एग्ज़ामिनर पूरे मार्क्स नहीं देता, फिर सोचो।",
+          "en": "The examiner does not give full marks for a bare answer without working; think again."
+         }
+        ]
+       },
+       {
+        "t": "(b) I = {V/R} = {6/2} = 3 A",
+        "say": [
+         {
+          "hi": "Current nikalne ke liye R chahiye, aur R abhi tak copy me likha hi nahi, phir socho.",
+          "dev": "करंट निकालने के लिए आर चाहिए, और आर अभी तक कॉपी में लिखा ही नहीं, फिर सोचो।",
+          "en": "To find the current you need R, and R is not written in the copy yet; think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Perfect, ye full marks wali copy hai!",
+        "dev": "परफ़ेक्ट, ये फ़ुल मार्क्स वाली कॉपी है!",
+        "en": "Perfect, this is a full-marks copy!"
+       },
+       {
+        "hi": "Formula likhne ka half mark, aur values rakhkar 1 by R = 1 by 2 nikalne ka ek mark.",
+        "dev": "फ़ॉर्मूला लिखने का हाफ़ मार्क, और वैल्यूज़ रखकर, वन बाय आर इक्वल टू वन बाय टू निकालने का, एक मार्क।",
+        "en": "Half a mark for writing the formula, and one mark for putting in the values to get 1/R = 1/2."
+       },
+       {
+        "hi": "Flip karke unit ke saath R = 2 ohm ka half mark, aur Ohm's law se 3 ampere ka ek mark.",
+        "dev": "फ़्लिप करके, यूनिट के साथ, आर इक्वल टू टू ओम का हाफ़ मार्क, और ओम्स लॉ से थ्री एम्पियर का, एक मार्क।",
+        "en": "Half a mark for flipping to R = 2 ohm with its unit, and one mark for 3 amperes from Ohm's law."
+       },
+       {
+        "hi": "Sab milakar poore teen marks.",
+        "dev": "सब मिलाकर, पूरे तीन मार्क्स।",
+        "en": "Altogether, the full three marks."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Parallel: {1/R} = {1/R_1} + {1/R_2} + …",
+  "After adding, flip to get R",
+  "I = {V/R}, with units"
+ ],
+ "words": [
+  [
+   "equivalent resistance",
+   "One resistance that could replace the whole combination and draw the same current.",
+   "Here it is the one resistor that could replace all three given resistors together."
+  ],
+  [
+   "parallel",
+   "Connected so that both ends of every component join the same two points.",
+   "Each resistor gets the full 6 V of the battery."
+  ],
+  [
+   "reciprocal",
+   "One divided by a number.",
+   "The reciprocal of 4 is 1/4."
+  ]
+ ],
+ "end": {
+  "title": "You solved this yourself!",
+  "say": [
+   {
+    "hi": "Dekha?",
+    "dev": "देखा?",
+    "en": "See?"
+   },
+   {
+    "hi": "Ye question tumne khud solve kiya.",
+    "dev": "ये क्वेश्चन तुमने ख़ुद सॉल्व किया।",
+    "en": "You solved this question yourself."
+   },
+   {
+    "hi": "Bas yaad rakhna: parallel me reciprocal add hote hain, aur last me flip karna mat bhoolna.",
+    "dev": "बस याद रखना, पैरेलल में रेसिप्रोकल ऐड होते हैं, और लास्ट में फ़्लिप करना मत भूलना।",
+    "en": "Just remember: in parallel the reciprocals are added, and don't forget to flip at the end."
+   },
+   {
+    "hi": "Aur current ke liye I = V by R, unit ke saath.",
+    "dev": "और करंट के लिए, आई इक्वल टू वी बाय आर, यूनिट के साथ।",
+    "en": "And for the current, I = V/R, with its unit."
+   },
+   {
+    "hi": "Ab ek challenge, apni copy me try karna.",
+    "dev": "अब एक चैलेंज, अपनी कॉपी में ट्राई करना।",
+    "en": "Now a challenge to try in your copy."
+   },
+   {
+    "hi": "Agar 12 ohm wala resistor hata dein, to battery se kitna current niklega?",
+    "dev": "अगर ट्वेल्व ओम वाला रेज़िस्टर हटा दें, तो बैटरी से कितना करंट निकलेगा?",
+    "en": "If the 12 ohm resistor is removed, how much current will the battery give?"
+   },
+   {
+    "hi": "Pehle socho, 3 ampere se zyada hoga ya kam, phir calculate karke check karna.",
+    "dev": "पहले सोचो, थ्री एम्पियर से ज़्यादा होगा या कम, फिर कैलकुलेट करके चेक करना।",
+    "en": "First think whether it will be more or less than 3 amperes, then calculate and check."
+   }
+  ],
+  "remember_at": [
+   2.19,
+   2.74,
+   3.43
+  ],
+  "card": "Try it: remove 12 Ω. What current flows?",
+  "card_at": 5.1
+ }
+}

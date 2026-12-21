@@ -1,0 +1,16 @@
+{
+ "lesson": "c12-phy-electric-charges-01",
+ "chapter": "Electric Charges and Fields",
+ "compared_with": [
+  "c10-electricity-parallel-01",
+  "c12-lens-real-double-01",
+  "c12-phy-dual-nature-01",
+  "c12-phy-moving-charges-01",
+  "c12-prism-min-deviation-01",
+  "c12-tir-bulb-tank-01",
+  "c12-tir-three-liquids-01"
+ ],
+ "pattern": "T A:lightning A:catch A:mcq T",
+ "errors": [],
+ "warnings": []
+}

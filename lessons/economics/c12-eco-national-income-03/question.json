@@ -1,0 +1,68 @@
+{
+ "id": "c12-eco-national-income-03",
+ "class": 12,
+ "subject": "Economics",
+ "chapter": "National Income and Related Aggregates",
+ "chapter_n": 1,
+ "marks": 6,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/economics.md (page images: data/sme-cbq/pages/economics/p001.png to p004.png)",
+ "qno": "Q6",
+ "pages": [
+  4
+ ],
+ "type": "Long answer (6 marks)",
+ "pattern": "opinion-or-evaluation",
+ "format": "points",
+ "why_picked": "The 6-mark Economics shape: two unrelated parts of 3 marks. Part (i) is recall in headed points ('explain any two precautions'), part (ii) gives a quoted statement to 'defend or refute', where the verdict line itself earns a mark.",
+ "challenge": "Hard to show on purpose: a statement-based reasoning answer with no number to work and no figure, about 190 words of writing. Two parts with their own labels and marks (3 + 3) must stay apart on one board; the verdict 'refuted' must stand alone on its own marked line before any reason; the marks are uneven (1½ + 1½ + 1 + 1 + 1); the last point is 216 characters and a point block holds 200, so it must be split without losing the teachers' words; the bank's bracketed 'other valid precautions' line is for the teacher, not the copy; the one formula is in words (per capita availability = GDP ÷ population).",
+ "question": {
+  "text": "(i) Explain any two precautions to be adopted while estimating National Income by Expenditure method. (3)\n(ii) \"Higher Gross Domestic Product (GDP) always means higher per capita availability of goods in the economy.\" Defend or refute the given statement as the index of welfare of the people of that country. (3)"
+ },
+ "text": "(i) Explain any two precautions to be adopted while estimating National Income by Expenditure method. (3)\n(ii) \"Higher Gross Domestic Product (GDP) always means higher per capita availability of goods in the economy.\" Defend or refute the given statement as the index of welfare of the people of that country. (3)",
+ "model_answer": [
+  {
+   "line": "**(i) Precautions in the expenditure method (any two)**"
+  },
+  {
+   "line": "**1) Expenditure on intermediate goods is not included.** Only final expenditure (consumption, investment, government and net exports) is counted. Adding spending on raw materials would count their value twice (double counting).",
+   "n": "1)",
+   "head": "Expenditure on intermediate goods is not included",
+   "text": "Only final expenditure (consumption, investment, government and net exports) is counted. Adding spending on raw materials would count their value twice (double counting).",
+   "mark": "1½"
+  },
+  {
+   "line": "**2) Transfer payments are not included.** Expenditure such as old-age pensions, scholarships and unemployment allowances is not made in return for any good or service, so it is not part of national income.",
+   "n": "2)",
+   "head": "Transfer payments are not included",
+   "text": "Expenditure such as old-age pensions, scholarships and unemployment allowances is not made in return for any good or service, so it is not part of national income.",
+   "mark": "1½"
+  },
+  {
+   "line": "(Other valid precautions: purchase of second-hand goods and of financial assets such as shares and bonds is excluded, because no new output is produced.)"
+  },
+  {
+   "line": "**(ii) Refuted**"
+  },
+  {
+   "line": "The statement is **refuted**: a higher GDP does not always mean more goods per person.",
+   "mark": "1"
+  },
+  {
+   "line": "**Population growth:** per capita availability = GDP ÷ population. If population grows faster than GDP, each person gets fewer goods even though GDP has risen.\nExample: GDP rises by 5% but population rises by 7%, so GDP per head falls.",
+   "head": "Population growth",
+   "text": "per capita availability = GDP ÷ population. If population grows faster than GDP, each person gets fewer goods even though GDP has risen.",
+   "then": "Example: GDP rises by 5% but population rises by 7%, so GDP per head falls.",
+   "mark": "1"
+  },
+  {
+   "line": "**Distribution of GDP:** if the extra GDP goes mainly to a small rich section, most people do not get more goods. Also GDP ignores non-monetary exchanges and harmful externalities (such as pollution), so it is not a perfect index of welfare.",
+   "head": "Distribution of GDP",
+   "text": "if the extra GDP goes mainly to a small rich section, most people do not get more goods. Also GDP ignores non-monetary exchanges and harmful externalities (such as pollution), so it is not a perfect index of welfare.",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/economics.json"
+}

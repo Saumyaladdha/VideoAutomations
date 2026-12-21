@@ -1,0 +1,6 @@
+c12-pol-bipolarity-01
+c12-pol-bipolarity-02
+c12-pol-bipolarity-03
+pipeline/tests/explainer-demo
+pipeline/tests/heart-demo
+pipeline/tests/map-demo

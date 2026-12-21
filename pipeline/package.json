@@ -1,0 +1,6 @@
+{
+  "name": "physics-lesson-pipeline",
+  "private": true,
+  "description": "Turns physics PYQs into whiteboard lesson videos (see ../README.md)",
+  "dependencies": { "puppeteer-core": "^24.0.0", "ffmpeg-static": "^5.2.0" }
+}

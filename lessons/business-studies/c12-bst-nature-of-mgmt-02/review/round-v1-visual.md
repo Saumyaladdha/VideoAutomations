@@ -1,0 +1,36 @@
+# Visual review, round v1: c12-bst-nature-of-mgmt-02
+
+Fresh reviewer (did not write the lesson). Rule: `pipeline/rules/visual-first.md`.
+
+## What I checked
+- Read visual-first.md, figure-guide.md (Colour, Effects, three ways), schema.md (ask kinds), subjects/business-studies/guide.md, and the lesson's lesson.json, question.json, plan.md, review.md, fig_story.py.
+- `validate.py`: PASS, 0 errors, 2 old warnings (Profit in the opening line before s05; no catch, refused by compare.py). 5 asks: T A:cell A:mcq A:two A:tiles A:mcq T, 28 clips, about 5.9 min of speech in all clips. compare.py: PASS (-01 opens on a "You are the manager" scene + pick; -03 opens recall-first + lightning; this one opens on a story strip + cell: each lesson feels different).
+- Main path, counted from the Hinglish words (about 2.3 words/s, which matches the old dur.json): about 522 words = about 227 s, within 165 to 255 s for 3 marks. Gaps between student actions: start to s02 tap about 50 s; s02 to s03 about 15 s; s03 to s04 about 28 s; s04 to s05 about 42 s; s05 to s06 about 35 s; s06 to the end about 57 s with no action. Asks are at the 3-mark maximum (5), so these long gaps have to be fixed by cutting words, not by adding asks.
+- Copy against question.json `model_answer`: the opening line and points 1) to 3) (head, quote, text, mark "1") are word for word; 1 + 1 + 1 = 3. Every quote is in the case.
+- Figure (fig_story.py; render in the test sheets): panel 1 Revenue = Costs, with a dashed line where the ends meet ("earning enough revenue to cover the costs"); panel 2 revenue goes past costs, with the extra in gold ("started making profits"); panel 3 shows more staff, products and customers (the case's growth lines). Factually right. It uses 5 colours plus navy, Sana is blue and Mihir orange in every panel, and every bar has a label. The Survival, Profit and Growth labels stay hidden until each is named. No colour gives an answer away.
+- Visual-first: the lesson opens on the story strip and Sir tells the case as a story over it. Each main idea has a picture: equal bars = survival, gold extra = profit, panel 3 = growth, and Riya and Aman's copies show why the quote matters. The predict and surprise are in the s03 bet ("this line traps most students"). Good overall. The problems are listed below.
+- Screens: the sheets are newer than index.html (18:26; the sheets are from 18:28 to 18:32). I looked at every 390x844 sheet (0 to 2), 360x640-wrong sheets 0 to 3 and frame 45, and 1280x720 sheets 0 and 2. report.json: 0 errors, 0 overflow, 0 hidden, 0 size changes at all three sizes.
+  - Fine: nothing overlaps, the Riya/Aman cards and the point blocks are clear, and the end card is clean.
+  - Seen: in the first 5 to 6 frames of s01 (all during say[0] "Two friends, Sana and Mihir"), the board shows an empty figure box at 390x844 and a blank board at 360x640 and 1280x720. Panel 1 only appears during say[1].
+  - Seen: at 360x640 the figure pinned with `"size": "s"` (s04 to s07) has tiny labels ("+ staff", "products", "customers", "Revenue"), about 7 px. The s06 ask depends on reading panel 3.
+  - Seen: in s02 the pinned figure covers the top of the question card, so the line underlined at s02 0.3 is hidden. The same line is written on the board at 0.5, so this is minor.
+- Hinglish reads naturally. There is no repeated prop in a row (cell, mcq bet, two, tiles, mcq).
+
+## Fixes
+1. **s01 board, picture first.** Show the panel the moment the scene starts, before the card: `show f1` at 0.02, `sana` at 0.08, `mihir` at 0.14, and move `question` from 0.05 to 0.6. In the test frames the whole of say[0] shows an empty figure box or a blank board. visual-first section 1 asks for a picture, not an empty board, inside the first 10 s.
+2. **s01 say[1]: remove the s02 answer.** It currently says "Shuru se hi revenue itna tha ki costs cover ho jaayein, phir software chal nikla aur revenue costs se upar gaya." That pairs the survival line with panel 1 (bars1 appears at 1.3) a few seconds before the s02 cell ask "which moment does this line belong to?". Replace it with: hi "Pehle revenue aur costs barabar, phir software chal nikla aur revenue costs se upar gaya." / en "First revenue and costs were level; then the software took off and the revenue rose above the costs." Update `dev` to match. Delete the `mark surv` at 1.2 here; s02 0.3 already marks the line.
+3. **s01 say[3]: Sir reads the ask line aloud.** "Aur sawal kehta hai: Quoting lines, management ke objectives identify karke state karo" is the question's own wording, in order. Replace it with: hi "Hamara kaam: is story me management ke objectives pakdo, har ek case ki apni line ke saath." / en "Our job: catch the objectives of management in this story, each with the case's own line." Keep the `ql` and `obj` highlights as he says "apni line" and "objectives".
+4. **s02 say[0]: cut the second reading of the line.** It is written on the board at 0.5. Replace it with: hi "Board par ye line dekho." / en "Look at this line on the board." Together with fixes 2 and 3, this brings the first tap from about 50 s to about 35 s.
+5. **s06 board: a pulse points at the answer just before the ask.** The `pulse team3` at 2.3 lights up "+ staff" while Sir says "which line will you quote for Growth?", and that points straight at option A, "hired more employees". Change the 2.3 item to `pulse f3` (the whole panel). Move the `team3` pulse to `"at": "ans"`, next to the swap to `lab3`. The 0.55 and 0.8 pulses can stay; they go with "business pehle se bada ho gaya".
+6. **s06 board: the figure is too small at 360x640 for this ask.** Add `{"at": 0, "type": "fig", "fig": "story"}`, at the default size, as the first board item of s06. The student has to read panel 3 (staff, products, customers) to choose the line, and at size "s" those labels are about 7 px. s07 can go back to "s" with `{"at": 0, "type": "fig", "fig": "story", "size": "s"}`.
+7. **s07 + end: 57 s with no student action.** Cut about 25 words:
+   - s07 say[0]: replace it with hi "Case ki agli line ek aur proof deti hai: expanded their product line." / en "The next line of the case gives one more proof: expanded their product line."
+   - s07 say[3] ("Teen points, teen marks, copy complete."): delete it. Move the `pulse lab1 lab2 lab3` from 3.2 to 2.9.
+   - End say[2]: delete it. It repeats the s04 lesson, and remember item 2 is already on the end card. Change `remember_at` to [1.3, 2.25, 2.7] → [0.5, 1.3, 1.8], or to whatever the player needs for three items in two sentences.
+8. **s05 say[1]: Sir reads a line that is already on the board.** The line is written at 1.2. Shorten the sentence to hi "Par theek agli line dekho, jo board par likhi hai." / en "But look at the very next line, written on the board." This cuts the s04→s05 gap of about 42 s by about 6 s. Keep the `write` at 1.2.
+
+Non-blocking:
+- s05 still says "company ne profits banane shuru kiye" right before the "It" tiles ask. This is acceptable, because the skill being tested is what "It" refers to. If you rewrite the line, "company ka business chal pada" would leave the answer to the student.
+- After these changes, run voice again for every changed clip.
+
+Visual verdict: FIX

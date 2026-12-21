@@ -1,0 +1,131 @@
+
+
+===== page 1 =====
+                                                 CBSE CLASS XII  | GEOGRAPHY
+    COMPETENCY BASED QUESTIONS
+               Chapter 3: Human Development
+
+A. Multiple-Choice Questions (1 Mark each)
+1. The HDI value of India was 0.676 in 2022 and 0.685 in 2023. Its rank changed
+from 133 to 130. Study the given table and choose the correct conclusion about
+India.
+
+     Level of Human Development  Score in Development Index
+
+    Very High                   above 0.800
+
+    High                       between 0.700 up to 0.799
+    Medium                     between 0.550 up to 0.699
+
+    Low                         below 0.550
+
+   (A) India moved from the medium level to the high level.
+   (B) India improved its score and rank but remained in the medium level.
+   (C) India improved its score but its rank became poorer.
+   (D) India moved from the low level to the medium level.
+
+  Ans. (B) India improved its score and rank but remained in the medium level.
+ Both 0.676 and 0.685 lie between 0.550 and 0.699. A change in rank from 133 to 130 shows
+ an improvement.
+
+2. A district officer prepared a plan to provide six things - food, water supply,
+sanitation, housing, health and education - to some defined sections of the
+people. The people were not asked about their own choices. Which one of the
+following approaches to human development does this plan follow?
+   (A) Income approach
+   (B) Welfare approach
+   (C) Basic needs approach
+   (D) Capability approach
+
+  Ans. (C) Basic needs approach
+ In this approach six basic needs were identified. The question of human choices is
+ ignored and the emphasis is on the provision of basic needs of defined sections.
+
+3. A factory started free health check-ups and training classes for its workers.
+After one year, the workers were doing their work more efficiently. Which one of
+the following pillars of human development does this example show?
+   (A) Productivity
+   (B) Equity
+   (C) Sustainability
+   (D) Empowerment
+
+  Ans. (A) Productivity
+  Efforts to increase people's knowledge or provide better health facilities ultimately lead
+ to better work efficiency.
+
+===== page 2 =====
+4. Kavita wants to study the shortfall in human development in a region with the
+help of the human poverty index. She has collected the following data:
+     I. Adult illiteracy rate
+    II. Life expectancy at birth
+    III. Gross enrolment ratio
+    IV. Number of people who do not have access to clean water
+Which of these data should she use for the human poverty index?
+   (A) I and II only
+   (B) II and III only
+   (C) I, III and IV only
+   (D) I and IV only
+
+  Ans. (D) I and IV only
+  Adult illiteracy rate and lack of access to clean water show the shortfall in human
+ development. Life expectancy at birth and gross enrolment ratio are indicators of the
+ human development index, which measures attainments.
+
+B. Short Answer Question (3 Marks)
+5. During a survey of Village X, students noted the following problems:
+
+  (i) Children of rich families study in good schools, while many children of poor
+ families drop out of school.
+  (ii) The people are using up the forest and water of the village without thinking
+ about their children and grandchildren.
+  (iii) The socially and economically disadvantaged groups have no power to make
+ choices about their own lives.
+
+Identify the pillar of human development which is weak in each of these cases
+and explain it.
+
+  Ans.
+    1. Equity - case (i): Equity refers to making equal access to opportunities
+     available to everybody. The opportunities must be equal irrespective of
+    gender, race, income and caste. In the village, poor children do not get equal
+    access to knowledge, so their choices get limited.
+   2. Sustainability - case (ii): Sustainability means continuity in the availability of
+     opportunities. All environmental, financial and human resources must be used
+    keeping in mind the future. Misuse of forest and water will lead to fewer
+     opportunities for future generations.
+   3. Empowerment - case (iii): Empowerment means to have the power to make
+     choices. Such power comes from increasing freedom and capability. Good
+    governance and people-oriented policies are required to empower the
+    disadvantaged groups.
+
+===== page 3 =====
+C. Long Answer Question (5 Marks)
+6. Read the given case and answer the question that follows:
+
+ In ten years, the population of Town P doubled, but its houses, water supply and
+ hospitals remained the same. The population of Town Q increased only a little,
+ but its people now have better houses, schools and health facilities.
+ The mayor of Town P says, "Our town has grown faster, so it is more developed
+ than Town Q."
+
+Do you agree with the mayor? Justify your answer by comparing growth and
+development.
+
+  Ans. No, I do not agree with the mayor. Town P shows growth without
+ development, while Town Q shows growth with development. Both growth and
+ development refer to changes over a period of time, but they are different:
+   Basis            Growth                      Development
+    1. Nature            It is a quantitative change.        It is a qualitative change.
+    2. Value              It is value neutral.                   It is always value positive.
+    3. Sign of            It may be positive (showing an    It cannot take place unless
+   change             increase) or negative             there is an increment or
+                        (indicating a decrease).           addition to the existing
+                                                           conditions.
+   4. Relationship     Positive growth does not           It occurs when positive growth
+                     always lead to development.      takes place along with a
+                                                           positive change in quality.
+    5. Given case     Town P has grown in             In Town Q, housing, education
+                       population, but housing and     and health facilities have
+                       basic services have remained    improved the quality of life.
+                      the same.
+  (Five points of comparison, 1 mark each)

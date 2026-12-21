@@ -1,0 +1,234 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "url": "file:///Users/saumyaladdha/newFlow/physics/lessons/c10-electricity-parallel-01/index.html#c10-electricity-parallel-01",
+ "out": "/Users/saumyaladdha/newFlow/physics/lessons/c10-electricity-parallel-01/video/c10-electricity-parallel-01.mp4",
+ "finished": true,
+ "recordedAt": "2026-12-15T05:49:56.801Z",
+ "viewport": [
+  390,
+  844
+ ],
+ "scale": 2,
+ "fps": 30,
+ "duration": 225.68,
+ "bytes": 10635442,
+ "streams": [
+  "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 780x1688 [SAR 1:1 DAR 195:422], 255 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+  "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 113 kb/s (default)"
+ ],
+ "xp": 40,
+ "capture": {
+  "frames": 8747,
+  "firstFrameAfterStartMs": 63,
+  "avgFps": 38.76,
+  "intervalMs": {
+   "p50": 16.7,
+   "p90": 16.7,
+   "p99": 16.7,
+   "max": 17332
+  },
+  "gapsOver100ms": 33,
+  "gapsOver1s": 22,
+  "jpegMB": 1184
+ },
+ "clips": [
+  {
+   "id": "intro",
+   "start": 0.017,
+   "from": 0,
+   "played": 17.7,
+   "slipMs": 60,
+   "cut": false,
+   "why": "pause",
+   "len": 17.7,
+   "text": "Ye Class 10 Electricity ka question hai, teen marks ka. Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain. Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na."
+  },
+  {
+   "id": "s01",
+   "start": 19.188,
+   "from": 0,
+   "played": 9.08,
+   "slipMs": 61,
+   "cut": false,
+   "why": "pause",
+   "len": 9.08,
+   "text": "Theek hai, to chalo ise saath me dekhte hain. Ghabrao mat, hum ek-ek step karke chalenge. Pehle question ko aaram se padhte hain."
+  },
+  {
+   "id": "s02",
+   "start": 28.35,
+   "from": 0,
+   "played": 18.17,
+   "slipMs": 54,
+   "cut": false,
+   "why": "pause",
+   "len": 18.17,
+   "text": "Teen resistors hain, 4 ohm, 6 ohm aur 12 ohm ke. Ye teeno parallel me connected hain. Aur battery 6 volt ki hai. Hume do cheezein nikalni hain: equivalent resistance, aur battery se nikalne wala total current."
+  },
+  {
+   "id": "s03",
+   "start": 47.094,
+   "from": 0,
+   "played": 14.39,
+   "slipMs": 63,
+   "cut": false,
+   "why": "pause",
+   "len": 14.39,
+   "text": "Ab parallel ka matlab samjho. Har resistor ke dono ends same do points se connected hain, isliye har ek par poore 6 volt milte hain. Par current har branch me alag-alag jaata hai."
+  },
+  {
+   "id": "s04",
+   "start": 61.57,
+   "from": 0,
+   "played": 6.31,
+   "slipMs": 52,
+   "cut": false,
+   "why": "pause",
+   "len": 6.31,
+   "text": "To batao, sabse zyada current kis branch me jaayega?"
+  },
+  {
+   "id": "s04_ok",
+   "start": 70.628,
+   "from": 0,
+   "played": 14.09,
+   "slipMs": 64,
+   "cut": false,
+   "why": "pause",
+   "len": 14.09,
+   "text": "Sahi pakda! Voltage same hai, to jahan resistance kam, wahan current zyada. I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai."
+  },
+  {
+   "id": "s05",
+   "start": 85.295,
+   "from": 0,
+   "played": 18.94,
+   "slipMs": 51,
+   "cut": false,
+   "why": "pause",
+   "len": 18.94,
+   "text": "Ab part (a), equivalent resistance. Parallel me resistance directly add nahi hote, unke reciprocal add hote hain. Values rakho: 1 by 4, plus 1 by 6, plus 1 by 12. Ab bas in teeno fractions ko add karna hai."
+  },
+  {
+   "id": "s06",
+   "start": 104.314,
+   "from": 0,
+   "played": 4.66,
+   "slipMs": 59,
+   "cut": false,
+   "why": "pause",
+   "len": 4.66,
+   "text": "To batao, 1 by R kitna aaya?"
+  },
+  {
+   "id": "s06_ok",
+   "start": 111.773,
+   "from": 0,
+   "played": 13.45,
+   "slipMs": 59,
+   "cut": false,
+   "why": "pause",
+   "len": 13.45,
+   "text": "Bilkul! LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai."
+  },
+  {
+   "id": "s07",
+   "start": 125.333,
+   "from": 0,
+   "played": 9.7,
+   "slipMs": 78,
+   "cut": false,
+   "why": "pause",
+   "len": 9.7,
+   "text": "To answer aa gaya, R = 1 by 2 ohm. Ruko, ek baar check kar lete hain. Kya ye sahi hai?"
+  },
+  {
+   "id": "s07_ok",
+   "start": 137.016,
+   "from": 0,
+   "played": 20.87,
+   "slipMs": 63,
+   "cut": false,
+   "why": "pause",
+   "len": 20.87,
+   "text": "Sahi pakda! Hamne 1 by R nikala tha, R nahi, isliye ise flip karo: R = 2 ohm. Bahut bachche yahin ruk jaate hain, aur marks kat jaate hain. Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai."
+  },
+  {
+   "id": "s08",
+   "start": 158.468,
+   "from": 0,
+   "played": 17.88,
+   "slipMs": 66,
+   "cut": false,
+   "why": "pause",
+   "len": 17.88,
+   "text": "Ab part (b), total current. Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain. Is par Ohm's law lagao, to total current kitna aayega?"
+  },
+  {
+   "id": "s08_ok",
+   "start": 178.854,
+   "from": 0,
+   "played": 13.11,
+   "slipMs": 63,
+   "cut": false,
+   "why": "pause",
+   "len": 13.11,
+   "text": "Bahut badhiya! 6 by 2, yaani 3 ampere. Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere."
+  },
+  {
+   "id": "s09",
+   "start": 192.543,
+   "from": 0,
+   "played": 20.11,
+   "slipMs": 55,
+   "cut": false,
+   "why": "pause",
+   "len": 20.11,
+   "text": "To dono parts ho gaye, ab exam me aise likho. Pehle parallel ka formula. Phir values rakhkar 1 by R nikalo. Phir use flip karke R likho, unit ke saath. Aur last me Ohm's law se current, ampere me."
+  },
+  {
+   "id": "end",
+   "start": 212.738,
+   "from": 0,
+   "played": 11.35,
+   "slipMs": 74,
+   "cut": false,
+   "why": "pause",
+   "len": 11.35,
+   "text": "Dekha? Ye question tumne khud solve kiya. Bas yaad rakhna: parallel me reciprocal add hote hain, aur last me flip karna mat bhoolna."
+  }
+ ],
+ "answers": [
+  {
+   "at": 18.83,
+   "scene": "(question)",
+   "kind": "start",
+   "value": "stuck"
+  },
+  {
+   "at": 70.28,
+   "scene": "s04",
+   "kind": "pick",
+   "value": "b1"
+  },
+  {
+   "at": 111.41,
+   "scene": "s06",
+   "kind": "tiles",
+   "value": "half"
+  },
+  {
+   "at": 136.65,
+   "scene": "s07",
+   "kind": "mcq",
+   "value": "flip"
+  },
+  {
+   "at": 178.5,
+   "scene": "s08",
+   "kind": "mcq",
+   "value": "ok"
+  }
+ ],
+ "warnings": []
+}

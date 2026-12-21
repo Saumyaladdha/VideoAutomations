@@ -1,0 +1,43 @@
+{
+ "id": "c12-phy-electric-charges-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Electric Charges and Fields",
+ "chapter_n": 1,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/physics.md (page images: data/sme-cbq/pages/physics/p001.png to p057.png)",
+ "qno": "Q2",
+ "pages": [
+  1
+ ],
+ "type": "Assertion–Reason",
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "why_picked": "The 1-mark type that fills 4 of the 16 Section A questions; the bank's clearest Check A / Check R / Link / Answer layout; a real-life story (lightning and a car) with no numbers at all",
+ "challenge": "The bank prints no options for its Assertion–Reason questions and gives only 'Answer: (A)'. The question card needs the four standard options and the answer line needs the full text of (A). The wording printed in the past-year papers held in data/pyq-bank (for example physics-ch01-q029) is: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Both Assertion (A) and Reason (R) are false. This is not in the teachers' bank: get it confirmed. Also hard: a word-only answer in Physics. Three long sentences must become three short point blocks with no formula and no Given block, and the lesson has only 40 to 100 s for three decisions (is A true, is R true, does R explain A).",
+ "question": {
+  "text": "Assertion (A): A person sitting inside a closed car is safe if lightning strikes the car.\nReason (R): The electrostatic field inside a closed conducting shell is zero."
+ },
+ "text": "Assertion (A): A person sitting inside a closed car is safe if lightning strikes the car.\nReason (R): The electrostatic field inside a closed conducting shell is zero.",
+ "model_answer": [
+  {
+   "line": "**Check A:** The metal body of the car is a closed conducting shell. The charge of the lightning flows over its outer surface to the ground and does not enter the inside. So A is true."
+  },
+  {
+   "line": "**Check R:** For a closed conducting shell with no charge inside, the field everywhere inside is zero (electrostatic shielding). So R is true."
+  },
+  {
+   "line": "**Link:** The person is safe exactly because the field inside the shell is zero. So R correctly explains A."
+  },
+  {
+   "line": "**Answer: (A)**",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "None in the bank. Optional small sketch, computed as an SVG in Python: a car body as a closed metal shell, the lightning charge running over the outer surface to the ground, 'E = 0' inside. Show 'E = 0' only after the student has judged R."
+ ],
+ "input_file": "data/picks/physics.json"
+}

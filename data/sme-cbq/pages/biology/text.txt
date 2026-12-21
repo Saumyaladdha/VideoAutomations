@@ -1,0 +1,2075 @@
+
+
+===== page 1 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+       Competency Based Questions (CBQ)
+
+                                  Class XII | Biology (044)
+
+
+Chapter 1: Sexual Reproduction in Flowering Plants
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A seed analyst cut open mature seeds of four plants and found that in two of them no
+     endosperm was left, because it had been completely used up by the developing embryo. These two
+     seeds are most likely of:​                                                                               [1]
+      (A)​ Castor and wheat
+      (B)​ Pea and groundnut
+       (C)​ Maize and coconut
+      (D)​ Castor and maize
+
+     Solution
+     Correct option: (B) Pea and groundnut
+     Explanation: Pea and groundnut are non-albuminous (ex-albuminous) seeds: the endosperm is
+     completely consumed during embryo development and food is stored in the cotyledons. Castor,
+     wheat, maize and coconut are albuminous seeds, which retain a part of the endosperm.
+
+
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Plants such as Viola (common pansy) and Commelina show assured seed-set even in
+     the absence of pollinators.
+
+     Reason (R): These plants produce cleistogamous flowers, which do not open at all and in which the
+     anthers and stigma lie close to each other.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Cleistogamous flowers never open, so when the anthers dehisce, pollen falls directly on
+     the stigma of the same flower. Such flowers are invariably autogamous, so seed-set is assured without
+      pollinators. R correctly explains A.
+
+
+
+
+
+                                                    1
+
+===== page 2 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Pollen grains of rice and wheat can be stored for several months at room temperature
+      for use in plant breeding programmes.
+
+     Reason (R): The exine of pollen grains is made of sporopollenin, one of the most resistant organic
+      materials known.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (D) Assertion (A) is false, but Reason (R) is true.
+     Explanation: A is false: in rice and wheat, pollen grains lose viability within about 30 minutes of
+      release. For long-term storage, pollen is kept in liquid nitrogen (–196 °C) in pollen banks.
+    R is true: sporopollenin withstands high temperature, strong acids and alkalis, and no enzyme is
+    known to degrade it.
+
+
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+
+    A pea pod contains 8 seeds.
+       (a)​ What is the minimum number of pollen grains that must have been involved in forming these
+         seeds? Justify.​                                                                                    [1]
+       (b)​ How many megaspore mother cells must have undergone meiosis to form these seeds? Justify.​
+           [1]
+
+     Solution
+      (a) 8 pollen grains. Each seed develops from one ovule.
+    One pollen tube carries two male gametes into one embryo sac: one fuses with the egg (syngamy) and
+     the other with the two polar nuclei (triple fusion). So one pollen grain is enough for one ovule, and 8
+     ovules need at least 8 pollen grains.
+      (b) 8 megaspore mother cells. Each MMC undergoes meiosis to form 4 megaspores, of which 3
+     degenerate and only 1 is functional (monosporic development). This one megaspore forms one
+    embryo sac, so each ovule (seed) needs one MMC.
+
+
+
+
+
+                                                    2
+
+===== page 3 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+    A researcher carried out three sets of hand-pollination on emasculated and bagged flowers of a plant
+     species X:
+
+     Set 1 – Pollen from flowers of the same plant: pollen grains landed on the stigma, but pollen tubes did
+     not grow into the style.
+
+     Set 2 – Pollen from another plant of species X: pollen germinated, pollen tubes reached the ovules
+     and seeds were formed.
+
+     Set 3 – Pollen from an unrelated species Y: pollen tube growth stopped in the stigma/style.
+       (a)​ Name the genetic mechanism observed in Set 1 and state its significance for the plant.​        [1]
+       (b)​ On what basis does the pistil distinguish the pollen of Set 2 from that of Set 3?​                [1]
+       (c)​  Trace the path of a pollen tube in Set 2 from the stigma to the embryo sac. Mention the role of
+          the filiform apparatus.​                                                                           [2]
+
+     Solution
+      (a) Self-incompatibility. It is a genetic mechanism that prevents self-pollen (from the same flower or
+     other flowers of the same plant) from fertilising the ovules, by inhibiting pollen germination or pollen
+     tube growth. It prevents inbreeding and encourages cross-pollination (outbreeding).
+      (b) Pollen–pistil interaction: the pistil recognises pollen as compatible or incompatible through a
+     continuous dialogue mediated by chemical components of the pollen interacting with those of the
+       pistil. Compatible pollen (Set 2) is accepted; incompatible pollen (Set 3) is rejected by preventing
+     germination or pollen tube growth.
+       (c) Path: the pollen grain germinates on the stigma → the pollen tube comes out through a germ pore
+  → grows through the tissues of the stigma and style → reaches the ovary → enters the ovule through
+     the micropyle → enters one of the synergids and releases the two male gametes into its cytoplasm.
+     Role of filiform apparatus: these cellular thickenings at the micropylar tip of the synergids guide the
+     entry of the pollen tube into the synergid.
+
+
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+     During an archaeological excavation at King Herod's palace near the Dead Sea, a 2,000-year-old seed
+      of the date palm (Phoenix dactylifera) was found to be viable. An even older seed of a lupine, Lupinus
+      arcticus, excavated from the Arctic tundra, germinated and flowered after an estimated 10,000 years
+      of dormancy. Such examples show why the seed is considered one of the most important adaptations
+      of angiosperms.
+       (a)​ Mention two changes that take place in a seed as it matures, which help it to remain viable for a
+          long time.​                                                                                        [1]
+       (b)​ Name the parts of the flower that develop into (i) the seed coat and (ii) the fruit wall (pericarp).​
+           [1]
+       (c)​  Give two advantages that seeds offer to angiosperms. Why is an apple called a 'false fruit'?​    [2]
+
+     Solution
+      (a) As the seed matures, its water content is reduced and it becomes relatively dry (10–15% moisture
+     by mass); the general metabolic activity of the embryo slows down and it may enter a state of
+      inactivity called dormancy.
+      (b) (i) Seed coat – integuments of the ovule. (ii) Pericarp – wall of the ovary.
+       (c) Any two: since pollination and fertilisation are independent of water, seed formation is more
+     dependable; seeds have better adaptive strategies for dispersal to new habitats; they have reserve
+     food to nourish the young seedling until it can photosynthesise; the hard seed coat protects the
+
+                                                    3
+
+===== page 4 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+     embryo; being products of sexual reproduction, they generate new genetic combinations (variations);
+     dormancy lets them survive unfavourable periods.
+     Apple is called a false fruit because the thalamus also contributes to fruit formation, not only the
+      ovary.
+
+
+
+Chapter 2: Human Reproduction
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) During a laparoscopy, a doctor found that the fimbriae of a woman's fallopian tubes were
+     damaged, while her ovaries and uterus were normal. Which event is most likely to be directly
+      affected?​                                                                                              [1]
+      (A)​ Release of the secondary oocyte from the Graafian follicle
+      (B)​ Secretion of progesterone by the corpus luteum
+       (C)​ Implantation of the blastocyst in the endometrium
+      (D)​ Collection of the ovum after ovulation
+
+     Solution
+     Correct option: (D) Collection of the ovum after ovulation
+     Explanation: Fimbriae are finger-like projections at the edge of the funnel-shaped infundibulum that
+       lie close to the ovary and help in collecting the ovum after ovulation. Ovulation (A) and corpus luteum
+     function (B) occur in the ovary, and implantation (C) occurs in the uterus.
+
+
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): The testes of human males are situated outside the abdominal cavity, within a pouch
+      called the scrotum.
+
+     Reason (R): The scrotum helps in maintaining the temperature of the testes 2–2.5 °C lower than the
+     normal internal body temperature, which is necessary for spermatogenesis.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both statements are true. The lower temperature maintained by the scrotum is
+     necessary for spermatogenesis, which is why the testes are located outside the abdominal cavity. R
+      correctly explains A.
+
+
+
+
+
+                                                    4
+
+===== page 5 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): No more oogonia are formed and added to the ovary of a human female after birth.
+
+     Reason (R): At puberty, each ovary of a girl contains about two million primary follicles.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (C) Assertion (A) is true, but Reason (R) is false.
+     Explanation: A is true: a couple of million oogonia are formed in each foetal ovary during embryonic
+     development, and none are added after birth. R is false: a large number of follicles degenerate
+     between birth and puberty, so only 60,000–80,000 primary follicles are left in each ovary at puberty.
+
+
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+
+      In a laboratory model, 100 primary spermatocytes and 100 primary oocytes complete gametogenesis
+     (assume that the oocytes complete meiosis II after sperm entry).
+       (a)​ How many functional male and female gametes will be formed?​                                [1]
+       (b)​ Account for the difference in the numbers.​                                                      [1]
+
+     Solution
+      (a) 400 sperms and 100 ova. Each primary spermatocyte forms 2 secondary spermatocytes → 4
+     spermatids → 4 sperms. Each primary oocyte forms only one ovum.
+      (b) Division of cytoplasm in oogenesis is unequal. Meiosis I forms a large secondary oocyte and a tiny
+       first polar body; meiosis II forms a large ovum and a tiny second polar body. The secondary oocyte
+      retains the bulk of the nutrient-rich cytoplasm, needed by the early embryo, while the polar bodies
+     degenerate. In spermatogenesis, all four products become sperms.
+
+
+
+
+
+                                                    5
+
+===== page 6 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+    A gynaecologist plotted the relative blood levels of three hormones X, Y and Z of a woman with a
+      regular 28-day menstrual cycle. Study the graph and answer the questions.
+
+
+
+
+
+       (a)​  Identify hormones X and Z.​                                                                      [1]
+       (b)​ Name the event that occurs around day 14, and the structure that secretes hormone Z after this
+           event.​                                                                                            [1]
+       (c)​  Identify hormone Y and state its effect on the uterus during days 6–13. If the woman becomes
+         pregnant in this cycle, how will the level of Z change after day 28, and why will menstruation not
+          occur?​                                                                                            [2]
+
+     Solution
+      (a) X – Luteinising hormone (LH); Z – Progesterone.
+      (b) Ovulation: the LH surge (along with FSH) at mid-cycle induces rupture of the Graafian follicle and
+      release of the ovum. After ovulation, the remaining parts of the Graafian follicle form the corpus
+     luteum, which secretes progesterone (Z).
+       (c) Y is estrogen, secreted by the growing follicles. It stimulates the regeneration (proliferation) of the
+     endometrium. If pregnancy occurs, the corpus luteum does not degenerate and later the placenta also
+      secretes progestogens, so the level of Z stays high (and rises) instead of falling. Progesterone
+     maintains the endometrium needed for implantation and pregnancy, so the endometrium is not
+     sheded and menstruation does not occur. All events of the menstrual cycle stop during pregnancy.
+
+
+
+
+
+                                                    6
+
+===== page 7 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+      After about nine months of pregnancy, a woman is admitted for delivery. The doctor explains that 'the
+      signals for birth come from the baby'. Mild uterine contractions start first and are followed by stronger
+     and stronger contractions until the baby is expelled. After delivery, the mother is advised to
+     breastfeed the baby within the first few days.
+       (a)​ What is the foetal ejection reflex? From where do its signals originate?​                         [1]
+       (b)​ Name the hormone responsible for the strong uterine contractions and the gland that releases it.​
+           [1]
+       (c)​  Explain why the contractions become 'stronger and stronger'. Why do doctors stress feeding the
+        newborn with colostrum?​                                                                        [2]
+
+     Solution
+      (a) The mild uterine contractions that start parturition are called the foetal ejection reflex. The signals
+      originate from the fully developed foetus and the placenta.
+      (b) Oxytocin, released from the maternal pituitary.
+       (c) The foetal ejection reflex triggers release of oxytocin, which acts on the uterine muscle and causes
+     stronger contractions. These stronger contractions stimulate further secretion of oxytocin. This
+      stimulatory reflex continues, making the contractions stronger and stronger until the baby is expelled.
+     Colostrum (milk of the first few days of lactation) contains several antibodies (e.g., IgA) that are
+      essential to develop resistance in the newborn. This gives the baby passive immunity.
+
+
+
+Chapter 3: Reproductive Health
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A woman wants an intra-uterine device that, besides increasing phagocytosis of sperms within
+     the uterus, also makes the uterus unsuitable for implantation and the cervix hostile to sperms. Which
+     device should be recommended?​                                                                     [1]
+      (A)​ Lippes loop
+      (B)​ Multiload 375
+       (C)​ LNG-20
+      (D)​ Cu7
+
+     Solution
+     Correct option: (C) LNG-20
+     Explanation: LNG-20 (like Progestasert) is a hormone-releasing IUD; in addition to increasing
+     phagocytosis of sperms, it makes the uterus unsuitable for implantation and the cervix hostile to
+     sperms. Lippes loop is non-medicated; Multiload 375 and Cu7 are copper-releasing IUDs whose Cu
+      ions suppress sperm motility and fertilising capacity.
+
+
+
+
+
+                                                    7
+
+===== page 8 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Hepatitis-B and HIV infections can be transmitted only through sexual contact with an
+      infected person.
+
+     Reason (R): These infections can also be transmitted by sharing injection needles or surgical
+     instruments with infected persons, by transfusion of blood, or from an infected mother to the foetus.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (D) Assertion (A) is false, but Reason (R) is true.
+     Explanation: A is false, because R is true: hepatitis-B and HIV are not transmitted only sexually. They
+      also spread through shared needles and surgical instruments, blood transfusion and from an infected
+     mother to the foetus.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Lactational amenorrhea can serve as a natural method of contraception for a maximum
+      of about six months after parturition.
+
+     Reason (R): Ovulation, and therefore the menstrual cycle, do not occur during the period of intense
+      lactation following parturition.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both are true and R explains A. As long as the mother breastfeeds the child fully,
+     ovulation does not occur, so chances of conception are nearly nil. This is effective only up to about six
+    months after parturition.
+
+
+Q4.​ (Competency-Based Question) A woman's fallopian tubes are completely blocked, but she produces
+     normal ova and has a healthy uterus. Her ovum is fertilised with her husband's sperm in the
+      laboratory. Which transfer technique, ZIFT or IUT, should be used? Justify.​                           [1]
+
+     Solution
+     IUT (intra uterine transfer). In IUT, an embryo with more than 8 blastomeres is transferred directly into
+     the uterus, which is healthy. ZIFT cannot be used because it requires transfer of the zygote or early
+    embryo (up to 8 blastomeres) into the fallopian tube, which is blocked.
+
+
+
+
+
+                                                    8
+
+===== page 9 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+     World population, which was around 2 billion in 1900, rocketed to about 6 billion by 2000 and 7.2
+       billion in 2011. India's population, about 350 million at the time of independence, reached close to 1
+       billion by 2000 and crossed 1.2 billion in May 2011. One of the most important steps to control this
+     growth is to motivate couples to use contraceptive methods.
+       (a)​  Give two probable reasons for this rapid increase in population.​                                [1]
+       (b)​  List two characteristics of an ideal contraceptive.​                                                [1]
+       (c)​ A newly married couple wants to delay their first child by two years and does not want to use
+         hormonal pills. Suggest one barrier method and one natural method for them and explain how
+         each prevents conception. Why are surgical methods not suitable for them?​                   [2]
+
+     Solution
+      (a) Reasons: rapid decline in death rate and decline in maternal mortality rate (MMR).
+      (b) Two characteristics: user-friendly; easily available etc.
+       (c) Barrier method – condom: prevents the ejaculated semen from entering the female reproductive
+      tract, so the ovum and sperm cannot meet (it also protects against STIs). Natural method – periodic
+     abstinence: avoiding coitus from day 10 to day 17 of the menstrual cycle, when ovulation can be
+     expected, so fertilisation does not occur.
+      Surgical methods (vasectomy/tubectomy) are terminal methods; their reversibility is very poor, so
+     they are not suitable for a couple who want a child later.
+
+
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+     Nearly 45 to 50 million medical terminations of pregnancy (MTPs) are performed in a year all over the
+     world, i.e., about 1/5th of all conceived pregnancies. The Government of India legalised MTP in 1971
+     with strict conditions. The MTP (Amendment) Act, 2017 was enacted to reduce illegal abortions and
+     the resulting maternal deaths and illness. A disturbing trend is the misuse of amniocentesis to find out
+     the sex of the unborn child, often followed by MTP if the foetus is female.
+       (a)​ Up to which period of pregnancy are MTPs considered relatively safe? Under the 2017 Act,
+        whose opinion is needed to terminate a pregnancy of 20 weeks?​                               [1]
+       (b)​ Mention two situations in which MTP may be needed.​                                          [1]
+       (c)​ What is amniocentesis and what is its correct use? Why has its use for sex determination been
+         banned by law?​                                                                                  [2]
+
+     Solution
+      (a) During the first trimester, i.e., up to 12 weeks of pregnancy. For a pregnancy of more than 12 but
+     fewer than 24 weeks (e.g., 20 weeks), two registered medical practitioners must be of the opinion that
+     the required grounds exist.
+      (b) When continuing the pregnancy could be harmful or fatal to the mother, the foetus or both; to get
+      rid of an unwanted pregnancy caused by casual unprotected intercourse, failure of a contraceptive, or
+      rape.
+       (c) In amniocentesis, some of the amniotic fluid of the developing foetus is taken to analyse the foetal
+       cells and dissolved substances. Its correct use is to test for certain genetic disorders (e.g., Down's
+     syndrome, haemophilia, sickle-cell anaemia) and to determine the survivability of the foetus.
+        It has been banned for sex determination because it was being misused to identify female foetuses,
+     followed by MTP. This led to female foeticide, so a statutory ban was put to legally check it.
+
+
+
+
+
+                                                    9
+
+===== page 10 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+Chapter 4: Principles of Inheritance and Variation
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A child with blood group O is born to a mother with blood group A. Which blood group can the
+      child's father NOT have?​                                                                              [1]
+      (A)​ A
+      (B)​ B
+       (C)​ O
+      (D)​ AB
+
+     Solution
+     Correct option: (D) AB
+     Explanation: A child with blood group O has the genotype ii and must receive one i allele from each
+      parent. The mother must be IAi. The father can be IAi (A), IBi (B) or ii (O), but a father with blood
+     group AB (IAIB) has no i allele.
+
+
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): A male honey bee (drone) has a grandfather and can have grandsons, but has no father
+     and cannot have sons.
+
+     Reason (R): Male honey bees develop from unfertilised eggs by parthenogenesis, are haploid (16
+     chromosomes) and produce sperms by mitosis.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. A drone develops from an unfertilised egg, so it has a mother but
+    no father. Its mother (queen) had a father, so it has a grandfather. Its sperms produce only females
+     (daughters) on fertilisation, so it has no sons, but its daughters can produce males, i.e., it can have
+     grandsons.
+
+
+
+
+
+                                                    10
+
+===== page 11 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Phenylketonuria is an inborn error of metabolism inherited as an autosomal recessive
+       trait.
+
+     Reason (R): The affected individual lacks an enzyme that converts tyrosine into phenylalanine.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (C) Assertion (A) is true, but Reason (R) is false.
+     Explanation: A is true. R is false: the affected individual lacks the enzyme phenylalanine hydroxylase
+      that converts phenylalanine into tyrosine. As a result, phenylalanine accumulates and is converted
+      into phenylpyruvic acid and other derivatives, which accumulate in the brain and cause mental
+      retardation.
+
+
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+
+     Recombination frequencies between three genes P, Q and R located on the same chromosome of
+     Drosophila were found to be: P–Q = 4%, Q–R = 11% and P–R = 15%.
+       (a)​ Work out the sequence of the three genes on the chromosome.​                                [1]
+       (b)​ Which two genes are most tightly linked? State the principle used by Sturtevant to map genes in
+            this way.​                                                                                          [1]
+
+     Solution
+      (a) P – Q – R. The P–R distance (15%) equals P–Q (4%) + Q–R (11%), so gene Q lies between P and R.
+      (b) P and Q (lowest recombination, 4%). Sturtevant used the frequency of recombination between
+     gene pairs on the same chromosome as a measure of the distance between them: the closer the
+     genes, the lower the recombination frequency. This was used to map the positions of genes on the
+     chromosome.
+
+
+
+
+
+                                                    11
+
+===== page 12 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+     Thalassemia is an autosome-linked recessive blood disease in which reduced synthesis of α or β globin
+     chains leads to formation of abnormal haemoglobin and anaemia. The pedigree below shows the
+      inheritance of this disorder in a family.
+
+
+
+
+
+       (a)​  Is the disorder dominant or recessive? Give one evidence from the pedigree.​                  [1]
+       (b)​  Is it autosomal or X-linked? Justify using the pedigree.​                                          [1]
+       (c)​  Write the genotypes of I-1, II-3 and II-4. What is the probability that the next child of II-3 and II-4
+            will be affected? What is the probability that II-1 is a carrier?​                                   [2]
+
+     Solution
+      (a) Recessive. II-2 is affected although both her parents (I-1 and I-2) are unaffected; similarly III-1 is
+      affected though both parents (II-3 and II-4) are unaffected. So the parents must be carriers.
+      (b) Autosomal. The affected daughter II-2 has an unaffected father (I-1). In X-linked recessive
+      inheritance, an affected daughter must receive the defective X from her father, who would then also
+     be affected.
+       (c) I-1 = Aa; II-3 = Aa; II-4 = Aa (both are unaffected but have an affected son, III-1 = aa).
+    Aa × Aa → 1 AA : 2 Aa : 1 aa, so the probability of an affected child = 1/4 (25%).
+       II-1 is unaffected, so he is AA or Aa from an Aa × Aa cross; probability of being a carrier = 2/3.
+
+
+
+
+
+                                                    12
+
+===== page 13 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+    A genetic counselling clinic received the karyotype reports of three individuals:
+
+      Individual P – 47, XX, +21
+
+      Individual Q – 47, XXY
+
+      Individual R – 45, X (XO)
+       (a)​ Name the disorders of individuals P and R.​                                                      [1]
+       (b)​ What error during cell division leads to such karyotypes? Give the term used for such a condition.​
+           [1]
+       (c)​  Individual Q is phenotypically male but shows some feminine characters. Explain why. Give two
+          features of individual R.​                                                                          [2]
+
+     Solution
+      (a) P – Down's syndrome (trisomy of chromosome 21); R – Turner's syndrome (absence of one X
+     chromosome).
+      (b) Failure of segregation of chromosomes/chromatids during cell division (in gamete formation)
+      results in gain or loss of a chromosome. This condition is called aneuploidy.
+       (c) Q has Klinefelter's syndrome. Due to the Y chromosome, the individual has overall masculine
+     development, but the extra X chromosome causes feminine development (development of breasts,
+        i.e., gynaecomastia). Such individuals are sterile.
+     Features of R (Turner's syndrome): sterile female, as the ovaries are rudimentary; lack of other
+     secondary sexual characters.
+
+
+
+Chapter 5: Molecular Basis of Inheritance
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) In a mutant strain of E. coli, the lac repressor binds normally to the operator, but cannot bind to
+     the inducer. When this strain is grown in a medium having lactose as the only carbon source, it will:​[1]
+      (A)​  fail to transcribe the lac structural genes even though lactose is present
+      (B)​  transcribe the lac structural genes continuously, even in the absence of lactose
+       (C)​ produce β-galactosidase but not permease
+      (D)​ show normal induction of the lac operon
+
+     Solution
+     Correct option: (A) fail to transcribe the lac structural genes even though lactose is present
+     Explanation: Normally the inducer (lactose) binds the repressor and inactivates it, freeing the
+     operator so that RNA polymerase can transcribe the z, y and a genes. Here the repressor cannot be
+      inactivated, so it stays bound to the operator and prevents RNA polymerase from transcribing the
+     operon, even in the presence of lactose.
+
+
+
+
+
+                                                    13
+
+===== page 14 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Replication on one of the template strands of DNA is discontinuous.
+     Reason (R): DNA-dependent DNA polymerases catalyse polymerisation only in the 3′→5′ direction.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (C) Assertion (A) is true, but Reason (R) is false.
+     Explanation: A is true. R is false: DNA polymerases catalyse polymerisation only in the 5′→3′ direction.
+     Because of this, replication is continuous on the template with 3′→5′ polarity and discontinuous on
+     the template with 5′→3′ polarity. The discontinuous fragments are later joined by DNA ligase.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): In eukaryotes, the primary transcript (hnRNA) is non-functional and has to be processed
+     before translation.
+
+     Reason (R): The primary transcript contains both exons and introns; introns are removed by splicing,
+     and the RNA also undergoes capping and tailing.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. Introns are removed by splicing and the exons are joined. A
+     methyl guanosine triphosphate cap is added at the 5′ end and a poly-A tail at the 3′ end. Only then is
+     the fully processed hnRNA (mRNA) transported out of the nucleus for translation.
+
+
+
+
+
+                                                    14
+
+===== page 15 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+     The genome of Escherichia coli has 4.6 × 10⁶ base pairs. The distance between two consecutive base
+      pairs is 0.34 nm (0.34 × 10⁻⁹ m).
+       (a)​  Calculate the length of the DNA of E. coli.​                                                       [1]
+       (b)​ How is such a long DNA molecule accommodated in a prokaryotic cell, which lacks a defined
+          nucleus?​                                                                                         [1]
+
+     Solution
+      (a) Length = number of bp × distance between consecutive bp = 4.6 × 10⁶ × 0.34 × 10⁻⁹ m = 1.564 ×
+      10⁻³ m ≈ 1.56 mm.
+      (b) In prokaryotes the DNA is not scattered throughout the cell. The negatively charged DNA is held
+     with some positively charged proteins in a region termed the 'nucleoid'. The DNA in the nucleoid is
+     organised in large loops held by proteins.
+
+
+
+
+
+                                                    15
+
+===== page 16 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+    A forensic laboratory analysed DNA from a blood sample found at a crime scene (C) and from three
+     suspects (S1, S2 and S3) by DNA fingerprinting, using a radiolabelled VNTR probe. The autoradiogram
+     obtained is shown below.
+
+
+
+
+
+       (a)​ What are VNTRs? Why are they used as probes in DNA fingerprinting?​                         [1]
+       (b)​ Which suspect's DNA matches the crime-scene sample? Give a reason.​                         [1]
+       (c)​  List, in sequence, the steps of the DNA fingerprinting technique as originally developed. Why do
+       DNA fragments move towards the positive electrode during electrophoresis?​                  [2]
+
+     Solution
+      (a) VNTRs (Variable Number of Tandem Repeats) are satellite DNA sequences, a small DNA sequence
+     arranged tandemly in many copies. The copy number varies from chromosome to chromosome and
+     from person to person, so they show a very high degree of polymorphism. This makes the band
+     pattern unique for every individual, except identical twins.
+      (b) Suspect S2, because all of its bands are at exactly the same positions as the bands of the crime-
+     scene sample (C).
+       (c) (i) Isolation of DNA; (ii) digestion of DNA by restriction endonucleases; (iii) separation of DNA
+     fragments by electrophoresis; (iv) transferring (blotting) the separated fragments to synthetic
+    membranes such as nitrocellulose or nylon; (v) hybridisation using a labelled VNTR probe; (vi)
+     detection of hybridised fragments by autoradiography.
+    DNA fragments are negatively charged (due to phosphate groups), so they move towards the anode
+      (positive electrode).
+
+
+
+
+
+                                                    16
+
+===== page 17 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+    A researcher studied the following segment of a normal bacterial mRNA and three mutants of it:
+     Normal: 5′– AUG UUC AAA GGC UGG CAU UAA –3′
+
+     Mutant X: the G at position 15 (in codon UGG) is replaced by A.
+
+     Mutant Y: a single base is inserted between the 2nd and 3rd codons.
+
+     Mutant Z: three bases are inserted between the 2nd and 3rd codons.
+       (a)​ How many amino acids will the polypeptide coded by the normal mRNA have? Give reason.​   [1]
+       (b)​ What will be the effect of mutation X on the polypeptide?​                                      [1]
+       (c)​ Compare the effects of mutations Y and Z on the polypeptide. What do these results tell us about
+          the genetic code?​                                                                                [2]
+
+     Solution
+      (a) 6 amino acids (Met–Phe–Lys–Gly–Trp–His). AUG is the start codon and codes for methionine; UAA
+       is a stop codon and does not code for any amino acid.
+      (b) The codon UGG (tryptophan) becomes UGA, a stop codon. Translation will stop after the 4th
+     codon, giving a shorter polypeptide of only 4 amino acids (Met–Phe–Lys–Gly). This is a point mutation
+      (single base substitution).
+       (c) Mutation Y (insertion of one base) is a frameshift mutation: the reading frame changes from the
+     point of insertion, so all the following codons are read differently and give a different sequence of
+     amino acids. Mutation Z (insertion of three bases) adds one codon, i.e., one extra amino acid, and the
+     reading frame of the rest of the message stays unchanged.
+      This shows that the genetic code is a triplet and is read in a contiguous manner, without punctuation
+       (like 'RAM HAS RED CAP').
+
+
+
+
+
+                                                    17
+
+===== page 18 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+Chapter 6: Evolution
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A student compared the following pairs of structures. Which pair is a result of divergent
+      evolution?​                                                                                             [1]
+      (A)​ Wings of a butterfly and wings of a bird
+      (B)​ Eye of an octopus and eye of a mammal
+       (C)​ Thorns of Bougainvillea and tendrils of Cucurbita
+      (D)​ Sweet potato and potato
+
+     Solution
+     Correct option: (C) Thorns of Bougainvillea and tendrils of Cucurbita
+     Explanation: Thorns of Bougainvillea and tendrils of Cucurbita are homologous: both are
+     modifications of the same basic structure, modified for different functions, which is a result of
+     divergent evolution. The other pairs are analogous structures (similar function, different structure),
+     formed by convergent evolution. Sweet potato is a root modification and potato is a stem
+      modification.
+
+
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): After industrialisation in England, dark-winged moths became more common than
+     white-winged moths in the same area.
+
+     Reason (R): Due to pollution, whitish lichens stopped growing and tree trunks became dark; dark-
+     winged moths were camouflaged on them, whereas white-winged moths were picked out by
+      predators.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true, R explains A. This is industrial melanism, an example of natural selection: the
+      variant that suits the changed environment survives better and leaves more progeny.
+
+
+
+
+
+                                                    18
+
+===== page 19 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Analogous structures are a result of convergent evolution.
+
+     Reason (R): Analogous structures have similar anatomical structure but perform different functions.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (C) Assertion (A) is true, but Reason (R) is false.
+     Explanation: A is true. R is false: analogous structures are anatomically different but perform similar
+      functions (e.g., wings of butterfly and bird). Structures with similar anatomy but different functions
+     are homologous structures.
+
+
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+
+      In a population of 1,000 individuals that is in Hardy-Weinberg equilibrium, 90 individuals show a
+      recessive trait (aa).
+       (a)​  Calculate the frequency of the dominant allele (A).​                                              [1]
+       (b)​  Calculate the expected number of heterozygous individuals in this population.​                 [1]
+
+     Solution
+      (a) Frequency of aa = q² = 90/1000 = 0.09, so q = 0.3. Since p + q = 1, p = 1 – 0.3 = 0.7.
+      (b) Frequency of heterozygotes = 2pq = 2 × 0.7 × 0.3 = 0.42. Expected number = 0.42 × 1000 = 420
+      individuals.
+     (Check: p² + 2pq + q² = 0.49 + 0.42 + 0.09 = 1.)
+
+
+
+
+
+                                                    19
+
+===== page 20 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+      In 1953, S.L. Miller created electric discharge in a closed flask containing CH₄, H₂, NH₃ and water
+     vapour at 800 °C, conditions thought to be similar to those on the early Earth. He observed formation
+      of amino acids. In similar experiments, others observed formation of sugars, nitrogen bases, pigments
+     and fats.
+       (a)​ Which theory of origin of life did this experiment support? Who proposed it?​                  [1]
+       (b)​ Why was free oxygen not included in the gases in the flask?​                                    [1]
+       (c)​  Earlier, the theory of spontaneous generation was popular. How did Louis Pasteur disprove it?
+         Mention one question about the origin of life that Miller's experiment could not answer.​      [2]
+
+     Solution
+      (a) Chemical evolution: the first form of life could have come from pre-existing non-living organic
+     molecules (e.g., RNA, protein), and its formation was preceded by chemical evolution. Proposed by
+     Oparin (Russia) and Haldane (England).
+      (b) The atmosphere of the early Earth was reducing (containing CH₄, NH₃, etc.) without free oxygen,
+     so the experiment copied those conditions.
+       (c) Pasteur showed that in pre-sterilised flasks, life did not come from killed yeast, while in a flask
+    open to air, new living organisms arose from the 'killed yeast'. This showed that life comes only from
+      pre-existing life.
+      Miller's experiment showed only the formation of simple organic molecules. It could not explain how
+     the first self-replicating, metabolic capsule (the first cell) arose from these molecules.
+
+
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+    Some information about three fossil forms (P, Q and R) of human ancestors is given below:
+
+      P: Brain capacity 650–800 cc; probably did not eat meat.
+
+     Q: Brain capacity about 900 cc; fossils discovered in Java in 1891; probably ate meat.
+
+      R: Brain capacity 1400 cc; lived in the near east and central Asia between 1,00,000 and 40,000 years
+     ago; used hides to protect the body and buried their dead.
+       (a)​  Identify P and R.​                                                                                 [1]
+       (b)​  Identify Q and state approximately when it lived.​                                                [1]
+       (c)​ Where did Homo sapiens arise? Arrange the following in the correct chronological order:
+         development of agriculture, pre-historic cave art, arising of modern Homo sapiens. Name a place
+            in India where pre-historic cave paintings can be seen.​                                          [2]
+
+     Solution
+      (a) P – Homo habilis (the first human-like being, the hominid); R – Neanderthal man.
+      (b) Q – Homo erectus, about 1.5 million years ago (mya).
+       (c) Homo sapiens arose in Africa and moved across continents, developing into distinct races.
+     Order: modern Homo sapiens arose during the ice age (75,000–10,000 years ago) → pre-historic cave
+      art (about 18,000 years ago) → agriculture and human settlements (about 10,000 years ago).
+      Place: Bhimbetka rock shelter in Raisen district of Madhya Pradesh.
+
+
+
+
+
+                                                    20
+
+===== page 21 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+Chapter 7: Human Health and Disease
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A patient has a sustained high fever (39–40 °C), weakness, stomach pain, constipation,
+     headache and loss of appetite. The disease is confirmed by the Widal test. The pathogen and its most
+       likely source of infection are:​                                                                          [1]
+      (A)​ Salmonella typhi – food and water contaminated with the pathogen
+      (B)​ Streptococcus pneumoniae – droplets released by an infected person
+       (C)​ Plasmodium vivax – bite of an infected female Anopheles mosquito
+      (D)​ Entamoeba histolytica – houseflies carrying the parasite
+
+     Solution
+     Correct option: (A) Salmonella typhi – food and water contaminated with the pathogen
+     Explanation: These are the symptoms of typhoid fever, which is confirmed by the Widal test. It is
+     caused by Salmonella typhi, which enters the small intestine through contaminated food and water.
+     The other options cause pneumonia, malaria and amoebiasis.
+
+
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): A person suffering from AIDS may suffer from infections by bacteria (especially
+     Mycobacterium), viruses, fungi and even parasites like Toxoplasma, which a healthy person can easily
+       resist.
+
+     Reason (R): HIV replicates in helper T-lymphocytes and progressively decreases their number in the
+     body.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. HIV infects macrophages and helper T-lymphocytes (TH cells),
+     and the number of TH cells progressively decreases. Since TH cells are required for immune responses,
+     the person becomes immunodeficient and suffers from such infections.
+
+
+
+
+
+                                                    21
+
+===== page 22 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Antibodies in our blood are produced by T-lymphocytes, and hence this response is
+      called the humoral immune response.
+
+     Reason (R): B-lymphocytes produce an army of proteins called antibodies in response to pathogens in
+     our blood.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (D) Assertion (A) is false, but Reason (R) is true.
+     Explanation: A is false and R is true. Antibodies are produced by B-lymphocytes; T-cells do not secrete
+     antibodies but help B-cells produce them. The response is called humoral because antibodies are
+     found in the blood. T-lymphocytes mediate the cell-mediated immune response (CMI).
+
+
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question – Diagram/Graph Based) ​                                                      [2]
+
+     The figure given below shows the structure of an antibody molecule.
+
+
+
+
+
+       (a)​  Identify the parts labelled P and Q.​                                                              [1]
+       (b)​ Name the region R. Write the symbolic representation of this molecule and name the cells that
+         produce it.​                                                                                       [1]
+
+     Solution
+      (a) P – Heavy chain; Q – Light chain.
+      (b) R – Antigen-binding site. The molecule has two heavy and two light chains, so it is represented as
+      H₂L₂. Antibodies are produced by B-lymphocytes.
+
+
+
+
+
+                                                    22
+
+===== page 23 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+      Riya, a 12-year-old girl living in a metro city, develops sneezing, watery eyes, running nose and
+       difficulty in breathing every spring, when certain trees flower. Her cousin living in a village does not
+    show these symptoms. To find the cause, a doctor exposes Riya to very small doses of possible
+      allergens and studies the reactions.
+       (a)​ Name the type of antibodies produced in Riya's case and the cells that release chemicals causing
+          these symptoms.​                                                                                 [1]
+       (b)​ Name two drugs that can quickly reduce her symptoms.​                                        [1]
+       (c)​  Give a possible reason why more children in metro cities suffer from allergies. How is allergy
+           different from autoimmunity? Give one example of an autoimmune disease.​                   [2]
+
+     Solution
+      (a) IgE type antibodies. Mast cells release chemicals like histamine and serotonin, which cause the
+     symptoms.
+      (b) Any two: anti-histamines, adrenalin, steroids.
+       (c) Modern-day lifestyle and the protected environment provided early in life lower immunity and
+     increase sensitivity to allergens.
+      Allergy is an exaggerated response of the immune system to certain harmless antigens present in the
+     environment (e.g., pollen, dust mites). In autoimmunity, the immune system cannot tell self from non-
+       self and attacks the body's own cells. Example: rheumatoid arthritis.
+
+
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+    A health team surveyed a village with many stagnant ponds. Group A: several adults had chronic
+      swelling of the lower limbs, which had developed slowly over many years. Group B: many children had
+      internal bleeding, muscular pain, fever, anaemia and blockage of the intestinal passage. The village
+     draws drinking water from an open well near fields where open defecation is common.
+       (a)​ Name the pathogen and the disease in Group A. How is it transmitted?​                        [1]
+       (b)​ Name the pathogen responsible for the symptoms in Group B. How did the children acquire it?​
+           [1]
+       (c)​  Suggest four measures (two related to hygiene and two related to vector control) that the health
+        team should recommend.​                                                                        [2]
+
+     Solution
+      (a) Wuchereria (W. bancrofti or W. malayi), the filarial worm, causing filariasis (elephantiasis). It is
+     transmitted to a healthy person through the bite of the female mosquito vector.
+      (b) Ascaris (common round worm), causing ascariasis. Its eggs are passed out with the faeces of
+      infected persons and contaminate soil, water and plants. The children got infected through
+     contaminated water, vegetables or fruits.
+       (c) Hygiene (any two): use of clean drinking water; proper disposal of waste and excreta; washing
+     hands and vegetables/fruits before eating; avoiding open defecation.
+     Vector control (any two): avoiding stagnation of water around houses; introducing fishes like
+     Gambusia in ponds, which feed on mosquito larvae; spraying insecticides in ditches, drainage areas
+     and swamps; using mosquito nets and wire mesh on doors and windows.
+
+
+
+
+
+                                                    23
+
+===== page 24 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+Chapter 8: Microbes in Human Welfare
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A dairy technologist notices that a batch of cheese has developed large holes. Which microbe
+     and which of its products are responsible for this?​                                                    [1]
+      (A)​ Lactobacillus – lactic acid
+      (B)​ Saccharomyces cerevisiae – ethanol
+       (C)​ Propionibacterium sharmanii – carbon dioxide
+      (D)​ Aspergillus niger – citric acid
+
+     Solution
+     Correct option: (C) Propionibacterium sharmanii – carbon dioxide
+     Explanation: The large holes in 'Swiss cheese' are due to production of a large amount of CO₂ by the
+     bacterium Propionibacterium sharmanii. Lactobacillus converts milk to curd, yeast produces ethanol,
+     and Aspergillus niger produces citric acid.
+
+
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Spores of Bacillus thuringiensis are sprayed on brassicas and fruit trees to control
+      butterfly caterpillars.
+
+     Reason (R): The Bt toxin kills all the insects that visit the plant, including the beneficial ones.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (C) Assertion (A) is true, but Reason (R) is false.
+     Explanation: A is true. R is false: Bt is specific. The toxin is released in the gut of the larvae and kills
+     the caterpillars, but leaves other insects unharmed. This makes it a good biocontrol agent.
+
+
+
+
+
+                                                    24
+
+===== page 25 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): A small part of the activated sludge formed in the settling tank is pumped back into the
+     aeration tank.
+
+     Reason (R): This part of the sludge serves as the inoculum for the aerobic microbes in the aeration
+      tank.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. The activated sludge is rich in flocs (masses of bacteria with
+      fungal filaments). The returned part acts as inoculum for further secondary treatment; the remaining
+     major part goes to anaerobic sludge digesters.
+
+
+Q4.​ (Competency-Based Question) A farmer growing paddy wants to reduce his use of chemical nitrogen
+       fertilisers without lowering the yield. Suggest a group of microbes he can use in his fields and state
+    how they help.​                                                                                        [1]
+
+     Solution
+     Cyanobacteria (blue-green algae), e.g., Anabaena, Nostoc, Oscillatoria. They fix atmospheric nitrogen
+     and add organic matter to the soil, increasing its fertility. So they serve as an important biofertiliser in
+     paddy fields.
+
+
+
+
+
+                                                    25
+
+===== page 26 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+     Water samples P, Q and R were collected from three points of a sewage treatment plant: the inlet (raw
+     sewage), the outlet of the primary settling tank, and the outlet of the secondary settling tank. Their
+      labels got mixed up. The BOD of each sample is shown in the graph.
+
+
+
+
+
+       (a)​ What does BOD indicate? Identify the sample of raw sewage and the final effluent from
+         secondary treatment.​                                                                            [1]
+       (b)​ Why does the BOD fall only slightly from the raw sewage to the primary effluent, but sharply
+          during secondary treatment?​                                                                    [1]
+       (c)​ What are flocs? What happens to the activated sludge produced in the plant? Name two gases
+         produced in this process.​                                                                        [2]
+
+     Solution
+      (a) BOD (biochemical oxygen demand) is the amount of oxygen that would be consumed if all the
+     organic matter in one litre of water were oxidised by bacteria; it is a measure of organic matter in the
+      water. Raw sewage = R (highest BOD); final secondary effluent = Q (lowest BOD); P is the primary
+      effluent.
+      (b) Primary treatment only removes particles physically: floating debris by sequential filtration and grit
+     by sedimentation, so BOD falls only a little. In secondary (biological) treatment, aerobic microbes grow
+     as flocs and consume the major part of the organic matter, so BOD falls sharply.
+       (c) Flocs are masses of bacteria associated with fungal filaments, forming mesh-like structures.
+     The activated sludge settles in the settling tank. A small part is pumped back into the aeration tank as
+     inoculum; the major part goes to anaerobic sludge digesters, where anaerobic bacteria digest the
+      bacteria and fungi in the sludge. Gases produced (any two): methane, hydrogen sulphide, carbon
+      dioxide (together forming biogas).
+
+
+
+
+
+                                                    26
+
+===== page 27 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+     Alexander Fleming, while working on Staphylococci bacteria, once observed a mould growing in one
+      of his unwashed culture plates, around which Staphylococci could not grow. Its full potential as an
+      effective antibiotic was established much later by Ernest Chain and Howard Florey. Today, microbes
+      give us many other life-saving bioactive molecules too.
+       (a)​ Name the mould and the chemical it produced. Why could Staphylococci not grow around the
+         mould?​                                                                                           [1]
+       (b)​  State one way in which the discovery of antibiotics has helped human welfare.​                [1]
+       (c)​ A heart patient who has had a myocardial infarction and a kidney-transplant patient each need a
+          microbial product. Name the product needed by each, its source organism and how it helps.​  [2]
+
+     Solution
+      (a) Mould – Penicillium notatum; chemical – penicillin. Penicillin is an antibiotic that kills or retards the
+     growth of bacteria, so Staphylococci could not grow around the mould.
+      (b) Antibiotics have greatly improved our capacity to treat deadly diseases such as plague, whooping
+     cough, diphtheria and leprosy. (Penicillin was extensively used to treat American soldiers wounded in
+     World War II.)
+       (c) Heart patient – Streptokinase, produced by the bacterium Streptococcus (modified by genetic
+      engineering). It acts as a 'clot buster' and removes clots from the blood vessels.
+     Kidney-transplant patient – Cyclosporin A, produced by the fungus Trichoderma polysporum. It is an
+     immunosuppressive agent that prevents rejection of the transplanted organ.
+
+
+
+Chapter 9: Biotechnology: Principles and Processes
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) A restriction endonuclease recognises a palindromic sequence of six base pairs. Which of the
+      following sequences (written 5′→3′ on one strand) could be such a recognition site?​                [1]
+      (A)​ 5′– GATACT –3′
+      (B)​  5′– GGATTC –3′
+       (C)​  5′– CATGAA –3′
+      (D)​ 5′– GAATTC –3′
+
+     Solution
+     Correct option: (D) 5′– GAATTC –3′
+     Explanation: In a palindromic DNA sequence, the base sequence reads the same on both strands
+    when read in the same direction (5′→3′). The complementary strand of 5′–GAATTC–3′ is 3′–CTTAAG–
+       5′, which read 5′→3′ is again GAATTC. This is the recognition site of EcoRI. The other sequences are
+     not palindromes.
+
+
+
+
+
+                                                    27
+
+===== page 28 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): On a medium containing a chromogenic substrate, colonies of bacteria with
+     recombinant plasmids appear blue.
+     Reason (R): Insertion of foreign DNA within the coding sequence of β-galactosidase results in
+      insertional inactivation of this enzyme.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (D) Assertion (A) is false, but Reason (R) is true.
+     Explanation: A is false and R is true. Because of insertional inactivation, recombinant colonies cannot
+     produce β-galactosidase and do not produce any colour (white). Colonies with plasmids without an
+      insert produce blue colour.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Before transformation with recombinant DNA, bacterial cells are treated with a specific
+     concentration of a divalent cation such as calcium.
+
+     Reason (R): DNA is a hydrophilic molecule and cannot pass through cell membranes on its own.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. Since DNA cannot pass through cell membranes, the bacterial
+       cells are made 'competent' by treatment with Ca²⁺, which increases the efficiency with which DNA
+     enters the bacterium through pores in its cell wall. This is followed by heat shock (ice → 42 °C → ice).
+
+
+
+
+
+                                                    28
+
+===== page 29 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+
+    A forensic scientist has only a single copy of a DNA segment, obtained from a hair sample. She
+      amplifies it using the polymerase chain reaction (PCR).
+       (a)​  Theoretically, how many copies of the segment will be present after 10 cycles? About how many
+           cycles are needed to get about 1 billion copies?​                                                 [1]
+       (b)​ Why is Taq polymerase used in PCR instead of an ordinary DNA polymerase?​                   [1]
+
+     Solution
+      (a) The number of copies doubles in each cycle, so after n cycles there are 2ⁿ copies. After 10 cycles:
+       2¹⁰ = 1024 copies. About 30 cycles give 2³⁰ ≈ 1.07 × 10⁹, i.e., about 1 billion copies.
+      (b) Taq polymerase, isolated from the bacterium Thermus aquaticus, is thermostable. It remains active
+     during the high temperature used to denature the double-stranded DNA in every cycle, so fresh
+    enzyme need not be added each time.
+
+
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+    A biotechnology start-up has cloned the gene for a therapeutic human protein in E. coli. In small shake
+       flasks, the yield of the protein is very low. To produce it on a commercial scale, the company plans to
+     use a stirred-tank bioreactor with a capacity of 100–1000 litres.
+       (a)​ Why are small-volume flask cultures not enough? What is the main advantage of a bioreactor?​[1]
+       (b)​  State the role of the stirrer and of the sparger in a stirred-tank bioreactor.​                      [1]
+       (c)​  After biosynthesis, what processes must the protein undergo before it can be marketed as a
+         drug? Why are clinical trials necessary?​                                                         [2]
+
+     Solution
+      (a) Small-volume cultures cannot yield appreciable quantities of the product. A bioreactor can process
+      large volumes (100–1000 litres) of culture while providing optimal growth conditions (temperature,
+     pH, substrate, salts, vitamins, oxygen).
+      (b) The stirrer gives even mixing and oxygen availability throughout the bioreactor. The sparger
+     bubbles sterile air into it.
+       (c) The product must undergo downstream processing: separation and purification, followed by
+     formulation with suitable preservatives. Strict quality-control testing is also needed.
+      In the case of drugs, clinical trials are necessary to check the safety and effectiveness of the
+     formulation in humans before it is approved for use.
+
+
+
+
+
+                                                    29
+
+===== page 30 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+      In a laboratory, three students isolate DNA from (i) a bacterial culture, (ii) leaves of a plant and (iii) a
+     fungus. After breaking open the cells, they treat the extracts with ribonuclease and protease, and
+       finally add chilled ethanol.
+       (a)​ Name the enzyme each student should use to break open the cells.​                            [1]
+       (b)​ Why are ribonuclease and protease added?​                                                     [1]
+       (c)​ What will the students observe on adding chilled ethanol, and how will they collect the DNA?
+       How can they check whether the restriction digestion of this DNA is complete?​                [2]
+
+     Solution
+      (a) (i) Bacteria – lysozyme; (ii) plant cells – cellulase; (iii) fungus – chitinase.
+      (b) Ribonuclease removes RNA; protease removes proteins such as histones that are bound to the
+    DNA. Other molecules are removed by appropriate treatments, leaving purified DNA.
+       (c) Purified DNA precipitates out as a collection of fine threads in the suspension. It is removed by
+      spooling.
+     The DNA is incubated with the restriction enzyme at its optimal conditions. The progress of digestion
+       is checked by agarose gel electrophoresis: the negatively charged DNA fragments move towards the
+     anode and separate by size. Complete digestion shows only the expected fragments and no band of
+     uncut DNA.
+
+
+
+Chapter 10: Biotechnology and its Applications
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) Agricultural scientists want to develop a transgenic maize plant resistant to the corn borer.
+    Which Bt gene is most suitable?​                                                                      [1]
+      (A)​ cryIAc
+      (B)​  cryIIAb
+       (C)​ Any cry gene, as all Bt toxins kill all insects
+      (D)​ cryIAb
+
+     Solution
+     Correct option: (D) cryIAb
+     Explanation: Bt toxins are specific: the protein encoded by cryIAb controls the corn borer, while cryIAc
+     and cryIIAb control cotton bollworms.
+
+
+
+
+
+                                                    30
+
+===== page 31 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): ELISA is used for the early detection of infections.
+
+     Reason (R): PCR can detect a pathogen even when its nucleic acid is present at a very low
+     concentration in the body.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct
+     explanation of Assertion (A).
+     Explanation: Both are true, but R does not explain A. ELISA is based on the principle of antigen–
+     antibody interaction (it detects antigens of the pathogen or antibodies made against it). R describes
+     PCR, a different technique based on amplification of nucleic acid.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): The Bt toxin does not kill the Bacillus thuringiensis bacterium that produces it.
+
+     Reason (R): Inside the bacterium, the Bt toxin exists as an inactive protoxin, which becomes active
+     only in the alkaline pH of the insect gut.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. When an insect ingests the inactive protoxin crystals, the alkaline
+    pH of its gut solubilises them and converts the protoxin into active toxin. The active toxin binds to
+     midgut epithelial cells and creates pores, causing swelling, lysis and death of the insect.
+
+
+
+
+
+                                                    31
+
+===== page 32 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question) ​                                                                            [2]
+
+      In 1997, the first transgenic cow, Rosie, produced milk containing 2.4 grams per litre of a human
+      protein.
+       (a)​ Name the protein and explain why this milk was considered better for human babies.​         [1]
+       (b)​ Mention any two other uses of transgenic animals.​                                             [1]
+
+     Solution
+      (a) Human alpha-lactalbumin. The milk was a nutritionally more balanced product for human babies
+     than natural cow milk.
+      (b) Any two: studying normal physiology and development (e.g., how genes are regulated); study of
+     diseases (models for cancer, cystic fibrosis, rheumatoid arthritis, Alzheimer's); production of biological
+     products (e.g., α-1-antitrypsin to treat emphysema); testing vaccine safety (e.g., polio vaccine on
+      transgenic mice); chemical safety (toxicity) testing.
+
+
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+     Basmati rice is distinct for its unique aroma and flavour, and 27 documented varieties of Basmati are
+     grown in India. It is mentioned in ancient texts, folklore and poetry. In 1997, an American company got
+     patent rights on Basmati rice through the US Patent and Trademark Office. This allowed the company
+     to sell a 'new' variety of Basmati that had actually been derived from Indian farmers' varieties (crossed
+     with semi-dwarf varieties).
+       (a)​ What is biopiracy?​                                                                               [1]
+       (b)​ Name the Indian organisation that takes decisions on the validity of GM research and the safety
+          of introducing GM organisms for public services.​                                                [1]
+       (c)​ Why are developing countries like India more vulnerable to biopiracy? What step has the Indian
+          Parliament taken in this regard?​                                                                 [2]
+
+     Solution
+      (a) Biopiracy is the use of bio-resources by multinational companies and other organisations without
+     proper authorisation from the countries and people concerned and without compensatory payment.
+      (b) GEAC – Genetic Engineering Approval Committee.
+       (c) Industrialised nations are rich financially but poor in biodiversity and traditional knowledge.
+     Developing nations like India are rich in biodiversity and in traditional knowledge about bio-resources,
+     which can be exploited to develop modern applications and earn money.
+     The Indian Parliament has cleared the second amendment of the Indian Patents Bill, which takes such
+      issues into account, including patent terms, emergency provisions, and research and development
+       initiatives.
+
+
+
+
+
+                                                    32
+
+===== page 33 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+    A man who was exposed to HIV tested negative a few days later by conventional methods (serum and
+     urine analysis). His doctor advised a more sensitive test. In another family, parents want to know
+     whether their child carries a mutated gene responsible for a genetic disorder.
+       (a)​ Why do conventional methods fail to detect an infection early?​                                 [1]
+       (b)​ Name the technique that can detect very low concentrations of a pathogen's nucleic acid, and
+          the technique based on antigen–antibody interaction.​                                          [1]
+       (c)​  Explain how a radioactive probe is used to detect a mutated gene. Why does the clone having the
+         mutated gene not appear on the photographic film?​                                            [2]
+
+     Solution
+      (a) With conventional methods, the presence of a pathogen is suspected only after it has produced
+     disease symptoms. By this time, its concentration in the body is already very high. Early detection,
+    when the pathogen is at very low concentration, is not possible by these methods.
+      (b) PCR (polymerase chain reaction) – amplifies the nucleic acid of the pathogen (routinely used to
+     detect HIV in suspected AIDS patients). ELISA (enzyme linked immuno-sorbent assay) – based on
+     antigen–antibody interaction.
+       (c) A single-stranded DNA or RNA tagged with a radioactive molecule (probe) is allowed to hybridise to
+       its complementary DNA in a clone of cells. The hybridised probe is then detected by autoradiography.
+     The clone having the mutated gene does not appear on the photographic film because the probe is
+     not complementary to the mutated gene, so it does not hybridise with it.
+
+
+
+Chapter 11: Organisms and Populations
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) The Abingdon tortoise of the Galapagos Islands became extinct within a decade after goats
+     were introduced on the island. The goats did not prey on the tortoises. The interaction most likely
+     responsible is:​                                                                                         [1]
+      (A)​ Competition
+      (B)​ Predation
+       (C)​  Parasitism
+      (D)​ Commensalism
+
+     Solution
+     Correct option: (A) Competition
+     Explanation: The extinction is attributed to the greater browsing efficiency of the goats: both fed on
+     the same limited vegetation, and the competitively superior goats excluded the tortoise. This is
+      interspecific competition, not predation or parasitism.
+
+
+
+
+
+                                                    33
+
+===== page 34 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): In the logistic growth model, a population keeps growing exponentially without any
+       limit.
+
+     Reason (R): As population density increases, resources become limiting, and the growth rate slows
+    down as the population approaches the carrying capacity (K).
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (D) Assertion (A) is false, but Reason (R) is true.
+     Explanation: A is false and R is true. In logistic growth, there is a lag phase, a phase of acceleration
+     and deceleration, and finally an asymptote when the population density reaches the carrying capacity
+       (K). This gives a sigmoid curve, not unlimited growth.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): The prickly pear cactus, introduced into Australia in the early 1920s, spread over
+      millions of hectares of rangeland but was finally brought under control.
+
+     Reason (R): A cactus-feeding predator (a moth) from the natural habitat of the cactus was introduced
+      into Australia.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. An introduced species becomes invasive because the new area
+      lacks its natural predators. The invasive cactus was controlled only after its natural predator, a moth,
+    was introduced. This is the basis of biological control.
+
+
+
+
+
+                                                    34
+
+===== page 35 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q4.​ (Competency-Based Question – Diagram/Graph Based) The figure shows the age pyramid of a human
+     population. What is the growth status of this population? Give one reason.​                          [1]
+
+
+
+
+
+     Solution
+        It is an expanding (growing) population. The pre-reproductive age group is much larger than the
+     reproductive and post-reproductive groups, so many individuals will soon enter the reproductive age
+     and the population will increase.
+
+
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+    A wildlife biologist monitored a deer population in a sanctuary. At the beginning of the year there
+     were 500 deer. During the year, 60 fawns were born, 20 deer died, 15 deer migrated into the
+     sanctuary and 25 migrated out.
+       (a)​  Calculate the birth rate of this population.​                                                       [1]
+       (b)​  Calculate the population size at the end of the year. Write the equation used.​                  [1]
+       (c)​ The sanctuary can support a maximum of 800 deer. Name the growth model that will most
+             realistically describe this population over many years, write its equation, and explain what
+         happens to the growth rate as the population approaches 800.​                                 [2]
+
+     Solution
+      (a) Birth rate = number of births ÷ initial population = 60 ÷ 500 = 0.12 per deer per year.
+      (b) Nt+1 = Nt + [(B + I) – (D + E)] = 500 + [(60 + 15) – (20 + 25)] = 500 + 30 = 530 deer.
+       (c) Logistic (Verhulst–Pearl) growth model: dN/dt = rN [(K – N)/K], where K = carrying capacity = 800.
+     As N approaches K, the term (K – N)/K approaches zero, so the growth rate slows down and becomes
+     nearly zero. The population reaches an asymptote at K, giving a sigmoid growth curve.
+
+
+
+
+
+                                                    35
+
+===== page 36 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+     MacArthur showed that five closely related species of warblers living on the same tree were able to
+     avoid competition and co-exist. In contrast, Connell's field experiments on the rocky sea coasts of
+     Scotland showed that the larger and competitively superior barnacle Balanus dominates the intertidal
+     area and excludes the smaller barnacle Chthamalus from that zone.
+       (a)​  State Gause's 'competitive exclusion principle'.​                                                  [1]
+       (b)​ How were the warblers able to co-exist? Name this mechanism.​                                [1]
+       (c)​  Barnacles also grow on the back of whales, and cattle egrets forage close to grazing cattle. Name
+            this type of interaction, represent it using +, – or 0 signs, and explain how the egrets benefit.
+       How is it different from competition in terms of these signs?​                                   [2]
+
+     Solution
+      (a) Two closely related species competing for the same resources cannot co-exist indefinitely, and the
+     competitively inferior one will be eliminated eventually.
+      (b) By resource partitioning: the warblers showed behavioural differences in their foraging activities
+       (e.g., different feeding times or foraging patterns), so they did not compete directly.
+       (c) Commensalism (+, 0): one species benefits and the other is neither harmed nor benefited. The
+      cattle, as they move, stir up and flush out insects from the vegetation that the egrets would otherwise
+      find difficult to catch.
+      In competition, both interacting species are harmed (–, –).
+
+
+
+Chapter 12: Ecosystem
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) In a sea, the standing crop of phytoplankton at a given time is much smaller than that of the
+     zooplankton and fishes feeding on them. Which ecological pyramid of this ecosystem will be inverted?​
+      [1]
+      (A)​ Pyramid of energy
+      (B)​ Both pyramid of energy and pyramid of biomass
+       (C)​ Pyramid of biomass
+      (D)​ Neither of them
+
+     Solution
+     Correct option: (C) Pyramid of biomass
+     Explanation: The pyramid of biomass in the sea is generally inverted because the biomass of fishes far
+     exceeds that of phytoplankton. The pyramid of energy is always upright, because some energy is lost
+     as heat at each step of energy transfer.
+
+
+
+
+
+                                                    36
+
+===== page 37 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Primary productivity is the same in all ecosystems, as all green plants use the same
+     photosynthetic process.
+
+     Reason (R): Primary productivity depends on the plant species of an area, environmental factors,
+      availability of nutrients and the photosynthetic capacity of plants.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (D) Assertion (A) is false, but Reason (R) is true.
+     Explanation: A is false and R is true. Since primary productivity depends on all these factors, it varies
+      in different types of ecosystems.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Decomposition of leaf litter is faster in tropical rain forests than in cold regions.
+
+     Reason (R): A warm and moist environment favours decomposition, whereas low temperature and
+     anaerobiosis inhibit it.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. Temperature and soil moisture are the most important climatic
+      factors that regulate decomposition, through their effect on the activities of soil microbes.
+
+
+
+
+
+                                                    37
+
+===== page 38 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+2 Marks Questions
+
+Q4.​ (Competency-Based Question – Diagram/Graph Based) ​                                                      [2]
+
+     The figure shows the pyramid of numbers in an ecosystem based on a single large banyan tree.
+
+
+
+
+
+       (a)​ Why is this pyramid of numbers not upright?​                                                    [1]
+       (b)​ What will be the shape of the pyramid of energy for the same ecosystem? Justify.​             [1]
+
+     Solution
+      (a) A single large tree (producer) supports thousands of insects (primary consumers). Since one
+     producer is very large, the number of producers is smaller than the number of primary consumers, so
+     the pyramid is not upright (it is inverted at the base).
+      (b) Upright. The pyramid of energy can never be inverted, because energy flow is unidirectional and
+    some energy is always lost as heat at each trophic level. Only about 10% of the energy is transferred
+     to the next trophic level.
+
+
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+      In a litter-bag experiment, fallen leaves of two plant species, X and Y, were kept in mesh bags on a
+      forest floor. After six months, leaf X had lost 70% and leaf Y only 20% of its original dry mass. Chemical
+      analysis showed that one type of leaf was rich in nitrogen and water-soluble sugars, while the other
+    was rich in lignin.
+       (a)​ Which leaf is likely to be rich in lignin? Give a reason.​                                           [1]
+       (b)​ Name the steps of decomposition in which (i) detritivores break down detritus into smaller
+            particles, and (ii) water-soluble inorganic nutrients go down into the soil horizon and get
+           precipitated as unavailable salts.​                                                                 [1]
+       (c)​  Explain humification and mineralisation. Give two properties of humus.​                        [2]
+
+     Solution
+      (a) Leaf Y. Decomposition is slower when detritus is rich in lignin and chitin, and faster when it is rich
+      in nitrogen and water-soluble substances like sugars.
+      (b) (i) Fragmentation (e.g., by earthworm); (ii) leaching.
+       (c) Humification leads to the accumulation of a dark-coloured, amorphous substance called humus.
+      Mineralisation is the further degradation of humus by some microbes, which releases inorganic
+      nutrients.
+      Properties of humus (any two): highly resistant to microbial action; decomposes at an extremely slow
+      rate; colloidal in nature, so it serves as a reservoir of nutrients.
+
+
+
+                                                    38
+
+===== page 39 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+      In a grassland, plants fixed 20,000 kJ m⁻² yr⁻¹ of energy as organic matter, of which 8,000 kJ m⁻² yr⁻¹
+    was used up in their respiration. At the global level, the annual net primary productivity of the whole
+     biosphere is about 170 billion tons (dry weight) of organic matter. Of this, the oceans contribute only
+     about 55 billion tons, even though they occupy about 70% of the Earth's surface.
+       (a)​  Calculate the net primary productivity (NPP) of the grassland.​                                  [1]
+       (b)​ What is secondary productivity?​                                                                 [1]
+       (c)​  Calculate the percentage contribution of oceans to the annual NPP of the biosphere. Give two
+          reasons why ocean productivity is low despite their large area.​                                 [2]
+
+     Solution
+      (a) NPP = GPP – R = 20,000 – 8,000 = 12,000 kJ m⁻² yr⁻¹.
+      (b) Secondary productivity is the rate of formation of new organic matter by consumers.
+       (c) Contribution of oceans = (55 ÷ 170) × 100 ≈ 32.4%.
+     Reasons: in most of the open ocean, nutrients (such as nitrogen and phosphorus) are limiting; sunlight
+     reaches only the upper layers of water, so photosynthesis is restricted to a thin surface zone.
+
+
+
+Chapter 13: Biodiversity and Conservation
+
+
+1 Mark Questions
+
+Q1.​ (MCQ) The extinction of Steller's sea cow and of the passenger pigeon in the last few centuries is
+     mainly attributed to:​                                                                                  [1]
+      (A)​ Habitat loss and fragmentation
+      (B)​  Alien species invasion
+       (C)​  Over-exploitation
+      (D)​ Co-extinction
+
+     Solution
+     Correct option: (C) Over-exploitation
+     Explanation: Many species extinctions in the last 500 years, including Steller's sea cow and the
+     passenger pigeon, were due to over-exploitation by humans. The 'evil quartet' of causes of
+      biodiversity loss is habitat loss and fragmentation, over-exploitation, alien species invasions and co-
+      extinctions.
+
+
+
+
+
+                                                    39
+
+===== page 40 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q2.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): India has more than 50,000 genetically different strains of rice.
+
+     Reason (R): India, with only 2.4% of the world's land area and 8.1% of global species diversity, is one
+      of the 12 mega diversity countries of the world.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct
+     explanation of Assertion (A).
+     Explanation: Both are true, but R does not explain A. A is an example of genetic diversity within one
+      species, while R is about India's species diversity.
+
+
+Q3.​  (Assertion–Reason) ​                                                                                      [1]
+
+     Assertion (A): Species diversity is generally highest in the tropics and decreases towards the poles.
+
+     Reason (R): Tropical environments are less seasonal, relatively more constant and predictable, and
+      receive more solar energy, which contributes to higher productivity.
+
+      Select the correct answer from the options given below:
+      (A)​ Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion
+            (A).
+      (B)​ Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of
+          Assertion (A).
+       (C)​ Assertion (A) is true, but Reason (R) is false.
+      (D)​ Assertion (A) is false, but Reason (R) is true.
+
+     Solution
+     Correct option: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct
+     explanation of Assertion (A).
+     Explanation: Both true; R explains A. Constant, predictable environments promote niche
+      specialisation and greater species diversity, and more solar energy means higher productivity. Also,
+      tropical latitudes have remained relatively undisturbed for millions of years, giving a long time for
+     species diversification.
+
+
+Q4.​ (Competency-Based Question) According to Paul Ehrlich's 'rivet popper hypothesis', removing a few rivets
+     from the seats or windows of an aeroplane may not endanger the flight, but removing rivets from the
+     wings can. What do the rivets on the wings represent, and what does the analogy tell us about
+      biodiversity?​                                                                                           [1]
+
+     Solution
+     The rivets on the wings represent key species that drive major ecosystem functions. The analogy
+     shows that loss of such key species is a more serious threat to the ecosystem than loss of other
+      species, and that as more species are lost, the stability of the ecosystem is increasingly at risk.
+
+
+
+
+
+                                                    40
+
+===== page 41 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+
+4 Marks Questions (Case Based)
+
+Q5.​ (Case-Based Question) ​                                                                                   [4]
+
+     While exploring the wilderness of the South American jungles, Alexander von Humboldt observed that
+     within a region, species richness increased with the explored area, but only up to a limit. Graphs (i)
+     and (ii) show this species–area relationship on an arithmetic and a logarithmic scale.
+
+
+
+
+
+       (a)​ Name the shape of the curve in graph (i) and write the equation represented by graph (ii).​    [1]
+       (b)​ What does 'Z' represent in this equation, and what is its usual range?​                          [1]
+       (c)​  For frugivorous birds and mammals in the tropical forests of different continents, Z is about 1.15.
+        What does a steeper slope indicate? If Z = 0.2 and the area explored increases 100 times, by what
+           factor will species richness increase?​                                                            [2]
+
+     Solution
+      (a) Graph (i) is a rectangular hyperbola. Graph (ii) is a straight line given by log S = log C + Z log A (S =
+     species richness, A = area, C = Y-intercept).
+      (b) Z is the slope of the line (regression coefficient). It usually lies in the range 0.1–0.2, regardless of
+     the taxonomic group or region.
+       (c) Over very large areas such as entire continents, the slope is much steeper (Z = 0.6 to 1.2). This
+    means that species richness increases much faster with increase in area.
+      S₂/S₁ = (A₂/A₁)Z = 1000.2 = 100.4 ≈ 2.5. So species richness will increase about 2.5 times.
+
+
+
+
+
+                                                    41
+
+===== page 42 =====
+                                                                    CBQ | Class XII Biology (044) | 2026–27
+Q6.​ (Case-Based Question) ​                                                                                   [4]
+
+      In many cultures in India, tracts of forest were set aside, and all the trees and wildlife within them
+     were venerated and given total protection. Such sacred groves are found in the Khasi and Jaintia Hills
+      of Meghalaya, the Aravalli Hills of Rajasthan, the Western Ghats of Karnataka and Maharashtra, and
+     the Sarguja, Chanda and Bastar areas of Madhya Pradesh. India also has 14 biosphere reserves, 90
+      national parks and 448 wildlife sanctuaries.
+       (a)​ Which type of conservation do sacred groves represent?​                                       [1]
+       (b)​ What are biodiversity hotspots? Name the hotspots that cover India's biodiversity-rich regions.​
+           [1]
+       (c)​  Differentiate between in situ and ex situ conservation, with one example of each. How does
+          cryopreservation help in conserving threatened species?​                                       [2]
+
+     Solution
+      (a) In situ conservation.
+      (b) Biodiversity hotspots are regions with very high levels of species richness and a high degree of
+     endemism. Three of the 34 hotspots – Western Ghats and Sri Lanka, Indo-Burma, and Himalaya –
+     cover India's biodiversity-rich regions.
+       (c) In situ conservation protects threatened species in their natural habitat, so the entire ecosystem is
+     protected (e.g., national parks, wildlife sanctuaries, biosphere reserves, sacred groves). In ex situ
+     conservation, threatened animals and plants are taken out of their natural habitat and protected in
+      special settings (e.g., zoological parks, botanical gardens, wildlife safari parks, seed banks).
+     Cryopreservation preserves gametes of threatened species in a viable and fertile condition for long
+      periods. These can later be fertilised in vitro, and plants can be propagated by tissue culture.
+
+
+
+
+
+                                                    42

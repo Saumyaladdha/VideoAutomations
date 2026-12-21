@@ -1,0 +1,859 @@
+{
+ "id": "c12-bst-nature-of-mgmt-02",
+ "class": 12,
+ "subject": "Business Studies",
+ "chapter": "Nature and Significance of Management",
+ "topic": "Objectives of management",
+ "title": "Objectives in a startup case",
+ "marks": 3,
+ "pattern": "identify-from-case",
+ "format": "case",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "real-life",
+  "opening": "draw-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "recap-trap"
+ },
+ "question": {
+  "source": {
+   "text": "Two ambitious friends, Sana and Mihir, having passion for creating innovative software applications, established a tech startup named 'Quick Solutions'. Their software was developed in such a way that it caters to the needs of all sections. Since its inception, 'Quick Solutions' [[surv|was earning enough revenue to cover the costs]]. They faced countless challenges from competing with large and well-established companies. But they learned from their mistakes and continuously improved their product. Slowly, their software gained recognition for its quality and uniqueness and the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise. Within two years, [[cust|the customer base increased manifold]]. Now, Sana and Mihir decided to make additional capital investment and hired more employees. They invested in research and development and expanded their product line to meet emerging market demands. 'Quick Solutions' ultimately became the industry leader because of the tireless efforts of Sana and Mihir."
+  },
+  "text": "[[ql|Quoting lines]], identify and state [[obj|the objectives of management]] discussed in the above case which 'Quick Solutions' seeks to achieve."
+ },
+ "hook": {
+  "title": "Class 12 · Nature and Significance of Management · 3 marks",
+  "text": "Two friends, one startup, two years. Watch their story and catch three objectives of management, each with its line."
+ },
+ "intro": [
+  {
+   "hi": "Ek small software startup, do saal ki story, aur usme management ke teen objectives.",
+   "dev": "एक स्मॉल सॉफ़्टवेयर स्टार्टअप, दो साल की स्टोरी, और उसमें मैनेजमेंट के तीन ऑब्जेक्टिव्स।",
+   "en": "A small software startup, a two-year story, and in it three objectives of management."
+  },
+  {
+   "hi": "Picture dekho, khud choose karo, aur har objective ko uski line ke saath pakdo.",
+   "dev": "पिक्चर देखो, ख़ुद चूज़ करो, और हर ऑब्जेक्टिव को उसकी लाइन के साथ पकड़ो।",
+   "en": "Watch the picture, choose for yourself, and catch each objective with its line."
+  }
+ ],
+ "figures": {
+  "story": "<svg viewBox=\"0 0 400 216\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Story strip: Sana and Mihir start Quick Solutions; slowly revenue rises above costs; two years on, more staff, products and customers\"><g data-p=\"gl1\"><rect class=\"hi glow\" x=\"5\" y=\"3\" width=\"130\" height=\"182\" rx=\"12\" opacity=\".55\"/></g><g data-p=\"gl2\"><rect class=\"hi glow\" x=\"135\" y=\"3\" width=\"130\" height=\"182\" rx=\"12\" opacity=\".55\"/></g><g data-p=\"gl3\"><rect class=\"hi glow\" x=\"265\" y=\"3\" width=\"130\" height=\"182\" rx=\"12\" opacity=\".55\"/></g><g data-p=\"f1\" data-pick=\"p1\"><rect class=\"ln thin\" x=\"8\" y=\"6\" width=\"124\" height=\"176\" rx=\"10\" fill=\"#fff\"/><text class=\"lb sm b\" x=\"70\" y=\"25\" text-anchor=\"middle\">Day 1</text><path class=\"ln thin\" d=\"M16 101H124\"/><rect x=\"8\" y=\"6\" width=\"124\" height=\"176\" fill=\"transparent\"/></g><g data-p=\"f2\" data-pick=\"p2\"><rect class=\"ln thin\" x=\"138\" y=\"6\" width=\"124\" height=\"176\" rx=\"10\" fill=\"#fff\"/><text class=\"lb sm\" x=\"200\" y=\"25\" text-anchor=\"middle\">Slowly</text><path class=\"ln thin\" d=\"M146 101H254\"/><rect x=\"138\" y=\"6\" width=\"124\" height=\"176\" fill=\"transparent\"/></g><g data-p=\"f3\" data-pick=\"p3\"><rect class=\"ln thin\" x=\"268\" y=\"6\" width=\"124\" height=\"176\" rx=\"10\" fill=\"#fff\"/><text class=\"lb sm\" x=\"330\" y=\"25\" text-anchor=\"middle\">2 years on</text><path class=\"ln thin\" d=\"M276 101H384\"/><rect x=\"268\" y=\"6\" width=\"124\" height=\"176\" fill=\"transparent\"/></g><g data-p=\"sana\"><path class=\"ln s1 f1\" d=\"M28 74.6V65.6Q28 55.2 42 55.2Q56 55.2 56 65.6V74.6Z\"/><circle cx=\"42\" cy=\"44\" r=\"9\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M29.4 64.7h25.2l4.5 10.8h-34.2Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><text class=\"lb sm t1\" x=\"42\" y=\"93\" text-anchor=\"middle\">Sana</text></g><g data-p=\"mihir\"><path class=\"ln s2 f2\" d=\"M84 74.6V65.6Q84 55.2 98 55.2Q112 55.2 112 65.6V74.6Z\"/><circle cx=\"98\" cy=\"44\" r=\"9\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M85.4 64.7h25.2l4.5 10.8h-34.2Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><text class=\"lb sm t2\" x=\"98\" y=\"93\" text-anchor=\"middle\">Mihir</text></g><g data-p=\"bars1\"><text class=\"lb sm t3\" x=\"16\" y=\"124\">Revenue</text><rect class=\"ln s3 f3\" x=\"72\" y=\"112\" width=\"38\" height=\"14\" rx=\"3\"/><text class=\"lb sm t4\" x=\"16\" y=\"150\">Costs</text><rect class=\"ln s4 f4\" x=\"72\" y=\"138\" width=\"38\" height=\"14\" rx=\"3\"/><path class=\"ln thin dash\" d=\"M110 106V158\"/></g><g data-p=\"duo2\"><path class=\"ln s1 f1\" d=\"M158.1 74.6V65.6Q158.1 55.2 172 55.2Q185.9 55.2 185.9 65.6V74.6Z\"/><circle cx=\"172\" cy=\"44\" r=\"9\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M159.4 64.7h25.2l4.5 10.8h-34.2Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><path class=\"ln s2 f2\" d=\"M214.1 74.6V65.6Q214.1 55.2 228 55.2Q241.9 55.2 241.9 65.6V74.6Z\"/><circle cx=\"228\" cy=\"44\" r=\"9\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M215.4 64.7h25.2l4.5 10.8h-34.2Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/></g><g data-p=\"bars2\"><text class=\"lb sm t3\" x=\"146\" y=\"124\">Revenue</text><rect class=\"ln s3 f3\" x=\"202\" y=\"112\" width=\"38\" height=\"14\" rx=\"3\"/><rect class=\"ln s7 f7\" x=\"240\" y=\"112\" width=\"16\" height=\"14\" rx=\"3\"/><text class=\"lb sm t4\" x=\"146\" y=\"150\">Costs</text><rect class=\"ln s4 f4\" x=\"202\" y=\"138\" width=\"38\" height=\"14\" rx=\"3\"/></g><g data-p=\"team3\"><path class=\"ln s1 f1\" d=\"M276.4 71.5V64Q276.4 55.4 288 55.4Q299.6 55.4 299.6 64V71.5Z\"/><circle cx=\"288\" cy=\"46\" r=\"7.5\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M277.5 63.2h21l3.8 9h-28.5Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><path class=\"ln s2 f2\" d=\"M303.4 71.5V64Q303.4 55.4 315 55.4Q326.6 55.4 326.6 64V71.5Z\"/><circle cx=\"315\" cy=\"46\" r=\"7.5\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M304.5 63.2h21l3.8 9h-28.5Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><path class=\"ln s5 f5\" d=\"M333.4 71.5V64Q333.4 55.4 345 55.4Q356.6 55.4 356.6 64V71.5Z\"/><circle cx=\"345\" cy=\"46\" r=\"7.5\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M334.5 63.2h21l3.8 9h-28.5Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><path class=\"ln s5 f5\" d=\"M360.4 71.5V64Q360.4 55.4 372 55.4Q383.6 55.4 383.6 64V71.5Z\"/><circle cx=\"372\" cy=\"46\" r=\"7.5\" fill=\"#f2c7a1\" stroke=\"#2b3a67\" stroke-width=\"1.6\"/><path d=\"M361.5 63.2h21l3.8 9h-28.5Z\" fill=\"#8a93a8\" stroke=\"#2b3a67\" stroke-width=\"1.2\"/><text class=\"lb sm t5\" x=\"358\" y=\"93\" text-anchor=\"middle\">+ staff</text></g><g data-p=\"prod3\"><rect class=\"ln s5 f5\" x=\"278\" y=\"110\" width=\"14\" height=\"14\" rx=\"2\"/><rect class=\"ln s5 f5\" x=\"296\" y=\"110\" width=\"14\" height=\"14\" rx=\"2\"/><rect class=\"ln s5 f5\" x=\"314\" y=\"110\" width=\"14\" height=\"14\" rx=\"2\"/><text class=\"lb sm t5\" x=\"334\" y=\"123\">products</text></g><g data-p=\"cust3\"><circle class=\"ln thin s5 f5\" cx=\"280\" cy=\"148\" r=\"4\"/><circle class=\"ln thin s5 f5\" cx=\"289\" cy=\"142\" r=\"4\"/><circle class=\"ln thin s5 f5\" cx=\"298\" cy=\"148\" r=\"4\"/><circle class=\"ln thin s5 f5\" cx=\"307\" cy=\"142\" r=\"4\"/><path class=\"ln s5\" d=\"M316 156V134m-5 6l5-6l5 6\"/><text class=\"lb sm t5\" x=\"325\" y=\"152\">customers</text></g><g data-p=\"lab1\"><rect class=\"hi\" x=\"25.2\" y=\"188\" width=\"89.6\" height=\"24\" rx=\"6\"/><text class=\"lb b\" x=\"70\" y=\"206\" text-anchor=\"middle\">Survival</text></g><g data-p=\"lab2\"><rect class=\"hi\" x=\"164.4\" y=\"188\" width=\"71.2\" height=\"24\" rx=\"6\"/><text class=\"lb b\" x=\"200\" y=\"206\" text-anchor=\"middle\">Profit</text></g><g data-p=\"lab3\"><rect class=\"hi\" x=\"294.4\" y=\"188\" width=\"71.2\" height=\"24\" rx=\"6\"/><text class=\"lb b\" x=\"330\" y=\"206\" text-anchor=\"middle\">Growth</text></g><path data-p=\"f2\" class=\"ln s6\" d=\"M133 70h5m-3-3l3 3l-3 3\"/><path data-p=\"f3\" class=\"ln s6\" d=\"M263 70h5m-3-3l3 3l-3 3\"/></svg>"
+ },
+ "sections": [
+  {
+   "id": "case",
+   "title": "The case",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "The story in pictures",
+     "say": [
+      {
+       "hi": "Do friends, Sana aur Mihir, ne ek software startup khola, Quick Solutions.",
+       "dev": "दो फ़्रेंड्स, सना और मिहिर, ने एक सॉफ़्टवेयर स्टार्टअप खोला, क्विक सॉल्यूशंस।",
+       "en": "Two friends, Sana and Mihir, started a software startup, Quick Solutions."
+      },
+      {
+       "hi": "Pehle revenue aur costs equal, phir software chal nikla aur revenue costs se upar gaya.",
+       "dev": "पहले रेवेन्यू और कॉस्ट्स इक्वल, फिर सॉफ़्टवेयर चल निकला और रेवेन्यू कॉस्ट्स से ऊपर गया।",
+       "en": "First revenue and costs were level; then the software took off and the revenue rose above the costs."
+      },
+      {
+       "hi": "Do saal me customers many times badhe, naye log aaye, aur naye products bhi.",
+       "dev": "दो साल में कस्टमर्स मेनी टाइम्स बढ़े, नए लोग आए, और नए प्रोडक्ट्स भी।",
+       "en": "In two years the customers grew many times over, new people joined, and new products came too."
+      },
+      {
+       "hi": "Aur hamara kaam ye hai: is story me management ke objectives pakdo, har ek ke saath case ki apni line.",
+       "dev": "और हमारा काम ये है, इस स्टोरी में मैनेजमेंट के ऑब्जेक्टिव्स पकड़ो, हर एक के साथ केस की अपनी लाइन।",
+       "en": "And here's our job: catch the objectives of management in this story, each with the case's own line."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "story"
+      },
+      {
+       "at": 0.02,
+       "type": "show",
+       "ids": [
+        "f1"
+       ]
+      },
+      {
+       "at": 0.08,
+       "type": "show",
+       "ids": [
+        "sana"
+       ]
+      },
+      {
+       "at": 0.14,
+       "type": "show",
+       "ids": [
+        "mihir"
+       ]
+      },
+      {
+       "at": 0.6,
+       "type": "question"
+      },
+      {
+       "at": 1.3,
+       "type": "show",
+       "ids": [
+        "bars1"
+       ]
+      },
+      {
+       "at": 1.6,
+       "type": "show",
+       "ids": [
+        "f2",
+        "duo2"
+       ]
+      },
+      {
+       "at": 1.85,
+       "type": "show",
+       "ids": [
+        "bars2"
+       ]
+      },
+      {
+       "at": 2.2,
+       "type": "show",
+       "ids": [
+        "f3",
+        "cust3"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "mark",
+       "target": "cust",
+       "style": "highlight"
+      },
+      {
+       "at": 2.55,
+       "type": "show",
+       "ids": [
+        "team3"
+       ]
+      },
+      {
+       "at": 2.85,
+       "type": "show",
+       "ids": [
+        "prod3"
+       ]
+      },
+      {
+       "at": 3.49,
+       "type": "mark",
+       "target": "obj",
+       "style": "highlight"
+      },
+      {
+       "at": 3.82,
+       "type": "mark",
+       "target": "ql",
+       "style": "highlight"
+      },
+      {
+       "at": 3.95,
+       "type": "write",
+       "color": "navy",
+       "text": "Quoting lines = case's exact words in \" \""
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Find the moment",
+     "say": [
+      {
+       "hi": "Board par ye line dekho.",
+       "dev": "बोर्ड पर ये लाइन देखो।",
+       "en": "Look at this line on the board."
+      },
+      {
+       "hi": "Since its inception, matlab Day 1 se, to ye line pehli picture ki hai, jahan revenue aur costs ki bars equal hain.",
+       "dev": "सिन्स इट्स इन्सेप्शन, मतलब डे वन से, तो ये लाइन पहली पिक्चर की है, जहाँ रेवेन्यू और कॉस्ट्स की बार्स इक्वल हैं।",
+       "en": "'Since its inception' means from Day 1, so this line goes with the first picture, where the revenue and costs bars are equal."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.3,
+       "type": "mark",
+       "target": "surv",
+       "style": "underline"
+      },
+      {
+       "at": 0.5,
+       "type": "write",
+       "wrap": true,
+       "color": "navy",
+       "text": "\"Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs.\""
+      },
+      {
+       "at": 1.43,
+       "type": "pulse",
+       "ids": [
+        "f1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s03",
+     "title": "Name the first picture",
+     "say": [
+      {
+       "hi": "Yaad hai, NCERT me organisation ke teen objectives hain: survival, profit aur growth.",
+       "dev": "याद है, एन सी ई आर टी में ऑर्गनाइज़ेशन के तीन ऑब्जेक्टिव्स हैं, सर्वाइवल, प्रॉफ़िट और ग्रोथ।",
+       "en": "Remember, NCERT gives an organisation three objectives: survival, profit and growth."
+      },
+      {
+       "hi": "To batao, equal bars wali ye line kaunsa objective dikhati hai?",
+       "dev": "तो बताओ, इक्वल बार्स वाली ये लाइन कौन सा ऑब्जेक्टिव दिखाती है?",
+       "en": "So tell me, which objective does this line with the equal bars show?"
+      }
+     ],
+     "board": [
+      {
+       "at": 1.38,
+       "type": "pulse",
+       "ids": [
+        "bars1"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "device": "confidence-bet",
+      "prompt": "Which objective does this line show?",
+      "xp": 10,
+      "sure_say": [
+       {
+        "hi": "Itne sure the, aur yahi line sabse zyada bachchon ko phasati hai.",
+        "dev": "इतने श्योर थे, और यही लाइन सबसे ज़्यादा बच्चों को फँसाती है।",
+        "en": "You were so sure, and this is the very line that traps most students."
+       }
+      ],
+      "options": [
+       {
+        "v": "profit",
+        "t": "Profit",
+        "say": [
+         {
+          "hi": "Revenue aur costs padhte hi profit dimaag me aata hai, ye natural hai.",
+          "dev": "रेवेन्यू और कॉस्ट्स पढ़ते ही प्रॉफ़िट दिमाग़ में आता है, ये नैचुरल है।",
+          "en": "Read revenue and costs, and profit comes to mind; that's natural."
+         },
+         {
+          "hi": "Par dekho, kya line kehti hai ki costs ke baad kuch bacha bhi, phir socho.",
+          "dev": "पर देखो, क्या लाइन कहती है कि कॉस्ट्स के बाद कुछ बचा भी, फिर सोचो।",
+          "en": "But look, does the line say anything was left after the costs; think again."
+         }
+        ]
+       },
+       {
+        "v": "survival",
+        "t": "Survival",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi socha!",
+          "dev": "सही सोचा!",
+          "en": "Well thought!"
+         },
+         {
+          "hi": "Revenue se bas costs cover ho rahi hain, profit ki koi baat nahi, to business chalta reh sakta hai, aur yahi survival hai.",
+          "dev": "रेवेन्यू से बस कॉस्ट्स कवर हो रही हैं, प्रॉफ़िट की कोई बात नहीं, तो बिज़नेस चलता रह सकता है, और यही सर्वाइवल है।",
+          "en": "The revenue just covers the costs, with no mention of profit, so the business can keep going: that's survival."
+         }
+        ]
+       },
+       {
+        "v": "growth",
+        "t": "Growth",
+        "say": [
+         {
+          "hi": "Growth tab hoti hai jab business pehle se bada ho jaaye.",
+          "dev": "ग्रोथ तब होती है, जब बिज़नेस पहले से बड़ा हो जाए।",
+          "en": "Growth is when the business becomes bigger than before."
+         },
+         {
+          "hi": "Ye line to business ke bilkul start ki baat kar rahi hai, phir socho.",
+          "dev": "ये लाइन तो बिज़नेस के बिल्कुल स्टार्ट की बात कर रही है, फिर सोचो।",
+          "en": "This line is about the very start of the business; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Line me dekho, kya ye costs ke baad bache hue paison ki baat karti hai?",
+        "dev": "लाइन में देखो, क्या ये कॉस्ट्स के बाद बचे हुए पैसों की बात करती है?",
+        "en": "Look at the line: does it talk about money left over after the costs?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "copy",
+   "title": "Start the copy",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Who gets the mark",
+     "say": [
+      {
+       "hi": "To survival mil gaya, ab copy shuru karo: pehli line me likho ki case me management ke teen organisational objectives hain, survival, profit aur growth.",
+       "dev": "तो सर्वाइवल मिल गया, अब कॉपी शुरू करो, पहली लाइन में लिखो कि केस में मैनेजमेंट के तीन ऑर्गनाइज़ेशनल ऑब्जेक्टिव्स हैं, सर्वाइवल, प्रॉफ़िट और ग्रोथ।",
+       "en": "So we have survival; now start the copy: in the first line write that the case shows the three organisational objectives of management, survival, profit and growth."
+      },
+      {
+       "hi": "Ab point one ke liye do students, Riya aur Aman, ne ye likha.",
+       "dev": "अब पॉइंट वन के लिए दो स्टूडेंट्स, रिया और अमन, ने ये लिखा।",
+       "en": "Now, for point one, two students, Riya and Aman, wrote this."
+      },
+      {
+       "hi": "Poora ek mark kisko milega?",
+       "dev": "पूरा एक मार्क किसको मिलेगा?",
+       "en": "Who gets the full one mark?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "story",
+       "size": "s"
+      },
+      {
+       "at": 0.12,
+       "type": "show",
+       "ids": [
+        "lab1"
+       ]
+      },
+      {
+       "at": 0.3,
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "The case shows the three **organisational objectives** of management: survival, profit and growth."
+      },
+      {
+       "at": 1.58,
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "1) Survival",
+          "It covered its costs."
+         ]
+        },
+        {
+         "name": "Aman",
+         "lines": [
+          "1) Survival",
+          "\"... earning enough",
+          "revenue to cover",
+          "the costs.\"",
+          "So it can go on."
+         ]
+        }
+       ]
+      },
+      {
+       "at": "ok:1.28",
+       "type": "point",
+       "n": "1)",
+       "head": "Survival",
+       "quote": "Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs.",
+       "text": "Management must earn enough revenue to cover costs so that the business continues to exist.",
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Who gets the full mark for point 1?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya",
+        "say": [
+         {
+          "hi": "Riya ki baat sahi hai, par question kehta hai quoting lines, aur uski copy me case ki line kahan hai, phir socho.",
+          "dev": "रिया की बात सही है, पर क्वेश्चन कहता है कोटिंग लाइन्स, और उसकी कॉपी में केस की लाइन कहाँ है, फिर सोचो।",
+          "en": "Riya's idea is right, but the question says quoting lines, and her copy has no line from the case; think again."
+         }
+        ]
+       },
+       {
+        "v": "aman",
+        "t": "Aman",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi, Aman ne case ki line quotation marks me di, Riya ne sirf apne words likhe.",
+          "dev": "एकदम सही, अमन ने केस की लाइन कोटेशन मार्क्स में दी, रिया ने सिर्फ़ अपने वर्ड्स लिखे।",
+          "en": "Exactly right: Aman gave the case's line in quotation marks, while Riya wrote only her own words."
+         },
+         {
+          "hi": "To point one me teen cheezein: heading Survival, wahi line word for word, aur ek sentence ki management ko itna revenue kamana hai ki costs cover hon aur business chalta rahe.",
+          "dev": "तो पॉइंट वन में तीन चीज़ें, हेडिंग सर्वाइवल, वही लाइन वर्ड फ़ॉर वर्ड, और एक सेंटेंस कि मैनेजमेंट को इतना रेवेन्यू कमाना है कि कॉस्ट्स कवर हों और बिज़नेस चलता रहे।",
+          "en": "So point one has three things: the heading Survival, that line word for word, and one sentence: management must earn enough revenue to cover costs so the business keeps going."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "Both",
+        "say": [
+         {
+          "hi": "Dono ki heading ek hai, par ek copy me case ki line hai hi nahi, phir socho.",
+          "dev": "दोनों की हेडिंग एक है, पर एक कॉपी में केस की लाइन है ही नहीं, फिर सोचो।",
+          "en": "Both have the same heading, but one copy has no line from the case at all; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Question ke pehle do words yaad karo: Quoting lines.",
+        "dev": "क्वेश्चन के पहले दो वर्ड्स याद करो: कोटिंग लाइन्स।",
+        "en": "Remember the first two words of the question: Quoting lines."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "Points 2 and 3",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "Where the next line goes",
+     "say": [
+      {
+       "hi": "Ab doosri picture dekho: software ko recognition mila aur company ne profits banane shuru kiye.",
+       "dev": "अब दूसरी पिक्चर देखो: सॉफ़्टवेयर को रिकग्निशन मिला और कंपनी ने प्रॉफ़िट्स बनाने शुरू किए।",
+       "en": "Now look at the second picture: the software gained recognition and the company started making profits."
+      },
+      {
+       "hi": "Par ruko, isse theek agli line dekho, jo board par likhi hai.",
+       "dev": "पर रुको, इससे ठीक अगली लाइन देखो, जो बोर्ड पर लिखी है।",
+       "en": "But wait, look at the very next line; it's written on the board."
+      },
+      {
+       "hi": "Ye line 'It' se shuru hoti hai, to batao, ise kis objective ke neeche likhoge?",
+       "dev": "ये लाइन, इट, से शुरू होती है, तो बताओ, इसे किस ऑब्जेक्टिव के नीचे लिखोगे?",
+       "en": "This line begins with 'It', so tell me: under which objective will you write it?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "story"
+      },
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "gl2"
+       ]
+      },
+      {
+       "at": 0.6,
+       "type": "pulse",
+       "ids": [
+        "bars2"
+       ]
+      },
+      {
+       "at": 1.34,
+       "type": "write",
+       "wrap": true,
+       "color": "navy",
+       "text": "\"It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise.\""
+      },
+      {
+       "at": "ok:1.3",
+       "type": "point",
+       "n": "2)",
+       "head": "Profit",
+       "quote": "... the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise.",
+       "text": "Profit covers costs and risks and gives an incentive to carry on the business.",
+       "mark": "1"
+      },
+      {
+       "at": 2.3,
+       "type": "pulse",
+       "ids": [
+        "bars2"
+       ]
+      },
+      {
+       "at": "ans",
+       "type": "swap",
+       "hide": [
+        "gl2"
+       ],
+       "show": [
+        "lab2"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "next-step",
+      "prompt": "\"It was a big incentive for Sana and Mihir ...\" Which objective?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "personal",
+        "t": "Personal",
+        "say": [
+         {
+          "hi": "Sana aur Mihir ke naam dekhkar ye personal lagta hai, par personal objective employees ki needs ke baare me hota hai.",
+          "dev": "सना और मिहिर के नाम देखकर ये पर्सनल लगता है, पर पर्सनल ऑब्जेक्टिव, एम्प्लॉईज़ की नीड्स के बारे में होता है।",
+          "en": "Seeing the names of Sana and Mihir it looks personal, but a personal objective is about the needs of employees."
+         },
+         {
+          "hi": "Dekho, yahan 'It' kis cheez ke liye aaya hai, phir socho.",
+          "dev": "देखो, यहाँ, इट, किस चीज़ के लिए आया है, फिर सोचो।",
+          "en": "See what 'It' stands for here; think again."
+         }
+        ]
+       },
+       {
+        "v": "survival",
+        "t": "Survival",
+        "say": [
+         {
+          "hi": "Continued operation padhkar survival yaad aaya, par survival wali line costs cover karne ki thi.",
+          "dev": "कंटिन्यूड ऑपरेशन पढ़कर सर्वाइवल याद आया, पर सर्वाइवल वाली लाइन, कॉस्ट्स कवर करने की थी।",
+          "en": "Continued operation reminded you of survival, but the survival line was about covering costs."
+         },
+         {
+          "hi": "Yahan incentive kise kaha gaya hai, ye dekho, phir socho.",
+          "dev": "यहाँ इंसेंटिव किसे कहा गया है, ये देखो, फिर सोचो।",
+          "en": "See what is called an incentive here; think again."
+         }
+        ]
+       },
+       {
+        "v": "profit",
+        "t": "Profit",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ye hui na baat!",
+          "dev": "ये हुई ना बात!",
+          "en": "That's the one!"
+         },
+         {
+          "hi": "'It' ka matlab hai making profits, isliye ye line Profit ke quote ke andar hi jaayegi.",
+          "dev": "इट, का मतलब है मेकिंग प्रॉफ़िट्स, इसलिए ये लाइन प्रॉफ़िट के कोट के अंदर ही जाएगी।",
+          "en": "'It' means making profits, so this line goes inside the Profit quote itself."
+         },
+         {
+          "hi": "Aur neeche likho ki profit costs aur risks cover karta hai, aur business chalate rehne ka incentive deta hai.",
+          "dev": "और नीचे लिखो कि प्रॉफ़िट कॉस्ट्स और रिस्क्स कवर करता है, और बिज़नेस चलाते रहने का इंसेंटिव देता है।",
+          "en": "And below it, write that profit covers costs and risks and gives the incentive to keep the business going."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "Proof of growth",
+     "say": [
+      {
+       "hi": "Ab teesri picture: do saal me business pehle se bada ho gaya, yahi growth hai.",
+       "dev": "अब तीसरी पिक्चर: दो साल में बिज़नेस पहले से बड़ा हो गया, यही ग्रोथ है।",
+       "en": "Now the third picture: in two years the business became bigger than before, and that is growth."
+      },
+      {
+       "hi": "Dhyan rakho, is story me kai achhi baatein hain, par har achhi baat growth nahi hoti.",
+       "dev": "ध्यान रखो, इस स्टोरी में कई अच्छी बातें हैं, पर हर अच्छी बात ग्रोथ नहीं होती।",
+       "en": "Be careful: the story says many good things, but not every good thing is growth."
+      },
+      {
+       "hi": "To batao, Growth ke liye in me se kaunsi line quote karoge?",
+       "dev": "तो बताओ, ग्रोथ के लिए इन में से कौनसी लाइन कोट करोगे?",
+       "en": "So tell me: which of these lines will you quote for Growth?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "gl3"
+       ]
+      },
+      {
+       "at": 0.55,
+       "type": "pulse",
+       "ids": [
+        "team3"
+       ]
+      },
+      {
+       "at": 0.8,
+       "type": "pulse",
+       "ids": [
+        "cust3"
+       ]
+      },
+      {
+       "at": 1.5,
+       "type": "pulse",
+       "ids": [
+        "f2"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "pulse",
+       "ids": [
+        "f3"
+       ]
+      },
+      {
+       "at": "ans",
+       "type": "swap",
+       "hide": [
+        "gl3"
+       ],
+       "show": [
+        "lab3"
+       ]
+      },
+      {
+       "at": "ans",
+       "type": "pulse",
+       "ids": [
+        "team3"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "Which line will you quote for Growth?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "capital",
+        "t": "“decided to make additional capital investment and hired more employees”",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Kya baat hai!",
+          "dev": "क्या बात है!",
+          "en": "Well done!"
+         },
+         {
+          "hi": "Additional capital laga aur more employees aaye, dono count ho sakte hain, aur yahi growth hai.",
+          "dev": "एडिशनल कैपिटल लगा और मोर एम्प्लॉईज़ आए, दोनों काउंट हो सकते हैं, और यही ग्रोथ है।",
+          "en": "Additional capital went in and more employees came, both can be counted, and that is growth."
+         }
+        ]
+       },
+       {
+        "v": "improved",
+        "t": "“learned from their mistakes and continuously improved their product”",
+        "say": [
+         {
+          "hi": "Product better hua, ye achhi baat hai, par better product ka matlab bada business nahi hota.",
+          "dev": "प्रोडक्ट बेटर हुआ, ये अच्छी बात है, पर बेटर प्रोडक्ट का मतलब बड़ा बिज़नेस नहीं होता।",
+          "en": "The product became better, which is good, but a better product does not mean a bigger business."
+         },
+         {
+          "hi": "Aisi line dekho jisme kuch aisa increase hua ho jo count ho sake, phir socho.",
+          "dev": "ऐसी लाइन देखो, जिसमें कुछ ऐसा इंक्रीज़ हुआ हो जो काउंट हो सके, फिर सोचो।",
+          "en": "Look for a line where something that can be counted has increased; think again."
+         }
+        ]
+       },
+       {
+        "v": "sections",
+        "t": "“developed in such a way that it caters to the needs of all sections”",
+        "say": [
+         {
+          "hi": "Ye line batati hai ki software shuru se kaise design kiya gaya tha.",
+          "dev": "ये लाइन बताती है, कि सॉफ़्टवेयर शुरू से कैसे डिज़ाइन किया गया था।",
+          "en": "This line tells how the software was designed from the start."
+         },
+         {
+          "hi": "Kya is line me kuch increase hua hai, phir socho.",
+          "dev": "क्या इस लाइन में कुछ इंक्रीज़ हुआ है, फिर सोचो।",
+          "en": "Has anything increased in this line; think again."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s07",
+     "title": "Point 3: Growth",
+     "say": [
+      {
+       "hi": "Case ki agli line ek aur proof deti hai: expanded their product line.",
+       "dev": "केस की अगली लाइन एक और प्रूफ़ देती है: एक्सपैंडेड देयर प्रोडक्ट लाइन।",
+       "en": "The next line of the case gives one more proof: expanded their product line."
+      },
+      {
+       "hi": "Heading Growth likho, dono pieces ek hi quote me jodo, aur jahan words chhode hain wahan teen dots lagao.",
+       "dev": "हेडिंग ग्रोथ लिखो, दोनों पीसेज़ एक ही कोट में जोड़ो, और जहाँ वर्ड्स छोड़े हैं, वहाँ तीन डॉट्स लगाओ।",
+       "en": "Write the heading Growth, join both pieces in one quote, and put three dots wherever words are skipped."
+      },
+      {
+       "hi": "Aur neeche ek line: growth, yaani more capital, employees, products aur customers, batati hai ki business long term me successful hai.",
+       "dev": "और नीचे एक लाइन, ग्रोथ, यानी मोर कैपिटल, एम्प्लॉईज़, प्रोडक्ट्स और कस्टमर्स, बताती है कि बिज़नेस लॉन्ग टर्म में सक्सेसफ़ुल है।",
+       "en": "And below it one line: growth, meaning more capital, employees, products and customers, shows the business is successful in the long run."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.75,
+       "type": "pulse",
+       "ids": [
+        "prod3"
+       ]
+      },
+      {
+       "at": 1.1,
+       "type": "point",
+       "n": "3)",
+       "head": "Growth",
+       "quote": "... decided to make additional capital investment and hired more employees ... expanded their product line ...",
+       "text": "Growth (more capital, employees, products, customers) shows the long-term success of the business.",
+       "mark": "1"
+      },
+      {
+       "at": 1.7,
+       "type": "pulse",
+       "ids": [
+        "f3"
+       ]
+      },
+      {
+       "at": 2.36,
+       "type": "pulse",
+       "ids": [
+        "team3"
+       ]
+      },
+      {
+       "at": 2.46,
+       "type": "pulse",
+       "ids": [
+        "prod3"
+       ]
+      },
+      {
+       "at": 2.57,
+       "type": "pulse",
+       "ids": [
+        "cust3"
+       ]
+      },
+      {
+       "at": 2.89,
+       "type": "pulse",
+       "ids": [
+        "lab1",
+        "lab2",
+        "lab3"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Quoting lines: the case's exact words",
+  "Covers costs only = Survival, not Profit",
+  "Each point: heading, quote, one sentence"
+ ],
+ "words": [
+  [
+   "inception",
+   "The start of the business.",
+   "The company covered its costs from the very start."
+  ],
+  [
+   "revenue",
+   "Money that comes in from sales.",
+   "Here it was just enough to cover the costs."
+  ],
+  [
+   "incentive",
+   "Something that encourages you to keep going.",
+   "It kept Sana and Mihir running the enterprise."
+  ],
+  [
+   "manifold",
+   "Many times over.",
+   "The customer base became many times bigger."
+  ],
+  [
+   "capital investment",
+   "Money put into the business for the long term.",
+   "Sana and Mihir put in more of it after two years."
+  ],
+  [
+   "product line",
+   "The set of products a company sells.",
+   "They added new products to it."
+  ]
+ ],
+ "end": {
+  "title": "Three objectives, each with its line",
+  "card": "Cover costs = Survival, not Profit.",
+  "say": [
+   {
+    "hi": "Survival, profit aur growth, teeno ka saboot case ki apni lines me tha.",
+    "dev": "सर्वाइवल, प्रॉफ़िट और ग्रोथ, तीनों का सबूत केस की अपनी लाइन्स में था।",
+    "en": "Survival, profit and growth: the proof of all three was in the case's own lines."
+   },
+   {
+    "hi": "Yaad rakho, jo revenue sirf costs cover kare wo survival hai, profit to costs ke upar shuru hota hai.",
+    "dev": "याद रखो, जो रेवेन्यू सिर्फ़ कॉस्ट्स कवर करे वो सर्वाइवल है, प्रॉफ़िट तो कॉस्ट्स के ऊपर शुरू होता है।",
+    "en": "Remember: revenue that only covers costs is survival; profit begins above the costs."
+   }
+  ],
+  "remember_at": [
+   0.6,
+   1.3,
+   1.8
+  ]
+ }
+}

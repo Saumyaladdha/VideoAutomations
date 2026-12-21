@@ -1,0 +1,39 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "errors": [],
+ "warnings": [
+  "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
+  "scene s07: about 16 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "scene s09: about 13 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "scene s10: about 11 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s04",
+   "pick"
+  ],
+  [
+   "s06",
+   "tiles"
+  ],
+  [
+   "s07",
+   "two"
+  ],
+  [
+   "s08",
+   "mcq"
+  ],
+  [
+   "s09",
+   "circuit"
+  ],
+  [
+   "s10",
+   "order"
+  ]
+ ],
+ "pattern": "T T T A:pick T A:tiles A:two A:mcq A:circuit A:order",
+ "speech_minutes": 7.2,
+ "clips": 30
+}

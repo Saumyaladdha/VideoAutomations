@@ -1,0 +1,419 @@
+{
+ "business-studies": {
+  "slug": "business-studies",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-bst-nature-of-mgmt-01",
+    "chapter": "Nature and Significance of Management",
+    "marks": 1,
+    "pattern": "situation-application",
+    "format": "mcq",
+    "challenge": "A 1-mark copy whose two reasoning sentences are each far longer than one board line; the mark sits only on the answer line; the ₹ figures (₹ 12,00,000 and ₹ 2,00,000) are clues, not a sum; case, reasoning and one or two asks must fit in about 100 seconds.",
+    "needs_figure": "none"
+   },
+   {
+    "lesson_id": "c12-bst-nature-of-mgmt-02",
+    "chapter": "Nature and Significance of Management",
+    "marks": 3,
+    "pattern": "identify-from-case",
+    "format": "case",
+    "challenge": "Hard to show on purpose: a 159-word case as the question card on a phone, and three quotes of 13 to 22 words that the student must find in it and that must then sit inside the points. Two quotes are cut with '...' and one joins two separate sentences, so it cannot be one tappable piece. The card scrolls away while the points are written.",
+    "needs_figure": "none"
+   },
+   {
+    "lesson_id": "c12-bst-nature-of-mgmt-03",
+    "chapter": "Nature and Significance of Management",
+    "marks": 6,
+    "pattern": "definition-or-statement",
+    "format": "points",
+    "challenge": "Hard to show on purpose: three headed points of 2 marks, each 57 to 66 words (326 to 403 characters), but a point block holds 200 characters. Each must be split into a point plus wrapped lines without losing the teachers' words. About 185 words of writing, pure recall, with no case to hang asks on.",
+    "needs_figure": "none"
+   }
+  ],
+  "missing_blocks": [
+   "Long point: a point whose body holds 3 to 4 sentences and an 'Example:' line (about 350 to 400 characters, a 2-mark point), written sentence by sentence with reveal and the mark shown when the point is complete. Today the text stops at 200 characters, so a 2-mark point is split into a point plus wrapped write lines.",
+   "Case card that stays reachable: a long case (about 160 words) that can be pinned or re-opened above the copy with the tapped lines kept highlighted, so each quote can be seen against the case while its point is written.",
+   "Long or split quote piece: a tappable piece of the question card that spans a whole sentence, or two separate places joined by '...', and then appears inside the point's quote. Today a [[key|words]] piece is one unbroken run and a long one wraps badly.",
+   "Two-statement check: 'Statement I' and 'Statement II', each with its own True / False stamp, then the option. The assertion-reason format assumes a Link step that these questions do not have.",
+   "Picture from the paper: an image block for an advertisement, a product label or a cartoon printed in a question. Today it can only be described in words on the question card."
+  ],
+  "notes": "Check prints PASS; three lesson folders exist under lessons/business-studies/. The bank has one chapter, so all three picks share it (Q1, Q3, Q6), with ids -01 to -03. No factual error found: Q1's figures recomputed, Q3's quotes matched word for word to the case, all three answers agree with the CBSE schemes in data/pyq-bank. The bank's 6-mark answer is three 2-mark points, not six headed points. pipeline/scripts moved mid-run; the stubs forward and I used them unchanged. The lesson folders already existed one minute before my --make; my run rewrote question.json. playbook.md is still marked provisional and says \"₹ no space\"; the bank prints \"₹ 12,00,000\". The guide is about 3,500 words. \"bank_tag\" (the bank's PYQ year and set) is an extra pick key that pick.py does not carry over."
+ },
+ "maths": {
+  "slug": "maths",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-math-integrals-01",
+    "chapter": "Integrals",
+    "marks": 1,
+    "pattern": "misconception-check",
+    "format": "assertion-reason",
+    "challenge": "Integrals with limits whose integrand is a stacked fraction of roots, three times in a row; the longest line also carries the reason (∵ …) and the tag …(2) and is far wider than one board line; tags (1) and (2) must be seen being added.",
+    "needs_figure": "None"
+   },
+   {
+    "lesson_id": "c12-math-determinants-01",
+    "chapter": "Determinants",
+    "marks": 4,
+    "pattern": "situation-application",
+    "format": "case",
+    "challenge": "Grids everywhere: a 3 × 3 matrix times a column on one line, nine cofactors, adj A, a fraction in front of a 3 × 3 grid, and in the OR path a 3 × 3 product whose cells hold sums. Two 3 × 3 grids on one line are wider than a phone; brackets and determinant bars must not be mixed.",
+    "needs_figure": "None"
+   },
+   {
+    "lesson_id": "c12-math-vectors-01",
+    "chapter": "Vector Algebra",
+    "marks": 2,
+    "pattern": "formula-numerical",
+    "format": "numerical",
+    "challenge": "Every vector needs its arrow or cap, also inside the numerator of a stacked fraction; the longest fraction line (two bracketed vectors over 3) is wider than one board line; the 0 j-cap term appears and then drops out; the 2 must be seen sitting on q, not p.",
+    "needs_figure": "Optional, not in the bank: segment PQ with R at 2:1 from P, computed in Python as a flat line picture."
+   }
+  ],
+  "missing_blocks": [
+   "Aligned-steps block: a chain of '=' lines with the '=' signs lined up, the reason (∵ …) and the tag …(1) set at the right edge, and an automatic break before '=' for lines over 44 characters (28% of the bank's answer lines).",
+   "Evaluated bracket with limits, [F(x)] from a to b: a tall bracket with the lower and upper limit stacked at its right; today the two limits sit side by side as a subscript and a superscript.",
+   "Piecewise brace: one big brace with a row per case and its condition (f(x) = x^4 − 4x^2 + 4 for 0 ≤ x < 3; x^2 + 40 for x ≥ 3).",
+   "Wide matrix line: two 3 × 3 grids, or a 3 × 3 product whose cells hold sums, on one line need an automatic shrink or break; and a way to light up one row and one column for the row-times-column working (the playbook's matrix pad).",
+   "Horizontal distribution table: a table with a row header and more than 5 columns (X = 1 … 6 over P(X)); today it must be turned into two columns.",
+   "Graph block: a coordinate plane built from equations in the lesson (lines, half-plane shading, corner points, area under a curve) where the student can tap a side or corner; today each graph is a hand-scripted SVG, and unbounded regions and true 3-D cannot be shown well.",
+   "Power markup without braces: only a plain whole number is raised after ^ (k^n and A^−1 show the caret); checks.py stops it, but the markup itself could accept letters and signs."
+  ],
+  "notes": "The bank has only 1-mark assertion-reason and unmarked case studies (CBSE: 4 marks), so three different marks cannot come from whole questions. The 2-mark pick is part (iii)(a) of a Vector case study, taken alone with its story; no pick exceeds 4 marks. Step marks are CBSE's split, not the bank's. All three answers recomputed in Python: no wrong number. Bank has no page images for maths; formulas were re-read from the Word XML instead. Guide is 3,179 words (3,673 counting table bars). Profile turns auto-fractions off and makes Given/To find optional. The pipeline folders were reorganised by another process mid-run; the given commands still work."
+ },
+ "biology": {
+  "slug": "biology",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-bio-molecular-basis-01",
+    "chapter": "Molecular Basis of Inheritance",
+    "marks": 1,
+    "pattern": "misconception-check",
+    "format": "assertion-reason",
+    "challenge": "The whole answer is a direction, 5′→3′ against 3′→5′: the board needs true prime marks and two antiparallel template strands with continuous and discontinuous new strands, which plain text lines cannot show.",
+    "needs_figure": "NCERT Class 12 Biology Figure 5.8 'Replicating Fork' (ncert.py svg BIO12L 5 5.8, cropped), with our own large 5′/3′ labels, direction arrows and continuous/discontinuous tags on top. The question itself prints no figure."
+   },
+   {
+    "lesson_id": "c12-bio-health-disease-01",
+    "chapter": "Human Health and Disease",
+    "marks": 2,
+    "pattern": "standard-diagram",
+    "format": "diagram",
+    "challenge": "Needs a real labelled diagram: the question's own antibody drawing (pointers P, Q, R) must be redrawn exactly, and NCERT's printed labels give the answer away and are too small on a phone, so each must be covered and shown only when named. H_2L_2 needs subscripts.",
+    "needs_figure": "Two figures: the bank's antibody drawing from page 22 redrawn as a computed SVG with tappable parts P, Q, R; and NCERT Figure 7.4 'Structure of an antibody molecule' (ncert.py svg BIO12L 7 7.4) with its printed labels masked and rewritten large."
+   },
+   {
+    "lesson_id": "c12-bio-inheritance-01",
+    "chapter": "Principles of Inheritance and Variation",
+    "marks": 4,
+    "pattern": "graph-or-data-interpretation",
+    "format": "case",
+    "challenge": "A pedigree plus a genetics cross: every person (II-2, I-1, III-1) must be pointable, tappable and given a genotype step by step; the cross Aa × Aa must end in 1 AA : 2 Aa : 1 aa; probabilities 1/4 and 2/3 are stacked fractions. No pedigree or cross block exists, so it is an SVG plus a table.",
+    "needs_figure": "The pedigree of page 12 drawn as a computed SVG (3 generations, 8 people, legend; each person a part and tap target, genotype labels as separate hidden parts); the cross Aa × Aa as a Punnett table. NCERT Figure 4.13 (pedigree symbols) is reference only."
+   }
+  ],
+  "missing_blocks": [
+   "pedigree: a family tree (generations I to III, squares and circles, filled = affected, marriage and sibling lines) where each person can be tapped and given a genotype; today it is a hand-computed SVG",
+   "cross (Punnett): parents × parents → gametes → grid, ending in the genotypic and phenotypic ratio lines; today a plain table plus write lines",
+   "strands: two DNA or RNA strands one under the other with 5′ and 3′ ends, bases aligned, codons in threes, a cut site or a shifted reading frame; write lines cannot align them",
+   "labelled picture: numbered pointers and maskable labels over an NCERT raster figure (cover a printed label, reveal it on the answer), instead of hand-placed rectangles",
+   "draw-it diagram: clean line art of textbook diagrams (ovule, embryo sac, sectional views) for 'draw a labelled diagram' questions; NCERT gives only colour pictures"
+  ],
+  "notes": "Check prints PASS; three lesson folders created under lessons/biology/. The bank has only 1-, 2- and 4-mark questions, so the long pick is the 4-mark case. Ch 4 Q5's stem already says \"autosome-linked recessive\", giving away parts (a) and (b); text kept as printed. All bank text was read, but only 12 of 42 page images were opened. The eight figures the playbook calls missing are present in the page images. Pedigree verified by enumeration; all 11 bank numericals recomputed, correct. ncert.py crashes on 13 figures that have no picture (including 1.12 and 4.14). Profile allows 2 asks at 1 mark and makes the Given block optional."
+ },
+ "accountancy": {
+  "slug": "accountancy",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-acc-partnership-basics-01",
+    "chapter": "Accounting for Partnership: Basic Concepts",
+    "marks": 1,
+    "pattern": "misconception-check",
+    "format": "assertion-reason",
+    "challenge": "A 1-mark answer made of long sentences: Check A and Check R run 150 to 200 characters (a board line holds 44, a point 200), four long options crowd the question card, and there is only 40 to 100 s and one ask for three checks. The bank's answer line is just \"(A)\".",
+    "needs_figure": "None"
+   },
+   {
+    "lesson_id": "c12-acc-partnership-basics-02",
+    "chapter": "Accounting for Partnership: Basic Concepts",
+    "marks": 4,
+    "pattern": "situation-application",
+    "format": "case",
+    "challenge": "Four MCQs in one case: 16 options, but the question card holds options for one question only, so they are typed inside the parts. Right answers repeat (Rs 30,000 in parts i and iii, Nil in ii and iv), so later answers are already on the board. About a minute per part.",
+    "needs_figure": "None required. Optional: a profit bar with three states (profit 90,000, profit 2,40,000, loss 30,000) computed in Python, for a slider ask."
+   },
+   {
+    "lesson_id": "c12-acc-partnership-basics-03",
+    "chapter": "Accounting for Partnership: Basic Concepts",
+    "marks": 6,
+    "pattern": "procedure-or-format",
+    "format": "table",
+    "challenge": "Two accounts on a phone. The Partners' Capital Accounts have 8 columns and a board table holds 5: no block shows them yet (workaround: two 4-column tables). The Appropriation Account needs an inner column and has 10 debit rows against 4 credit rows. 11 working lines plus 14 account rows in 330 to 520 s.",
+    "needs_figure": "None required. Optional: a 12-month drawings timeline (average period 5.5 months) computed in Python."
+   }
+  ],
+  "missing_blocks": [
+   "Columnar account: Partners' Capital or Current Accounts with one amount column per partner on each side (8 columns in Q6), Dr. and Cr. corners, a total per partner, pieces revealed one by one; must stack or scroll on a phone.",
+   "Inner column in the account block: a sub-line with its own inner figure (Aarav 48,000) and the group's outer figure (96,000) beside the last sub-line. Today the inner figure is typed in the sub-line text.",
+   "Options per sub-part on the question card: a case with several MCQs (Q5: four parts, four options each). Today the options are typed inside question.parts.",
+   "Date column in the account block: ledger accounts kept over dates (partner's loan, executor's account) need Date beside Particulars on both sides. Not needed by the three picks."
+  ],
+  "notes": "Check prints PASS; three lesson folders created under lessons/accountancy/. All six bank answers recomputed: no wrong amount. Bank text kept, doubts recorded: Q6 writes \"By Balance b/d\" for capital brought in on the firm's first day; Q6 Working Notes 2 and 4 carry no marks; Q2 ends \"Answer: (A)\" without the option's words. One chapter in the bank, so all picks are chapter 1 (ids -01 to -03). Chapters follow the 10 of NCERT and the PYQ bank; 2026-27 CBSE curriculum checked. Guide is about 3,080 words; 3,680 whitespace tokens counting table pipes and symbols. profile.json loosens \"numerical\" to no Given block. The pipeline/scripts folder was reorganised mid-run; stubs still worked."
+ },
+ "physics": {
+  "slug": "physics",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-phy-electric-charges-01",
+    "chapter": "Electric Charges and Fields",
+    "marks": 1,
+    "pattern": "misconception-check",
+    "format": "assertion-reason",
+    "challenge": "The bank prints no options for Assertion-Reason and gives only 'Answer: (A)'. The card needs the four standard options and the answer line needs the option's full text; the wording was taken from the past-year papers and must be confirmed by a teacher. A word-only Physics answer: three checks as point blocks, no Given, three decisions in 40 to 100 s.",
+    "needs_figure": "None in the bank. Optional computed SVG sketch: car as a closed metal shell, charge running over the outside to the ground, E = 0 inside (shown only after the student judges R)."
+   },
+   {
+    "lesson_id": "c12-phy-dual-nature-01",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "marks": 4,
+    "pattern": "situation-application",
+    "format": "case",
+    "challenge": "Long question card: a passage, four stems, sixteen options; one short copy per sub-part, each ending in its own answer line. Sub-part (ii) needs a computed graph of V_0 against frequency (slope triangle h/e, both intercepts). Sub-part (i) is a stacked fraction of two powers of ten that mixes eV and J, and the bank's line has three '=' that must be split.",
+    "needs_figure": "Graph of stopping potential against frequency for caesium, computed in Python from the real numbers (threshold 5.2 x 10^14 Hz, intercept -2.14 V). Bank figure on page 44; NCERT Figure 11.5 as reference."
+   },
+   {
+    "lesson_id": "c12-phy-moving-charges-01",
+    "chapter": "Moving Charges and Magnetism",
+    "marks": 5,
+    "pattern": "standard-derivation-or-proof",
+    "format": "derivation",
+    "challenge": "Hard to show on purpose. Biot-Savart derivation with a closed-loop integral, a fractional power (3/2) in a denominator that renders as a tiny stacked fraction inside a superscript, and one bank line of about 53 characters that must be split with an indented continuation. Three-dimensional figure: loop seen at an angle, dl, r, P, dB perpendicular to r with two components; a second element is needed to show the cancelling. Part (b) has a cube-root step.",
+    "needs_figure": "Current loop and axial point, computed in Python (loop as an ellipse, dB checked perpendicular to r by a dot product, second element at the bottom for the cancelling). Bank figure on page 16; NCERT Figure 4.9 as reference."
+   }
+  ],
+  "missing_blocks": [
+   "Graph helper or block: axes with names and units, ticks, a curve drawn as a pen stroke, marked points and a slope triangle (diode I-V, V_0 against frequency, BE per nucleon, waveforms). Today each lesson hand-writes its own SVG.",
+   "Circuit-symbol library for figures: cell, resistor, capacitor, diode, galvanometer, AC source, transformer coil placed on a grid (Wheatstone bridge, rectifier, capacitor bank). The existing circuit block only handles up to 4 resistors in series or parallel.",
+   "Nuclide markup: mass number stacked over atomic number before the symbol. Today ^{2}_{1}H prints the two numbers side by side.",
+   "Fractional exponent form: (x^2 + R^2)^{3/2} stacks the 3/2 inside a superscript, very small on a phone; a slashed form inside superscripts is needed.",
+   "Long equation line: an equation that breaks at '=' by itself. The validator counts both halves of a stacked fraction against the 44-character limit, so real derivation lines fail.",
+   "Derivation step with its reason beside it (formats.md asks for this): a write line with a small reason on the right. Today it takes two items.",
+   "Sub-part options on the question card: a case with four MCQs needs four options under each sub-part; question.parts holds plain text only.",
+   "A draw-it-yourself ask for diagram and graph questions (student places points or labels). standard-diagram lessons can only reveal parts.",
+   "Curved field-line figure tool (dipole, two charges, bar magnet) and hysteresis loop: no script yet."
+  ],
+  "notes": "Check prints PASS; three lesson folders created under lessons/physics/. All 57 bank pages read; the three picks were recomputed and are right. Bank doubts are in the picks file: no Assertion-Reason options printed and all 14 answers are (A); one picked line lacks a unit. The guide is 3,478 words without table bars (3,856 raw tokens), slightly over the cap if bars are counted. The profile lets point, fig and table rows carry marks in Physics numericals and derivations. Not asked for: I ran validate.py on the five existing lessons to test the new rules, which refreshed their validate.json (all still pass). The pipeline folder was reorganised mid-run; old script paths still forward."
+ },
+ "chemistry": {
+  "slug": "chemistry",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-chem-d-block-01",
+    "chapter": "The d- and f-Block Elements",
+    "marks": 1,
+    "pattern": "situation-application",
+    "format": "mcq",
+    "challenge": "The clue and the answer are colours (yellow chromate turns orange), but board ink is only navy, blue, red and green. The lesson must fit 40 to 100 s with one ask and still write the ionic equation with charges. 'Methyl orange' tempts only by its name.",
+    "needs_figure": "One test tube in two states (yellow CrO4 2-, orange Cr2O7 2-), an SVG computed in Python and changed by swap; the orange state hidden until the ask."
+   },
+   {
+    "lesson_id": "c12-chem-carbonyl-01",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "marks": 3,
+    "pattern": "identify-from-case",
+    "format": "reaction",
+    "challenge": "Hard to show on purpose: the only answer the teachers drew (p042). Three reactions as ring structures with a C=N-NH link, two NO2 branches, KMnO4 above and 'drastic oxidation' below the arrow. A section has one pinned figure and a figure cannot carry a mark, while each drawn reaction earns half a mark; the first reaction has three structures, too wide for a phone.",
+    "needs_figure": "Three reaction rows from SMILES with subjects/chemistry/tools/smiles.py (SMILES and formulas are in the pick, verified with --check), at most two structures per row, one figure per section; each reaction also typed as a write line that carries the mark."
+   },
+   {
+    "lesson_id": "c12-chem-solutions-01",
+    "chapter": "Solutions",
+    "marks": 5,
+    "pattern": "multi-step-numerical",
+    "format": "numerical",
+    "challenge": "Three unrelated parts (1 + 2 + 2) in one lesson: a reason point inside a numerical format, two separate Given blocks, index-form units, powers of ten, the ion equation for i = 3, the Celsius to kelvin step, formula lines far longer than 44 characters, and part (iii) must end at S8, not 256 g/mol.",
+    "needs_figure": "None."
+   }
+  ],
+  "missing_blocks": [
+   "Reaction-scheme block inside the copy: drawn structures (from SMILES) between written lines, several per section, with '+' between reactants, reagent above and below the arrow, typed by-products, a name under each structure, its own mark, revealed piece by piece. Today a drawing can only be the section's one pinned figure.",
+   "A mark on a figure: a 'fig' item cannot show the marks tick, so a drawn reaction or diagram cannot carry its own marks.",
+   "Reaction chain map: boxes A, B, C joined by arrows with reagents, including a branch (B gives C and D), each box filling in as the compound is identified.",
+   "Colour on the board: a way to show a named colour (yellow, orange, violet, green precipitate or solution) in a line; ink is only navy, blue, red and green.",
+   "Orbital-box and crystal-field diagram: boxes with up and down arrows and t2g / eg levels for hybridisation and unpaired-electron answers (now a hand-computed SVG, no helper).",
+   "Mechanism and stereo drawing: curved electron arrows, lone pairs, wedge and dash bonds, mirror images; smiles.py cannot make them."
+  ],
+  "notes": "All four files are written, the check prints PASS, and the three lesson folders exist. All 60 bank questions were read on the page images. Ch 8 Q4 has drawn reactions on p042 that the text export lost; the playbook wrongly says that answer is incomplete. The bank types Kf, ΔTf, Ecell, Λm flat and gives no step marks at 1 mark. Bank errors outside the picks: Ch 3 Q5 (0.0298 should be 0.0299), Ch 3 Q6 (52729 for 52729.9). No 4-mark passage, f-block or graph question exists. smiles.py limits: needs pipeline/.venv python, two structures per row, no '+', --check crashes on an invalid SMILES. The shared validator falsely flags \"2A + B\" and \"4s^2\"."
+ },
+ "geography": {
+  "slug": "geography",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-geo-world-population-01",
+    "chapter": "The World Population: Distribution, Density and Growth",
+    "marks": 1,
+    "pattern": "identify-from-case",
+    "format": "mcq",
+    "challenge": "The question is a diagram: the birth rate and death rate curves must be computed and drawn, with four dotted positions P, Q, R, S the student can tap, axis values 35 and 15 only, and no stage names before the ask. All inside the 40 to 100 s of a 1-mark lesson.",
+    "needs_figure": "Yes: the demographic transition curve of the question, redrawn as an SVG computed in Python (formulas and check values are in guide.md section 6); P, Q, R, S as data-pick parts."
+   },
+   {
+    "lesson_id": "c12-geo-human-settlements-01",
+    "chapter": "Human Settlements",
+    "marks": 3,
+    "pattern": "graph-or-data-interpretation",
+    "format": "case",
+    "challenge": "The question carries a data table of 5 columns and 6 rows with long headings that must stay readable on a 360 px phone; the student works on single cells; the table's title has no place on the question card; answers need 'per cent' against 'percentage points' and Indian commas with a decimal (25,851.9 thousand).",
+    "needs_figure": "No figure printed; none needed (the table is the stimulus)."
+   },
+   {
+    "lesson_id": "c12-geo-primary-activities-01",
+    "chapter": "Primary Activities",
+    "marks": 5,
+    "pattern": "compare-or-differentiate",
+    "format": "table",
+    "challenge": "The answer is a three-column table (Basis, Nomadic herding, Commercial livestock rearing) with full-sentence cells of 64 to 113 characters; the compare table takes about 60 a cell, so on a phone one row runs to 8 or 9 lines. Five rows, 1 mark each, written one by one, with none of the teachers' wording cut.",
+    "needs_figure": "No."
+   }
+  ],
+  "missing_blocks": [
+   "Map block: an outline map of India and of the world with pins, letters A to G, labels and symbols, tappable places. 8 of the bank's 102 questions and 245 of 1,683 past-year questions need it.",
+   "Stacked compare table: a layout for comparison rows whose cells are full sentences (64 to 170 characters): the basis as a band, the two sides under it, each row revealed with its mark. Today's table warns beyond about 60 characters a cell.",
+   "Title on the question card's table (question.table has only cols and rows): it must show 'India - Trends of Urbanisation 1901-1951' above the table.",
+   "Spare point: a way to show the fifth point of an 'any four' answer faint, with no mark.",
+   "Figure inside the question card at its printed place (between the first sentence and the case); today the figure comes after the options."
+  ],
+  "notes": "Check prints PASS; three lesson folders created under lessons/geography/. Files: subjects/geography/profile.json, guide.md (3,496 words; 3,960 counting table pipes), checks.py (8 rules); data/picks/geography.json. All 102 questions were read as text; only 14 of the 61 page images were opened, and they matched the text. The three picks have no error; numbers recomputed in Python and facts checked against NCERT PDFs (Reprint 2026-27). Pick 1 is labelled identify-from-case to keep three patterns; it is equally graph-reading. Bank doubts, text kept: Ch 11 Q6 (iii) wheat leader; Hugli/Hoogli and Vishakhapatnam/Visakhapatnam (both in NCERT); negatives printed with a hyphen."
+ },
+ "history": {
+  "slug": "history",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-hist-peasants-zamindars-01",
+    "chapter": "Peasants, Zamindars and the State",
+    "marks": 1,
+    "pattern": "misconception-check",
+    "format": "assertion-reason",
+    "challenge": "A 1-mark copy with no working: the mark sits only on the option line, yet the board must show two truth checks and a link that runs the wrong way ((R) is true and is the reason (A) is false). One word, 'ineffective', decides it. Four long, near-identical options on a phone, in about 100 seconds with at most two asks.",
+    "needs_figure": "none"
+   },
+   {
+    "lesson_id": "c12-hist-colonialism-countryside-01",
+    "chapter": "Colonialism and the Countryside",
+    "marks": 4,
+    "pattern": "source-analysis",
+    "format": "case",
+    "challenge": "Hard to show on purpose: a 174-word boxed source in three blocks (narration, a linking line, the peasant's deed in the first person) with four '...' cuts and an italic source line, on a 360-pixel phone. The student must find phrases inside it, and those words must reappear in the answer after the card has scrolled away. Part (5.2) hides the bank's only sum (Rupees four a month, so Rs 48 a year). Part (5.3) needs a fact from the chapter, not the passage.",
+    "needs_figure": "none"
+   },
+   {
+    "lesson_id": "c12-hist-kinship-caste-class-01",
+    "chapter": "Kinship, Caste and Class",
+    "marks": 8,
+    "pattern": "opinion-or-evaluation",
+    "format": "points",
+    "challenge": "Hard to show on purpose: a very long copy. 17 sentences, 304 words: two opening sentences, twelve numbered points (I) to (XII), a three-sentence conclusion, inside 600 seconds. The bank's points have no headings but the point block needs one. The answer takes the second view first and turns at (V). More than a dozen NCERT names and terms to spell and say correctly. The bank prints no split of the 8 marks.",
+    "needs_figure": "none"
+   }
+  ],
+  "missing_blocks": [
+   "Outline map of India: places pinned with symbols and labels, leader lines for A and B, the OR choice (all 7 map questions of the bank; 5 marks of every paper).",
+   "Pinned or collapsible source box: a 119 to 206 word passage that stays reachable while the answer is written, keeps poem line breaks, and lets a caught phrase lift into the answer line.",
+   "Numbered sentence point with no heading: the bank's (I) to (XII) are one-sentence points; today each sentence is split into head + text.",
+   "Assertion-Reason block: (A) and (R) as two labelled statement cards, a true/false stamp on each and a link mark between them.",
+   "Timeline strip: events dragged into order, dates and gaps shown after (now a held table plus an order ask, or a computed SVG).",
+   "Two-view sorter whose cards become the numbered points of the copy in exam order (the sort ask has bins, but the cards do not turn into the answer).",
+   "Picture card for printed images (Sanchi panels, 1857 paintings, Punch cartoons): the bank names them without printing them and ncert.py has no History book."
+  ],
+  "notes": "Check passed; all four files written. No error found in the three picks; the sum (4 × 12 = Rs 48) was recomputed. Facts were checked against CBSE marking schemes in the past-year bank and from memory: the NCERT site would not open, so the book was not re-read. The bank prints no mark split inside 3- and 8-mark answers; the guide's splits are our sample. The playbook says map answers are missing, but the page images show them. Bank doubt: Ch 12 Q4.3 uses words its source cuts out. The three lesson folders already existed (made at 17:25 by another process from my draft picks); my run refreshed them to the final picks."
+ },
+ "political-science": {
+  "slug": "political-science",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-pol-bipolarity-01",
+    "chapter": "The End of Bipolarity",
+    "marks": 1,
+    "pattern": "direct-fact",
+    "format": "mcq",
+    "challenge": "Hard to show on purpose: four events must be arranged by the student before the options appear, but the only arranging tool (the order ask on a slots block) takes taps in order and cannot show years or gaps. If the years sit on the events the ask is answered; if not, the copy lacks them until Sir adds them. A time line to scale puts 1985, 1989 and 1991 within about 30 px of 400, so the axis must be broken. The options are look-alike strings of roman numbers. All in about 100 seconds and 1 or 2 asks.",
+    "needs_figure": "Optional: a time line 1917 to 1991 with a broken axis, SVG computed in Python; events appear as parts when placed. No map."
+   },
+   {
+    "lesson_id": "c12-pol-bipolarity-02",
+    "chapter": "The End of Bipolarity",
+    "marks": 2,
+    "pattern": "opinion-or-evaluation",
+    "format": "points",
+    "challenge": "The answer is a verdict ('No') plus two headed paragraphs: nothing to compute or draw. The body of point 1 is 222 characters against a point block of 200, so it is split over a point and a wrapped line without changing the teachers' words. The phrase in single quotes must keep its quote marks. The closing judgement sits inside point 2. The student's work (verdict, two headings) must fit 2 asks and 165 seconds.",
+    "needs_figure": "None"
+   },
+   {
+    "lesson_id": "c12-pol-bipolarity-03",
+    "chapter": "The End of Bipolarity",
+    "marks": 6,
+    "pattern": "conceptual-reasoning",
+    "format": "points",
+    "challenge": "Hard to show on purpose: 184 words of prose on a phone board. The three point bodies are 241, 299 and 294 characters against a point block of 200 and a plain line of 44, so each is split over a point and wrapped lines with its 2 marks on the last line. No figure, no number to work out, no case to tap: 4 to 6 asks must come from choosing headings, sorting facts ('India benefits' or 'Russia benefits') and catching 'after the disintegration' and 'any three' in the question.",
+    "needs_figure": "None"
+   }
+  ],
+  "missing_blocks": [
+   "map: an outline map (former USSR, South Asia, India) with lettered pins the student can tap, and the answer as serial number, letter, name. Needed for the bank's Q5 and the 4-mark map question of every paper (51 past-year questions).",
+   "timeline: events placed on a line of years with a broken scale, the year appearing when an event lands. Today the order ask on a slots block shows the order only, with no years or gaps.",
+   "picture: a cartoon or photograph from the paper shown in the question card. The Section D cartoon question cannot be shown; the pictures are not in the bank.",
+   "long point: a point whose body holds a teachers' paragraph of up to about 350 characters with the mark at its end. The 200-character limit forces every 6-mark point to be split over a point and wrapped lines.",
+   "statement card: Statement I / Statement II (or Assertion / Reason) on the question card, each able to take its own true or false mark. Today they go in question.parts with no verdict beside them."
+  ],
+  "notes": "Check prints PASS; three lesson folders made. The bank has one chapter, six questions. It has no case, passage or cartoon question, so no pick is source-based. Marks 1, 2 and 6 force two picks to share format \"points\"; the patterns differ. The bank prints no marks split: I used CBSE's (1+1, 2+2+2) and say so in each pick. No wrong fact found; Q6's \"one of the largest markets for its arms\" is softer than NCERT's \"second largest\" (kept). NCERT's tool has no Political Science, so facts were checked against CBSE-marked past-year solutions. The scratch folder is shared: another agent's test file replaced mine and I ran it once by mistake (it only read)."
+ },
+ "economics": {
+  "slug": "economics",
+  "check_passed": true,
+  "picks": [
+   {
+    "lesson_id": "c12-eco-national-income-01",
+    "chapter": "National Income and Related Aggregates",
+    "marks": 1,
+    "pattern": "misconception-check",
+    "format": "assertion-reason",
+    "challenge": "Statement-based, nothing to draw: two statements of about 140 characters and options up to 111 characters on a phone card; the answer line needs the option's full text (59 characters, wrapped); the bank prints the answer first but the board must hold it until A and R are judged; no Link step because A is false; all in about 100 seconds.",
+    "needs_figure": "none"
+   },
+   {
+    "lesson_id": "c12-eco-national-income-02",
+    "chapter": "National Income and Related Aggregates",
+    "marks": 4,
+    "pattern": "multi-step-numerical",
+    "format": "numerical",
+    "challenge": "Hard to show on purpose: a three-column data table of five items that must first be sorted by firm; word formulas far longer than a board line (longest bank line 87 characters with three '='), each split into a formula line and an indented figures line; ₹ and crore on every result; the last step rests on an assumption the table does not state.",
+    "needs_figure": "optional, not in the bank: a two-firm flow picture (boxes and arrows with ₹ crore on them), computed in Python as SVG"
+   },
+   {
+    "lesson_id": "c12-eco-national-income-03",
+    "chapter": "National Income and Related Aggregates",
+    "marks": 6,
+    "pattern": "opinion-or-evaluation",
+    "format": "points",
+    "challenge": "Hard to show on purpose: about 190 words of statement-based reasoning with no number or figure; two labelled parts (3 + 3) on one board; the verdict 'refuted' alone on its own marked line; uneven marks (1½ + 1½ + 1 + 1 + 1); the last point is 216 characters against a 200-character point block; the bank's bracketed extra line stays off the copy.",
+    "needs_figure": "none"
+   }
+  ],
+  "missing_blocks": [
+   "A 'cross out' style for mark (strike-through on a question-card piece or data-table row): to strike the items of a national-income data table that the working does not need; today only underline, highlight and circle exist.",
+   "A curve-shift interaction: the student drags the AD line or the demand curve for foreign exchange and the crossing point, income or exchange rate moves live; today only a slider over pre-drawn figure states.",
+   "Two aligned graph panels in one section (consumption curve above, saving curve below, sharing the X-axis): one figure per section and a 240 px height limit do not allow it.",
+   "A cause-and-effect chain block (boxes joined by arrows, e.g. repo rate, lending rates, credit, Aggregate Demand, revealed link by link); today it can only be written as separate lines or points."
+  ],
+  "notes": "check_subject prints PASS; three lesson folders created. One rule not met: no story or case pick. The bank's story (Q3) and case (Q5) share the middle-marks slot with the data-table numerical (Q4); I chose Q4. Q2 and Q6(ii) are the statement-based picks. Q1 was avoided: the bank answers (D), the past-year bank answers (A); teachers must confirm. Other bank slips: Shahid/Sahid in Q3; NVAFC without subscript in Q5; Q4 assumes firm Y has no exports or stock change. Picked numbers recomputed and correct. Q2's facts were checked against a past-year solution, not NCERT (the look-up has no Economics). Guide is 3,892 tokens by wc, about 3,200 real words. Exam tags are the bank's own."
+ }
+}

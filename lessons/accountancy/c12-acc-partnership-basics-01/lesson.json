@@ -1,0 +1,676 @@
+{
+ "id": "c12-acc-partnership-basics-01",
+ "class": 12,
+ "subject": "Accountancy",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "topic": "Charge and appropriation",
+ "title": "Partners' salary: which account?",
+ "marks": 1,
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "surprise",
+  "opening": "wrong-answer-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "real-life-link"
+ },
+ "question": {
+  "text": "Assertion (A) : Partners' salary is [[dr|debited to Profit and Loss Appropriation Account]] and [[notpl|not to Profit and Loss Account]].\nReason (R) : Partners' salary is [[app|an appropriation of profit]], it is [[notchg|not a charge against profits]].\n[[ask|Choose the correct option]] from the following :",
+  "options": [
+   "(A) Both Assertion (A) and Reason (R) are correct and Reason (R) is the correct explanation of Assertion (A).",
+   "(B) Both Assertion (A) and Reason (R) are correct, but Reason (R) is not the correct explanation of Assertion (A).",
+   "(C) Assertion (A) is correct, but Reason (R) is incorrect.",
+   "(D) Both Assertion (A) and Reason (R) are incorrect."
+  ]
+ },
+ "hook": {
+  "title": "Class 12 · Accounting for Partnership: Basic Concepts · 1 mark",
+  "text": "Every salary you have met is an expense in the Profit and Loss Account. This question says one salary does not go there. Sounds wrong? Try it yourself first!"
+ },
+ "intro": [
+  {
+   "hi": "Ab tak har salary P and L Account ka expense thi.",
+   "dev": "अब तक हर सैलरी पी एंड एल अकाउंट का एक्सपेंस थी।",
+   "en": "So far every salary was an expense in the P and L Account."
+  },
+  {
+   "hi": "Par partner ki salary kahan jaati hai?",
+   "dev": "पर पार्टनर की सैलरी कहाँ जाती है?",
+   "en": "But where does a partner's salary go; let us see."
+  }
+ ],
+ "figures": {
+  "flow": "<svg viewBox=\"0 0 400 228\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Where the firm's money goes: income into the P and L Account, charges paid out, net profit into the Appropriation Account, shared by the partners\"><defs><linearGradient id=\"flow-wall\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFFAEE\"/><stop offset=\"1\" stop-color=\"#FBEED6\"/></linearGradient><linearGradient id=\"flow-wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EFD3A6\"/><stop offset=\"1\" stop-color=\"#DDB57E\"/></linearGradient><linearGradient id=\"flow-sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#CFE8FA\"/><stop offset=\"1\" stop-color=\"#F1F9FE\"/></linearGradient><linearGradient id=\"flow-steel\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F4F7FB\"/><stop offset=\"1\" stop-color=\"#AEB9C9\"/></linearGradient><linearGradient id=\"flow-b1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#A4C4E0\"/><stop offset=\"1\" stop-color=\"#508FC3\"/></linearGradient><linearGradient id=\"flow-b3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#A3D0BC\"/><stop offset=\"1\" stop-color=\"#50A57E\"/></linearGradient></defs><g data-p=\"bg\" data-on=\"\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"224\" rx=\"14\" fill=\"url(#flow-wall) #FDF4E2\"/><rect x=\"14\" y=\"12\" width=\"50\" height=\"44\" rx=\"5\" fill=\"url(#flow-sky) #DDEFFB\" stroke=\"#D9C29A\" stroke-width=\"3\"/><circle cx=\"51\" cy=\"26\" r=\"6\" fill=\"#FCE39A\"/><path d=\"M21 43q-1-7 6-7q3-6 9-2q7-1 6 6q4 3-1 6h-18q-5-1-2-3z\" fill=\"#FFFFFF\" opacity=\".9\"/><path d=\"M39.0 12v44M14 34.0h50\" stroke=\"#D9C29A\" stroke-width=\"2.2\"/><rect x=\"10\" y=\"55\" width=\"58\" height=\"5\" rx=\"2\" fill=\"#E3CBA0\"/><rect x=\"12\" y=\"146\" width=\"376\" height=\"6\" rx=\"3\" fill=\"#1B2A4E\" opacity=\".09\"/><path d=\"M40 145h11v3l-9 11q-2 1-2-2z\" fill=\"#B98A55\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M204 145h11v3l-9 11q-2 1-2-2z\" fill=\"#B98A55\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M302 145h11v3l-9 11q-2 1-2-2z\" fill=\"#B98A55\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"9\" y=\"138\" width=\"382\" height=\"8.5\" rx=\"2.6\" fill=\"url(#flow-wood) #DDB57E\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path d=\"M12 140.2H388\" stroke=\"#FFF3DA\" stroke-width=\"1.4\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M30 143.6h46M112 143.2q30 1.6 62 0M210 143.8h28M270 143.3q40 1.4 84 0\" fill=\"none\" stroke=\"#B98A55\" stroke-width=\".9\" stroke-linecap=\"round\" opacity=\".75\"/></g><g data-p=\"inc\"><ellipse cx=\"29\" cy=\"139\" rx=\"19\" ry=\"2.8\" fill=\"#1B2A4E\" opacity=\"0.17\"/><g transform=\"translate(27 138.6) scale(0.34 0.34)\"><path d=\"M-48,-29V-14A48,14 0 0 0 48,-14V-29Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48,-44V-29A48,14 0 0 0 48,-29V-44Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48,-59V-44A48,14 0 0 0 48,-44V-59Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48,-74V-59A48,14 0 0 0 48,-59V-74Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48,-89V-74A48,14 0 0 0 48,-74V-89Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-89\" rx=\"48\" ry=\"14\" fill=\"#F5C445\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-89\" rx=\"37\" ry=\"9.5\" fill=\"#F8D986\" stroke=\"#E79E26\" stroke-width=\"4.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -89) scale(1 .5)\"><path d=\"M-7.5,-13.5H8.25M-7.5,-6.9H8.25M-7.5,-13.5H-2.25Q5.1,-13.5 5.1,-6.9Q5.1,-0.3 -2.25,-0.3H-7.5L5.4,13.5\" fill=\"none\" stroke=\"#816622\" stroke-width=\"6.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><path d=\"M15.8 111.7V131.5\" stroke=\"#FFFFFF\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\".6\"/><ellipse cx=\"51\" cy=\"139\" rx=\"19\" ry=\"2.8\" fill=\"#1B2A4E\" opacity=\"0.17\"/><g transform=\"translate(49 138.6) scale(0.34 0.34)\"><path d=\"M-48,-29V-14A48,14 0 0 0 48,-14V-29Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48,-44V-29A48,14 0 0 0 48,-29V-44Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48,-59V-44A48,14 0 0 0 48,-44V-59Z\" fill=\"#EEB135\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-59\" rx=\"48\" ry=\"14\" fill=\"#F5C445\" stroke=\"#1B2A4E\" stroke-width=\"5.88\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-59\" rx=\"37\" ry=\"9.5\" fill=\"#F8D986\" stroke=\"#E79E26\" stroke-width=\"4.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -59) scale(1 .5)\"><path d=\"M-7.5,-13.5H8.25M-7.5,-6.9H8.25M-7.5,-13.5H-2.25Q5.1,-13.5 5.1,-6.9Q5.1,-0.3 -2.25,-0.3H-7.5L5.4,13.5\" fill=\"none\" stroke=\"#816622\" stroke-width=\"6.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><path d=\"M37.8 121.9V131.5\" stroke=\"#FFFFFF\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\".6\"/><path d=\"M64 90q.8 5.2 6 6q-5.2.8-6 6q-.8-5.2-6-6q5.2-.8 6-6z\" fill=\"#F7C948\" stroke=\"#B8860B\" stroke-width=\".9\" stroke-linejoin=\"round\"/><text class=\"lb t7\" x=\"37\" y=\"86\" text-anchor=\"middle\">Income</text></g><g data-p=\"inflow\"><path class=\"flow7\" d=\"M68 110H80\"/><path class=\"t7\" d=\"M85 110L77 114.8L77 105.2Z\"/></g><g data-p=\"pl\"><ellipse cx=\"131\" cy=\"139.6\" rx=\"46\" ry=\"3.2\" fill=\"#1B2A4E\" opacity=\"0.17\"/><rect class=\"dep\" x=\"88\" y=\"52\" width=\"86\" height=\"86\" rx=\"7\" fill=\"url(#flow-b1) #7DABD2\" stroke=\"#1F6FB2\" stroke-width=\"2.4\"/><path d=\"M91.2 60V130\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M96.5 63.5H170V127L161 135.6H96.5Z\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M97 61H165Q168 61 168 64V125L159 134H97Q94 134 94 131V64Q94 61 97 61Z\" fill=\"#FFFEF8\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M94.8 89V64.4Q94.8 61.8 97.4 61.8H164.6Q167.2 61.8 167.2 64.4V89Z\" fill=\"#DCEBF8\"/><path d=\"M94.8 89H167.2\" stroke=\"#1F6FB2\" stroke-width=\"1.6\"/><path d=\"M103 90V133\" stroke=\"#F2B4BD\" stroke-width=\"1.1\"/><path d=\"M96 101H166\" stroke=\"#C9D6EA\" stroke-width=\"1\"/><path d=\"M108 97.4h30M147 97.4h13\" stroke=\"#8FA1BF\" stroke-width=\"1.9\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M96 112H166\" stroke=\"#C9D6EA\" stroke-width=\"1\"/><path d=\"M108 108.4h22M147 108.4h13\" stroke=\"#8FA1BF\" stroke-width=\"1.9\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M96 123H166\" stroke=\"#C9D6EA\" stroke-width=\"1\"/><path d=\"M108 119.4h34M147 119.4h13\" stroke=\"#8FA1BF\" stroke-width=\"1.9\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M168 125L159 134V127.5Q159 125 161.5 125Z\" fill=\"#DDE5F0\" stroke=\"#1B2A4E\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M125.0 51V46.5Q125.0 43.5 131.0 43.5Q137.0 43.5 137.0 46.5V51\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.7\"/><rect x=\"117.0\" y=\"48.5\" width=\"28\" height=\"10.5\" rx=\"3.2\" fill=\"url(#flow-steel) #C9D2DF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path d=\"M121.0 51.6H141.0\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".9\"/><text class=\"lb t1\" x=\"131\" y=\"82\" text-anchor=\"middle\">P&amp;L A/c</text></g><g data-p=\"chg\"><path class=\"flow2\" d=\"M131.0 139V164\"/><path class=\"t2\" d=\"M131 170L126.2 162L135.8 162Z\"/><g transform=\"rotate(-8 80 176)\"><path d=\"M70 162h24v30l-4-3l-4 3l-4-3l-4 3l-4-3l-4 3z\" fill=\"#1B2A4E\" opacity=\".14\"/><path d=\"M68 160h24v30l-4-3l-4 3l-4-3l-4 3l-4-3l-4 3z\" fill=\"#FFFEF8\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M68.8 160.8h22.4v6.2h-22.4z\" fill=\"#E9B06F\"/><path d=\"M72 172.5h16M72 177.5h7M72 182.5h6\" stroke=\"#C9B49A\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><g transform=\"translate(0 0) scale(1 1)\"><path d=\"M83,177.5H88.25M83,179.7H88.25M83,177.5H84.75Q87.2,177.5 87.2,179.7Q87.2,181.9 84.75,181.9H83L87.3,186.5\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><text class=\"lb t2\" x=\"135\" y=\"190\" text-anchor=\"middle\">Charges</text></g><g data-p=\"chgitems\"><text class=\"lb t2\" x=\"133\" y=\"212\" text-anchor=\"middle\">Rent · Loan interest</text></g><g data-p=\"np\"><path class=\"flow3\" d=\"M178 110H219\"/><path class=\"t3\" d=\"M224 110L216 114.8L216 105.2Z\"/><text class=\"lb t3\" x=\"200\" y=\"76\" text-anchor=\"middle\">Net</text><text class=\"lb t3\" x=\"200\" y=\"94\" text-anchor=\"middle\">profit</text><text class=\"lb t3\" x=\"200\" y=\"22\" text-anchor=\"middle\">A year with profit</text></g><g data-p=\"app\"><ellipse cx=\"308\" cy=\"139.6\" rx=\"85\" ry=\"3.2\" fill=\"#1B2A4E\" opacity=\"0.17\"/><rect class=\"dep\" x=\"226\" y=\"34\" width=\"164\" height=\"104\" rx=\"7\" fill=\"url(#flow-b3) #7CBC9F\" stroke=\"#1E8C5A\" stroke-width=\"2.4\"/><path d=\"M229.2 42V130\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M234.5 45.5H386V127L377 135.6H234.5Z\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M235 43H381Q384 43 384 46V125L375 134H235Q232 134 232 131V46Q232 43 235 43Z\" fill=\"#FFFEF8\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M232.8 88V46.4Q232.8 43.8 235.4 43.8H380.6Q383.2 43.8 383.2 46.4V88Z\" fill=\"#DDF2E6\"/><path d=\"M232.8 88H383.2\" stroke=\"#1E8C5A\" stroke-width=\"1.6\"/><path d=\"M241 89V133\" stroke=\"#F2B4BD\" stroke-width=\"1.1\"/><path d=\"M234 110.5H382\" stroke=\"#C9D6EA\" stroke-width=\"1\"/><path d=\"M234 130.5H374\" stroke=\"#C9D6EA\" stroke-width=\"1\"/><path d=\"M384 125L375 134V127.5Q375 125 377.5 125Z\" fill=\"#DDE5F0\" stroke=\"#1B2A4E\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M302.0 33V28.5Q302.0 25.5 308.0 25.5Q314.0 25.5 314.0 28.5V33\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.7\"/><rect x=\"294.0\" y=\"30.5\" width=\"28\" height=\"10.5\" rx=\"3.2\" fill=\"url(#flow-steel) #C9D2DF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path d=\"M298.0 33.6H318.0\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\" opacity=\".9\"/><text class=\"lb t3\" x=\"308\" y=\"62\" text-anchor=\"middle\">P&amp;L</text><text class=\"lb t3\" x=\"308\" y=\"82\" text-anchor=\"middle\">Appropriation A/c</text></g><g data-p=\"appitems\"><text class=\"lb t5\" x=\"247\" y=\"107\" text-anchor=\"start\">Partners' salary</text><text class=\"lb t5\" x=\"247\" y=\"127\" text-anchor=\"start\">Int. on capital</text></g><g data-p=\"share\"><path class=\"flow5\" d=\"M252 141V159\"/><path class=\"t5\" d=\"M252 165L247.2 157L256.8 157Z\"/><path class=\"flow5\" d=\"M364 141V159\"/><path class=\"t5\" d=\"M364 165L359.2 157L368.8 157Z\"/><g transform=\"rotate(-14 278 160)\"><rect x=\"267.5\" y=\"155.8\" width=\"24\" height=\"12\" rx=\"2\" fill=\"#1B2A4E\" opacity=\".15\"/><g transform=\"translate(278 160) scale(0.24 0.24)\"><rect x=\"-50\" y=\"-25\" width=\"100\" height=\"50\" rx=\"5\" fill=\"#ECE3F7\" stroke=\"#1B2A4E\" stroke-width=\"9.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-43.5\" y=\"-18.5\" width=\"87\" height=\"37\" rx=\"3\" fill=\"none\" stroke=\"#A98DCC\" stroke-width=\"6.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"13.5\" fill=\"#CCBCE1\" stroke=\"#7A4FB0\" stroke-width=\"7.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4.17,-7H4.58M-4.17,-3.33H4.58M-4.17,-7H-1.25Q2.83,-7 2.83,-3.33Q2.83,0.33 -1.25,0.33H-4.17L3,8\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"8.33\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-33\" cy=\"0\" r=\"4.4\" fill=\"#CCBCE1\"/><circle cx=\"33\" cy=\"0\" r=\"4.4\" fill=\"#CCBCE1\"/></g></g><g transform=\"rotate(12 338 160)\"><rect x=\"327.5\" y=\"155.8\" width=\"24\" height=\"12\" rx=\"2\" fill=\"#1B2A4E\" opacity=\".15\"/><g transform=\"translate(338 160) scale(0.24 0.24)\"><rect x=\"-50\" y=\"-25\" width=\"100\" height=\"50\" rx=\"5\" fill=\"#ECE3F7\" stroke=\"#1B2A4E\" stroke-width=\"9.17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-43.5\" y=\"-18.5\" width=\"87\" height=\"37\" rx=\"3\" fill=\"none\" stroke=\"#A98DCC\" stroke-width=\"6.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"13.5\" fill=\"#CCBCE1\" stroke=\"#7A4FB0\" stroke-width=\"7.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4.17,-7H4.58M-4.17,-3.33H4.58M-4.17,-7H-1.25Q2.83,-7 2.83,-3.33Q2.83,0.33 -1.25,0.33H-4.17L3,8\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"8.33\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-33\" cy=\"0\" r=\"4.4\" fill=\"#CCBCE1\"/><circle cx=\"33\" cy=\"0\" r=\"4.4\" fill=\"#CCBCE1\"/></g></g></g><g data-p=\"partners\"><g transform=\"translate(252 215) scale(1.07 1.07)\"><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#B299D1\" stroke=\"#1B2A4E\" stroke-width=\"2.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.6,-24C-17,-35 -9,-42.4 1,-42C10,-41.8 16,-35 14.6,-26.5C11.5,-31 7,-34.6 2,-34.8C-3,-34.5 -8,-33 -10.6,-29C-12,-27 -13,-23.5 -14.6,-24Z\" fill=\"#44302A\" stroke=\"#1B2A4E\" stroke-width=\"1.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"3.9\" fill=\"rgba(255,255,255,.35)\" stroke=\"#1B2A4E\" stroke-width=\"1.31\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"7\" cy=\"-23.4\" r=\"3.9\" fill=\"rgba(255,255,255,.35)\" stroke=\"#1B2A4E\" stroke-width=\"1.31\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M1.3,-23.4H3.1\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.31\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(364 215) scale(-1.07 1.07)\"><path d=\"M-15.2,-30C-18.5,-22 -18.5,-15 -14.5,-10.5L14.5,-10.5C18.5,-15 18.5,-22 15.2,-30Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#D9A273\" stroke=\"#1B2A4E\" stroke-width=\"1.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#CCBCE1\" stroke=\"#1B2A4E\" stroke-width=\"2.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#D9A273\" stroke=\"#1B2A4E\" stroke-width=\"2.05\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.68\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><path d=\"M-4.7,-22.6Q-2.6,-26 -0.5,-22.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4.9,-22.6Q7,-26 9.1,-22.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2.4,-18.8Q2.2,-12.4 6.8,-18.8Z\" fill=\"#8E3044\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"229\" y=\"223\" width=\"158\" height=\"3.2\" rx=\"1.6\" fill=\"#1B2A4E\" opacity=\".12\"/><rect x=\"226\" y=\"213\" width=\"164\" height=\"11\" rx=\"3\" fill=\"url(#flow-wood) #DDB57E\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path d=\"M230 215.6H386\" stroke=\"#FFF3DA\" stroke-width=\"1.4\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M246 220h50M322 220.4q24 1.2 48 0\" fill=\"none\" stroke=\"#B98A55\" stroke-width=\".9\" stroke-linecap=\"round\" opacity=\".75\"/><text class=\"lb t5\" x=\"308\" y=\"203\" text-anchor=\"middle\">Partners</text></g><g data-p=\"loss\"><path class=\"ln thin dash\" d=\"M178 110H222\"/><path class=\"ray\" d=\"M190.0 100l20 20M210.0 100l-20 20\"/><text class=\"lb t4\" x=\"200\" y=\"22\" text-anchor=\"middle\">A year of loss: no profit</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "claim",
+   "title": "Rohan's copy",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "The partners' salary",
+     "say": [
+      {
+       "hi": "Ye Assertion-Reason question partners ki salary par hai: do partners firm me roz kaam karte hain, aur har mahine salary lete hain.",
+       "dev": "ये असर्शन-रीज़न क्वेश्चन पार्टनर्स की सैलरी पर है, दो पार्टनर्स फ़र्म में रोज़ काम करते हैं, और हर महीने सैलरी लेते हैं।",
+       "en": "This Assertion-Reason question is about partners' salary: two partners work in the firm every day, and take a salary every month."
+      },
+      {
+       "hi": "Ek student, Rohan, kehta hai: salary hai, to P and L me jaayegi, sahi hai na?",
+       "dev": "एक स्टूडेंट, रोहन, कहता है, सैलरी है, तो पी एंड एल में जाएगी, सही है ना?",
+       "en": "One student, Rohan, says: it is a salary, so it goes to the P and L Account; is he right?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.44,
+       "type": "fig",
+       "fig": "flow"
+      },
+      {
+       "at": 0.48,
+       "type": "show",
+       "ids": [
+        "partners"
+       ]
+      },
+      {
+       "at": 0.15,
+       "type": "question",
+       "label": "CBQ · Teachers' bank"
+      },
+      {
+       "at": 1.58,
+       "type": "mark",
+       "target": "notpl",
+       "style": "underline"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Rohan's copy",
+     "say": [
+      {
+       "hi": "Chalo, tum examiner bano: Rohan ki kaunsi line sahi hai, kaunsi galat?",
+       "dev": "चलो, तुम एग्ज़ामिनर बनो, रोहन की कौनसी लाइन सही है, कौनसी गलत?",
+       "en": "Come on, be the examiner: which of Rohan's lines are right, and which are wrong?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.05,
+       "type": "copy",
+       "who": "Rohan",
+       "lines": [
+        "Staff salary is debited to P&L A/c.",
+        "Partners' salary: also P&L A/c.",
+        "So A and R are wrong. Answer: (D)"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "examine",
+      "device": "be-the-examiner",
+      "prompt": "Tick or cross each line of Rohan's copy",
+      "xp": 10,
+      "lines": [
+       {
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ruko, staff ki salary to har saal deni padti hai, loss ho tab bhi.",
+          "dev": "रुको, स्टाफ़ की सैलरी तो हर साल देनी पड़ती है, लॉस हो तब भी।",
+          "en": "Wait, staff salary has to be paid every year, even in a year of loss."
+         },
+         {
+          "hi": "Aisa kharcha to P and L me hi jaata hai na, phir socho.",
+          "dev": "ऐसा खर्चा तो पी एंड एल में ही जाता है ना, फिर सोचो।",
+          "en": "An expense like that goes straight to the P and L Account, so think again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Staff kaam ke badle salary leta hai, par partner firm ka owner hai.",
+          "dev": "स्टाफ़ काम के बदले सैलरी लेता है, पर पार्टनर फ़र्म का ओनर है।",
+          "en": "Staff take a salary for their work, but a partner is an owner of the firm."
+         },
+         {
+          "hi": "To owner ko jo milta hai, wo aata kahan se hai, phir socho.",
+          "dev": "तो ओनर को जो मिलता है, वो आता कहाँ से है, फिर सोचो।",
+          "en": "So think again: where does an owner's money come from?"
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Line do pe tumne jo decide kiya tha, bas wahi yahan lagao.",
+          "dev": "लाइन दो पे तुमने जो डिसाइड किया था, बस वही यहाँ लगाओ।",
+          "en": "Just use here what you decided on line two."
+         },
+         {
+          "hi": "Agar partners' salary P and L me nahi jaati, to A galat kaise, phir socho.",
+          "dev": "अगर पार्टनर्स सैलरी पी एंड एल में नहीं जाती, तो ए ग़लत कैसे, फिर सोचो।",
+          "en": "So think again: if partners' salary doesn't go to the P and L Account, how can A be wrong?"
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Badhiya, examiner!",
+        "dev": "बढ़िया, एग्ज़ामिनर!",
+        "en": "Nicely done, examiner!"
+       },
+       {
+        "hi": "Staff ki salary charge hai, par partner owner hai.",
+        "dev": "स्टाफ़ की सैलरी चार्ज है, पर पार्टनर ओनर है।",
+        "en": "Staff salary is a charge, but a partner is an owner."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har line pe poocho: staff aur partner me farak kya hai?",
+        "dev": "हर लाइन पे पूछो, स्टाफ़ और पार्टनर में फ़र्क़ क्या है?",
+        "en": "On every line, ask yourself: what's the difference between staff and a partner?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "Charge or appropriation?",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Where the money goes",
+     "say": [
+      {
+       "hi": "Dekho, firm ki income pehle P and L Account me aati hai.",
+       "dev": "देखो, फ़र्म की इनकम पहले पी एंड एल अकाउंट में आती है।",
+       "en": "Look, the firm's income first comes into the P and L Account."
+      },
+      {
+       "hi": "Jo dena hi hai, profit ho ya loss, wo yahin kat-ta hai: charge.",
+       "dev": "जो देना ही है, प्रॉफ़िट हो या लॉस, वो यहीं कटता है, चार्ज।",
+       "en": "What must be paid, profit or loss, is cut right here: a charge."
+      },
+      {
+       "hi": "Bacha net profit Appropriation me jaata hai, partners me bat-ne.",
+       "dev": "बचा नेट प्रॉफ़िट अप्रोप्रिएशन में जाता है, पार्टनर्स में बँटने।",
+       "en": "The net profit left goes to the Appropriation Account, to be divided among the partners."
+      },
+      {
+       "hi": "Ab loss wala saal socho: kaunsi payment phir bhi deni padegi?",
+       "dev": "अब लॉस वाला साल सोचो, कौनसी पेमेंट फिर भी देनी पड़ेगी?",
+       "en": "Now think of a year of loss: which payment must still be made?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.05,
+       "type": "fig",
+       "fig": "flow"
+      },
+      {
+       "at": 0.4,
+       "type": "show",
+       "ids": [
+        "inc"
+       ]
+      },
+      {
+       "at": 0.6,
+       "type": "show",
+       "ids": [
+        "inflow"
+       ]
+      },
+      {
+       "at": 0.75,
+       "type": "show",
+       "ids": [
+        "pl"
+       ]
+      },
+      {
+       "at": 1.55,
+       "type": "show",
+       "ids": [
+        "chg"
+       ]
+      },
+      {
+       "at": 2.15,
+       "type": "show",
+       "ids": [
+        "np"
+       ]
+      },
+      {
+       "at": 2.45,
+       "type": "show",
+       "ids": [
+        "app"
+       ]
+      },
+      {
+       "at": 2.8,
+       "type": "show",
+       "ids": [
+        "share",
+        "partners"
+       ]
+      },
+      {
+       "at": 3.3,
+       "type": "swap",
+       "hide": [
+        "np",
+        "share"
+       ],
+       "show": [
+        "loss"
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "show",
+       "ids": [
+        "chgitems"
+       ]
+      },
+      {
+       "at": "ok:1.75",
+       "type": "show",
+       "ids": [
+        "appitems"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "why",
+      "prompt": "Must it be paid even in a year of loss?",
+      "xp": 10,
+      "bins": [
+       "Yes: charge",
+       "No: appropriation"
+      ],
+      "cards": [
+       {
+        "t": "Rent to a partner",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Yahan partner us building ka landlord hai.",
+          "dev": "यहाँ पार्टनर उस बिल्डिंग का लैंडलॉर्ड है।",
+          "en": "Here the partner is the landlord of the building."
+         },
+         {
+          "hi": "Kya koi landlord loss ki wajah se apna rent chhod deta hai, phir socho.",
+          "dev": "क्या कोई लैंडलॉर्ड लॉस की वजह से अपना रेंट छोड़ देता है, फिर सोचो।",
+          "en": "Think again: would any landlord give up his rent because of a loss?"
+         }
+        ]
+       },
+       {
+        "t": "Partners' salary",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Employee loss wale saal me bhi apni salary maang sakta hai, par partner to owner hai.",
+          "dev": "एम्प्लॉई लॉस वाले साल में भी अपनी सैलरी माँग सकता है, पर पार्टनर तो ओनर है।",
+          "en": "An employee can ask for his salary even in a year of loss, but a partner is an owner."
+         },
+         {
+          "hi": "Jab profit hi nahi, to owners me divide kya hoga, phir socho.",
+          "dev": "जब प्रॉफ़िट ही नहीं, तो ओनर्स में डिवाइड क्या होगा, फिर सोचो।",
+          "en": "Think again: with no profit at all, what will the owners divide?"
+         }
+        ]
+       },
+       {
+        "t": "Interest on capital",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Capital firm me owner ka apna paisa hai.",
+          "dev": "कैपिटल, फ़र्म में ओनर का अपना पैसा है।",
+          "en": "Capital is the owner's own money in the firm."
+         },
+         {
+          "hi": "Loss wale saal me us paise par return aayega kahan se, phir socho.",
+          "dev": "लॉस वाले साल में उस पैसे पर रिटर्न आएगा कहाँ से, फिर सोचो।",
+          "en": "Think again: in a year of loss, where would a return on that money come from?"
+         }
+        ]
+       },
+       {
+        "t": "Interest on loan",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Loan dete waqt partner bilkul bank jaisa hai, ek lender.",
+          "dev": "लोन देते वक़्त पार्टनर बिलकुल बैंक जैसा है, एक लेंडर।",
+          "en": "When he gives a loan, the partner is just like a bank: a lender."
+         },
+         {
+          "hi": "Kya lender apna interest isliye chhod deta hai ki firm ko loss hua, phir socho.",
+          "dev": "क्या लेंडर अपना इंटरेस्ट इसलिए छोड़ देता है कि फ़र्म को लॉस हुआ, फिर सोचो।",
+          "en": "Think again: does a lender give up his interest just because the firm made a loss?"
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Shabaash!",
+        "dev": "शाबाश!",
+        "en": "Well done!"
+       },
+       {
+        "hi": "Rent aur loan ka interest dena hi padta hai, salary aur capital ka interest sirf profit se.",
+        "dev": "रेंट और लोन का इंटरेस्ट देना ही पड़ता है, सैलरी और कैपिटल का इंटरेस्ट सिर्फ़ प्रॉफ़िट से।",
+        "en": "Rent and interest on the loan have to be paid anyway; salary and interest on capital come only out of profit."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har card se ek hi baat poocho: is saal firm ko loss hua, to kya ye payment phir bhi deni padegi?",
+        "dev": "हर कार्ड से एक ही बात पूछो, इस साल फ़र्म को लॉस हुआ, तो क्या ये पेमेंट फिर भी देनी पड़ेगी?",
+        "en": "Ask one thing of every card: the firm made a loss this year, so does this payment still have to be made?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "Does R explain A?",
+     "say": [
+      {
+       "hi": "To R correct hai, aur A bhi.",
+       "dev": "तो आर करेक्ट है, और ए भी।",
+       "en": "So R is correct, and so is A."
+      },
+      {
+       "hi": "Ab A ke baad because lagao: kya R hi A ki wajah hai?",
+       "dev": "अब ए के बाद बिकॉज़ लगाओ, क्या आर ही ए की वजह है?",
+       "en": "Now put \"because\" after A: is R really the reason for A?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.15,
+       "type": "swap",
+       "hide": [
+        "loss"
+       ],
+       "show": [
+        "np",
+        "share"
+       ]
+      },
+      {
+       "at": 1.3,
+       "type": "write",
+       "text": "A  because  R ?",
+       "color": "blue"
+      },
+      {
+       "at": 1.7,
+       "type": "pulse",
+       "ids": [
+        "app"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "why",
+      "prompt": "Read 'A because R'. Does R explain A?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "fact",
+        "t": "No: R is just another true fact",
+        "say": [
+         {
+          "hi": "Agar R sirf ek alag sach hota, to wo A ka 'kyun' nahi batata.",
+          "dev": "अगर आर सिर्फ़ एक अलग सच होता, तो वो ए का 'क्यों' नहीं बताता।",
+          "en": "If R were just another true fact, it wouldn't tell us why A happens."
+         },
+         {
+          "hi": "Salary Appropriation me kyun jaati hai, aur R kya keh raha hai, phir socho.",
+          "dev": "सैलरी अप्रोप्रिएशन में क्यों जाती है, और आर क्या कह रहा है, फिर सोचो।",
+          "en": "Think again: why does salary go to the Appropriation Account, and what exactly is R saying?"
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "Yes: R is why A happens",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi pakda!",
+          "dev": "सही पकड़ा!",
+          "en": "Well caught!"
+         },
+         {
+          "hi": "Bilkul, salary wahan isliye jaati hai kyunki wo appropriation hai.",
+          "dev": "बिलकुल, सैलरी वहाँ इसलिए जाती है क्योंकि वो अप्रोप्रिएशन है।",
+          "en": "Exactly: salary goes there because it is an appropriation."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Ek sentence banao: salary Appropriation Account me jaati hai, because… R wahan fit hota hai?",
+        "dev": "एक सेंटेंस बनाओ, सैलरी अप्रोप्रिएशन अकाउंट में जाती है, बिकॉज़, आर वहाँ फ़िट होता है?",
+        "en": "Make one sentence: salary goes to the Appropriation Account because… does R fit there?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "checks",
+   "title": "Check A and Check R",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "The two checks",
+     "say": [
+      {
+       "hi": "To A correct hai: salary sirf profit me se milti hai, isliye Appropriation ke debit me.",
+       "dev": "तो ए करेक्ट है, सैलरी सिर्फ़ प्रॉफ़िट में से मिलती है, इसलिए अप्रोप्रिएशन के डेबिट में।",
+       "en": "So A is correct: salary comes only out of profit, so it goes on the debit of the Appropriation Account."
+      },
+      {
+       "hi": "Aur R bhi correct hai, yahi to tumne abhi sort kiya.",
+       "dev": "और आर भी करेक्ट है, यही तो तुमने अभी सॉर्ट किया।",
+       "en": "And R is correct too; that's exactly what you just sorted."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.07,
+       "type": "fig",
+       "fig": "flow"
+      },
+      {
+       "at": 0.1,
+       "type": "show",
+       "ids": [
+        "inc",
+        "inflow",
+        "pl",
+        "chg",
+        "chgitems",
+        "np",
+        "app",
+        "appitems",
+        "share",
+        "partners"
+       ]
+      },
+      {
+       "at": 0.23,
+       "type": "point",
+       "head": "Check A: correct",
+       "text": "Salary to a partner is allowed **only out of profits**, so it is shown on the debit side of the Profit and Loss Appropriation Account, not in the Profit and Loss Account."
+      },
+      {
+       "at": 0.43,
+       "type": "pulse",
+       "ids": [
+        "appitems"
+       ]
+      },
+      {
+       "at": 1.12,
+       "type": "point",
+       "head": "Check R: correct",
+       "text": "An appropriation is a division of profit among the owners; a charge (like rent or interest on a partner's loan) must be paid **whether there is profit or not**. Partners' salary is an appropriation."
+      },
+      {
+       "at": 1.24,
+       "type": "pulse",
+       "ids": [
+        "chg",
+        "chgitems"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "link",
+   "title": "Link and answer",
+   "scenes": [
+    {
+     "id": "s06",
+     "title": "Write the Link and the option",
+     "say": [
+      {
+       "hi": "Copy me ek Link line, phir answer option A, option ke words ke saath.",
+       "dev": "कॉपी में एक लिंक लाइन, फिर आंसर ऑप्शन ए, ऑप्शन के वर्ड्स के साथ।",
+       "en": "In the copy, one Link line, then the answer, option (A), with the option's words."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.16,
+       "type": "point",
+       "head": "Link: R explains A",
+       "text": "Salary goes to the Appropriation Account **because** it is an appropriation."
+      },
+      {
+       "at": 0.32,
+       "type": "write",
+       "wrap": true,
+       "color": "green",
+       "mark": "1",
+       "text": "Answer: (A) Both A and R are correct and R is the correct explanation of A."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Charge: paid even in a year of loss",
+  "Appropriation: only out of profit",
+  "'A because R' reads true: option (A)"
+ ],
+ "words": [
+  [
+   "Assertion",
+   "A statement that is claimed to be correct.",
+   "Statement A: it says where partners' salary is debited."
+  ],
+  [
+   "Reason",
+   "A second statement, offered as the cause of the first.",
+   "Statement R: it says what kind of item partners' salary is."
+  ],
+  [
+   "correct explanation",
+   "R is why A happens: \"A because R\" reads true.",
+   "It is the difference between option (A) and option (B)."
+  ],
+  [
+   "partners' salary",
+   "An amount a partner gets for working in the firm, only if the deed allows it.",
+   "The item both statements are about."
+  ],
+  [
+   "charge against profits",
+   "An expense that must be paid whether there is profit or not.",
+   "One of the two kinds of payment named in R."
+  ],
+  [
+   "appropriation of profit",
+   "A division of the profit already earned among the partners.",
+   "The other kind of payment named in R."
+  ],
+  [
+   "Profit and Loss Appropriation Account",
+   "The extension of the Profit and Loss Account that shows how the net profit is divided among the partners.",
+   "The account named in A."
+  ],
+  [
+   "debited",
+   "Written on the debit (left) side of an account.",
+   "A says on which account's debit side the salary is written."
+  ],
+  [
+   "partnership deed",
+   "The written agreement among the partners.",
+   "A partner gets a salary only if the deed provides for it."
+  ]
+ ],
+ "end": {
+  "title": "Partners' salary: out of profit",
+  "card": "A bad year: who still gets paid?",
+  "card_at": 0.4,
+  "say": [
+   {
+    "hi": "Dukaan me loss wale saal bhi rent aur staff ki salary jaati hai: charge.",
+    "dev": "दुकान में लॉस वाले साल भी रेंट और स्टाफ़ की सैलरी जाती है, चार्ज।",
+    "en": "In a shop, even in a year of loss, the rent and the staff's salary go out: a charge."
+   },
+   {
+    "hi": "Owners ko sirf profit me se milta hai: appropriation.",
+    "dev": "ओनर्स को सिर्फ़ प्रॉफ़िट में से मिलता है, अप्रोप्रिएशन।",
+    "en": "The owners get paid only out of profit: an appropriation."
+   },
+   {
+    "hi": "Aur exam me option se pehle, A because R padh ke dekhna.",
+    "dev": "और एग्ज़ाम में ऑप्शन से पहले, ए बिकॉज़ आर पढ़ के देखना।",
+    "en": "And in the exam, before the option, read \"A because R\" and see if it fits."
+   }
+  ],
+  "remember_at": [
+   0.8,
+   1.6,
+   2.3
+  ]
+ }
+}

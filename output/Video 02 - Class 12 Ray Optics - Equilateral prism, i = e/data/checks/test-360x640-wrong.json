@@ -1,0 +1,65 @@
+{
+ "lesson": "c12-prism-min-deviation-01",
+ "size": "360x640",
+ "wrongFirst": true,
+ "finished": true,
+ "errors": [],
+ "overflow": [],
+ "hidden": [],
+ "sizeChanges": [],
+ "asks": [
+  {
+   "scene": "s04",
+   "kind": "sort",
+   "tapped": "wrong plan (2 steps)",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s04",
+   "kind": "sort",
+   "tapped": "right plan (8 steps)",
+   "wrong": false,
+   "found": true
+  },
+  {
+   "scene": "s05",
+   "kind": "mcq+bet",
+   "tapped": "wrong plan (2 steps)",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s05",
+   "kind": "mcq+bet",
+   "tapped": "right plan (2 steps)",
+   "wrong": false,
+   "found": true
+  },
+  {
+   "scene": "s06",
+   "kind": "tiles",
+   "tapped": "noA",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s06",
+   "kind": "tiles",
+   "tapped": "ok",
+   "wrong": false,
+   "found": true
+  },
+  {
+   "scene": "s07",
+   "kind": "aim",
+   "tapped": "right plan (1 steps)",
+   "wrong": false,
+   "found": true
+  }
+ ],
+ "seconds": 100,
+ "xp": 30,
+ "screens": 43,
+ "sheets": 4
+}

@@ -1,0 +1,10 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "chapter": "Electricity",
+ "compared_with": [
+  "c12-prism-min-deviation-01"
+ ],
+ "pattern": "T T T A:pick T A:tiles A:two A:mcq A:circuit A:order",
+ "errors": [],
+ "warnings": []
+}

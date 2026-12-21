@@ -1,0 +1,58 @@
+{
+ "id": "c12-bst-nature-of-mgmt-03",
+ "class": 12,
+ "subject": "Business Studies",
+ "chapter": "Nature and Significance of Management",
+ "chapter_n": 1,
+ "marks": 6,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/business-studies.md (page images: data/sme-cbq/pages/business-studies/p001.png to p004.png)",
+ "qno": "Q6",
+ "pages": [
+  3,
+  4
+ ],
+ "type": "Long answer (6 marks)",
+ "pattern": "definition-or-statement",
+ "format": "points",
+ "why_picked": "The commonest pattern of the subject (definition-or-statement, 41.3%) at its longest: a pure recall answer of headed points.",
+ "challenge": "Hard to show on purpose: three headed points of 2 marks, each 57 to 66 words (heading, two or three sentences, an example or a closing line). One point is 326 to 403 characters, but a point block holds 200, so each must be split into a point and wrapped lines without losing the bank's words; about 185 words of writing with no case to hang asks on.",
+ "question": {
+  "text": "Explain the following characteristics of management :",
+  "parts": [
+   "(i) Management is a goal-oriented process",
+   "(ii) Management is a continuous process",
+   "(iii) Management is all pervasive"
+  ]
+ },
+ "text": "Explain the following characteristics of management :",
+ "model_answer": [
+  {
+   "line": "**(i) Management is a goal-oriented process:**\nAn organisation has a set of basic goals, which are the reason for its existence. Management unites the efforts of different individuals to achieve these goals. Its success is judged by how far the goals are achieved.\nExample: a company aiming to sell 5,000 heaters in winter plans, organises and directs all its efforts towards this target.",
+   "n": "(i)",
+   "head": "Management is a goal-oriented process",
+   "text": "An organisation has a set of basic goals, which are the reason for its existence. Management unites the efforts of different individuals to achieve these goals. Its success is judged by how far the goals are achieved.",
+   "then": "Example: a company aiming to sell 5,000 heaters in winter plans, organises and directs all its efforts towards this target.",
+   "mark": "2"
+  },
+  {
+   "line": "**(ii) Management is a continuous process:**\nManagement is a series of functions (planning, organising, staffing, directing and controlling) performed by all managers, again and again, as long as the organisation exists. A manager performs these functions simultaneously, not one after another and then stops.\nExample: a manager may plan next month's production in the morning, recruit staff in the afternoon and check today's output in the evening.",
+   "n": "(ii)",
+   "head": "Management is a continuous process",
+   "text": "Management is a series of functions (planning, organising, staffing, directing and controlling) performed by all managers, again and again, as long as the organisation exists. A manager performs these functions simultaneously, not one after another and then stops.",
+   "then": "Example: a manager may plan next month's production in the morning, recruit staff in the afternoon and check today's output in the evening.",
+   "mark": "2"
+  },
+  {
+   "line": "**(iii) Management is all pervasive:**\nThe activities of management are common to all organisations, whether economic, social or political, big or small, in any country. A school, a hospital, a political party and a business firm all need management.\nThe basic functions are the same everywhere; only the way they are carried out differs with culture and conditions.",
+   "n": "(iii)",
+   "head": "Management is all pervasive",
+   "text": "The activities of management are common to all organisations, whether economic, social or political, big or small, in any country. A school, a hospital, a political party and a business firm all need management.",
+   "then": "The basic functions are the same everywhere; only the way they are carried out differs with culture and conditions.",
+   "mark": "2"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/business-studies.json"
+}

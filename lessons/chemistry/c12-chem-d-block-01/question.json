@@ -1,0 +1,51 @@
+{
+ "id": "c12-chem-d-block-01",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "The d- and f-Block Elements",
+ "chapter_n": 4,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/chemistry.md (checked line by line against the page images data/sme-cbq/pages/chemistry/p001.png to p054.png)",
+ "qno": "Q1",
+ "pages": [
+  18
+ ],
+ "type": "MCQ (1 mark), set in a lab story",
+ "pattern": "situation-application",
+ "format": "mcq",
+ "why_picked": "Inorganic, 1 mark, a story: a student must see that a yellow-to-orange change means chromate became dichromate, so the unknown liquid is an acid.",
+ "challenge": "The clue and the answer are colours (yellow, orange), but board ink is only navy, blue, red and green, so the change needs a small test-tube figure with two states. The whole lesson must fit 40 to 100 s with one ask, yet the ionic equation with its charges (CrO_4^{2−}, Cr_2O_7^{2−}, H^{+}) has to be written. 'Methyl orange' is a tempting option only because of its name.",
+ "question": {
+  "text": "While doing qualitative analysis in the chemistry lab, Abhishek added yellow coloured potassium chromate solution into a test tube. He was surprised to see the colour of the solution changing immediately to orange. He realised that the test tube was not clean and contained a few drops of some liquid. Which of the following substances is most likely to be present in the test tube before adding potassium chromate solution ?",
+  "options": [
+   "(A) Sodium hydrogen carbonate solution",
+   "(B) Methyl orange solution",
+   "(C) Sodium hydroxide solution",
+   "(D) HCl solution"
+  ]
+ },
+ "text": "While doing qualitative analysis in the chemistry lab, Abhishek added yellow coloured potassium chromate solution into a test tube. He was surprised to see the colour of the solution changing immediately to orange. He realised that the test tube was not clean and contained a few drops of some liquid. Which of the following substances is most likely to be present in the test tube before adding potassium chromate solution ?",
+ "model_answer": [
+  {
+   "line": "Answer : (D) HCl solution"
+  },
+  {
+   "line": "Solution :"
+  },
+  {
+   "line": "The yellow chromate ion changes to the orange dichromate ion when the solution is acidified :"
+  },
+  {
+   "line": "2CrO_4^{2−} + 2H^{+} → Cr_2O_7^{2−} + H_2O"
+  },
+  {
+   "line": "∴ The liquid present must supply H^{+} ions, i.e. it is HCl solution."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "One small test tube in two states, drawn as an SVG computed in Python (figure-guide.md): state 1 yellow solution labelled CrO_4^{2−}, state 2 orange solution labelled Cr_2O_7^{2−}, changed with a swap when Sir adds the chromate. The orange state must not show before the ask. Not from NCERT (its Fig. 4.5 shows colours of aquated ions, not this test)."
+ ],
+ "input_file": "data/picks/chemistry.json"
+}

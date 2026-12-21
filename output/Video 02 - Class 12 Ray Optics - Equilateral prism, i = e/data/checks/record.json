@@ -1,0 +1,223 @@
+{
+ "lesson": "c12-prism-min-deviation-01",
+ "url": "file:///Users/saumyaladdha/newFlow/physics/lessons/c12-prism-min-deviation-01/index.html#c12-prism-min-deviation-01",
+ "out": "/Users/saumyaladdha/newFlow/physics/lessons/c12-prism-min-deviation-01/video/c12-prism-min-deviation-01.mp4",
+ "finished": true,
+ "recordedAt": "2026-12-15T11:17:07.492Z",
+ "viewport": [
+  390,
+  844
+ ],
+ "scale": 2,
+ "fps": 30,
+ "duration": 290.88,
+ "bytes": 14544365,
+ "streams": [
+  "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 780x1688 [SAR 1:1 DAR 195:422], 280 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+  "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 110 kb/s (default)"
+ ],
+ "xp": 50,
+ "capture": {
+  "frames": 11718,
+  "firstFrameAfterStartMs": 61,
+  "avgFps": 40.29,
+  "intervalMs": {
+   "p50": 16.7,
+   "p90": 16.7,
+   "p99": 16.7,
+   "max": 16315
+  },
+  "gapsOver100ms": 99,
+  "gapsOver1s": 24,
+  "jpegMB": 1600
+ },
+ "clips": [
+  {
+   "id": "intro",
+   "start": 0.013,
+   "from": 0,
+   "played": 16.68,
+   "slipMs": 57,
+   "cut": false,
+   "why": "pause",
+   "len": 16.68,
+   "text": "Do marks ka ye prism question ek line ka lagta hai. Zyaadatar bachche yahan 45 degree likh dete hain, aur yahin unke marks kat-te hain. 45 degree me kya galti hai, pehle khud socho, phir saath me dekhte hain."
+  },
+  {
+   "id": "s01",
+   "start": 18.154,
+   "from": 0,
+   "played": 21.03,
+   "slipMs": 50,
+   "cut": false,
+   "why": "pause",
+   "len": 21.03,
+   "text": "Chalo, ise saath me padhte hain; do marks ka hai, aaram se ho jaayega. Ek equilateral prism hai, yaani teeno angles 60 degree ke. Ek ray isme se aise pass hoti hai ki angle of incidence aur angle of emergence equal hain. Aur dono, prism ke angle ke three-fourth hain."
+  },
+  {
+   "id": "s02",
+   "start": 39.239,
+   "from": 0,
+   "played": 8.95,
+   "slipMs": 35,
+   "cut": false,
+   "why": "pause",
+   "len": 8.95,
+   "text": "To prism ka angle A, 60 degree hai. Aur i, e ke equal hai, aur dono A ke three-fourth."
+  },
+  {
+   "id": "s03",
+   "start": 48.743,
+   "from": 0,
+   "played": 28.22,
+   "slipMs": 52,
+   "cut": false,
+   "why": "pause",
+   "len": 28.22,
+   "text": "Pehle deviation ka matlab samjho. Ray prism me ghuste waqt bhi bend hoti hai, aur bahar nikalte waqt bhi, aur dono baar base ki taraf. Apni original direction se ray jitna turn hui, wahi angle of deviation hai. Aur ek special case yaad rakho: jab i aur e equal hon, to deviation sabse kam hota hai, ise minimum deviation kehte hain."
+  },
+  {
+   "id": "s04",
+   "start": 77.529,
+   "from": 0,
+   "played": 21.37,
+   "slipMs": 32,
+   "cut": false,
+   "why": "pause",
+   "len": 21.37,
+   "text": "To chalo, pehle i nikalte hain. i, A ka three-fourth hai, yaani 60 ka three-fourth, 45 degree. Exam me kai bachche is line ke baad pen rok dete hain, aur likh dete hain: answer, 45 degree. To batao, is question me kya given hai, aur kya find karna hai?"
+  },
+  {
+   "id": "s04_ok",
+   "start": 106.592,
+   "from": 0,
+   "played": 13.2,
+   "slipMs": 32,
+   "cut": false,
+   "why": "pause",
+   "len": 13.2,
+   "text": "Shabaash! Poore question me sirf ek cheez poochi gayi hai, angle of deviation. 45 degree to i hai, delta nahi, isliye wahan pen rokna nahi hai."
+  },
+  {
+   "id": "s05",
+   "start": 119.857,
+   "from": 0,
+   "played": 26.96,
+   "slipMs": 33,
+   "cut": false,
+   "why": "pause",
+   "len": 26.96,
+   "text": "To ab deviation nikalna hai, aur question me i aur e equal hain, yaani ye minimum deviation ka case hai. Yaad hai, ray do baar bend hoti hai: ek baar prism me ghuste waqt, ek baar bahar nikalte waqt. Dono bends add karo to total deviation milta hai; to i, e aur A se deviation ka relation kya hoga, aur tum kitne sure ho?"
+  },
+  {
+   "id": "s05_ok",
+   "start": 149.775,
+   "from": 0,
+   "played": 11.99,
+   "slipMs": 46,
+   "cut": false,
+   "why": "pause",
+   "len": 11.99,
+   "text": "Bilkul! Andar ke do angles ka sum hamesha A hota hai, isliye deviation, i plus e minus A."
+  },
+  {
+   "id": "s06",
+   "start": 161.843,
+   "from": 0,
+   "played": 12.86,
+   "slipMs": 57,
+   "cut": false,
+   "why": "pause",
+   "len": 12.86,
+   "text": "To formula mil gaya, ab bas values rakhni hain. i aur e dono 45 degree, aur A 60 degree. To deviation kitna aayega?"
+  },
+  {
+   "id": "s06_ok",
+   "start": 177.487,
+   "from": 0,
+   "played": 9.11,
+   "slipMs": 47,
+   "cut": false,
+   "why": "pause",
+   "len": 9.11,
+   "text": "Bahut badhiya! 90 me se 60 gaye, to 30 degree, aur unit degree likhna mat bhoolna."
+  },
+  {
+   "id": "s07",
+   "start": 187.158,
+   "from": 0,
+   "played": 28.98,
+   "slipMs": 38,
+   "cut": false,
+   "why": "pause",
+   "len": 28.98,
+   "text": "Ab ek baar mila ke dekho, kya 30 degree sach me sabse kam deviation hai? Yahan ray ki tail pakad ke tum ray ko ghuma sakte ho, aur i badalta jaayega. Neeche graph me har i ke liye deviation ka ek dot lagta jaayega, to dots par nazar rakhna. To ray ko dono taraf ghuma ke dekho, aur batao, kis i par deviation sabse kam hota hai?"
+  },
+  {
+   "id": "s07_ok",
+   "start": 225.938,
+   "from": 0,
+   "played": 19.75,
+   "slipMs": 31,
+   "cut": false,
+   "why": "pause",
+   "len": 19.75,
+   "text": "Haan, yahi! Dekha, dono taraf deviation increase hota hai, aur beech me, jab i aur e dono 45 degree hain, tab sabse kam, 30 degree, yaani hamara answer. Aur tab andar wali ray base ke parallel chalti hai."
+  },
+  {
+   "id": "s08",
+   "start": 246.233,
+   "from": 0,
+   "played": 20.39,
+   "slipMs": 31,
+   "cut": false,
+   "why": "pause",
+   "len": 20.39,
+   "text": "Ab ise exam ki copy me utaarte hain: bas teen lines. Pehli line: i aur e equal hain, yaani minimum deviation. Doosri line: i ki value, 45 degree. Teesri line par formula, values, aur answer: 30 degree."
+  },
+  {
+   "id": "end",
+   "start": 266.677,
+   "from": 0,
+   "played": 22.52,
+   "slipMs": 34,
+   "cut": false,
+   "why": "pause",
+   "len": 22.52,
+   "text": "To bas itna tha. 45 degree par mat rukna, question ne deviation poocha tha. Aur yaad rakhna: i aur e equal hon to minimum deviation, aur delta equal to i plus e minus A. Lab me bhi prism ka refractive index isi minimum deviation position par measure karte hain."
+  }
+ ],
+ "answers": [
+  {
+   "at": 17.8,
+   "scene": "(question)",
+   "kind": "start",
+   "value": "stuck"
+  },
+  {
+   "at": 101.14,
+   "scene": "s04",
+   "kind": "sort",
+   "value": "plan"
+  },
+  {
+   "at": 148.66,
+   "scene": "s05",
+   "kind": "mcq+bet",
+   "value": "plan"
+  },
+  {
+   "at": 177.14,
+   "scene": "s06",
+   "kind": "tiles",
+   "value": "ok"
+  },
+  {
+   "at": 218.1,
+   "scene": "s07",
+   "kind": "aim",
+   "value": "plan"
+  }
+ ],
+ "warnings": []
+}

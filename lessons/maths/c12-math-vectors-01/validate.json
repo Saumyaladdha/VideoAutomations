@@ -1,0 +1,24 @@
+{
+ "lesson": "c12-math-vectors-01",
+ "errors": [],
+ "warnings": [
+  "scene s06: about 12 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s04",
+   "examine"
+  ],
+  [
+   "s07",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:mcq T A:examine T T A:mcq T",
+ "speech_minutes": 3.6,
+ "clips": 24
+}

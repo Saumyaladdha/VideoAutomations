@@ -1,0 +1,40 @@
+{
+ "lesson": "c12-bst-nature-of-mgmt-03",
+ "errors": [],
+ "warnings": [
+  "scene s10: about 10 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "lightning"
+  ],
+  [
+   "s04",
+   "mcq"
+  ],
+  [
+   "s06",
+   "order"
+  ],
+  [
+   "s07",
+   "mcq"
+  ],
+  [
+   "s08",
+   "pick"
+  ],
+  [
+   "s09",
+   "mcq"
+  ],
+  [
+   "s11",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:lightning T A:mcq T A:order A:mcq A:pick A:mcq T A:mcq",
+ "speech_minutes": 7.9,
+ "clips": 35
+}

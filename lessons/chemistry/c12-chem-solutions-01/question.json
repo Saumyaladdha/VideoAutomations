@@ -1,0 +1,88 @@
+{
+ "id": "c12-chem-solutions-01",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Solutions",
+ "chapter_n": 1,
+ "marks": 5,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/chemistry.md (checked line by line against the page images data/sme-cbq/pages/chemistry/p001.png to p054.png)",
+ "qno": "Q5",
+ "pages": [
+  4,
+  5
+ ],
+ "type": "Long answer in three parts: one reason and two numericals (5 marks)",
+ "pattern": "multi-step-numerical",
+ "format": "numerical",
+ "why_picked": "Physical, 5 marks, the usual long question of this subject: three unrelated parts (1 + 2 + 2), two full numericals with step marks and one reason.",
+ "challenge": "Three parts in one lesson of 5 to 7 minutes: a reason point inside a numerical format, and two separate Given blocks. Units in index form (L atm K^{−1} mol^{−1}, K kg mol^{−1}), powers of ten (2.32 × 10^{−2}), the ion equation that gives i = 3, the °C to K step, and formula lines far longer than 44 characters that must be stacked as fractions. Part (iii) does not end at 256 g mol^{−1}: the answer is S_8.",
+ "question": {
+  "text": "Answer the following :",
+  "parts": [
+   "(i) The value of van't Hoff factor for ethanoic acid in benzene is found to be close to 0.5. Explain. (1)",
+   "(ii) Determine the osmotic pressure of a solution prepared by dissolving 2.32 × 10^{−2} g of K_2SO_4 in 2 L of solution at 25 °C, assuming that K_2SO_4 is completely dissociated. (R = 0.082 L atm K^{−1} mol^{−1}, Molar mass of K_2SO_4 = 174 g mol^{−1}) (2)",
+   "(iii) When 25.6 g of sulphur was dissolved in 1000 g of benzene, the freezing point was lowered by 0.512 K. Calculate the molecular formula of sulphur (S_x). (Kf for benzene = 5.12 K kg mol^{−1}, Atomic mass of sulphur = 32 g mol^{−1}) (2)"
+  ]
+ },
+ "text": "Answer the following :",
+ "model_answer": [
+  {
+   "line": "(i)"
+  },
+  {
+   "line": "Ethanoic acid molecules associate in benzene to form dimers through hydrogen bonding, so the number of solute particles is reduced to nearly half. Hence, the van't Hoff factor is close to 0.5.",
+   "mark": "1"
+  },
+  {
+   "line": "(ii)"
+  },
+  {
+   "line": "Given : w = 2.32 × 10^{−2} g ; M = 174 g mol^{−1} ; V = 2 L ; T = 25 °C = 298 K ; R = 0.082 L atm K^{−1} mol^{−1}"
+  },
+  {
+   "line": "K_2SO_4 → 2K^{+} + SO_4^{2−} , so i = 3"
+  },
+  {
+   "line": "Formula : π = i (w / M) (1 / V) R T",
+   "mark": "½"
+  },
+  {
+   "line": "n = 2.32 × 10^{−2} / 174 = 1.333 × 10^{−4} mol ; C = 1.333 × 10^{−4} / 2 = 6.67 × 10^{−5} mol L^{−1}",
+   "mark": "½"
+  },
+  {
+   "line": "π = 3 × 6.67 × 10^{−5} × 0.082 × 298 = 4.89 × 10^{−3} atm"
+  },
+  {
+   "line": "∴ Osmotic pressure of the solution = 4.89 × 10^{−3} atm",
+   "mark": "1"
+  },
+  {
+   "line": "(iii)"
+  },
+  {
+   "line": "Given : w_2 = 25.6 g ; w_1 = 1000 g ; ΔTf = 0.512 K ; Kf = 5.12 K kg mol^{−1}"
+  },
+  {
+   "line": "Formula : M_2 = (Kf × w_2 × 1000) / (ΔTf × w_1)",
+   "mark": "½"
+  },
+  {
+   "line": "M_2 = (5.12 × 25.6 × 1000) / (0.512 × 1000) = 256 g mol^{−1}",
+   "mark": "½"
+  },
+  {
+   "line": "For S_x : 32 × x = 256 , so x = 256 / 32 = 8"
+  },
+  {
+   "line": "∴ Molecular formula of sulphur = S_8",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "None needed. Optional for part (i): two ethanoic acid molecules joined by two hydrogen bonds (a dimer). smiles.py cannot draw hydrogen bonds; it would be a hand-computed SVG, and the 1-mark part does not ask for it."
+ ],
+ "input_file": "data/picks/chemistry.json"
+}

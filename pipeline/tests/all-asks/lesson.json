@@ -1,0 +1,712 @@
+{
+ "id": "test-all-asks",
+ "class": 10,
+ "subject": "Physics",
+ "chapter": "Test",
+ "title": "All new asks",
+ "marks": 3,
+ "source": {
+  "label": "Practice question"
+ },
+ "style": {
+  "hook": "predict",
+  "opening": "predict-first",
+  "skeleton": "predict-test",
+  "exam": "student-orders",
+  "ending": "exam-tip"
+ },
+ "question": {
+  "text": "A ray passes through an [[eq|equilateral prism]] so that [[ie|i = e]] and each is ¾ of A. Find the [[dev|angle of deviation]]."
+ },
+ "hook": {
+  "title": "Test · all new asks",
+  "text": "Every new kind of ask, one after another."
+ },
+ "intro": [
+  {
+   "hi": "Ye test lesson hai.",
+   "dev": "Ye test lesson hai.",
+   "en": "Ye test lesson hai."
+  },
+  {
+   "hi": "Har naya ask ek baar aayega.",
+   "dev": "Har naya ask ek baar aayega.",
+   "en": "Har naya ask ek baar aayega."
+  }
+ ],
+ "figures": {},
+ "remember": [
+  "Parallel: R is less than the smallest",
+  "δ = i + e − A"
+ ],
+ "words": [],
+ "end": {
+  "title": "All asks done",
+  "say": [
+   {
+    "hi": "Ho gaya.",
+    "dev": "Ho gaya.",
+    "en": "Ho gaya."
+   },
+   {
+    "hi": "Sab asks chal gaye.",
+    "dev": "Sab asks chal gaye.",
+    "en": "Sab asks chal gaye."
+   }
+  ],
+  "remember_at": [
+   0.5,
+   1.2
+  ]
+ },
+ "sections": [
+  {
+   "title": "Guess",
+   "scenes": [
+    {
+     "id": "s01",
+     "say": [
+      {
+       "hi": "Pehle ek guess.",
+       "dev": "Pehle ek guess.",
+       "en": "Pehle ek guess."
+      },
+      {
+       "hi": "Total current kitna hoga?",
+       "dev": "Total current kitna hoga?",
+       "en": "Total current kitna hoga?"
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "4 Ω, 6 Ω, 12 Ω in parallel, 6 V",
+       "at": 0.4
+      },
+      {
+       "type": "write",
+       "text": "R = 2 Ω, so I = 6/2 = 3 A",
+       "color": "green",
+       "at": "ok:0.5"
+      }
+     ],
+     "ask": {
+      "kind": "estimate",
+      "device": "estimate-first",
+      "prompt": "About how much current?",
+      "min": 0,
+      "max": 12,
+      "step": 0.5,
+      "unit": "A",
+      "answer": 3,
+      "close": 1,
+      "ok_say": [
+       {
+        "hi": "Bilkul paas!",
+        "dev": "Bilkul paas!",
+        "en": "Bilkul paas!"
+       },
+       {
+        "hi": "R do ohm hai, to current teen ampere.",
+        "dev": "R do ohm hai, to current teen ampere.",
+        "en": "R do ohm hai, to current teen ampere."
+       }
+      ],
+      "far_say": [
+       {
+        "hi": "Answer teen ampere hai.",
+        "dev": "Answer teen ampere hai.",
+        "en": "Answer teen ampere hai."
+       },
+       {
+        "hi": "Parallel me R chhota hota hai.",
+        "dev": "Parallel me R chhota hota hai.",
+        "en": "Parallel me R chhota hota hai."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Build",
+   "scenes": [
+    {
+     "id": "s02",
+     "say": [
+      {
+       "hi": "Ab circuit banao.",
+       "dev": "Ab circuit banao.",
+       "en": "Ab circuit banao."
+      },
+      {
+       "hi": "Ammeter ko teen ampere tak le aao?",
+       "dev": "Ammeter ko teen ampere tak le aao?",
+       "en": "Ammeter ko teen ampere tak le aao?"
+      }
+     ],
+     "board": [
+      {
+       "type": "circuit",
+       "V": 6,
+       "R": [
+        4,
+        6,
+        12
+       ],
+       "start": [
+        "s",
+        "s",
+        "s"
+       ],
+       "at": 0.3
+      }
+     ],
+     "ask": {
+      "kind": "circuit",
+      "device": "build-it",
+      "prompt": "Make the ammeter read 3 A",
+      "goal": {
+       "I": 3
+      },
+      "ok_say": [
+       {
+        "hi": "Teeno side by side.",
+        "dev": "Teeno side by side.",
+        "en": "Teeno side by side."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Side by side lagao.",
+        "dev": "Side by side lagao.",
+        "en": "Side by side lagao."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Two answers",
+   "scenes": [
+    {
+     "id": "s03",
+     "say": [
+      {
+       "hi": "Riya aur Aman ke answers dekho.",
+       "dev": "Riya aur Aman ke answers dekho.",
+       "en": "Riya aur Aman ke answers dekho."
+      },
+      {
+       "hi": "Kaun sahi hai?",
+       "dev": "Kaun sahi hai?",
+       "en": "Kaun sahi hai?"
+      }
+     ],
+     "board": [
+      {
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "R = 4 + 6 + 12",
+          "R = 22 Ω"
+         ]
+        },
+        {
+         "name": "Aman",
+         "lines": [
+          "1/R = 1/4 + 1/6 + 1/12",
+          "R = ½ Ω"
+         ]
+        }
+       ],
+       "at": 0.4
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Who gets full marks?",
+      "options": [
+       {
+        "v": "r",
+        "t": "Riya",
+        "say": [
+         {
+          "hi": "Riya ne series ki tarah joda. Phir socho.",
+          "dev": "Riya ne series ki tarah joda. Phir socho.",
+          "en": "Riya ne series ki tarah joda. Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "a",
+        "t": "Aman",
+        "say": [
+         {
+          "hi": "Aman flip karna bhool gaya. Phir socho.",
+          "dev": "Aman flip karna bhool gaya. Phir socho.",
+          "en": "Aman flip karna bhool gaya. Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "n",
+        "t": "Neither",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Wah! Dono galat. R do ohm hai.",
+          "dev": "Wah! Dono galat. R do ohm hai.",
+          "en": "Wah! Dono galat. R do ohm hai."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mark",
+   "scenes": [
+    {
+     "id": "s04",
+     "say": [
+      {
+       "hi": "Ab tum examiner ho.",
+       "dev": "Ab tum examiner ho.",
+       "en": "Ab tum examiner ho."
+      },
+      {
+       "hi": "Har line check karo?",
+       "dev": "Har line check karo?",
+       "en": "Har line check karo?"
+      }
+     ],
+     "board": [
+      {
+       "type": "copy",
+       "who": "Aman",
+       "lines": [
+        "1/R = 1/4 + 1/6 + 1/12",
+        "1/R = 6/12",
+        "R = ½ Ω",
+        "I = 6 ÷ ½ = 12 A"
+       ],
+       "at": 0.3
+      }
+     ],
+     "ask": {
+      "kind": "examine",
+      "device": "be-the-examiner",
+      "prompt": "Mark each line of Aman’s answer",
+      "lines": [
+       {
+        "ok": true
+       },
+       {
+        "ok": true
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Line teen dekho: ye 1 by R hai. Phir socho.",
+          "dev": "Line teen dekho: ye 1 by R hai. Phir socho.",
+          "en": "Line teen dekho: ye 1 by R hai. Phir socho."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Line chaar galat R se aayi. Phir socho.",
+          "dev": "Line chaar galat R se aayi. Phir socho.",
+          "en": "Line chaar galat R se aayi. Phir socho."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Sharp examiner!",
+        "dev": "Sharp examiner!",
+        "en": "Sharp examiner!"
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har line par tick ya cross lagao.",
+        "dev": "Har line par tick ya cross lagao.",
+        "en": "Har line par tick ya cross lagao."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Aim",
+   "scenes": [
+    {
+     "id": "s05",
+     "say": [
+      {
+       "hi": "Ab prism.",
+       "dev": "Ab prism.",
+       "en": "Ab prism."
+      },
+      {
+       "hi": "Ray ko ghumao, deviation kab sabse kam hai?",
+       "dev": "Ray ko ghumao, deviation kab sabse kam hai?",
+       "en": "Ray ko ghumao, deviation kab sabse kam hai?"
+      }
+     ],
+     "board": [
+      {
+       "type": "prism",
+       "A": 60,
+       "n": 1.4142,
+       "i": 30,
+       "at": 0.3
+      }
+     ],
+     "ask": {
+      "kind": "aim",
+      "device": "explore-by-moving",
+      "prompt": "Find where δ is smallest",
+      "goal": {
+       "i": 45,
+       "tol": 1.5
+      },
+      "ok_say": [
+       {
+        "hi": "Yahin! i barabar e.",
+        "dev": "Yahin! i barabar e.",
+        "en": "Yahin! i barabar e."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Ray ka tail pakad ke ghumao.",
+        "dev": "Ray ka tail pakad ke ghumao.",
+        "en": "Ray ka tail pakad ke ghumao."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sort and bet",
+   "scenes": [
+    {
+     "id": "s06",
+     "say": [
+      {
+       "hi": "Question padho.",
+       "dev": "Question padho.",
+       "en": "Question padho."
+      },
+      {
+       "hi": "Kya diya hai, kya poocha hai?",
+       "dev": "Kya diya hai, kya poocha hai?",
+       "en": "Kya diya hai, kya poocha hai?"
+      }
+     ],
+     "board": [
+      {
+       "type": "question",
+       "at": 0.2
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "given-or-asked",
+      "prompt": "Given or to find?",
+      "cards": [
+       {
+        "t": "equilateral prism",
+        "bin": 0
+       },
+       {
+        "t": "angle of deviation",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Ye poocha hai. Phir socho.",
+          "dev": "Ye poocha hai. Phir socho.",
+          "en": "Ye poocha hai. Phir socho."
+         }
+        ]
+       },
+       {
+        "t": "i = e",
+        "bin": 0
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Sorted!",
+        "dev": "Sorted!",
+        "en": "Sorted!"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s07",
+     "say": [
+      {
+       "hi": "Formula batao.",
+       "dev": "Formula batao.",
+       "en": "Formula batao."
+      },
+      {
+       "hi": "Kitne sure ho?",
+       "dev": "Kitne sure ho?",
+       "en": "Kitne sure ho?"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "device": "confidence-bet",
+      "prompt": "Which relation gives δ?",
+      "sure_say": [
+       {
+        "hi": "Itna pakka? Phir socho.",
+        "dev": "Itna pakka? Phir socho.",
+        "en": "Itna pakka? Phir socho."
+       }
+      ],
+      "options": [
+       {
+        "v": "a",
+        "t": "δ = i + e",
+        "say": [
+         {
+          "hi": "A kahan gaya? Phir socho.",
+          "dev": "A kahan gaya? Phir socho.",
+          "en": "A kahan gaya? Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "b",
+        "t": "δ = i + e − A",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul!",
+          "dev": "Bilkul!",
+          "en": "Bilkul!"
+         }
+        ]
+       },
+       {
+        "v": "c",
+        "t": "δ = (n − 1) A",
+        "say": [
+         {
+          "hi": "Ye thin prism ka hai. Phir socho.",
+          "dev": "Ye thin prism ka hai. Phir socho.",
+          "en": "Ye thin prism ka hai. Phir socho."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Write",
+   "scenes": [
+    {
+     "id": "s08",
+     "say": [
+      {
+       "hi": "Ab copy likho.",
+       "dev": "Ab copy likho.",
+       "en": "Ab copy likho."
+      },
+      {
+       "hi": "Pehli line kaunsi?",
+       "dev": "Pehli line kaunsi?",
+       "en": "Pehli line kaunsi?"
+      }
+     ],
+     "board": [
+      {
+       "type": "slots",
+       "n": 4,
+       "at": 0.3
+      }
+     ],
+     "ask": {
+      "kind": "order",
+      "device": "order-the-copy",
+      "prompt": "Write the answer in order",
+      "lines": [
+       {
+        "t": "A = 60°, i = e = ¾ A"
+       },
+       {
+        "t": "i = e = 45°",
+        "say": [
+         {
+          "hi": "Pehle given likho. Phir socho.",
+          "dev": "Pehle given likho. Phir socho.",
+          "en": "Pehle given likho. Phir socho."
+         }
+        ]
+       },
+       {
+        "t": "δ = i + e − A",
+        "needs": []
+       },
+       {
+        "t": "δ = 45° + 45° − 60° = 30°",
+        "needs": [
+         1,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Pehle formula. Phir socho.",
+          "dev": "Pehle formula. Phir socho.",
+          "en": "Pehle formula. Phir socho."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Full marks!",
+        "dev": "Full marks!",
+        "en": "Full marks!"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s09",
+     "say": [
+      {
+       "hi": "Last, lightning round.",
+       "dev": "Last, lightning round.",
+       "en": "Last, lightning round."
+      },
+      {
+       "hi": "Ready?",
+       "dev": "Ready?",
+       "en": "Ready?"
+      }
+     ],
+     "ask": {
+      "kind": "lightning",
+      "device": "quick-recall",
+      "prompt": "True or false?",
+      "seconds": 20,
+      "cards": [
+       {
+        "t": "In parallel each resistor gets 6 V.",
+        "true": true
+       },
+       {
+        "t": "Parallel increases R.",
+        "true": false
+       },
+       {
+        "t": "At minimum deviation, i = e.",
+        "true": true
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Bahut badhiya!",
+        "dev": "Bahut badhiya!",
+        "en": "Bahut badhiya!"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cellsec",
+   "title": "Cell",
+   "scenes": [
+    {
+     "id": "s20",
+     "title": "Cell",
+     "say": [
+      {
+       "hi": "Adj A me ye kahan jayega?",
+       "dev": "Adj A me ye kahan jayega?",
+       "en": "Adj A me ye kahan jayega?"
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "A_{12} = −5",
+       "at": 0.2
+      }
+     ],
+     "ask": {
+      "kind": "cell",
+      "device": "where-in-grid",
+      "prompt": "Where does −5 (A_{12}) go in adj A?",
+      "rows": 3,
+      "cols": 3,
+      "ok": [
+       2,
+       1
+      ],
+      "name": "adj A =",
+      "fill": {
+       "1,1": "4"
+      },
+      "value": "−5",
+      "wrong": [
+       {
+        "cell": [
+         1,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Ye A_{12} ki apni jagah hai, adj A me transpose hota hai, phir socho.",
+          "dev": "Ye A_{12} ki apni jagah hai, adj A me transpose hota hai, phir socho.",
+          "en": "Ye A_{12} ki apni jagah hai, adj A me transpose hota hai, phir socho."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Adjoint me row aur column badal jaate hain.",
+        "dev": "Adjoint me row aur column badal jaate hain.",
+        "en": "Adjoint me row aur column badal jaate hain."
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Sahi! Transpose ki wajah se row 2, column 1.",
+        "dev": "Sahi! Transpose ki wajah se row 2, column 1.",
+        "en": "Sahi! Transpose ki wajah se row 2, column 1."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

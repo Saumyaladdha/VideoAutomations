@@ -1,0 +1,13 @@
+{
+ "id": "c12-tir-three-liquids-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "marks": "3",
+ "source_text": "CBSE 2026 · Physics 55/1/1 · Q28",
+ "text": "(a) State the two conditions under which total internal reflection occurs. (b) A transparent container contains layers of three immiscible transparent liquids A, B and C of refractive indices n, 3n/4 and 2n/3, respectively. A laser beam is incident at the interface between A and B at an angle θ. Prove that the beam does not enter region C at all for sin θ ≥ 2/3.",
+ "answer": "sin r₂ = (3/2) sin θ ≥ 1 for sin θ ≥ 2/3, so the beam is totally reflected at B–C",
+ "figure": "",
+ "options": [],
+ "input_file": "input/2026-12-15-exam-first-three.md"
+}

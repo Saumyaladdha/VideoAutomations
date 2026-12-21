@@ -1,0 +1,238 @@
+{
+ "name": "Physics",
+ "code": "phy",
+ "class": 12,
+ "teacher": {
+  "role": "Physics teacher",
+  "terms": "physics terms in English, said the way Indian teachers say them: electric field, flux, potential difference, emf, internal resistance, magnetic field, phasor, wavelength, work function, binding energy; symbols by name (epsilon naught, mu naught, lambda, nu, phi naught, omega, theta, delta m); units in full (newton per coulomb, tesla, electron volt, microfarad); powers as 'ten to the power minus six'",
+  "scene": "drawing a labelled diagram and writing a derivation step by step on the board"
+ },
+ "screen": {
+  "auto_fractions": true
+ },
+ "formats": {
+  "numerical": {
+   "marks_on": [
+    "write",
+    "point",
+    "table",
+    "reveal"
+   ]
+  },
+  "derivation": {
+   "marks_on": [
+    "write",
+    "point",
+    "fig"
+   ]
+  }
+ },
+ "length": {
+  "1": [
+   40,
+   100,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "fit": [
+   "tiles",
+   "catch",
+   "pick",
+   "mcq",
+   "estimate",
+   "examine",
+   "order",
+   "sort",
+   "two",
+   "slider",
+   "circuit",
+   "aim",
+   "lightning"
+  ],
+  "avoid": []
+ },
+ "never_on_screen": [
+  [
+   "\\d\\s*[xX*]\\s*\\d",
+   "use × for multiply: 9 × 10^{9}"
+  ],
+  [
+   "\\^[-−]\\d",
+   "put a negative power in braces with the minus sign: 10^{−6}, m s^{−1}"
+  ],
+  [
+   "\\b\\d+(?:\\.\\d+)?[eE][-+−]?\\d+\\b",
+   "write a power of ten as 3 × 10^{8}, never 3e8"
+  ],
+  [
+   "[\\u2070\\u00b9\\u00b2\\u00b3\\u2074-\\u207b\\u2080-\\u2089]",
+   "use the markup, not pasted small digits: 10^{−19}, m^2, q_1, ε_{0}"
+  ],
+  [
+   "[\\u0370-\\u03ff]_[^{]",
+   "after a Greek letter write the subscript in braces: μ_{0}, ε_{0}, φ_{0}, δ_{m}, λ_{0}"
+  ],
+  [
+   "[A-Za-z)\\]]_[A-Za-z][A-Za-z0-9]{3,}",
+   "a subscript longer than three letters needs braces: V_{common}, P_{loss}, q_{enclosed}"
+  ],
+  [
+   "\\d\\s?u[FCAHTVW]\\b|\\d\\s?um\\b",
+   "use μ for micro: 4 μF, 8 μC, 2 μm"
+  ],
+  [
+   "\\d\\s?(?:Mev|mev|MEV|Kev|kev|KeV|Ev|ev|KW|Kw|kw|HZ|hz|Khz|KHz|Mhz|KG|Kg|KV|Kv)\\b",
+   "unit symbols exactly as SI writes them: eV, keV, MeV, kW, Hz, kHz, MHz, kg, kV"
+  ],
+  [
+   "\\d\\s?Nm\\b",
+   "write N m for newton metre (nm means nanometre)"
+  ],
+  [
+   "\\d(?:cm|mm|nm|km|kg|Hz|eV|keV|MeV|μF|μC|μA|mA|kW|MW|kΩ|Ω|pF|nF|mH|μH|mT|rad)\\b",
+   "leave a space between a number and its unit: 30 cm, 4 μF, 2.14 eV"
+  ],
+  [
+   "\\d\\s?ohms?\\b",
+   "write the unit as Ω: 44 Ω"
+  ],
+  [
+   "\\d\\s?deg(?:rees?)?\\b",
+   "use the degree sign: 90°"
+  ],
+  [
+   "\\b(?:sin|cos|tan)(?:[θφαβδωλ]|[irCA]\\b)",
+   "leave a space after sin, cos, tan: sin θ, sin i, sin C"
+  ],
+  [
+   "->|=>|<=|>=|!=|\\+-|~=",
+   "use the real signs: →, ⇒, ≤, ≥, ≠, ±, ≈"
+  ],
+  [
+   "\\bsqrt\\b|\\^\\(1/2\\)|\\^0\\.5\\b",
+   "write a root with the root sign and braces: √{2mK}"
+  ],
+  [
+   "\\bEMF\\b|\\be\\.m\\.f\\b",
+   "write emf in small letters, as NCERT does"
+  ]
+ ],
+ "patterns": {
+  "multi-step-numerical": {
+   "format": "numerical",
+   "note": "Given once with signs and SI units, then every linked step under its own bold label (Force before contact, Charge after contact…); the mark sits on the last line of each step; a conclusion sentence ends it"
+  },
+  "formula-numerical": {
+   "format": "numerical",
+   "note": "Given, Formula used, substitute, simplify, result with unit; when it is a 1-mark MCQ use format mcq and end with Answer: (C) and the option's text"
+  },
+  "standard-derivation-or-proof": {
+   "format": "derivation",
+   "note": "the law in words, the labelled figure, bold step labels with ½ or 1 each, the result as the last line; a 5-mark question is derivation (3) plus a numerical (2)"
+  },
+  "direct-fact": {
+   "format": "mcq",
+   "note": "the deciding idea in one or two lines, why the tempting option fails, then Answer: (A) with the option's full text"
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "two ½-mark sentences per reason: the cause, then its effect; a number from the question in the reason when there is one (falls from 12 V to 10 V)"
+  },
+  "definition-or-statement": {
+   "format": "points",
+   "note": "the law or definition in one full sentence with its keyword bold, then its equation as a write line under it"
+  },
+  "situation-application": {
+   "format": "case",
+   "note": "a passage with (i) to (iv); each sub-part is a short working and then Answer: (B) with the option's text, 1 mark each; data comes from the passage"
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "Check A, Check R, Link, then Answer with the full option text; the four standard options are printed on the question card"
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "write the relation, say what stays constant, then the factor (β′ = 4β); as a 1-mark MCQ use format mcq"
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "say what the slope, intercept or area stands for before reading any value; the graph is a figure computed in Python from the real numbers"
+  },
+  "standard-diagram": {
+   "format": "diagram",
+   "note": "the figure is drawn part by part and carries marks; labels are written as Sir names them; working or key features follow as points"
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "a table of kind compare, one basis per row (loss / how to reduce it; forward bias / reverse bias); as a 1-mark MCQ use format mcq"
+  },
+  "identify-from-case": {
+   "format": "case",
+   "note": "name the material, particle or device and quote the line of the case that decides it (χ small and negative, so diamagnetic)"
+  },
+  "procedure-or-format": {
+   "format": "points",
+   "note": "one past-year question only (describe an activity): numbered steps, each a point, with what is observed as the last point"
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Electric Charges and Fields"
+  },
+  {
+   "n": 2,
+   "name": "Electrostatic Potential and Capacitance"
+  },
+  {
+   "n": 3,
+   "name": "Current Electricity"
+  },
+  {
+   "n": 4,
+   "name": "Moving Charges and Magnetism"
+  },
+  {
+   "n": 5,
+   "name": "Magnetism and Matter"
+  },
+  {
+   "n": 6,
+   "name": "Electromagnetic Induction"
+  },
+  {
+   "n": 7,
+   "name": "Alternating Current"
+  },
+  {
+   "n": 8,
+   "name": "Electromagnetic Waves"
+  },
+  {
+   "n": 9,
+   "name": "Ray Optics and Optical Instruments"
+  },
+  {
+   "n": 10,
+   "name": "Wave Optics"
+  },
+  {
+   "n": 11,
+   "name": "Dual Nature of Radiation and Matter"
+  },
+  {
+   "n": 12,
+   "name": "Atoms"
+  },
+  {
+   "n": 13,
+   "name": "Nuclei"
+  },
+  {
+   "n": 14,
+   "name": "Semiconductor Electronics: Materials, Devices and Simple Circuits"
+  }
+ ]
+}

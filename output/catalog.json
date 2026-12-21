@@ -1,0 +1,44 @@
+[
+ {
+  "number": 1,
+  "id": "c10-electricity-parallel-01",
+  "title": "Three resistors in parallel",
+  "class": 10,
+  "chapter": "Electricity",
+  "marks": 3,
+  "status": "final",
+  "packaged_at": "2026-12-15T11:31:33",
+  "video_seconds": 225.68,
+  "asks": [
+   "pick",
+   "tiles",
+   "mcq",
+   "mcq"
+  ],
+  "folder": "Video 01 - Class 10 Electricity - Three resistors in parallel",
+  "video_file": "Video 01 - Three resistors in parallel.mp4",
+  "review": "PASS",
+  "video_review": "PASS"
+ },
+ {
+  "number": 2,
+  "id": "c12-prism-min-deviation-01",
+  "title": "Equilateral prism, i = e",
+  "class": 12,
+  "chapter": "Ray Optics",
+  "marks": 2,
+  "status": "final",
+  "packaged_at": "2026-12-15T19:30:48",
+  "video_seconds": 290.88,
+  "asks": [
+   "sort",
+   "mcq",
+   "tiles",
+   "aim"
+  ],
+  "folder": "Video 02 - Class 12 Ray Optics - Equilateral prism, i = e",
+  "video_file": "Video 02 - Equilateral prism, i = e.mp4",
+  "review": "PASS",
+  "video_review": "PASS"
+ }
+]

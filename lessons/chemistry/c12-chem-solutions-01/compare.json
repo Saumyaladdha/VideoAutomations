@@ -1,0 +1,13 @@
+{
+ "lesson": "c12-chem-solutions-01",
+ "chapter": "Solutions",
+ "compared_with": [
+  "c12-chem-carbonyl-01",
+  "c12-chem-d-block-01"
+ ],
+ "pattern": "T A:examine T A:mcq T T A:tiles T A:estimate A:catch T A:mcq",
+ "errors": [],
+ "warnings": [
+  "variety: device \"why\" is in 2 of 3 lessons: choose another way to make this point"
+ ]
+}

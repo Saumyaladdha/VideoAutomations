@@ -1,0 +1,72 @@
+{
+ "id": "c12-math-integrals-01",
+ "class": 12,
+ "subject": "Mathematics",
+ "chapter": "Integrals",
+ "chapter_n": 7,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/maths.recovered.txt (formulas recovered as text from data/sme-cbq/raw/maths.docx)",
+ "qno": "Chapter 7 · Assertion–Reason Q1",
+ "pages": [],
+ "type": "1 Marker – Assertion Reason Based Question",
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "why_picked": "The bank's only definite integral solved by the property ∫_a^b f(x) dx = ∫_a^b f(a+b−x) dx: a 1-mark question whose check needs a full 8-line working, so it tests how much working a 1-mark lesson can carry.",
+ "challenge": "Integrals with limits whose integrand is a stacked fraction of roots, three times in a row; the longest line also carries the reason (∵ …) and the tag …(2) and is far wider than one board line; equation tags (1) and (2) must be seen being added.",
+ "question": {
+  "text": "Assertion (A) : ∫_{2}^{8} {√{10−x}/√{x}+√{10−x}} dx = 3\nReason (R) : ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx",
+  "options": [
+   "(A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(C) (A) is true and (R) is false.",
+   "(D) (A) is false, but (R) is true."
+  ]
+ },
+ "text": "Assertion (A) : ∫_{2}^{8} {√{10−x}/√{x}+√{10−x}} dx = 3\nReason (R) : ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx",
+ "model_answer": [
+  {
+   "line": "Assertion (A) : Let I = ∫_{2}^{8} {√{10−x}/√{x}+√{10−x}} dx …(1)"
+  },
+  {
+   "line": "I = ∫_{2}^{8} {√{10−(10−x)}/√{10−x}+√{10−(10−x)}} dx"
+  },
+  {
+   "line": "= ∫_{2}^{8} {√{x}/√{10−x}+√{x}} dx (∵ ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx) …(2)"
+  },
+  {
+   "line": "Adding (1) and (2),"
+  },
+  {
+   "line": "2I = ∫_{2}^{8} 1 dx"
+  },
+  {
+   "line": "= 8−2"
+  },
+  {
+   "line": "= 6"
+  },
+  {
+   "line": "⇒ I = 3"
+  },
+  {
+   "line": "Hence, Assertion (A) is true."
+  },
+  {
+   "line": "Reason (R) : ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx is a standard property of definite integrals. Hence, Reason (R) is true."
+  },
+  {
+   "line": "Since Assertion (A) has been obtained by applying this property, Reason (R) is the correct explanation of Assertion (A)."
+  },
+  {
+   "line": "Hence, both (A) and (R) are true and (R) is the correct explanation of (A)."
+  },
+  {
+   "line": "Answer : (A)",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/maths.json"
+}

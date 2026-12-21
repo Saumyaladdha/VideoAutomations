@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:14:14",
+  "note": "physics.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:23",
+  "note": "0 errors, 0 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:17:57",
+  "note": "7 peers, 0 errors, 1 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:56",
+  "note": "35 clips, 63 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:21:29",
+  "note": "35 of 35 clips, 442 s"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-17T17:55:58",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:53:29",
+  "note": "4:43.38 · 15.5 MB · 16 voice clips · 7 answers · 1 warnings (see c12-phy-dual-nature-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:55:01",
+  "note": "0 errors, 3 warnings"
+ }
+}

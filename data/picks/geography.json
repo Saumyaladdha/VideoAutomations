@@ -1,0 +1,262 @@
+{
+ "subject": "Geography",
+ "slug": "geography",
+ "class": 12,
+ "source": "data/sme-cbq/pages/geography/ (page images ch01-p001.png to ch17-p003.png and ch01-text.txt to ch17-text.txt; the PDFs are data/sme-cbq/raw/geography/ch01.pdf to ch17.pdf, one per chapter)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "Human Geography: Nature and Scope",
+  "The World Population: Distribution, Density and Growth",
+  "Human Development",
+  "Primary Activities",
+  "Secondary Activities",
+  "Tertiary and Quaternary Activities",
+  "Transport and Communication",
+  "International Trade",
+  "Population: Distribution, Density, Growth and Composition",
+  "Human Settlements",
+  "Land Resources and Agriculture",
+  "Water Resources",
+  "Mineral and Energy Resources",
+  "Planning and Sustainable Development in Indian Context",
+  "Transport and Communication (India)",
+  "International Trade (India)",
+  "Geographical Perspective on Selected Issues and Problems"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-geo-world-population-01",
+   "chapter_n": 2,
+   "chapter": "The World Population: Distribution, Density and Growth",
+   "qno": "Q1",
+   "marks": 1,
+   "type": "Multiple-Choice Question (with a diagram)",
+   "pattern": "identify-from-case",
+   "format": "mcq",
+   "why_picked": "The only question of the bank that prints a diagram: a three-line case about Country Z must be matched to a stage and then found on the demographic transition curve (1-mark MCQs are 53 of the bank's 102 questions and 17 of the 30 questions of the paper).",
+   "challenge": "Hard to show on purpose: the question IS a diagram. The birth rate and death rate curves must be computed and drawn (NCERT's Geography figures are not in the NCERT tool), with the four dotted positions P, Q, R, S as parts the student can tap, the axis values 35 and 15, a solid and a dashed line that stay readable on a 330 px wide figure, and no stage names on it before the ask (they would give S away). All this inside the 40 to 100 s of a 1-mark lesson.",
+   "pages": [
+    1
+   ],
+   "page_images": [
+    "ch02-p001.png"
+   ],
+   "question": {
+    "text": "Study the given diagram. P, Q, R and S show the positions of four countries on the demographic transition curve.\nCountry Z is highly urbanised and literate. Its people deliberately control the family size and its population is almost stable. Which position on the diagram best represents Country Z?",
+    "options": [
+     "(A) P",
+     "(B) Q",
+     "(C) R",
+     "(D) S"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "Ans. (D) S",
+     "mark": "1"
+    },
+    {
+     "line": "Country Z is in the last stage, where both fertility and mortality have declined considerably and the population is either stable or grows slowly."
+    }
+   ],
+   "figure_needs": [
+    "The question's own diagram (ch02-p001.png), printed between the first sentence and the case: redraw it exactly as an SVG computed in Python. Vertical axis labelled 'CBR/CDR' with only two values, 35 and 15; horizontal axis labelled 'Time'; no stage names.",
+    "Birth rate: a solid blue line. It waves gently around 35 at the start, runs level at 35 up to the middle of the figure, then falls in an S-shape and meets the death rate just above 15, and waves gently around 15 at the end. Labelled 'Birth rate' above the level part.",
+    "Death rate: a dashed red line. It waves around 35 together with the birth rate at the start, begins to fall soon after P, falls fast (about 24 at Q), flattens to about 15 well before R, then waves around 15 at the end. Labelled 'Death rate' under the curve.",
+    "Four dotted vertical lines with the letters P, Q, R, S above them, at about 0.10, 0.33, 0.66 and 0.94 of the length of the curve: P where both rates wave at 35; Q where the birth rate is still 35 and the death rate has fallen (a wide gap that is still opening); R where the birth rate has fallen to about 17 and the death rate is about 15.5 (the gap is closing); S where both wave around 15. Each position is a tappable part (data-pick P, Q, R, S).",
+    "The script must print the two rates at the four positions so that the figure can be checked: P high and nearly equal, Q a wide gap, R a small gap, S low and nearly equal (guide.md, section 6, gives curves that do this: 35.0 and 34.5; 34.7 and 24.2; 18.7 and 15.1; 15.5 and 15.0)."
+   ],
+   "verified": "Question, options and answer compared word for word with ch02-p001.png and ch02-text.txt. Fact checked against NCERT, Fundamentals of Human Geography, chapter 2 (ncert.nic.in legy102.pdf, Reprint 2026-27): 'In the last stage, both fertility and mortality decline considerably. The population is either stable or grows slowly. The population becomes urbanised, literate and has high technical know-how and deliberately controls the family size.' The three clues of the case (urbanised and literate, deliberately control the family size, almost stable) are this sentence, so Country Z is in the last stage. On the printed diagram S is the only position where both curves are low (about 15) and together; at P both are high (about 35), at Q the death rate has fallen but the birth rate has not, at R the birth rate is still falling. So (D) S is right. No numbers to compute: 35 and 15 are axis labels only."
+  },
+  {
+   "lesson_id": "c12-geo-human-settlements-01",
+   "chapter_n": 10,
+   "chapter": "Human Settlements",
+   "qno": "Q4",
+   "marks": 3,
+   "type": "Source-Based Question",
+   "pattern": "graph-or-data-interpretation",
+   "format": "case",
+   "why_picked": "The paper has two source-based questions of 3 marks; this is the bank's cleanest table-reading one: three 1-mark parts that need a subtraction, a check of a student's wrong claim against two columns, and a trend with its reason. Its table is NCERT's own Table 2.1.",
+   "challenge": "Hard to show on purpose: the question carries a data table of 5 columns and 6 rows with long headings (Urban Population (in Thousands), % of Total Population) that must stay readable on a 360 px phone, and the student has to work on single cells (10.84 and 17.29; 25,851.9 and 25,941.6; the last column). The table has a title, which the question card cannot show yet. The answers need 'per cent' against 'percentage points' and Indian commas with a decimal (25,851.9 thousand).",
+   "pages": [
+    2
+   ],
+   "page_images": [
+    "ch10-p002.png"
+   ],
+   "question": {
+    "text": "Study the given table carefully and answer the questions that follow:",
+    "table": {
+     "title": "India - Trends of Urbanisation 1901-1951",
+     "cols": [
+      "Year",
+      "Number of Towns/UAs",
+      "Urban Population (in Thousands)",
+      "% of Total Population",
+      "Decennial Growth (%)"
+     ],
+     "rows": [
+      [
+       "1901",
+       "1,827",
+       "25,851.9",
+       "10.84",
+       "-"
+      ],
+      [
+       "1911",
+       "1,815",
+       "25,941.6",
+       "10.29",
+       "0.35"
+      ],
+      [
+       "1921",
+       "1,949",
+       "28,086.2",
+       "11.18",
+       "8.27"
+      ],
+      [
+       "1931",
+       "2,072",
+       "33,456.0",
+       "11.99",
+       "19.12"
+      ],
+      [
+       "1941",
+       "2,250",
+       "44,153.3",
+       "13.86",
+       "31.97"
+      ],
+      [
+       "1951",
+       "2,843",
+       "62,443.7",
+       "17.29",
+       "41.42"
+      ]
+     ]
+    },
+    "parts": [
+     "4.1 By how many percentage points did the level of urbanisation increase from 1901 to 1951? (1)",
+     "4.2 Rohan says, \"The number of towns decreased in 1911, so the urban population also decreased.\" Is he correct? Give a reason from the table. (1)",
+     "4.3 What trend is seen in the decennial growth of urban population after 1911? Give one reason for the growth of urban population. (1)"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "4.1 The level of urbanisation increased by 6.45 percentage points (from 10.84 per cent to 17.29 per cent).",
+     "mark": "1"
+    },
+    {
+     "line": "4.2 No, he is not correct. The urban population increased slightly from 25,851.9 thousand in 1901 to 25,941.6 thousand in 1911, a growth of 0.35 per cent.",
+     "mark": "1"
+    },
+    {
+     "line": "4.3 The decennial growth increased continuously from 0.35 per cent in 1911 to 41.42 per cent in 1951. Enlargement of urban centres and emergence of new towns played a significant role in this growth.",
+     "mark": "1"
+    }
+   ],
+   "verified": "Question, table and answers compared with ch10-p002.png cell by cell. The six rows equal NCERT, India: People and Economy, chapter 2, Table 2.1 'India – Trends of Urbanisation 1901-2011' (ncert.nic.in legy202.pdf, Reprint 2026-27). Python: 4.1: 17.29 − 10.84 = 6.45 percentage points, correct. 4.2: towns 1,827 → 1,815 (12 fewer), urban population 25,851.9 → 25,941.6 thousand (+89.7 thousand), (25,941.6 − 25,851.9) ÷ 25,851.9 × 100 = 0.35 per cent, correct. 4.3: the printed decennial growths 0.35, 8.27, 19.12, 31.97, 41.42 rise every decade; each was recomputed from the population column and equals the printed value to two decimals (8.27, 19.12, 31.97, 41.42). The reason is NCERT's sentence: 'Enlargement of urban centres and emergence of new towns have played a significant role in the growth of urban population and urbanisation in the country.' Marks 1 + 1 + 1 = 3, as printed beside the parts."
+  },
+  {
+   "lesson_id": "c12-geo-primary-activities-01",
+   "chapter_n": 4,
+   "chapter": "Primary Activities",
+   "qno": "Q4",
+   "marks": 5,
+   "type": "Long Answer Question (two cases, comparison)",
+   "pattern": "compare-or-differentiate",
+   "format": "table",
+   "why_picked": "The 5-mark 'distinguish' answer is a table in the CBSE marking scheme, and 6 of the bank's long and short answers are comparison tables. This one starts from two small cases (Tenzin and Peter), so the student must first name both types and then compare them on five bases.",
+   "challenge": "Hard to show on purpose: the answer is a three-column table (Basis · Nomadic herding · Commercial livestock rearing) whose cells are full sentences of 64 to 113 characters. The board's comparison table takes about 60 characters a cell, and on a 360 px phone two such columns give about 14 characters a line, so one row runs to 8 or 9 lines. The five rows must be written one by one with 1 mark each, the student must place statements on the right side, and nothing of the teachers' wording may be cut to make it fit.",
+   "pages": [
+    2
+   ],
+   "page_images": [
+    "ch04-p002.png"
+   ],
+   "question": {
+    "source": {
+     "title": "Read the given cases and answer the question that follows:",
+     "text": "Case 1: Tenzin's family moves with its sheep from the plains to the mountain pastures in summers and returns in winters. The animals give the family food, clothing and shelter.\nCase 2: Peter rears only cattle on a permanent farm. The farm is divided into fenced parcels and its meat is packed and sent to other countries."
+    },
+    "text": "Identify the types of animal rearing shown in Case 1 and Case 2. Compare them on the basis of any five points."
+   },
+   "model_answer": [
+    {
+     "line": "Case 1 shows **nomadic herding (pastoral nomadism)** and Case 2 shows **commercial livestock rearing (ranching)**."
+    },
+    {
+     "line": "Basis: Purpose | Nomadic herding: It is a primitive subsistence activity. Herders rely on animals for food, clothing, shelter, tools and transport. | Commercial livestock rearing: It is a commercial activity. Meat, wool, hides and skin are exported to different world markets.",
+     "mark": "1"
+    },
+    {
+     "line": "Basis: Movement | Nomadic herding: Herders move from one place to another with their livestock in search of pastures and water. | Commercial livestock rearing: It is practised on permanent ranches. Animals are only moved from one fenced parcel to another.",
+     "mark": "1"
+    },
+    {
+     "line": "Basis: Capital and method | Nomadic herding: It is carried on by tradition with the help of natural pastures. | Commercial livestock rearing: It is more organised and capital intensive, and is run on a scientific basis.",
+     "mark": "1"
+    },
+    {
+     "line": "Basis: Animals | Nomadic herding: A wide variety of animals is kept in different regions, such as cattle, sheep, goats, camel, yak and reindeer. | Commercial livestock rearing: It is a specialised activity in which only one type of animal is reared, such as sheep, cattle, goats or horses.",
+     "mark": "1"
+    },
+    {
+     "line": "Basis: Main areas | Nomadic herding: North Africa to Mongolia and Central China, tundra region of Eurasia, South-west Africa and Madagascar. | Commercial livestock rearing: New Zealand, Australia, Argentina, Uruguay and United States of America.",
+     "mark": "1"
+    },
+    {
+     "line": "(Five points of comparison, 1 mark each)"
+    }
+   ],
+   "answer_tables": [
+    {
+     "kind": "table",
+     "table_kind": "compare",
+     "cols": [
+      "Basis",
+      "Nomadic herding",
+      "Commercial livestock rearing"
+     ],
+     "rows": [
+      [
+       "Purpose",
+       "It is a primitive subsistence activity. Herders rely on animals for food, clothing, shelter, tools and transport.",
+       "It is a commercial activity. Meat, wool, hides and skin are exported to different world markets."
+      ],
+      [
+       "Movement",
+       "Herders move from one place to another with their livestock in search of pastures and water.",
+       "It is practised on permanent ranches. Animals are only moved from one fenced parcel to another."
+      ],
+      [
+       "Capital and method",
+       "It is carried on by tradition with the help of natural pastures.",
+       "It is more organised and capital intensive, and is run on a scientific basis."
+      ],
+      [
+       "Animals",
+       "A wide variety of animals is kept in different regions, such as cattle, sheep, goats, camel, yak and reindeer.",
+       "It is a specialised activity in which only one type of animal is reared, such as sheep, cattle, goats or horses."
+      ],
+      [
+       "Main areas",
+       "North Africa to Mongolia and Central China, tundra region of Eurasia, South-west Africa and Madagascar.",
+       "New Zealand, Australia, Argentina, Uruguay and United States of America."
+      ]
+     ],
+     "marks": "1 mark for each row (five rows = 5 marks); the opening line that names the two types carries no separate mark in the bank's note",
+     "note": "In the lesson this is {\"type\": \"table\", \"kind\": \"compare\", \"hold\": true} with one \"reveal\" and \"mark\": \"1\" per row. The Basis column is bold in the bank. The model_answer lines 2 to 6 are these rows written out as 'Basis: … | Nomadic herding: … | Commercial livestock rearing: …'; only the cell texts are the teachers' words."
+    }
+   ],
+   "verified": "Question, both cases, the opening line and all 15 cells compared with ch04-p002.png. Every cell checked against NCERT, Fundamentals of Human Geography, chapter 4 (ncert.nic.in legy104.pdf, Reprint 2026-27). Nomadic herding: 'a primitive subsistence activity, in which the herders rely on animals for food, clothing, shelter, tools and transport'; 'They move from one place to another along with their livestock, depending on the amount and quality of pastures and water'; 'A wide variety of animals is kept in different regions' (cattle, sheep, goats, camel, yak, reindeer are all named); three regions: North Africa across Arabia into Mongolia and Central China, the tundra region of Eurasia, South-west Africa and Madagascar. Commercial livestock rearing: 'more organised and capital intensive', 'practised on permanent ranches', parcels 'fenced to regulate the grazing', 'only one type of animal is reared. Important animals include sheep, cattle, goats and horses', 'meat, wool, hides and skin are processed and packed scientifically and exported to different world markets', 'organised on a scientific basis', 'New Zealand, Australia, Argentina, Uruguay and United States of America'. Case 1 (plains to mountain pastures in summers, back in winters) is transhumance, which NCERT describes under nomadic herding; Case 2 (only cattle, permanent farm, fenced parcels, meat packed and exported) is ranching. Both names are right. One cell is the teachers' own summary and not an NCERT sentence: 'It is carried on by tradition with the help of natural pastures' (NCERT: each community 'occupies a well-identified territory as a matter of tradition'); it is consistent with NCERT. Marks: 5 rows × 1 = 5. No numbers to compute; cell lengths measured in Python: 64 to 113 characters."
+  }
+ ],
+ "notes": "All 17 chapters (102 questions: 53 MCQs, 12 short answers, 4 source-based, 25 long answers, 8 maps) were read in full in the text files. 14 of the 61 page images were opened (the pages of the three picks, the diagram, ten of the pages with tables, two maps) and the text matched each one; the other pages were read as text only. The three picks have no error. Doubts in the rest of the bank, text kept as printed: (1) Ch 11 Q6 (iii) answers 'Madhya Pradesh - leading producer of wheat'; NCERT names Uttar Pradesh first among the leading wheat states, so 'a leading producer' is safer. (2) One river and one port are spelt two ways (Ch 8 Q6 'Hoogli', Ch 16 Q4 'Hugli'; Ch 16 Q4 'Vishakhapatnam', Ch 16 Q6 'Visakhapatnam'): NCERT itself uses both, so each is kept where it stands. (3) Negative figures are printed with a hyphen (Ch 2 Q4 '-200', Ch 9 Q6 '-0.47 per cent'); a lesson should write the minus sign. (4) Ch 9 Q6 uses NCERT's figures (Nagaland −0.47 per cent, West Bengal 1,029 persons per sq km), which differ a little from the final Census 2011 values. (5) Some answers print no marking note (Ch 7 Q3, Ch 15 Q5, Ch 16 Q5, Ch 17 Q5): five points, taken as 1 mark each. (6) 'Any four' answers give five points: the fifth is a spare with no mark. (7) Pick 1 is labelled identify-from-case; it is equally a graph-reading question. (8) The 8 map questions (40 of the bank's 266 marks) cannot be made until the map block exists."
+}

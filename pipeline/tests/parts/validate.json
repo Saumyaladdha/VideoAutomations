@@ -1,0 +1,31 @@
+{
+ "lesson": "parts-test",
+ "errors": [
+  "lesson: id \"parts-test\" must equal the folder name \"parts\"",
+  "lesson: the marks on the copy add up to 5, but the question carries 3"
+ ],
+ "warnings": [
+  "intro sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "intro sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "end sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "end sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s01 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s01 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s02 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s02 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s02 sentence 1: dev contains digits; spell numbers as spoken (e.g. सिक्स वोल्ट)",
+  "scene s03 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 sentence 1: dev contains digits; spell numbers as spoken (e.g. सिक्स वोल्ट)",
+  "scene s04 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s04 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "lesson: the main path is about 0.4 min of speech for 3 marks (target 2.8 to 4.2 min)",
+  "lesson: 0 asks for 3 marks (expected 2 to 3)",
+  "part b say sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "part b say sentence 0: dev contains digits; spell numbers as spoken (e.g. सिक्स वोल्ट)"
+ ],
+ "asks": [],
+ "pattern": "T T T T",
+ "speech_minutes": 0.4,
+ "clips": 7
+}

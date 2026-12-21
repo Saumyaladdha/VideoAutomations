@@ -1,0 +1,44 @@
+{
+ "lesson": "c12-acc-partnership-basics-03",
+ "errors": [],
+ "warnings": [
+  "lesson: 8 asks for 6 marks (expected 4 to 6)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s03",
+   "two"
+  ],
+  [
+   "s04",
+   "mcq"
+  ],
+  [
+   "s06",
+   "tiles"
+  ],
+  [
+   "s08",
+   "mcq"
+  ],
+  [
+   "s10",
+   "sort"
+  ],
+  [
+   "s12",
+   "cell"
+  ],
+  [
+   "s13",
+   "tiles"
+  ]
+ ],
+ "pattern": "T A:mcq A:two A:mcq T A:tiles T A:mcq T A:sort T A:cell A:tiles T",
+ "speech_minutes": 12.8,
+ "clips": 52
+}

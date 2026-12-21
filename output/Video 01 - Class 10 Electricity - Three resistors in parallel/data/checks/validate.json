@@ -1,0 +1,26 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s04",
+   "pick"
+  ],
+  [
+   "s06",
+   "tiles"
+  ],
+  [
+   "s07",
+   "mcq"
+  ],
+  [
+   "s08",
+   "mcq"
+  ]
+ ],
+ "pattern": "T T T A:pick T A:tiles A:mcq A:mcq T",
+ "speech_minutes": 4.3,
+ "clips": 23
+}

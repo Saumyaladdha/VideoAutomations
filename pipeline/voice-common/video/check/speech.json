@@ -1,0 +1,216 @@
+{
+ "g_choose": {
+  "hash": "c8a49ce50b06d7a8",
+  "expected": "Ab tum batao: khud solve kar liya hai to 'I solved it' dabao, warna chalo, mere saath shuru karte hain.",
+  "heard": "Ab tum batao khud solve kar liya hai to I solved it dabao varna chalo mere saath shuru karte hain",
+  "score": 1.0,
+  "diffs": []
+ },
+ "g_choose_p": {
+  "hash": "42b196145159c3a9",
+  "expected": "Ab tum batao: poora solve kar liya hai to 'I solved it' dabao. Warna neeche wo parts chuno jo mere saath karne hain; baaki parts ka answer main dikhaunga, taaki tum apna check kar lo.",
+  "heard": "Ab tum batao, pura solve kar liya hai to I solved it dabao. Warna neeche wo parts chuno jo mere saath karne hain. Baaki parts ka answer main dikhaunga taaki tum apna check kar lo.",
+  "score": 1.0,
+  "diffs": []
+ },
+ "mm_intro": {
+  "hash": "dc228edd73c71183",
+  "expected": "Apni copy se milao: har line ke liye batao, tumne likhi thi ya nahi.",
+  "heard": "Apni copy se milao. Har line ke liye batao tumne likhi thi ya nahi.",
+  "score": 1.0,
+  "diffs": []
+ },
+ "m_done": {
+  "hash": "a9b867ba72e6805a",
+  "expected": "Ho gaya. Ye rahe tumhare marks.",
+  "heard": "Ho gaya! Ye rahe tumhare marks.",
+  "score": 1.0,
+  "diffs": []
+ },
+ "mm_full": {
+  "hash": "832cb8f26b679d34",
+  "expected": "Shabash! Poore marks: har step tumhari copy me tha.",
+  "heard": "Shabash poore marks har step tumhari copy mein tha",
+  "score": 1.0,
+  "diffs": []
+ },
+ "mm_part": {
+  "hash": "1f82f960176989ea",
+  "expected": "Kuch steps chhoot gaye. Ek baar mere saath poora solve karke dekho.",
+  "heard": "Kuch steps chhoot gaye ek baar mere saath poora solve karke dekho",
+  "score": 1.0,
+  "diffs": []
+ },
+ "mx": {
+  "hash": "2ca70227f6adc917",
+  "expected": "Is line par mark hai: exam me ise zaroor likhna.",
+  "heard": "Is line par mark hai. Exam mein ise zaroor likhna.",
+  "score": 1.0,
+  "diffs": []
+ },
+ "g_wrong": {
+  "hash": "cdceb1249e24e26c",
+  "expected": "Ye sahi nahi hai. Board ko ek baar dhyan se dekho, phir socho.",
+  "heard": "Ye sahi nahi hai. Board ko ek baar dhyan se dekho. Phir socho.",
+  "score": 1.0,
+  "diffs": []
+ },
+ "g_idle": {
+  "hash": "c5028864ab6ccea1",
+  "expected": "Aaram se socho, koi jaldi nahi. Board dekho, aur apna answer choose karo.",
+  "heard": "Aaram se socho. Koi jaldi nahi. Board dekho aur apna answer choose karo.",
+  "score": 1.0,
+  "diffs": []
+ },
+ "g_chk": {
+  "hash": "120017c256541dc4",
+  "expected": "Ye raha is part ka answer. Apni copy se milao: match karta hai?",
+  "heard": "Ye raha is part ka answer. Apni copy se milao. Match karta hai?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "g_markall": {
+  "hash": "75ef90c4f97fa82d",
+  "expected": "Pehle har line par mark lagao: tick ya cross.",
+  "heard": "Pehle har line par mark lagao. Tick ya cross?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "g_aim": {
+  "hash": "20e36d7bb02b3501",
+  "expected": "Thoda aage bhi le jao: dono taraf dekho kya hota hai.",
+  "heard": "Thoda aage bhi le jao. Dono taraf dekho. Kya hota hai?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_0": {
+  "hash": "4022ff18f76905d6",
+  "expected": "Line 1: kya tumhari copy me ye hai?",
+  "heard": "Line 1, kya tumhari copy mein ye hai?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_1": {
+  "hash": "24647df94f6fe746",
+  "expected": "Line 2: kya tumhari copy me ye hai?",
+  "heard": "Line 2, kya tumhari copy mein ye hai?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_2": {
+  "hash": "c37c849ff1ad403a",
+  "expected": "Line 3: kya tumhari copy me ye hai?",
+  "heard": "Line 3 kya tumhari copy mein ye hai",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_3": {
+  "hash": "d8eaa42906423880",
+  "expected": "Line 4: kya tumhari copy me ye hai?",
+  "heard": "Kya tumhari copy mein ye hai",
+  "score": 0.857,
+  "diffs": [
+   "missing: \"line 4\""
+  ]
+ },
+ "ms_4": {
+  "hash": "d86a79ed0471b459",
+  "expected": "Line 5: kya tumhari copy me ye hai?",
+  "heard": "Line 5 kya tumhari copy mein ye hai",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_5": {
+  "hash": "e278338e355995fe",
+  "expected": "Line 6: kya tumhari copy me ye hai?",
+  "heard": "Line 6 kya tumhari copy mein ye hai",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_6": {
+  "hash": "403370594a8824fe",
+  "expected": "Line 7: kya tumhari copy me ye hai?",
+  "heard": "Line 7 kya tumhari copy mein ye hai",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_7": {
+  "hash": "7d9fc2ac339a5162",
+  "expected": "Line 8: kya tumhari copy me ye hai?",
+  "heard": "Kya tumhari copy mein ye hai",
+  "score": 0.857,
+  "diffs": [
+   "missing: \"line 8\""
+  ]
+ },
+ "ms_8": {
+  "hash": "de0c69c6e605ac54",
+  "expected": "Line 9: kya tumhari copy me ye hai?",
+  "heard": "Line 9 kya tumhari copy mein ye hai",
+  "score": 1.0,
+  "diffs": []
+ },
+ "ms_9": {
+  "hash": "1ed89f78570d453b",
+  "expected": "Line 10: kya tumhari copy me ye hai?",
+  "heard": "Kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 10\""
+  ]
+ },
+ "ms_10": {
+  "hash": "6fbc674def03736d",
+  "expected": "Line 11: kya tumhari copy me ye hai?",
+  "heard": "Kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 11\""
+  ]
+ },
+ "ms_11": {
+  "hash": "16c79c14d08ba05c",
+  "expected": "Line 12: kya tumhari copy me ye hai?",
+  "heard": "Kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 12\""
+  ]
+ },
+ "ms_12": {
+  "hash": "1935bf8b8d935851",
+  "expected": "Line 13: kya tumhari copy me ye hai?",
+  "heard": "kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 13\""
+  ]
+ },
+ "ms_13": {
+  "hash": "44c38506a1b86f39",
+  "expected": "Line 14: kya tumhari copy me ye hai?",
+  "heard": "kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 14\""
+  ]
+ },
+ "ms_14": {
+  "hash": "4ce1d4c616b35604",
+  "expected": "Line 15: kya tumhari copy me ye hai?",
+  "heard": "kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 15\""
+  ]
+ },
+ "ms_15": {
+  "hash": "b77746a1c0c38701",
+  "expected": "Line 16: kya tumhari copy me ye hai?",
+  "heard": "kya tumhari copy mein ye hai",
+  "score": 0.818,
+  "diffs": [
+   "missing: \"line 16\""
+  ]
+ }
+}

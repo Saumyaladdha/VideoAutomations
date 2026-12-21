@@ -1,0 +1,34 @@
+# dependencies (install again: see README, Set-up)
+pipeline/node_modules/
+pipeline/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# secrets never live in this folder; these lines are a second lock
+*.key
+*.token
+.env
+.env.*
+
+# made again by the pipeline
+lessons/*/*/test/
+lessons/*/*/video/
+lessons/*/*/index.html
+pipeline/tests/*/test/
+pipeline/tests/*/video/
+pipeline/tests/*/index.html
+output/all-subjects-trial/
+output/all-subjects-trial-videos/
+output/all-subjects-videos/
+output/*.uploaded.json
+
+# the past-year bank: the parsed result is kept (out/, patterns.json); the downloads and working passes are not
+data/pyq-bank/raw/
+data/pyq-bank/text/
+data/pyq-bank/chunks/
+data/pyq-bank/parsed/
+data/pyq-bank/second/
+data/pyq-bank/marked/
+data/pyq-bank/final/
+data/pyq-bank/_archive/

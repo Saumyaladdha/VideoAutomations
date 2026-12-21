@@ -1,0 +1,124 @@
+
+
+===== page 1 =====
+                                                 CBSE CLASS XII  | GEOGRAPHY
+    COMPETENCY BASED QUESTIONS
+               Chapter 10: Human Settlements
+
+A. Multiple-Choice Questions (1 Mark each)
+1. A school wants to take its students to one religious town, one tourist town and
+one educational town, in the same order. Which one of the following groups of
+towns should it select?
+   (A) Digboi, Mussoorie, Roorki
+   (B) Tirupati, Pachmarhi, Pilani
+   (C) Haridwar, Salem, Aligarh
+   (D) Ujjain, Mount Abu, Satna
+
+  Ans. (B) Tirupati, Pachmarhi, Pilani
+  Tirupati is a religious town, Pachmarhi is a tourist town and Pilani is an educational town.
+ The other groups are wrong because Digboi is a mining town, Salem is an industrial town
+ and Satna is a commercial town.
+
+2. In a large village, the land-owning community lives in the central part,
+whereas the menial workers have settled a little away, on the outer flanks of the
+village. Which type of rural settlement is this?
+   (A) Clustered settlement
+   (B) Hamleted settlement
+   (C) Dispersed settlement
+   (D) Semi-clustered settlement
+
+  Ans. (D) Semi-clustered settlement
+  It results from the segregation or fragmentation of a large compact village, in which one
+ or more sections of the village society live a little away from the main village.
+
+3. The officials of a city have suggested the following steps to develop it under
+the Smart Cities Mission:
+     I. Making the low-lying areas less vulnerable to disasters
+    II. Using fewer resources for city services
+    III. Providing cheaper services to the people
+    IV. Giving the new facilities only to the rich localities
+Which of these steps match the idea of Smart Cities?
+   (A) I and IV only
+   (B) II and III only
+   (C) I, II and III only
+   (D) I, II, III and IV
+
+  Ans. (C) I, II and III only
+ Smart Cities apply smart solutions to make infrastructure and services better. Step IV
+ does not match because the focus of the Mission is on sustainable and inclusive
+ development.
+
+===== page 2 =====
+B. Source-Based Question (3 Marks)
+4. Study the given table carefully and answer the questions that follow:
+
+                   India - Trends of Urbanisation 1901-1951
+   Year  Number of       Urban Population (in  % of Total        Decennial
+        Towns/UAs       Thousands)            Population      Growth (%)
+
+   1901   1,827               25,851.9                10.84                 -
+
+   1911   1,815               25,941.6                 10.29              0.35
+
+   1921   1,949              28,086.2                  11.18               8.27
+
+   1931   2,072              33,456.0                  11.99               19.12
+
+   1941   2,250              44,153.3                 13.86              31.97
+
+   1951   2,843              62,443.7                  17.29              41.42
+
+    4.1 By how many percentage points did the level of urbanisation increase from
+   1901 to 1951? (1)
+   4.2 Rohan says, "The number of towns decreased in 1911, so the urban population
+   also decreased." Is he correct? Give a reason from the table. (1)
+    4.3 What trend is seen in the decennial growth of urban population after 1911?
+   Give one reason for the growth of urban population. (1)
+
+  Ans.
+  4.1 The level of urbanisation increased by 6.45 percentage points (from 10.84 per
+  cent to 17.29 per cent).
+  4.2 No, he is not correct. The urban population increased slightly from 25,851.9
+ thousand in 1901 to 25,941.6 thousand in 1911, a growth of 0.35 per cent.
+  4.3 The decennial growth increased continuously from 0.35 per cent in 1911 to
+  41.42 per cent in 1951. Enlargement of urban centres and emergence of new
+ towns played a significant role in this growth.
+
+C. Short Answer Questions (3 Marks each)
+5. Town X developed around a steel plant and was known as an industrial town.
+Today it has grown into a metropolis with government offices, big markets,
+colleges and a busy railway junction. Is it right to call it only an industrial town
+now? Justify your answer with three arguments.
+
+  Ans. No, it is not right to call Town X only an industrial town now.
+    1. Functions are not static: The cities are not static in their function. The
+     functions change due to their dynamic nature, as seen in Town X.
+   2. Specialised cities become multifunctional: Even specialised cities, as they
+    grow into metropolises, become multifunctional. Industry, business,
+     administration and transport have all become important in Town X.
+   3. Functions get intertwined: The functions get so intertwined that the city can
+    not be categorised in a particular functional class.
+
+===== page 3 =====
+6. Ravi's village lies in a fertile alluvial plain where all the houses are built close
+to each other. Tashi's house stands alone on a hill slope, with a pasture around it.
+Identify the types of rural settlement in which Ravi and Tashi live. Give any two
+differences between them.
+
+  Ans. Ravi lives in a clustered settlement and Tashi lives in a dispersed
+  settlement.
+   Basis            Clustered settlement (Ravi)      Dispersed settlement (Tashi)
+   Arrangement     It is a compact or closely built      It appears in the form of
+   of houses      up area of houses.                 isolated huts or hamlets of few
+                                                            huts.
+  Farms and      The general living area is        The huts are found in remote
+   pastures          distinct and separated from the    jungles, or on small hills with
+                    surrounding farms, barns and     farms or pasture on the slopes.
+                     pastures.
+   Causes and      Generally found in fertile alluvial  Caused by extremely
+   areas             plains and in the northeastern    fragmented nature of the
+                       states. Sometimes, people live      terrain. Found in many areas of
+                    together for security or defence   Meghalaya, Uttarakhand,
+                     reasons.                       Himachal Pradesh and Kerala.
+
+  (1 mark for identification + any two differences, 1 mark each)

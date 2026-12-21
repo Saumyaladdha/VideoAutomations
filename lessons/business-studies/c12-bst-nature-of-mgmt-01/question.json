@@ -1,0 +1,44 @@
+{
+ "id": "c12-bst-nature-of-mgmt-01",
+ "class": 12,
+ "subject": "Business Studies",
+ "chapter": "Nature and Significance of Management",
+ "chapter_n": 1,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/business-studies.md (page images: data/sme-cbq/pages/business-studies/p001.png to p004.png)",
+ "qno": "Q1",
+ "pages": [
+  1
+ ],
+ "type": "MCQ (1 mark)",
+ "pattern": "situation-application",
+ "format": "mcq",
+ "why_picked": "The commonest 1-mark Business Studies item: a mini case with rupee figures where one word (effective against efficient) decides the option.",
+ "challenge": "A 1-mark copy whose two reasoning sentences are each far longer than one board line; the mark sits only on the answer line; the ₹ figures are clues, not a sum; case, reasoning and one ask must fit in about 100 seconds.",
+ "question": {
+  "text": "'CARO Tech Solutions' aimed at development of a software system for the company's growing operations. The project was to be completed within six months with a budget of ₹ 12,00,000.\nThe software development team successfully completed its project on time by outsourcing a part of the project, leading to an additional expense of ₹ 2,00,000.\nFrom the following, identify whether the software development team is :",
+  "options": [
+   "(A) Efficient and Effective",
+   "(B) Efficient but not effective",
+   "(C) Effective but not efficient",
+   "(D) Neither efficient nor effective"
+  ]
+ },
+ "text": "'CARO Tech Solutions' aimed at development of a software system for the company's growing operations. The project was to be completed within six months with a budget of ₹ 12,00,000.\nThe software development team successfully completed its project on time by outsourcing a part of the project, leading to an additional expense of ₹ 2,00,000.\nFrom the following, identify whether the software development team is :",
+ "model_answer": [
+  {
+   "line": "**Effectiveness** means completing the given task (achieving the goal) on time. The team finished the software within six months, so it was **effective**."
+  },
+  {
+   "line": "**Efficiency** means doing the task at minimum cost, with the right use of resources. The team spent ₹ 2,00,000 more than the budget of ₹ 12,00,000, so it was **not efficient**."
+  },
+  {
+   "line": "**Answer:** (C) Effective but not efficient",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/business-studies.json"
+}

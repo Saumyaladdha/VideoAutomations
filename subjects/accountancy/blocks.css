@@ -1,0 +1,22 @@
+/* Accountancy: journal and account */
+.tb.jr td:nth-child(1){width:13%;font-size:12.5px;padding:2px 3px} .tb.jr td:nth-child(3){width:6%} .tb.jr td:nth-child(4),.tb.jr td:nth-child(5){width:17%}
+.tb.jr th{padding:3px 2px}
+.jl{display:flex;justify-content:space-between;gap:6px;align-items:baseline} .jl .jd{flex:none}
+.tb.jr td.in{padding-left:18px}
+.tb.jr td{border-top-color:transparent;border-bottom-color:transparent}
+.tb.jr tbody tr:last-child td{border-bottom-color:#D8DEE8}
+.tb.acc td{font-size:14px;padding:2px 4px;border-top-color:transparent;border-bottom-color:transparent}
+.tb.acc td:nth-child(1),.tb.acc td:nth-child(3){width:31%} .tb.acc td:nth-child(2){border-right:2px solid var(--navy)}
+.tb.acc td.in{padding-left:12px;font-size:13px}
+.tb.acc tr.tot td{border-top:0;border-bottom:0}
+.tb.acc tr.tot td.nm{border-top:2px solid var(--navy);border-bottom:3px double var(--navy)}
+.tb.acc span.on{animation:fade .5s ease both}
+/* capital accounts: a column per partner; debit side above credit side on a phone, side by side on a wide board */
+.tb.cap .acw{display:flex;flex-direction:column;gap:6px}
+.tb.cap .acs{min-width:0;flex:1}
+.tb.cap .acsh{font:600 10.5px var(--ui,sans-serif);color:#5A6686;padding:0 2px}
+.tb.cap .acs:nth-child(2) .acsh{text-align:right}
+.tb.cap td{border-top-color:#D8DEE8;border-bottom-color:#D8DEE8;font-size:13.5px}
+.tb.cap td:nth-child(1){width:auto} .tb.cap td:nth-child(2){border-right:1px solid #D8DEE8;width:auto} .tb.cap td:nth-child(3){width:auto}
+.tb.cap tr.tot td{border-top:2px solid var(--navy);border-bottom:3px double var(--navy)}
+@container board (min-width:620px){ .tb.cap .acw{flex-direction:row;gap:0} .tb.cap .acs + .acs{border-left:2px solid var(--navy)} }

@@ -1,0 +1,37 @@
+{
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T19:37:14",
+  "note": "0 errors, 5 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:57",
+  "note": "18 clips, 46 with audio"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:18:20",
+  "note": "8 peers, 0 errors, 4 warnings"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T19:37:22",
+  "note": "18 of 18 clips, 145 s"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:35:11",
+  "note": "1:50.70 · 11.3 MB · 13 voice clips · 4 answers · 1 warnings (see explainer-demo.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:35:51",
+  "note": "0 errors, 1 warnings"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T19:37:28",
+  "note": "0 wrong, 0 unchecked"
+ }
+}

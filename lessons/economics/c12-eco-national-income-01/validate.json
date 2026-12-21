@@ -1,0 +1,24 @@
+{
+ "lesson": "c12-eco-national-income-01",
+ "errors": [],
+ "warnings": [
+  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "lightning"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s04",
+   "cell"
+  ]
+ ],
+ "pattern": "T A:lightning A:mcq A:cell",
+ "speech_minutes": 2.9,
+ "clips": 17
+}

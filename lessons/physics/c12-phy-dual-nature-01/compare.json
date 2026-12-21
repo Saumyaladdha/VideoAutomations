@@ -1,0 +1,18 @@
+{
+ "lesson": "c12-phy-dual-nature-01",
+ "chapter": "Dual Nature of Radiation and Matter",
+ "compared_with": [
+  "c10-electricity-parallel-01",
+  "c12-lens-real-double-01",
+  "c12-phy-electric-charges-01",
+  "c12-phy-moving-charges-01",
+  "c12-prism-min-deviation-01",
+  "c12-tir-bulb-tank-01",
+  "c12-tir-three-liquids-01"
+ ],
+ "pattern": "T A:pick T A:examine A:mcq A:pick A:tiles A:mcq",
+ "errors": [],
+ "warnings": [
+  "variety: same ending as the recent lesson c12-tir-three-liquids-01"
+ ]
+}

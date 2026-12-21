@@ -1,0 +1,226 @@
+{
+  "name": "Mathematics",
+  "code": "math",
+  "class": 12,
+  "teacher": {
+    "role": "Mathematics teacher",
+    "terms": "English maths terms said the way Indian teachers say them: 'dy by dx', 'integral two se eight', 'A inverse', 'determinant A', 'sine inverse x', 'root sixty-one', 'i cap, j cap, k cap', 'L.H.L.', 'sq. units'; every symbol is read aloud in English, numbers in English",
+    "scene": "working a sum on the board one step per line, saying the reason beside each step"
+  },
+  "screen": {
+    "auto_fractions": false
+  },
+  "formats": {
+    "numerical": {
+      "given": "optional"
+    }
+  },
+  "length": {
+    "1": [
+      40,
+      110,
+      1,
+      2
+    ]
+  },
+  "asks": {
+    "avoid": [
+      "circuit",
+      "aim"
+    ],
+    "fit": [
+      "mcq",
+      "tiles",
+      "order",
+      "examine",
+      "two",
+      "sort",
+      "catch",
+      "pick",
+      "estimate",
+      "lightning"
+    ]
+  },
+  "never_on_screen": [
+    [
+      "(?:^|[=(\\[{,;^+×/])\\s*-\\s*[\\dA-Za-zπ√(\\\\]|\\d\\s?-\\s?\\d|(?<![A-Za-z])[a-zπ)]\\s?-\\s?[\\d(]",
+      "use the minus sign − (not a hyphen): x − 1, −22"
+    ],
+    [
+      "\\^[−-][\\dA-Za-z]",
+      "put the whole power in braces: sin^{−1} x, A^{−1}, e^{−y}"
+    ],
+    [
+      "(?i)\\barc\\s?(?:sin|cos|tan)\\b|\\ba(?:sin|cos|tan)\\b|\\bcsc\\b|\\bln\\b",
+      "write it as NCERT does: sin^{−1} x, cosec x, log x"
+    ],
+    [
+      "(?<![{\\w^])d\\^?2?[a-zA-Zθ]?\\s?/\\s?d[a-zθ]",
+      "stack the derivative: {dy/dx}, {d^2y/dx^2}, {d/dx}(x^{n})"
+    ],
+    [
+      "\\[[^\\[\\]|]*;[^\\[\\]]*\\]",
+      "a matrix is a grid: \\mat{a,b;c,d}; a determinant is \\det{a,b;c,d}"
+    ],
+    [
+      "(?i)\\bsqrt\\b",
+      "write the root with its bar: √{64 − x^2}"
+    ],
+    [
+      "->|=>|<=|>=|!=|\\+-",
+      "use the real symbols: →, ⇒, ≤, ≥, ≠, ±"
+    ],
+    [
+      "(?i)\\b(?:theta|alpha|beta|gamma|lambda|pi|infinity)\\b",
+      "write the symbol: θ, α, β, γ, λ, π, ∞"
+    ],
+    [
+      "(?<![A-Za-z])[ijk]\\s?(?:hat|cap)\\b|[îĵ]|\\b(?:vec|hat)\\s?\\(",
+      "write vectors with the markup: \\hat{i}, \\vec{a}, \\vec{AB}"
+    ],
+    [
+      "P\\(\\s*[A-Z](?:_\\{?\\d\\}?)?\\s*/\\s*[A-Z]",
+      "conditional probability takes a bar: P(A|B), not P(A/B)"
+    ],
+    [
+      "\\bRs\\.?\\s?\\d|₹\\d|\\bINR\\b",
+      "write ₹ with a space: ₹ 160, ₹ 1,80,000"
+    ],
+    [
+      "\\b\\d{1,3},\\d{3},\\d{3}\\b",
+      "Indian commas: 1,80,000 (not 180,000)"
+    ],
+    [
+      "(?i)\\bunits?\\s?(?:\\^\\{?2\\}?|²)|\\b(?:cm|m)2\\b",
+      "area is written 'sq. units' (or 'sq. m')"
+    ],
+    [
+      "\\b3\\.14\\d*|\\b22\\s?/\\s?7\\b|\\{22/7\\}",
+      "keep π exact (12π sq. units) unless the question gives a value"
+    ],
+    [
+      "\\d\\s?[xX]\\s?\\d|\\d\\s?\\*\\s?\\d",
+      "use × for multiply and for the order of a matrix: 8 × 4, 3 × 4"
+    ],
+    [
+      "\\\\vec\\{[^{}]*\\}\\s?[.xX]\\s?\\\\vec",
+      "use ⋅ for the dot product and × for the cross product"
+    ],
+    [
+      "\\d\\s?°",
+      "angles are in radians ({π/6}), unless the question itself gives degrees"
+    ]
+  ],
+  "patterns": {
+    "formula-numerical": {
+      "format": "numerical",
+      "note": "one formula or property, substitute, exact answer; as a 1-mark MCQ use the mcq format with two or three working lines before the option"
+    },
+    "multi-step-numerical": {
+      "format": "numerical",
+      "note": "a chain of '=' lines, one operation per line; the set-up line and the trap line are the student's"
+    },
+    "procedure-or-format": {
+      "format": "numerical",
+      "note": "a fixed procedure (reflexive-symmetric-transitive, L.H.L.-R.H.L.-f(a), matrix product, AX = B); use the table format when the answer is a corner-point or distribution table"
+    },
+    "conceptual-reasoning": {
+      "format": "mcq",
+      "note": "mostly 1-mark MCQs: the deciding idea in one or two lines, then the option; a 2-mark 'justify' becomes points"
+    },
+    "standard-derivation-or-proof": {
+      "format": "derivation",
+      "note": "'Show that / Prove that': what is to be proved, one step per line with the reason (∵ …) beside it, the result on the last line"
+    },
+    "situation-application": {
+      "format": "case",
+      "note": "case study, 4 marks as 1 + 1 + 2 (or 2 + 2): a 'Let …' line turns the story into symbols, each part ends 'Hence, …' in the story's words; teach one OR path"
+    },
+    "misconception-check": {
+      "format": "assertion-reason",
+      "note": "assertion-reason: work out A, verdict; check R, verdict; does R explain A; the option's full sentence; 'Answer : (D)' carries the 1 mark"
+    },
+    "direct-fact": {
+      "format": "mcq",
+      "note": "one fact (a branch, an order, a definition) in one line, why the tempting option fails, then the option"
+    },
+    "graph-or-data-interpretation": {
+      "format": "case",
+      "note": "read a printed graph or list (feasible region, five relations): the figure or the list stays pinned and the student taps on it"
+    },
+    "compare-or-differentiate": {
+      "format": "mcq",
+      "note": "which properties hold (reflexive only / symmetric and transitive): check each property on one line, then the option; at 2 marks a table with kind compare"
+    },
+    "definition-or-statement": {
+      "format": "mcq",
+      "note": "a definition or a domain and range, almost always as a 1-mark MCQ; brackets [ ] and ( ) must be exact"
+    },
+    "identify-from-case": {
+      "format": "mcq",
+      "note": "identify the type of a given matrix, relation or equation from its entries; name the entries that decide"
+    },
+    "what-if-prediction": {
+      "format": "case",
+      "note": "one condition changes (a constraint removed, N in place of R): redo only what changes and say what stays"
+    },
+    "standard-diagram": {
+      "format": "diagram",
+      "note": "'Sketch the curve and find the area': the graph is computed in Python and drawn part by part, key points labelled, then the integral"
+    }
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "name": "Relations and Functions"
+    },
+    {
+      "n": 2,
+      "name": "Inverse Trigonometric Functions"
+    },
+    {
+      "n": 3,
+      "name": "Matrices"
+    },
+    {
+      "n": 4,
+      "name": "Determinants"
+    },
+    {
+      "n": 5,
+      "name": "Continuity and Differentiability"
+    },
+    {
+      "n": 6,
+      "name": "Application of Derivatives"
+    },
+    {
+      "n": 7,
+      "name": "Integrals"
+    },
+    {
+      "n": 8,
+      "name": "Application of Integrals"
+    },
+    {
+      "n": 9,
+      "name": "Differential Equations"
+    },
+    {
+      "n": 10,
+      "name": "Vector Algebra"
+    },
+    {
+      "n": 11,
+      "name": "Three Dimensional Geometry"
+    },
+    {
+      "n": 12,
+      "name": "Linear Programming"
+    },
+    {
+      "n": 13,
+      "name": "Probability"
+    }
+  ]
+}

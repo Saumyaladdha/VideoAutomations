@@ -1,0 +1,24 @@
+{
+ "lesson": "c12-chem-d-block-01",
+ "errors": [],
+ "warnings": [
+  "lesson: the main path is about 1.7 min of speech for 1 marks (target 0.7 to 1.7 min)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s03",
+   "tiles"
+  ],
+  [
+   "s04",
+   "sort"
+  ]
+ ],
+ "pattern": "T A:mcq A:tiles A:sort T",
+ "speech_minutes": 3.1,
+ "clips": 22
+}

@@ -1,0 +1,293 @@
+{
+ "id": "voice-common",
+ "class": 12,
+ "subject": "Physics",
+ "title": "Lines every lesson shares (the answer check, the fallback nudges)",
+ "sections": [
+  {
+   "title": "Common",
+   "scenes": [
+    {
+     "id": "g_choose",
+     "say": [
+      {
+       "hi": "Ab tum batao: khud solve kar liya hai to 'I solved it' dabao, warna chalo, mere saath shuru karte hain.",
+       "dev": "अब तुम बताओ: खुद solve कर लिया है तो 'I solved it' दबाओ, वरना चलो, मेरे साथ शुरू करते हैं।",
+       "en": "Your turn: if you have solved it, tap 'I solved it'; otherwise, let's start together."
+      }
+     ]
+    },
+    {
+     "id": "g_choose_p",
+     "say": [
+      {
+       "hi": "Ab tum batao: poora solve kar liya hai to 'I solved it' dabao. Warna neeche wo parts chuno jo mere saath karne hain; baaki parts ka answer main dikhaunga, taaki tum apna check kar lo.",
+       "dev": "अब तुम बताओ: पूरा solve कर लिया है तो 'I solved it' दबाओ। वरना नीचे वो parts चुनो जो मेरे साथ करने हैं; बाकी parts का answer मैं दिखाऊँगा, ताकि तुम अपना check कर लो।",
+       "en": "Your turn: if you have solved it all, tap 'I solved it'. Otherwise choose below the parts to do with me; for the other parts I will show the answer so you can check yours."
+      }
+     ]
+    },
+    {
+     "id": "mm_intro",
+     "say": [
+      {
+       "hi": "Apni copy se milao: har line ke liye batao, tumne likhi thi ya nahi.",
+       "dev": "अपनी copy से मिलाओ: हर line के लिए बताओ, तुमने लिखी थी या नहीं।",
+       "en": "Match your copy: for each line, say whether you wrote it."
+      }
+     ]
+    },
+    {
+     "id": "m_done",
+     "say": [
+      {
+       "hi": "Ho gaya. Ye rahe tumhare marks.",
+       "dev": "हो गया। ये रहे तुम्हारे marks।",
+       "en": "Done. Here are your marks."
+      }
+     ]
+    },
+    {
+     "id": "mm_full",
+     "say": [
+      {
+       "hi": "Shabash! Poore marks: har step tumhari copy me tha.",
+       "dev": "शाबाश! पूरे marks: हर step तुम्हारी copy में था।",
+       "en": "Well done! Full marks: every step was in your copy."
+      }
+     ]
+    },
+    {
+     "id": "mm_part",
+     "say": [
+      {
+       "hi": "Kuch steps chhoot gaye. Ek baar mere saath poora solve karke dekho.",
+       "dev": "कुछ steps छूट गए। एक बार मेरे साथ पूरा solve करके देखो।",
+       "en": "A few steps were missed. Solve it once with me."
+      }
+     ]
+    },
+    {
+     "id": "mx",
+     "say": [
+      {
+       "hi": "Is line par mark hai: exam me ise zaroor likhna.",
+       "dev": "इस line पर mark है: exam में इसे ज़रूर लिखना।",
+       "en": "This line carries marks: always write it in the exam."
+      }
+     ]
+    },
+    {
+     "id": "g_wrong",
+     "say": [
+      {
+       "hi": "Ye sahi nahi hai. Board ko ek baar dhyan se dekho, phir socho.",
+       "dev": "ये सही नहीं है। Board को एक बार ध्यान से देखो, फिर सोचो।",
+       "en": "That is not right. Look at the board once more, then think again."
+      }
+     ]
+    },
+    {
+     "id": "g_idle",
+     "say": [
+      {
+       "hi": "Aaram se socho, koi jaldi nahi. Board dekho, aur apna answer choose karo.",
+       "dev": "आराम से सोचो, कोई जल्दी नहीं। Board देखो, और अपना answer choose करो।",
+       "en": "Take your time, there is no hurry. Look at the board and choose your answer."
+      }
+     ]
+    },
+    {
+     "id": "g_chk",
+     "say": [
+      {
+       "hi": "Ye raha is part ka answer. Apni copy se milao: match karta hai?",
+       "dev": "ये रहा इस part का answer। अपनी copy से मिलाओ: match करता है?",
+       "en": "Here is the answer to this part. Compare it with your copy: does it match?"
+      }
+     ]
+    },
+    {
+     "id": "g_markall",
+     "say": [
+      {
+       "hi": "Pehle har line par mark lagao: tick ya cross.",
+       "dev": "पहले हर line पर mark लगाओ: tick या cross।",
+       "en": "Mark every line first: a tick or a cross."
+      }
+     ]
+    },
+    {
+     "id": "g_aim",
+     "say": [
+      {
+       "hi": "Thoda aage bhi le jao: dono taraf dekho kya hota hai.",
+       "dev": "थोड़ा आगे भी ले जाओ: दोनों तरफ़ देखो क्या होता है।",
+       "en": "Take it a little further: see what happens on both sides."
+      }
+     ]
+    },
+    {
+     "id": "ms_0",
+     "say": [
+      {
+       "hi": "Line 1: kya tumhari copy me ye hai?",
+       "dev": "Line एक: क्या तुम्हारी copy में ये है?",
+       "en": "Line 1: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_1",
+     "say": [
+      {
+       "hi": "Line 2: kya tumhari copy me ye hai?",
+       "dev": "Line दो: क्या तुम्हारी copy में ये है?",
+       "en": "Line 2: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_2",
+     "say": [
+      {
+       "hi": "Line 3: kya tumhari copy me ye hai?",
+       "dev": "Line तीन: क्या तुम्हारी copy में ये है?",
+       "en": "Line 3: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_3",
+     "say": [
+      {
+       "hi": "Line 4: kya tumhari copy me ye hai?",
+       "dev": "Line चार: क्या तुम्हारी copy में ये है?",
+       "en": "Line 4: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_4",
+     "say": [
+      {
+       "hi": "Line 5: kya tumhari copy me ye hai?",
+       "dev": "Line पाँच: क्या तुम्हारी copy में ये है?",
+       "en": "Line 5: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_5",
+     "say": [
+      {
+       "hi": "Line 6: kya tumhari copy me ye hai?",
+       "dev": "Line छह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 6: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_6",
+     "say": [
+      {
+       "hi": "Line 7: kya tumhari copy me ye hai?",
+       "dev": "Line सात: क्या तुम्हारी copy में ये है?",
+       "en": "Line 7: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_7",
+     "say": [
+      {
+       "hi": "Line 8: kya tumhari copy me ye hai?",
+       "dev": "Line आठ: क्या तुम्हारी copy में ये है?",
+       "en": "Line 8: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_8",
+     "say": [
+      {
+       "hi": "Line 9: kya tumhari copy me ye hai?",
+       "dev": "Line नौ: क्या तुम्हारी copy में ये है?",
+       "en": "Line 9: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_9",
+     "say": [
+      {
+       "hi": "Line 10: kya tumhari copy me ye hai?",
+       "dev": "Line दस: क्या तुम्हारी copy में ये है?",
+       "en": "Line 10: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_10",
+     "say": [
+      {
+       "hi": "Line 11: kya tumhari copy me ye hai?",
+       "dev": "Line ग्यारह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 11: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_11",
+     "say": [
+      {
+       "hi": "Line 12: kya tumhari copy me ye hai?",
+       "dev": "Line बारह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 12: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_12",
+     "say": [
+      {
+       "hi": "Line 13: kya tumhari copy me ye hai?",
+       "dev": "Line तेरह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 13: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_13",
+     "say": [
+      {
+       "hi": "Line 14: kya tumhari copy me ye hai?",
+       "dev": "Line चौदह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 14: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_14",
+     "say": [
+      {
+       "hi": "Line 15: kya tumhari copy me ye hai?",
+       "dev": "Line पंद्रह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 15: is this in your copy?"
+      }
+     ]
+    },
+    {
+     "id": "ms_15",
+     "say": [
+      {
+       "hi": "Line 16: kya tumhari copy me ye hai?",
+       "dev": "Line सोलह: क्या तुम्हारी copy में ये है?",
+       "en": "Line 16: is this in your copy?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "chapter": "Electricity",
+ "compared_with": [
+  "c12-prism-min-deviation-01"
+ ],
+ "pattern": "T T T A:pick T A:tiles A:mcq A:mcq T",
+ "errors": [],
+ "warnings": [
+  "variety: praise opener \"Sahi pakda!\" is used 2 times in this lesson (s04, s07): vary it",
+  "variety: 2 bare \"X = ?\" prompts (s06, s08): ask what is being decided (\"Which law gives I?\", \"So R is…\")"
+ ]
+}

@@ -1,0 +1,49 @@
+# Known issues and ideas (input for /audit-pipeline)
+
+These were found by reviewers during the first two lessons (2026-12-14). None of them blocks a lesson; fix them in the shared player or the checks when there is time. Remove an item once it is fixed.
+
+## Shared player (pipeline/player/)
+- **Part heading inside a board:** when a `heading` starts a new part, the pinned figure can jump about 60 px in one frame (c10 s07 at 2:04, video review round 3) instead of gliding.
+- **Desktop (1280x720):** a new section heading is half cut at the top of the board for about 1 s while the board glides (c10 s06).
+- **Small phone (360x640):**
+  - the board dips about 7 px when an answer card opens;
+  - a three-line wrong-answer nudge touches the edges of its bubble.
+- **Figure labels at 360x640:** the figure is height-limited, so 15-unit labels render at about 10 px. Consider a minimum label size, or let figures take more height on small phones.
+- **Subtitles run ahead of the voice** by 1–2.5 s on long lines (found by the video reviewer, c12 round 2: s03 and the end line). Cause: `syncCap` in engine.js adds a fixed 4% lead (`+ 0.04`), and subtitle chunks are timed by character count, not by when the words are really spoken. Quick fix: a fixed lead of about 0.3 s (`+ Math.min(0.04, 300 / ln.ms)`). Proper fix: voice.py finds the real sentence starts from the pauses in each clip, stores them, and the player uses them for subtitles and for `ok:N.F` board timings. Either one needs every video recorded again.
+- **End card:** now that the points are on the board only, the lower third of the end card is empty. It could be shorter in end mode, but keep "sizes never jump".
+- ~~**`slots` rows cannot wrap**~~ RESOLVED (2026-12-17): slot rows now wrap at all three sizes (c12-pol-bipolarity-01 visual round: "(i) Gorbachev became General Secretary" wraps cleanly at 390×844, 360×640 and 1280×720), so that lesson uses the teachers' "General Secretary" again.
+- **Political Science year check ignores `timeline`** [subject check]: subjects/political-science/checks.py rule 7 builds its copy text from `write`/`point` items and order lines only, so an MCQ whose years sit in the `timeline` block that visual-first 3b requires still warns "write each year on the board beside its event" (c12-pol-bipolarity-01, visual round, 2026-12-17). Fix: add each timeline event's `year + label` to `copy_text`.
+- **A month torn from its year:** a wrapped `write` can break between "December" and "1991" at 360×640. Writers split the line by hand for now; no-break spaces between a month and its year in `write` would fix it everywhere.
+- **Board pauses during long subtitles:** the board can stay unchanged for up to about 7 s while Sir finishes a long last subtitle chunk. Writers should time an item into long final sentences.
+- **A `mark` or `focus` on a table cell does not move the collapsed card window** [player]: `runtime.js` (the `mark` case and the ask `focus`) scrolls the `.qcmp` card to `el.offsetTop - 34`, but a `[[key|…]]` piece inside a `<td>` has the cell (or table) as its offsetParent, so offsetTop is a few pixels and the window stays on the card's first lines. c12-geo-human-settlements-01 (visual round v1, 2026-12-17): s01 marks t01/t11 and the s02 lightning `focus: "t11"` leave rows 1901 and 1911 out of view at 390 and 360. Fix: measure with `el.getBoundingClientRect().top - card.getBoundingClientRect().top + card.scrollTop`. Lesson fallback used: a small `table` block (rows 1901 and 1911) under the card.
+- **Pinned figure glides up after the praise at 360×640** [player]: when the copy lines are written during a praise, the board glides about 10–15 px, so the top of a pinned figure (title, tallest bar value) goes under the top edge while the answer card is still open. c12-geo-human-settlements-01 s07 at 360×640 (`40_2-1-s07-ok`); the ask screen itself shows the whole figure.
+- **Ask card hides the marked cells of a tall question card** [player]: when an ask opens and the newest block is a question card taller than the board, `ensure()` resets the view to the card's top, so the table rows Sir has just marked disappear under the card. c12-geo-human-settlements-01 (round 1, 2026-12-16): s04 at 390×844 shows only rows 1901 and 1911 (the ask is about 1911 to 1951), at 360×640 not even the table body; s02 at 360×640 hides the table body. Fix: keep the last `mark`ed piece in view above the card, as `peek()` does; add a case to `pipeline/tests/all-blocks/` (tall question card with a table, a mark, then an ask at 360×640). A `question` option to show only the table (or chosen rows/columns) would also help.
+- **A wrongly tapped figure part stays faded after a `pick` is solved** [player]: a wrong tap adds `.no` to the `[data-pick]` part (`[data-pick].pick.no{opacity:.35}`), and nothing removes it, so that part of the figure stays pale for the rest of the lesson. In c12-hist-peasants-zamindars-01 (visual review v1, 2026-12-17), a wrong tap on `land` leaves "Uncultivated land", half of (R), pale through s02 and s03, even while s03 pulses it. Fix in runtime.js, next to the `catch` clean-up after `await mcq(...)`: `if (A.kind === "pick") tagged.forEach(el => el.classList.remove("no", "pick"));`.
+- **"Earlier boards · N" pill covers text at 360×640** [player]: it sits on the top line of the board (c12-geo-human-settlements-01 screens 18_0-1-ask, 28_2-0-s04, 37_2-0-end). Give it a solid background and a gap, or keep the top 28 px free while it shows.
+- **End card opens before the `remember` tips are written** [player]: at 360×640 and 390×844 the card covers the board while tip 1 is still being written; tips 2 and 3 are never seen (c12-geo-human-settlements-01, round 1). Open the end card after the last `remember` line, or keep the tips above its top edge. To confirm in the video.
+
+## Signature interactions (asks.js, added 2026-12-15)
+- `circuit` handles up to 4 resistors in one series group plus one parallel group; mixed networks (two parallel groups) need a new layout.
+- `aim` is prism-only. Lenses, mirrors and the critical angle need their own live figure (`przCalc` is the model).
+- The lightning round's reactions ("Sahi!", "It was true") are on screen only, not voiced.
+
+## Checks
+- **validate.py** cannot see "working shown before the ask". For example, "δ = 45° + 45° − 60°" was written before the tiles ask "δ = ?". It only catches the final answer itself. Idea: warn when every number in the right option can be computed from the last board line written before the ask.
+- **compare.py** catches copied sentences, but not a copied *device*, for example two lessons where Sir deliberately makes a slip for the student to catch, each with "Bahut bachche yahin ruk jaate hain". Idea: tag asks with a `device` field in plan.md / lesson.json and compare devices across the batch.
+- **voice.py** flags speed relative to the lesson's median. Formula lines (with commas) are naturally slower (c12 s05_ok, 1.6 words/s). Idea: exclude clips that contain a formula from the relative check, or loosen it for them.
+- **Speech check** (videocheck.py, added 2026-12-15) catches wrong or missing words, not tone, stress or a mispronounced English term that still transcribes right. Idea: ask the transcriber to also flag unclear or odd-sounding words.
+
+## Lessons (optional, small)
+- c12 video (2026-12-15): the "How sure are you?" row shows for 0.7 s. The recorder now waits before the bet and the card keeps the chosen bet; it shows from the next recording.
+- c10 end: point 3 ("I = V/R, with units") is written but Sir's end line does not say it.
+
+## Process
+- Round 1 of both examples failed on the same two things:
+  - an invented source label (validate.py now blocks it);
+  - an answer visible early via a word card or slider (validate.py now blocks word cards and slider states, and warns on earlier board lines).
+- Writers sometimes let Sir do the mark-winning step himself (the LCM addition, Ohm's law, the final subtraction). The reviewer caught it each time. Consider a planner rule: list the mark steps from the exam sheet and assign each one to "student" or "Sir" in plan.md, with at least half to the student.
+
+- 2026-12-16 · player · At 360×640, right after an ask, the "Earlier boards" chip can sit over a section heading for a moment (seen in c12-chem-d-block-01). Cosmetic.
+- Speech check: a number Sir says in Hindi words is matched to the transcriber's digits as a stretch, not by value (`videocheck.py` `_numbers`). A wrong number spoken in place of the right one is not caught; a reviewer should listen to number-heavy clips (Accountancy, Economics, dates in History and Political Science).
+
+- **Order ask with 5 lines at 360×640, wrong answer first** (seen 2026-12-18, `c12-bst-nature-of-mgmt-03` s06): while the nudge bubble is open, the fifth option of the card is cut off at the bottom edge (`test/360x640-wrong/23_hidden.png`). The lesson's own nudge, not the shared lines. The card should scroll or the bubble should shrink at this size.

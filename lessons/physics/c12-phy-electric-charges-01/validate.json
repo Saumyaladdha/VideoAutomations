@@ -1,0 +1,26 @@
+{
+ "lesson": "c12-phy-electric-charges-01",
+ "errors": [],
+ "warnings": [
+  "intro sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.7 to 1.7 min)",
+  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "lightning"
+  ],
+  [
+   "s03",
+   "catch"
+  ],
+  [
+   "s04",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:lightning A:catch A:mcq T",
+ "speech_minutes": 3.1,
+ "clips": 17
+}

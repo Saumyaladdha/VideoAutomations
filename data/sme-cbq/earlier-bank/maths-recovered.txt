@@ -1,0 +1,2032 @@
+
+# Mathematics Class 12 CBSE
+
+## Chapter 1: Relations and Functions
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : The number of onto functions from a set P containing 5 elements to a set Q containing 2 elements is 30.
+Reason (R) : Number of onto functions from a set containing m elements to a set containing n elements is n^m.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true and Reason (R) is false.
+(D) Assertion (A) is false and Reason (R) is true.
+Solution:
+Assertion (A) : Here n(P)=5 and n(Q)=2.
+The total number of functions from P to Q is 2^5=32. Of these, exactly 2 functions are constant functions (all elements of P mapped to the same element of Q), and these are not onto.
+∴ Number of onto functions =2^5−2
+=32−2
+=30
+Hence, Assertion (A) is true.
+Reason (R) : n^m is the total number of functions from a set containing m elements to a set containing n elements, not the number of onto functions. For example, with m=5 and n=2, n^m=2^5=32≠30.
+Hence, Reason (R) is false.
+Hence, Assertion (A) is true and Reason (R) is false.
+Answer : (C)
+Question 2. Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :
+Assertion (A) : The relation R={(x, y) : (x+y) is a prime number and x, y∈N} is not a reflexive relation.
+Reason (R) : The number ‘2n’ is composite for all natural numbers n.
+(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : R={(x, y):x+y is a prime number and x, y∈N}.
+For 2∈N, 2+2=4, which is not a prime number, so (2, 2)∉R.
+Therefore, R is not reflexive, and Assertion (A) is true.
+Reason (R) : For n=1, 2n=2, which is a prime number, not a composite number.
+Therefore, Reason (R) is false.
+Hence, Assertion (A) is true, but Reason (R) is false.
+Answer : (C)
+Question 3. Assertion (A) : A function f:N→N given by f(x)=x^3+2, ∀ x∈N is one-one but not onto.
+Reason (R) : Since ∀ y∈N (Codomain), there does not exist x=(y−2())^(1/3) in N (Domain) such that f(x)=x^3+2=y.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : Given that f:N→N, f(x)=x^3+2.
+One-one : Let x_1,x_2∈N such that f(x_1)=f(x_2).
+⇒x_1^3+2=x_2^3+2
+⇒x_1^3=x_2^3
+⇒x_1=x_2
+Therefore, f is one-one.
+Onto : Let y∈N and f(x)=y.
+Then x^3+2=y
+⇒x=(y−2)^(1/3).
+For y=1, x=(−1)^(1/3)=−1∉N;
+for y=2, x=0∉N.
+Thus, there are elements of the codomain N (such as 1 and 2) for which x=(y−2)^(1/3) does not exist in N. Therefore, f is not onto.
+Hence, Assertion (A) is true.
+Reason (R) : The pre-image x=(y−2)^(1/3) does not exist in N for elements of the codomain, so f fails to be onto. Hence, Reason (R) is true and is the correct explanation of Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. An organization conducted bike race under two different categories – Boys and Girls. There were 28 participants in all. Among all of them, finally three from category 1 and two from category 2 were selected for the final race. Ravi forms two sets B and G with these participants for his college project.
+Let B={b_1,b_2,b_3} and G={g_1,g_2}, where B represents the set of Boys selected and G the set of Girls selected for the final race.
+[FIGURE: media/image1.jpg]
+Based on the above information, answer the following questions :
+(i) How many relations are possible from B to G ?
+(ii) Among all the possible relations from B to G, how many functions can be formed from B to G ?
+(iii) (a) Let R:B→B be defined by R={(x, y):x and y are students of the same sex}. Check if R is an equivalence relation.
+OR
+(iii) (b) A function f:B→G be defined by f={(b_1,g_1),(b_2,g_2),(b_3,g_1)}. Check if f is bijective. Justify your answer.
+Solution:
+Given that B={b_1,b_2,b_3} and G={g_1,g_2},
+so n(B)=3 and n(G)=2.
+(i)
+n(B×G)=3×2=6
+A relation from B to G is a subset of B×G.
+∴ Number of relations from B to G=2^(n(B×G))
+=2^6
+=64
+(ii)
+Each of the 3 elements of B can be mapped to any one of the 2 elements of G.
+∴ Number of functions from B to G=2^3=8
+(iii) (a)
+Given that R={(x, y):x and y are students of the same sex} on B.
+Since all the elements of B are boys, every pair of elements of B consists of students of the same sex.
+∴R=B×B
+Reflexive: For every x∈B, x and x are of the same sex, so (x,x)∈R.
+Symmetric: If (x,y)∈R, then x and y are of the same sex, so y and x are of the same sex, that is, (y,x)∈R.
+Transitive: If (x,y)∈R and (y,z)∈R, then x,y are of the same sex and y,z are of the same sex, so x and z are of the same sex, that is, (x,z)∈R.
+Hence, R is an equivalence relation.
+OR
+(iii) (b)
+Given that f={(b_1,g_1),(b_2,g_2),(b_3,g_1)}.
+Here, f(b_1)=g_1 and f(b_3)=g_1, but b_1≠b_3.
+∴f is not one-one.
+Range of f={g_1,
+g_2}=G, so f is onto.
+Since f is not one-one, f is not bijective.
+Question 2. (a) Students of a school are taken to a railway museum to learn about railways heritage and its history.
+[FIGURE: media/image2.png]
+An exhibit in the museum depicted many rail lines on the track near the railway station. Let L be the set of all rail lines on the railway track and R be the relation on L defined by
+R={(l_1, l_2):l_1 is parallel to l_2}
+On the basis of the above information, answer the following questions :
+(i) Find whether the relation R is symmetric or not.
+(ii) Find whether the relation R is transitive or not.
+(iii) If one of the rail lines on the railway track is represented by the equation y=3x+2, then find the set of rail lines in R related to it.
+OR
+(b) Let S be the relation defined by S={(l_1, l_2):l_1 is perpendicular to l_2} check whether the relation S is symmetric and transitive.
+Solution:
+(a)
+Given that L is the set of all rail lines on the railway track and R={(l_1, l_2):l_1 is parallel to l_2}.
+(i)
+Let (l_1, l_2)∈R.
+⇒l_1 is parallel to l_2
+⇒l_2 is parallel to l_1
+⇒(l_2, l_1)∈R
+Hence, R is symmetric.
+(ii)
+Let (l_1, l_2)∈R and (l_2, l_3)∈R.
+⇒l_1∥l_2 and l_2∥l_3
+Since two lines parallel to the same line are parallel to each other,
+⇒l_1∥l_3
+⇒(l_1, l_3)∈R
+Hence, R is transitive.
+(iii)
+The lines related to the line y=3x+2 are the lines parallel to it, i.e. the lines having the same slope 3.
+Hence, the required set of rail lines is {l:l is the line y=3x+c, c∈R}.
+OR
+(b)
+Given that S={(l_1, l_2):l_1 is perpendicular to l_2}.
+Symmetric : Let (l_1, l_2)∈S.
+⇒l_1⊥l_2
+⇒l_2⊥l_1
+⇒(l_2, l_1)∈S
+Hence, S is symmetric.
+Transitive : Let l_1:y=x, l_2:y=−x and l_3:y=x+1.
+Slope of l_1 slope of l_2=1×(−1)=−1, so l_1⊥l_2 and (l_1, l_2)∈S.
+Slope of l_2 slope of l_3=(−1)×1=−1, so l_2⊥l_3 and (l_2, l_3)∈S.
+But slope of l_1= slope of l_3=1, so l_1∥l_3, i.e. l_1 is not perpendicular to l_3, and (l_1, l_3)∉S.
+Hence, S is not transitive.
+Therefore, S is symmetric but not transitive.
+Question 3. A class-room teacher is keen to assess the learning of her students the concept of “relations” taught to them. She writes the following five relations each defined on the set A={1,2,3} :
+R_1={(2,3),(3,2)}
+R_2={(1,2),(1,3),(3,2)}
+R_3={(1,2),(2,1),(1,1)}
+R_4={(1,1),(1,2),(3,3),(2,2)}
+R_5={(1,1),(1,2),(3,3),(2,2),(2,1),(2,3),(3,2)}
+The students are asked to answer the following questions about the above relations :
+(i) Identify the relation which is reflexive, transitive but not symmetric.
+(ii) Identify the relation which is reflexive and symmetric but not transitive.
+(iii) (a) Identify the relations which are symmetric but neither reflexive nor transitive.
+OR
+(iii) (b) What pairs should be added to the relation R_2 to make it an equivalence relation ?
+Solution:
+Given that A={1,2,3}.
+R_1={(2,3),(3,2)}: not reflexive, since (1,1)∉R_1; symmetric; not transitive, since (2,3),(3,2)∈R_1 but (2,2)∉R_1.
+R_2={(1,2),(1,3),(3,2)}: not reflexive, since (1,1)∉R_2; not symmetric, since (1,2)∈R_2 but (2,1)∉R_2; transitive, since (1,3),(3,2)∈R_2 and (1,2)∈R_2.
+R_3={(1,2),(2,1),(1,1)}: not reflexive, since (2,2)∉R_3; symmetric; not transitive, since (2,1),(1,2)∈R_3 but (2,2)∉R_3.
+R_4={(1,1),(1,2),(3,3),(2,2)}: reflexive; not symmetric, since (1,2)∈R_4 but (2,1)∉R_4; transitive.
+R_5={(1,1),(1,2),(3,3),(2,2),(2,1),(2,3),(3,2)}: reflexive; symmetric; not transitive, since (1,2),(2,3)∈R_5 but (1,3)∉R_5.
+(i)
+The relation which is reflexive, transitive but not symmetric is R_4.
+(ii)
+The relation which is reflexive and symmetric but not transitive is R_5.
+(iii) (a)
+The relations which are symmetric but neither reflexive nor transitive are R_1 and R_3.
+OR
+(iii) (b)
+R_2={(1,2),(1,3),(3,2)}
+For reflexivity, the pairs (1,1),(2,2),(3,3) must be added.
+For symmetry, the pairs (2,1),(3,1),(2,3) must be added.
+The resulting relation is A×A, which is reflexive, symmetric and transitive.
+Hence, the pairs to be added are (1,1),(2,2),(3,3),(2,1),(3,1) and (2,3).
+
+## Chapter 2: Inverse Trigonometric Functions
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : The range of the function f(x)=2sin^(−1) x+3π/2, where x∈[−1,1], is [π/2,5π/2].
+Reason (R) : The range of the principal value branch of sin^(−1) (x) is [0,π].
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true and Reason (R) is false.
+(D) Assertion (A) is false and Reason (R) is true.
+Solution:
+Assertion (A) : Given that f(x)=2sin^(−1) x+3π/2, x∈[−1,1].
+−π/2≤sin^(−1) x≤π/2
+⇒−π≤2sin^(−1) x≤π
+⇒−π+3π/2≤2sin^(−1) x+3π/2≤π+3π/2
+⇒π/2≤f(x)≤5π/2
+∴ Range of f=[π/2,5π/2]
+Hence, Assertion (A) is true.
+Reason (R) : The range of the principal value branch of sin^(−1) x is [−π/2,π/2], not [0,π].
+Hence, Reason (R) is false.
+Hence, Assertion (A) is true and Reason (R) is false.
+Answer : (C)
+Question 2. Assertion (A) : All trigonometric functions have their inverses over their respective domains.
+Reason (R) : The inverse of tan^(−1) x exists for some x∈R.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true and Reason (R) is false.
+(D) Assertion (A) is false and Reason (R) is true.
+Solution:
+Assertion (A) : Trigonometric functions are periodic and hence not one-one over their natural domains. So, their inverses do not exist over their respective domains; inverses exist only when their domains are restricted to suitable intervals.
+Hence, Assertion (A) is false.
+Reason (R) : tan^(−1):R→(−π/2,π/2) is one-one and onto, and therefore its inverse exists; namely, tan:(−π/2,π/2)→R.
+Hence, Reason (R) is true.
+Hence, Assertion (A) is false and Reason (R) is true.
+Answer : (D)
+Question 3. Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :
+Assertion (A) : Domain of y=cos^(−1)(x) is [−1, 1].
+Reason (R) : The range of the principal value branch of y=cos^(−1)(x) is [0, π]−{π/2}.
+(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : y=cos^(−1) x is defined if and only if −1≤x≤1.
+Therefore, the domain of y=cos^(−1) x is [−1, 1], and Assertion (A) is true.
+Reason (R) : The range of the principal value branch of y=cos^(−1) x is [0, π], which includes π/2, since cos^(−1) 0=π/2.
+The range [0, π]−{π/2} is that of the principal value branch of sec^(−1) x.
+Therefore, Reason (R) is false.
+Hence, Assertion (A) is true, but Reason (R) is false.
+Answer : (C)
+
+### Competency Based – Case Based Questions
+Question 1. If a function f:X→Y defined as f(x)=y is one-one and onto, then we can define a unique function g:Y→X such that g(y)=x, where x∈X and y=f(x), y∈Y. Function g is called the inverse of function f.
+The domain of sine function is R and function sine :R→R is neither one-one nor onto. The following graph shows the sine function.
+[FIGURE: media/image3.png]
+Let sine function be defined from set A to [−1, 1] such that inverse of sine function exists, i.e., sin^(−1) x is defined from [−1, 1] to A.
+On the basis of the above information, answer the following questions :
+(i) If A is the interval other than principal value branch, give an example of one such interval.
+(ii) If sin^(−1)(x) is defined from [−1, 1] to its principal value branch, find the value of sin^(−1)(−1/2)−sin^(−1)(1).
+(iii) (a) Draw the graph of sin^(−1) x from [−1, 1] to its principal value branch.
+OR
+(iii) (b) Find the domain and range of f(x)=2sin^(−1)(1−x).
+Solution:
+(i)
+The sine function is one-one and onto from [π/2, 3π/2] to [−1, 1].
+Hence, one such interval is A=[π/2, 3π/2] (another is [−3π/2, −π/2]).
+(ii)
+sin^(−1)(−1/2)−sin^(−1)(1)=−π/6−π/2 (∵sin^(−1)(−x)=−sin^(−1) x)
+=−(π+3π)/6
+=−2π/3
+Hence, the required value is −2π/3.
+(iii) (a)
+The graph of y=sin^(−1) x, x∈[−1, 1], y∈[−π/2, π/2], is obtained by reflecting the graph of y=sin x, x∈[−π/2, π/2], in the line y=x. It passes through (−1, −π/2), (0, 0) and (1, π/2).
+[FIGURE: media/image4.png]
+OR
+(iii) (b)
+Given that f(x)=2sin^(−1)(1−x).
+Since sin^(−1) t is defined if and only if −1≤t≤1,
+−1≤1−x≤1
+⇒−2≤−x≤0
+⇒0≤x≤2
+Hence, the domain of f is [0, 2].
+For x∈[0, 2], 1−x takes every value in [−1, 1], so
+−π/2≤sin^(−1)(1−x)≤π/2
+⇒−π≤2sin^(−1)(1−x)≤π
+Hence, the range of f is [−π, π].
+Question 2. A mathematics club organises a quiz on inverse trigonometric functions. In one round, the quiz master writes the principal value branches of all the six inverse trigonometric functions on the board and asks the participants to use them for evaluating the principal values of different expressions.
+On the basis of the above information, answer the following questions :
+(i) Write the principal value branches of tan^(−1) x and cot^(−1) x.
+(ii) Find the principal value of cosec^(−1)(−2).
+(iii) (a) Find the value of tan^(−1)(1)+cos^(−1)(−1/2)+sin^(−1)(−1/2).
+OR
+(iii) (b) Find the value of cot^(−1)(−1/(sqrt(3)))−sec^(−1)(−sqrt(2)).
+Solution:
+(i)
+The principal value branch of tan^(−1) x is (−π/2, π/2).
+The principal value branch of cot^(−1) x is (0, π).
+(ii)
+The principal value branch of cosec^(−1) x is [−π/2, π/2]−{0}.
+Let cosec^(−1)(−2)=y.
+Then cosec y=−2
+=−cosec π/6
+=cosec(−π/6).
+Since −π/6∈[−π/2, π/2]−{0}, the principal value of cosec^(−1)(−2) is −π/6.
+(iii) (a)
+tan^(−1)(1)=π/4, since tan π/4=1 and π/4∈(−π/2, π/2).
+cos^(−1)(−1/2)=π−π/3=2π/3, since 2π/3∈[0, π].
+sin^(−1)(−1/2)=−π/6, since −π/6∈[−π/2, π/2].
+∴ tan^(−1)(1)+cos^(−1)(−1/2)+sin^(−1)(−1/2)=π/4+2π/3−π/6
+=(3π+8π−2π)/12
+=9π/12
+=3π/4
+OR
+(iii) (b)
+cot^(−1)(−1/(sqrt(3)))=π−cot^(−1)(1/(sqrt(3)))
+=π−π/3
+=2π/3, since 2π/3∈(0, π).
+sec^(−1)(−sqrt(2))=π−sec^(−1)(sqrt(2))
+=π−π/4
+=3π/4, since 3π/4∈[0, π]−{π/2}.
+∴ cot^(−1)(−1/(sqrt(3)))−sec^(−1)(−sqrt(2))=2π/3−3π/4
+=(8π−9π)/12
+=−π/12
+Question 3. While teaching inverse trigonometric functions, a teacher explains that sin^(−1)(sin x)=x only when x∈[−π/2, π/2], cos^(−1)(cos x)=x only when x∈[0, π] and tan^(−1)(tan x)=x only when x∈(−π/2, π/2). For any other value of x, the angle must first be changed into an angle lying in the corresponding principal value branch.
+A student, Aman, writes sin^(−1)(sin 3π/5)=3π/5.
+Based on the above information, answer the following questions :
+(i) Is Aman correct ? Find the value of sin^(−1)(sin 3π/5).
+(ii) Find the value of cos^(−1)(cos 7π/6).
+(iii) (a) Find the value of tan^(−1)(tan 3π/4)+cos^(−1)(cos 13π/6).
+OR
+(iii) (b) Find the value of sin^(−1)(sin 2π/3)+cos^(−1)(cos 2π/3).
+Solution:
+(i)
+Since 3π/5∉[−π/2, π/2], Aman is not correct.
+sin 3π/5=sin(π−3π/5)=sin 2π/5
+Since 2π/5∈[−π/2, π/2],
+sin^(−1)(sin 3π/5)=sin^(−1)(sin 2π/5)=2π/5
+(ii)
+Since 7π/6∉[0, π],
+cos 7π/6=cos(2π−7π/6)=cos 5π/6
+Since 5π/6∈[0, π],
+cos^(−1)(cos 7π/6)=cos^(−1)(cos 5π/6)=5π/6
+(iii) (a)
+tan 3π/4=tan(3π/4−π)=tan(−π/4)
+Since −π/4∈(−π/2, π/2), tan^(−1)(tan 3π/4)=−π/4.
+cos 13π/6=cos(2π+π/6)=cos π/6
+Since π/6∈[0, π], cos^(−1)(cos 13π/6)=π/6.
+∴ tan^(−1)(tan 3π/4)+cos^(−1)(cos 13π/6)=−π/4+π/6
+=(−3π+2π)/12
+=−π/12
+OR
+(iii) (b)
+sin 2π/3=sin(π−2π/3)=sin π/3
+Since π/3∈[−π/2, π/2], sin^(−1)(sin 2π/3)=π/3.
+Since 2π/3∈[0, π], cos^(−1)(cos 2π/3)=2π/3.
+∴ sin^(−1)(sin 2π/3)+cos^(−1)(cos 2π/3)=π/3+2π/3
+=π
+
+## Chapter 3: Matrices
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : Matrix A=[0, −3, 5; 3, 0, −2; −5, 2, 0] is a skew-symmetric matrix.
+Reason (R) : If A'=−A, then A is a skew-symmetric matrix.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true and Reason (R) is false.
+(D) Assertion (A) is false and Reason (R) is true.
+Solution:
+Assertion (A) : A=[0, −3, 5; 3, 0, −2; −5, 2, 0]
+⇒A'=[0, 3, −5; −3, 0, 2; 5, −2, 0]
+=−[0, −3, 5; 3, 0, −2; −5, 2, 0]
+=−A
+Hence, A is skew-symmetric, and Assertion (A) is true.
+Reason (R) : By definition, a square matrix A is skew-symmetric if A'=−A. Hence, Reason (R) is true.
+Since Assertion (A) has been established by verifying A'=−A, Reason (R) is the correct explanation of Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+Question 2. Assertion (A) : A=diag [3 5 2] is a scalar matrix of order 3×3.
+Reason (R) : If a diagonal matrix has all non-zero elements equal, it is known as a scalar matrix.
+(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true but Reason (R) is false.
+(D) Assertion (A) is false but Reason (R) is true.
+Solution:
+Assertion (A) : A=diag [3 5 2]
+=[3, 0, 0; 0, 5, 0; 0, 0, 2]
+Its diagonal elements 3,5,2 are not all equal, so A is not a scalar matrix. Thus Assertion (A) is false.
+Reason (R) : A diagonal matrix in which all the diagonal elements are equal is called a scalar matrix. Thus Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 3. Assertion (A) : If A and B are two square matrices such that AB and BA are defined, then it is not necessary that AB=BA.
+Reason (R) : Product of two diagonal matrices of same order is commutative.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : Matrix multiplication is not commutative in general. For example, for A=[0, 1; 0, 0] and B=[1, 0; 0, 0],
+AB=[0, 0; 0, 0]
+and BA=[0, 1; 0, 0], so AB≠BA.
+Hence, Assertion (A) is true.
+Reason (R) : Let D_1=diag(a_1,a_2,…,a_n) and D_2=diag(b_1,b_2,…,b_n).
+Then D_1D_2=diag(a_1b_1,…,a_nb_n)
+=diag(b_1a_1,…,b_na_n)
+=D_2D_1.
+Hence, Reason (R) is true.
+Reason (R) concerns only diagonal matrices, which commute, and does not explain why AB and BA may differ for general square matrices.
+Hence, both (A) and (R) are true, but (R) is not the correct explanation of (A).
+Answer : (B)
+
+### Competency Based – Case Based Questions
+Question 1. A school canteen sells sandwiches, juice and samosas. The number of items sold on Monday and Tuesday is represented by the matrix A, where the first row is for Monday, the second row is for Tuesday and the columns are for sandwiches, juice and samosas respectively :
+A=[20, 30, 40; 25, 15, 35]
+The selling prices (in ₹) of a sandwich, a juice and a samosa are ₹ 30, ₹ 20 and ₹ 15 respectively, and are represented by the matrix P=[30; 20; 15].
+Based on the above information, answer the following questions :
+(i) Write the orders of the matrices A, P and AP.
+(ii) Using matrix multiplication, find the revenue collected by the canteen on each day.
+(iii) (a) Using matrix multiplication, find the total revenue collected by the canteen on the two days.
+OR
+(iii) (b) If the cost prices of a sandwich, a juice and a samosa are ₹ 22, ₹ 14 and ₹ 10 respectively, then using matrix multiplication, find the profit earned by the canteen on each day.
+Solution:
+(i)
+A has 2 rows and 3 columns, so the order of A is 2×3.
+P has 3 rows and 1 column, so the order of P is 3×1.
+Since the number of columns of A = the number of rows of P = 3, AP is defined and its order is 2×1.
+(ii)
+AP=[20, 30, 40; 25, 15, 35][30; 20; 15]
+=[20×30+30×20+40×15; 25×30+15×20+35×15]
+=[600+600+600; 750+300+525]
+=[1800; 1575]
+Hence, the revenue collected on Monday is ₹ 1800 and on Tuesday is ₹ 1575.
+(iii) (a)
+Total revenue =[1, 1]AP
+=[1, 1][1800; 1575]
+=[1800+1575]
+=[3375]
+Hence, the total revenue collected on the two days is ₹ 3375.
+OR
+(iii) (b)
+Let C=[22; 14; 10] be the matrix of cost prices.
+Profit per item =P−C
+=[30−22; 20−14; 15−10]
+=[8; 6; 5]
+Profit on each day =A(P−C)
+=[20, 30, 40; 25, 15, 35][8; 6; 5]
+=[160+180+200; 200+90+175]
+=[540; 465]
+Hence, the profit earned on Monday is ₹ 540 and on Tuesday is ₹ 465.
+Question 2. A small auditorium has its seats arranged in 3 rows and 4 columns. The ticket price (in hundreds of rupees) of the seat in the ith row and the jth column is given by
+a_(ij)=2i−j+3
+The ticket prices of all the seats are represented by the matrix A=[a_(ij)].
+Based on the above information, answer the following questions :
+(i) Write the order of the matrix A and the number of its elements.
+(ii) Construct the matrix A.
+(iii) (a) If a matrix has 12 elements, what are the possible orders it can have ?
+OR
+(iii) (b) Write the matrix A′ and its order.
+Solution:
+(i)
+Since there are 3 rows and 4 columns of seats, the order of A is 3×4.
+Number of elements in A=3×4=12.
+(ii)
+a_(ij)=2i−j+3, where i=1, 2, 3 and j=1, 2, 3, 4.
+a_11=2−1+3=4,
+a_12=2−2+3=3,
+a_13=2−3+3=2,
+a_14=2−4+3=1
+a_21=4−1+3=6,
+a_22=4−2+3=5,
+a_23=4−3+3=4,
+a_24=4−4+3=3
+a_31=6−1+3=8,
+a_32=6−2+3=7,
+a_33=6−3+3=6,
+a_34=6−4+3=5
+∴ A=[4, 3, 2, 1; 6, 5, 4, 3; 8, 7, 6, 5]
+(iii) (a)
+If a matrix has 12 elements and its order is m×n, then mn=12.
+The ordered pairs of natural numbers with product 12 are (1, 12), (12, 1), (2, 6), (6, 2), (3, 4), (4, 3).
+Hence, the possible orders are 1×12, 12×1, 2×6, 6×2, 3×4 and 4×3.
+OR
+(iii) (b)
+A′ is obtained by interchanging the rows and columns of A.
+A′=[4, 6, 8; 3, 5, 7; 2, 4, 6; 1, 3, 5]
+The order of A′ is 4×3.
+Question 3. A store has two branches, P and Q. The sales (in hundreds of units) of two products in two weeks at branch P and at branch Q are represented by the 2×2 matrices X and Y respectively. It is given that
+X+Y=[7, 0; 2, 5]
+and
+X−Y=[3, 0; 0, 3]
+Based on the above information, answer the following questions :
+(i) Find the matrix X.
+(ii) Find the matrix Y.
+(iii) (a) Find 2X−3Y.
+OR
+(iii) (b) If [x+y, 0; 2, x−y]=X+Y, find the values of x and y.
+Solution:
+(i)
+Adding the two given equations,
+(X+Y)+(X−Y)=[7, 0; 2, 5]+[3, 0; 0, 3]
+2X=[10, 0; 2, 8]
+X=1/2 [10, 0; 2, 8]=[5, 0; 1, 4]
+(ii)
+Subtracting the second equation from the first,
+(X+Y)−(X−Y)=[7, 0; 2, 5]−[3, 0; 0, 3]
+2Y=[4, 0; 2, 2]
+Y=1/2 [4, 0; 2, 2]=[2, 0; 1, 1]
+(iii) (a)
+2X−3Y=2[5, 0; 1, 4]−3[2, 0; 1, 1]
+=[10, 0; 2, 8]−[6, 0; 3, 3]
+=[4, 0; −1, 5]
+OR
+(iii) (b)
+[x+y, 0; 2, x−y]=[7, 0; 2, 5]
+By equality of matrices, the corresponding elements are equal :
+x+y=7 …(1)  x−y=5 …(2)
+Adding (1) and (2), 2x=12
+⇒x=6.
+From (1), y=7−6=1.
+Hence, x=6 and y=1.
+
+## Chapter 4: Determinants
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :
+Assertion (A) : For matrix A=[1, cos θ, 1; −cos θ, 1, cos θ; −1, −cos θ, 1], where θ∈[0, 2π], |A|∈[2, 4].
+Reason (R) : cos θ∈[−1, 1], ∀ θ∈[0, 2π].
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : |A|=|1, cos θ, 1; −cos θ, 1, cos θ; −1, −cos θ, 1|
+Expanding along R_1,
+|A|=1(1+cos^2 θ)−cos θ(−cos θ+cos θ)+1(cos^2 θ+1)
+=1+cos^2 θ−0+cos^2 θ+1
+=2+2cos^2 θ
+Since cos θ∈[−1, 1], 0≤cos^2 θ≤1,
+⇒2≤2+2cos^2 θ≤4
+⇒|A|∈[2, 4]
+Therefore, Assertion (A) is true.
+Reason (R) : −1≤cos θ≤1 for all real θ, so Reason (R) is true, and it is used to obtain the bounds of |A| in Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).
+Answer : (A)
+Question 2. Assertion (A) : If A is a square matrix of order 3 and |A|=4, then |2A|=8.
+Reason (R) : If A is a square matrix of order n and k is a scalar, then |kA|=k^n|A|.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : A is a square matrix of order n=3 and |A|=4.
+|2A|=2^3|A|
+=8×4
+=32≠8
+So, Assertion (A) is false.
+Reason (R) : When every element of a square matrix of order n is multiplied by k, each of the n rows gets multiplied by k, so the determinant gets multiplied by k^n, i.e. |kA|=k^n|A|.
+So, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 3. Assertion (A) : If A=[2, 3; 1, 4], then adj A=[4, −3; −1, 2].
+Reason (R) : The adjoint of a square matrix A is the transpose of the matrix of cofactors of the elements of A.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : A=[2, 3; 1, 4]
+Cofactors of the elements of A :
+A_11=4,
+A_12=−1,
+A_21=−3,
+A_22=2
+Matrix of cofactors =[4, −1; −3, 2]
+adj A=[4, −1; −3, 2]′=[4, −3; −1, 2]
+So, Assertion (A) is true.
+Reason (R) : This is the definition of the adjoint of a square matrix, so Reason (R) is true, and it is used to obtain adj A in Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. A scholarship is a sum of money provided to a student to help him or her pay for education. Some students are granted scholarships based on their academic achievements, while others are rewarded based on their financial needs.
+[FIGURE: media/image5.png]
+Every year a school offers scholarships to girl children and meritorious achievers based on certain criteria. In the session 2022 – 23, the school offered monthly scholarship of ₹ 3,000 each to some girl students and ₹ 4,000 each to meritorious achievers in academics as well as sports.
+In all, 50 students were given the scholarships and monthly expenditure incurred by the school on scholarships was ₹ 1,80,000.
+Based on the above information, answer the following questions :
+(i) Express the given information algebraically using matrices.
+(ii) Check whether the system of matrix equations so obtained is consistent or not.
+(iii) (a) Find the number of scholarships of each kind given by the school, using matrices.
+OR
+(iii) (b) Had the amount of scholarship given to each girl child and meritorious student been interchanged, what would be the monthly expenditure incurred by the school ?
+Solution:
+Let x be the number of girl students and y the number of meritorious achievers who were given scholarships.
+(i)
+From the given information,
+x+y=50
+and 3000x+4000y=180000, i.e. 3x+4y=180
+In matrix form, [1, 1; 3, 4][x; y]=[50; 180], i.e. AX=B, where A=[1, 1; 3, 4],
+X=[x; y],
+B=[50; 180].
+(ii)
+|A|=|1, 1; 3, 4|
+=4−3
+=1≠0
+Since |A|≠0, A^(−1) exists and the system has a unique solution.
+Hence, the system is consistent.
+(iii) (a)
+adj A=[4, −1; −3, 1],
+so A^(−1)=1/(|A|) adj A=[4, −1; −3, 1]
+X=A^(−1)B
+=[4, −1; −3, 1][50; 180]
+=[200−180; −150+180]
+=[20; 30]
+∴x=20,
+y=30
+Hence, 20 scholarships were given to girl students and 30 scholarships to meritorious achievers.
+OR
+(iii) (b)
+From part (iii) (a), x=20 and y=30.
+If the amounts were interchanged, each girl student would get ₹ 4000 and each meritorious achiever ₹ 3000.
+∴ Monthly expenditure =4000×20+3000×30
+=80000+90000
+=170000
+Hence, the monthly expenditure would be ₹ 1,70,000.
+Question 2. Gautam buys 5 pens, 3 bags and 1 instrument box and pays a sum of ₹ 160. From the same shop, Vikram buys 2 pens, 1 bag and 3 instrument boxes and pays a sum of ₹ 190. Also Ankur buys 1 pen, 2 bags and 4 instrument boxes and pays a sum of ₹ 250.
+Based on the above information, answer the following questions :
+(i) Convert the given above situation into a matrix equation of the form AX=B.
+(ii) Find |A|.
+(iii) (a) Find A^(−1).
+OR
+(iii) (b) Determine P=A^2−5A.
+Solution:
+Let the cost of one pen, one bag and one instrument box be ₹ x, ₹ y and ₹ z respectively.
+(i)
+According to the given information,
+5x+3y+z=160
+2x+y+3z=190
+x+2y+4z=250
+In matrix form, [5, 3, 1; 2, 1, 3; 1, 2, 4][x; y; z]=[160; 190; 250], that is, AX=B,
+where A=[5, 3, 1; 2, 1, 3; 1, 2, 4],
+X=[x; y; z],
+B=[160; 190; 250]
+(ii)
+|A|=5(4−6)−3(8−3)+1(4−1)
+=−10−15+3
+=−22
+(iii) (a)
+Since |A|=−22≠0, A^(−1) exists.
+Cofactors of the elements of A:
+A_11=−2,
+A_12=−5,
+A_13=3
+A_21=−10,
+A_22=19,
+A_23=−7
+A_31=8,
+A_32=−13,
+A_33=−1
+adj A=[−2, −10, 8; −5, 19, −13; 3, −7, −1]
+∴A^(−1)=1/(|A|) adj A
+=−1/22 [−2, −10, 8; −5, 19, −13; 3, −7, −1]
+=1/22 [2, 10, −8; 5, −19, 13; −3, 7, 1]
+OR
+(iii) (b)
+A^2=[5, 3, 1; 2, 1, 3; 1, 2, 4][5, 3, 1; 2, 1, 3; 1, 2, 4]
+=[25+6+1, 15+3+2, 5+9+4; 10+2+3, 6+1+6, 2+3+12; 5+4+4, 3+2+8, 1+6+16]
+=[32, 20, 18; 15, 13, 17; 13, 13, 23]
+5A=[25, 15, 5; 10, 5, 15; 5, 10, 20]
+∴P=A^2−5A
+=[32−25, 20−15, 18−5; 15−10, 13−5, 17−15; 13−5, 13−10, 23−20]
+=[7, 5, 13; 5, 8, 2; 8, 3, 3]
+Question 3. A farmer owns a triangular field whose corners, when plotted on a coordinate plane, are at the points P(1, 1), Q(5, 2) and R(3, 6). He wants to use determinants to find the area of the field and to check the positions of some other points.
+Based on the above information, answer the following questions :
+(i) Using determinants, find the area of the triangle PQR.
+(ii) The farmer wants to fix a pole at the point T(9, 3). Using determinants, check whether the points P, Q and T are collinear.
+(iii) (a) Find the value(s) of k if the area of the triangle with vertices (k, 0), (4, 0) and (0, 2) is 4 square units.
+OR
+(iii) (b) Using determinants, find the equation of the line joining the points P(1, 1) and Q(5, 2).
+Solution:
+(i)
+Area of △PQR=1/2∣1, 1, 1; 5, 2, 1; 3, 6, 1∣
+Expanding along R_1,
+=1/2 [1(2−6)−1(5−3)+1(30−6)]
+=1/2 [−4−2+24]
+=1/2×18
+=9
+Hence, the area of △PQR is 9 square units.
+(ii)
+∣1, 1, 1; 5, 2, 1; 9, 3, 1∣=1(2−3)−1(5−9)+1(15−18)
+=−1+4−3
+=0
+Since the area of the triangle formed by P, Q and T is zero, the points P, Q and T are collinear.
+(iii) (a)
+Area of the triangle =1/2∣k, 0, 1; 4, 0, 1; 0, 2, 1∣
+=±4
+Expanding along R_1,
+1/2 [k(0−2)−0+1(8−0)]=±4
+1/2 (−2k+8)=±4
+−k+4=±4
+Taking the positive sign,
+−k+4=4
+⇒k=0.
+Taking the negative sign,
+−k+4=−4
+⇒k=8.
+Hence, k=0 or k=8.
+OR
+(iii) (b)
+Let (x, y) be any point on the line joining P(1, 1) and Q(5, 2). Then the points (x, y), P and Q are collinear, so the area of the triangle formed by them is zero.
+∣x, y, 1; 1, 1, 1; 5, 2, 1∣=0
+x(1−2)−y(1−5)+1(2−5)=0
+−x+4y−3=0
+Hence, the equation of the line PQ is x−4y+3=0.
+
+## Chapter 5: Continuity and Differentiability
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : f(x)={ 3x−8, x≤5; 2k, x>5 }
+is continuous at x=5 for k=5/2.
+Reason (R) : For a function f to be continuous at x=a,
+lim_(x→a^(−))f(x)=lim_(x→a^(+))f(x)=f(a).
+(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : f(5)=3(5)−8=7 and lim_(x→5^(−)) f(x)=lim_(x→5^(−))(3x−8)=7
+lim_(x→5^(+)) f(x)=2k
+For continuity at x=5, 2k=7
+⇒ k=7/2.
+For k=5/2, lim_(x→5^(+)) f(x)=5≠7, so f is not continuous at x=5. Thus Assertion (A) is false.
+Reason (R) : This is the definition of continuity of a function at x=a, so Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 2. Assertion (A) : If y=x^x, x>0, then dy/dx=x⋅x^(x−1).
+Reason (R) : The formula d/dx (x^n)=nx^(n−1) can be applied only when the exponent n is a constant.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : y=x^x, x>0
+Taking logarithm on both sides,
+log y=x log x
+Differentiating both sides with respect to x,
+1/y dy/dx=x⋅1/x+log x⋅1=1+log x
+dy/dx=x^x(1+log x)
+Now x⋅x^(x−1)=x^x, and x^x(1+log x)≠x^x for x≠1. So, Assertion (A) is false.
+Reason (R) : The power rule d/dx (x^n)=nx^(n−1) holds when n is a constant. When the exponent is a function of x, logarithmic differentiation is used. So, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 3. Assertion (A) : If x=a cos t and y=a sin t, then dy/dx=−cot t.
+Reason (R) : If x=f(t) and y=g(t) are differentiable functions of t, then dy/dx=(dy/dt)/(dx/dt), provided dx/dt≠0.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : x=a cos t and y=a sin t
+dx/dt=−a sin t and dy/dt=a cos t
+∴ dy/dx=(dy/dt)/(dx/dt)
+=(a cos t)/(−a sin t)
+=−cot t
+So, Assertion (A) is true.
+Reason (R) : This is the rule for the derivative of functions in parametric form, so Reason (R) is true, and it is the rule used to obtain dy/dx in Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. The equation of the path traced by a roller-coaster is given by the polynomial f(x)=a(x+9)(x+1)(x−3). If the roller-coaster crosses y-axis at a point (0,−1), answer the following :
+[FIGURE: media/image6.jpg]
+(i) Find the value of ‘a’.
+(ii) Find f″(x) at x=1.
+Solution:
+Given that f(x)=a(x+9)(x+1)(x−3).
+(i)
+Since the curve passes through (0,−1), f(0)=−1.
+⇒a(0+9)(0+1)(0−3)=−1
+⇒−27a=−1
+⇒a=1/27
+(ii)
+f(x)=1/27 (x+9)(x+1)(x−3)
+=1/27 (x^2+10x+9)(x−3)
+=1/27 (x^3+7x^2−21x−27)
+f'(x)=1/27 (3x^2+14x−21)
+f″(x)=1/27 (6x+14)
+∴f″(1)=1/27 (6+14)
+=20/27
+Question 2. Sports car racing is a form of motorsport which uses sports car prototypes. The competition is held on special tracks designed in various shapes.
+[FIGURE: media/image7.png]
+The equation of one such track is given as follows :
+f(x)={ x^4−4x^2+4, 0≤x<3; x^2+40, x≥3 }
+Based on given information, answer the following questions :
+(i) Find f'(x) for 0<x<3.
+(ii) Find f'(4)
+(iii) (a) Test for continuity of f(x) at x=3.
+OR
+(iii) (b) Test for differentiability of f(x) at x=3.
+Solution:
+Given that f(x)=x^4−4x^2+4 for 0≤x<3 and f(x)=x^2+40 for x≥3.
+(i)
+For 0<x<3, f(x)=x^4−4x^2+4.
+∴f'(x)=4x^3−8x
+(ii)
+For x>3, f(x)=x^2+40
+⇒f'(x)=2x.
+∴f'(4)=2×4
+=8
+(iii) (a)
+f(3)=3^2+40=49
+L.H.L. =lim_(x→3^(−)) (x^4−4x^2+4)
+=81−36+4
+=49
+R.H.L. =lim_(x→3^(+)) (x^2+40)
+=9+40
+=49
+Since L.H.L. = R.H.L. =f(3), f(x) is continuous at x=3.
+OR
+(iii) (b)
+L.H.D. =lim_(h→0) (f(3−h)−f(3))/(−h)
+=lim_(h→0) ((3−h)^4−4(3−h)^2+4−49)/(−h)
+=lim_(h→0) ((81−108h+54h^2−12h^3+h^4)−(36−24h+4h^2)−45)/(−h)
+=lim_(h→0) (−84h+50h^2−12h^3+h^4)/(−h)
+=lim_(h→0) (84−50h+12h^2−h^3)
+=84
+R.H.D. =lim_(h→0) (f(3+h)−f(3))/h
+=lim_(h→0) ((3+h)^2+40−49)/h
+=lim_(h→0) (6h+h^2)/h
+=lim_(h→0) (6+h)
+=6
+Since L.H.D. ≠ R.H.D., f(x) is not differentiable at x=3.
+Question 3. A volleyball player serves the ball which takes a parabolic path given by the equation h(t)=−7/2 t^2+13/2 t+1, where h(t) is the height of ball at any time t (in seconds), (t≥0).
+[FIGURE: media/image8.jpg]
+Based on the above information, answer the following questions :
+(i) Is h(t) a continuous function ? Justify.
+(ii) Find the time at which the height of the ball is maximum.
+Solution:
+Given that h(t)=−7/2 t^2+13/2 t+1, t≥0.
+(i)
+h(t) is a polynomial function of t, and every polynomial function is continuous for all real values of the variable.
+Alternatively, for any c≥0, lim_(t→c) h(t)=−7/2 c^2+13/2 c+1=h(c).
+Hence, h(t) is a continuous function.
+(ii)
+h'(t)=−7t+13/2
+For maximum height, h'(t)=0.
+⇒−7t+13/2=0
+⇒t=13/14
+h″(t)=−7<0, so h(t) is maximum at t=13/14.
+Hence, the height of the ball is maximum at t=13/14 seconds.
+
+## Chapter 6: Application of Derivatives
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : The absolute minimum value of f(x)=x^3−3x on the interval [0, 2] is 0.
+Reason (R) : The absolute maximum and absolute minimum values of a continuous function on a closed interval [a, b] occur either at the critical points in (a, b) or at the end points a and b.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : f(x)=x^3−3x, x∈[0, 2]
+f′(x)=3x^2−3
+f′(x)=0
+⇒3x^2−3=0
+⇒x=±1
+Only x=1 lies in (0, 2).
+f(0)=0,
+f(1)=1−3=−2,
+f(2)=8−6=2
+The absolute minimum value of f on [0, 2] is −2 (at x=1), not 0. So, Assertion (A) is false.
+Reason (R) : For a continuous function on a closed interval [a, b], the absolute extreme values are obtained by comparing the values of the function at the critical points in (a, b) and at the end points. So, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 2. Assertion (A) : For the function f(x)=x+1/x, x≠0, the local maximum value is less than the local minimum value.
+Reason (R) : A local maximum value of a function is the greatest value of the function only in some neighbourhood of the point and not necessarily in the entire domain of the function.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : f(x)=x+1/x, x≠0
+f′(x)=1−1/(x^2)
+f′(x)=0
+⇒x^2=1
+⇒x=±1
+f″(x)=2/(x^3)
+At x=−1, f″(−1)=−2<0,
+so x=−1 is a point of local maximum and the local maximum value is f(−1)=−1−1=−2.
+At x=1, f″(1)=2>0,
+so x=1 is a point of local minimum and the local minimum value is f(1)=1+1=2.
+Since −2<2, the local maximum value is less than the local minimum value. So, Assertion (A) is true.
+Reason (R) : A local maximum value is compared only with the values of the function at points near it, so it need not be the greatest value of the function in its entire domain. So, Reason (R) is true, and it explains why a local maximum value can be less than a local minimum value.
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+Question 3. Assertion (A) : The function f(x)=x^4 has a local minimum at x=0.
+Reason (R) : If f′(c)=0 and f″(c)=0, then f has neither a local maximum nor a local minimum at x=c.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : f(x)=x^4
+f(0)=0 and f(x)=x^4>0 for all x≠0.
+So, f(x)≥f(0) for all x near 0. Thus f has a local minimum at x=0, and Assertion (A) is true.
+Reason (R) : For f(x)=x^4,
+f′(x)=4x^3,
+f′(0)=0
+f″(x)=12x^2,
+f″(0)=0
+but f has a local minimum at x=0. When f′(c)=0 and f″(c)=0, the second derivative test fails (it is inconclusive) and the function may or may not have a local extremum at x=c. So, Reason (R) is false.
+Hence, Assertion (A) is true, but Reason (R) is false.
+Answer : (C)
+
+### Competency Based – Case Based Questions
+Question 1. The use of electric vehicles will curb air pollution in the long run.
+[FIGURE: media/image9.jpg]
+The use of electric vehicles is increasing every year and estimated electric vehicles in use at any time t is given by the function V :
+V(t)=1/5 t^3−5/2 t^2+25t−2
+where t represents the time and t=1,2,3.... corresponds to year 2001, 2002, 2003, ....... respectively.
+Based on the above information, answer the following questions :
+(i) Can the above function be used to estimate number of vehicles in the year 2000 ? Justify.
+(ii) Prove that the function V(t) is an increasing function.
+Solution:
+Given that V(t)=1/5 t^3−5/2 t^2+25t−2, where t=1,2,3,… correspond to the years 2001,2002,2003,…
+(i)
+The year 2000 corresponds to t=0, which is not in the domain t=1,2,3,… of the function.
+Moreover, V(0)=−2, and the number of vehicles cannot be negative.
+Hence, the function cannot be used to estimate the number of vehicles in the year 2000.
+(ii)
+V'(t)=3/5 t^2−5t+25
+=3/5 (t^2−25/3 t)+25
+=3/5 (t−25/6)^2−3/5⋅625/36+25
+=3/5 (t−25/6)^2+175/12>0 for all t
+∴V'(t)>0
+Hence, V(t) is an increasing function.
+Question 2. The traffic police has installed Over Speed Violation Detection (OSVD) system at various locations in a city. These cameras can capture a speeding vehicle from a distance of 300 m and even function in the dark.
+[FIGURE: media/image10.png]
+A camera is installed on a pole at the height of 5 m. It detects a car travelling away from the pole at the speed of 20 m/s. At any point, x m away from the base of the pole, the angle of elevation of the speed camera from the car C is θ.
+On the basis of the above information, answer the following questions :
+(i) Express θ in terms of height of the camera installed on the pole and x.
+(ii) Find dθ/dx.
+(iii) (a) Find the rate of change of angle of elevation with respect to time at an instant when the car is 50 m away from the pole.
+OR
+(iii) (b) If the rate of change of angle of elevation with respect to time of another car at a distance of 50 m from the base of the pole is 3/101 rad/s, then find the speed of the car.
+Solution:
+Let AB be the pole with the camera at A, AB=5 m, and let the car C be x m from the base B, so that ∠ACB=θ.
+[FIGURE: media/image11.png]
+(i)
+In right △ABC, tan θ=AB/(BC)=5/x
+∴θ=tan^(−1)(5/x)
+(ii)
+dθ/dx=1/(1+25/(x^2))⋅(−5/(x^2))=−5/(x^2+25)
+(iii) (a)
+Given that dx/dt=20 m/s.
+dθ/dt=dθ/dx⋅dx/dt
+=−5/(x^2+25)×20
+=−100/(x^2+25)
+At x=50 m, dθ/dt=−100/(2500+25)
+=−100/2525
+=−4/101 rad/s
+Hence, the angle of elevation is decreasing at the rate of 4/101 rad/s.
+OR
+(iii) (b)
+Let the speed of the other car be v m/s, i.e. dx/dt=v.
+dθ/dt=−5/(x^2+25)⋅v, and at x=50, dθ/dt=−5v/2525=−v/505
+Since the car moves away from the pole, the angle decreases; equating the magnitude of the rate to 3/101 rad/s,
+v/505=3/101
+⇒v=(3×505)/101
+=15
+Hence, the speed of the car is 15 m/s.
+Question 3. A company produces cylindrical tumblers, open from the top. Since they want uniformity in the product, they fix the surface area of the tumblers produced.
+[FIGURE: media/image12.png]
+Based on the above information, answer the following questions :
+If for a tumbler, V is its volume, h the height and r the radius of the circular base, then :
+(i) Differentiate its volume with respect to radius of the base, where the surface area is constant.
+(ii) If the company wants to maximize the volume of each tumbler, then establish a relation between its height and the radius of the base.
+Solution:
+Let S be the (constant) surface area of the tumbler, open at the top.
+S=πr^2+2πrh (∵ area of base =πr^2, curved surface area =2πrh)
+⇒h=(S−πr^2)/(2πr)
+(i)
+V=πr^2h
+=πr^2⋅(S−πr^2)/(2πr)
+=(Sr−πr^3)/2
+Since S is constant, differentiating with respect to r,
+dV/dr=(S−3πr^2)/2
+(ii)
+For maximum volume, dV/dr=0
+⇒S=3πr^2
+(d^2V)/(dr^2)=−3πr<0, so V is maximum.
+Substituting S=πr^2+2πrh,
+πr^2+2πrh=3πr^2
+⇒2πrh=2πr^2
+⇒h=r
+Hence, the volume is maximum when the height of the tumbler is equal to the radius of its base, i.e. h=r.
+
+## Chapter 7: Integrals
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : ∫_(2)^(8) (sqrt(10−x))/(sqrt(x)+sqrt(10−x)) dx=3
+Reason (R) : ∫_(a)^(b) f(x) dx=∫_(a)^(b) f(a+b−x) dx
+(A) Both (A) and (R) are true and (R) is the correct explanation of (A).
+(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+(C) (A) is true and (R) is false.
+(D) (A) is false, but (R) is true.
+Solution:
+Assertion (A) : Let I=∫_(2)^(8) (sqrt(10−x))/(sqrt(x)+sqrt(10−x))dx …(1)
+I=∫_(2)^(8) (sqrt(10−(10−x)))/(sqrt(10−x)+sqrt(10−(10−x)))dx
+=∫_(2)^(8) (sqrt(x))/(sqrt(10−x)+sqrt(x))dx (∵∫_(a)^(b) f(x) dx=∫_(a)^(b) f(a+b−x) dx) …(2)
+Adding (1) and (2),
+2I=∫_(2)^(8) 1 dx
+=8−2
+=6
+⇒I=3
+Hence, Assertion (A) is true.
+Reason (R) : ∫_(a)^(b) f(x) dx=∫_(a)^(b) f(a+b−x) dx is a standard property of definite integrals. Hence, Reason (R) is true.
+Since Assertion (A) has been obtained by applying this property, Reason (R) is the correct explanation of Assertion (A).
+Hence, both (A) and (R) are true and (R) is the correct explanation of (A).
+Answer : (A)
+Question 2. Assertion (A) : ∫e^x(1/x−1/(x^2))dx=(e^x)/x+C
+Reason (R) : ∫e^x[f(x)+f′(x)]dx=e^xf(x)+C
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : Let f(x)=1/x.
+Then f′(x)=−1/(x^2).
+∫e^x(1/x−1/(x^2))dx=∫e^x[f(x)+f′(x)]dx
+=e^xf(x)+C
+=(e^x)/x+C
+So, Assertion (A) is true.
+Reason (R) : Let I=∫e^x[f(x)+f′(x)]dx
+=∫e^xf(x) dx+∫e^xf′(x) dx
+Integrating the first integral by parts, taking f(x) as the first function,
+I=f(x)e^x−∫f′(x)e^x dx+∫e^xf′(x) dx
+=e^xf(x)+C
+So, Reason (R) is true, and it is used to obtain the result in Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+Question 3. Assertion (A) : ∫2x/(1+x^2) dx=log(1+x^2)+C
+Reason (R) : ∫1/x dx=log x+C for all x≠0.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : Let I=∫2x/(1+x^2) dx
+Put 1+x^2=t.
+Then 2x dx=dt.
+I=∫dt/t
+=log|t|+C
+=log|1+x^2|+C
+=log(1+x^2)+C
+(∵ 1+x^2>0)
+So, Assertion (A) is true.
+Reason (R) : log x is not defined for x<0. The correct result is ∫1/x dx=log|x|+C, x≠0. So, Reason (R) is false.
+Hence, Assertion (A) is true, but Reason (R) is false.
+Answer : (C)
+
+### Competency Based – Case Based Questions
+Question 1. A rational function (P(x))/(Q(x)), where Q(x) can be written as a product of distinct linear factors and the degree of P(x) is less than the degree of Q(x), can be integrated by first breaking it into partial fractions of the form
+(px+q)/((x−a)(x−b))=A/(x−a)+B/(x−b), a≠b
+where A and B are constants. A student is asked to integrate (3x−1)/((x−1)(x−2)) by this method.
+Based on the above information, answer the following questions :
+(i) Express (3x−1)/((x−1)(x−2)) in partial fractions.
+(ii) Find ∫(3x−1)/((x−1)(x−2)) dx.
+(iii) (a) Evaluate ∫_(3)^(4) (3x−1)/((x−1)(x−2))dx.
+OR
+(iii) (b) Find ∫1/((x−1)(x−2)) dx.
+Solution:
+(i)
+Let (3x−1)/((x−1)(x−2))=A/(x−1)+B/(x−2)
+⇒3x−1=A(x−2)+B(x−1)
+Putting x=1 : 3−1=A(1−2)
+⇒A=−2
+Putting x=2 : 6−1=B(2−1)
+⇒B=5
+∴ (3x−1)/((x−1)(x−2))=(−2)/(x−1)+5/(x−2)
+(ii)
+∫(3x−1)/((x−1)(x−2)) dx=∫(−2)/(x−1) dx+∫5/(x−2) dx
+=−2 log|x−1|+5 log|x−2|+C
+(iii) (a)
+Using (ii),
+∫_(3)^(4) (3x−1)/((x−1)(x−2))dx=[−2 log|x−1|+5 log|x−2|]_3^4
+=(−2 log 3+5 log 2)−(−2 log 2+5 log 1)
+=−2 log 3+7 log 2  (∵ log 1=0)
+=log (2^7)/(3^2)
+=log 128/9
+OR
+(iii) (b)
+Let 1/((x−1)(x−2))=A/(x−1)+B/(x−2)
+⇒1=A(x−2)+B(x−1)
+Putting x=1 : 1=−A
+⇒A=−1
+Putting x=2 : 1=B
+⇒B=1
+∴ ∫1/((x−1)(x−2)) dx=−∫1/(x−1) dx+∫1/(x−2) dx
+=−log|x−1|+log|x−2|+C
+=log|(x−2)/(x−1)|+C
+Question 2. Integrals of the type ∫dx/(ax^2+bx+c) and ∫dx/(sqrt(ax^2+bx+c)) are evaluated by first expressing ax^2+bx+c as a sum or difference of two squares (by completing the square) and then using the standard integrals :
+∫dx/(x^2+a^2)=1/a tan^(−1) x/a+C,  ∫dx/(x^2−a^2)=1/(2a) log|(x−a)/(x+a)|+C,  ∫dx/(sqrt(a^2−x^2))=sin^(−1) x/a+C
+Based on the above information, answer the following questions :
+(i) Express x^2+4x+13 in the form (x+p)^2+q^2.
+(ii) Find ∫dx/(x^2+4x+13).
+(iii) (a) Find ∫dx/(x^2−6x+5).
+OR
+(iii) (b) Find ∫dx/(sqrt(7−6x−x^2)).
+Solution:
+(i)
+x^2+4x+13=x^2+4x+4+9=(x+2)^2+3^2
+So, p=2 and q=3.
+(ii)
+Using (i),
+∫dx/(x^2+4x+13)=∫dx/((x+2)^2+3^2)
+Put x+2=t.
+Then dx=dt.
+=∫dt/(t^2+3^2)
+=1/3 tan^(−1) t/3+C
+=1/3 tan^(−1)((x+2)/3)+C
+(iii) (a)
+x^2−6x+5=x^2−6x+9−4=(x−3)^2−2^2
+∫dx/(x^2−6x+5)=∫dx/((x−3)^2−2^2)
+Put x−3=t.
+Then dx=dt.
+=∫dt/(t^2−2^2)
+=1/(2×2) log|(t−2)/(t+2)|+C
+=1/4 log|(x−5)/(x−1)|+C
+OR
+(iii) (b)
+7−6x−x^2=7−(x^2+6x)
+=7−(x^2+6x+9)+9
+=16−(x+3)^2
+=4^2−(x+3)^2
+∫dx/(sqrt(7−6x−x^2))=∫dx/(sqrt(4^2−(x+3)^2))
+Put x+3=t.
+Then dx=dt.
+=∫dt/(sqrt(4^2−t^2))
+=sin^(−1) t/4+C
+=sin^(−1)((x+3)/4)+C
+Question 3. While teaching the properties of definite integrals, a teacher explains that a function f is called an even function if f(−x)=f(x) and an odd function if f(−x)=−f(x), and that
+∫_(−a)^(a) f(x) dx=2∫_(0)^(a) f(x) dx, if f is an even function, and
+∫_(−a)^(a) f(x) dx=0, if f is an odd function.
+She then asks the students to use this property to evaluate some definite integrals.
+Based on the above information, answer the following questions :
+(i) Evaluate ∫_(−1)^(1) (x^3+x)dx.
+(ii) Evaluate ∫_(−2)^(2) x^2 dx.
+(iii) (a) Evaluate ∫_(−π/2)^(π/2) (x^3+x cos x+sin^5 x+1)dx.
+OR
+(iii) (b) Evaluate ∫_(−π/4)^(π/4) sin^2x dx.
+Solution:
+(i)
+Let f(x)=x^3+x.
+Then f(−x)=(−x)^3+(−x)
+=−(x^3+x)
+=−f(x).
+So, f is an odd function.
+∴ ∫_(−1)^(1) (x^3+x)dx=0
+(ii)
+Let f(x)=x^2.
+Then f(−x)=(−x)^2
+=x^2
+=f(x).
+So, f is an even function.
+∴ ∫_(−2)^(2) x^2 dx=2∫_(0)^(2) x^2 dx
+=2[(x^3)/3]_0^2
+=2×8/3
+=16/3
+(iii) (a)
+∫_(−π/2)^(π/2) (x^3+x cos x+sin^5 x+1)dx=∫_(−π/2)^(π/2) (x^3+x cos x+sin^5 x)dx+∫_(−π/2)^(π/2) 1 dx
+Let g(x)=x^3+x cos x+sin^5 x. Then
+g(−x)=−x^3−x cos x−sin^5 x=−g(x)
+So, g is an odd function and ∫_(−π/2)^(π/2) g(x) dx=0.
+∴ Given integral =0+[x]_(−π/2)^(π/2)
+=π/2+π/2
+=π
+OR
+(iii) (b)
+Let f(x)=sin^2 x.
+Then f(−x)=sin^2(−x)
+=sin^2 x
+=f(x).
+So, f is an even function.
+∫_(−π/4)^(π/4) sin^2x dx=2∫_(0)^(π/4) sin^2x dx
+=∫_(0)^(π/4) (1−cos 2x) dx
+=[x−(sin 2x)/2]_0^(π/4)
+=(π/4−1/2)−(0−0)
+=π/4−1/2
+
+## Chapter 8: Application of Integrals
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : The area of the region bounded by the parabola y^2=4x and the line x=1 is 8/3 square units.
+Reason (R) : The area of the region bounded by the parabola y^2=4x and the line x=1 is ∫_(0)^(1) 2sqrt(x) dx.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : The parabola y^2=4x is symmetrical about the x-axis. For the part above the x-axis, y=2sqrt(x).
+Required area =2∫_(0)^(1) 2sqrt(x) dx
+=4[2/3 x^(3/2)]_0^1
+=4×2/3
+=8/3
+So, Assertion (A) is true.
+Reason (R) : ∫_(0)^(1) 2sqrt(x) dx=2[2/3 x^(3/2)]_0^1=4/3, which is the area of only the part of the region lying above the x-axis. The area of the whole region is twice this, i.e. 8/3 square units. So, Reason (R) is false.
+Hence, Assertion (A) is true, but Reason (R) is false.
+Answer : (C)
+Question 2. Assertion (A) : The area of the region bounded by the line y=2x, the x-axis and the lines x=−1 and x=1 is 0 square units.
+Reason (R) : If the curve y=f(x) lies below the x-axis for a≤x≤b, then the area bounded by the curve, the x-axis and the lines x=a and x=b is |∫_(a)^(b) f(x) dx|.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : The line y=2x lies below the x-axis for −1≤x<0 and above the x-axis for 0<x≤1.
+Required area =|∫_(−1)^(0) 2x dx|+∫_(0)^(1) 2x dx
+=|[x^2]_(−1)^0|+[x^2]_0^1
+=|0−1|+(1−0)
+=1+1
+=2
+So, the required area is 2 square units, not 0. Assertion (A) is false.
+Reason (R) : When the curve lies below the x-axis, ∫_(a)^(b) f(x) dx is negative, and the area is its numerical (absolute) value. So, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 3. Assertion (A) : The area of the region in the first quadrant bounded by the curve y=x^2, the y-axis and the lines y=1 and y=4 is 14/3 square units.
+Reason (R) : The area of the region bounded by the curve x=g(y), x≥0, the y-axis and the lines y=c and y=d is ∫_(c)^(d) x dy.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : In the first quadrant, y=x^2
+⇒x=sqrt(y).
+Taking horizontal strips and using the formula in Reason (R),
+Required area =∫_(1)^(4) x dy
+=∫_(1)^(4) sqrt(y) dy
+=[2/3 y^(3/2)]_1^4
+=2/3 (8−1)
+=14/3
+So, Assertion (A) is true.
+Reason (R) : This is the formula for the area between a curve and the y-axis, so Reason (R) is true and it is used to obtain the area in Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. Roundabouts are often made on busy roads to ease the traffic and avoid red lights.
+[FIGURE: media/image13.png]
+One such round-about is made such that equation representing its boundary is given by C_1 ; x^2+y^2=64.
+There is a circular pond with a fountain in the middle of the roundabout whose equation is given by C_2 : x^2+y^2=4.
+Based on the given information, answer the following questions :
+(i) Represent the given equations C_1 and C_2 with the help of a diagram.
+(ii) Express y as a function of x, (y=f(x)), for both C_1 an C_2.
+(iii) (a) Using integration find the area of region covered by the roundabout.
+OR
+(iii) (b) Using integration, find the area of region covered by circular pond.
+Solution:
+(i)
+C_1:x^2+y^2=64 is a circle with centre O(0,0) and radius 8, and C_2:x^2+y^2=4 is a circle with centre O(0,0) and radius 2. The two circles are concentric, as shown in the figure.
+[FIGURE: media/image14.png]
+(ii)
+For C_1 : y^2=64−x^2
+⇒y=±sqrt(64−x^2), −8≤x≤8
+For C_2 : y^2=4−x^2
+⇒y=±sqrt(4−x^2), −2≤x≤2
+(The upper semicircles are y=sqrt(64−x^2) and y=sqrt(4−x^2) respectively.)
+(iii) (a)
+The region covered by the roundabout is the region enclosed by C_1. Since it is symmetrical about both axes,
+Area =4∫_(0)^(8) sqrt(64−x^2) dx
+=4[x/2 sqrt(64−x^2)+64/2 sin^(−1) x/8]_0^8 (∵ ∫sqrt(a^2−x^2) dx=x/2 sqrt(a^2−x^2)+(a^2)/2 sin^(−1) x/a+C)
+=4[0+32⋅π/2]
+=64π
+Hence, the area of the region covered by the roundabout is 64π sq. units.
+(Excluding the circular pond, of area 4π sq. units, the area is 64π−4π=60π sq. units.)
+OR
+(iii) (b)
+The region covered by the circular pond is the region enclosed by C_2. Since it is symmetrical about both axes,
+Area =4∫_(0)^(2) sqrt(4−x^2) dx
+=4[x/2 sqrt(4−x^2)+4/2 sin^(−1) x/2]_0^2 (∵ ∫sqrt(a^2−x^2) dx=x/2 sqrt(a^2−x^2)+(a^2)/2 sin^(−1) x/a+C)
+=4[0+2⋅π/2]
+=4π
+Hence, the area of the region covered by the circular pond is 4π sq. units.
+Question 2. A racing track is build around an elliptical ground whose equation is given by 9x^2+16y^2=144. The width of the track is 3 m as shown below :
+[FIGURE: media/image15.png]
+Based on given information, answer the following questions :
+(i) Express y as a function of x from the given equation of ellipse.
+(ii) Integrate the function obtained in (i) with respect to x.
+(iii) (a) Find the area of the region enclosed within the elliptical ground excluding the track using integration.
+OR
+(iii) (b) Write the co-ordinates of the points P and Q where the outer edge of the track cuts x axis and y axis in first quadrant and find the area of the triangle formed by points P, O, Q using integration.
+Solution:
+(i)
+Given that 9x^2+16y^2=144
+16y^2=144−9x^2
+16y^2=9(16−x^2)
+⇒y=±3/4 sqrt(16−x^2), −4≤x≤4
+(For the upper half of the ellipse, y=3/4 sqrt(16−x^2).)
+(ii)
+∫3/4 sqrt(16−x^2) dx=3/4 [x/2 sqrt(16−x^2)+16/2 sin^(−1) x/4]+C (∵ ∫sqrt(a^2−x^2) dx=x/2 sqrt(a^2−x^2)+(a^2)/2 sin^(−1) x/a+C)
+=3x/8 sqrt(16−x^2)+6sin^(−1) x/4+C
+(iii) (a)
+The region within the elliptical ground (excluding the track) is enclosed by (x^2)/16+(y^2)/9=1. Since it is symmetrical about both axes,
+Area =4∫_(0)^(4) 3/4sqrt(16−x^2) dx
+=4[3x/8 sqrt(16−x^2)+6sin^(−1) x/4]_0^4
+=4[(0+6sin^(−1) 1)−0]
+=4×6×π/2
+=12π
+Hence, the required area is 12π sq. m.
+OR
+(iii) (b)
+Since the track is 3 m wide, the outer edge meets the x-axis at 4+3=7 and the y-axis at 3+3=6.
+Hence, P(7,0) and Q(0,6).
+Equation of PQ : x/7+y/6=1 (∵ intercept form x/a+y/b=1)
+y=6/7 (7−x)
+Area of △POQ=∫_(0)^(7) 6/7(7−x) dx
+=6/7 [7x−(x^2)/2]_0^7
+=6/7 (49−49/2)
+=6/7×49/2
+=21
+Hence, the area of △POQ is 21 sq. m.
+Question 3. There is a triangular park in the society. The park is divided into two sections as shown in the figure.
+[FIGURE: media/image16.png]
+In the region OAC, children are allowed to play games like cricket, football, while in the region AOB, activities which involve running are not allowed.
+The vertices of the triangular park ABC are A(0,4), B(−2,0) and C(3,0).
+Based on the above information, answer the following questions :
+(i) Write the equation of the boundary line AB of the park.
+(ii) Write the equation of the boundary line AC of the park.
+(iii) (a) Using integration, find the area of region OAC, in which children are allowed to play cricket, football.
+OR
+(iii) (b) Using integration, find the area of region AOB.
+Solution:
+(i)
+The line AB passes through A(0,4) and B(−2,0).
+y−4=(0−4)/(−2−0) (x−0) (∵ y−y_1=(y_2−y_1)/(x_2−x_1) (x−x_1))
+⇒y−4=2x
+Hence, the equation of AB is y=2x+4.
+(ii)
+The line AC passes through A(0,4) and C(3,0).
+y−4=(0−4)/(3−0) (x−0) (∵ y−y_1=(y_2−y_1)/(x_2−x_1) (x−x_1))
+y−4=−4/3 x
+Hence, the equation of AC is 4x+3y=12, i.e. y=4−4x/3.
+(iii) (a)
+The region OAC is bounded by AC, the x-axis and the y-axis, for 0≤x≤3.
+Area of region OAC=∫_(0)^(3) (4−4x/3)dx
+=[4x−(2x^2)/3]_0^3
+=12−6
+=6
+Hence, the area of region OAC is 6 sq. units.
+OR
+(iii) (b)
+The region AOB is bounded by AB, the x-axis and the y-axis, for −2≤x≤0.
+Area of region AOB=∫_(−2)^(0) (2x+4) dx
+=[x^2+4x]_(−2)^0
+=0−(4−8)
+=4
+Hence, the area of region AOB is 4 sq. units.
+
+## Chapter 9: Differential Equations
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : One of the particular solutions of the differential equation dy/dx=e^(x+y) can be e^x+e^(−y)=−2.
+Reason (R) : e^x+e^(−y)=C is the general solution of the differential equation dy/dx=e^(x+y).
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : Since e^x>0 and e^(−y)>0 for all real x and y, e^x+e^(−y)>0.
+Therefore, e^x+e^(−y)=−2 is not possible for any real x, y, and it cannot be a particular solution.
+Hence, Assertion (A) is false.
+Reason (R) : Given that dy/dx=e^(x+y)=e^x⋅e^y.
+Separating the variables, e^(−y)dy=e^xdx
+Integrating both sides, −e^(−y)=e^x−C
+⇒e^x+e^(−y)=C
+Hence, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 2. Assertion (A) : The degree of the differential equation ((d^2y)/(dx^2))^2+sin(dy/dx)=0 is 2.
+Reason (R) : The degree of a differential equation is defined only when it is a polynomial equation in its derivatives.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : The given differential equation contains the term sin(dy/dx), so it is not a polynomial equation in its derivatives. Therefore, its degree is not defined. So, Assertion (A) is false.
+Reason (R) : The degree of a differential equation is the highest power of the highest order derivative, and it is defined only when the differential equation is a polynomial equation in its derivatives. So, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 3. Assertion (A) : The general solution of the differential equation (d^2y)/(dx^2)+y=0 must contain two arbitrary constants.
+Reason (R) : The number of arbitrary constants in the general solution of a differential equation of order n is equal to n.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : The highest order derivative in (d^2y)/(dx^2)+y=0 is (d^2y)/(dx^2), so its order is 2. Hence, its general solution must contain two arbitrary constants.
+For example, y=A cos x+B sin x satisfies it, since (d^2y)/(dx^2)=−A cos x−B sin x=−y, and it contains two arbitrary constants A and B.
+So, Assertion (A) is true.
+Reason (R) : The general solution of a differential equation of order n contains n arbitrary constants. So, Reason (R) is true, and Assertion (A) follows from it.
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. An equation involving derivatives of the dependent variable with respect to the independent variables is called a differential equation. A differential equation of the form dy/dx=F(x,y) is said to be homogeneous if F(x,y) is a homogeneous function of degree zero, whereas a function F(x,y) is a homogenous function of degree n if F(λx,λy)=λ^nF(x,y). To solve a homogeneous differential equation of the type dy/dx=F(x,y)=g(y/x), we make the substitution y=vx and then separate the variables.
+Based on the above, answer the following questions :
+(i) Show that (x^2−y^2) dx+2xy dy=0 is a differential equation of the type dy/dx=g(y/x).
+(ii) Solve the above equation to find its general solution.
+Solution:
+(i)
+Given that (x^2−y^2)dx+2xy dy=0.
+⇒dy/dx=(y^2−x^2)/(2xy)
+Dividing the numerator and the denominator by x^2,
+dy/dx=((y/x)^2−1)/(2(y/x))=g(y/x), where g(v)=(v^2−1)/(2v).
+Also, with F(x,y)=(y^2−x^2)/(2xy), F(λx,λy)=(λ^2(y^2−x^2))/(2λ^2xy)=λ^0F(x,y), so F is homogeneous of degree zero.
+Hence, the given equation is of the type dy/dx=g(y/x).
+(ii)
+Put y=vx, so that dy/dx=v+x dv/dx.
+∴v+x dv/dx=(v^2−1)/(2v)
+⇒x dv/dx=(v^2−1−2v^2)/(2v)
+=−(1+v^2)/(2v)
+⇒2v/(1+v^2) dv=−dx/x
+Integrating both sides,
+log(1+v^2)=−log|x|+log|C|
+⇒(1+v^2)x=C
+⇒(1+(y^2)/(x^2))x=C
+Hence, the general solution is x^2+y^2=Cx.
+Question 2. A bacteria sample of certain number of bacteria is observed to grow exponentially in a given amount of time. Using exponential growth model, the rate of growth of this sample of bacteria is calculated.
+[FIGURE: media/image17.png]
+The differential equation representing the growth of bacteria is given as :
+dP/dt=kP, where P is the population of bacteria at any time ‘t’.
+Based on the above information, answer the following questions :
+(i) Obtain the general solution of the given differential equation and express it as an exponential function of ‘t’.
+(ii) If population of bacteria is 1000 at t=0, and 2000 at t=1, find the value of k.
+Solution:
+(i)
+Given that dP/dt=kP.
+Separating the variables, dP/P=k dt.
+Integrating both sides, log P=kt+C
+⇒P=e^(kt+C)
+=e^C⋅e^(kt)
+⇒P=Ae^(kt), where A=e^C.
+Hence, the general solution is P=Ae^(kt).
+(ii)
+Given that P=1000 when t=0,
+1000=Ae^0
+⇒A=1000,
+so P=1000e^(kt).
+Given that P=2000 when t=1,
+2000=1000e^k
+⇒e^k=2
+⇒k=log 2
+Hence, k=log_e 2.
+Question 3. A differential equation of the form dy/dx+Py=Q, where P and Q are constants or functions of x only, is called a first order linear differential equation. To solve it, we find the integrating factor I.F.=e^(∫P dx), and the general solution is given by
+y×(I.F.)=∫(Q×I.F.)dx+C
+Consider the differential equation dy/dx+y/x=x^2, x>0.
+Based on the above information, answer the following questions :
+(i) Identify P and Q for the given differential equation.
+(ii) Find the integrating factor of the given differential equation.
+(iii) (a) Find the general solution of the given differential equation.
+OR
+(iii) (b) Find the particular solution of the given differential equation, given that y=1 when x=1.
+Solution:
+(i)
+Comparing dy/dx+y/x=x^2 with dy/dx+Py=Q,
+P=1/x and Q=x^2
+(ii)
+I.F.=e^(∫P dx)
+=e^(∫1/x dx)
+=e^(log x)
+=x  (∵ x>0)
+(iii) (a)
+The general solution is
+y×x=∫(x^2×x)dx+C
+xy=∫x^3 dx+C=(x^4)/4+C
+y=(x^3)/4+C/x
+OR
+(iii) (b)
+The general solution is
+y×x=∫(x^2×x)dx+C
+xy=(x^4)/4+C
+Given that y=1 when x=1,
+1×1=1/4+C
+⇒C=3/4
+∴ xy=(x^4)/4+3/4
+Hence, the particular solution is y=(x^3)/4+3/(4x).
+
+## Chapter 10: Vector Algebra
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :
+Assertion (A) : Projection of vec(a) on vec(b) is same as projection of vec(b) on vec(a).
+Reason (R) : Angle between vec(a) and vec(b) is same as angle between vec(b) and vec(a) numerically.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : Projection of vec(a) on vec(b) =(vec(a)⋅vec(b))/(|vec(b)|) and projection of vec(b) on vec(a) =(vec(a)⋅vec(b))/(|vec(a)|).
+These are equal only when |vec(a)|=|vec(b)| or vec(a)⋅vec(b)=0; they are not the same in general. Therefore, Assertion (A) is false.
+Reason (R) : cos θ=(vec(a)⋅vec(b))/(|vec(a)| |vec(b)|) is symmetric in vec(a) and vec(b), so the angle between vec(a) and vec(b) is the same as that between vec(b) and vec(a). Therefore, Reason (R) is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 2. Assertion (A) : If |vec(a)×vec(b)|^2+|vec(a)⋅vec(b)|^2=256 and |vec(b)|=8, then |vec(a)|=2.
+Reason (R) : sin^2 θ+cos^2 θ=1 and
+|vec(a)×vec(b)|=|vec(a)||vec(b)| sin θ and vec(a)⋅vec(b)=|vec(a)||vec(b)| cos θ.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : |vec(a)×vec(b)|^2+|vec(a)⋅vec(b)|^2=|vec(a)|^2|vec(b)|^2sin^2 θ+|vec(a)|^2|vec(b)|^2cos^2 θ
+=|vec(a)|^2|vec(b)|^2(sin^2 θ+cos^2 θ)
+=|vec(a)|^2|vec(b)|^2
+∴ |vec(a)|^2×64=256
+⇒|vec(a)|^2=4
+⇒|vec(a)|=2. Thus Assertion (A) is true.
+Reason (R) : These are standard results, which are true, and they are used to prove (A).
+Hence, both (A) and (R) are true and (R) is the correct explanation of (A).
+Answer : (A)
+Question 3. Assertion (A) : The vectors vec(a) and (−2vec(a)), where vec(a)≠vec(0) are collinear vectors.
+Reason (R) : vec(a)·(−2vec(a))=0.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : −2vec(a)=λvec(a) with λ=−2, so vec(a) and −2vec(a) are collinear. Hence, (A) is true.
+Reason (R) : vec(a)⋅(−2vec(a))=−2(vec(a)⋅vec(a))=−2|vec(a)|^2≠0, since vec(a)≠vec(0). Hence, (R) is false.
+Hence, Assertion (A) is true, but Reason (R) is false.
+Answer : (C)
+
+### Competency Based – Case Based Questions
+Question 1. An instructor at the astronomical centre shows three among the brightest stars in a particular constellation. Assume that the telescope is located at O(0, 0, 0) and the three stars have their locations at the points D, A and V having position vectors 2hat(i)+3hat(j)+4hat(k), 7hat(i)+5hat(j)+8hat(k) and −3hat(i)+7hat(j)+11hat(k) respectively.
+[FIGURE: media/image18.png]
+Based on the above information, answer the following questions :
+(i) How far is the star V from star A ?
+(ii) Find a unit vector in the direction of vec(DA).
+(iii) (a) Find the measure of ∠VDA.
+OR
+(iii) (b) What is the projection of vector vec(DV) on vector vec(DA) ?
+Solution:
+Given that vec(OD)=2hat(i)+3hat(j)+4hat(k), vec(OA)=7hat(i)+5hat(j)+8hat(k) and vec(OV)=−3hat(i)+7hat(j)+11hat(k).
+(i)
+vec(VA)=vec(OA)−vec(OV)=10hat(i)−2hat(j)−3hat(k)
+|vec(VA)|=sqrt(100+4+9)=sqrt(113)
+Hence, the star V is sqrt(113) units away from the star A.
+(ii)
+vec(DA)=vec(OA)−vec(OD)=5hat(i)+2hat(j)+4hat(k),
+|vec(DA)|=sqrt(25+4+16)
+=sqrt(45)
+=3sqrt(5)
+∴ Unit vector in the direction of vec(DA) =(5hat(i)+2hat(j)+4hat(k))/(3sqrt(5))
+(iii) (a)
+vec(DV)=vec(OV)−vec(OD)=−5hat(i)+4hat(j)+7hat(k),
+|vec(DV)|=sqrt(25+16+49)
+=sqrt(90)
+=3sqrt(10)
+vec(DV)⋅vec(DA)=(−5)(5)+(4)(2)+(7)(4)
+=−25+8+28
+=11
+cos(∠VDA)=(vec(DV)⋅vec(DA))/(|vec(DV)| |vec(DA)|)
+=11/(3sqrt(10)×3sqrt(5))
+=11/(45sqrt(2))
+Hence, ∠VDA=cos^(−1)(11/(45sqrt(2))).
+OR
+(iii) (b)
+vec(DV)=−5hat(i)+4hat(j)+7hat(k)
+and vec(DA)=5hat(i)+2hat(j)+4hat(k),
+|vec(DA)|=3sqrt(5)
+Projection of vec(DV) on vec(DA) =(vec(DV)⋅vec(DA))/(|vec(DA)|)
+=(−25+8+28)/(3sqrt(5))
+=11/(3sqrt(5))
+=(11sqrt(5))/15
+Question 2. A landscape designer marks three points A, B and C on a sloping garden to make a triangular flower bed. With respect to a fixed origin, the position vectors of the points A, B and C are hat(i)+hat(j)+2hat(k), 2hat(i)+3hat(j)+5hat(k) and hat(i)+5hat(j)+5hat(k) respectively.
+Based on the above information, answer the following questions :
+(i) Find the vectors vec(AB) and vec(AC).
+(ii) Find vec(AB)×vec(AC).
+(iii) (a) Find the area of the triangular flower bed ABC.
+OR
+(iii) (b) Find a unit vector perpendicular to both vec(AB) and vec(AC).
+Solution:
+(i)
+vec(AB)=(2hat(i)+3hat(j)+5hat(k))−(hat(i)+hat(j)+2hat(k))=hat(i)+2hat(j)+3hat(k)
+vec(AC)=(hat(i)+5hat(j)+5hat(k))−(hat(i)+hat(j)+2hat(k))=0hat(i)+4hat(j)+3hat(k)
+(ii)
+vec(AB)×vec(AC)=∣hat(i), hat(j), hat(k); 1, 2, 3; 0, 4, 3∣
+=hat(i)(6−12)−hat(j)(3−0)+hat(k)(4−0)
+=−6hat(i)−3hat(j)+4hat(k)
+(iii) (a)
+|vec(AB)×vec(AC)|=sqrt((−6)^2+(−3)^2+4^2)
+=sqrt(36+9+16)
+=sqrt(61)
+Area of △ABC=1/2 |vec(AB)×vec(AC)|=(sqrt(61))/2 square units
+OR
+(iii) (b)
+vec(AB)×vec(AC) is perpendicular to both vec(AB) and vec(AC).
+|vec(AB)×vec(AC)|=sqrt(36+9+16)=sqrt(61)
+Required unit vector =±(vec(AB)×vec(AC))/(|vec(AB)×vec(AC)|)
+=±1/(sqrt(61)) (−6hat(i)−3hat(j)+4hat(k))
+Question 3. A drone starts from a point P and flies in a straight line to a point Q. With respect to its control station at the origin, the position vectors of P and Q are hat(i)+2hat(j)−hat(k) and 4hat(i)−hat(j)+5hat(k) respectively. Checkpoints are to be marked on the line PQ using the section formula.
+Based on the above information, answer the following questions :
+(i) Find the vector vec(PQ).
+(ii) Find the position vector of the mid-point M of PQ.
+(iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1.
+OR
+(iii) (b) Find the position vector of the point S which divides PQ externally in the ratio 2:1.
+Solution:
+Let vec(p)=hat(i)+2hat(j)−hat(k) and vec(q)=4hat(i)−hat(j)+5hat(k).
+(i)
+vec(PQ)=vec(q)−vec(p)
+=(4−1)hat(i)+(−1−2)hat(j)+(5+1)hat(k)
+=3hat(i)−3hat(j)+6hat(k)
+(ii)
+Position vector of M=(vec(p)+vec(q))/2
+=(5hat(i)+hat(j)+4hat(k))/2
+=5/2 hat(i)+1/2 hat(j)+2hat(k)
+(iii) (a)
+Position vector of R, dividing PQ internally in the ratio 2:1,
+=(2vec(q)+1⋅vec(p))/(2+1)
+=((8hat(i)−2hat(j)+10hat(k))+(hat(i)+2hat(j)−hat(k)))/3
+=(9hat(i)+0hat(j)+9hat(k))/3
+=3hat(i)+3hat(k)
+OR
+(iii) (b)
+Position vector of S, dividing PQ externally in the ratio 2:1,
+=(2vec(q)−1⋅vec(p))/(2−1)
+=(8hat(i)−2hat(j)+10hat(k))−(hat(i)+2hat(j)−hat(k))
+=7hat(i)−4hat(j)+11hat(k)
+
+## Chapter 11: Three Dimensional Geometry
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : Equation of a line passing through the points (1,2,3) and (3,−1,3) is (x−3)/2=(y+1)/3=(z−3)/0.
+Reason (R) : Equation of a line passing through points (x_1,y_1,z_1), (x_2,y_2,z_2) is given by (x−x_1)/(x_2−x_1)=(y−y_1)/(y_2−y_1)=(z−z_1)/(z_2−z_1).
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true and Reason (R) is false.
+(D) Assertion (A) is false and Reason (R) is true.
+Solution:
+Assertion (A) : Direction ratios of the line through (1,2,3) and (3,−1,3) are 3−1,−1−2,3−3, that is, 2,−3,0.
+So, the line is (x−3)/2=(y+1)/(−3)=(z−3)/0.
+The given equation has direction ratios 2,3,0, which are not proportional to 2,−3,0. Also, (1,2,3) does not satisfy it, since (1−3)/2=−1≠(2+1)/3=1.
+Hence, Assertion (A) is false.
+Reason (R) : This is the standard two-point form of the equation of a line. Hence, Reason (R) is true.
+Hence, Assertion (A) is false and Reason (R) is true.
+Answer : (D)
+Question 2. Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :
+Assertion (A) : A line in space cannot be drawn perpendicular to x, y and z axes simultaneously.
+Reason (R) : For any line making angles, α, β, γ with the positive directions of x, y and z axes respectively, cos^2 α+cos^2 β+cos^2 γ=1.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : If a line were perpendicular to all three axes, then α=β
+=γ
+=π/2, giving cos^2 α+cos^2 β+cos^2 γ=0≠1, which contradicts Reason (R). So such a line cannot exist, and Assertion (A) is true.
+Reason (R) : For any line with direction angles α, β, γ, cos^2 α+cos^2 β+cos^2 γ=1. Therefore, Reason (R) is true.
+Since Assertion (A) follows directly from Reason (R), Reason (R) is the correct explanation of Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+Question 3. Assertion (A) : Lines given by x=py+q, z=ry+s and x=p'y+q', z=r'y+s' are perpendicular to each other when pp'+rr'=1.
+Reason (R) : Two lines vec(r)=vec(a)_1+λvec(b)_1 and vec(r)=vec(a)_2+μvec(b)_2 are perpendicular to each other if vec(b)_1·vec(b)_2=0.
+(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true and Reason (R) is false.
+(D) Assertion (A) is false and Reason (R) is true.
+Solution:
+Assertion (A) : The first line : x=py+q, z=ry+s
+(x−q)/p=y/1=(z−s)/r; its direction ratios are p,1,r.
+The second line : (x−q')/(p')=y/1=(z−s')/(r'); its direction ratios are p',1,r'.
+The lines are perpendicular if pp^'+1⋅1+rr^'=0 . (∵ a_1a_2+b_1b_2+c_1c_2=0) i.e. pp'+rr'=−1.
+Hence, Assertion (A) is false.
+Reason (R) : This is the standard condition of perpendicularity of two lines in vector form. Hence, (R) is true.
+Hence, Assertion (A) is false and Reason (R) is true.
+Answer : (D)
+
+### Competency Based – Case Based Questions
+Question 1. Electrical transmission wires which are laid down in winters are stretched tightly to accommodate expansion in summers.
+[FIGURE: media/image19.jpg]
+Two such wires lie along the following lines :
+l_1:(x+1)/3=(y−3)/(−2)=(z+2)/(−1)
+l_2:x/(−1)=(y−7)/3=(z+7)/(−2)
+Based on the given information, answer the following questions :
+(i) Are the lines l_1 and l_2 coplanar ? Justify your answer.
+(ii) Find the point of intersection of the lines l_1 and l_2.
+Solution:
+(i)
+The line l_1 passes through (x_1,y_1,z_1)=(−1,3,−2) with direction ratios 3,−2,−1.
+The line l_2: (x−0)/(−1)=(y−7)/3=(z+7)/(−2) passes through (x_2,y_2,z_2)=(0,7,−7) with direction ratios −1,3,−2.
+The lines are coplanar if ∣x_2−x_1, y_2−y_1, z_2−z_1; a_1, b_1, c_1; a_2, b_2, c_2∣=0.
+∣1, 4, −5; 3, −2, −1; −1, 3, −2∣=1(4+3)−4(−6−1)−5(9−2)
+=7+28−35
+=0
+Hence, the lines l_1 and l_2 are coplanar.
+(ii)
+Any point on l_1 is (3λ−1, −2λ+3, −λ−2) and any point on l_2 is (−μ, 3μ+7, −2μ−7).
+At the point of intersection,
+3λ−1=−μ … (1),
+−2λ+3=3μ+7 … (2),
+−λ−2=−2μ−7 … (3)
+From (1), μ=1−3λ. Putting in (2),
+−2λ+3=3−9λ+7
+⇒7λ=7
+⇒λ=1,
+so μ=−2
+These values satisfy (3): −1−2=4−7=−3.
+∴ The point of intersection is (3−1, −2+3, −1−2).
+Hence, the lines intersect at the point (2,1,−3).
+Question 2. Two motorcycles A and B are running at the speed more than the allowed speed on the roads represented by the lines vec(r)=λ(hat(i)+2hat(j)−hat(k)) and vec(r)=(3hat(i)+3hat(j))+μ(2hat(i)+hat(j)+hat(k)) respectively.
+[FIGURE: media/image20.jpg]
+Based on the above information, answer the following questions :
+(i) Find the shortest distance between the given lines.
+(ii) Find the point at which the motorcycles may collide.
+Solution:
+Comparing the given lines with vec(r)=vec(a_1)+λvec(b_1) and vec(r)=vec(a_2)+μvec(b_2),
+vec(a_1)=vec(0),
+vec(b_1)=hat(i)+2hat(j)−hat(k),
+vec(a_2)=3hat(i)+3hat(j),
+vec(b_2)=2hat(i)+hat(j)+hat(k)
+(i)
+vec(a_2)−vec(a_1)=3hat(i)+3hat(j)
+vec(b_1)×vec(b_2)=∣hat(i), hat(j), hat(k); 1, 2, −1; 2, 1, 1∣
+=hat(i)(2+1)−hat(j)(1+2)+hat(k)(1−4)
+=3hat(i)−3hat(j)−3hat(k)
+|vec(b_1)×vec(b_2)|=sqrt(9+9+9)=3sqrt(3)
+(vec(b_1)×vec(b_2))⋅(vec(a_2)−vec(a_1))=9−9+0=0
+Shortest distance =|((vec(b_1)×vec(b_2))⋅(vec(a_2)−vec(a_1)))/(|vec(b_1)×vec(b_2)|)|
+=0/(3sqrt(3))
+=0
+Hence, the shortest distance between the given lines is 0, i.e. the lines intersect.
+(ii)
+At the point of intersection, λ(hat(i)+2hat(j)−hat(k))=(3+2μ)hat(i)+(3+μ)hat(j)+μhat(k).
+Comparing the coefficients,
+λ=3+2μ … (1),
+2λ=3+μ … (2),
+−λ=μ … (3)
+From (1) and (3), λ=3−2λ
+⇒λ=1 and μ=−1, which satisfy (2): 2=3−1.
+∴ The point of intersection is vec(r)=1(hat(i)+2hat(j)−hat(k)).
+Hence, the motorcycles may collide at the point (1,2,−1).
+Question 3. An engineer is designing a new metro rail network in a city.
+[FIGURE: media/image21.png]
+Initially, two metro lines, Line A and Line B, each consisting of multiple stations are designed. The track for Line A is represented by l_1:(x−2)/3=(y+1)/(−2)=(z−3)/4, while the track for Line B is represented by l_2:(x−1)/2=(y−3)/1=(z+2)/(−3).
+Based on the above information, answer the following questions :
+(i) Find whether the two metro tracks are parallel.
+(ii) Solar panels are to be installed on the rooftop of the metro stations. Determine the equation of the line representing the placement of solar panels on the rooftop of Line A’s stations, given that panels are to be positioned parallel to Line A’s track (l_1) and pass through the point (1,−2,−3).
+(iii) (a) To connect the stations, a pedestrian pathway perpendicular to the two metro lines is to be constructed which passes through point (3,2,1). Determine the equation of the pedestrian walkway.
+OR
+(iii) (b) Find the shortest distance between Line A and Line B.
+Solution:
+(i)
+Direction ratios of l_1 are 3,−2,4 and of l_2 are 2,1,−3.
+Since 3/2≠(−2)/1≠4/(−3), the direction ratios are not proportional.
+Hence, the two metro tracks are not parallel.
+(ii)
+The required line passes through (1,−2,−3) and is parallel to l_1:
+(x−1)/3=(y+2)/(−2)=(z+3)/4
+(iii) (a)
+The walkway is perpendicular to both lines, so it is parallel to
+|hat(i), hat(j), hat(k); 3, −2, 4; 2, 1, −3|
+=hat(i)(6−4)−hat(j)(−9−8)+hat(k)(3+4)
+=2hat(i)+17hat(j)+7hat(k)
+Equation of the walkway through (3,2,1): (x−3)/2=(y−2)/17=(z−1)/7
+OR
+(iii) (b)
+Here vec(a)_1=2hat(i)−hat(j)+3hat(k), vec(a)_2=hat(i)+3hat(j)−2hat(k), and vec(b)_1×vec(b)_2=2hat(i)+17hat(j)+7hat(k).
+vec(a)_2−vec(a)_1=−hat(i)+4hat(j)−5hat(k)
+(vec(a)_2−vec(a)_1)⋅(vec(b)_1×vec(b)_2)=−2+68−35
+=31
+|vec(b)_1×vec(b)_2|=sqrt(4+289+49)
+=sqrt(342)
+=3sqrt(38)
+Shortest distance =31/(3sqrt(38)) units
+
+## Chapter 12: Linear Programming
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :
+Assertion (A) : The corner points of the bounded feasible region of a L.P.P. are shown below. The maximum value of Z=x+2y occurs at infinite points.
+[FIGURE: media/image22.png]
+Reason (R) : The optimal solution of a LPP having bounded feasible region must occur at corner points.
+(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : The corner points are O(0, 0), P(60, 0), Q(120, 0), R(60, 30), S(40, 20) and N(0, 60) as shown; the bounded feasible region is PQRS.
+At P(60, 0) : Z=60; at Q(120, 0) : Z=120; at R(60, 30) : Z=60+60=120; at S(40, 20) : Z=40+40=80.
+The maximum value 120 occurs at the two corner points Q and R, and hence at every point of the segment QR, i.e. at infinitely many points. Therefore, Assertion (A) is true.
+Reason (R) : By the corner point theorem, the optimal value of the objective function for a bounded feasible region occurs at a corner point. Therefore, Reason (R) is true.
+However, Reason (R) does not explain why the maximum occurs at infinitely many points; that follows from two adjacent corner points giving the same maximum value.
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of Assertion (A).
+Answer : (B)
+Question 2. Assertion (A) : In a Linear Programming Problem, if the feasible region is empty, then the Linear Programming Problem has no solution.
+Reason (R) : A feasible region is defined as the region that satisfies all the constraints.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : A solution of an LPP must satisfy all the constraints. If the feasible region is empty, no point satisfies all the constraints, so the LPP has no solution. Thus Assertion (A) is true.
+Reason (R) : The feasible region is the common region determined by all the constraints, including the non-negativity constraints. Thus Reason (R) is true.
+Since the emptiness of the region satisfying all the constraints means that there is no solution, Reason (R) correctly explains Assertion (A).
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+Question 3. Assertion (A) : The shaded portion of the graph represents the feasible region for the given Linear Programming Problem (LPP).
+[FIGURE: media/image23.png]
+Min Z=50x+70y
+subject to constraints
+2x+y≥8, x+2y≥10, x,y≥0
+Z=50x+70y has a minimum value =380 at B(2,4).
+Reason (R) : The region representing 50x+70y<380 does not have any point common with the feasible region.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : The feasible region determined by 2x+y≥8, x+2y≥10, x,y≥0 is unbounded, with corner points A(0,8), B(2,4) and C(10,0).
+Values of Z=50x+70y: at A, Z=560; at B, Z=100+280=380; at C, Z=500.
+Reason (R) : Since the region is unbounded, 380 is the minimum value only if the open half-plane 50x+70y<380, i.e. 5x+7y<38, has no point in common with the feasible region.
+The line 5x+7y=38 passes through B(2,4) and the half-plane 5x+7y<38 lies on the origin side of it, which has no point in common with the feasible region. So Reason (R) is true.
+∴ Z has the minimum value 380 at B(2,4), and Assertion (A) is true.
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. The month of September is celebrated as the Rashtriya Poshan Maah across the country. Following a healthy and well-balanced diet is crucial in order to supply the body with the proper nutrients it needs. A balanced diet also keeps us mentally fit and promotes improved level of energy.
+[FIGURE: media/image24.png]
+A dietician wishes to minimize the cost of a diet involving two types of foods, food X (x kg) and food Y (y kg) which are available at the rate of ₹ 16/kg and ₹ 20/kg respectively. The feasible region satisfying the constraints is shown in Figure-2.
+On the basis of the above information, answer the following questions :
+(i) Identify and write all the constraints which determine the given feasible region in Figure-2.
+(ii) If the objective is to minimize cost Z=16x+20y, find the values of x and y at which cost is minimum. Also, find minimum cost assuming that minimum cost is possible for the given unbounded region.
+Solution:
+(i)
+From Figure-2, the feasible region lies on or above each of the lines x+2y=10, x+y=6 and 3x+y=8, in the first quadrant.
+Hence, the constraints are x+2y≥10, x+y≥6, 3x+y≥8, x≥0, y≥0.
+(ii)
+The corner points of the unbounded feasible region are A(10, 0), B(2, 4), C(1, 5) and D(0, 8).
+At A(10, 0) : Z=160
+At B(2, 4) : Z=32+80=112
+At C(1, 5) : Z=16+100=116
+At D(0, 8) : Z=160
+The smallest value is 112 at B(2, 4). Since the region is unbounded, consider the half-plane 16x+20y<112, i.e. 4x+5y<28. As shown by the dotted line in Figure-2, it has no point in common with the feasible region.
+Hence, the cost is minimum at x=2,
+y=4, and the minimum cost is ₹ 112.
+Question 2. A furniture dealer deals in only two items, tables and chairs. He has ₹ 50,000 to invest and has storage space for at most 60 pieces. A table costs him ₹ 2,500 and a chair costs him ₹ 500. He estimates that from the sale of one table he can make a profit of ₹ 250 and from the sale of one chair a profit of ₹ 75. He wants to know how many tables and chairs he should buy from the available money so as to maximise his total profit, assuming that he can sell all the items he buys.
+Based on the above information, answer the following questions :
+(i) Taking x as the number of tables and y as the number of chairs, formulate the above as a Linear Programming Problem.
+(ii) Solve the Linear Programming Problem graphically and find the maximum profit.
+Solution:
+(i)
+Let the dealer buy x tables and y chairs. Then the total profit is Z=250x+75y.
+Since he can store at most 60 pieces,
+x+y≤60
+Since he can invest at most ₹ 50,000,
+2500x+500y≤50000, i.e. 5x+y≤100
+The number of items cannot be negative, so x≥0, y≥0.
+Hence, the Linear Programming Problem is :
+Maximise Z=250x+75y
+subject to the constraints
+x+y≤60, 5x+y≤100, x≥0, y≥0
+(ii)
+The lines x+y=60 and 5x+y=100 meet where 4x=40, i.e. x=10 and y=50.
+The feasible region OABC (shaded) is bounded, as shown below :
+[FIGURE: media/image25.png]
+The corner points are O(0, 0), A(20, 0), B(10, 50) and C(0, 60).
+[TABLE]
+| Corner point | Z=250x+75y |
+| O(0, 0) | 0 |
+| A(20, 0) | 5000 |
+| B(10, 50) | 6250 ← Maximum |
+| C(0, 60) | 4500 |
+[/TABLE]
+Hence, the maximum profit is ₹ 6250, when the dealer buys 10 tables and 50 chairs.
+Question 3. A Linear Programming Problem is given as :
+Maximise / Minimise Z=3x+5y
+subject to the constraints x+2y≥10, 3x+4y≤60, x≥0, y≥0.
+The shaded region in the figure below is the feasible region of the given problem.
+[FIGURE: media/image26.png]
+Based on the above information, answer the following questions :
+(i) Find the corner points of the feasible region.
+(ii) Find the maximum value of Z.
+(iii) (a) Find the minimum value of Z.
+OR
+(iii) (b) If the constraint x+2y≥10 is removed, find the corner points of the new feasible region and the minimum value of Z.
+Solution:
+(i)
+The line x+2y=10 meets the axes at (10, 0) and (0, 5).
+The line 3x+4y=60 meets the axes at (20, 0) and (0, 15).
+Hence, the corner points of the feasible region are A(10, 0), B(20, 0), C(0, 15) and D(0, 5).
+(ii)
+[TABLE]
+| Corner point | Z=3x+5y |
+| A(10, 0) | 30 |
+| B(20, 0) | 60 |
+| C(0, 15) | 75 ← Maximum |
+| D(0, 5) | 25 ← Minimum |
+[/TABLE]
+The feasible region is bounded. Hence, the maximum value of Z is 75 at the point (0, 15).
+(iii) (a)
+From the table in (ii), the smallest value of Z at the corner points is 25.
+Since the feasible region is bounded, the minimum value of Z is 25 at the point (0, 5).
+OR
+(iii) (b)
+If the constraint x+2y≥10 is removed, the feasible region is determined by 3x+4y≤60, x≥0, y≥0.
+This is the triangular region with corner points O(0, 0), B(20, 0) and C(0, 15).
+At O(0, 0) : Z=0
+At B(20, 0) : Z=60
+At C(0, 15) : Z=75
+The feasible region is bounded. Hence, the minimum value of Z is 0 at the point (0, 0).
+
+## Chapter 13: Probability
+
+### 1 Marker – Assertion Reason Based Questions
+Question 1. Assertion (A) : Two coins are tossed simultaneously. The probability of getting two heads, if it is known that at least one head comes up, is 1/3.
+Reason (R) : Let E and F be two events with a random experiment, then P(F|E)=(P(E∩F))/(P(E)).
+(A) Both (A) and (R) are true and (R) is the correct explanation of (A).
+(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+(C) (A) is true and (R) is false.
+(D) (A) is false, but (R) is true.
+Solution:
+Assertion (A) : S={HH,HT,TH,TT}. Let E: at least one head ={HH,HT,TH} and F: two heads ={HH}.
+P(E)=3/4,
+P(E∩F)=1/4
+P(F|E)=(P(E∩F))/(P(E))
+=(1/4)/(3/4)
+=1/3. Hence, Assertion (A) is true.
+Reason (R) : P(F|E)=(P(E∩F))/(P(E)), P(E)≠0, is the definition of conditional probability. Hence, Reason (R) is true.
+Since Assertion (A) has been obtained from this formula, Reason (R) is the correct explanation of Assertion (A).
+Hence, both (A) and (R) are true and (R) is the correct explanation of (A).
+Answer : (A)
+Question 2. Assertion (A) : If A and B are two events such that P(A∩B)=0, then A and B are independent events.
+Reason (R) : Two events are independent if the occurrence of one does not effect the occurrence of the other.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : P(A∩B)=0 means that A and B are mutually exclusive. They are independent only if P(A∩B)=P(A) P(B), which fails whenever P(A)>0 and P(B)>0. For example, on tossing a coin, A: head and B: tail have P(A∩B)=0 but P(A)P(B)=1/4. Thus Assertion (A) is false.
+Reason (R) : This is the definition of independent events, so it is true.
+Hence, Assertion (A) is false, but Reason (R) is true.
+Answer : (D)
+Question 3. Assertion (A) : Two coins are tossed simultaneously. If X denotes the number of heads obtained, then X is a random variable which can take the values 0, 1 and 2.
+Reason (R) : A random variable is a real valued function whose domain is the sample space of a random experiment.
+(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).
+(C) Assertion (A) is true, but Reason (R) is false.
+(D) Assertion (A) is false, but Reason (R) is true.
+Solution:
+Assertion (A) : When two coins are tossed simultaneously, the sample space is
+S={HH, HT, TH, TT}
+X denotes the number of heads, so
+X(HH)=2,
+X(HT)=1,
+X(TH)=1,
+X(TT)=0
+Thus X assigns a real number to each outcome of the sample space, so X is a random variable and it takes the values 0, 1 and 2. So, Assertion (A) is true.
+Reason (R) : This is the definition of a random variable. So, Reason (R) is true, and Assertion (A) follows from it.
+Hence, both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).
+Answer : (A)
+
+### Competency Based – Case Based Questions
+Question 1. In a game of Archery, each ring of the Archery target is valued. The centremost ring is worth 10 points and rest of the rings are allotted points 9 to 1 in sequential order moving outwards.
+Archer A is likely to earn 10 points with a probability of 0.8 and Archer B is likely the earn 10 points with a probability of 0.9.
+[FIGURE: media/image27.jpg]
+Based on the above information, answer the following questions :
+If both of them hit the Archery target, then find the probability that
+(i) exactly one of them earns 10 points.
+(ii) both of them earn 10 points.
+Solution:
+Let E: Archer A earns 10 points, and F: Archer B earns 10 points. E and F are independent.
+P(E)=0.8,
+P(bar(E))=0.2,
+P(F)=0.9,
+P(bar(F))=0.1
+(i)
+P(exactly one of them earns 10 points) =P(E∩bar(F))+P(bar(E)∩F)
+=P(E) P(bar(F))+P(bar(E)) P(F) (∵E and F are independent)
+=0.8×0.1+0.2×0.9
+=0.08+0.18
+Hence, the required probability is 0.26.
+(ii)
+P(both of them earn 10 points) =P(E∩F)
+=P(E) P(F)
+=0.8×0.9
+Hence, the required probability is 0.72.
+Question 2. Self-study helps students to build confidence in learning. It boosts the self-esteem of the learners. Recent surveys suggested that close to 50% learners were self-taught using internet resources and upskilled themselves.
+[FIGURE: media/image28.png]
+A student may spend 1 hour to 6 hours in a day in upskilling self. The probability distribution of the number of hours spent by a student is given below :
+P(X=x)={ kx^2, for x=1, 2, 3; 2kx, for x=4, 5, 6; 0, otherwise }
+where x denotes the number of hours.
+Based on the above information, answer the following questions :
+(i) Express the probability distribution given above in the form of a probability distribution table.
+(ii) Find the value of k.
+(iii) (a) Find the mean number of hours spent by the student.
+OR
+(iii) (b) Find P(1<X<6).
+Solution:
+(i)
+Substituting x=1, 2, 3, 4, 5, 6 in the given function, the probability distribution is
+[TABLE]
+| X | 1 | 2 | 3 | 4 | 5 | 6 |
+| P(X) | k | 4k | 9k | 8k | 10k | 12k |
+[/TABLE]
+(ii)
+Since the sum of the probabilities is 1,
+k+4k+9k+8k+10k+12k=1
+⇒44k=1
+⇒k=1/44
+(iii) (a)
+Mean =∑XP(X)
+=1(k)+2(4k)+3(9k)+4(8k)+5(10k)+6(12k)
+=(1+8+27+32+50+72)k
+=190k
+=190/44
+=95/22
+Hence, the mean number of hours spent is 95/22, i.e. approximately 4.32 hours.
+OR
+(iii) (b)
+P(1<X<6)=P(X=2)+P(X=3)+P(X=4)+P(X=5)
+=4k+9k+8k+10k
+=31k
+=31/44
+Question 3. Three persons viz. Amber, Bonzi and Comet are manufacturing cars which run on petrol and on battery as well. Their production share in the market is 60%, 30% and 10% respectively. Of their respective production capacities, 20%, 10% and 5% cars respectively are electric (or battery operated).
+Based on the above, answer the following :
+[FIGURE: media/image29.png]
+(i) (a) What is the probability that a randomly selected car is an electric car ?
+OR
+(i) (b) What is the probability that a randomly selected car is a petrol car ?
+(ii) A car is selected at random and is found to be electric. What is the probability that it was manufactured by Comet ?
+(iii) A car is selected at random and is found to be electric. What is the probability that it was manufactured by Amber or Bonzi ?
+Solution:
+Let E_1, E_2, E_3 be the events that the car is made by Amber, Bonzi and Comet respectively, and A the event that the car is electric.
+P(E_1)=0.6,
+P(E_2)=0.3,
+P(E_3)=0.1
+P(A|E_1)=0.2,
+P(A|E_2)=0.1,
+P(A|E_3)=0.05
+(i) (a)
+P(A)=0.6×0.2+0.3×0.1+0.1×0.05
+=0.12+0.03+0.005
+=0.155
+OR
+(i) (b)
+P(petrol car) =1−P(A)
+=1−0.155
+=0.845
+(ii)
+By Bayes' theorem,
+P(E_3|A)=(P(E_3)P(A|E_3))/(P(A))
+=0.005/0.155
+=1/31
+(iii)
+P(E_1∪E_2|A)=1−P(E_3|A)
+=1−1/31
+=30/31

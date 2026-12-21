@@ -1,0 +1,173 @@
+{
+ "intro": {
+  "hash": "b1878601e1c35e03",
+  "expected": "Ye Class 10 Electricity ka question hai, teen marks ka. Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain. Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na.",
+  "heard": "ये क्लास 10 Electricity का question है 3 मार्क्स का। देखने में easy लगता है पर part a के last step पर बहुत बच्चों के marks कट जाते हैं। पहले अपनी copy में खुद try करो और कहीं अटक जाओ तो मैं हूँ ना।",
+  "score": 0.989,
+  "diffs": [
+   "said instead: \"class\" → \"klaasa\""
+  ]
+ },
+ "s01": {
+  "hash": "d9cd8a8c9f63e695",
+  "expected": "Theek hai, to chalo ise saath me dekhte hain. Ghabrao mat, hum ek-ek step karke chalenge. Pehle question ko aaram se padhte hain.",
+  "heard": "ठीक है। तो चलो इसे साथ में देखते हैं। घबराओ मत, हम 1 1 step करके चलेंगे। पहले question को आराम से पढ़ते हैं।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s02": {
+  "hash": "fc1c2b3bd990a1ae",
+  "expected": "Teen resistors hain, 4 ohm, 6 ohm aur 12 ohm ke. Ye teeno parallel me connected hain. Aur battery 6 volt ki hai. Hume do cheezein nikalni hain: equivalent resistance, aur battery se nikalne wala total current.",
+  "heard": "3 resistors हैं 4 ohm, 6 ohm, और 12 ohm के। ये तीनों parallel में connected हैं और battery 6 volt की है। हमें 2 चीज़ें निकालनी हैं: equivalent resistance और battery से निकलने वाला total current।",
+  "score": 0.994,
+  "diffs": []
+ },
+ "s03": {
+  "hash": "278cd9738496ff0d",
+  "expected": "Ab parallel ka matlab samjho. Har resistor ke dono ends same do points se connected hain, isliye har ek par poore 6 volt milte hain. Par current har branch me alag-alag jaata hai.",
+  "heard": "अब parallel का मतलब समझो। हर resistor के दोनों ends same 2 point से connected हैं, इसीलिए हर एक पर पूरे 6 volt मिलते हैं। पर current हर branch में अलग-अलग जाता है।",
+  "score": 0.994,
+  "diffs": []
+ },
+ "s04": {
+  "hash": "5c8b0b9cd9af94b9",
+  "expected": "To batao, sabse zyada current kis branch me jaayega?",
+  "heard": "तो बताओ सबसे ज़्यादा current किस branch में जाएगा?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04_ok": {
+  "hash": "8be41d8d32a15cb4",
+  "expected": "Sahi pakda! Voltage same hai, to jahan resistance kam, wahan current zyada. I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai.",
+  "heard": "सही पकड़ा! Voltage same है तो जहाँ resistance कम वहाँ current ज़्यादा। I = V / R से 4 ohm वाली branch में 1.5 ampere जाता है।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04_w1": {
+  "hash": "2e5e531e05684b3b",
+  "expected": "6 ohm na sabse kam hai, na sabse zyada. Voltage teeno par same hai, to current sirf resistance se decide hoga, phir socho.",
+  "heard": "6 ohm ना सबसे कम है ना सबसे ज़्यादा। Voltage तीनों पर same है तो current सिर्फ़ resistance से decide होगा। फिर सोचो।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04_w2": {
+  "hash": "23a4798396734af5",
+  "expected": "12 ohm ka resistance sabse zyada hai, to wahan se current ka jaana sabse difficult hai. Phir socho.",
+  "heard": "12 ohm का resistance सबसे ज़्यादा है, तो वहाँ से current का जाना सबसे difficult है। फिर सोचो।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s05": {
+  "hash": "781307eb123553d1",
+  "expected": "Ab part (a), equivalent resistance. Parallel me resistance directly add nahi hote, unke reciprocal add hote hain. Values rakho: 1 by 4, plus 1 by 6, plus 1 by 12. Ab bas in teeno fractions ko add karna hai.",
+  "heard": "अब part a: equivalent resistance. Parallel में resistance directly add नहीं होते, उनके reciprocal add होते हैं। Values रखो: 1 / 4 + 1 / 6 + 1 / 12. अब बस इन तीनों fractions को add करना है।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s06": {
+  "hash": "5b42ec4d4b8ed10a",
+  "expected": "To batao, 1 by R kitna aaya?",
+  "heard": "तो बताओ 1 / R कितना आया?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s06_ok": {
+  "hash": "9d323404cf5d0373",
+  "expected": "Bilkul! LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai.",
+  "heard": "बिल्कुल LCM 12 लो तो 3/12 + 2/12 + 1/12 यानी 6/12 जो 1/2 है",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s06_w1": {
+  "hash": "e6a478aa2f445e1b",
+  "expected": "Ye to numerators aur denominators alag-alag add kar diye. Fractions add karne se pehle denominator same karna padta hai, phir socho.",
+  "heard": "यह तो न्यूमैरेटर और डिनॉमिनेटर अलग-अलग ऐड कर दिए। फ़्रैक्शंस ऐड करने से पहले डिनॉमिनेटर सेम करना पड़ता है। फिर सोचो।",
+  "score": 0.949,
+  "diffs": [
+   "said instead: \"fractions\" → \"fraikshansa\""
+  ]
+ },
+ "s06_w2": {
+  "hash": "c27747aa9b778c03",
+  "expected": "Ye to 4, 6 aur 12 ko directly add kar diya. Parallel me reciprocal add hote hain, phir socho.",
+  "heard": "यह तो 4 6 और 12 को डायरेक्टली ऐड कर दिया। पैरलेल में रेसिप्रोकल ऐड होते हैं। फिर सोचो।",
+  "score": 0.921,
+  "diffs": [
+   "said instead: \"reciprocal\" → \"resiprokala\""
+  ]
+ },
+ "s07": {
+  "hash": "4eb93005106078ae",
+  "expected": "To answer aa gaya, R = 1 by 2 ohm. Ruko, ek baar check kar lete hain. Kya ye sahi hai?",
+  "heard": "तो आंसर आ गया R = 1/2 ओम। रुको एक बार चेक कर लेते हैं, क्या यह सही है?",
+  "score": 0.984,
+  "diffs": []
+ },
+ "s07_w0": {
+  "hash": "ff367db10e2754d0",
+  "expected": "Dhyan se dekho, left side me 1 by R likha hai, R nahi. Phir socho.",
+  "heard": "ध्यान से देखो लेफ्ट साइड में 1/R लिखा है, R नहीं। फिर सोचो।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s07_ok": {
+  "hash": "b52706d999df2cc0",
+  "expected": "Sahi pakda! Hamne 1 by R nikala tha, R nahi, isliye ise flip karo: R = 2 ohm. Bahut bachche yahin ruk jaate hain, aur marks kat jaate hain. Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai.",
+  "heard": "सही पकड़ा, हमने 1/R निकाला था R नहीं, इसलिए इसे फ़्लिप करो, R = 2 ओम। बहुत बच्चे यहीं रुक जाते हैं और मार्क्स कट जाते हैं। चेक भी हो गया, पैरलेल में R स्मॉलेस्ट रेसिस्टर 4 ओम से भी कम होना चाहिए और 2 ओम कम है।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s07_w2": {
+  "hash": "3d16a4c2a6f5a654",
+  "expected": "12 to LCM tha, answer nahi. 1 by R = 1 by 2 hai, to R kya hoga, phir socho.",
+  "heard": "12 तो LCM था, आंसर नहीं। 1/R = 1/2 है, तो R क्या होगा? फिर सोचो।",
+  "score": 0.982,
+  "diffs": []
+ },
+ "s08": {
+  "hash": "581a50987adfed66",
+  "expected": "Ab part (b), total current. Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain. Is par Ohm's law lagao, to total current kitna aayega?",
+  "heard": "अब पार्ट B, टोटल करेंट। बैटरी के लिए तीनों रेसिस्टर्स मिलकर एक सिंगल 2 ओम रेसिस्टर जैसे हैं जिस पर पूरे 6 वोल्ट हैं। इस पर ओम्स लॉ लगाओ, तो टोटल करेंट कितना आएगा?",
+  "score": 0.968,
+  "diffs": []
+ },
+ "s08_w0": {
+  "hash": "855fe474b5264bb9",
+  "expected": "Ye to V aur R ko multiply kar diya. Ohm's law V = I R hai; ise I ke liye rearrange karo, phir socho.",
+  "heard": "यह तो V और R को मल्टिप्लाई कर दिया। ओम्स लॉ V = IR है। इसे I के लिए रीअरेंज करो, फिर सोचो।",
+  "score": 0.959,
+  "diffs": [
+   "said instead: \"rearrange\" → \"reearenja\""
+  ]
+ },
+ "s08_w1": {
+  "hash": "fe7a105c98283297",
+  "expected": "Yahan R ko V se divide kar diya. V = I R ko I ke liye dhyan se rearrange karo, phir socho.",
+  "heard": "यहां R को V से डिवाइड कर दिया। V = IR को I के लिए ध्यान से रीअरेंज करो, फिर सोचो।",
+  "score": 0.967,
+  "diffs": [
+   "said instead: \"rearrange\" → \"reearenja\""
+  ]
+ },
+ "s08_ok": {
+  "hash": "a79496081a814852",
+  "expected": "Bahut badhiya! 6 by 2, yaani 3 ampere. Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere.",
+  "heard": "bohot badhiya 6/2 yaani 3 ampere aur check bhi kar lo teeno branches ka current 1.5 + 1 + 0.5 pura 3 ampere",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s09": {
+  "hash": "fb5ff5b1302316f2",
+  "expected": "To dono parts ho gaye, ab exam me aise likho. Pehle parallel ka formula. Phir values rakhkar 1 by R nikalo. Phir use flip karke R likho, unit ke saath. Aur last me Ohm's law se current, ampere me.",
+  "heard": "toh dono parts ho gaye ab exam mein aise likho pehle parallel ka formula fir values rakhkar 1/R nikalo fir use flip karke R likho unit ke saath aur last mein ohms law se current ampere mein",
+  "score": 1.0,
+  "diffs": []
+ },
+ "end": {
+  "hash": "dc2fbcd0a3b30067",
+  "expected": "Dekha? Ye question tumne khud solve kiya. Bas yaad rakhna: parallel me reciprocal add hote hain, aur last me flip karna mat bhoolna.",
+  "heard": "dekha ye question tumne khud solve kiya bas yaad rakhna parallel mein reciprocal add hote hain aur last mein flip karna mat bhoolna",
+  "score": 1.0,
+  "diffs": []
+ }
+}

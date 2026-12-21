@@ -1,0 +1,48 @@
+{
+ "id": "c12-acc-partnership-basics-01",
+ "class": 12,
+ "subject": "Accountancy",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "chapter_n": 1,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/accountancy.md (page images: data/sme-cbq/pages/accountancy/p001.png to p006.png)",
+ "qno": "Q2",
+ "pages": [
+  1,
+  2
+ ],
+ "type": "Assertion–Reason",
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "why_picked": "The bank's only theory question and its only assertion–reason: charge against appropriation, the idea behind every Appropriation Account, with no numbers at all.",
+ "challenge": "A 1-mark answer made of long sentences: Check A and Check R are 150 to 200 characters each (a board line holds 44, a point 200), four long options crowd the question card, and the lesson has 40 to 100 s and one ask for three checks. In the exam the student writes only the option.",
+ "question": {
+  "text": "Assertion (A) : Partners' salary is debited to Profit and Loss Appropriation Account and not to Profit and Loss Account.\nReason (R) : Partners' salary is an appropriation of profit, it is not a charge against profits.\nChoose the correct option from the following :",
+  "options": [
+   "(A) Both Assertion (A) and Reason (R) are correct and Reason (R) is the correct explanation of Assertion (A).",
+   "(B) Both Assertion (A) and Reason (R) are correct, but Reason (R) is not the correct explanation of Assertion (A).",
+   "(C) Assertion (A) is correct, but Reason (R) is incorrect.",
+   "(D) Both Assertion (A) and Reason (R) are incorrect."
+  ]
+ },
+ "text": "Assertion (A) : Partners' salary is debited to Profit and Loss Appropriation Account and not to Profit and Loss Account.\nReason (R) : Partners' salary is an appropriation of profit, it is not a charge against profits.\nChoose the correct option from the following :",
+ "model_answer": [
+  {
+   "line": "**Check A:** Salary to a partner is allowed only out of profits, so it is shown on the debit side of the Profit and Loss Appropriation Account, not in the Profit and Loss Account. A is correct."
+  },
+  {
+   "line": "**Check R:** An appropriation is a division of profit among the owners; a charge (like rent or interest on a partner's loan) must be paid whether there is profit or not. Partners' salary is an appropriation. R is correct."
+  },
+  {
+   "line": "**Link:** Salary goes to the Appropriation Account **because** it is an appropriation. So R correctly explains A."
+  },
+  {
+   "line": "**Answer:** (A)",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/accountancy.json"
+}

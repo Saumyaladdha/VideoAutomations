@@ -1,0 +1,1472 @@
+{
+ "id": "c12-chem-solutions-01",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Solutions",
+ "pattern": "multi-step-numerical",
+ "format": "numerical",
+ "topic": "Van't Hoff factor in colligative numericals",
+ "title": "Count the particles first",
+ "marks": 5,
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "common-mistake",
+  "opening": "wrong-answer-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "exam-tip"
+ },
+ "question": {
+  "text": "Answer the following :",
+  "subs": [
+   {
+    "text": "(i) The value of van't Hoff factor for ethanoic acid [[benz|in benzene]] is found to be [[half|close to 0.5]]. [[expl|Explain]]. (1)"
+   },
+   {
+    "text": "(ii) Determine the [[op|osmotic pressure]] of a solution prepared by dissolving [[w2|2.32 × 10^{−2} g]] of K_2SO_4 in [[vol|2 L of solution]] at [[temp|25 °C]], assuming that K_2SO_4 is [[diss|completely dissociated]]. ([[rr|R = 0.082 L atm K^{−1} mol^{−1}]], Molar mass of K_2SO_4 = [[mm|174 g mol^{−1}]]) (2)"
+   },
+   {
+    "text": "(iii) When [[ws|25.6 g]] of sulphur was dissolved in [[wb|1000 g of benzene]], the freezing point was [[dt|lowered by 0.512 K]]. Calculate the [[mf|molecular formula of sulphur (S_x)]]. (K_f for benzene = [[kf|5.12 K kg mol^{−1}]], Atomic mass of sulphur = [[am|32 g mol^{−1}]]) (2)"
+   }
+  ]
+ },
+ "hook": {
+  "title": "Class 12 · Solutions · 5 marks",
+  "text": "Neha's copy of this question loses marks on two small slips. Can you catch them before the examiner does?"
+ },
+ "intro": [
+  {
+   "hi": "Ye 5 marks ka question hai, teen parts, aur do small galtiyon par marks kat jaate hain.",
+   "dev": "ये फ़ाइव मार्क्स का क्वेश्चन है, तीन पार्ट्स, और दो स्मॉल ग़लतियों पर मार्क्स कट जाते हैं।",
+   "en": "This is a 5-mark question in three parts, and two small slips cost marks."
+  },
+  {
+   "hi": "Aaj pehle tum examiner bano, aur wo galtiyan pakdo.",
+   "dev": "आज पहले तुम एग्ज़ामिनर बनो, और वो ग़लतियाँ पकड़ो।",
+   "en": "Today you are the examiner first: catch those slips."
+  }
+ ],
+ "figures": {
+  "dimer": "<svg viewBox=\"0 0 400 196\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two ethanoic acid molecules in benzene facing each other, held by two hydrogen bonds\"><defs><linearGradient id=\"dmr-shoe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FBE9A8\"/><stop offset=\".55\" stop-color=\"#F3CC55\"/><stop offset=\"1\" stop-color=\"#DBA520\"/></linearGradient></defs><g data-p=\"m1\"><text class=\"lb t1\" x=\"118\" y=\"68.5\" text-anchor=\"middle\">C</text><path class=\"ln s1\" d=\"M107.5 62L77.5 62\"/><text class=\"lb t1\" x=\"73.5\" y=\"68.5\" text-anchor=\"end\">CH<tspan dy=\"5\" style=\"font-size:15px\">3</tspan></text><path class=\"ln s1\" d=\"M123.1 52.5L145 28.1\"/><path class=\"ln s1\" d=\"M127 55.9L148.9 31.5\"/><text class=\"lb t1\" x=\"154\" y=\"28.5\" text-anchor=\"middle\">O</text><path class=\"ln s1\" d=\"M125 69.8L147 94.2\"/><text class=\"lb t1\" x=\"154\" y=\"108.5\" text-anchor=\"middle\">O</text><path class=\"ln s1\" d=\"M163 102L177 102\"/><text class=\"lb t1\" x=\"185\" y=\"108.5\" text-anchor=\"middle\">H</text></g><g data-p=\"m2\"><text class=\"lb t2\" x=\"282\" y=\"68.5\" text-anchor=\"middle\">C</text><path class=\"ln s2\" d=\"M292.5 62L322.5 62\"/><text class=\"lb t2\" x=\"326.5\" y=\"68.5\" text-anchor=\"start\">CH<tspan dy=\"5\" style=\"font-size:15px\">3</tspan></text><path class=\"ln s2\" d=\"M276.9 71.5L255 95.9\"/><path class=\"ln s2\" d=\"M273 68.1L251.1 92.5\"/><text class=\"lb t2\" x=\"246\" y=\"108.5\" text-anchor=\"middle\">O</text><path class=\"ln s2\" d=\"M275 54.2L253 29.8\"/><text class=\"lb t2\" x=\"246\" y=\"28.5\" text-anchor=\"middle\">O</text><path class=\"ln s2\" d=\"M237 22L223 22\"/><text class=\"lb t2\" x=\"215\" y=\"28.5\" text-anchor=\"middle\">H</text></g><g data-p=\"hb\"><path class=\"ln s5\" style=\"stroke-width:3.4;stroke-dasharray:0.1 6.2\" d=\"M164.5 22L207 22\"/><path class=\"ln s5\" style=\"stroke-width:3.4;stroke-dasharray:0.1 6.2\" d=\"M235.5 102L193 102\"/></g><text data-p=\"lbl\" class=\"lb t3\" x=\"200\" y=\"136\" text-anchor=\"middle\">2 molecules → 1 particle</text><g data-p=\"pair\"><rect class=\"ln s3\" style=\"stroke-width:2;stroke-dasharray:5 4;fill:#DDF2E6;fill-opacity:.55\" x=\"96\" y=\"147\" width=\"96\" height=\"40\" rx=\"12\"/><ellipse cx=\"124\" cy=\"180.4\" rx=\"20\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".16\"/><path class=\"ln s7\" style=\"stroke-width:2;fill:url(#dmr-shoe)\" d=\"M105.5 175V159Q105.5 154 110 154Q113.5 154 115 156.4Q117 158.6 120 157L133 165.5Q141 167.6 141 175Z\"/><path d=\"M132.5 165.6Q130 170 132 175H141Q141 167.8 133.4 165.8Z\" fill=\"#FFFDF6\" stroke=\"#B8860B\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M105.5 163H110V169H105.5\" fill=\"#FFFDF6\" stroke=\"#B8860B\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M112 171Q119 164 128 171.5\" fill=\"none\" stroke=\"#FFFDF6\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M119.4 159.6l3.4 -3.6M123 162l3.4 -3.6M126.6 164.4l3.4 -3.6\" fill=\"none\" stroke=\"#B8860B\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M119.4 159.6l3.4 -3.6M123 162l3.4 -3.6M126.6 164.4l3.4 -3.6\" fill=\"none\" stroke=\"#FFFDF6\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><path class=\"ln s7\" style=\"stroke-width:2;fill:#FFFDF6\" d=\"M104 174.5H142V177.5Q142 180 139.5 180H106.5Q104 180 104 177.5Z\"/><path d=\"M107 177.3H139\" fill=\"none\" stroke=\"#B8860B\" stroke-width=\"1\" stroke-dasharray=\"1.6 2.4\" opacity=\".8\"/><ellipse cx=\"166\" cy=\"180.4\" rx=\"20\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".16\"/><path class=\"ln s7\" style=\"stroke-width:2;fill:url(#dmr-shoe)\" d=\"M147.5 175V159Q147.5 154 152 154Q155.5 154 157 156.4Q159 158.6 162 157L175 165.5Q183 167.6 183 175Z\"/><path d=\"M174.5 165.6Q172 170 174 175H183Q183 167.8 175.4 165.8Z\" fill=\"#FFFDF6\" stroke=\"#B8860B\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M147.5 163H152V169H147.5\" fill=\"#FFFDF6\" stroke=\"#B8860B\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M154 171Q161 164 170 171.5\" fill=\"none\" stroke=\"#FFFDF6\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M161.4 159.6l3.4 -3.6M165 162l3.4 -3.6M168.6 164.4l3.4 -3.6\" fill=\"none\" stroke=\"#B8860B\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M161.4 159.6l3.4 -3.6M165 162l3.4 -3.6M168.6 164.4l3.4 -3.6\" fill=\"none\" stroke=\"#FFFDF6\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><path class=\"ln s7\" style=\"stroke-width:2;fill:#FFFDF6\" d=\"M146 174.5H184V177.5Q184 180 181.5 180H148.5Q146 180 146 177.5Z\"/><path d=\"M149 177.3H181\" fill=\"none\" stroke=\"#B8860B\" stroke-width=\"1\" stroke-dasharray=\"1.6 2.4\" opacity=\".8\"/><text class=\"lb t3\" x=\"204\" y=\"174\">2 shoes → 1 pair</text></g></svg>",
+  "bench": "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three vessels on a lab bench: ethanoic acid in benzene, K2SO4 in 2 L of water at 25 degrees Celsius, and sulphur in benzene whose freezing point drops by 0.512 K\"><defs><linearGradient id=\"bench-liq1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C9DFF1\"/><stop offset=\"1\" stop-color=\"#8DB7DB\"/></linearGradient><linearGradient id=\"bench-liq6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C4E7E6\"/><stop offset=\"1\" stop-color=\"#83C7C6\"/></linearGradient><linearGradient id=\"bench-liq7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FCF3CC\"/><stop offset=\"1\" stop-color=\"#F1D77E\"/></linearGradient><radialGradient id=\"bench-ball6\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.45\" stop-color=\"#D8F1F0\"/><stop offset=\"1\" stop-color=\"#7DC4C3\"/></radialGradient><radialGradient id=\"bench-ball7\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFF9D6\"/><stop offset=\"0.5\" stop-color=\"#FBE27A\"/><stop offset=\"1\" stop-color=\"#EDBE2F\"/></radialGradient><radialGradient id=\"bench-hg\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#F7A3AE\"/><stop offset=\"0.5\" stop-color=\"#C8384E\"/><stop offset=\"1\" stop-color=\"#8B334E\"/></radialGradient><linearGradient id=\"bench-wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F1D3A6\"/><stop offset=\"1\" stop-color=\"#E3B982\"/></linearGradient><linearGradient id=\"bench-wall\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3F8FC\"/><stop offset=\"1\" stop-color=\"#E4EEF7\"/></linearGradient><linearGradient id=\"bench-glass\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.5\" stop-color=\"#F2F8FC\"/><stop offset=\"1\" stop-color=\"#DCEAF4\"/></linearGradient></defs><g data-p=\"lab\" data-on=\"\"><rect x=\"4\" y=\"4\" width=\"392\" height=\"131\" rx=\"10\" fill=\"url(#bench-wall)\"/><path d=\"M48 6V131M92 6V131M136 6V131M180 6V131M224 6V131M268 6V131M312 6V131M356 6V131M6 40H394M6 76H394M6 112H394\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" opacity=\".9\"/><path d=\"M14 131H386L396 146H4Z\" fill=\"url(#bench-wood)\"/><path d=\"M34 135q22 -2.5 46 0M108 139q22 -2.5 46 0M182 135q22 -2.5 46 0M256 139q22 -2.5 46 0M330 135q22 -2.5 46 0\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1\" opacity=\".55\" stroke-linecap=\"round\"/><path d=\"M14 131H386\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" opacity=\".8\"/><path d=\"M4 146H396V150Q396 152 394 152H6Q4 152 4 150Z\" fill=\"#B98755\"/><path d=\"M4 146H396\" fill=\"none\" stroke=\"#826653\" stroke-width=\"1.2\"/></g><g data-p=\"v1\"><ellipse cx=\"72\" cy=\"141\" rx=\"52\" ry=\"4.2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M62 36V64L24 136Q22 140 28 140H112Q118 140 116 136L78 64V36Z\" fill=\"url(#bench-glass)\" opacity=\".7\"/><path d=\"M45 100L26 136Q24 138 29 138H111Q116 138 114 136L95 100Z\" fill=\"url(#bench-liq6)\"/><ellipse cx=\"70\" cy=\"100\" rx=\"25\" ry=\"3\" fill=\"#EAF7F7\" stroke=\"#7AC0C0\" stroke-width=\"1.1\"/><path d=\"M60.6 78L38.4 122\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M66 44V60\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M82.4 80h-8M88.8 92h-5M95.1 104h-8M101.4 116h-5M107.8 128h-8\" fill=\"none\" stroke=\"#126F79\" stroke-width=\"1.1\" opacity=\".6\" stroke-linecap=\"round\"/><path class=\"ln\" style=\"stroke-width:2.2\" d=\"M62 38V64L24 136Q22 140 28 140H112Q118 140 116 136L78 64V38\"/><rect class=\"ln\" style=\"stroke-width:2;fill:#F4F9FC\" x=\"59\" y=\"33\" width=\"22\" height=\"6\" rx=\"3\"/><circle cx=\"52\" cy=\"120\" r=\"3.6\" fill=\"url(#bench-ball6)\" stroke=\"#0E8C8C\" stroke-width=\"1.5\"/><circle cx=\"70\" cy=\"128\" r=\"3.6\" fill=\"url(#bench-ball6)\" stroke=\"#0E8C8C\" stroke-width=\"1.5\"/><circle cx=\"88\" cy=\"116\" r=\"3.6\" fill=\"url(#bench-ball6)\" stroke=\"#0E8C8C\" stroke-width=\"1.5\"/><text class=\"lb sm t6\" x=\"70\" y=\"170\" text-anchor=\"middle\">(i) ethanoic acid</text><text class=\"lb sm t6\" x=\"70\" y=\"188\" text-anchor=\"middle\">in benzene</text></g><g data-p=\"v2\"><ellipse cx=\"202\" cy=\"141\" rx=\"56\" ry=\"4.2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M150 42V131Q150 140 159 140H241Q250 140 250 131V42Z\" fill=\"url(#bench-glass)\" opacity=\".7\"/><path d=\"M152 66V131Q152 138 159 138H241Q248 138 248 131V66Z\" fill=\"url(#bench-liq1)\"/><ellipse cx=\"200\" cy=\"66\" rx=\"48\" ry=\"3.2\" fill=\"#ECF4FB\" stroke=\"#84B0D5\" stroke-width=\"1.1\"/><path d=\"M157 51V120\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M163 57V72\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".8\"/><ellipse class=\"ln thin\" cx=\"200\" cy=\"39\" rx=\"53.5\" ry=\"2.8\" style=\"fill:#FFFFFF;fill-opacity:.6\"/><path class=\"ln\" style=\"stroke-width:2.2\" d=\"M145 37Q150 38 150 44V131Q150 140 159 140H241Q250 140 250 131V44Q250 38 254 38\"/><path d=\"M160 133l4 -4.5l5 1.5l1 4l-4 3.5l-5 -1Z\" fill=\"#F2EBF9\" stroke=\"#7A4FB0\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M172 135l4 -4.5l5 1.5l1 4l-4 3.5l-5 -1Z\" fill=\"#F2EBF9\" stroke=\"#7A4FB0\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M214 134l4 -4.5l5 1.5l1 4l-4 3.5l-5 -1Z\" fill=\"#F2EBF9\" stroke=\"#7A4FB0\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path class=\"ln s1 thin\" d=\"M152 66H164\"/><text class=\"lb t1\" x=\"166\" y=\"90\" text-anchor=\"start\">2 litres</text><text class=\"lb t5\" x=\"192\" y=\"122\" text-anchor=\"middle\">K<tspan dy=\"5\" style=\"font-size:15px\">2</tspan><tspan dy=\"-5\">​</tspan>SO<tspan dy=\"5\" style=\"font-size:15px\">4</tspan><tspan dy=\"-5\">​</tspan></text><text class=\"lb sm t5\" x=\"200\" y=\"170\" text-anchor=\"middle\">(ii) K<tspan dy=\"5\" style=\"font-size:15px\">2</tspan><tspan dy=\"-5\">​</tspan>SO<tspan dy=\"5\" style=\"font-size:15px\">4</tspan><tspan dy=\"-5\">​</tspan></text><text class=\"lb sm t1\" x=\"200\" y=\"188\" text-anchor=\"middle\">in water</text></g><g data-p=\"temp\"><path class=\"ln\" style=\"stroke-width:1.6;fill:#FDFEFF\" d=\"M230.5 33.5A3.5 3.5 0 0 1 237.5 33.5V117.9A7 7 0 1 1 230.5 117.9Z\"/><circle cx=\"234\" cy=\"124\" r=\"5.2\" fill=\"url(#bench-hg)\"/><path d=\"M234 120V58\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M237.5 40h-3.4M237.5 47h-2.2M237.5 54h-3.4M237.5 61h-2.2M237.5 68h-3.4M237.5 75h-2.2M237.5 82h-3.4M237.5 89h-2.2M237.5 96h-3.4M237.5 103h-2.2\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\".9\" opacity=\".75\"/><circle cx=\"232\" cy=\"121.8\" r=\"1.5\" fill=\"#FFFFFF\" opacity=\".85\"/><text class=\"lb t4\" x=\"234\" y=\"22\" text-anchor=\"middle\">25 °C</text></g><g data-p=\"v3\"><ellipse cx=\"332\" cy=\"141\" rx=\"46\" ry=\"4.2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M290 42V131Q290 140 299 140H361Q370 140 370 131V42Z\" fill=\"url(#bench-glass)\" opacity=\".7\"/><path d=\"M292 80V131Q292 138 299 138H361Q368 138 368 131V80Z\" fill=\"url(#bench-liq7)\"/><ellipse cx=\"330\" cy=\"80\" rx=\"38\" ry=\"3.2\" fill=\"#FDF7E5\" stroke=\"#D8BC79\" stroke-width=\"1.1\"/><path d=\"M297 51V120\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M303 57V72\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".8\"/><ellipse class=\"ln thin\" cx=\"330\" cy=\"39\" rx=\"43.5\" ry=\"2.8\" style=\"fill:#FFFFFF;fill-opacity:.6\"/><path class=\"ln\" style=\"stroke-width:2.2\" d=\"M285 37Q290 38 290 44V131Q290 140 299 140H361Q370 140 370 131V44Q370 38 374 38\"/><circle cx=\"304\" cy=\"122\" r=\"3.5\" fill=\"url(#bench-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"318\" cy=\"106\" r=\"3.5\" fill=\"url(#bench-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"326\" cy=\"128\" r=\"3.5\" fill=\"url(#bench-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"310\" cy=\"133\" r=\"3.5\" fill=\"url(#bench-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><text class=\"lb sm t7\" x=\"330\" y=\"170\" text-anchor=\"middle\">(iii) sulphur</text><text class=\"lb sm t7\" x=\"330\" y=\"188\" text-anchor=\"middle\">in benzene</text></g><g data-p=\"drop\"><path class=\"ln\" style=\"stroke-width:1.6;fill:#FDFEFF\" d=\"M348.5 33.5A3.5 3.5 0 0 1 355.5 33.5V117.9A7 7 0 1 1 348.5 117.9Z\"/><circle cx=\"352\" cy=\"124\" r=\"5.2\" fill=\"url(#bench-hg)\"/><path d=\"M352 120V92\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M355.5 40h-3.4M355.5 47h-2.2M355.5 54h-3.4M355.5 61h-2.2M355.5 68h-3.4M355.5 75h-2.2M355.5 82h-3.4M355.5 89h-2.2M355.5 96h-3.4M355.5 103h-2.2\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\".9\" opacity=\".75\"/><circle cx=\"350\" cy=\"121.8\" r=\"1.5\" fill=\"#FFFFFF\" opacity=\".85\"/><path class=\"ln s4\" style=\"stroke-width:3\" d=\"M336 10V28M330 21L336 29L342 21\"/><text class=\"lb t4\" x=\"326\" y=\"22\" text-anchor=\"end\">0.512 K</text></g></svg>",
+  "ions": "<svg viewBox=\"0 0 400 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A beaker of 2 L of K2SO4 solution on a lab bench; one K2SO4 gives two K+ ions and one sulphate ion\"><defs><linearGradient id=\"ions-liq1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C9DFF1\"/><stop offset=\"1\" stop-color=\"#8DB7DB\"/></linearGradient><radialGradient id=\"ions-ball2\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.45\" stop-color=\"#FDEBD3\"/><stop offset=\"1\" stop-color=\"#EDB777\"/></radialGradient><radialGradient id=\"ions-ball3\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.45\" stop-color=\"#DDF2E6\"/><stop offset=\"1\" stop-color=\"#87C4A7\"/></radialGradient><radialGradient id=\"ions-hg\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#F7A3AE\"/><stop offset=\"0.5\" stop-color=\"#C8384E\"/><stop offset=\"1\" stop-color=\"#8B334E\"/></radialGradient><linearGradient id=\"ions-wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F1D3A6\"/><stop offset=\"1\" stop-color=\"#E3B982\"/></linearGradient><linearGradient id=\"ions-wall\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3F8FC\"/><stop offset=\"1\" stop-color=\"#E4EEF7\"/></linearGradient><linearGradient id=\"ions-glass\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.5\" stop-color=\"#F2F8FC\"/><stop offset=\"1\" stop-color=\"#DCEAF4\"/></linearGradient><linearGradient id=\"ions-cry\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F0E9F9\"/><stop offset=\"1\" stop-color=\"#BEA8DB\"/></linearGradient></defs><g data-p=\"lab\" data-on=\"\"><rect x=\"4\" y=\"4\" width=\"392\" height=\"151\" rx=\"10\" fill=\"url(#ions-wall)\"/><path d=\"M48 6V151M92 6V151M136 6V151M180 6V151M224 6V151M268 6V151M312 6V151M356 6V151M6 40H394M6 76H394M6 112H394\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" opacity=\".9\"/><path d=\"M14 151H386L396 166H4Z\" fill=\"url(#ions-wood)\"/><path d=\"M34 155q22 -2.5 46 0M108 159q22 -2.5 46 0M182 155q22 -2.5 46 0M256 159q22 -2.5 46 0M330 155q22 -2.5 46 0\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1\" opacity=\".55\" stroke-linecap=\"round\"/><path d=\"M14 151H386\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" opacity=\".8\"/><path d=\"M4 166H396V170Q396 172 394 172H6Q4 172 4 170Z\" fill=\"#B98755\"/><path d=\"M4 166H396\" fill=\"none\" stroke=\"#826653\" stroke-width=\"1.2\"/></g><g data-p=\"bk\"><ellipse cx=\"122\" cy=\"161\" rx=\"96\" ry=\"4.2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M30 32V151Q30 160 39 160H201Q210 160 210 151V32Z\" fill=\"url(#ions-glass)\" opacity=\".7\"/><path d=\"M32 58V151Q32 158 39 158H201Q208 158 208 151V58Z\" fill=\"url(#ions-liq1)\"/><ellipse cx=\"120\" cy=\"58\" rx=\"88\" ry=\"3.2\" fill=\"#ECF4FB\" stroke=\"#84B0D5\" stroke-width=\"1.1\"/><path d=\"M37 41V140\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M43 47V62\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".8\"/><ellipse class=\"ln thin\" cx=\"120\" cy=\"29\" rx=\"93.5\" ry=\"2.8\" style=\"fill:#FFFFFF;fill-opacity:.6\"/><path class=\"ln\" style=\"stroke-width:2.2\" d=\"M25 27Q30 28 30 34V151Q30 160 39 160H201Q210 160 210 151V34Q210 28 214 28\"/></g><g data-p=\"vol\" data-pick=\"vol\"><path class=\"ln s1\" d=\"M32 58H48\"/><text class=\"lb t1\" x=\"42\" y=\"50\" text-anchor=\"start\">2 litres</text><rect x=\"32\" y=\"28\" width=\"86\" height=\"36\" fill=\"transparent\"/></g><g data-p=\"salt\"><path class=\"dep\" d=\"M78 117L91 98L149 98L162 117L149 136L91 136Z\" fill=\"url(#ions-cry)\"/><path d=\"M91 98L149 98L144 104L96 104Z\" fill=\"#FFFFFF\" opacity=\".7\"/><path d=\"M149 136L91 136L96 130L144 130Z\" fill=\"#7A4FB0\" opacity=\".22\"/><path d=\"M87 117L96 104L144 104L153 117L144 130L96 130Z\" fill=\"#F6F2FB\"/><path class=\"ln thin s5\" style=\"stroke-width:1.2\" d=\"M87 117L96 104L144 104L153 117L144 130L96 130ZM78 117L87 117M91 98L96 104M149 98L144 104M162 117L153 117M149 136L144 130M91 136L96 130\"/><path class=\"ln s5\" style=\"stroke-width:2.2\" d=\"M78 117L91 98L149 98L162 117L149 136L91 136Z\"/><text class=\"lb t5\" x=\"120\" y=\"123\" text-anchor=\"middle\">K<tspan dy=\"5\" style=\"font-size:15px\">2</tspan><tspan dy=\"-5\">​</tspan>SO<tspan dy=\"5\" style=\"font-size:15px\">4</tspan><tspan dy=\"-5\">​</tspan></text></g><g data-p=\"ions\" data-pick=\"ions\"><ellipse cx=\"71.5\" cy=\"104\" rx=\"13.6\" ry=\"3\" fill=\"#1B2A4E\" opacity=\".12\"/><circle class=\"ln s2\" style=\"stroke-width:2.2;fill:url(#ions-ball2)\" cx=\"70\" cy=\"88\" r=\"17\"/><path d=\"M60.6 82Q62.4 76.4 68.3 75.8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text class=\"lb t2\" x=\"67\" y=\"94\" text-anchor=\"middle\">K<tspan dy=\"-8\" style=\"font-size:15px\">+</tspan><tspan dy=\"8\">​</tspan></text><ellipse cx=\"151.5\" cy=\"104\" rx=\"13.6\" ry=\"3\" fill=\"#1B2A4E\" opacity=\".12\"/><circle class=\"ln s2\" style=\"stroke-width:2.2;fill:url(#ions-ball2)\" cx=\"150\" cy=\"88\" r=\"17\"/><path d=\"M140.7 82Q142.3 76.4 148.3 75.8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text class=\"lb t2\" x=\"147\" y=\"94\" text-anchor=\"middle\">K<tspan dy=\"-8\" style=\"font-size:15px\">+</tspan><tspan dy=\"8\">​</tspan></text><ellipse cx=\"111.5\" cy=\"153\" rx=\"22.4\" ry=\"3\" fill=\"#1B2A4E\" opacity=\".12\"/><circle class=\"ln s3\" style=\"stroke-width:2.2;fill:url(#ions-ball3)\" cx=\"110\" cy=\"126\" r=\"28\"/><path d=\"M94.6 116.2Q97.4 107 107.2 105.8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3.9\" stroke-linecap=\"round\"/><text class=\"lb t3\" x=\"106\" y=\"132\" text-anchor=\"middle\">SO<tspan dy=\"5\" style=\"font-size:15px\">4</tspan><tspan dy=\"-5\">​</tspan><tspan dy=\"-8\" style=\"font-size:15px\">2−</tspan><tspan dy=\"8\">​</tspan></text><rect x=\"50\" y=\"68\" width=\"122\" height=\"88\" fill=\"transparent\"/></g><g data-p=\"th\"><path class=\"ln\" style=\"stroke-width:1.6;fill:#FDFEFF\" d=\"M186.5 19.5A3.5 3.5 0 0 1 193.5 19.5V137.9A7 7 0 1 1 186.5 137.9Z\"/><circle cx=\"190\" cy=\"144\" r=\"5.2\" fill=\"url(#ions-hg)\"/><path d=\"M190 140V44\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M193.5 26h-3.4M193.5 33h-2.2M193.5 40h-3.4M193.5 47h-2.2M193.5 54h-3.4M193.5 61h-2.2M193.5 68h-3.4M193.5 75h-2.2M193.5 82h-3.4M193.5 89h-2.2M193.5 96h-3.4M193.5 103h-2.2M193.5 110h-3.4M193.5 117h-2.2M193.5 124h-3.4\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\".9\" opacity=\".75\"/><circle cx=\"188\" cy=\"141.8\" r=\"1.5\" fill=\"#FFFFFF\" opacity=\".85\"/></g><g data-p=\"tC\" data-pick=\"temp\"><text class=\"lb t4\" x=\"222\" y=\"44\" text-anchor=\"start\">25 °C</text><rect x=\"176\" y=\"14\" width=\"96\" height=\"44\" fill=\"transparent\"/></g><g data-p=\"tK\" data-pick=\"temp\"><text class=\"lb t4\" x=\"222\" y=\"44\" text-anchor=\"start\">298 K</text><rect x=\"176\" y=\"14\" width=\"96\" height=\"44\" fill=\"transparent\"/></g><g data-p=\"lbl\"><text class=\"lb t3\" x=\"232\" y=\"112\" text-anchor=\"start\">3 particles</text><text class=\"lb t3\" x=\"232\" y=\"144\" text-anchor=\"start\">i = 3</text></g></svg>",
+  "s8": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sulphur in benzene on a lab bench; one sulphur molecule under a lens: a ring of eight atoms of 32 each, 256 in all\"><defs><linearGradient id=\"s8-liq7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FCF3CC\"/><stop offset=\"1\" stop-color=\"#F1D77E\"/></linearGradient><radialGradient id=\"s8-ball7\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFF9D6\"/><stop offset=\"0.5\" stop-color=\"#FBE27A\"/><stop offset=\"1\" stop-color=\"#EDBE2F\"/></radialGradient><radialGradient id=\"s8-hg\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#F7A3AE\"/><stop offset=\"0.5\" stop-color=\"#C8384E\"/><stop offset=\"1\" stop-color=\"#8B334E\"/></radialGradient><linearGradient id=\"s8-wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F1D3A6\"/><stop offset=\"1\" stop-color=\"#E3B982\"/></linearGradient><linearGradient id=\"s8-wall\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3F8FC\"/><stop offset=\"1\" stop-color=\"#E4EEF7\"/></linearGradient><linearGradient id=\"s8-glass\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.5\" stop-color=\"#F2F8FC\"/><stop offset=\"1\" stop-color=\"#DCEAF4\"/></linearGradient><radialGradient id=\"s8-lens\" cx=\"0.5\" cy=\"0.45\" r=\"0.62\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"0.7\" stop-color=\"#FFFBEA\"/><stop offset=\"1\" stop-color=\"#FBF0CF\"/></radialGradient><radialGradient id=\"s8-S\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFF9D6\"/><stop offset=\"0.5\" stop-color=\"#FBE27A\"/><stop offset=\"1\" stop-color=\"#EDBE2F\"/></radialGradient></defs><g data-p=\"lab\" data-on=\"\"><rect x=\"4\" y=\"4\" width=\"392\" height=\"132\" rx=\"10\" fill=\"url(#s8-wall)\"/><path d=\"M48 6V132M92 6V132M136 6V132M180 6V132M224 6V132M268 6V132M312 6V132M356 6V132M6 40H394M6 76H394M6 112H394\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" opacity=\".9\"/><path d=\"M14 132H386L396 144H4Z\" fill=\"url(#s8-wood)\"/><path d=\"M34 136q22 -2.5 46 0M108 140q22 -2.5 46 0M182 136q22 -2.5 46 0M256 140q22 -2.5 46 0M330 136q22 -2.5 46 0\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1\" opacity=\".55\" stroke-linecap=\"round\"/><path d=\"M14 132H386\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.4\" opacity=\".8\"/><path d=\"M4 144H396V146Q396 148 394 148H6Q4 148 4 146Z\" fill=\"#B98755\"/><path d=\"M4 144H396\" fill=\"none\" stroke=\"#826653\" stroke-width=\"1.2\"/></g><g data-p=\"bk3\"><ellipse cx=\"59\" cy=\"141\" rx=\"45\" ry=\"4.2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M18 42V131Q18 140 27 140H87Q96 140 96 131V42Z\" fill=\"url(#s8-glass)\" opacity=\".7\"/><path d=\"M20 74V131Q20 138 27 138H87Q94 138 94 131V74Z\" fill=\"url(#s8-liq7)\"/><ellipse cx=\"57\" cy=\"74\" rx=\"37\" ry=\"3.2\" fill=\"#FDF7E5\" stroke=\"#D8BC79\" stroke-width=\"1.1\"/><path d=\"M25 51V120\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M31 57V72\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".8\"/><ellipse class=\"ln thin\" cx=\"57\" cy=\"39\" rx=\"42.5\" ry=\"2.8\" style=\"fill:#FFFFFF;fill-opacity:.6\"/><path class=\"ln\" style=\"stroke-width:2.2\" d=\"M13 37Q18 38 18 44V131Q18 140 27 140H87Q96 140 96 131V44Q96 38 100 38\"/><circle cx=\"34\" cy=\"122\" r=\"3.5\" fill=\"url(#s8-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"102\" r=\"3.5\" fill=\"url(#s8-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"129\" r=\"3.5\" fill=\"url(#s8-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"42\" cy=\"133\" r=\"3.5\" fill=\"url(#s8-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"110\" r=\"3.5\" fill=\"url(#s8-ball7)\" stroke=\"#B8860B\" stroke-width=\"1.5\"/></g><g data-p=\"drop\"><path class=\"ln\" style=\"stroke-width:1.6;fill:#FDFEFF\" d=\"M80.5 33.5A3.5 3.5 0 0 1 87.5 33.5V117.9A7 7 0 1 1 80.5 117.9Z\"/><circle cx=\"84\" cy=\"124\" r=\"5.2\" fill=\"url(#s8-hg)\"/><path d=\"M84 120V92\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M87.5 40h-3.4M87.5 47h-2.2M87.5 54h-3.4M87.5 61h-2.2M87.5 68h-3.4M87.5 75h-2.2M87.5 82h-3.4M87.5 89h-2.2M87.5 96h-3.4M87.5 103h-2.2\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\".9\" opacity=\".75\"/><circle cx=\"82\" cy=\"121.8\" r=\"1.5\" fill=\"#FFFFFF\" opacity=\".85\"/><path class=\"ln s4\" style=\"stroke-width:3\" d=\"M108 10V28M102 21L108 29L114 21\"/><text class=\"lb t4\" x=\"118\" y=\"22\" text-anchor=\"start\">0.512 K</text></g><g data-p=\"zoom\"><path d=\"M73 104L150 52L150 122L73 116Z\" fill=\"#F3D56A\" opacity=\".22\"/><path class=\"ln thin dash s7\" d=\"M73 104L150 52M73 116L150 122\"/><circle class=\"ln s7\" style=\"stroke-width:2.2;fill:#FFFFFF;fill-opacity:.35\" cx=\"66\" cy=\"110\" r=\"9\"/><ellipse class=\"dep\" cx=\"235\" cy=\"86\" rx=\"88\" ry=\"64\" fill=\"url(#s8-lens)\"/><ellipse class=\"ln s7\" style=\"stroke-width:3\" cx=\"235\" cy=\"86\" rx=\"88\" ry=\"64\"/><ellipse cx=\"235\" cy=\"86\" rx=\"84\" ry=\"60\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" opacity=\".9\"/><path d=\"M165 64Q177 40 201 33\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3.4\" stroke-linecap=\"round\" opacity=\".95\"/></g><g data-p=\"q\"><text class=\"lb t7\" x=\"235\" y=\"93\" text-anchor=\"middle\">S<tspan dy=\"5\" style=\"font-size:15px\">x</tspan><tspan dy=\"-5\">​</tspan> = 256</text></g><g data-p=\"ring\"><path d=\"M235 41.7L278.8 61.5\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M235 40.7L278.8 60.5\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M278.8 61.5L297 82\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M278.8 60.5L297 81\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M191.2 61.5L235 41.7\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M191.2 60.5L235 40.7\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M297 82L278.8 118.5\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M297 81L278.8 117.5\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M173 82L191.2 61.5\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M173 81L191.2 60.5\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M278.8 118.5L235 122.3\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M278.8 117.5L235 121.3\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M191.2 118.5L173 82\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M191.2 117.5L173 81\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M235 122.3L191.2 118.5\" fill=\"none\" stroke=\"#A07815\" stroke-width=\"6.4\" stroke-linecap=\"round\"/><path d=\"M235 121.3L191.2 117.5\" fill=\"none\" stroke=\"#F3D56A\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g><g data-p=\"atoms\"><ellipse cx=\"236.5\" cy=\"51.7\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"235\" cy=\"41.7\" r=\"11\"/><path d=\"M228.6 38.1Q230 34.3 234 33.7\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"235\" y=\"47.2\" text-anchor=\"middle\">S</text><ellipse cx=\"280.3\" cy=\"71.5\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"278.8\" cy=\"61.5\" r=\"11\"/><path d=\"M272.4 57.9Q273.8 54.1 277.8 53.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"278.8\" y=\"67\" text-anchor=\"middle\">S</text><ellipse cx=\"192.7\" cy=\"71.5\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"191.2\" cy=\"61.5\" r=\"11\"/><path d=\"M184.8 57.9Q186.2 54.1 190.2 53.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"191.2\" y=\"67\" text-anchor=\"middle\">S</text><ellipse cx=\"298.5\" cy=\"92\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"297\" cy=\"82\" r=\"11\"/><path d=\"M290.6 78.4Q292 74.6 296 74\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"297\" y=\"87.5\" text-anchor=\"middle\">S</text><ellipse cx=\"174.5\" cy=\"92\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"173\" cy=\"82\" r=\"11\"/><path d=\"M166.6 78.4Q168 74.6 172 74\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"173\" y=\"87.5\" text-anchor=\"middle\">S</text><ellipse cx=\"280.3\" cy=\"128.5\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"278.8\" cy=\"118.5\" r=\"11\"/><path d=\"M272.4 114.9Q273.8 111.1 277.8 110.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"278.8\" y=\"124\" text-anchor=\"middle\">S</text><ellipse cx=\"192.7\" cy=\"128.5\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"191.2\" cy=\"118.5\" r=\"11\"/><path d=\"M184.8 114.9Q186.2 111.1 190.2 110.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"191.2\" y=\"124\" text-anchor=\"middle\">S</text><ellipse cx=\"236.5\" cy=\"132.3\" rx=\"9\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><circle class=\"ln s7\" style=\"stroke-width:2;fill:url(#s8-S)\" cx=\"235\" cy=\"122.3\" r=\"11\"/><path d=\"M228.6 118.7Q230 114.9 234 114.3\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text class=\"lb sm\" x=\"235\" y=\"127.8\" text-anchor=\"middle\">S</text></g><g data-p=\"lbl\"><text class=\"lb t3\" x=\"235\" y=\"168\" text-anchor=\"middle\">8 × 32 = 256 : S<tspan dy=\"5\" style=\"font-size:15px\">8</tspan><tspan dy=\"-5\">​</tspan></text></g></svg>"
+ },
+ "parts": [
+  {
+   "key": "i",
+   "label": "(i)",
+   "title": "Why i is close to 0.5",
+   "marks": 1
+  },
+  {
+   "key": "ii",
+   "label": "(ii)",
+   "title": "Osmotic pressure of the solution",
+   "marks": 2
+  },
+  {
+   "key": "iii",
+   "label": "(iii)",
+   "title": "Molecular formula of sulphur",
+   "marks": 2
+  }
+ ],
+ "sections": [
+  {
+   "id": "read",
+   "title": "Three vessels, one copy",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Three vessels",
+     "say": [
+      {
+       "hi": "Teen bartan dekho: benzene me ethanoic acid, aur 2 litre K_2SO_4 solution, 25 degree Celsius par.",
+       "dev": "तीन बर्तन देखो, बेंज़ीन में एथेनोइक एसिड, और टू लीटर के टू एस ओ फ़ोर सॉल्यूशन, ट्वेंटी फ़ाइव डिग्री सेल्सियस पर।",
+       "en": "Look at three vessels: ethanoic acid in benzene, and 2 litres of K_2SO_4 solution at 25 degrees Celsius."
+      },
+      {
+       "hi": "Teesre me sulphur benzene me ghula hai, aur freezing point 0.512 K gir gaya.",
+       "dev": "तीसरे में सल्फ़र बेंज़ीन में घुला है, और फ़्रीज़िंग पॉइंट, ज़ीरो पॉइंट फ़ाइव वन टू केल्विन गिर गया।",
+       "en": "In the third, sulphur is dissolved in benzene, and the freezing point dropped by 0.512 K."
+      },
+      {
+       "hi": "Ek student, Neha, ne teeno parts solve kiye, par examiner ne kuch lines kaat di.",
+       "dev": "एक स्टूडेंट, नेहा, ने तीनों पार्ट्स सॉल्व किए, पर एग्ज़ामिनर ने कुछ लाइन्स काट दीं।",
+       "en": "A student, Neha, solved all three parts, but the examiner struck out some lines."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "bench",
+       "at": 0,
+       "size": "s"
+      },
+      {
+       "type": "question",
+       "at": 0.05,
+       "label": "CBQ · Teachers' bank"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "v1"
+       ],
+       "at": 0.2
+      },
+      {
+       "type": "show",
+       "ids": [
+        "v2"
+       ],
+       "at": 0.5
+      },
+      {
+       "type": "mark",
+       "target": "vol",
+       "style": "underline",
+       "at": 0.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "temp"
+       ],
+       "at": 0.82
+      },
+      {
+       "type": "mark",
+       "target": "temp",
+       "style": "circle",
+       "at": 0.9
+      },
+      {
+       "type": "show",
+       "ids": [
+        "v3"
+       ],
+       "at": 1.2
+      },
+      {
+       "type": "show",
+       "ids": [
+        "drop"
+       ],
+       "at": 1.65
+      },
+      {
+       "type": "mark",
+       "target": "dt",
+       "style": "underline",
+       "at": 1.75
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "v1",
+        "v2",
+        "v3"
+       ],
+       "at": 2.3
+      }
+     ]
+    },
+    {
+     "id": "s01b",
+     "title": "Neha's copy",
+     "say": [
+      {
+       "hi": "Ye rahi Neha ki copy ki chaar lines: kaun si sahi hai, aur kaun si galat?",
+       "dev": "ये रही नेहा की कॉपी की चार लाइन्स, कौन सी सही है, और कौन सी ग़लत?",
+       "en": "Here are four lines from Neha's copy: which are right, and which are wrong?"
+      }
+     ],
+     "board": [
+      {
+       "type": "copy",
+       "who": "Neha",
+       "at": 0.3,
+       "lines": [
+        "(ii) T = 25 °C = 298 K",
+        "(ii) C = {2.32 × 10^{−2}/174} mol L^{−1}",
+        "(iii) ΔT_f = 0.512 + 273 K",
+        "(iii) K_f = 5.12 K kg mol^{−1}"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "examine",
+      "device": "be-the-examiner",
+      "prompt": "Mark each line of Neha's copy",
+      "xp": 10,
+      "lines": [
+       {
+        "ok": true,
+        "say": [
+         {
+          "hi": "25 me 273 jodo to kitna aata hai, check karo, phir socho.",
+          "dev": "ट्वेंटी फ़ाइव में टू सेवेंटी थ्री जोड़ो तो कितना आता है, चेक करो, फिर सोचो।",
+          "en": "Add 273 to 25 and check what you get, then think again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "C per litre hota hai, aur question me 2 L of solution likha hai, phir socho.",
+          "dev": "सी पर लीटर होता है, और क्वेश्चन में टू लीटर ऑफ़ सॉल्यूशन लिखा है, फिर सोचो।",
+          "en": "C is per litre, and the question says 2 L of solution; think again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Lowered by 0.512 K ek drop hai, temperature nahi, phir socho.",
+          "dev": "लोअर्ड बाय ज़ीरो पॉइंट फ़ाइव वन टू केल्विन एक ड्रॉप है, टेम्परेचर नहीं, फिर सोचो।",
+          "en": "Lowered by 0.512 K is a drop, not a temperature; think again."
+         }
+        ]
+       },
+       {
+        "ok": true,
+        "say": [
+         {
+          "hi": "K_f ki value question me dekho, phir socho.",
+          "dev": "के एफ़ की वैल्यू क्वेश्चन में देखो, फिर सोचो।",
+          "en": "Look at the value of K_f in the question, then think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Zabardast, dono galat lines pakdi!",
+        "dev": "ज़बरदस्त, दोनों ग़लत लाइन्स पकड़ीं!",
+        "en": "Great, you caught both wrong lines!"
+       },
+       {
+        "hi": "Kyun galat hain, wo apni copy likhte waqt tum khud dekhoge.",
+        "dev": "क्यों ग़लत हैं, वो अपनी कॉपी लिखते वक़्त तुम ख़ुद देखोगे।",
+        "en": "You’ll see for yourself why they’re wrong as we write the copy."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har line ko question ke underline kiye words se milao.",
+        "dev": "हर लाइन को क्वेश्चन के अंडरलाइन किए वर्ड्स से मिलाओ।",
+        "en": "Match each line with the underlined words in the question."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "part": "i",
+   "title": "(i) Why close to 0.5?",
+   "scenes": [
+    {
+     "id": "s02",
+     "title": "What i counts",
+     "say": [
+      {
+       "hi": "Pehla flask: benzene me ethanoic acid, aur i aaya sirf 0.5.",
+       "dev": "पहला फ़्लास्क, बेंज़ीन में एथेनोइक एसिड, और आई आया सिर्फ़ ज़ीरो पॉइंट फ़ाइव।",
+       "en": "The first flask: ethanoic acid in benzene, and i came out at only 0.5."
+      },
+      {
+       "hi": "Yaad karo, i batata hai: solution me sach me jitne particles hain, divided by jitne particles se shuru kiya tha.",
+       "dev": "याद करो, आई बताता है, सॉल्यूशन में सच में जितने पार्टिकल्स हैं, डिवाइडेड बाय, जितने पार्टिकल्स से शुरू किया था।",
+       "en": "Recall what i tells us: the particles actually present in the solution, divided by the particles we started with."
+      },
+      {
+       "hi": "To i 0.5 ka simple matlab: particles aadhe reh gaye.",
+       "dev": "तो आई ज़ीरो पॉइंट फ़ाइव का सिंपल मतलब, पार्टिकल्स आधे रह गए।",
+       "en": "So an i of 0.5 simply means the particles became half."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "dimer",
+       "size": "s",
+       "at": 0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "m1"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "question",
+       "only": 0,
+       "at": 0
+      },
+      {
+       "type": "mark",
+       "target": "benz",
+       "style": "underline",
+       "at": 0.2
+      },
+      {
+       "type": "mark",
+       "target": "half",
+       "style": "underline",
+       "at": 0.45
+      },
+      {
+       "type": "mark",
+       "target": "expl",
+       "style": "highlight",
+       "at": 0.8
+      },
+      {
+       "type": "heading",
+       "text": "(i) van't Hoff factor close to 0.5",
+       "at": 0.75
+      },
+      {
+       "type": "given",
+       "given": [
+        "ethanoic acid in benzene",
+        "i close to 0.5"
+       ],
+       "asked": [
+        "the reason"
+       ],
+       "at": 0.9
+      },
+      {
+       "type": "note",
+       "title": "van't Hoff factor",
+       "lines": [
+        "i = {particles after/particles before}"
+       ],
+       "at": 1.45
+      },
+      {
+       "type": "write",
+       "text": "i close to 0.5 : particles about half",
+       "color": "blue",
+       "size": "sm",
+       "at": 2.6
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "m1"
+       ],
+       "at": 0.5
+      }
+     ]
+    },
+    {
+     "id": "s03",
+     "title": "The cause",
+     "say": [
+      {
+       "hi": "Ab socho kyun: ethanoic acid me –COOH group hai, jisme ek O–H hai aur ek C=O.",
+       "dev": "अब सोचो क्यों, एथेनोइक एसिड में, सी ओ ओ एच ग्रुप है, जिसमें एक ओ एच है, और एक सी डबल बॉन्ड ओ।",
+       "en": "Now think why: ethanoic acid has a –COOH group, with one O–H and one C=O."
+      },
+      {
+       "hi": "Benzene non-polar hai: usme na O–H hai, na koi O jiske lone pair se H-bond ban sake.",
+       "dev": "बेंज़ीन नॉन पोलर है, उसमें न ओ एच है, न कोई ओ, जिसके लोन पेयर से एच बॉन्ड बन सके।",
+       "en": "Benzene is non-polar: it has no O–H, and no O whose lone pair could form an H-bond."
+      },
+      {
+       "hi": "To batao, benzene me ethanoic acid ke molecules kya karte hain?",
+       "dev": "तो बताओ, बेंज़ीन में एथेनोइक एसिड के मॉलिक्यूल्स क्या करते हैं?",
+       "en": "So tell me, what do the ethanoic acid molecules do in benzene?"
+      }
+     ],
+     "board": [
+      {
+       "type": "pulse",
+       "ids": [
+        "m1"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "write",
+       "text": "–COOH : one O–H and one C=O",
+       "color": "blue",
+       "size": "sm",
+       "at": 0.55
+      },
+      {
+       "type": "write",
+       "text": "Benzene : non-polar, no O–H",
+       "color": "blue",
+       "size": "sm",
+       "at": 1.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "m2"
+       ],
+       "at": "ok:1.3"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "hb"
+       ],
+       "at": "ok:1.6"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "lbl"
+       ],
+       "at": "ok:1.85"
+      },
+      {
+       "type": "write",
+       "text": "So in benzene the acid molecules … ?",
+       "color": "blue",
+       "size": "sm",
+       "at": 2.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pair"
+       ],
+       "at": "ok:2.2"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "why",
+      "prompt": "What happens to ethanoic acid in benzene?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ion",
+        "t": "Its molecules ionise partly",
+        "say": [
+         {
+          "hi": "Ionise hone par ek molecule ions me toot jaata hai, to particles increase hote hain aur i 1 se upar jaata hai.",
+          "dev": "आयोनाइज़ होने पर एक मॉलिक्यूल आयन्स में टूट जाता है, तो पार्टिकल्स इनक्रीज़ होते हैं, और आई वन से ऊपर जाता है।",
+          "en": "Ionising splits a molecule into ions, so the particles increase and i goes above 1."
+         },
+         {
+          "hi": "Yahan i 0.5 hai, particles kam hue hain, phir socho.",
+          "dev": "यहाँ आई ज़ीरो पॉइंट फ़ाइव है, पार्टिकल्स कम हुए हैं, फिर सोचो।",
+          "en": "Here i is 0.5, so the particles went down; think again."
+         }
+        ]
+       },
+       {
+        "v": "dim",
+        "t": "Two molecules join by H-bonds",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi pakda!",
+          "dev": "सही पकड़ा!",
+          "en": "Well caught!"
+         },
+         {
+          "hi": "Do molecules do hydrogen bonds se judkar dimer bante hain.",
+          "dev": "दो मॉलिक्यूल्स, दो हाइड्रोजन बॉन्ड्स से जुड़कर डाइमर बनते हैं।",
+          "en": "Two molecules join through two hydrogen bonds to form a dimer."
+         },
+         {
+          "hi": "Jaise do joote milkar ek jodi gine jaate hain.",
+          "dev": "जैसे दो जूते मिलकर एक जोड़ी गिने जाते हैं।",
+          "en": "Just as two shoes are counted as one pair."
+         },
+         {
+          "hi": "Lagbhag saare pair ban jaate hain, isliye particles nearly half aur i close to 0.5.",
+          "dev": "लगभग सारे पेयर बन जाते हैं, इसलिए पार्टिकल्स नियरली हाफ़, और आई क्लोज़ टू ज़ीरो पॉइंट फ़ाइव।",
+          "en": "Almost all of them pair up, so the particles are nearly half and i is close to 0.5."
+         }
+        ]
+       },
+       {
+        "v": "solv",
+        "t": "It H-bonds with benzene",
+        "say": [
+         {
+          "hi": "H-bond ke liye acid ke H ko kisi O ka lone pair chahiye, aur benzene me O hai hi nahi.",
+          "dev": "एच बॉन्ड के लिए, एसिड के एच को किसी ओ का लोन पेयर चाहिए, और बेंज़ीन में ओ है ही नहीं।",
+          "en": "For an H-bond, the acid's H needs the lone pair of an O, and benzene has no O at all."
+         },
+         {
+          "hi": "Waise bhi solvent se judne se acid ke molecules aapas me nahi judte, to count waisa hi rehta, phir socho.",
+          "dev": "वैसे भी, सॉल्वेंट से जुड़ने से, एसिड के मॉलिक्यूल्स आपस में नहीं जुड़ते, तो काउंट वैसा ही रहता, फिर सोचो।",
+          "en": "Besides, joining the solvent would not join the acid molecules to each other, so the count would stay the same; think again."
+         }
+        ]
+       },
+       {
+        "v": "mm",
+        "t": "Its molar mass halves",
+        "say": [
+         {
+          "hi": "Agar particles half hue, to har particle me double mass hoga, half nahi.",
+          "dev": "अगर पार्टिकल्स हाफ़ हुए, तो हर पार्टिकल में डबल मास होगा, हाफ़ नहीं।",
+          "en": "If the particles halve, each particle carries double the mass, not half."
+         },
+         {
+          "hi": "Particles kam kyun hue, phir socho.",
+          "dev": "पार्टिकल्स कम क्यों हुए, फिर सोचो।",
+          "en": "Think again about why the particles became fewer."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Ek molecule ka O–H doosre molecule ke C=O ki taraf dekho.",
+        "dev": "एक मॉलिक्यूल का ओ एच, दूसरे मॉलिक्यूल के सी डबल बॉन्ड ओ की तरफ़ देखो।",
+        "en": "Look at the O–H of one molecule and the C=O of another."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03b",
+     "title": "The copy for (i)",
+     "say": [
+      {
+       "hi": "Ab copy me part (i) ka answer aise likho: head me association, phir dimers through hydrogen bonding, aur hence i close to 0.5.",
+       "dev": "अब कॉपी में पार्ट वन का आंसर ऐसे लिखो, हेड में एसोसिएशन, फिर डाइमर्स थ्रू हाइड्रोजन बॉन्डिंग, और हेंस, आई क्लोज़ टू ज़ीरो पॉइंट फ़ाइव।",
+       "en": "Now write the answer to part (i) in the copy like this: association in the head, then dimers through hydrogen bonding, and hence i close to 0.5."
+      }
+     ],
+     "board": [
+      {
+       "type": "point",
+       "head": "Association (dimer formation)",
+       "text": "Ethanoic acid molecules associate in benzene to form dimers through hydrogen bonding, so the number of solute particles is reduced to nearly half. Hence, the van't Hoff factor is close to 0.5.",
+       "mark": "1",
+       "at": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "part": "ii",
+   "title": "(ii) Osmotic pressure",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Read and Given",
+     "say": [
+      {
+       "hi": "Is 2 litre beaker me chammach bhar se bhi kam K_2SO_4 ghula hai, itne se salt se kitna osmotic pressure banega?",
+       "dev": "इस टू लीटर बीकर में चम्मच भर से भी कम के टू एस ओ फ़ोर घुला है, इतने से सॉल्ट से कितना ऑस्मोटिक प्रेशर बनेगा?",
+       "en": "In this 2 litre beaker, less than a spoonful of K_2SO_4 is dissolved; how much osmotic pressure can so little salt make?"
+      },
+      {
+       "hi": "Completely dissociated ka matlab, har K_2SO_4 apne ions me toot jaata hai.",
+       "dev": "कम्प्लीटली डिसोसिएटेड का मतलब, हर के टू एस ओ फ़ोर, अपने आयन्स में टूट जाता है।",
+       "en": "Completely dissociated means every K_2SO_4 breaks into its ions."
+      },
+      {
+       "hi": "Given me T hamesha kelvin me likhna: 25 plus 273, yaani 298 K.",
+       "dev": "गिवन में टी हमेशा केल्विन में लिखना, ट्वेंटी फ़ाइव प्लस टू सेवंटी थ्री, यानी टू नाइंटी एट केल्विन।",
+       "en": "In the Given, always write T in kelvin: 25 plus 273, that is 298 K."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "ions",
+       "at": 0
+      },
+      {
+       "type": "question",
+       "only": 1,
+       "at": 0
+      },
+      {
+       "type": "mark",
+       "target": "w2",
+       "style": "underline",
+       "at": 0.3
+      },
+      {
+       "type": "mark",
+       "target": "vol",
+       "style": "underline",
+       "at": 0.5
+      },
+      {
+       "type": "mark",
+       "target": "mm",
+       "style": "underline",
+       "at": 0.7
+      },
+      {
+       "type": "mark",
+       "target": "diss",
+       "style": "underline",
+       "at": 1.2
+      },
+      {
+       "type": "mark",
+       "target": "temp",
+       "style": "underline",
+       "at": 2.15
+      },
+      {
+       "type": "mark",
+       "target": "rr",
+       "style": "underline",
+       "at": 2.05
+      },
+      {
+       "type": "mark",
+       "target": "op",
+       "style": "highlight",
+       "at": 0.9
+      },
+      {
+       "type": "heading",
+       "text": "(ii) Osmotic pressure of the solution",
+       "at": 2.3
+      },
+      {
+       "type": "given",
+       "given": [
+        "w = 2.32 × 10^{−2} g",
+        "M = 174 g mol^{−1}",
+        "V = 2 L",
+        "T = 25 °C = 298 K",
+        "R = 0.082 L atm K^{−1} mol^{−1}"
+       ],
+       "asked": [
+        "osmotic pressure, π"
+       ],
+       "at": 2.7
+      },
+      {
+       "type": "show",
+       "ids": [
+        "bk",
+        "salt"
+       ],
+       "at": 0.2
+      },
+      {
+       "type": "show",
+       "ids": [
+        "vol"
+       ],
+       "at": 0.25
+      },
+      {
+       "type": "show",
+       "ids": [
+        "th",
+        "tC"
+       ],
+       "at": 2.1
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "tC"
+       ],
+       "show": [
+        "tK"
+       ],
+       "at": 2.5
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "title": "Count the particles",
+     "say": [
+      {
+       "hi": "K_2SO_4 toota, to potassium ions alag ho jaate hain, aur SO_4 two minus ek hi ion ki tarah saath rehta hai.",
+       "dev": "के टू एस ओ फ़ोर टूटा, तो पोटैशियम आयन्स अलग हो जाते हैं, और एस ओ फ़ोर टू माइनस, एक ही आयन की तरह साथ रहता है।",
+       "en": "When K_2SO_4 breaks up, the potassium ions come apart, and SO_4^{2−} stays together as a single ion."
+      },
+      {
+       "hi": "To ek K_2SO_4 se solution me kitne particles bante hain?",
+       "dev": "तो एक के टू एस ओ फ़ोर से, सॉल्यूशन में कितने पार्टिकल्स बनते हैं?",
+       "en": "So how many particles does one K_2SO_4 make in solution?"
+      }
+     ],
+     "board": [
+      {
+       "type": "pulse",
+       "ids": [
+        "salt"
+       ],
+       "at": 0.1
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "salt"
+       ],
+       "at": 1.3
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "salt"
+       ],
+       "show": [
+        "ions"
+       ],
+       "at": "ok:1.1"
+      },
+      {
+       "type": "write",
+       "text": "K_2SO_4 → 2K^{+} + SO_4^{2−}, so i = 3",
+       "color": "blue",
+       "at": "ok:1.45"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "lbl"
+       ],
+       "at": "ok:1.8"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "How many particles from one K_2SO_4?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "one",
+        "t": "1",
+        "say": [
+         {
+          "hi": "Ek tab hota jab K_2SO_4 toota hi nahi.",
+          "dev": "एक तब होता, जब के टू एस ओ फ़ोर टूटा ही नहीं।",
+          "en": "It would be one only if K_2SO_4 did not break up at all."
+         },
+         {
+          "hi": "Question me completely dissociated likha hai, phir socho.",
+          "dev": "क्वेश्चन में कम्प्लीटली डिसोसिएटेड लिखा है, फिर सोचो।",
+          "en": "The question says completely dissociated; think again."
+         }
+        ]
+       },
+       {
+        "v": "two",
+        "t": "2",
+        "say": [
+         {
+          "hi": "Tumne ions ke types gine, ions nahi.",
+          "dev": "तुमने आयन्स के टाइप्स गिने, आयन्स नहीं।",
+          "en": "You counted the kinds of ions, not the ions."
+         },
+         {
+          "hi": "Formula me K ke saath subscript dekho, phir socho.",
+          "dev": "फ़ॉर्मूला में के के साथ सबस्क्रिप्ट देखो, फिर सोचो।",
+          "en": "Look at the subscript with K in the formula; think again."
+         }
+        ]
+       },
+       {
+        "v": "three",
+        "t": "3",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Exactly right!"
+         },
+         {
+          "hi": "Do K plus aur ek SO_4 two minus, total teen ions, isliye i equal to 3.",
+          "dev": "दो के प्लस, और एक एस ओ फ़ोर टू माइनस, टोटल तीन आयन्स, इसलिए आई इक्वल टू थ्री।",
+          "en": "Two K^{+} and one SO_4^{2−}, three ions in all, so i = 3."
+         }
+        ]
+       },
+       {
+        "v": "seven",
+        "t": "7",
+        "say": [
+         {
+          "hi": "Tumne atoms gin liye: 2 K, 1 S aur 4 O.",
+          "dev": "तुमने एटम्स गिन लिए, टू के, वन एस, और फ़ोर ओ।",
+          "en": "You counted atoms: 2 K, 1 S and 4 O."
+         },
+         {
+          "hi": "Sulphate ek ion ki tarah saath rehta hai, phir socho.",
+          "dev": "सल्फ़ेट एक आयन की तरह साथ रहता है, फिर सोचो।",
+          "en": "Sulphate stays together as one ion; think again."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "Formula, moles, molarity",
+     "say": [
+      {
+       "hi": "Ab formula likho: pi equal to i, into w by M, into 1 by V, into R T.",
+       "dev": "अब फ़ॉर्मूला लिखो, पाई इक्वल टू आई, इनटू डब्ल्यू बाय एम, इनटू वन बाय वी, इनटू आर टी।",
+       "en": "Now write the formula: π = i × w/M × 1/V × RT."
+      },
+      {
+       "hi": "w by M se moles milte hain, yaani n.",
+       "dev": "डब्ल्यू बाय एम से मोल्स मिलते हैं, यानी एन।",
+       "en": "w/M gives the moles, that is n."
+      },
+      {
+       "hi": "Moles: 2.32 into 10 power minus 2, divided by 174, yaani 1.333 into 10 power minus 4 mol.",
+       "dev": "मोल्स, टू पॉइंट थ्री टू इनटू टेन पावर माइनस टू, डिवाइडेड बाय वन सेवंटी फ़ोर, यानी वन पॉइंट थ्री थ्री थ्री इनटू टेन पावर माइनस फ़ोर मोल।",
+       "en": "Moles: 2.32 × 10^{−2} divided by 174, that is 1.333 × 10^{−4} mol."
+      },
+      {
+       "hi": "Par ruko, formula ko C chahiye, mol per litre me, to n ko 2 litre se divide karna padega.",
+       "dev": "पर रुको, फ़ॉर्मूला को सी चाहिए, मोल पर लीटर में, तो एन को टू लीटर से डिवाइड करना पड़ेगा।",
+       "en": "But wait, the formula needs C, in mol per litre, so n has to be divided by the 2 litres."
+      },
+      {
+       "hi": "Neha yahin chooki thi: C equal to n by V, yaani 6.67 into 10 power minus 5 mol per litre.",
+       "dev": "नेहा यहीं चूकी थी, सी इक्वल टू एन बाय वी, यानी सिक्स पॉइंट सिक्स सेवन इनटू टेन पावर माइनस फ़ाइव मोल पर लीटर।",
+       "en": "This is where Neha slipped: C = n/V, that is 6.67 × 10^{−5} mol per litre."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Formula : π = i × {w/M} × {1/V} × RT",
+       "color": "blue",
+       "mark": "½",
+       "at": 0.45
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "ions"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "tK"
+       ],
+       "at": 0.85
+      },
+      {
+       "type": "write",
+       "text": "n = {2.32 × 10^{−2}/174} = 1.333 × 10^{−4} mol",
+       "color": "blue",
+       "at": 2.55
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "vol"
+       ],
+       "at": 3.75
+      },
+      {
+       "type": "write",
+       "text": "C = {1.333 × 10^{−4}/2} = 6.67 × 10^{−5} mol L^{−1}",
+       "color": "blue",
+       "mark": "½",
+       "at": 4.5
+      },
+      {
+       "type": "status",
+       "text": "n = w/M : moles of K_2SO_4",
+       "tone": "blue",
+       "at": 1.3
+      },
+      {
+       "type": "status",
+       "text": "C = n ÷ ?",
+       "tone": "amber",
+       "at": 3.35
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "title": "Guess π first",
+     "say": [
+      {
+       "hi": "Calculator se pehle ek guess karo, aadha kaam main kar deta hoon: 0.082 into 298 lagbhag 24 hai.",
+       "dev": "कैलकुलेटर से पहले एक गेस करो, आधा काम मैं कर देता हूँ, ज़ीरो पॉइंट ज़ीरो एट टू इनटू टू नाइंटी एट, लगभग ट्वेंटी फ़ोर है।",
+       "en": "Before the calculator, make a guess; I will do half the work: 0.082 × 298 is about 24."
+      },
+      {
+       "hi": "Baaki tumhara kaam: i, C aur ye 24 multiply karo.",
+       "dev": "बाक़ी तुम्हारा काम, आई, सी, और ये ट्वेंटी फ़ोर मल्टिप्लाई करो।",
+       "en": "The rest is yours: multiply i, C and this 24."
+      },
+      {
+       "hi": "To pi kitna hoga, 10 power minus 3 atm me?",
+       "dev": "तो पाई कितना होगा, टेन पावर माइनस थ्री ए टी एम में?",
+       "en": "So what will π be, in units of 10^{−3} atm?"
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "0.082 × 298 ≈ 24",
+       "color": "blue",
+       "size": "sm",
+       "at": 0.75
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "tK"
+       ],
+       "at": 0.55
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "lbl"
+       ],
+       "at": 1.3
+      },
+      {
+       "type": "write",
+       "text": "π = 3 × 6.67 × 10^{−5} × 0.082 × 298",
+       "color": "blue",
+       "at": "ok:0.6"
+      },
+      {
+       "type": "write",
+       "text": "= 4.89 × 10^{−3} atm",
+       "color": "blue",
+       "indent": 1,
+       "at": "ok:0.9"
+      },
+      {
+       "type": "write",
+       "text": "∴ Osmotic pressure of the solution",
+       "color": "green",
+       "at": "ok:1.3"
+      },
+      {
+       "type": "write",
+       "text": "= 4.89 × 10^{−3} atm",
+       "color": "green",
+       "indent": 1,
+       "mark": "1",
+       "at": "ok:1.8"
+      }
+     ],
+     "ask": {
+      "kind": "estimate",
+      "device": "estimate-first",
+      "prompt": "Guess π first, in × 10^{−3} atm",
+      "xp": 10,
+      "min": 0,
+      "max": 12,
+      "step": 0.01,
+      "start": 6,
+      "answer": 4.89,
+      "close": 0.5,
+      "unit": "× 10⁻³ atm",
+      "ok_say": [
+       {
+        "hi": "Bahut badhiya, guess sahi range me hai: 2 into 10 power minus 4, into 24, lagbhag 4.8.",
+        "dev": "बहुत बढ़िया, गेस सही रेंज में है, टू इनटू टेन पावर माइनस फ़ोर, इनटू ट्वेंटी फ़ोर, लगभग फ़ोर पॉइंट एट।",
+        "en": "Very good, the guess is in the right range: 2 × 10^{−4} × 24 is about 4.8."
+       },
+       {
+        "hi": "Exact hisaab se pi 4.89 into 10 power minus 3 atm aata hai, aur ye rahi therefore wali line, unit ke saath.",
+        "dev": "एग्ज़ैक्ट हिसाब से पाई, फ़ोर पॉइंट एट नाइन इनटू टेन पावर माइनस थ्री ए टी एम आता है, और ये रही देयरफ़ोर वाली लाइन, यूनिट के साथ।",
+        "en": "Worked out exactly, π comes to 4.89 × 10^{−3} atm, and here’s the therefore line, with its unit."
+       }
+      ],
+      "far_say": [
+       {
+        "hi": "Koi baat nahi, guess door chala gaya.",
+        "dev": "कोई बात नहीं, गेस दूर चला गया।",
+        "en": "No problem, the guess went far off."
+       },
+       {
+        "hi": "Dekho, 3 into 6.67 lagbhag 20, yaani 2 into 10 power minus 4; 24 se multiply karke lagbhag 4.8 into 10 power minus 3, aur exact working se pi 4.89 into 10 power minus 3 atm aata hai.",
+        "dev": "देखो, थ्री इनटू सिक्स पॉइंट सिक्स सेवन लगभग ट्वेंटी, यानी टू इनटू टेन पावर माइनस फ़ोर, ट्वेंटी फ़ोर से मल्टिप्लाई करके, लगभग फ़ोर पॉइंट एट इनटू टेन पावर माइनस थ्री, और एग्ज़ैक्ट वर्किंग से, पाई फ़ोर पॉइंट एट नाइन इनटू टेन पावर माइनस थ्री ए टी एम आता है।",
+        "en": "Look: 3 × 6.67 is about 20, that is 2 × 10^{−4}; multiplying by 24 gives about 4.8 × 10^{−3}, and exactly, π = 4.89 × 10^{−3} atm."
+       },
+       {
+        "hi": "Guess door tha to i, C aur kelvin check karo, aur copy me therefore wali line unit ke saath likho.",
+        "dev": "गेस दूर था, तो आई, सी, और केल्विन चेक करो, और कॉपी में देयरफ़ोर वाली लाइन, यूनिट के साथ लिखो।",
+        "en": "If the guess was far, check i, C and the kelvin, and write the therefore line in the copy with its unit."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "part": "iii",
+   "title": "(iii) The formula of sulphur",
+   "scenes": [
+    {
+     "id": "s08",
+     "title": "Read and Given",
+     "say": [
+      {
+       "hi": "Teesra beaker: sulphur benzene me, aur thermometer bas 0.512 K neeche gaya.",
+       "dev": "तीसरा बीकर, सल्फ़र बेंज़ीन में, और थर्मामीटर बस ज़ीरो पॉइंट फ़ाइव वन टू केल्विन नीचे गया।",
+       "en": "The third beaker: sulphur in benzene, and the thermometer went down by just 0.512 K."
+      },
+      {
+       "hi": "K_f 5.12 diya hai, aur 0.512 ek difference hai, isliye isme 273 nahi jodte, Neha yahin chooki thi.",
+       "dev": "के एफ़ फ़ाइव पॉइंट वन टू दिया है, और ज़ीरो पॉइंट फ़ाइव वन टू एक डिफ़रेंस है, इसलिए इसमें टू सेवंटी थ्री नहीं जोड़ते, नेहा यहीं चूकी थी।",
+       "en": "K_f is given as 5.12, and 0.512 is a difference, so we do not add 273 to it; this is where Neha slipped."
+      },
+      {
+       "hi": "Ab question ka last hissa dekho: asal me poocha kya hai?",
+       "dev": "अब क्वेश्चन का लास्ट हिस्सा देखो, असल में पूछा क्या है?",
+       "en": "Now look at the last bit of the question: what is actually asked?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "s8",
+       "at": 0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "bk3"
+       ],
+       "at": 0.15
+      },
+      {
+       "type": "show",
+       "ids": [
+        "drop"
+       ],
+       "at": 0.75
+      },
+      {
+       "type": "question",
+       "only": 2,
+       "at": 0
+      },
+      {
+       "type": "mark",
+       "target": "ws",
+       "style": "underline",
+       "at": 0.3
+      },
+      {
+       "type": "mark",
+       "target": "wb",
+       "style": "underline",
+       "at": 0.5
+      },
+      {
+       "type": "mark",
+       "target": "dt",
+       "style": "underline",
+       "at": 0.8
+      },
+      {
+       "type": "mark",
+       "target": "kf",
+       "style": "underline",
+       "at": 1.2
+      },
+      {
+       "type": "heading",
+       "text": "(iii) Molecular formula of sulphur",
+       "at": "ok:1.1"
+      },
+      {
+       "type": "given",
+       "given": [
+        "w_2 = 25.6 g",
+        "w_1 = 1000 g",
+        "ΔT_f = 0.512 K",
+        "K_f = 5.12 K kg mol^{−1}"
+       ],
+       "asked": [
+        "x in S_x"
+       ],
+       "at": "ok:1.4"
+      },
+      {
+       "type": "write",
+       "text": "Asked : formula S_x, not just molar mass",
+       "color": "red",
+       "size": "sm",
+       "at": "ok:1.8"
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "drop"
+       ],
+       "at": 1.45
+      }
+     ],
+     "ask": {
+      "kind": "catch",
+      "device": "trap-word",
+      "prompt": "Tap the words that say what part (iii) asks for",
+      "xp": 10,
+      "options": [
+       {
+        "v": "mf",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Shabaash, wahi words!",
+          "dev": "शाबाश, वही वर्ड्स!",
+          "en": "Well done, those are the words!"
+         },
+         {
+          "hi": "Molar mass nahi, formula poocha hai: S_x, yaani x kitna hai.",
+          "dev": "मोलर मास नहीं, फ़ॉर्मूला पूछा है, एस एक्स, यानी एक्स कितना है।",
+          "en": "Not the molar mass, the formula is asked: S_x, that is, what x is."
+         }
+        ],
+        "t": "molecular formula of sulphur (S_x)"
+       },
+       {
+        "v": "dt",
+        "say": [
+         {
+          "hi": "Ye drop to diya hua hai, ye Given me jaayega.",
+          "dev": "ये ड्रॉप तो दिया हुआ है, ये गिवन में जाएगा।",
+          "en": "This drop is given; it goes into the Given."
+         },
+         {
+          "hi": "Poocha kya hai, wo dhoondho, phir socho.",
+          "dev": "पूछा क्या है, वो ढूँढो, फिर सोचो।",
+          "en": "Find what is asked; think again."
+         }
+        ],
+        "t": "lowered by 0.512 K"
+       },
+       {
+        "v": "kf",
+        "say": [
+         {
+          "hi": "K_f benzene ka constant hai, ye bhi diya hua hai.",
+          "dev": "के एफ़ बेंज़ीन का कॉन्स्टेंट है, ये भी दिया हुआ है।",
+          "en": "K_f is the constant of benzene; it is also given."
+         },
+         {
+          "hi": "Poocha kya hai, wo dhoondho, phir socho.",
+          "dev": "पूछा क्या है, वो ढूँढो, फिर सोचो।",
+          "en": "Find what is asked; think again."
+         }
+        ],
+        "t": "5.12 K kg mol^{−1}"
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Calculate ke baad wale words padho.",
+        "dev": "कैलकुलेट के बाद वाले वर्ड्स पढ़ो।",
+        "en": "Read the words after 'Calculate'."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s09",
+     "title": "Molar mass",
+     "say": [
+      {
+       "hi": "Ab freezing point ke drop se molar mass nikalte hain, NCERT ke is formula se.",
+       "dev": "अब फ़्रीज़िंग पॉइंट के ड्रॉप से मोलर मास निकालते हैं, एन सी ई आर टी के इस फ़ॉर्मूले से।",
+       "en": "Now let’s get the molar mass from the drop in freezing point, with this NCERT formula."
+      },
+      {
+       "hi": "Ye 1000 dekh ke confuse mat hona: w_1 gram me hai, aur molality ko kg chahiye.",
+       "dev": "ये वन थाउज़ेंड देख के कन्फ़्यूज़ मत होना, डब्ल्यू वन ग्राम में है, और मोलैलिटी को केजी चाहिए।",
+       "en": "Don’t let this 1000 confuse you: w_1 is in grams, and molality needs kg."
+      },
+      {
+       "hi": "Values rakho: 5.12 into 25.6 into 1000, upon 0.512 into 1000.",
+       "dev": "वैल्यूज़ रखो, फ़ाइव पॉइंट वन टू इनटू ट्वेंटी फ़ाइव पॉइंट सिक्स इनटू वन थाउज़ेंड, अपॉन ज़ीरो पॉइंट फ़ाइव वन टू इनटू वन थाउज़ेंड।",
+       "en": "Put in the values: 5.12 × 25.6 × 1000, over 0.512 × 1000."
+      },
+      {
+       "hi": "Thousands cancel ho jaate hain, aur 5.12 into 25.6 upon 0.512 aata hai 256.",
+       "dev": "थाउज़ेंड्स कैंसल हो जाते हैं, और फ़ाइव पॉइंट वन टू इनटू ट्वेंटी फ़ाइव पॉइंट सिक्स, अपॉन ज़ीरो पॉइंट फ़ाइव वन टू, आता है टू फ़िफ़्टी सिक्स।",
+       "en": "The thousands cancel, and 5.12 × 25.6 over 0.512 comes to 256."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Formula : M_2 = {K_f × w_2 × 1000/ΔT_f × w_1}",
+       "color": "blue",
+       "mark": "½",
+       "at": 0.6
+      },
+      {
+       "type": "note",
+       "title": "Why 1000?",
+       "lines": [
+        "w_1 is in g; molality needs kg"
+       ],
+       "at": 1.4
+      },
+      {
+       "type": "write",
+       "text": "M_2 = {5.12 × 25.6 × 1000/0.512 × 1000}",
+       "color": "blue",
+       "at": 2.5
+      },
+      {
+       "type": "write",
+       "text": "= 256 g mol^{−1}",
+       "color": "blue",
+       "indent": 1,
+       "mark": "½",
+       "at": 3.75
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "drop"
+       ],
+       "at": 2.3
+      },
+      {
+       "type": "status",
+       "text": "Small drop → few particles → heavy molecule",
+       "tone": "blue",
+       "at": 3.85
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "title": "How many atoms?",
+     "say": [
+      {
+       "hi": "Ab dhyan do: 256 gram per mole, sulphur ke ek mole molecules ka mass hai.",
+       "dev": "अब ध्यान दो, टू फ़िफ़्टी सिक्स ग्राम पर मोल, सल्फ़र के एक मोल मॉलिक्यूल्स का मास है।",
+       "en": "Now note: 256 grams per mole is the mass of one mole of sulphur molecules."
+      },
+      {
+       "hi": "Aur question sulphur ka atomic mass bhi deta hai, yaani ek mole sulphur atoms ka mass.",
+       "dev": "और क्वेश्चन सल्फ़र का एटॉमिक मास भी देता है, यानी एक मोल सल्फ़र एटम्स का मास।",
+       "en": "And the question also gives the atomic mass of sulphur, that is, the mass of one mole of sulphur atoms."
+      },
+      {
+       "hi": "To copy me agli line kya hogi?",
+       "dev": "तो कॉपी में अगली लाइन क्या होगी?",
+       "en": "So what will the next line in the copy be?"
+      }
+     ],
+     "board": [
+      {
+       "type": "show",
+       "ids": [
+        "zoom",
+        "q"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "write",
+       "text": "Atomic mass of S = 32 g mol^{−1}",
+       "color": "blue",
+       "size": "sm",
+       "at": 1.45
+      },
+      {
+       "type": "write",
+       "text": "For S_x : 32 × x = 256",
+       "color": "blue",
+       "at": "ok:1.2"
+      },
+      {
+       "type": "write",
+       "text": "x = {256/32} = 8",
+       "color": "blue",
+       "indent": 1,
+       "at": "ok:1.7"
+      },
+      {
+       "type": "write",
+       "text": "∴ Molecular formula of sulphur = S_8",
+       "color": "green",
+       "mark": "1",
+       "at": "ok:2.6"
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "q"
+       ],
+       "show": [
+        "ring",
+        "atoms"
+       ],
+       "at": "ok:1.3"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "lbl"
+       ],
+       "at": "ok:1.75"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "256 g mol^{−1} is found. What is the next line?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ok",
+        "t": "x = {256/32} = 8",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Wah, sahi line!",
+          "dev": "वाह, सही लाइन!",
+          "en": "Wow, the right line!"
+         },
+         {
+          "hi": "Ek atom 32 ka, aur 8 atoms milkar 256 banate hain, isliye x equal to 8.",
+          "dev": "एक एटम थर्टी टू का, और एट एटम्स मिलकर टू फ़िफ़्टी सिक्स बनाते हैं, इसलिए एक्स इक्वल टू एट।",
+          "en": "One atom is 32, and 8 atoms together make 256, so x = 8."
+         },
+         {
+          "hi": "Ab last line formula me likho: therefore, molecular formula of sulphur, S_8.",
+          "dev": "अब लास्ट लाइन फ़ॉर्मूला में लिखो, देयरफ़ोर, मॉलिक्यूलर फ़ॉर्मूला ऑफ़ सल्फ़र, एस एट।",
+          "en": "Now write the last line as a formula: therefore, molecular formula of sulphur = S_8."
+         }
+        ]
+       },
+       {
+        "v": "z",
+        "t": "x = {256/16} = 16",
+        "say": [
+         {
+          "hi": "16 sulphur ka atomic number hai, atomic mass nahi.",
+          "dev": "सिक्सटीन सल्फ़र का एटॉमिक नंबर है, एटॉमिक मास नहीं।",
+          "en": "16 is the atomic number of sulphur, not its atomic mass."
+         },
+         {
+          "hi": "Question me atomic mass diya hai, use dekho, phir socho.",
+          "dev": "क्वेश्चन में एटॉमिक मास दिया है, उसे देखो, फिर सोचो।",
+          "en": "The question gives the atomic mass; look at it, and think again."
+         }
+        ]
+       },
+       {
+        "v": "stop",
+        "t": "∴ Answer : 256 g mol^{−1}",
+        "say": [
+         {
+          "hi": "256 gram per mole molar mass hai, aur wo half mark ki line thi.",
+          "dev": "टू फ़िफ़्टी सिक्स ग्राम पर मोल, मोलर मास है, और वो हाफ़ मार्क की लाइन थी।",
+          "en": "256 grams per mole is the molar mass, and that was the half-mark line."
+         },
+         {
+          "hi": "Question S_x poochta hai, phir socho.",
+          "dev": "क्वेश्चन एस एक्स पूछता है, फिर सोचो।",
+          "en": "The question asks for S_x; think again."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Count particles first: pairs halve i, ions raise it",
+  "π = iCRT: C in mol L^{−1}, T in K",
+  "End at what is asked: S_8, not 256"
+ ],
+ "words": [
+  [
+   "van't Hoff factor (i)",
+   "Moles of particles actually present ÷ moles of particles put in.",
+   "Part (i) is about why it is close to 0.5; part (ii) needs it for K_2SO_4."
+  ],
+  [
+   "completely dissociated",
+   "Every formula unit of the solute has split into its ions.",
+   "Part (ii) says this about K_2SO_4."
+  ],
+  [
+   "osmotic pressure (π)",
+   "The extra pressure on a solution that just stops the solvent flowing in through a semipermeable membrane.",
+   "Part (ii) asks for it."
+  ],
+  [
+   "K_f",
+   "The freezing point depression constant (molal depression constant) of a solvent.",
+   "5.12 K kg mol^{−1} for benzene in part (iii)."
+  ],
+  [
+   "molecular formula",
+   "Which atoms, and how many of each, make one molecule.",
+   "Part (iii) asks for it as S_x."
+  ]
+ ],
+ "end": {
+  "title": "Count the particles first",
+  "card": "Heading, Given, Formula, ∴ line with unit",
+  "say": [
+   {
+    "hi": "Dekho, Neha ki dono galtiyan tumne pakdi, aur teeno answers khud nikale.",
+    "dev": "देखो, नेहा की दोनों ग़लतियाँ तुमने पकड़ीं, और तीनों आंसर्स ख़ुद निकाले।",
+    "en": "See, you caught both of Neha's slips, and found all three answers yourself."
+   },
+   {
+    "hi": "Aur exam ke liye ek tip: har part me Given, Formula, aur unit ke saath therefore line likho.",
+    "dev": "और एग्ज़ाम के लिए एक टिप, हर पार्ट में गिवन, फ़ॉर्मूला, और यूनिट के साथ देयरफ़ोर लाइन लिखो।",
+    "en": "And an exam tip: in every part, write the Given, the Formula, and a therefore line with its unit."
+   },
+   {
+    "hi": "Yaad rakho, pehle particles gino, pairs i ko half karte hain aur ions use increase karte hain; pi equal to i C R T me C mol per litre me, aur T kelvin me.",
+    "dev": "याद रखो, पहले पार्टिकल्स गिनो, पेयर्स आई को हाफ़ करते हैं, और आयन्स उसे इनक्रीज़ करते हैं, पाई इक्वल टू आई सी आर टी में, सी मोल पर लीटर में, और टी केल्विन में।",
+    "en": "Remember: count the particles first; pairs halve i and ions increase it; in π = iCRT, C is in mol per litre and T in kelvin."
+   },
+   {
+    "hi": "Aur answer wahin khatam karo jo poocha hai: S_8, sirf 256 nahi.",
+    "dev": "और आंसर वहीं ख़त्म करो, जो पूछा है, एस एट, सिर्फ़ टू फ़िफ़्टी सिक्स नहीं।",
+    "en": "And end the answer at what is asked: S_8, not just 256."
+   }
+  ],
+  "remember_at": [
+   2.15,
+   2.65,
+   3.4
+  ],
+  "card_at": 1.3
+ }
+}

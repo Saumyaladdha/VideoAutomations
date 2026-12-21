@@ -1,0 +1,38 @@
+{
+ "lesson": "c12-eco-national-income-03",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s04",
+   "tiles"
+  ],
+  [
+   "s05",
+   "catch"
+  ],
+  [
+   "s06",
+   "two"
+  ],
+  [
+   "s07",
+   "tiles"
+  ],
+  [
+   "s08",
+   "mcq"
+  ],
+  [
+   "s09",
+   "lightning"
+  ]
+ ],
+ "pattern": "T T A:mcq A:tiles A:catch A:two A:tiles A:mcq A:lightning",
+ "speech_minutes": 9.3,
+ "clips": 38
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics exam-first lessons</title>
+<meta name="claude:search" content="Three guided Class 12 Physics lessons in an exam-first format: a bulb at the bottom of a water tank, a convex lens forming a real image twice the size, and a laser in three liquid layers. Each lesson writes the exam answer line by line on a white board with marks beside the lines, in a teacher's Hinglish voice, and the student answers two or three small questions along the way. Pick a question on the home screen to play it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Caveat+Brush&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#E9EDF1,#0E151D);--ink:light-dark(#16263A,#E8EEF4);--ink2:light-dark(#44536A,#A9B6C6);--panel:light-dark(#FFFFFF,#18222E);--line:light-dark(#DCE3EA,#2A3644);--pri:#26C6DA;--teal:#0E6F80}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Outfit",system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:28px max(5vw,16px) 40px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.05;margin:0 0 8px}
+p{margin:0 0 18px;color:var(--ink2);max-width:60ch}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+button.q{width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px 18px;color:var(--ink);font:inherit;cursor:pointer;display:grid;gap:6px}
+button.q:focus-visible,button.back:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.q b{font-size:20px;line-height:1.2}
+.q span{color:var(--ink2);font-size:15px}
+.q em{font-style:normal;font-family:"Caveat Brush",cursive;font-size:21px;color:light-dark(#1A56C4,#8FB7FF)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.tags i{font-style:normal;font-size:13px;background:light-dark(#E8F7FA,#123A41);color:light-dark(#0E6F80,#9FE3EE);border-radius:999px;padding:3px 10px}
+.note{font-size:14px;margin-top:18px}
+#play{position:fixed;inset:0;background:var(--bg);display:none;flex-direction:column}
+#play.on{display:flex}
+#play iframe{flex:1;border:0;width:100%;background:#fff}
+button.back{flex:none;border:0;background:var(--panel);color:var(--ink);font:600 15px "Outfit",system-ui,sans-serif;padding:10px 16px;text-align:left;border-bottom:1px solid var(--line);min-height:44px;cursor:pointer}
+</style>
+</head>
+<body>
+<main id="home">
+  <h1>Physics exam-first lessons</h1>
+  <p>Three 3-mark questions. In each one the board becomes your exam copy: Given, To find, formula, every step on its own line, the answer, and the marks beside each line. Sir speaks in Hinglish; the screen is in English.</p>
+  <ul id="list"></ul>
+  <p class="note">Turn the sound on. Each lesson takes about three and a half minutes.</p>
+</main>
+<div id="play" aria-live="polite"><button class="back" id="back" type="button">← All three questions</button><iframe id="frame" title="Lesson"></iframe></div>
+<script>
+{
+const Q = [
+  { dir:"bulb", id:"c12-tir-bulb-tank-01", t:"Bulb at the bottom of a tank", s:"NCERT · Class 12 · Ray Optics · 3 marks", a:"A ≈ 2.6 m²", tags:["Tilt the ray", "Tap the triangle", "Value tiles"] },
+  { dir:"lens", id:"c12-lens-real-double-01", t:"Twice as big, but real", s:"Practice · Class 12 · Ray Optics · 3 marks", a:"u = −30 cm, v = +60 cm", tags:["Guess first", "How sure are you?", "Value tiles"] },
+  { dir:"liquids", id:"c12-tir-three-liquids-01", t:"Three liquids, one laser", s:"CBSE 2026 · Physics 55/1/1 · Q28 · 3 marks", a:"sin r₂ ≥ 1, so no light in C", tags:["Sort the cards", "Value tiles", "Riya or Aman?"] }
+];
+const $ = s => document.querySelector(s);
+$("#list").innerHTML = Q.map((q, i) => `<li><button class="q" type="button" data-i="${i}"><b>${q.t}</b><span>${q.s}</span><div class="tags">${q.tags.map(x => `<i>${x}</i>`).join("")}</div></button></li>`).join("");
+const open = i => { const q = Q[i]; $("#frame").src = q.dir + "/index.html#" + q.id; $("#play").classList.add("on"); $("#home").hidden = true; try { location.hash = q.dir; } catch (e) {} };
+const close = () => { $("#frame").src = "about:blank"; $("#play").classList.remove("on"); $("#home").hidden = false; try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} };
+document.addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (b) open(+b.dataset.i); });
+$("#back").onclick = close;
+const start = () => { const k = Q.findIndex(q => "#" + q.dir === location.hash); if (k >= 0) open(k); };
+start();
+}
+</script>
+</body>
+</html>

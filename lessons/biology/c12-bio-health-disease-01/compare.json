@@ -1,0 +1,15 @@
+{
+ "lesson": "c12-bio-health-disease-01",
+ "chapter": "Human Health and Disease",
+ "compared_with": [
+  "c12-bio-inheritance-01",
+  "c12-bio-molecular-basis-01"
+ ],
+ "pattern": "T A:estimate T A:pick A:lightning T A:mcq",
+ "errors": [],
+ "warnings": [
+  "variety: pick asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
+  "variety: lightning asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
+  "variety: device \"quick-recall\" is in 2 of 3 lessons: choose another way to make this point"
+ ]
+}

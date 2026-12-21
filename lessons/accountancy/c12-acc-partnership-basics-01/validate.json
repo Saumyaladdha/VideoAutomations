@@ -1,0 +1,24 @@
+{
+ "lesson": "c12-acc-partnership-basics-01",
+ "errors": [],
+ "warnings": [
+  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.7 to 1.7 min)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "examine"
+  ],
+  [
+   "s03",
+   "sort"
+  ],
+  [
+   "s04",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:examine A:sort A:mcq T T",
+ "speech_minutes": 3.6,
+ "clips": 22
+}

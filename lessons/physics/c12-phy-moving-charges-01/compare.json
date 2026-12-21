@@ -1,0 +1,18 @@
+{
+ "lesson": "c12-phy-moving-charges-01",
+ "chapter": "Moving Charges and Magnetism",
+ "compared_with": [
+  "c10-electricity-parallel-01",
+  "c12-lens-real-double-01",
+  "c12-phy-dual-nature-01",
+  "c12-phy-electric-charges-01",
+  "c12-prism-min-deviation-01",
+  "c12-tir-bulb-tank-01",
+  "c12-tir-three-liquids-01"
+ ],
+ "pattern": "T A:two T T A:pick A:mcq A:lightning T A:tiles T T A:tiles T",
+ "errors": [],
+ "warnings": [
+  "variety: two asks are in 3 of 8 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
+ ]
+}

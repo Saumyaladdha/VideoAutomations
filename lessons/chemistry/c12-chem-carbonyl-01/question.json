@@ -1,0 +1,108 @@
+{
+ "id": "c12-chem-carbonyl-01",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+ "chapter_n": 8,
+ "marks": 3,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/chemistry.md (checked line by line against the page images data/sme-cbq/pages/chemistry/p001.png to p054.png)",
+ "qno": "Q4",
+ "pages": [
+  41,
+  42
+ ],
+ "type": "Identify the compounds and write the reactions (3 marks)",
+ "pattern": "identify-from-case",
+ "format": "reaction",
+ "why_picked": "Organic, 3 marks, and the only answer in the bank that the teachers drew: three reactions as ring structures, with the reagent on the arrow.",
+ "challenge": "Hard to show on purpose. The three reactions are drawn structures: benzene rings, a C=N–NH link, two –NO_2 branches on a second ring, 'KMnO_4' above and 'drastic oxidation' below an arrow, '+' between drawn reactants and by-products after them. The board has one pinned figure per section and a figure cannot carry a mark, while each drawn reaction earns ½. The first reaction has three large structures in one row, which is too wide for a phone.",
+ "question": {
+  "text": "An organic compound ‘A’ (molecular formula C_8H_8O) gives the 2,4-DNP test. It does not give Tollens' test, but gives a yellow precipitate ‘B’ with NaOH and I_2. On drastic oxidation, it gives a carboxylic acid ‘C’ with formula C_7H_6O_2. Identify ‘A’, ‘B’ and ‘C’ and write the reactions involved."
+ },
+ "text": "An organic compound ‘A’ (molecular formula C_8H_8O) gives the 2,4-DNP test. It does not give Tollens' test, but gives a yellow precipitate ‘B’ with NaOH and I_2. On drastic oxidation, it gives a carboxylic acid ‘C’ with formula C_7H_6O_2. Identify ‘A’, ‘B’ and ‘C’ and write the reactions involved.",
+ "model_answer": [
+  {
+   "line": "A = C_6H_5–CO–CH_3 (Acetophenone)",
+   "mark": "½"
+  },
+  {
+   "line": "B = CHI_3 (Iodoform)",
+   "mark": "½"
+  },
+  {
+   "line": "C = C_6H_5–COOH (Benzoic acid)",
+   "mark": "½"
+  },
+  {
+   "line": "Reactions :"
+  },
+  {
+   "line": "Acetophenone + 2,4-Dinitrophenylhydrazine \\to{H^{+}}{} Acetophenone 2,4-dinitrophenylhydrazone + H_2O",
+   "mark": "½",
+   "drawn": true,
+   "note": "In the bank this line is a drawing: each compound is a ring structure with its name under it; H^{+} is written above the arrow; '+ H_2O' is typed after the product.",
+   "structures": [
+    {
+     "name": "Acetophenone",
+     "smiles": "CC(=O)c1ccccc1",
+     "formula": "C_8H_8O"
+    },
+    {
+     "name": "2,4-Dinitrophenylhydrazine",
+     "smiles": "NNc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-]",
+     "formula": "C_6H_6N_4O_4"
+    },
+    {
+     "name": "Acetophenone 2,4-dinitrophenylhydrazone",
+     "smiles": "CC(=NNc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-])c1ccccc1",
+     "formula": "C_14H_12N_4O_4"
+    }
+   ]
+  },
+  {
+   "line": "Acetophenone + 3I_2 + 4NaOH → Sodium benzoate + CHI_3 (Iodoform) + 3NaI + 3H_2O",
+   "mark": "½",
+   "drawn": true,
+   "note": "In the bank: acetophenone and sodium benzoate are drawn (the salt as a ring with –C(=O)–ONa); '3I_2', '4NaOH', 'CHI_3', '3NaI' and '3H_2O' are typed; the names Acetophenone, Sodium benzoate and Iodoform sit under their compounds; the arrow carries nothing.",
+   "structures": [
+    {
+     "name": "Acetophenone",
+     "smiles": "CC(=O)c1ccccc1",
+     "formula": "C_8H_8O"
+    },
+    {
+     "name": "Sodium benzoate",
+     "smiles": "O=C(O[Na])c1ccccc1",
+     "formula": "C_7H_5NaO_2"
+    }
+   ]
+  },
+  {
+   "line": "Acetophenone \\to{KMnO_4}{drastic oxidation} Benzoic acid",
+   "mark": "½",
+   "drawn": true,
+   "note": "In the bank: both compounds are drawn with their names under them; KMnO_4 is above the arrow and 'drastic oxidation' below it; no by-products are shown.",
+   "structures": [
+    {
+     "name": "Acetophenone",
+     "smiles": "CC(=O)c1ccccc1",
+     "formula": "C_8H_8O"
+    },
+    {
+     "name": "Benzoic acid",
+     "smiles": "OC(=O)c1ccccc1",
+     "formula": "C_7H_6O_2"
+    }
+   ]
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "Reaction 1 (2,4-DNP): three ring structures. Made from the SMILES in model_answer with pipeline/.venv/bin/python subjects/chemistry/tools/smiles.py. Three structures in one row come out about 830 units wide (unreadable on a phone), and the tool joins every structure with an arrow, so 'A + reagent → product' cannot be one row: show acetophenone → hydrazone with '2,4-DNP, H^{+}' on the arrow, and type the by-product on a write line.",
+  "Reaction 2 (iodoform): acetophenone → sodium benzoate, two structures in one row, with '3I_2 + 4NaOH' on the arrow (long: check that it does not run into the structures) and 'CHI_3 + 3NaI + 3H_2O' on a write line that carries the ½.",
+  "Reaction 3 (drastic oxidation): acetophenone → benzoic acid with --over \"KMnO4\" --under \"drastic oxidation\": the tool draws this row well.",
+  "Each figure is the pinned figure of its own section; the ½ of each reaction sits on the write line under it. Verify every SMILES with --check against the formula given here."
+ ],
+ "input_file": "data/picks/chemistry.json"
+}

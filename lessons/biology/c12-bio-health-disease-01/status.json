@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:12:42",
+  "note": "biology.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:19",
+  "note": "0 errors, 0 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:09:03",
+  "note": "2 peers, 0 errors, 3 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:53",
+  "note": "21 clips, 49 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:41:34",
+  "note": "21 of 21 clips, 238 s; speed far off: end"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T15:02:56",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:37:57",
+  "note": "2:56.64 · 9.2 MB · 13 voice clips · 5 answers · 1 warnings (see c12-bio-health-disease-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:39:12",
+  "note": "0 errors, 1 warnings"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "c12-hist-colonialism-countryside-01",
+ "class": 12,
+ "subject": "History",
+ "chapter": "Colonialism and the Countryside",
+ "chapter_n": 9,
+ "marks": 4,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/history/text.txt (page images: data/sme-cbq/pages/history/p001.png to p050.png; the same bank as data/sme-cbq/raw/history.md)",
+ "qno": "Q5",
+ "pages": [
+  36
+ ],
+ "type": "Source-based (4 marks: 1 + 1 + 2)",
+ "pattern": "source-analysis",
+ "format": "case",
+ "why_picked": "Source-based questions are one whole section of the paper (3 × 4 marks) and 15 of the bank's 72 questions; this one has every kind of part: a quoted phrase to read (5.1), the bank's only sum plus a reason from the passage (5.2), and a part that needs the chapter as well as the source (5.3).",
+ "challenge": "Hard to show on purpose: a 174-word boxed source in three blocks (the textbook's narration, a linking line, the peasant's deed in the first person) with four '...' cuts, a bracketed '(this)' and an italic source line, on a 360-pixel-wide phone. The student must find phrases inside it ('the very same two carriages and four bullocks', 'Rupees four a month', 'In the absence of a receipt') and those words must then reappear in the answer lines while the card has scrolled away. Part (5.2) hides a sum (Rupees four a month, so Rs 48 a year) written in words in the source and in figures in the answer. Part (5.3) needs a fact that is not in the passage, and the student must see that.",
+ "question": {
+  "text": "Read the following source carefully and answer the questions that follow :",
+  "source": {
+   "title": "Deeds of hire",
+   "text": "When debts mounted the peasant was unable to pay back the loan to the moneylender. He had no option but to give over all his possessions - land, carts, and animals - to the moneylender. But without animals he could not continue to cultivate. So he took land on rent and animals on hire. ... He had to sign a deed of hire stating very clearly that these animals and carts did not belong to him. ...\nThe following is the text of a deed that a peasant signed in November 1873 ...\nI have sold to you, on account of the debt due to you, my two carriages having iron axles, with their appurtenances and four bullocks ... I have taken from you on hire under (this) deed the very same two carriages and four bullocks. I shall pay every month the hire thereof at Rupees four a month, and obtain a receipt in your own handwriting. In the absence of a receipt I shall not contend that the hire had been paid.",
+   "from": "From the records of the Deccan Riots Commission"
+  },
+  "parts": [
+   "(5.1) The deed uses the words “the very same two carriages and four bullocks”. What do these words reveal about the condition of the peasant ? (1)",
+   "(5.2) How much hire would the peasant pay in one year under this deed ? Why could the peasant not simply refuse to take the animals on hire ? (1)",
+   "(5.3) How could the condition about receipts be used against the peasant ? Answer with the help of the complaints that ryots made against moneylenders. (2)"
+  ]
+ },
+ "text": "Read the following source carefully and answer the questions that follow :",
+ "model_answer": [
+  {
+   "line": "(5.1) They reveal how helpless debt had made the peasant, who now had to pay hire for the same carts and bullocks that the peasant had once owned.",
+   "mark": "1"
+  },
+  {
+   "line": "(5.2) The peasant would pay Rs 48 in a year."
+  },
+  {
+   "line": "Refusing was not possible, because the peasant could not continue to cultivate the land without animals.",
+   "mark": "1"
+  },
+  {
+   "line": "(5.3) (I) The peasant had agreed not to claim that the hire was paid if there was no receipt, so even a real payment could be denied."
+  },
+  {
+   "line": "(II) Ryots complained that moneylenders refused to give receipts. The peasant could thus be asked to pay again, and such deeds could be enforced through the court.",
+   "mark": "2"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/history.json"
+}

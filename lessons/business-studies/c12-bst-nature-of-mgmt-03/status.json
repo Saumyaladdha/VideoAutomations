@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:10:56",
+  "note": "business-studies.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:20",
+  "note": "0 errors, 1 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:18:28",
+  "note": "2 peers, 0 errors, 0 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:54",
+  "note": "35 clips, 63 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:22:29",
+  "note": "35 of 35 clips, 452 s; speed far off: s06_ok, s06_hint, s09_w2"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:52:55",
+  "note": "5:53.40 · 21.0 MB · 21 voice clips · 9 answers · 1 warnings (see c12-bst-nature-of-mgmt-03.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:55:32",
+  "note": "0 errors, 4 warnings"
+ },
+ "speech": {
+  "state": "failed",
+  "at": "2026-12-18T13:58:29",
+  "note": "1 wrong, 0 unchecked"
+ }
+}

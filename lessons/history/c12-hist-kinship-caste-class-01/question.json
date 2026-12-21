@@ -1,0 +1,80 @@
+{
+ "id": "c12-hist-kinship-caste-class-01",
+ "class": 12,
+ "subject": "History",
+ "chapter": "Kinship, Caste and Class",
+ "chapter_n": 3,
+ "marks": 8,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/history/text.txt (page images: data/sme-cbq/pages/history/p001.png to p050.png; the same bank as data/sme-cbq/raw/history.md)",
+ "qno": "Q6",
+ "pages": [
+  13,
+  14
+ ],
+ "type": "Long answer (8 marks)",
+ "pattern": "opinion-or-evaluation",
+ "format": "points",
+ "why_picked": "The long answer is 24 of the 80 marks of the paper, and 8 of the bank's 14 long answers ask the student to judge a claim or two views; this is the clearest two-view question: twelve pieces of evidence fall into two piles and the conclusion is the student's own.",
+ "challenge": "Hard to show on purpose: a very long copy. 17 sentences, 304 words: a two-sentence opening, twelve numbered points (I) to (XII) of 13 to 25 words each, and a three-sentence conclusion, all on one phone board inside the 600 seconds an 8-mark lesson may take. The points have no headings in the bank, but the point block needs one. The answer takes the second view first ((I) to (IV)) and turns at (V); the student must see the turn, not twelve loose facts. More than a dozen names and terms (Manusmriti, Xuan Zang, Satavahana, Shungas, Kanvas, Shakas, mlechchhas, Charudatta, Mrichchhakatika, Mandasor, Matanga Jataka) must be spelt as NCERT spells them and said correctly. The bank prints no split of the 8 marks.",
+ "question": {
+  "text": "Two students are discussing the Dharmasutras and Dharmashastras. One says, “These texts tell us exactly how people lived.” The other says, “They had no connection with real life.” Evaluate both views with suitable evidence and state your own conclusion."
+ },
+ "text": "Two students are discussing the Dharmasutras and Dharmashastras. One says, “These texts tell us exactly how people lived.” The other says, “They had no connection with real life.” Evaluate both views with suitable evidence and state your own conclusion.",
+ "model_answer": [
+  {
+   "line": "The Dharmasutras and Dharmashastras were Sanskrit texts in which Brahmanas laid down norms for society."
+  },
+  {
+   "line": "They claimed that everybody had to obey these norms, but historians compare them with other evidence."
+  },
+  {
+   "line": "(I) The second view is not fully correct, because studies of other traditions show that these norms were on the whole recognised as authoritative."
+  },
+  {
+   "line": "(II) Most ruling dynasties claimed to follow patriliny, though there were variations in practice."
+  },
+  {
+   "line": "(III) Other textual traditions generally show kings and priests as rich, which partly matches the Brahmanical rules about access to wealth."
+  },
+  {
+   "line": "(IV) The Manusmriti said that chandalas had to live outside the village, and Xuan Zang also observed executioners and scavengers living outside the city."
+  },
+  {
+   "line": "(V) The first view is also not correct, as the influence of Brahmanas was not all-pervasive in a subcontinent with great regional diversity and difficult communication."
+  },
+  {
+   "line": "(VI) Women were expected to adopt the husband's gotra, but many Satavahana queens evidently retained names derived from their father's gotra."
+  },
+  {
+   "line": "(VII) Some of these queens belonged to the same gotra, which went against the ideal of exogamy."
+  },
+  {
+   "line": "(VIII) Only Kshatriyas were supposed to be kings, yet the Shungas and Kanvas were Brahmanas, and the Shakas were regarded as mlechchhas."
+  },
+  {
+   "line": "(IX) Trade was meant for Vaishyas, but Charudatta in the Mrichchhakatika is both a Brahmana and a merchant."
+  },
+  {
+   "line": "(X) Some members of the silk weavers' guild at Mandasor took up other occupations instead of following only their craft."
+  },
+  {
+   "line": "(XI) Draupadi's marriage with the Pandavas suggests that polyandry may have been prevalent amongst ruling elites, though it may have seemed undesirable to Brahmanas."
+  },
+  {
+   "line": "(XII) The Matanga Jataka, in which a chandala questions pride of birth, shows that such norms were also challenged."
+  },
+  {
+   "line": "Thus, both views are one-sided."
+  },
+  {
+   "line": "These texts tell us what their authors wanted society to be, and they did influence people."
+  },
+  {
+   "line": "However, real life was more varied, so they must be read with other sources."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/history.json"
+}

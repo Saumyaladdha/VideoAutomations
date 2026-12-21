@@ -1,0 +1,30 @@
+{
+ "lesson": "c12-bst-nature-of-mgmt-02",
+ "errors": [],
+ "warnings": [
+  "scene s05 ask: the right answer \"Profit\" may already be visible before this ask (board line in scene s04); make sure it does not give the answer away",
+  "scene s04: about 11 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "lesson: a \"quoting lines\" question should let the student find at least one line in the case: add a \"catch\" ask on the question card"
+ ],
+ "asks": [
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s04",
+   "two"
+  ],
+  [
+   "s05",
+   "tiles"
+  ],
+  [
+   "s06",
+   "mcq"
+  ]
+ ],
+ "pattern": "T T A:mcq A:two A:tiles A:mcq T",
+ "speech_minutes": 5.2,
+ "clips": 24
+}

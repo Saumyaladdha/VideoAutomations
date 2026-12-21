@@ -1,0 +1,555 @@
+{
+ "id": "c12-hist-peasants-zamindars-01",
+ "class": 12,
+ "subject": "History",
+ "chapter": "Peasants, Zamindars and the State",
+ "topic": "Deserting the village as resistance",
+ "title": "Peasants who left the village",
+ "marks": 1,
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "real-life",
+  "opening": "real-scene-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "recap-trap"
+ },
+ "question": {
+  "text": "Two statements are given below as Assertion (A) and Reason (R). Read them carefully and choose the correct option :\nAssertion (A) : [[desert|Deserting the village]] was an [[ineff|ineffective]] form of resistance for peasants in Mughal India.\nReason (R) : [[land|Uncultivated land was relatively easy to get]] and there was [[labour|competition over labour resources]].",
+  "options": [
+   "A. Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "B. Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "C. (A) is true, but (R) is false.",
+   "D. (A) is false, but (R) is true."
+  ]
+ },
+ "hook": {
+  "title": "Class 12 · History · 1 mark",
+  "text": "A peasant packs up and walks out of his village. A smart move or a mistake? Watch the story."
+ },
+ "intro": [
+  {
+   "hi": "Ek mark, do statements: pehle ek kahani dekhte hain.",
+   "dev": "एक मार्क, दो स्टेटमेंट्स, पहले एक कहानी देखते हैं।",
+   "en": "One mark, two statements: first, let's watch a story."
+  },
+  {
+   "hi": "Ek peasant apna gaon chhodkar chal deta hai: smart move ya galti?",
+   "dev": "एक पीज़ेंट अपना गाँव छोड़कर चल देता है, स्मार्ट मूव या ग़लती?",
+   "en": "A peasant walks out of his village: a smart move or a mistake?"
+  }
+ ],
+ "figures": {
+  "flight": "<svg viewBox=\"0 0 400 178\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A peasant leaves his village with its heavy revenue demand and goes to uncultivated land where two landholders compete for his labour\"><g data-p=\"vil\" data-on><path class=\"ln thin\" d=\"M8 130H392\"/><rect class=\"ln\" x=\"20\" y=\"100\" width=\"42\" height=\"30\" fill=\"#fff\"/><path class=\"ln\" d=\"M14 100L41.0 79.0L68 100Z\" fill=\"#fff\"/><rect class=\"ln thin\" x=\"35.0\" y=\"112\" width=\"12\" height=\"18\"/><rect class=\"ln\" x=\"76\" y=\"104\" width=\"36\" height=\"26\" fill=\"#fff\"/><path class=\"ln\" d=\"M70 104L94.0 85.8L118 104Z\" fill=\"#fff\"/><rect class=\"ln thin\" x=\"88.0\" y=\"112\" width=\"12\" height=\"18\"/><text class=\"lb sm\" x=\"34\" y=\"151\">Village</text></g><g data-p=\"tax\"><g transform=\"translate(6 -22) scale(0.8)\"><path class=\"ln s4 f4 dep\" d=\"M44 50q-4 -10 8 -12h22q12 2 8 12q22 14 16 38q-4 14 -36 14q-32 0 -34 -14q-4 -24 16 -38z\"/><path class=\"ln s4\" d=\"M46 50h34\"/></g><path class=\"ln s4\" d=\"M44 64v9m-5 -5l5 6l5 -6M82 64v12m-5 -5l5 6l5 -6\"/><text class=\"lb sm t4\" x=\"94\" y=\"22\">Excessive</text><text class=\"lb sm t4\" x=\"94\" y=\"39\">revenue demand</text></g><g data-p=\"pan\" data-pick=\"pan\"><rect x=\"126\" y=\"50\" width=\"66\" height=\"128\" fill=\"transparent\"/><path class=\"ln s5\" d=\"M160 130V90\"/><path class=\"ln s5 f5\" d=\"M142 88q-14 -4 -8 -18q-2 -16 16 -16q8 -12 20 -2q16 0 12 16q10 14 -8 20z\"/><circle class=\"ln s5\" cx=\"146.0\" cy=\"100.4\" r=\"4.4\"/><path class=\"ln s5\" d=\"M146.0 104.8L146.0 115.7M146.0 115.7L141.2 130M146.0 115.7L150.8 130M146.0 107.6L139.2 117.1M146.0 107.6L152.8 117.1\"/><circle class=\"ln s5\" cx=\"174.0\" cy=\"100.4\" r=\"4.4\"/><path class=\"ln s5\" d=\"M174.0 104.8L174.0 115.7M174.0 115.7L169.2 130M174.0 115.7L178.8 130M174.0 107.6L167.2 117.1M174.0 107.6L167.0 121.6\"/><text class=\"lb sm t5\" x=\"128\" y=\"151\">Panchayat</text><text class=\"lb sm t5\" x=\"128\" y=\"168\">no compromise</text></g><g data-p=\"walk\"><path class=\"flow1\" d=\"M200 138H252\"/><path class=\"ln s1\" d=\"M246 132l8 6l-8 6\"/><circle class=\"ln s1 bold\" cx=\"225.0\" cy=\"90.0\" r=\"6.0\"/><path class=\"ln s1 bold\" d=\"M225.0 96.0L222.0 110.7M222.0 110.7L215.6 130M222.0 110.7L228.4 130M224.4 99.6L212.8 112.5M224.4 99.6L210.4 87.6\"/><path class=\"ln s1\" d=\"M212 79l22 -14\"/><circle class=\"ln s1 f1\" cx=\"208\" cy=\"82\" r=\"7\"/><text class=\"lb sm t1\" x=\"190\" y=\"58\">Peasant</text></g><g data-p=\"land\" data-pick=\"land\"><rect x=\"256\" y=\"106\" width=\"136\" height=\"72\" fill=\"transparent\"/><path class=\"ln s3 f3\" d=\"M258 130q4 -16 26 -18h80q22 2 26 18z\"/><path class=\"ln thin s3\" d=\"M268 119L272 128L276 119M272 128V117\"/><path class=\"ln thin s3\" d=\"M286 119L290 128L294 119M290 128V117\"/><path class=\"ln thin s3\" d=\"M304 119L308 128L312 119M308 128V117\"/><path class=\"ln thin s3\" d=\"M322 119L326 128L330 119M326 128V117\"/><path class=\"ln thin s3\" d=\"M340 119L344 128L348 119M344 128V117\"/><path class=\"ln thin s3\" d=\"M358 119L362 128L366 119M362 128V117\"/><text class=\"lb sm t3\" x=\"262\" y=\"151\">Uncultivated land</text></g><g data-p=\"want\" data-pick=\"want\"><rect x=\"244\" y=\"30\" width=\"148\" height=\"76\" fill=\"transparent\"/><circle class=\"ln s6\" cx=\"268.0\" cy=\"67.7\" r=\"5.7\"/><path class=\"ln s6\" d=\"M268.0 73.4L268.0 87.5M268.0 87.5L261.8 106M268.0 87.5L274.2 106M268.0 77.0L259.2 89.3M268.0 77.0L254.0 63.0\"/><circle class=\"ln s6\" cx=\"382.0\" cy=\"62.5\" r=\"6.5\"/><path class=\"ln s6\" d=\"M382.0 69.0L382.0 85.0M382.0 85.0L375.0 106M382.0 85.0L389.0 106M382.0 73.0L372.0 87.0M382.0 73.0L362.0 53.0\"/></g><g data-p=\"wantlb\"><path class=\"ln s6\" d=\"M323 106V80\"/><rect class=\"ln s6 f6\" x=\"290\" y=\"40\" width=\"66\" height=\"40\" rx=\"5\"/><text class=\"lb sm t6\" x=\"296\" y=\"57\">Workers</text><text class=\"lb sm t6\" x=\"296\" y=\"74\">wanted!</text></g><g data-p=\"farm\"><path class=\"ln s3\" d=\"M266 126V114M266 120q-6 -3 -8 -9M266 118q6 -3 8 -8\"/><path class=\"ln s3\" d=\"M280 126V114M280 120q-6 -3 -8 -9M280 118q6 -3 8 -8\"/><path class=\"ln s3\" d=\"M294 126V114M294 120q-6 -3 -8 -9M294 118q6 -3 8 -8\"/><path class=\"ln s3\" d=\"M308 126V114M308 120q-6 -3 -8 -9M308 118q6 -3 8 -8\"/><path class=\"ln s3\" d=\"M322 126V114M322 120q-6 -3 -8 -9M322 118q6 -3 8 -8\"/><path class=\"ln s3\" d=\"M336 126V114M336 120q-6 -3 -8 -9M336 118q6 -3 8 -8\"/><path class=\"ln s3\" d=\"M350 126V114M350 120q-6 -3 -8 -9M350 118q6 -3 8 -8\"/><circle class=\"ln s1 bold\" cx=\"350.0\" cy=\"89.7\" r=\"5.7\"/><path class=\"ln s1 bold\" d=\"M350.0 95.4L350.0 109.5M350.0 109.5L343.8 128M350.0 109.5L356.2 128M350.0 99.0L341.2 111.3M350.0 99.0L334.0 109.0\"/><path class=\"ln s1\" d=\"M334 104l-12 24h-8\"/></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "checks",
+   "title": "Two checks",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "The story",
+     "say": [
+      {
+       "hi": "Dekho, ye ek mark ka Assertion-Reason hai, Mughal peasants par; pehle ek short kahani dekho.",
+       "dev": "देखो, ये एक मार्क का असर्शन-रीज़न है, मुग़ल पीज़ेंट्स पर, पहले एक शॉर्ट कहानी देखो।",
+       "en": "Look, this is a 1-mark Assertion-Reason question on peasants in Mughal India; first, watch a short story."
+      },
+      {
+       "hi": "Ek gaon socho: revenue demand bahut zyada hai, aur gaon ki panchayat compromise nahi kara paayi.",
+       "dev": "एक गाँव सोचो, रेवेन्यू डिमांड बहुत ज़्यादा है, और गाँव की पंचायत कॉम्प्रोमाइज़ नहीं करा पाई।",
+       "en": "Picture a village: the revenue demand is far too high, and the village panchayat could not bring about a compromise."
+      },
+      {
+       "hi": "To peasant gaon chhodkar nikal padta hai: yahi hai village desert karna.",
+       "dev": "तो पीज़ेंट गाँव छोड़कर निकल पड़ता है, यही है विलेज डेज़र्ट करना।",
+       "en": "So the peasant leaves his village and walks off: that is deserting the village."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "flight",
+       "at": 0
+      },
+      {
+       "type": "question",
+       "at": 0.1,
+       "label": "Assertion–Reason · teachers' bank"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "tax"
+       ],
+       "at": 1.2
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pan"
+       ],
+       "at": 1.72
+      },
+      {
+       "type": "show",
+       "ids": [
+        "walk"
+       ],
+       "at": 2.2
+      },
+      {
+       "type": "mark",
+       "target": "desert",
+       "style": "underline",
+       "at": 2.8
+      }
+     ]
+    },
+    {
+     "id": "s01b",
+     "title": "Check (R)",
+     "say": [
+      {
+       "hi": "Aage dekho: uncultivated land khaali padi hai, aasaani se mil jaati thi.",
+       "dev": "आगे देखो, अनकल्टिवेटेड लैंड ख़ाली पड़ी है, आसानी से मिल जाती थी।",
+       "en": "Look ahead: uncultivated land lies empty, and it was easy to get."
+      },
+      {
+       "hi": "Aur wahan do landholders bhi khade hain.",
+       "dev": "और वहाँ दो लैंडहोल्डर्स भी खड़े हैं।",
+       "en": "And two landholders are standing there too."
+      },
+      {
+       "hi": "Labour matlab kaam karne wale haath, jaise ye peasant; to inki competition kahan dikhti hai?",
+       "dev": "लेबर मतलब काम करने वाले हाथ, जैसे ये पीज़ेंट, तो इनकी कॉम्पिटिशन कहाँ दिखती है?",
+       "en": "Labour means working hands, like this peasant; so where do you see the competition for them?"
+      }
+     ],
+     "board": [
+      {
+       "type": "show",
+       "ids": [
+        "land"
+       ],
+       "at": 0.2
+      },
+      {
+       "type": "mark",
+       "target": "land",
+       "style": "underline",
+       "at": 0.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "want"
+       ],
+       "at": 1.3
+      },
+      {
+       "type": "mark",
+       "target": "labour",
+       "style": "underline",
+       "at": 2.75
+      },
+      {
+       "type": "show",
+       "ids": [
+        "wantlb"
+       ],
+       "at": "ok:1.35"
+      },
+      {
+       "type": "point",
+       "head": "Check (R): true",
+       "text": "Peasants who left a village could find uncultivated land elsewhere, and their labour was in demand.",
+       "at": "ok:1.85"
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "device": "where-on-figure",
+      "prompt": "Where in the picture is the competition over labour? Tap it.",
+      "xp": 10,
+      "options": [
+       {
+        "v": "land",
+        "say": [
+         {
+          "hi": "Ye land to Reason ka pehla half hai: land jo aasaani se mil jaati thi.",
+          "dev": "ये लैंड तो रीज़न का पहला हाफ़ है: लैंड जो आसानी से मिल जाती थी।",
+          "en": "This land is the first half of the Reason, the land that was easy to get."
+         },
+         {
+          "hi": "Competition land ke liye nahi, labour ke liye hai, phir socho.",
+          "dev": "कॉम्पिटिशन लैंड के लिए नहीं, लेबर के लिए है, फिर सोचो।",
+          "en": "The competition is not over land, it is over labour; think again."
+         }
+        ],
+        "t": "Uncultivated land"
+       },
+       {
+        "v": "pan",
+        "say": [
+         {
+          "hi": "Panchayat ne to bas gaon me compromise karane ki koshish ki thi.",
+          "dev": "पंचायत ने तो बस गाँव में कॉम्प्रोमाइज़ कराने की कोशिश की थी।",
+          "en": "The panchayat only tried to bring about a compromise in the village."
+         },
+         {
+          "hi": "Wo kisi ke kaam ke liye compete nahi kar rahi, phir socho.",
+          "dev": "वो किसी के काम के लिए कॉम्पीट नहीं कर रही, फिर सोचो।",
+          "en": "It isn't competing for anyone's work; think again."
+         }
+        ],
+        "t": "Panchayat"
+       },
+       {
+        "v": "want",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Shaabaash, land aur labour alag pakde!",
+          "dev": "शाबाश, लैंड और लेबर अलग पकड़े!",
+          "en": "Well done, you kept land and labour apart!"
+         },
+         {
+          "hi": "Dono landholders peasant se kaam karwana chahte hain: yahi labour ki competition hai, to (R) true.",
+          "dev": "दोनों लैंडहोल्डर्स पीज़ेंट से काम करवाना चाहते हैं, यही लेबर की कॉम्पिटिशन है, तो आर ट्रू।",
+          "en": "Both landholders want the peasant to work for them: that is the competition over labour, so (R) is true."
+         }
+        ],
+        "t": "The two landholders"
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Socho, is peasant ka kaam kisko chahiye, aur picture me unhe dhoondho.",
+        "dev": "सोचो, इस पीज़ेंट का काम किसको चाहिए, और पिक्चर में उन्हें ढूँढो।",
+        "en": "Think who wants this peasant's work, and find them in the picture."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s02",
+     "title": "Check (A)",
+     "say": [
+      {
+       "hi": "To Reason true nikla; ab Assertion ki baari: gaon chhodna kaam aaya ya nahi?",
+       "dev": "तो रीज़न ट्रू निकला, अब असर्शन की बारी, गाँव छोड़ना काम आया या नहीं?",
+       "en": "So the Reason holds; now it's the Assertion's turn: did leaving the village work or not?"
+      }
+     ],
+     "board": [
+      {
+       "type": "mark",
+       "target": "desert",
+       "style": "underline",
+       "at": 0.65
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "walk"
+       ],
+       "show": [
+        "farm"
+       ],
+       "at": "ans"
+      },
+      {
+       "type": "stamp",
+       "text": "It worked ✓",
+       "tone": "green",
+       "at": "ok:1.2"
+      },
+      {
+       "type": "mark",
+       "target": "ineff",
+       "style": "highlight",
+       "at": "ok:1.55"
+      },
+      {
+       "type": "point",
+       "head": "Check (A): false",
+       "text": "So desertion was an effective weapon in their hands. They used it when the panchayat failed to bring about a compromise over excessive revenue demands.",
+       "at": "ok:1.85"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "why",
+      "prompt": "(A) calls desertion ineffective. Did it work? Is (A) true?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "failagree",
+        "t": "It failed, so (A) is true",
+        "say": [
+         {
+          "hi": "Ruko, tumne maan liya ki gaon chhodna fail hua.",
+          "dev": "रुको, तुमने मान लिया कि गाँव छोड़ना फ़ेल हुआ।",
+          "en": "Hold on, you assumed that leaving the village failed."
+         },
+         {
+          "hi": "Abhi Check (R) me dekha na, nayi land bhi thi aur kaam ki demand bhi; to ye bekaar kaise hua, phir socho.",
+          "dev": "अभी चेक आर में देखा ना, नई लैंड भी थी और काम की डिमांड भी, तो ये बेकार कैसे हुआ, फिर सोचो।",
+          "en": "We just saw in Check (R): new land, and his work in demand too; so how could that be useless; think again."
+         }
+        ]
+       },
+       {
+        "v": "workagree",
+        "t": "It worked, so (A) is true",
+        "say": [
+         {
+          "hi": "Haan, gaon chhodna kaam aaya, ye tumne sahi pakda.",
+          "dev": "हाँ, गाँव छोड़ना काम आया, ये तुमने सही पकड़ा।",
+          "en": "Yes, leaving the village worked; you got that right."
+         },
+         {
+          "hi": "Par ab Assertion ka har word dhyaan se padho, khaas kar ek word, phir socho.",
+          "dev": "पर अब असर्शन का हर वर्ड ध्यान से पढ़ो, ख़ास कर एक वर्ड, फिर सोचो।",
+          "en": "But now read every word of the Assertion carefully, one word in particular; think again."
+         }
+        ]
+       },
+       {
+        "v": "workdeny",
+        "t": "It worked, so (A) is false",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Kya baat hai, ek word ne tumhe nahi phasaya!",
+          "dev": "क्या बात है, एक वर्ड ने तुम्हें नहीं फँसाया!",
+          "en": "Brilliant, one word could not trick you!"
+         },
+         {
+          "hi": "Desertion peasants ke haath me effective weapon tha, par Assertion use ineffective kehta hai, isliye (A) false.",
+          "dev": "डेज़र्शन पीज़ेंट्स के हाथ में इफ़ेक्टिव वेपन था, पर असर्शन उसे इनइफ़ेक्टिव कहता है, इसलिए ए फ़ॉल्स।",
+          "en": "Desertion was an effective weapon in the peasants' hands, but the Assertion calls it ineffective, so (A) is false."
+         }
+        ]
+       },
+       {
+        "v": "faildeny",
+        "t": "It failed, so (A) is false",
+        "say": [
+         {
+          "hi": "Ruko, tum keh rahe ho ki ye fail hua, aur phir bhi (A) false; ye dono saath nahi chalte.",
+          "dev": "रुको, तुम कह रहे हो कि ये फ़ेल हुआ, और फिर भी ए फ़ॉल्स, ये दोनों साथ नहीं चलते।",
+          "en": "Wait, you say it failed and yet (A) is false; those two don't go together."
+         },
+         {
+          "hi": "Pehle Check (R) se dekho gaon chhodne se kya mila, phir socho.",
+          "dev": "पहले चेक आर से देखो गाँव छोड़ने से क्या मिला, फिर सोचो।",
+          "en": "First see from Check (R) what leaving the village got him; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Do kadam me socho: pehle Check (R) se dekho gaon chhodne se kya mila, phir use Assertion ke words se milao.",
+        "dev": "दो कदम में सोचो, पहले चेक आर से देखो गाँव छोड़ने से क्या मिला, फिर उसे असर्शन के वर्ड्स से मिलाओ।",
+        "en": "Think in two steps: first see from Check (R) what leaving the village got him, then match that with the Assertion's words."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "The option",
+     "say": [
+      {
+       "hi": "Yahan bahut bachche phisalte hain: Reason true hai, aur desertion se juda bhi lagta hai.",
+       "dev": "यहाँ बहुत बच्चे फिसलते हैं, रीज़न ट्रू है, और डेज़र्शन से जुड़ा भी लगता है।",
+       "en": "This is where many students slip: the Reason is true, and it even seems tied to desertion."
+      },
+      {
+       "hi": "To dono checks dekhkar batao, answer line par kaunsa option jayega?",
+       "dev": "तो दोनों चेक्स देखकर बताओ, आंसर लाइन पर कौनसा ऑप्शन जाएगा?",
+       "en": "So look at both checks and tell me: which option goes on the answer line?"
+      }
+     ],
+     "board": [
+      {
+       "type": "point",
+       "head": "Link",
+       "text": "(R) is true, and it shows why (A) is false.",
+       "at": "ans"
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "land",
+        "want"
+       ],
+       "at": "ok:1.3"
+      },
+      {
+       "type": "write",
+       "text": "Ans. D. (A) is false, but (R) is true.",
+       "color": "green",
+       "mark": "1",
+       "at": "ok:2.4"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "Which option goes on the answer line?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "A",
+        "t": "Both true; (R) explains (A)",
+        "say": [
+         {
+          "hi": "Haan, Reason desertion se juda hai, par ye option dono statements ko true maan raha hai.",
+          "dev": "हाँ, रीज़न डेज़र्शन से जुड़ा है, पर ये ऑप्शन दोनों स्टेटमेंट्स को ट्रू मान रहा है।",
+          "en": "Yes, the Reason is tied to desertion, but this option takes both statements as true."
+         },
+         {
+          "hi": "Apna Check (A) yaad karo, phir socho.",
+          "dev": "अपना चेक ए याद करो, फिर सोचो।",
+          "en": "Remember your Check (A); think again."
+         }
+        ]
+       },
+       {
+        "v": "B",
+        "t": "Both true; (R) does not explain (A)",
+        "say": [
+         {
+          "hi": "Ye option bhi dono ko true maan raha hai.",
+          "dev": "ये ऑप्शन भी दोनों को ट्रू मान रहा है।",
+          "en": "This option also takes both as true."
+         },
+         {
+          "hi": "Board par Check (A) ki heading ek baar phir padho, phir socho.",
+          "dev": "बोर्ड पर चेक ए की हेडिंग एक बार फिर पढ़ो, फिर सोचो।",
+          "en": "Read the heading of Check (A) on the board once more; think again."
+         }
+        ]
+       },
+       {
+        "v": "C",
+        "t": "(A) true, (R) false",
+        "say": [
+         {
+          "hi": "Arre, yahan true aur false swap ho gaye.",
+          "dev": "अरे, यहाँ ट्रू और फ़ॉल्स स्वैप हो गए।",
+          "en": "Oops, true and false have swapped here."
+         },
+         {
+          "hi": "Yaad karo, tumne kaunsa statement false paaya tha, phir socho.",
+          "dev": "याद करो, तुमने कौनसा स्टेटमेंट फ़ॉल्स पाया था, फिर सोचो।",
+          "en": "Remember which statement you found false; think again."
+         }
+        ]
+       },
+       {
+        "v": "D",
+        "t": "(A) false, (R) true",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul theek, trap se bach gaye!",
+          "dev": "बिल्कुल ठीक, ट्रैप से बच गए!",
+          "en": "Quite right, you dodged the trap!"
+         },
+         {
+          "hi": "Reason true hai, aur wahi dikhata hai ki Assertion false kyun hai.",
+          "dev": "रीज़न ट्रू है, और वही दिखाता है कि असर्शन फ़ॉल्स क्यों है।",
+          "en": "The Reason is true, and it is exactly what shows why the Assertion is false."
+         },
+         {
+          "hi": "Copy me sirf letter nahi, poora option likho: answer D, (A) is false, but (R) is true.",
+          "dev": "कॉपी में सिर्फ़ लेटर नहीं, पूरा ऑप्शन लिखो, आंसर डी, ए इज़ फ़ॉल्स, बट आर इज़ ट्रू।",
+          "en": "In your copy, write the whole option, not just the letter: answer D, (A) is false, but (R) is true."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Board par dono heads padho, phir unhe har option ke words se match karo.",
+        "dev": "बोर्ड पर दोनों हेड्स पढ़ो, फिर उन्हें हर ऑप्शन के वर्ड्स से मैच करो।",
+        "en": "Read the two heads on the board, then match them with the words of each option."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Read every word of (A): “ineffective”",
+  "A true (R) can show why (A) is false: D"
+ ],
+ "words": [
+  [
+   "Deserting the village",
+   "Leaving one's village to settle and cultivate land somewhere else.",
+   "The form of resistance the Assertion is about."
+  ],
+  [
+   "Resistance",
+   "Action taken to oppose the demands of those in power.",
+   "What peasants offered against the state's demands."
+  ],
+  [
+   "Uncultivated land",
+   "Land that was not yet being farmed.",
+   "The Reason says it was relatively easy to get."
+  ],
+  [
+   "Labour resources",
+   "The people available to work on the land.",
+   "The Reason says there was competition over them."
+  ],
+  [
+   "Panchayat",
+   "The assembly of elders of a village.",
+   "It tried first to settle the matter."
+  ],
+  [
+   "Compromise",
+   "A settlement in which each side gives up part of its demand.",
+   "What the panchayat tried to bring about."
+  ],
+  [
+   "Revenue demand",
+   "The share of the produce that the state claimed as land revenue.",
+   "When it was excessive, peasants resisted."
+  ]
+ ],
+ "end": {
+  "title": "A true Reason, a false Assertion",
+  "card": "Two checks first. The option last.",
+  "say": [
+   {
+    "hi": "Yaad rakho: Assertion ka har word padho, yahan ek word, ineffective, ne poori baat ulat di.",
+    "dev": "याद रखो, असर्शन का हर वर्ड पढ़ो, यहाँ एक वर्ड, इनइफ़ेक्टिव, ने पूरी बात उलट दी।",
+    "en": "Remember: read every word of the Assertion; here one word, ineffective, turned the whole statement around."
+   },
+   {
+    "hi": "Aur true Reason bhi dikha sakta hai ki Assertion false kyun hai: tab option D.",
+    "dev": "और ट्रू रीज़न भी दिखा सकता है कि असर्शन फ़ॉल्स क्यों है, तब ऑप्शन डी।",
+    "en": "And a true Reason can also show why the Assertion is false: then it is option D."
+   }
+  ],
+  "remember_at": [
+   0.5,
+   1.5
+  ]
+ }
+}

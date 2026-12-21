@@ -1,0 +1,25 @@
+{
+ "lesson": "c12-hist-peasants-zamindars-01",
+ "errors": [],
+ "warnings": [
+  "lesson: 1 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)",
+  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+ ],
+ "asks": [
+  [
+   "s01b",
+   "pick"
+  ],
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s03",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:pick A:mcq A:mcq",
+ "speech_minutes": 3.6,
+ "clips": 20
+}

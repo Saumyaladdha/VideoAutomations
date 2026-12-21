@@ -1,0 +1,180 @@
+{
+ "subject": "Biology",
+ "slug": "biology",
+ "class": 12,
+ "source": "data/sme-cbq/pages/biology/ (page images p001.png to p042.png and text.txt); the same bank as text: data/sme-cbq/raw/biology.md",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "Sexual Reproduction in Flowering Plants",
+  "Human Reproduction",
+  "Reproductive Health",
+  "Principles of Inheritance and Variation",
+  "Molecular Basis of Inheritance",
+  "Evolution",
+  "Human Health and Disease",
+  "Microbes in Human Welfare",
+  "Biotechnology: Principles and Processes",
+  "Biotechnology and its Applications",
+  "Organisms and Populations",
+  "Ecosystem",
+  "Biodiversity and Conservation"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-bio-molecular-basis-01",
+   "chapter_n": 5,
+   "chapter": "Molecular Basis of Inheritance",
+   "qno": "Q2",
+   "marks": 1,
+   "type": "Assertion–Reason",
+   "pattern": "misconception-check",
+   "format": "assertion-reason",
+   "why_picked": "Assertion–Reason is one third of the teachers' bank (26 of 78) and 4 of the 16 one-mark questions of the board paper; this one turns on a swapped direction, the commonest trap of the chapter.",
+   "challenge": "The whole answer is a direction: 5′→3′ against 3′→5′. The board must show true prime marks, the two template strands with opposite polarity and the continuous and discontinuous new strands. That needs NCERT's replicating-fork figure with our own large labels over its small printed ones; plain text lines cannot show two antiparallel strands.",
+   "pages": [
+    14
+   ],
+   "question": {
+    "text": "Assertion (A): Replication on one of the template strands of DNA is discontinuous.\nReason (R): DNA-dependent DNA polymerases catalyse polymerisation only in the 3′→5′ direction.\nSelect the correct answer from the options given below:",
+    "options": [
+     "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+     "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+     "(C) Assertion (A) is true, but Reason (R) is false.",
+     "(D) Assertion (A) is false, but Reason (R) is true."
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "Correct option: (C) Assertion (A) is true, but Reason (R) is false.",
+     "mark": "1"
+    },
+    {
+     "line": "Explanation: A is true. R is false: DNA polymerases catalyse polymerisation only in the 5′→3′ direction."
+    },
+    {
+     "line": "Because of this, replication is continuous on the template with 3′→5′ polarity and discontinuous on the template with 5′→3′ polarity."
+    },
+    {
+     "line": "The discontinuous fragments are later joined by DNA ligase."
+    }
+   ],
+   "figure_needs": [
+    "The question prints no figure. The lesson needs NCERT Class 12 Biology Figure 5.8 'Replicating Fork' (python3 pipeline/tools/ncert.py svg BIO12L 5 5.8 --max 640; viewBox 0 0 589 640, crop it): template DNA with 5′ and 3′ ends, continuous synthesis on one side, discontinuous on the other.",
+    "On top of it, as our own parts: the 5′ and 3′ end labels written large, an arrow along each new strand (both 5′→3′), tags 'continuous' and 'discontinuous', and a mark where DNA ligase joins the fragments."
+   ],
+   "verified": "Checked against NCERT Class 12 Biology, chapter 5 (text fetched with pipeline/tools/ncert.py): 'The DNA-dependent DNA polymerases catalyse polymerisation only in one direction, that is 5′→3′ … on one strand (the template with polarity 3′→5′), the replication is continuous, while on the other (the template with polarity 5′→3′), it is discontinuous. The discontinuously synthesised fragments are later joined by the enzyme DNA ligase (Figure 5.8).' So A is true, R is false (it says 3′→5′), option (C) is correct, and every sentence of the explanation matches NCERT. No numbers to compute."
+  },
+  {
+   "lesson_id": "c12-bio-health-disease-01",
+   "chapter_n": 7,
+   "chapter": "Human Health and Disease",
+   "qno": "Q4",
+   "marks": 2,
+   "type": "Competency-Based Question – Diagram/Graph Based",
+   "pattern": "standard-diagram",
+   "format": "diagram",
+   "why_picked": "The bank's only question that asks the student to name the parts of a labelled diagram; diagram questions are 4.5% of past-year questions and carry marks on every label.",
+   "challenge": "Hard to show on purpose: it needs a real labelled diagram. The question's own drawing (a Y with pointers P, Q, R) must be redrawn exactly, and the answer is taught on NCERT's printed Figure 7.4, whose labels give the answer away and are too small on a phone: each must be covered and shown only when the student has named it. The student has to tap parts of the figure, and H_2L_2 needs subscripts.",
+   "pages": [
+    22
+   ],
+   "question": {
+    "text": "The figure given below shows the structure of an antibody molecule.",
+    "parts": [
+     "(a) Identify the parts labelled P and Q. [1]",
+     "(b) Name the region R. Write the symbolic representation of this molecule and name the cells that produce it. [1]"
+    ],
+    "figure": "antibody"
+   },
+   "model_answer": [
+    {
+     "part": "(a)",
+     "line": "(a) P – Heavy chain; Q – Light chain.",
+     "mark": "1"
+    },
+    {
+     "part": "(b)",
+     "line": "(b) R – Antigen-binding site.",
+     "mark": "1"
+    },
+    {
+     "part": "(b)",
+     "line": "The molecule has two heavy and two light chains, so it is represented as H_2L_2."
+    },
+    {
+     "part": "(b)",
+     "line": "Antibodies are produced by B-lymphocytes."
+    }
+   ],
+   "figure_needs": [
+    "Question figure 'antibody': the bank's drawing on page 22 (data/sme-cbq/pages/biology/p022.png), redrawn as an SVG computed in Python: a Y made of two long dark chains (stem and both arms) joined by two short cross-bars at the hinge, with a shorter grey chain lying outside each arm. Pointer P ends on the stem of a long chain (lower right), pointer Q on the short grey chain of the right arm, pointer R at the tip of the left arm where the long and short chains end. Each chain and each pointer is its own part; the three regions are tappable (data-pick).",
+    "For the answer: NCERT Class 12 Biology Figure 7.4 'Structure of an antibody molecule' (python3 pipeline/tools/ncert.py svg BIO12L 7 7.4 --max 640; viewBox 0 0 640 500). Its printed labels 'Heavy chain', 'Light chain' and 'Antigen binding site' are covered with white parts and written again large, shown one by one as each is named."
+   ],
+   "verified": "Checked against NCERT Class 12 Biology, chapter 7 (text and Figure 7.4 fetched with pipeline/tools/ncert.py): 'Each antibody molecule has four peptide chains, two small called light chains and two longer called heavy chains. Hence, an antibody is represented as H₂L₂'; 'The B-lymphocytes produce an army of proteins … called antibodies'. On the bank's figure P points at a long chain (heavy), Q at a short outer chain (light), R at the tip of an arm, which Figure 7.4 labels 'Antigen binding site'. All four statements of the model answer are correct. Count check: 2 heavy + 2 light = 4 chains."
+  },
+  {
+   "lesson_id": "c12-bio-inheritance-01",
+   "chapter_n": 4,
+   "chapter": "Principles of Inheritance and Variation",
+   "qno": "Q5",
+   "marks": 4,
+   "type": "Case-Based Question",
+   "pattern": "graph-or-data-interpretation",
+   "format": "case",
+   "why_picked": "The longest type the bank has (case-based, 1 + 1 + 2) and the hardest Biology answer to lay out: a pedigree to read, a cross to work and two probabilities, with the 2/3 carrier trap.",
+   "challenge": "Hard to show on purpose: a pedigree and a genetics cross. The pedigree must be drawn as an SVG whose every person can be pointed at and tapped (II-2, I-1, III-1) and given a genotype step by step; the cross Aa × Aa must end in the ratio 1 AA : 2 Aa : 1 aa; the probabilities 1/4 and 2/3 are stacked fractions. There is no pedigree block and no cross block yet, so it is a figure plus a table.",
+   "pages": [
+    12
+   ],
+   "question": {
+    "text": "Thalassemia is an autosome-linked recessive blood disease in which reduced synthesis of α or β globin chains leads to formation of abnormal haemoglobin and anaemia. The pedigree below shows the inheritance of this disorder in a family.",
+    "parts": [
+     "(a) Is the disorder dominant or recessive? Give one evidence from the pedigree. [1]",
+     "(b) Is it autosomal or X-linked? Justify using the pedigree. [1]",
+     "(c) Write the genotypes of I-1, II-3 and II-4. What is the probability that the next child of II-3 and II-4 will be affected? What is the probability that II-1 is a carrier? [2]"
+    ],
+    "figure": "pedigree"
+   },
+   "model_answer": [
+    {
+     "part": "(a)",
+     "line": "(a) Recessive. II-2 is affected although both her parents (I-1 and I-2) are unaffected; similarly III-1 is affected though both parents (II-3 and II-4) are unaffected.",
+     "mark": "1"
+    },
+    {
+     "part": "(a)",
+     "line": "So the parents must be carriers."
+    },
+    {
+     "part": "(b)",
+     "line": "(b) Autosomal. The affected daughter II-2 has an unaffected father (I-1).",
+     "mark": "1"
+    },
+    {
+     "part": "(b)",
+     "line": "In X-linked recessive inheritance, an affected daughter must receive the defective X from her father, who would then also be affected."
+    },
+    {
+     "part": "(c)",
+     "line": "(c) I-1 = Aa; II-3 = Aa; II-4 = Aa (both are unaffected but have an affected son, III-1 = aa).",
+     "mark": "2"
+    },
+    {
+     "part": "(c)",
+     "line": "Aa × Aa → 1 AA : 2 Aa : 1 aa, so the probability of an affected child = 1/4 (25%)."
+    },
+    {
+     "part": "(c)",
+     "line": "II-1 is unaffected, so he is AA or Aa from an Aa × Aa cross; probability of being a carrier = 2/3."
+    }
+   ],
+   "figure_needs": [
+    "Question figure 'pedigree': the pedigree on page 12 (data/sme-cbq/pages/biology/p012.png), drawn as an SVG computed in Python. Generation I: I-1 unaffected male (open square) married to I-2 unaffected female (open circle). Their three children, generation II: II-1 unaffected male, II-2 affected female (filled circle), II-3 unaffected male. II-3 is married to II-4, an unaffected female who is not a child of I-1 and I-2. Their two children, generation III: III-1 affected male (filled square), III-2 unaffected female. Roman numerals I, II, III at the left, the numbers 1, 2, 3, 4 under the symbols, the legend 'Affected' (filled) and 'Unaffected' (open) below. Each person is one part and one tap target; a genotype label under each person is a separate part, hidden until Sir derives it.",
+    "The cross Aa × Aa as a table (gametes A and a of each parent → AA, Aa, Aa, aa): the teachers' answer writes it in one line and has no table.",
+    "Reference only: NCERT Class 12 Biology Figure 4.13 'Symbols used in the human pedigree analysis' (python3 pipeline/tools/ncert.py svg BIO12L 4 \"4.13 Symbols\"). Figure 4.14, the sample pedigrees, has no picture in the table."
+   ],
+   "verified": "Recomputed in Python. (1) The pedigree of page 12 was entered person by person and every genotype assignment was enumerated under four modes with full penetrance: autosomal recessive has consistent assignments (4); autosomal dominant, X-linked recessive and X-linked dominant have none. So 'recessive' and 'autosomal' are right, and the evidence quoted (II-2 affected with unaffected parents I-1 and I-2; III-1 affected with unaffected parents II-3 and II-4; affected daughter II-2 with unaffected father I-1) is what excludes the other modes. (2) In every consistent assignment I-1, I-2, II-3 and II-4 are Aa and II-2 and III-1 are aa, as the answer says. (3) Aa × Aa gives AA, Aa, Aa, aa: P(affected) = 1/4 = 25%; P(carrier | unaffected) = 2/3. All match. NCERT chapter 4 calls thalassemia 'an autosome-linked recessive blood disease'."
+  }
+ ],
+ "notes": "The bank has only 1-, 2- and 4-mark questions (13 chapters, 6 each, 78 in all): no 3-, 5-, 6- or 8-mark question, so the long pick is the 4-mark case. Marks are printed per part only, never as half marks; a mark on a model-answer line here is the mark of its whole part. All the text was read; these page images were opened: 6, 10, 12, 14, 16, 17, 21, 22, 26, 35, 38, 41. The eight figures the playbook calls missing are all there in the page images (hormone graph p6, pedigree p12, autoradiogram p16, antibody p22, BOD bars p26, age pyramid p35, pyramid of numbers p38, species–area graphs p41); only the text files lost them. Doubts in the bank, text kept as printed: (1) Ch 4 Q5 (picked): the stem already says 'autosome-linked recessive', which gives away parts (a) and (b); the lesson must make the student prove it from the pedigree. (2) Ch 4 Q1: the alleles are printed without superscripts ('IAi', 'IAIB') even on the page. (3) Ch 13 Q5(c): text.txt loses the powers; the page is right: (A_2/A_1)^Z = 100^0.2 = 10^0.4 ≈ 2.5 (recomputed 2.51). (4) Ch 3 Q5(b) ends in 'etc.'; Ch 2 Q5(c) spells 'sheded'. (5) Several scientific names are not in italics (Anopheles and the last letter of histolytica in Ch 7 Q1; Mycobacterium, Toxoplasma in Ch 7 Q2; names in Ch 6 Q6 and Ch 8 Q6). All 11 numerical answers of the bank were recomputed and are correct; no wrong fact was found in the three picks."
+}

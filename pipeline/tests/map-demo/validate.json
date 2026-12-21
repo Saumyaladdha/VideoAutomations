@@ -1,0 +1,38 @@
+{
+ "lesson": "map-demo",
+ "errors": [],
+ "warnings": [
+  "lesson: 2 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)",
+  "intro sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "intro sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "end sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s01 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s01 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s01 sentence 2: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s02 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s02 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 sentence 2: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 0 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 0 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 1 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 1 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 2 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 2 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 3 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 3 sentence 1: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask hint sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "lesson: the main path is about 0.8 min of speech for 3 marks (target 2.8 to 4.2 min)",
+  "lesson: 1 asks for 3 marks (expected 3 to 5)"
+ ],
+ "asks": [
+  [
+   "s03",
+   "pick"
+  ]
+ ],
+ "pattern": "T T A:pick",
+ "speech_minutes": 1.2,
+ "clips": 10
+}

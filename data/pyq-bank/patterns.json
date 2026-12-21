@@ -1,0 +1,1687 @@
+{
+ "accountancy": {
+  "questions": 2177,
+  "forms": {
+   "long": 686,
+   "short": 680,
+   "mcq": 674,
+   "assertion-reason": 46,
+   "case-based": 43,
+   "fill-blank": 40,
+   "very-short": 5,
+   "true-false": 3
+  },
+  "patterns": {
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 914,
+    "share": 42.0,
+    "cbq": 380,
+    "marks": {
+     "1": 24,
+     "3": 338,
+     "4": 203,
+     "6": 349
+    }
+   },
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 488,
+    "share": 22.4,
+    "cbq": 407,
+    "marks": {
+     "1": 207,
+     "3": 154,
+     "4": 55,
+     "6": 72
+    }
+   },
+   "formula-numerical": {
+    "group": "Routine working",
+    "count": 199,
+    "share": 9.1,
+    "cbq": 30,
+    "marks": {
+     "1": 169,
+     "3": 23,
+     "4": 7
+    }
+   },
+   "direct-fact": {
+    "group": "Recall",
+    "count": 197,
+    "share": 9.0,
+    "cbq": 0,
+    "marks": {
+     "1": 157,
+     "3": 35,
+     "4": 5
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 102,
+    "share": 4.7,
+    "cbq": 0,
+    "marks": {
+     "1": 27,
+     "3": 61,
+     "4": 14
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 83,
+    "share": 3.8,
+    "cbq": 32,
+    "marks": {
+     "1": 78,
+     "3": 5
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 59,
+    "share": 2.7,
+    "cbq": 55,
+    "marks": {
+     "1": 36,
+     "3": 18,
+     "4": 4,
+     "6": 1
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 46,
+    "share": 2.1,
+    "cbq": 17,
+    "marks": {
+     "1": 19,
+     "3": 27
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 40,
+    "share": 1.8,
+    "cbq": 40,
+    "marks": {
+     "1": 18,
+     "3": 16,
+     "4": 6
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 27,
+    "share": 1.2,
+    "cbq": 3,
+    "marks": {
+     "1": 16,
+     "3": 11
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 13,
+    "share": 0.6,
+    "cbq": 4,
+    "marks": {
+     "1": 12,
+     "3": 1
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 9,
+    "share": 0.4,
+    "cbq": 9,
+    "marks": {
+     "1": 2,
+     "4": 1,
+     "6": 6
+    }
+   }
+  }
+ },
+ "biology": {
+  "questions": 2468,
+  "forms": {
+   "short": 1263,
+   "mcq": 491,
+   "long": 375,
+   "assertion-reason": 129,
+   "case-based": 114,
+   "very-short": 82,
+   "match": 11,
+   "other": 2,
+   "fill-blank": 1
+  },
+  "patterns": {
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 643,
+    "share": 26.1,
+    "cbq": 4,
+    "marks": {
+     "1": 14,
+     "2": 213,
+     "3": 239,
+     "5": 177
+    }
+   },
+   "direct-fact": {
+    "group": "Recall",
+    "count": 625,
+    "share": 25.3,
+    "cbq": 0,
+    "marks": {
+     "1": 265,
+     "2": 200,
+     "3": 118,
+     "4": 8,
+     "5": 34
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 225,
+    "share": 9.1,
+    "cbq": 32,
+    "marks": {
+     "1": 29,
+     "2": 84,
+     "3": 74,
+     "4": 7,
+     "5": 31
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 160,
+    "share": 6.5,
+    "cbq": 33,
+    "marks": {
+     "1": 157,
+     "3": 3
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 145,
+    "share": 5.9,
+    "cbq": 94,
+    "marks": {
+     "1": 37,
+     "2": 36,
+     "3": 29,
+     "4": 26,
+     "5": 17
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 140,
+    "share": 5.7,
+    "cbq": 5,
+    "marks": {
+     "1": 19,
+     "2": 43,
+     "3": 53,
+     "5": 25
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 131,
+    "share": 5.3,
+    "cbq": 6,
+    "marks": {
+     "1": 5,
+     "2": 15,
+     "3": 48,
+     "4": 1,
+     "5": 62
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 110,
+    "share": 4.5,
+    "cbq": 0,
+    "marks": {
+     "1": 9,
+     "2": 13,
+     "3": 53,
+     "5": 35
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 104,
+    "share": 4.2,
+    "cbq": 84,
+    "marks": {
+     "1": 18,
+     "2": 36,
+     "3": 38,
+     "4": 1,
+     "5": 11
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 100,
+    "share": 4.1,
+    "cbq": 29,
+    "marks": {
+     "1": 32,
+     "2": 28,
+     "3": 23,
+     "4": 8,
+     "5": 9
+    }
+   },
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 29,
+    "share": 1.2,
+    "cbq": 26,
+    "marks": {
+     "1": 15,
+     "2": 5,
+     "3": 4,
+     "4": 2,
+     "5": 3
+    }
+   },
+   "formula-numerical": {
+    "group": "Routine working",
+    "count": 28,
+    "share": 1.1,
+    "cbq": 4,
+    "marks": {
+     "1": 23,
+     "2": 4,
+     "3": 1
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 17,
+    "share": 0.7,
+    "cbq": 16,
+    "marks": {
+     "1": 9,
+     "2": 4,
+     "3": 3,
+     "5": 1
+    }
+   },
+   "opinion-or-evaluation": {
+    "group": "Evaluation",
+    "count": 8,
+    "share": 0.3,
+    "cbq": 3,
+    "marks": {
+     "3": 7,
+     "5": 1
+    }
+   },
+   "standard-derivation-or-proof": {
+    "group": "Recall",
+    "count": 3,
+    "share": 0.1,
+    "cbq": 0,
+    "marks": {
+     "2": 1,
+     "3": 1,
+     "5": 1
+    }
+   }
+  }
+ },
+ "business-studies": {
+  "questions": 1777,
+  "forms": {
+   "short": 624,
+   "mcq": 455,
+   "case-based": 336,
+   "long": 257,
+   "assertion-reason": 38,
+   "fill-blank": 31,
+   "match": 23,
+   "very-short": 9,
+   "true-false": 2,
+   "source-based": 2
+  },
+  "patterns": {
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 734,
+    "share": 41.3,
+    "cbq": 0,
+    "marks": {
+     "1": 67,
+     "3": 220,
+     "4": 220,
+     "6": 227
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 560,
+    "share": 31.5,
+    "cbq": 373,
+    "marks": {
+     "1": 201,
+     "3": 130,
+     "4": 119,
+     "6": 110
+    }
+   },
+   "direct-fact": {
+    "group": "Recall",
+    "count": 178,
+    "share": 10.0,
+    "cbq": 0,
+    "marks": {
+     "1": 143,
+     "3": 24,
+     "4": 5,
+     "6": 6
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 110,
+    "share": 6.2,
+    "cbq": 3,
+    "marks": {
+     "1": 34,
+     "3": 38,
+     "4": 21,
+     "6": 17
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 80,
+    "share": 4.5,
+    "cbq": 12,
+    "marks": {
+     "1": 78,
+     "3": 2
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 66,
+    "share": 3.7,
+    "cbq": 56,
+    "marks": {
+     "1": 19,
+     "3": 19,
+     "4": 17,
+     "6": 11
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 21,
+    "share": 1.2,
+    "cbq": 1,
+    "marks": {
+     "1": 1,
+     "3": 14,
+     "4": 1,
+     "6": 5
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 13,
+    "share": 0.7,
+    "cbq": 0,
+    "marks": {
+     "1": 1,
+     "3": 5,
+     "4": 5,
+     "6": 2
+    }
+   },
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 7,
+    "share": 0.4,
+    "cbq": 7,
+    "marks": {
+     "1": 1,
+     "3": 1,
+     "4": 2,
+     "6": 3
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 4,
+    "share": 0.2,
+    "cbq": 4,
+    "marks": {
+     "1": 1,
+     "4": 3
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 3,
+    "share": 0.2,
+    "cbq": 3,
+    "marks": {
+     "1": 1,
+     "3": 1,
+     "4": 1
+    }
+   },
+   "source-analysis": {
+    "group": "Interpretation",
+    "count": 1,
+    "share": 0.1,
+    "cbq": 0,
+    "marks": {
+     "4": 1
+    }
+   }
+  }
+ },
+ "chemistry": {
+  "questions": 1562,
+  "forms": {
+   "short": 679,
+   "mcq": 529,
+   "assertion-reason": 182,
+   "long": 72,
+   "case-based": 50,
+   "very-short": 48,
+   "match": 2
+  },
+  "patterns": {
+   "direct-fact": {
+    "group": "Recall",
+    "count": 327,
+    "share": 20.9,
+    "cbq": 0,
+    "marks": {
+     "1": 225,
+     "2": 48,
+     "3": 32,
+     "4": 14,
+     "5": 8
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 195,
+    "share": 12.5,
+    "cbq": 58,
+    "marks": {
+     "1": 195
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 195,
+    "share": 12.5,
+    "cbq": 23,
+    "marks": {
+     "1": 44,
+     "2": 51,
+     "3": 74,
+     "4": 7,
+     "5": 19
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 159,
+    "share": 10.2,
+    "cbq": 1,
+    "marks": {
+     "1": 10,
+     "2": 67,
+     "3": 63,
+     "4": 3,
+     "5": 16
+    }
+   },
+   "formula-numerical": {
+    "group": "Routine working",
+    "count": 124,
+    "share": 7.9,
+    "cbq": 17,
+    "marks": {
+     "1": 45,
+     "2": 25,
+     "3": 41,
+     "4": 3,
+     "5": 10
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 124,
+    "share": 7.9,
+    "cbq": 49,
+    "marks": {
+     "1": 52,
+     "2": 44,
+     "3": 20,
+     "4": 6,
+     "5": 2
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 95,
+    "share": 6.1,
+    "cbq": 3,
+    "marks": {
+     "1": 11,
+     "2": 58,
+     "3": 20,
+     "4": 5,
+     "5": 1
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 93,
+    "share": 6.0,
+    "cbq": 50,
+    "marks": {
+     "1": 35,
+     "2": 18,
+     "3": 25,
+     "4": 3,
+     "5": 12
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 81,
+    "share": 5.2,
+    "cbq": 58,
+    "marks": {
+     "1": 39,
+     "2": 22,
+     "3": 15,
+     "4": 4,
+     "5": 1
+    }
+   },
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 76,
+    "share": 4.9,
+    "cbq": 42,
+    "marks": {
+     "1": 18,
+     "2": 5,
+     "3": 36,
+     "5": 17
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 40,
+    "share": 2.6,
+    "cbq": 31,
+    "marks": {
+     "1": 17,
+     "2": 12,
+     "3": 7,
+     "4": 2,
+     "5": 2
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 33,
+    "share": 2.1,
+    "cbq": 22,
+    "marks": {
+     "1": 22,
+     "2": 9,
+     "3": 1,
+     "5": 1
+    }
+   },
+   "standard-derivation-or-proof": {
+    "group": "Recall",
+    "count": 15,
+    "share": 1.0,
+    "cbq": 0,
+    "marks": {
+     "2": 9,
+     "3": 5,
+     "4": 1
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 5,
+    "share": 0.3,
+    "cbq": 0,
+    "marks": {
+     "2": 2,
+     "3": 3
+    }
+   }
+  }
+ },
+ "economics": {
+  "questions": 1770,
+  "forms": {
+   "short": 775,
+   "mcq": 413,
+   "long": 313,
+   "fill-blank": 81,
+   "assertion-reason": 73,
+   "case-based": 72,
+   "true-false": 26,
+   "match": 9,
+   "very-short": 8
+  },
+  "patterns": {
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 386,
+    "share": 21.8,
+    "cbq": 7,
+    "marks": {
+     "1": 42,
+     "3": 147,
+     "4": 111,
+     "6": 83,
+     "None": 3
+    }
+   },
+   "direct-fact": {
+    "group": "Recall",
+    "count": 258,
+    "share": 14.6,
+    "cbq": 0,
+    "marks": {
+     "1": 196,
+     "3": 52,
+     "4": 8,
+     "6": 2
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 197,
+    "share": 11.1,
+    "cbq": 55,
+    "marks": {
+     "1": 146,
+     "3": 21,
+     "4": 21,
+     "6": 9
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 184,
+    "share": 10.4,
+    "cbq": 35,
+    "marks": {
+     "1": 29,
+     "3": 62,
+     "4": 57,
+     "6": 36
+    }
+   },
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 155,
+    "share": 8.8,
+    "cbq": 125,
+    "marks": {
+     "1": 9,
+     "3": 47,
+     "4": 29,
+     "6": 70
+    }
+   },
+   "formula-numerical": {
+    "group": "Routine working",
+    "count": 114,
+    "share": 6.4,
+    "cbq": 14,
+    "marks": {
+     "1": 32,
+     "3": 54,
+     "4": 20,
+     "6": 8
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 104,
+    "share": 5.9,
+    "cbq": 57,
+    "marks": {
+     "1": 42,
+     "3": 21,
+     "4": 20,
+     "6": 21
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 98,
+    "share": 5.5,
+    "cbq": 91,
+    "marks": {
+     "1": 20,
+     "3": 26,
+     "4": 28,
+     "6": 24
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 82,
+    "share": 4.6,
+    "cbq": 10,
+    "marks": {
+     "1": 12,
+     "3": 28,
+     "4": 18,
+     "6": 24
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 71,
+    "share": 4.0,
+    "cbq": 64,
+    "marks": {
+     "1": 15,
+     "3": 13,
+     "4": 26,
+     "6": 17
+    }
+   },
+   "opinion-or-evaluation": {
+    "group": "Evaluation",
+    "count": 49,
+    "share": 2.8,
+    "cbq": 13,
+    "marks": {
+     "3": 25,
+     "4": 10,
+     "6": 14
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 21,
+    "share": 1.2,
+    "cbq": 12,
+    "marks": {
+     "1": 12,
+     "3": 5,
+     "4": 3,
+     "6": 1
+    }
+   },
+   "source-analysis": {
+    "group": "Interpretation",
+    "count": 21,
+    "share": 1.2,
+    "cbq": 4,
+    "marks": {
+     "3": 1,
+     "4": 3,
+     "6": 17
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 19,
+    "share": 1.1,
+    "cbq": 1,
+    "marks": {
+     "1": 1,
+     "3": 2,
+     "4": 14,
+     "6": 2
+    }
+   },
+   "standard-derivation-or-proof": {
+    "group": "Recall",
+    "count": 9,
+    "share": 0.5,
+    "cbq": 0,
+    "marks": {
+     "3": 2,
+     "6": 7
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 2,
+    "share": 0.1,
+    "cbq": 0,
+    "marks": {
+     "4": 2
+    }
+   }
+  }
+ },
+ "geography": {
+  "questions": 1683,
+  "forms": {
+   "mcq": 452,
+   "short": 420,
+   "long": 376,
+   "map": 245,
+   "source-based": 55,
+   "case-based": 50,
+   "assertion-reason": 44,
+   "match": 24,
+   "fill-blank": 11,
+   "very-short": 6
+  },
+  "patterns": {
+   "direct-fact": {
+    "group": "Recall",
+    "count": 675,
+    "share": 40.1,
+    "cbq": 1,
+    "marks": {
+     "1": 545,
+     "3": 88,
+     "5": 42
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 415,
+    "share": 24.7,
+    "cbq": 0,
+    "marks": {
+     "1": 14,
+     "3": 202,
+     "5": 199
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 198,
+    "share": 11.8,
+    "cbq": 11,
+    "marks": {
+     "1": 6,
+     "3": 113,
+     "5": 79
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 105,
+    "share": 6.2,
+    "cbq": 14,
+    "marks": {
+     "1": 105
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 94,
+    "share": 5.6,
+    "cbq": 4,
+    "marks": {
+     "1": 38,
+     "3": 33,
+     "5": 23
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 49,
+    "share": 2.9,
+    "cbq": 0,
+    "marks": {
+     "1": 49
+    }
+   },
+   "opinion-or-evaluation": {
+    "group": "Evaluation",
+    "count": 42,
+    "share": 2.5,
+    "cbq": 9,
+    "marks": {
+     "3": 11,
+     "5": 31
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 37,
+    "share": 2.2,
+    "cbq": 25,
+    "marks": {
+     "1": 13,
+     "3": 23,
+     "5": 1
+    }
+   },
+   "source-analysis": {
+    "group": "Interpretation",
+    "count": 31,
+    "share": 1.8,
+    "cbq": 1,
+    "marks": {
+     "1": 5,
+     "3": 26
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 27,
+    "share": 1.6,
+    "cbq": 6,
+    "marks": {
+     "1": 23,
+     "3": 4
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 9,
+    "share": 0.5,
+    "cbq": 6,
+    "marks": {
+     "1": 4,
+     "3": 4,
+     "5": 1
+    }
+   },
+   "other": {
+    "group": "Other",
+    "count": 1,
+    "share": 0.1,
+    "cbq": 1,
+    "marks": {
+     "1": 1
+    }
+   }
+  }
+ },
+ "history": {
+  "questions": 1282,
+  "forms": {
+   "mcq": 500,
+   "short": 295,
+   "long": 215,
+   "source-based": 117,
+   "match": 50,
+   "assertion-reason": 40,
+   "fill-blank": 31,
+   "very-short": 22,
+   "map": 7,
+   "case-based": 5
+  },
+  "patterns": {
+   "direct-fact": {
+    "group": "Recall",
+    "count": 588,
+    "share": 45.9,
+    "cbq": 0,
+    "marks": {
+     "1": 389,
+     "3": 112,
+     "4": 18,
+     "8": 69
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 210,
+    "share": 16.4,
+    "cbq": 0,
+    "marks": {
+     "1": 7,
+     "3": 114,
+     "4": 1,
+     "8": 88
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 138,
+    "share": 10.8,
+    "cbq": 13,
+    "marks": {
+     "1": 32,
+     "3": 64,
+     "8": 42
+    }
+   },
+   "source-analysis": {
+    "group": "Interpretation",
+    "count": 109,
+    "share": 8.5,
+    "cbq": 39,
+    "marks": {
+     "1": 2,
+     "3": 3,
+     "4": 102,
+     "8": 2
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 102,
+    "share": 8.0,
+    "cbq": 9,
+    "marks": {
+     "1": 101,
+     "3": 1
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 54,
+    "share": 4.2,
+    "cbq": 1,
+    "marks": {
+     "1": 48,
+     "3": 6
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 42,
+    "share": 3.3,
+    "cbq": 1,
+    "marks": {
+     "1": 27,
+     "3": 10,
+     "8": 5
+    }
+   },
+   "opinion-or-evaluation": {
+    "group": "Evaluation",
+    "count": 13,
+    "share": 1.0,
+    "cbq": 2,
+    "marks": {
+     "1": 1,
+     "3": 8,
+     "8": 4
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 11,
+    "share": 0.9,
+    "cbq": 4,
+    "marks": {
+     "1": 7,
+     "3": 3,
+     "8": 1
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 7,
+    "share": 0.5,
+    "cbq": 0,
+    "marks": {
+     "1": 7
+    }
+   },
+   "other": {
+    "group": "Other",
+    "count": 4,
+    "share": 0.3,
+    "cbq": 0,
+    "marks": {
+     "1": 4
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 3,
+    "share": 0.2,
+    "cbq": 0,
+    "marks": {
+     "1": 3
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 1,
+    "share": 0.1,
+    "cbq": 0,
+    "marks": {
+     "3": 1
+    }
+   }
+  }
+ },
+ "maths": {
+  "questions": 2352,
+  "forms": {
+   "mcq": 925,
+   "short": 888,
+   "long": 265,
+   "case-based": 100,
+   "assertion-reason": 67,
+   "very-short": 64,
+   "fill-blank": 43
+  },
+  "patterns": {
+   "formula-numerical": {
+    "group": "Routine working",
+    "count": 722,
+    "share": 30.7,
+    "cbq": 33,
+    "marks": {
+     "1": 448,
+     "2": 215,
+     "3": 40,
+     "4": 7,
+     "5": 12
+    }
+   },
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 699,
+    "share": 29.7,
+    "cbq": 227,
+    "marks": {
+     "1": 247,
+     "2": 108,
+     "3": 153,
+     "4": 41,
+     "5": 150
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 333,
+    "share": 14.2,
+    "cbq": 12,
+    "marks": {
+     "1": 5,
+     "2": 80,
+     "3": 184,
+     "4": 4,
+     "5": 60
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 120,
+    "share": 5.1,
+    "cbq": 94,
+    "marks": {
+     "1": 84,
+     "2": 26,
+     "3": 3,
+     "4": 2,
+     "5": 5
+    }
+   },
+   "standard-derivation-or-proof": {
+    "group": "Recall",
+    "count": 113,
+    "share": 4.8,
+    "cbq": 7,
+    "marks": {
+     "1": 1,
+     "2": 33,
+     "3": 48,
+     "4": 2,
+     "5": 29
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 111,
+    "share": 4.7,
+    "cbq": 109,
+    "marks": {
+     "1": 27,
+     "2": 14,
+     "3": 9,
+     "4": 38,
+     "5": 23
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 109,
+    "share": 4.6,
+    "cbq": 73,
+    "marks": {
+     "1": 105,
+     "2": 3,
+     "3": 1
+    }
+   },
+   "direct-fact": {
+    "group": "Recall",
+    "count": 56,
+    "share": 2.4,
+    "cbq": 0,
+    "marks": {
+     "1": 54,
+     "2": 2
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 33,
+    "share": 1.4,
+    "cbq": 32,
+    "marks": {
+     "1": 21,
+     "2": 2,
+     "3": 4,
+     "4": 3,
+     "5": 3
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 22,
+    "share": 0.9,
+    "cbq": 5,
+    "marks": {
+     "1": 13,
+     "2": 8,
+     "3": 1
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 16,
+    "share": 0.7,
+    "cbq": 0,
+    "marks": {
+     "1": 15,
+     "2": 1
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 10,
+    "share": 0.4,
+    "cbq": 2,
+    "marks": {
+     "1": 10
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 5,
+    "share": 0.2,
+    "cbq": 4,
+    "marks": {
+     "1": 3,
+     "4": 2
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 3,
+    "share": 0.1,
+    "cbq": 0,
+    "marks": {
+     "2": 1,
+     "5": 2
+    }
+   }
+  }
+ },
+ "physics": {
+  "questions": 2395,
+  "forms": {
+   "short": 1148,
+   "mcq": 761,
+   "long": 215,
+   "assertion-reason": 127,
+   "case-based": 75,
+   "fill-blank": 41,
+   "very-short": 28
+  },
+  "patterns": {
+   "multi-step-numerical": {
+    "group": "Application",
+    "count": 410,
+    "share": 17.1,
+    "cbq": 301,
+    "marks": {
+     "1": 116,
+     "2": 125,
+     "3": 134,
+     "4": 15,
+     "5": 20
+    }
+   },
+   "formula-numerical": {
+    "group": "Routine working",
+    "count": 358,
+    "share": 14.9,
+    "cbq": 53,
+    "marks": {
+     "1": 182,
+     "2": 97,
+     "3": 63,
+     "4": 13,
+     "5": 3
+    }
+   },
+   "standard-derivation-or-proof": {
+    "group": "Recall",
+    "count": 297,
+    "share": 12.4,
+    "cbq": 25,
+    "marks": {
+     "1": 2,
+     "2": 49,
+     "3": 132,
+     "4": 1,
+     "5": 113
+    }
+   },
+   "direct-fact": {
+    "group": "Recall",
+    "count": 235,
+    "share": 9.8,
+    "cbq": 2,
+    "marks": {
+     "1": 185,
+     "2": 25,
+     "3": 16,
+     "4": 8,
+     "5": 1
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 210,
+    "share": 8.8,
+    "cbq": 87,
+    "marks": {
+     "1": 90,
+     "2": 58,
+     "3": 44,
+     "4": 10,
+     "5": 8
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 166,
+    "share": 6.9,
+    "cbq": 18,
+    "marks": {
+     "1": 7,
+     "2": 65,
+     "3": 70,
+     "4": 1,
+     "5": 23
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 129,
+    "share": 5.4,
+    "cbq": 120,
+    "marks": {
+     "1": 50,
+     "2": 29,
+     "3": 33,
+     "4": 12,
+     "5": 5
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 129,
+    "share": 5.4,
+    "cbq": 60,
+    "marks": {
+     "1": 126,
+     "2": 3
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 125,
+    "share": 5.2,
+    "cbq": 116,
+    "marks": {
+     "1": 64,
+     "2": 31,
+     "3": 21,
+     "4": 2,
+     "5": 7
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 120,
+    "share": 5.0,
+    "cbq": 108,
+    "marks": {
+     "1": 73,
+     "2": 16,
+     "3": 16,
+     "4": 10,
+     "5": 5
+    }
+   },
+   "standard-diagram": {
+    "group": "Recall",
+    "count": 108,
+    "share": 4.5,
+    "cbq": 10,
+    "marks": {
+     "2": 44,
+     "3": 50,
+     "5": 14
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 80,
+    "share": 3.3,
+    "cbq": 25,
+    "marks": {
+     "1": 24,
+     "2": 27,
+     "3": 25,
+     "5": 4
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 27,
+    "share": 1.1,
+    "cbq": 11,
+    "marks": {
+     "1": 12,
+     "2": 5,
+     "3": 8,
+     "4": 1,
+     "5": 1
+    }
+   },
+   "procedure-or-format": {
+    "group": "Routine working",
+    "count": 1,
+    "share": 0.0,
+    "cbq": 0,
+    "marks": {
+     "2": 1
+    }
+   }
+  }
+ },
+ "political-science": {
+  "questions": 2002,
+  "forms": {
+   "short": 773,
+   "long": 596,
+   "mcq": 321,
+   "case-based": 74,
+   "map": 51,
+   "very-short": 45,
+   "assertion-reason": 44,
+   "source-based": 40,
+   "match": 35,
+   "fill-blank": 23
+  },
+  "patterns": {
+   "direct-fact": {
+    "group": "Recall",
+    "count": 788,
+    "share": 39.4,
+    "cbq": 1,
+    "marks": {
+     "1": 263,
+     "2": 194,
+     "4": 215,
+     "6": 116
+    }
+   },
+   "definition-or-statement": {
+    "group": "Recall",
+    "count": 629,
+    "share": 31.4,
+    "cbq": 0,
+    "marks": {
+     "1": 23,
+     "2": 207,
+     "4": 197,
+     "6": 202
+    }
+   },
+   "conceptual-reasoning": {
+    "group": "Reasoning",
+    "count": 214,
+    "share": 10.7,
+    "cbq": 9,
+    "marks": {
+     "1": 4,
+     "2": 95,
+     "4": 56,
+     "6": 59
+    }
+   },
+   "opinion-or-evaluation": {
+    "group": "Evaluation",
+    "count": 92,
+    "share": 4.6,
+    "cbq": 35,
+    "marks": {
+     "1": 1,
+     "2": 33,
+     "4": 29,
+     "6": 29
+    }
+   },
+   "compare-or-differentiate": {
+    "group": "Reasoning",
+    "count": 84,
+    "share": 4.2,
+    "cbq": 3,
+    "marks": {
+     "1": 26,
+     "2": 26,
+     "4": 17,
+     "6": 15
+    }
+   },
+   "misconception-check": {
+    "group": "Reasoning",
+    "count": 80,
+    "share": 4.0,
+    "cbq": 16,
+    "marks": {
+     "1": 71,
+     "2": 8,
+     "4": 1
+    }
+   },
+   "source-analysis": {
+    "group": "Interpretation",
+    "count": 46,
+    "share": 2.3,
+    "cbq": 27,
+    "marks": {
+     "4": 46
+    }
+   },
+   "identify-from-case": {
+    "group": "Application",
+    "count": 42,
+    "share": 2.1,
+    "cbq": 3,
+    "marks": {
+     "1": 3,
+     "4": 39
+    }
+   },
+   "situation-application": {
+    "group": "Application",
+    "count": 14,
+    "share": 0.7,
+    "cbq": 7,
+    "marks": {
+     "2": 7,
+     "4": 6,
+     "6": 1
+    }
+   },
+   "other": {
+    "group": "Other",
+    "count": 7,
+    "share": 0.3,
+    "cbq": 0,
+    "marks": {
+     "1": 7
+    }
+   },
+   "graph-or-data-interpretation": {
+    "group": "Interpretation",
+    "count": 3,
+    "share": 0.1,
+    "cbq": 2,
+    "marks": {
+     "4": 2,
+     "6": 1
+    }
+   },
+   "what-if-prediction": {
+    "group": "Application",
+    "count": 3,
+    "share": 0.1,
+    "cbq": 3,
+    "marks": {
+     "2": 2,
+     "4": 1
+    }
+   }
+  }
+ }
+}

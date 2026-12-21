@@ -1,0 +1,234 @@
+{
+ "number": 2,
+ "id": "c12-prism-min-deviation-01",
+ "title": "Equilateral prism, i = e",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "marks": 2,
+ "source": {
+  "label": "Practice question"
+ },
+ "question": "A ray of light passes through an equilateral glass prism in such a way that the angle of incidence is equal to the angle of emergence and each of these angles is 3/4 of the angle of the prism. Find the angle of deviation.",
+ "answer": "30°",
+ "status": "final",
+ "packaged_at": "2026-12-15T19:30:48",
+ "video": {
+  "file": "Video 02 - Equilateral prism, i = e.mp4",
+  "seconds": 290.88,
+  "picture": "h264 780x1688",
+  "sound": "aac 48000 Hz"
+ },
+ "voice": {
+  "clips": 23,
+  "speech_checked": "23 of 23 clips, median similarity 1.00"
+ },
+ "asks": [
+  "sort",
+  "mcq",
+  "tiles",
+  "aim"
+ ],
+ "sections": [
+  "Equilateral prism",
+  "See it",
+  "Solve",
+  "Check",
+  "Three exam lines"
+ ],
+ "timeline": [
+  {
+   "t": 0.0,
+   "what": "question",
+   "text": "Question screen, Sir reads the intro",
+   "at": "0:00"
+  },
+  {
+   "t": 17.8,
+   "what": "start",
+   "text": "Student taps \"Solve with Sir\"",
+   "at": "0:17"
+  },
+  {
+   "t": 18.15,
+   "what": "part",
+   "text": "Part 1 · Equilateral prism",
+   "at": "0:18"
+  },
+  {
+   "t": 48.74,
+   "what": "part",
+   "text": "Part 2 · See it",
+   "at": "0:48"
+  },
+  {
+   "t": 77.53,
+   "what": "part",
+   "text": "Part 3 · Solve",
+   "at": "1:17"
+  },
+  {
+   "t": 98.9,
+   "what": "ask",
+   "scene": "s04",
+   "kind": "sort",
+   "text": "Ask (sort): Sort each part: Given or To find?",
+   "at": "1:38"
+  },
+  {
+   "t": 101.14,
+   "what": "answer",
+   "scene": "s04",
+   "text": "Student sorts every card",
+   "at": "1:41"
+  },
+  {
+   "t": 146.82,
+   "what": "ask",
+   "scene": "s05",
+   "kind": "mcq",
+   "text": "Ask (mcq): In a prism, δ = ?",
+   "at": "2:26"
+  },
+  {
+   "t": 148.66,
+   "what": "answer",
+   "scene": "s05",
+   "text": "Student answers: δ = i + e − A, and says how sure",
+   "at": "2:28"
+  },
+  {
+   "t": 174.7,
+   "what": "ask",
+   "scene": "s06",
+   "kind": "tiles",
+   "text": "Ask (tiles): δ = ?",
+   "at": "2:54"
+  },
+  {
+   "t": 177.14,
+   "what": "answer",
+   "scene": "s06",
+   "text": "Student answers: 30°",
+   "at": "2:57"
+  },
+  {
+   "t": 187.16,
+   "what": "part",
+   "text": "Part 4 · Check",
+   "at": "3:07"
+  },
+  {
+   "t": 216.14,
+   "what": "ask",
+   "scene": "s07",
+   "kind": "aim",
+   "text": "Ask (aim): At which i is δ the smallest?",
+   "at": "3:36"
+  },
+  {
+   "t": 218.1,
+   "what": "answer",
+   "scene": "s07",
+   "text": "Student finds the angle",
+   "at": "3:38"
+  },
+  {
+   "t": 246.23,
+   "what": "part",
+   "text": "Part 5 · Three exam lines",
+   "at": "4:06"
+  },
+  {
+   "t": 266.68,
+   "what": "end",
+   "text": "End: You didn't stop at 45°!",
+   "at": "4:26"
+  }
+ ],
+ "checks": {
+  "validate": "done",
+  "compare": "done",
+  "voice": "done",
+  "build": "done",
+  "test": "done",
+  "review": "done",
+  "video": "done",
+  "videocheck": "done",
+  "review_verdict": "PASS",
+  "video_verdict": "PASS"
+ },
+ "files": [
+  "README.md",
+  "Video 02 - Equilateral prism, i = e.mp4",
+  "data/checks/compare.json",
+  "data/checks/dur.json",
+  "data/checks/record.json",
+  "data/checks/screens-1280x720-sheet0.png",
+  "data/checks/screens-1280x720-sheet1.png",
+  "data/checks/screens-1280x720-sheet2.png",
+  "data/checks/screens-360x640-wrong-sheet0.png",
+  "data/checks/screens-360x640-wrong-sheet1.png",
+  "data/checks/screens-360x640-wrong-sheet2.png",
+  "data/checks/screens-360x640-wrong-sheet3.png",
+  "data/checks/screens-390x844-sheet0.png",
+  "data/checks/screens-390x844-sheet1.png",
+  "data/checks/screens-390x844-sheet2.png",
+  "data/checks/speech.json",
+  "data/checks/status.json",
+  "data/checks/test-1280x720.json",
+  "data/checks/test-360x640-wrong.json",
+  "data/checks/test-390x844.json",
+  "data/checks/validate.json",
+  "data/checks/video-sheet-1.png",
+  "data/checks/video-sheet-2.png",
+  "data/checks/video-sheet-3.png",
+  "data/checks/video-sheet-4.png",
+  "data/checks/video-sheet-5.png",
+  "data/checks/videocheck.json",
+  "data/checks/videocheck.md",
+  "data/checks/voice-meta.json",
+  "data/lesson.json",
+  "data/question.json",
+  "data/review-log.md",
+  "data/reviews/round-1-content.md",
+  "data/reviews/round-2-content.md",
+  "data/reviews/round-3-content.md",
+  "data/reviews/round-3-screen.md",
+  "data/reviews/round-4-content.md",
+  "data/reviews/round-4-screen.md",
+  "data/reviews/round-5-content.md",
+  "data/reviews/round-5-screen.md",
+  "data/reviews/round-6-screen.md",
+  "data/reviews/video-round-1.md",
+  "data/reviews/video-round-2.md",
+  "data/reviews/video-round-3.md",
+  "interactive/audio/end.mp4",
+  "interactive/audio/intro.mp4",
+  "interactive/audio/s01.mp4",
+  "interactive/audio/s02.mp4",
+  "interactive/audio/s03.mp4",
+  "interactive/audio/s04.mp4",
+  "interactive/audio/s04_hint.mp4",
+  "interactive/audio/s04_ok.mp4",
+  "interactive/audio/s04_w1.mp4",
+  "interactive/audio/s04_w3.mp4",
+  "interactive/audio/s05.mp4",
+  "interactive/audio/s05_ok.mp4",
+  "interactive/audio/s05_sure.mp4",
+  "interactive/audio/s05_w0.mp4",
+  "interactive/audio/s05_w2.mp4",
+  "interactive/audio/s06.mp4",
+  "interactive/audio/s06_ok.mp4",
+  "interactive/audio/s06_w1.mp4",
+  "interactive/audio/s06_w2.mp4",
+  "interactive/audio/s07.mp4",
+  "interactive/audio/s07_hint.mp4",
+  "interactive/audio/s07_ok.mp4",
+  "interactive/audio/s08.mp4",
+  "interactive/index.html",
+  "poster.jpg",
+  "script.md",
+  "data/manifest.json"
+ ]
+}

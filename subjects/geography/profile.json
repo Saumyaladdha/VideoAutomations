@@ -1,0 +1,270 @@
+{
+ "name": "Geography",
+ "code": "geo",
+ "class": 12,
+ "teacher": {
+  "role": "Geography teacher",
+  "terms": "geography terms and place names such as neodeterminism, demographic transition, crude birth rate, hinterland, entrepot, Chhotanagpur, Paradwip, Visakhapatnam, Trans-Siberian, Rhine, said the way Indian teachers say them; numbers the Indian way (teen lakh pachhattar hazaar), 'per cent' for %",
+  "scene": "telling the small story of the case, then dictating headed points while pointing at a table or a diagram on the board"
+ },
+ "screen": {
+  "auto_fractions": false
+ },
+ "formats": {
+  "mcq": {
+   "given": "never"
+  },
+  "assertion-reason": {
+   "given": "never"
+  },
+  "points": {
+   "given": "never"
+  },
+  "case": {
+   "given": "never"
+  },
+  "table": {
+   "given": "never"
+  },
+  "numerical": {
+   "given": "optional"
+  }
+ },
+ "length": {
+  "1": [
+   40,
+   100,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "avoid": [
+   "circuit",
+   "aim"
+  ],
+  "fit": [
+   "catch",
+   "sort",
+   "order",
+   "examine",
+   "two",
+   "pick",
+   "tiles",
+   "estimate",
+   "slider",
+   "lightning",
+   "mcq"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "\\d\\s?%",
+   "write 'per cent' in words, as NCERT and the teachers do: 17.29 per cent (% stays only in a table heading that the question printed)"
+  ],
+  [
+   "\\bpercent\\b",
+   "two words: per cent; the difference of two percentages is 'percentage points' (6.45 percentage points)"
+  ],
+  [
+   "(?<![\\d,.])\\d{5,}(?![\\d,])",
+   "a number of five digits or more takes commas: 18,500 km, 25,851.9 thousand, 3,75,340"
+  ],
+  [
+   "(?<![\\d,.])\\d{3},\\d{3}(?![\\d,])|(?<![\\d,.])\\d{1,3}(?:,\\d{3}){2,}(?![\\d,])",
+   "Indian commas for Indian data: 3,75,340 and 31,47,021 (not 375,340); a world figure is copied as the question prints it"
+  ],
+  [
+   "\\d(?:km|cm|mm|kg|ha|m|MW)\\b",
+   "leave a space before the unit: 700 km, 75 cm, 600 m"
+  ],
+  [
+   "km\\s?2\\b|km\\^2|km²|sq\\.\\s?km|\\bkms\\b",
+   "write density as the teachers do: 1,029 persons per sq km; distance as km (no 's')"
+  ],
+  [
+   "(?<![\\w,.)])-\\d",
+   "a negative figure takes the real minus sign: −200, −0.47 per cent"
+  ],
+  [
+   "(?<![\\w.,])\\d+\\s?/\\s?\\d+(?![\\w.])",
+   "Geography writes shares in words: one-third, two-fifth, more than half; a period as 2021-22"
+  ],
+  [
+   "(?<![\\d\\w])\\.\\d",
+   "a decimal starts with 0: 0.685, not .685"
+  ],
+  [
+   "-->|->|=>",
+   "no arrows in a Geography answer: write the link in words (so, therefore, leads to, as a result)"
+  ],
+  [
+   "\\b(?:[Ss]tage\\s*(?:4|5|IV|V|four|five)|(?:[Ff]ourth|[Ff]ifth)\\s+stage)\\b",
+   "NCERT's demographic transition has three stages only: first stage, second stage, last stage"
+  ],
+  [
+   "\\b(?:urbaniz|industrializ|organiz|specializ|fertiliz|mechaniz|commercializ|utiliz|liberaliz|globaliz|naturaliz|humaniz|civiliz)\\w*|\\b(?:labor|harbor|center|centers|kilometers?|meters?|program|programs|neighbor\\w*|color\\w*|favorable|unfavorable|defense|plow\\w*|traveled|traveling)\\b",
+   "NCERT (British) spelling: urbanisation, industrialisation, fertiliser, labour, harbour, centre, kilometre, programme, neighbouring, favourable, defence"
+  ],
+  [
+   "\\b(?:Hooghly|Hoogly|Hugly)\\b",
+   "NCERT spelling: Hugli river (India book), river Hoogli (world book)"
+  ],
+  [
+   "\\bParadip\\b|\\bParadeep\\b",
+   "NCERT spelling: Paradwip Port"
+  ],
+  [
+   "\\bBellary\\b|\\bOrissa\\b|\\bAllahabad\\b|\\bBangalore\\b|\\bBombay\\b|\\bCalcutta\\b|\\bMadras\\b|\\bPondicherry\\b|\\bUttaranchal\\b|\\bGurgaon\\b|\\bVizag\\b",
+   "current names as in the teachers' bank: Ballari, Odisha, Prayagraj, Bengaluru, Mumbai (Mumbai High), Kolkata, Chennai, Puducherry, Uttarakhand, Gurugram, Visakhapatnam"
+  ],
+  [
+   "(?<!\\()\\bKandla\\b(?!\\))",
+   "the port's name is Deendayal Port (Kandla)"
+  ],
+  [
+   "\\b(?:neo-determinism|neo determinism|possiblism|Griffith-Taylor|Trans Siberian|Trans Canadian|Vladivostock|Ralegaon|Bharmour|Hariyali|Arvari|Nava Sheva|Chotanagpur|Chattisgarh|Maharastra|Tamilnadu|Uttrakhand|Mediterranian)\\b",
+   "textbook spelling: neodeterminism, possibilism, Griffith Taylor, Trans-Siberian, Trans-Canadian, Vladivostok, Ralegan Siddhi, Bharmaur, Haryali, Arvary, Nhava Sheva, Chhotanagpur, Chhattisgarh, Maharashtra, Tamil Nadu, Uttarakhand, Mediterranean"
+  ],
+  [
+   "\\betc\\b\\.?",
+   "never end a point with 'etc.': name the examples NCERT names, or stop after two"
+  ],
+  [
+   "\\bb/w\\b|\\bw\\.r\\.t\\.?|\\bw/o\\b|\\s&\\s|\\bvs\\.?\\s|\\bi\\.e\\b(?!\\.)|\\be\\.g\\b(?!\\.)",
+   "no shorthand on the copy: between, with respect to, without, and; i.e. and e.g. with both dots"
+  ],
+  [
+   "\\b(?:Given|To find)\\s*:",
+   "a Geography copy has no Given / To find: open with the direct line (the name, or 'No, I do not agree with ...')"
+  ],
+  [
+   "\\bINR\\b|₹",
+   "Indian trade tables are in 'Rs. crore', as NCERT and the question print them"
+  ]
+ ],
+ "patterns": {
+  "direct-fact": {
+   "format": "mcq",
+   "note": "40.1%: a 1-mark MCQ, in the bank always on a small story or a table: reason in one or two lines, why the tempting option fails, then 'Ans. (B) full text'; at 3 and 5 marks the same facts come as map items (not built)"
+  },
+  "definition-or-statement": {
+   "format": "points",
+   "note": "24.7%: explain any three (3 marks) or any five (5 marks): one direct opening line, then numbered points, each a short heading plus one or two NCERT sentences; one point = one mark"
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "11.8%: 'why', 'justify', 'analyse the statement': the stand or the name in the first line, then headed reasons; in a case each reason ends with a sentence about the person or place of the case"
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "6.2%, all 1 mark: Check A, Check R, Link, then 'Ans. (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).'; the usual trap is two true statements with no link"
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "5.6%: name both things in one line, then a three-column table Basis · X · Y with full-sentence cells, one row per mark; 1-mark versions are MCQs on a list or a two-farm table"
+  },
+  "standard-diagram": {
+   "format": "diagram",
+   "note": "2.9%: in Geography these are the map items (locate and label on the outline map of India, identify A to G on the world map): the map block is not built yet, so no lessons; the one textbook diagram is the demographic transition curve, computed in Python"
+  },
+  "opinion-or-evaluation": {
+   "format": "points",
+   "note": "2.5%: 'do you agree', 'justify both the views': the verdict first ('No, I do not agree with Meera.' or 'Both the views are correct.'), then numbered arguments; two views split 3 + 2 under two sub-headings"
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "2.2%: a table (urbanisation, trade, birth and death rates) or the transition curve with sub-parts 4.1 to 4.3: each answer quotes the cells it uses with their units; a difference of percentages is 'percentage points'"
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "1.8%: an NCERT passage (Dharavi, human development) with three 1-mark sub-parts: each answer lifts the words of the passage, then adds one linking sentence"
+  },
+  "identify-from-case": {
+   "format": "case",
+   "note": "1.6%: a story names no concept; the copy names it in the first line (1 mark) and explains its features with words of the case; at 1 mark it is an MCQ (format mcq) decided by two clue phrases"
+  },
+  "situation-application": {
+   "format": "points",
+   "note": "0.5% of past-year questions but most of the teachers' bank: 'suggest', 'advise', 'which should it choose': the choice in the first line, then headed arguments each tied to the case; one site, unit or family per point when the case lists them"
+  },
+  "formula-numerical": {
+   "format": "mcq",
+   "note": "not counted in the past-year questions; the bank has three one-line sums inside MCQs and source parts (actual growth, natural increase, percentage points): words = numbers = answer with its unit, no Given block"
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "only as a sub-part in the bank ('if this canal is closed for a few weeks...'): the effect first, then its result, in two short sentences"
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Human Geography: Nature and Scope"
+  },
+  {
+   "n": 2,
+   "name": "The World Population: Distribution, Density and Growth"
+  },
+  {
+   "n": 3,
+   "name": "Human Development"
+  },
+  {
+   "n": 4,
+   "name": "Primary Activities"
+  },
+  {
+   "n": 5,
+   "name": "Secondary Activities"
+  },
+  {
+   "n": 6,
+   "name": "Tertiary and Quaternary Activities"
+  },
+  {
+   "n": 7,
+   "name": "Transport and Communication"
+  },
+  {
+   "n": 8,
+   "name": "International Trade"
+  },
+  {
+   "n": 9,
+   "name": "Population: Distribution, Density, Growth and Composition"
+  },
+  {
+   "n": 10,
+   "name": "Human Settlements"
+  },
+  {
+   "n": 11,
+   "name": "Land Resources and Agriculture"
+  },
+  {
+   "n": 12,
+   "name": "Water Resources"
+  },
+  {
+   "n": 13,
+   "name": "Mineral and Energy Resources"
+  },
+  {
+   "n": 14,
+   "name": "Planning and Sustainable Development in Indian Context"
+  },
+  {
+   "n": 15,
+   "name": "Transport and Communication (India)"
+  },
+  {
+   "n": 16,
+   "name": "International Trade (India)"
+  },
+  {
+   "n": 17,
+   "name": "Geographical Perspective on Selected Issues and Problems"
+  }
+ ]
+}

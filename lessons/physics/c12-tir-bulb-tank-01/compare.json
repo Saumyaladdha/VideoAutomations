@@ -1,0 +1,15 @@
+{
+ "lesson": "c12-tir-bulb-tank-01",
+ "chapter": "Ray Optics",
+ "compared_with": [
+  "c10-electricity-parallel-01",
+  "c12-lens-real-double-01",
+  "c12-prism-min-deviation-01",
+  "c12-tir-three-liquids-01"
+ ],
+ "pattern": "T T A:slider T A:pick A:tiles",
+ "errors": [],
+ "warnings": [
+  "variety: same chapter as c12-prism-min-deviation-01: shares the device(s) explore-by-moving"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "c12-bio-health-disease-01",
+ "class": 12,
+ "subject": "Biology",
+ "chapter": "Human Health and Disease",
+ "chapter_n": 7,
+ "marks": 2,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/biology/ (page images p001.png to p042.png and text.txt); the same bank as text: data/sme-cbq/raw/biology.md",
+ "qno": "Q4",
+ "pages": [
+  22
+ ],
+ "type": "Competency-Based Question – Diagram/Graph Based",
+ "pattern": "standard-diagram",
+ "format": "diagram",
+ "why_picked": "The bank's only question that asks the student to name the parts of a labelled diagram; diagram questions are 4.5% of past-year questions and carry marks on every label.",
+ "challenge": "Hard to show on purpose: it needs a real labelled diagram. The question's own drawing (a Y with pointers P, Q, R) must be redrawn exactly, and the answer is taught on NCERT's printed Figure 7.4, whose labels give the answer away and are too small on a phone: each must be covered and shown only when the student has named it. The student has to tap parts of the figure, and H_2L_2 needs subscripts.",
+ "question": {
+  "text": "The figure given below shows the structure of an antibody molecule.",
+  "parts": [
+   "(a) Identify the parts labelled P and Q. [1]",
+   "(b) Name the region R. Write the symbolic representation of this molecule and name the cells that produce it. [1]"
+  ],
+  "figure": "antibody"
+ },
+ "text": "The figure given below shows the structure of an antibody molecule.",
+ "model_answer": [
+  {
+   "part": "(a)",
+   "line": "(a) P – Heavy chain; Q – Light chain.",
+   "mark": "1"
+  },
+  {
+   "part": "(b)",
+   "line": "(b) R – Antigen-binding site.",
+   "mark": "1"
+  },
+  {
+   "part": "(b)",
+   "line": "The molecule has two heavy and two light chains, so it is represented as H_2L_2."
+  },
+  {
+   "part": "(b)",
+   "line": "Antibodies are produced by B-lymphocytes."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "Question figure 'antibody': the bank's drawing on page 22 (data/sme-cbq/pages/biology/p022.png), redrawn as an SVG computed in Python: a Y made of two long dark chains (stem and both arms) joined by two short cross-bars at the hinge, with a shorter grey chain lying outside each arm. Pointer P ends on the stem of a long chain (lower right), pointer Q on the short grey chain of the right arm, pointer R at the tip of the left arm where the long and short chains end. Each chain and each pointer is its own part; the three regions are tappable (data-pick).",
+  "For the answer: NCERT Class 12 Biology Figure 7.4 'Structure of an antibody molecule' (python3 pipeline/tools/ncert.py svg BIO12L 7 7.4 --max 640; viewBox 0 0 640 500). Its printed labels 'Heavy chain', 'Light chain' and 'Antigen binding site' are covered with white parts and written again large, shown one by one as each is named."
+ ],
+ "input_file": "data/picks/biology.json"
+}

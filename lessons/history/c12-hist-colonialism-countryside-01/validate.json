@@ -1,0 +1,34 @@
+{
+ "lesson": "c12-hist-colonialism-countryside-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s01b",
+   "pick"
+  ],
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s03",
+   "catch"
+  ],
+  [
+   "s04",
+   "mcq"
+  ],
+  [
+   "s05",
+   "examine"
+  ],
+  [
+   "s06",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:pick A:mcq A:catch A:mcq A:examine T A:mcq",
+ "speech_minutes": 7.0,
+ "clips": 40
+}

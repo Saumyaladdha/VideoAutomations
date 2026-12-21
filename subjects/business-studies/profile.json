@@ -1,0 +1,190 @@
+{
+ "name": "Business Studies",
+ "code": "bst",
+ "class": 12,
+ "teacher": {
+  "role": "Business Studies teacher who reads a case aloud like a short story, stops at the clue line, and then dictates the answer point by point",
+  "terms": "management terms said the way Indian commerce teachers say them: effective, efficient, all pervasive, multi-dimensional, top level, Fayol, Taylor, Maslow, delegation, decentralisation, trading on equity, SEBI; rupee amounts in lakh and crore (barah lakh, do lakh)",
+  "scene": "underlining a line of a case on the board and writing a headed point beside it"
+ },
+ "screen": {
+  "auto_fractions": false
+ },
+ "formats": {
+  "mcq": {
+   "given": "never"
+  },
+  "assertion-reason": {
+   "given": "never"
+  },
+  "case": {
+   "given": "never"
+  },
+  "points": {
+   "given": "never"
+  }
+ },
+ "length": {
+  "1": [
+   45,
+   100,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "fit": [
+   "catch",
+   "mcq",
+   "sort",
+   "order",
+   "examine",
+   "two",
+   "lightning"
+  ],
+  "avoid": [
+   "circuit",
+   "aim",
+   "slider",
+   "estimate"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "\\bRs\\.?\\s?\\d|\\bINR\\b",
+   "write the rupee sign and a space, as CBSE prints it: ₹ 2,00,000"
+  ],
+  [
+   "₹\\d",
+   "put a space after ₹, as the question paper does: ₹ 12,00,000"
+  ],
+  [
+   "\\b\\d{3},\\d{3}\\b",
+   "Indian commas: 2,00,000 and 12,00,000, never 200,000 or 1,200,000"
+  ],
+  [
+   "\\d\\s?/-",
+   "no '/-' after an amount: ₹ 500"
+  ],
+  [
+   "\\b\\d[\\d,.]*\\s?(million|billion|mn|bn)\\b",
+   "write lakh and crore, as CBSE does: ₹ 80 lakhs, ₹ 2 crore"
+  ],
+  [
+   "\\d\\s+%",
+   "no space before the percent sign: 10%"
+  ],
+  [
+   "\\bAns\\b\\s?[.:\\-]|\\bSol\\b\\s?[.:\\-]",
+   "write the full word: 'Answer:'"
+  ],
+  [
+   "\\b[Aa]ll[- ]pervading\\b|\\bmulti dimensional\\b|\\bmultidimentional\\b",
+   "use NCERT's words: 'all pervasive', 'multi-dimensional'"
+  ],
+  [
+   "\\bMas[sl]ow'?s? [Hh]eirarchy|\\bMaslaw\\b|\\bFayal\\b|\\bTailor'?s\\b",
+   "spell the names as NCERT does: Maslow's Need Hierarchy, Fayol, Taylor"
+  ]
+ ],
+ "patterns": {
+  "definition-or-statement": {
+   "format": "points",
+   "note": "41.3%: 'state / explain any three'. One point per idea: NCERT heading, then one sentence for 'state' or two to three and an example for 'explain'. At 1 mark it is an MCQ: format mcq."
+  },
+  "identify-from-case": {
+   "format": "case",
+   "note": "31.5%: name the concept alone first, quote the case line word for word when the question says 'quoting lines', then explain. At 1 mark it is an MCQ: format mcq."
+  },
+  "direct-fact": {
+   "format": "mcq",
+   "note": "10.0%: a one-line MCQ or fill in the blank. The deciding NCERT phrase, then 'Answer: (D) full text of the option'."
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "6.2%: a compare table with 'Basis' as the first column, one basis per mark, never two paragraphs."
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "4.5%: mostly 'Statement I / Statement II' at 1 mark. Check each statement on its own; there is no Link step unless the paper says Assertion and Reason."
+  },
+  "situation-application": {
+   "format": "case",
+   "note": "3.7%: a story to judge (effective or efficient, which commission, which right). At 1 mark use format mcq; the ₹ figures are clues, not a sum."
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "1.2%: 'give reason', 'why is it said'. A verdict line first, then the reason as headed points in NCERT's words."
+  },
+  "procedure-or-format": {
+   "format": "points",
+   "note": "0.7%: the steps of a process (planning, organising, staffing, selection, controlling) as numbered points in the textbook order; the order earns the marks."
+  },
+  "multi-step-numerical": {
+   "format": "table",
+   "note": "0.4%: trading on equity, Financial Management only. An EBIT to EPS statement for the two companies side by side, then one conclusion line."
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "0.2%: a small table of standard against actual or a picture described in words. Quote the figure read, then name the concept."
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "0.2%: 'how will this affect the fixed or working capital requirement'. The direction first (more or less), then the factor, then the reason."
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "0.1%: a passage with sub-parts. Answer part by part with the passage's words quoted."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Nature and Significance of Management"
+  },
+  {
+   "n": 2,
+   "name": "Principles of Management"
+  },
+  {
+   "n": 3,
+   "name": "Business Environment"
+  },
+  {
+   "n": 4,
+   "name": "Planning"
+  },
+  {
+   "n": 5,
+   "name": "Organising"
+  },
+  {
+   "n": 6,
+   "name": "Staffing"
+  },
+  {
+   "n": 7,
+   "name": "Directing"
+  },
+  {
+   "n": 8,
+   "name": "Controlling"
+  },
+  {
+   "n": 9,
+   "name": "Financial Management"
+  },
+  {
+   "n": 10,
+   "name": "Financial Markets"
+  },
+  {
+   "n": 11,
+   "name": "Marketing"
+  },
+  {
+   "n": 12,
+   "name": "Consumer Protection"
+  }
+ ]
+}

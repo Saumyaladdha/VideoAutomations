@@ -1,0 +1,13 @@
+{
+ "id": "c12-prism-min-deviation-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "marks": "2",
+ "source_text": "Practice",
+ "text": "A ray of light passes through an equilateral glass prism in such a way that the angle of incidence is equal to the angle of emergence and each of these angles is 3/4 of the angle of the prism. Find the angle of deviation.",
+ "answer": "30°",
+ "figure": "an equilateral glass prism with a ray passing through it",
+ "options": "",
+ "input_file": "/Users/saumyaladdha/newFlow/physics/input/example-batch.md"
+}

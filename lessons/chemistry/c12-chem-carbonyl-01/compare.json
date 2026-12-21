@@ -1,0 +1,11 @@
+{
+ "lesson": "c12-chem-carbonyl-01",
+ "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+ "compared_with": [
+  "c12-chem-d-block-01",
+  "c12-chem-solutions-01"
+ ],
+ "pattern": "T T T A:two A:mcq T A:order A:tiles T",
+ "errors": [],
+ "warnings": []
+}

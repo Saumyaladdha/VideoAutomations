@@ -1,0 +1,34 @@
+{
+ "lesson": "c12-phy-dual-nature-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "pick"
+  ],
+  [
+   "s04",
+   "examine"
+  ],
+  [
+   "s05",
+   "mcq"
+  ],
+  [
+   "s06",
+   "pick"
+  ],
+  [
+   "s07",
+   "tiles"
+  ],
+  [
+   "s08",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:pick T A:examine A:mcq A:pick A:tiles A:mcq",
+ "speech_minutes": 7.0,
+ "clips": 35
+}

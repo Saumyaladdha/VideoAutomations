@@ -1,0 +1,47 @@
+{
+ "id": "c12-geo-world-population-01",
+ "class": 12,
+ "subject": "Geography",
+ "chapter": "The World Population: Distribution, Density and Growth",
+ "chapter_n": 2,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/geography/ (page images ch01-p001.png to ch17-p003.png and ch01-text.txt to ch17-text.txt; the PDFs are data/sme-cbq/raw/geography/ch01.pdf to ch17.pdf, one per chapter)",
+ "qno": "Q1",
+ "pages": [
+  1
+ ],
+ "type": "Multiple-Choice Question (with a diagram)",
+ "pattern": "identify-from-case",
+ "format": "mcq",
+ "why_picked": "The only question of the bank that prints a diagram: a three-line case about Country Z must be matched to a stage and then found on the demographic transition curve (1-mark MCQs are 53 of the bank's 102 questions and 17 of the 30 questions of the paper).",
+ "challenge": "Hard to show on purpose: the question IS a diagram. The birth rate and death rate curves must be computed and drawn (NCERT's Geography figures are not in the NCERT tool), with the four dotted positions P, Q, R, S as parts the student can tap, the axis values 35 and 15, a solid and a dashed line that stay readable on a 330 px wide figure, and no stage names on it before the ask (they would give S away). All this inside the 40 to 100 s of a 1-mark lesson.",
+ "question": {
+  "text": "Study the given diagram. P, Q, R and S show the positions of four countries on the demographic transition curve.\nCountry Z is highly urbanised and literate. Its people deliberately control the family size and its population is almost stable. Which position on the diagram best represents Country Z?",
+  "options": [
+   "(A) P",
+   "(B) Q",
+   "(C) R",
+   "(D) S"
+  ]
+ },
+ "text": "Study the given diagram. P, Q, R and S show the positions of four countries on the demographic transition curve.\nCountry Z is highly urbanised and literate. Its people deliberately control the family size and its population is almost stable. Which position on the diagram best represents Country Z?",
+ "model_answer": [
+  {
+   "line": "Ans. (D) S",
+   "mark": "1"
+  },
+  {
+   "line": "Country Z is in the last stage, where both fertility and mortality have declined considerably and the population is either stable or grows slowly."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "The question's own diagram (ch02-p001.png), printed between the first sentence and the case: redraw it exactly as an SVG computed in Python. Vertical axis labelled 'CBR/CDR' with only two values, 35 and 15; horizontal axis labelled 'Time'; no stage names.",
+  "Birth rate: a solid blue line. It waves gently around 35 at the start, runs level at 35 up to the middle of the figure, then falls in an S-shape and meets the death rate just above 15, and waves gently around 15 at the end. Labelled 'Birth rate' above the level part.",
+  "Death rate: a dashed red line. It waves around 35 together with the birth rate at the start, begins to fall soon after P, falls fast (about 24 at Q), flattens to about 15 well before R, then waves around 15 at the end. Labelled 'Death rate' under the curve.",
+  "Four dotted vertical lines with the letters P, Q, R, S above them, at about 0.10, 0.33, 0.66 and 0.94 of the length of the curve: P where both rates wave at 35; Q where the birth rate is still 35 and the death rate has fallen (a wide gap that is still opening); R where the birth rate has fallen to about 17 and the death rate is about 15.5 (the gap is closing); S where both wave around 15. Each position is a tappable part (data-pick P, Q, R, S).",
+  "The script must print the two rates at the four positions so that the figure can be checked: P high and nearly equal, Q a wide gap, R a small gap, S low and nearly equal (guide.md, section 6, gives curves that do this: 35.0 and 34.5; 34.7 and 24.2; 18.7 and 15.1; 15.5 and 15.0)."
+ ],
+ "input_file": "data/picks/geography.json"
+}

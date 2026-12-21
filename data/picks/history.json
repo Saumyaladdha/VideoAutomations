@@ -1,0 +1,192 @@
+{
+ "subject": "History",
+ "slug": "history",
+ "class": 12,
+ "source": "data/sme-cbq/pages/history/text.txt (page images: data/sme-cbq/pages/history/p001.png to p050.png; the same bank as data/sme-cbq/raw/history.md)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "Bricks, Beads and Bones",
+  "Kings, Farmers and Towns",
+  "Kinship, Caste and Class",
+  "Thinkers, Beliefs and Buildings",
+  "Through the Eyes of Travellers",
+  "Bhakti-Sufi Traditions",
+  "An Imperial Capital: Vijayanagara",
+  "Peasants, Zamindars and the State",
+  "Colonialism and the Countryside",
+  "Rebels and the Raj",
+  "Mahatma Gandhi and the Nationalist Movement",
+  "Framing the Constitution"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-hist-peasants-zamindars-01",
+   "chapter_n": 8,
+   "chapter": "Peasants, Zamindars and the State",
+   "qno": "Q1",
+   "marks": 1,
+   "type": "Assertion–Reason (1 mark)",
+   "pattern": "misconception-check",
+   "format": "assertion-reason",
+   "why_picked": "Assertion–Reason is 10 of the bank's 21 one-mark questions and 101 of the 102 misconception-check questions of past papers are 1 mark; this one has the neatest trap: (R) is true and is the very reason why (A) is false.",
+   "challenge": "A 1-mark copy with no working: the mark sits only on the option line, yet the lesson must show two separate truth checks and a link that runs the wrong way (R does not explain A, it defeats A). One word, 'ineffective', decides it and must be caught on the question card. Four near-identical long options must stay readable on a phone, and the whole thing must fit in about 100 seconds with at most two asks.",
+   "pages": [
+    30
+   ],
+   "question": {
+    "text": "Two statements are given below as Assertion (A) and Reason (R). Read them carefully and choose the correct option :\nAssertion (A) : Deserting the village was an ineffective form of resistance for peasants in Mughal India.\nReason (R) : Uncultivated land was relatively easy to get and there was competition over labour resources.",
+    "options": [
+     "A. Both (A) and (R) are true and (R) is the correct explanation of (A).",
+     "B. Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+     "C. (A) is true, but (R) is false.",
+     "D. (A) is false, but (R) is true."
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "Ans. D. (A) is false, but (R) is true.",
+     "mark": "1"
+    },
+    {
+     "line": "Explanation : (R) is true, and it shows why (A) is false."
+    },
+    {
+     "line": "Peasants who left a village could find uncultivated land elsewhere, and their labour was in demand."
+    },
+    {
+     "line": "So desertion was an effective weapon in their hands."
+    },
+    {
+     "line": "They used it when the panchayat failed to bring about a compromise over excessive revenue demands."
+    }
+   ],
+   "figure_needs": [],
+   "verified": "No number to compute. Facts checked against NCERT Themes in Indian History Part II, chapter 'Peasants, Zamindars and the State' (from memory of the text: 'The relatively easy availability of uncultivated land and the competition over labour resources made this an effective weapon in the hands of cultivators') and against the CBSE 2024 marking scheme in data/pyq-bank (history-ch08-q073: 'where reconciliation failed, peasants took to drastic resistance such as deserting the village'). So (R) is true, (A) is false ('ineffective' is the wrong word), option D is right, and R is the reason A is false. Question, options and answer compared word for word with text.txt and page image p030. The NCERT site could not be opened from here, so the book's wording was not re-read today."
+  },
+  {
+   "lesson_id": "c12-hist-colonialism-countryside-01",
+   "chapter_n": 9,
+   "chapter": "Colonialism and the Countryside",
+   "qno": "Q5",
+   "marks": 4,
+   "type": "Source-based (4 marks: 1 + 1 + 2)",
+   "pattern": "source-analysis",
+   "format": "case",
+   "why_picked": "Source-based questions are one whole section of the paper (3 × 4 marks) and 15 of the bank's 72 questions; this one has every kind of part: a quoted phrase to read (5.1), the bank's only sum plus a reason from the passage (5.2), and a part that needs the chapter as well as the source (5.3).",
+   "challenge": "Hard to show on purpose: a 174-word boxed source in three blocks (the textbook's narration, a linking line, the peasant's deed in the first person) with four '...' cuts, a bracketed '(this)' and an italic source line, on a 360-pixel-wide phone. The student must find phrases inside it ('the very same two carriages and four bullocks', 'Rupees four a month', 'In the absence of a receipt') and those words must then reappear in the answer lines while the card has scrolled away. Part (5.2) hides a sum (Rupees four a month, so Rs 48 a year) written in words in the source and in figures in the answer. Part (5.3) needs a fact that is not in the passage, and the student must see that.",
+   "pages": [
+    36
+   ],
+   "question": {
+    "text": "Read the following source carefully and answer the questions that follow :",
+    "source": {
+     "title": "Deeds of hire",
+     "text": "When debts mounted the peasant was unable to pay back the loan to the moneylender. He had no option but to give over all his possessions - land, carts, and animals - to the moneylender. But without animals he could not continue to cultivate. So he took land on rent and animals on hire. ... He had to sign a deed of hire stating very clearly that these animals and carts did not belong to him. ...\nThe following is the text of a deed that a peasant signed in November 1873 ...\nI have sold to you, on account of the debt due to you, my two carriages having iron axles, with their appurtenances and four bullocks ... I have taken from you on hire under (this) deed the very same two carriages and four bullocks. I shall pay every month the hire thereof at Rupees four a month, and obtain a receipt in your own handwriting. In the absence of a receipt I shall not contend that the hire had been paid.",
+     "from": "From the records of the Deccan Riots Commission"
+    },
+    "parts": [
+     "(5.1) The deed uses the words “the very same two carriages and four bullocks”. What do these words reveal about the condition of the peasant ? (1)",
+     "(5.2) How much hire would the peasant pay in one year under this deed ? Why could the peasant not simply refuse to take the animals on hire ? (1)",
+     "(5.3) How could the condition about receipts be used against the peasant ? Answer with the help of the complaints that ryots made against moneylenders. (2)"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "(5.1) They reveal how helpless debt had made the peasant, who now had to pay hire for the same carts and bullocks that the peasant had once owned.",
+     "mark": "1"
+    },
+    {
+     "line": "(5.2) The peasant would pay Rs 48 in a year."
+    },
+    {
+     "line": "Refusing was not possible, because the peasant could not continue to cultivate the land without animals.",
+     "mark": "1"
+    },
+    {
+     "line": "(5.3) (I) The peasant had agreed not to claim that the hire was paid if there was no receipt, so even a real payment could be denied."
+    },
+    {
+     "line": "(II) Ryots complained that moneylenders refused to give receipts. The peasant could thus be asked to pay again, and such deeds could be enforced through the court.",
+     "mark": "2"
+    }
+   ],
+   "figure_needs": [],
+   "verified": "Python: Rupees four a month × 12 months = Rs 48 a year, as the bank says. (5.1) and the second half of (5.2) are in the passage itself ('I have sold to you ... I have taken from you on hire ... the very same', 'without animals he could not continue to cultivate'). (5.3)(I) restates the deed's last sentence. (5.3)(II) checked against the CBSE schemes in data/pyq-bank: 'Moneylenders refused to give receipts when loans were repaid' (history-ch09-q094, 2023) and the fuller printing of this same NCERT source, 'In cases of conflict, these deeds could be enforced through the court' (history-ch09-q102, 2023 Comptt), a sentence the bank's box cuts out with '...'. Source, parts and answers compared word for word with text.txt and page image p036. Marks: 1 + 1 + 2 = 4."
+  },
+  {
+   "lesson_id": "c12-hist-kinship-caste-class-01",
+   "chapter_n": 3,
+   "chapter": "Kinship, Caste and Class",
+   "qno": "Q6",
+   "marks": 8,
+   "type": "Long answer (8 marks)",
+   "pattern": "opinion-or-evaluation",
+   "format": "points",
+   "why_picked": "The long answer is 24 of the 80 marks of the paper, and 8 of the bank's 14 long answers ask the student to judge a claim or two views; this is the clearest two-view question: twelve pieces of evidence fall into two piles and the conclusion is the student's own.",
+   "challenge": "Hard to show on purpose: a very long copy. 17 sentences, 304 words: a two-sentence opening, twelve numbered points (I) to (XII) of 13 to 25 words each, and a three-sentence conclusion, all on one phone board inside the 600 seconds an 8-mark lesson may take. The points have no headings in the bank, but the point block needs one. The answer takes the second view first ((I) to (IV)) and turns at (V); the student must see the turn, not twelve loose facts. More than a dozen names and terms (Manusmriti, Xuan Zang, Satavahana, Shungas, Kanvas, Shakas, mlechchhas, Charudatta, Mrichchhakatika, Mandasor, Matanga Jataka) must be spelt as NCERT spells them and said correctly. The bank prints no split of the 8 marks.",
+   "pages": [
+    13,
+    14
+   ],
+   "question": {
+    "text": "Two students are discussing the Dharmasutras and Dharmashastras. One says, “These texts tell us exactly how people lived.” The other says, “They had no connection with real life.” Evaluate both views with suitable evidence and state your own conclusion."
+   },
+   "model_answer": [
+    {
+     "line": "The Dharmasutras and Dharmashastras were Sanskrit texts in which Brahmanas laid down norms for society."
+    },
+    {
+     "line": "They claimed that everybody had to obey these norms, but historians compare them with other evidence."
+    },
+    {
+     "line": "(I) The second view is not fully correct, because studies of other traditions show that these norms were on the whole recognised as authoritative."
+    },
+    {
+     "line": "(II) Most ruling dynasties claimed to follow patriliny, though there were variations in practice."
+    },
+    {
+     "line": "(III) Other textual traditions generally show kings and priests as rich, which partly matches the Brahmanical rules about access to wealth."
+    },
+    {
+     "line": "(IV) The Manusmriti said that chandalas had to live outside the village, and Xuan Zang also observed executioners and scavengers living outside the city."
+    },
+    {
+     "line": "(V) The first view is also not correct, as the influence of Brahmanas was not all-pervasive in a subcontinent with great regional diversity and difficult communication."
+    },
+    {
+     "line": "(VI) Women were expected to adopt the husband's gotra, but many Satavahana queens evidently retained names derived from their father's gotra."
+    },
+    {
+     "line": "(VII) Some of these queens belonged to the same gotra, which went against the ideal of exogamy."
+    },
+    {
+     "line": "(VIII) Only Kshatriyas were supposed to be kings, yet the Shungas and Kanvas were Brahmanas, and the Shakas were regarded as mlechchhas."
+    },
+    {
+     "line": "(IX) Trade was meant for Vaishyas, but Charudatta in the Mrichchhakatika is both a Brahmana and a merchant."
+    },
+    {
+     "line": "(X) Some members of the silk weavers' guild at Mandasor took up other occupations instead of following only their craft."
+    },
+    {
+     "line": "(XI) Draupadi's marriage with the Pandavas suggests that polyandry may have been prevalent amongst ruling elites, though it may have seemed undesirable to Brahmanas."
+    },
+    {
+     "line": "(XII) The Matanga Jataka, in which a chandala questions pride of birth, shows that such norms were also challenged."
+    },
+    {
+     "line": "Thus, both views are one-sided."
+    },
+    {
+     "line": "These texts tell us what their authors wanted society to be, and they did influence people."
+    },
+    {
+     "line": "However, real life was more varied, so they must be read with other sources."
+    }
+   ],
+   "figure_needs": [],
+   "verified": "Python: 2 opening sentences + 12 points + 3 closing sentences = 17 lines, 304 words (CBSE's limit for 8 marks is 300 to 350); points (I) to (IV) answer the second view, (V) to (XII) the first; the longest point is 168 characters, so each fits one point block. Every fact was checked against NCERT Themes in Indian History Part I, chapter 'Kinship, Caste and Class' as quoted in the CBSE marking schemes of data/pyq-bank: norms 'on the whole recognised as authoritative' (history-ch03-q053); 'the influence of Brahmanas was by no means all-pervasive' given 'regional diversity' (q008); Satavahana queens kept their father's gotra and some were of the same gotra, against exogamy (q056); Shungas and Kanvas were Brahmanas (q018); Shakas regarded as mlechchhas, Mandasor silk weavers, Charudatta both Brahmana and merchant (q056); Manusmriti on chandalas and Xuan Zang on executioners and scavengers (q048); Matanga Jataka (q060). Patriliny 'with variations in practice', kings and priests shown as rich, and polyandry 'amongst ruling elites' were checked from memory of the NCERT text only. No error found. Compared word for word with text.txt and page images p013 and p014."
+  }
+ ],
+ "notes": "No wrong answer found in the three picks. Marks: the bank prints marks per question and, in source questions, per part (1, 1, 2); it prints no split inside a 3-mark or an 8-mark answer; the part labels (5.1), (5.2), (5.3) at the start of the answer lines are ours, to say which part a line answers (the bank prints 'Ans.' under each part), so the 8-mark pick carries no 'mark' on its lines and the 1 + 12 × ½ + 1 split in the guide is our sample. In the 4-mark pick a mark stands on the last line of its part and is the mark of the whole part. The bank writes a space before '?' and ':' and labels options 'A.' to 'D.'; both are kept as printed. Doubts elsewhere in the bank: Ch 12 Q4.3 answers with 'props and a ladder', words the printed source cuts out with '...'; three 3-mark answers have five points, not six (Ch 1 Q3, Ch 8 Q3, Ch 9 Q4); the pictures of Ch 9 Q3 and Ch 10 Q5 are named but not printed. The playbook says the seven map answers are missing: the page images do show them (for example p006, with red dots and leader lines), but map questions were not picked because the map block is not built. The deed in the 4-mark pick ends 'had been paid' in the bank; the CBSE 2023 Comptt paper prints 'has been paid'. Kept as the bank has it."
+}

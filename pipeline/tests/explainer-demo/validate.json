@@ -1,0 +1,28 @@
+{
+ "lesson": "explainer-demo",
+ "errors": [],
+ "warnings": [
+  "scene s01 sentence 2: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask option 0 sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "scene s03 ask hint sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
+  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.7 to 1.7 min)",
+  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s03",
+   "pick"
+  ],
+  [
+   "s07",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:mcq A:pick T T T A:mcq T",
+ "speech_minutes": 2.5,
+ "clips": 18
+}

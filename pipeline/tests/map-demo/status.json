@@ -1,0 +1,37 @@
+{
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:24",
+  "note": "0 errors, 23 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:57",
+  "note": "10 clips, 38 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:20:32",
+  "note": "10 of 10 clips, 85 s"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T14:20:37",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:51:03",
+  "note": "0:56.31 · 2.4 MB · 6 voice clips · 2 answers · 2 warnings (see map-demo.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:51:57",
+  "note": "0 errors, 5 warnings"
+ },
+ "compare": {
+  "state": "failed",
+  "at": "2026-12-18T14:18:20",
+  "note": "3 peers, 1 errors, 4 warnings"
+ }
+}

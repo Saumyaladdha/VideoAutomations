@@ -1,0 +1,26 @@
+{
+ "lesson": "c12-pol-bipolarity-01",
+ "errors": [],
+ "warnings": [
+  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.8 to 1.7 min)",
+  "lesson: 3 asks for 1 marks (expected 1 to 2)",
+  "lesson: the teachers' reason gives 1917, 1985, 1989, 1991: write each year on the board beside its event"
+ ],
+ "asks": [
+  [
+   "s02",
+   "pick"
+  ],
+  [
+   "s03",
+   "order"
+  ],
+  [
+   "s04",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:pick A:order A:mcq",
+ "speech_minutes": 3.2,
+ "clips": 19
+}

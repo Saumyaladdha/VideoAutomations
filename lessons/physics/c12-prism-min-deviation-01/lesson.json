@@ -1,0 +1,831 @@
+{
+ "id": "c12-prism-min-deviation-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "title": "Equilateral prism, i = e",
+ "marks": 2,
+ "source": {
+  "label": "Practice question"
+ },
+ "style": {
+  "hook": "common-mistake",
+  "opening": "read-and-mark",
+  "skeleton": "explain-then-solve",
+  "exam": "sir-dictates",
+  "ending": "real-life-link"
+ },
+ "question": {
+  "text": "A ray of light passes through an [[eq|equilateral glass prism]] in such a way that [[ie|the angle of incidence is equal to the angle of emergence]] and each of these angles is [[34|3/4 of the angle of the prism]]. Find [[dev|the angle of deviation]]."
+ },
+ "hook": {
+  "title": "Practice · Class 12 · Ray Optics · 2 marks",
+  "text": "Most students write 45° here and lose the marks. Can you see why?"
+ },
+ "intro": [
+  {
+   "hi": "Do marks ka ye prism question ek line ka lagta hai.",
+   "dev": "दो मार्क्स का ये प्रिज़्म क्वेश्चन, एक लाइन का लगता है।",
+   "en": "This two-mark prism question looks like a one-liner."
+  },
+  {
+   "hi": "Zyaadatar bachche yahan 45 degree likh dete hain, aur yahin unke marks kat-te hain.",
+   "dev": "ज़्यादातर बच्चे यहाँ, फ़ोर्टी फ़ाइव डिग्री लिख देते हैं, और यहीं उनके मार्क्स कटते हैं।",
+   "en": "Most students write 45 degrees here, and that is exactly where they lose marks."
+  },
+  {
+   "hi": "45 degree me kya galti hai, pehle khud socho, phir saath me dekhte hain.",
+   "dev": "फ़ोर्टी फ़ाइव डिग्री में क्या ग़लती है, पहले ख़ुद सोचो, फिर साथ में देखते हैं।",
+   "en": "First work out for yourself what is wrong with 45 degrees, then we'll look at it together."
+  }
+ ],
+ "figures": {
+  "prism": "<svg viewBox=\"0 0 400 236\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A ray of light passing through an equilateral glass prism\"><g data-p=\"pr\" data-on><path class=\"fill2 dr\" pathLength=\"1\" d=\"M200.0 22.0L308.0 209.1L92.0 209.1Z\"/></g><g data-p=\"lbA\"><path class=\"ln thin\" d=\"M208.5 36.7A17.0 17.0 0 0 1 191.5 36.7\"/><text class=\"lb sm\" x=\"180.0\" y=\"44.0\" text-anchor=\"end\">A = 60°</text></g><g data-p=\"st0\"><path class=\"ray\" d=\"M54.0 115.5L146.0 115.5L265.3 135.1L341.9 186.0\"/><path class=\"arrow\" d=\"M104.5 115.5L95.5 119.7L95.5 111.3Z\"/><path class=\"arrow\" d=\"M311.2 165.5L301.3 164.1L306.0 157.1Z\"/></g><g data-p=\"lbd0\"><path class=\"ray dash\" d=\"M146.0 115.5L281.9 115.5\"/><path class=\"ray dash\" d=\"M265.3 135.1L235.9 115.5\"/><path class=\"ln thin\" d=\"M249.4 115.5A13.5 13.5 0 0 1 247.1 123.0\"/><text class=\"lb sm g\" x=\"270.3\" y=\"128.7\" text-anchor=\"middle\">δ</text></g><g data-p=\"st1\"><path class=\"ray\" d=\"M54.9 128.3L146.0 115.5L258.8 123.8L343.7 159.2\"/><path class=\"arrow\" d=\"M104.9 121.3L96.6 126.7L95.4 118.4Z\"/><path class=\"arrow\" d=\"M309.6 145.0L299.7 145.4L302.9 137.7Z\"/></g><g data-p=\"lbd1\"><path class=\"ray dash\" d=\"M146.0 115.5L272.9 97.7\"/><path class=\"ray dash\" d=\"M258.8 123.8L215.5 105.8\"/><path class=\"ln thin\" d=\"M233.3 103.3A18.0 18.0 0 0 1 232.1 112.7\"/><text class=\"lb sm g\" x=\"261.8\" y=\"114.2\" text-anchor=\"middle\">δ</text></g><g data-p=\"st2\"><path class=\"ray\" d=\"M57.1 139.3L146.0 115.5L254.0 115.5L342.9 139.3\"/><path class=\"arrow\" d=\"M105.9 126.3L98.3 132.7L96.1 124.5Z\"/><path class=\"arrow\" d=\"M307.2 129.8L297.4 131.5L299.6 123.4Z\"/></g><g data-p=\"lbd2\"><path class=\"ray dash\" d=\"M146.0 115.5L263.8 84.0\"/><path class=\"ray dash\" d=\"M254.0 115.5L200.0 101.1\"/><path class=\"ln thin\" d=\"M217.4 96.4A18.0 18.0 0 0 1 217.4 105.7\"/><text class=\"lb sm g\" x=\"254.3\" y=\"101.0\" text-anchor=\"middle\">δ</text></g><g data-p=\"st3\"><path class=\"ray\" d=\"M62.6 154.4L146.0 115.5L248.4 105.9L339.9 115.6\"/><path class=\"arrow\" d=\"M108.4 133.1L102.0 140.7L98.5 133.1Z\"/><path class=\"arrow\" d=\"M303.2 111.7L293.8 114.9L294.7 106.6Z\"/></g><g data-p=\"lbd3\"><path class=\"ray dash\" d=\"M146.0 115.5L223.6 79.3\"/><path class=\"ray dash\" d=\"M248.4 105.9L181.9 98.8\"/><path class=\"ln thin\" d=\"M198.2 91.2A18.0 18.0 0 0 1 199.8 100.7\"/><text class=\"lb sm g\" x=\"217.4\" y=\"97.4\" text-anchor=\"middle\">δ</text></g><g data-p=\"st4\"><path class=\"ray\" d=\"M70.6 168.3L146.0 115.5L244.2 98.5L336.1 97.1\"/><path class=\"arrow\" d=\"M112.0 139.3L107.0 147.9L102.2 141.1Z\"/><path class=\"arrow\" d=\"M299.2 97.7L290.3 102.0L290.2 93.6Z\"/></g><g data-p=\"lbd4\"><path class=\"ray dash\" d=\"M146.0 115.5L204.8 74.4\"/><path class=\"ray dash\" d=\"M244.2 98.5L168.7 99.6\"/><path class=\"ln thin\" d=\"M183.5 89.3A18.0 18.0 0 0 1 186.7 99.3\"/><text class=\"lb sm g\" x=\"200.6\" y=\"93.8\" text-anchor=\"middle\">δ</text></g><g data-p=\"nrm\"><path class=\"ln dash\" d=\"M165.1 126.5L114.8 97.5\"/><path class=\"ln dash\" d=\"M234.9 126.5L285.2 97.5\"/><path class=\"ln thin\" d=\"M129.6 119.9A17.0 17.0 0 0 1 131.3 107.0\"/><path class=\"ln thin\" d=\"M268.7 107.0A17.0 17.0 0 0 1 270.4 119.9\"/></g><text data-p=\"lbi\" class=\"lb sm r\" x=\"115.0\" y=\"116.5\" text-anchor=\"end\">i = 45°</text><text data-p=\"lbe\" class=\"lb sm r\" x=\"285.0\" y=\"116.5\">e = 45°</text><g data-p=\"lbpar\"><path class=\"ln good\" style=\"stroke-width:3\" stroke-dasharray=\"3 5\" d=\"M172.0 123.5H228.0\"/><text class=\"lb sm g\" x=\"200\" y=\"148.5\" text-anchor=\"middle\">inside ray ∥ base</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "read",
+   "title": "Equilateral prism",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Question",
+     "say": [
+      {
+       "hi": "Chalo, ise saath me padhte hain; do marks ka hai, aaram se ho jaayega.",
+       "dev": "चलो, इसे साथ में पढ़ते हैं, दो मार्क्स का है, आराम से हो जाएगा।",
+       "en": "Come, let's read it together; it's worth two marks, and it will go smoothly."
+      },
+      {
+       "hi": "Ek equilateral prism hai, yaani teeno angles 60 degree ke.",
+       "dev": "एक इक्विलैटरल प्रिज़्म है, यानी तीनों एंगल्स, सिक्स्टी डिग्री के।",
+       "en": "There is an equilateral prism, so all three angles are 60 degrees."
+      },
+      {
+       "hi": "Ek ray isme se aise pass hoti hai ki angle of incidence aur angle of emergence equal hain.",
+       "dev": "एक रे इसमें से ऐसे पास होती है, कि एंगल ऑफ़ इंसिडेंस, और एंगल ऑफ़ इमर्जेंस, इक्वल हैं।",
+       "en": "A ray passes through it so that the angle of incidence and the angle of emergence are equal."
+      },
+      {
+       "hi": "Aur dono, prism ke angle ke three-fourth hain.",
+       "dev": "और दोनों, प्रिज़्म के एंगल के, थ्री फ़ोर्थ हैं।",
+       "en": "And each of them is three-fourths of the prism's angle."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 1.2,
+       "type": "mark",
+       "target": "eq",
+       "style": "underline"
+      },
+      {
+       "at": 1.3,
+       "type": "fig",
+       "fig": "prism"
+      },
+      {
+       "at": 1.8,
+       "type": "show",
+       "ids": [
+        "lbA"
+       ]
+      },
+      {
+       "at": 2.5,
+       "type": "mark",
+       "target": "ie",
+       "style": "highlight"
+      },
+      {
+       "at": 3.4,
+       "type": "mark",
+       "target": "34",
+       "style": "underline"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "In symbols",
+     "say": [
+      {
+       "hi": "To prism ka angle A, 60 degree hai.",
+       "dev": "तो प्रिज़्म का एंगल ए, सिक्स्टी डिग्री है।",
+       "en": "So the prism angle A is 60 degrees."
+      },
+      {
+       "hi": "Aur i, e ke equal hai, aur dono A ke three-fourth.",
+       "dev": "और आई, ई के इक्वल है, और दोनों, ए के थ्री फ़ोर्थ।",
+       "en": "And i equals e, and both are three-fourths of A."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "In symbols"
+      },
+      {
+       "at": 0.55,
+       "type": "write",
+       "text": "A = 60°  (equilateral)",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 1.5,
+       "type": "write",
+       "text": "i = e = {3/4} A",
+       "color": "blue",
+       "eq": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "see",
+   "title": "See it",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Deviation",
+     "say": [
+      {
+       "hi": "Pehle deviation ka matlab samjho.",
+       "dev": "पहले डेविएशन का मतलब समझो।",
+       "en": "First, understand what deviation means."
+      },
+      {
+       "hi": "Ray prism me ghuste waqt bhi bend hoti hai, aur bahar nikalte waqt bhi, aur dono baar base ki taraf.",
+       "dev": "रे प्रिज़्म में घुसते वक़्त भी बेंड होती है, और बाहर निकलते वक़्त भी, और दोनों बार, बेस की तरफ़।",
+       "en": "The ray bends as it enters the prism and again as it leaves, both times towards the base."
+      },
+      {
+       "hi": "Apni original direction se ray jitna turn hui, wahi angle of deviation hai.",
+       "dev": "अपनी ओरिजिनल डायरेक्शन से, रे जितना टर्न हुई, वही एंगल ऑफ़ डेविएशन है।",
+       "en": "However much the ray has turned from its original direction is the angle of deviation."
+      },
+      {
+       "hi": "Aur ek special case yaad rakho: jab i aur e equal hon, to deviation sabse kam hota hai, ise minimum deviation kehte hain.",
+       "dev": "और एक स्पेशल केस याद रखो, जब आई और ई इक्वल हों, तो डेविएशन सबसे कम होता है, इसे मिनिमम डेविएशन कहते हैं।",
+       "en": "And remember one special case: when i and e are equal the deviation is the smallest; this is called minimum deviation."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "prism"
+      },
+      {
+       "at": 1.15,
+       "type": "show",
+       "ids": [
+        "st0"
+       ]
+      },
+      {
+       "at": 1.6,
+       "type": "write",
+       "text": "the ray bends towards the base, twice",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 2.5,
+       "type": "show",
+       "ids": [
+        "lbd0"
+       ]
+      },
+      {
+       "at": 2.65,
+       "type": "write",
+       "text": "deviation δ: how much the ray turns",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 2.85,
+       "type": "status",
+       "text": "i = 30°: δ = 33.6°",
+       "tone": "blue"
+      },
+      {
+       "at": 3.6,
+       "type": "write",
+       "text": "i = e ⇒ minimum deviation",
+       "color": "green",
+       "size": "sm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "solve",
+   "title": "Solve",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Find i",
+     "say": [
+      {
+       "hi": "To chalo, pehle i nikalte hain.",
+       "dev": "तो चलो, पहले आई निकालते हैं।",
+       "en": "So come, let's find i first."
+      },
+      {
+       "hi": "i, A ka three-fourth hai, yaani 60 ka three-fourth, 45 degree.",
+       "dev": "आई, ए का थ्री फ़ोर्थ है, यानी सिक्स्टी का थ्री फ़ोर्थ, फ़ोर्टी फ़ाइव डिग्री।",
+       "en": "i is three-fourths of A, that is three-fourths of 60, which is 45 degrees."
+      },
+      {
+       "hi": "Exam me kai bachche is line ke baad pen rok dete hain, aur likh dete hain: answer, 45 degree.",
+       "dev": "एग्ज़ाम में कई बच्चे इस लाइन के बाद पेन रोक देते हैं, और लिख देते हैं, आंसर, फ़ोर्टी फ़ाइव डिग्री।",
+       "en": "In the exam, many students stop their pen after this line and write: answer, 45 degrees."
+      },
+      {
+       "hi": "To batao, is question me kya given hai, aur kya find karna hai?",
+       "dev": "तो बताओ, इस क्वेश्चन में क्या गिवन है, और क्या फ़ाइंड करना है?",
+       "en": "So tell me: in this question, what is given and what is to be found?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 1.55,
+       "type": "write",
+       "text": "i = {3/4} × 60° = 45°",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 2.8,
+       "type": "write",
+       "id": "fake",
+       "text": "Answer: 45°",
+       "color": "navy",
+       "eq": true
+      },
+      {
+       "at": "ans",
+       "type": "strike",
+       "ref": "fake"
+      },
+      {
+       "at": "ok:1.75",
+       "type": "mark",
+       "target": "dev",
+       "style": "highlight"
+      },
+      {
+       "at": "ok:2.45",
+       "type": "write",
+       "text": "to find: only δ (45° is i, not δ)",
+       "color": "red",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "given-or-asked",
+      "prompt": "Sort each part: Given or To find?",
+      "xp": 10,
+      "bins": [
+       "Given",
+       "To find"
+      ],
+      "cards": [
+       {
+        "t": "i = e",
+        "bin": 0
+       },
+       {
+        "t": "angle of deviation",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Question me deviation ki koi value likhi hai kya?",
+          "dev": "क्वेश्चन में डेविएशन की कोई वैल्यू लिखी है क्या?",
+          "en": "Is any value of the deviation written in the question?"
+         },
+         {
+          "hi": "Dhyan se padho, phir socho.",
+          "dev": "ध्यान से पढ़ो, फिर सोचो।",
+          "en": "Read it carefully, then think again."
+         }
+        ]
+       },
+       {
+        "t": "equilateral prism",
+        "bin": 0
+       },
+       {
+        "t": "each = ¾ of A",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Isi baat se to humne 45 degree nikala, par kya question ne ise nikalne ko kaha tha?",
+          "dev": "इसी बात से तो हमने फ़ोर्टी फ़ाइव डिग्री निकाला, पर क्या क्वेश्चन ने इसे निकालने को कहा था?",
+          "en": "We got 45 degrees from this very part, but did the question ask us to find it?"
+         },
+         {
+          "hi": "Question ki wording dobara dekho, phir socho.",
+          "dev": "क्वेश्चन की वर्डिंग दोबारा देखो, फिर सोचो।",
+          "en": "Look at the question's wording again, then think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Shabaash!",
+        "dev": "शाबाश!",
+        "en": "Well done!"
+       },
+       {
+        "hi": "Poore question me sirf ek cheez poochi gayi hai, angle of deviation.",
+        "dev": "पूरे क्वेश्चन में, सिर्फ़ एक चीज़ पूछी गई है, एंगल ऑफ़ डेविएशन।",
+        "en": "In the whole question only one thing is asked: the angle of deviation."
+       },
+       {
+        "hi": "45 degree to i hai, delta nahi, isliye wahan pen rokna nahi hai.",
+        "dev": "फ़ोर्टी फ़ाइव डिग्री तो आई है, डेल्टा नहीं, इसलिए वहाँ पेन रोकना नहीं है।",
+        "en": "45 degrees is i, not delta, so you must not stop your pen there."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har card ke liye dekho, question ne ye bataya hai, ya nikalne ko kaha hai, phir socho.",
+        "dev": "हर कार्ड के लिए देखो, क्वेश्चन ने ये बताया है, या निकालने को कहा है, फिर सोचो।",
+        "en": "For each card, check whether the question tells us this or asks us to find it, then think again."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s05",
+     "title": "The relation",
+     "say": [
+      {
+       "hi": "To ab deviation nikalna hai, aur question me i aur e equal hain, yaani ye minimum deviation ka case hai.",
+       "dev": "तो अब डेविएशन निकालना है, और क्वेश्चन में आई और ई इक्वल हैं, यानी ये मिनिमम डेविएशन का केस है।",
+       "en": "So now we need the deviation, and in the question i and e are equal, so this is the case of minimum deviation."
+      },
+      {
+       "hi": "Yaad hai, ray do baar bend hoti hai: ek baar prism me ghuste waqt, ek baar bahar nikalte waqt.",
+       "dev": "याद है, रे दो बार बेंड होती है, एक बार प्रिज़्म में घुसते वक़्त, एक बार बाहर निकलते वक़्त।",
+       "en": "Remember, the ray bends twice: once as it enters the prism and once as it leaves."
+      },
+      {
+       "hi": "Dono bends add karo to total deviation milta hai; to i, e aur A se deviation ka relation kya hoga, aur tum kitne sure ho?",
+       "dev": "दोनों बेंड्स ऐड करो, तो टोटल डेविएशन मिलता है, तो आई, ई और ए से, डेविएशन का रिलेशन क्या होगा, और तुम कितने श्योर हो?",
+       "en": "Add the two bends and you get the total deviation; so what is the relation between i, e, A and the deviation, and how sure are you?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.2,
+       "type": "heading",
+       "text": "Now find the deviation"
+      },
+      {
+       "at": 0.8,
+       "type": "write",
+       "text": "here i = e: minimum deviation case",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 1.5,
+       "type": "write",
+       "text": "δ = bend at entry + bend at exit",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "δ = i + e − A",
+       "color": "blue",
+       "eq": true
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "prompt": "In a prism, δ = ?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "sum",
+        "t": "δ = i + e",
+        "say": [
+         {
+          "hi": "Isme prism ka angle A aaya hi nahi.",
+          "dev": "इसमें प्रिज़्म का एंगल ए आया ही नहीं।",
+          "en": "The prism angle A doesn't appear in this at all."
+         },
+         {
+          "hi": "Kya prism ka angle deviation par asar nahi daalega?",
+          "dev": "क्या प्रिज़्म का एंगल, डेविएशन पर असर नहीं डालेगा?",
+          "en": "Won't the prism's angle affect the deviation?"
+         },
+         {
+          "hi": "Phir socho.",
+          "dev": "फिर सोचो।",
+          "en": "Think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "δ = i + e − A",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
+         },
+         {
+          "hi": "Andar ke do angles ka sum hamesha A hota hai, isliye deviation, i plus e minus A.",
+          "dev": "अंदर के दो एंगल्स का सम, हमेशा ए होता है, इसलिए डेविएशन, आई प्लस ई माइनस ए।",
+          "en": "The two angles inside always add up to A, so the deviation is i plus e minus A."
+         }
+        ]
+       },
+       {
+        "v": "thin",
+        "t": "δ = (n − 1)A",
+        "say": [
+         {
+          "hi": "Ye formula sirf thin prism ke liye hai, jab A bahut small ho.",
+          "dev": "ये फ़ॉर्मूला सिर्फ़ थिन प्रिज़्म के लिए है, जब ए बहुत स्मॉल हो।",
+          "en": "This formula is only for a thin prism, when A is very small."
+         },
+         {
+          "hi": "Yahan A 60 degree hai, aur n diya bhi nahi.",
+          "dev": "यहाँ ए सिक्स्टी डिग्री है, और एन दिया भी नहीं।",
+          "en": "Here A is 60 degrees, and n isn't even given."
+         },
+         {
+          "hi": "Phir socho.",
+          "dev": "फिर सोचो।",
+          "en": "Think again."
+         }
+        ]
+       }
+      ],
+      "device": "choose-formula",
+      "sure_say": [
+       {
+        "hi": "Itne sure the, par ye relation yahan fit nahi hota.",
+        "dev": "इतने श्योर थे, पर ये रिलेशन यहाँ फ़िट नहीं होता।",
+        "en": "You were so sure, but this relation doesn't fit here."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "Put the values",
+     "say": [
+      {
+       "hi": "To formula mil gaya, ab bas values rakhni hain.",
+       "dev": "तो फ़ॉर्मूला मिल गया, अब बस वैल्यूज़ रखनी हैं।",
+       "en": "So we have the formula; now we just put in the values."
+      },
+      {
+       "hi": "i aur e dono 45 degree, aur A 60 degree.",
+       "dev": "आई और ई दोनों फ़ोर्टी फ़ाइव डिग्री, और ए सिक्स्टी डिग्री।",
+       "en": "i and e are both 45 degrees, and A is 60 degrees."
+      },
+      {
+       "hi": "To deviation kitna aayega?",
+       "dev": "तो डेविएशन कितना आएगा?",
+       "en": "So what does the deviation come to?"
+      }
+     ],
+     "board": [
+      {
+       "at": 1.5,
+       "type": "write",
+       "text": "i = e = 45°,  A = 60°",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "δ = 45° + 45° − 60°",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ok:1.3",
+       "type": "write",
+       "text": "δ = 30°",
+       "color": "green",
+       "eq": true
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "prompt": "δ = ?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ok",
+        "t": "30°",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bahut badhiya!",
+          "dev": "बहुत बढ़िया!",
+          "en": "Very good!"
+         },
+         {
+          "hi": "90 me se 60 gaye, to 30 degree, aur unit degree likhna mat bhoolna.",
+          "dev": "नाइंटी में से सिक्स्टी गए, तो थर्टी डिग्री, और यूनिट, डिग्री लिखना मत भूलना।",
+          "en": "Take 60 away from 90 and you get 30 degrees, and don't forget to write the unit, degrees."
+         }
+        ]
+       },
+       {
+        "v": "noA",
+        "t": "90°",
+        "say": [
+         {
+          "hi": "Ye sirf 45 plus 45 hai, A abhi baaki hai.",
+          "dev": "ये सिर्फ़ फ़ोर्टी फ़ाइव प्लस फ़ोर्टी फ़ाइव है, ए अभी बाक़ी है।",
+          "en": "That is only 45 plus 45; A is still left."
+         },
+         {
+          "hi": "Phir socho.",
+          "dev": "फिर सोचो।",
+          "en": "Think again."
+         }
+        ]
+       },
+       {
+        "v": "plusA",
+        "t": "150°",
+        "say": [
+         {
+          "hi": "Tumne A ko add kar diya, par formula me A minus hota hai.",
+          "dev": "तुमने ए को ऐड कर दिया, पर फ़ॉर्मूले में ए माइनस होता है।",
+          "en": "You added A, but in the formula A is subtracted."
+         },
+         {
+          "hi": "Phir socho.",
+          "dev": "फिर सोचो।",
+          "en": "Think again."
+         }
+        ]
+       }
+      ],
+      "device": "compute"
+     }
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "title": "Check",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "Smallest deviation",
+     "say": [
+      {
+       "hi": "Ab ek baar mila ke dekho, kya 30 degree sach me sabse kam deviation hai?",
+       "dev": "अब एक बार मिला के देखो, क्या थर्टी डिग्री सच में सबसे कम डेविएशन है?",
+       "en": "Now let's cross-check: is 30 degrees really the smallest deviation?"
+      },
+      {
+       "hi": "Yahan ray ki tail pakad ke tum ray ko ghuma sakte ho, aur i badalta jaayega.",
+       "dev": "यहाँ, रे की टेल पकड़ के, तुम रे को घुमा सकते हो, और आई बदलता जाएगा।",
+       "en": "Here you can hold the ray's tail and turn the ray, and i will keep changing."
+      },
+      {
+       "hi": "Neeche graph me har i ke liye deviation ka ek dot lagta jaayega, to dots par nazar rakhna.",
+       "dev": "नीचे ग्राफ़ में, हर आई के लिए, डेविएशन का एक डॉट लगता जाएगा, तो डॉट्स पर नज़र रखना।",
+       "en": "Below, the graph puts down one dot of deviation for every i, so keep an eye on the dots."
+      },
+      {
+       "hi": "To ray ko dono taraf ghuma ke dekho, aur batao, kis i par deviation sabse kam hota hai?",
+       "dev": "तो रे को दोनों तरफ़ घुमा के देखो, और बताओ, किस आई पर डेविएशन सबसे कम होता है?",
+       "en": "So turn the ray both ways and tell me: at which i is the deviation the smallest?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.6,
+       "type": "write",
+       "text": "check: is δ = 30° really the smallest?",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": 1.12,
+       "type": "prism",
+       "A": 60,
+       "n": 1.4142,
+       "i": 30,
+       "graph": true
+      },
+      {
+       "at": 2.4,
+       "type": "write",
+       "text": "graph: one dot of δ for every i",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": "ok:1.72",
+       "type": "write",
+       "text": "smallest δ = 30° when i = e = 45° ✓",
+       "color": "green",
+       "size": "sm"
+      },
+      {
+       "at": "ok:2.4",
+       "type": "write",
+       "text": "then the ray inside is parallel to the base",
+       "color": "green",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "aim",
+      "device": "explore-by-moving",
+      "prompt": "At which i is δ the smallest?",
+      "xp": 10,
+      "goal": {
+       "i": 45,
+       "tol": 1.5
+      },
+      "range": [
+       28,
+       75
+      ],
+      "ok_say": [
+       {
+        "hi": "Haan, yahi!",
+        "dev": "हाँ, यही!",
+        "en": "Yes, this one!"
+       },
+       {
+        "hi": "Dekha, dono taraf deviation increase hota hai, aur beech me, jab i aur e dono 45 degree hain, tab sabse kam, 30 degree, yaani hamara answer.",
+        "dev": "देखा, दोनों तरफ़ डेविएशन इंक्रीज़ होता है, और बीच में, जब आई और ई दोनों फ़ोर्टी फ़ाइव डिग्री हैं, तब सबसे कम, थर्टी डिग्री, यानी हमारा आंसर।",
+        "en": "See, the deviation increases on both sides, and in the middle, when i and e are both 45 degrees, it is the smallest, 30 degrees: our answer."
+       },
+       {
+        "hi": "Aur tab andar wali ray base ke parallel chalti hai.",
+        "dev": "और तब, अंदर वाली रे, बेस के पैरेलल चलती है।",
+        "en": "And then the ray inside runs parallel to the base."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Tail ko dono taraf ghuma ke dekho, aur jahan dot sabse neeche aaye, wahin tail chhod do.",
+        "dev": "टेल को दोनों तरफ़ घुमा के देखो, और जहाँ डॉट सबसे नीचे आए, वहीं टेल छोड़ दो।",
+        "en": "Turn the tail both ways, and let go where the dot comes lowest."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "Three exam lines",
+   "scenes": [
+    {
+     "id": "s08",
+     "title": "Write it",
+     "say": [
+      {
+       "hi": "Ab ise exam ki copy me utaarte hain: bas teen lines.",
+       "dev": "अब इसे एग्ज़ाम की कॉपी में उतारते हैं, बस तीन लाइन्स।",
+       "en": "Now let's put this on the exam paper: just three lines."
+      },
+      {
+       "hi": "Pehli line: i aur e equal hain, yaani minimum deviation.",
+       "dev": "पहली लाइन, आई और ई इक्वल हैं, यानी मिनिमम डेविएशन।",
+       "en": "First line: i and e are equal, so this is minimum deviation."
+      },
+      {
+       "hi": "Doosri line: i ki value, 45 degree.",
+       "dev": "दूसरी लाइन, आई की वैल्यू, फ़ोर्टी फ़ाइव डिग्री।",
+       "en": "Second line: the value of i, 45 degrees."
+      },
+      {
+       "hi": "Teesri line par formula, values, aur answer: 30 degree.",
+       "dev": "तीसरी लाइन पर फ़ॉर्मूला, वैल्यूज़, और आंसर, थर्टी डिग्री।",
+       "en": "On the third line: the formula, the values and the answer, 30 degrees."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "sheet",
+       "rows": [
+        [
+         "i = e ⇒ minimum deviation",
+         "½"
+        ],
+        [
+         "i = e = {3/4} × 60° = 45°",
+         "½"
+        ],
+        [
+         "δ = i + e − A = 45° + 45° − 60° = 30°",
+         "1"
+        ]
+       ]
+      },
+      {
+       "at": 1.4,
+       "type": "sheetrow",
+       "n": 0
+      },
+      {
+       "at": 2.3,
+       "type": "sheetrow",
+       "n": 1
+      },
+      {
+       "at": 3.4,
+       "type": "sheetrow",
+       "n": 2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Answer what is asked: δ, not i",
+  "i = e ⇒ minimum deviation",
+  "δ = i + e − A"
+ ],
+ "words": [
+  [
+   "angle of deviation",
+   "The angle between the ray's original direction and its final direction.",
+   "Here: how much the ray turns in the prism."
+  ],
+  [
+   "equilateral",
+   "All three sides equal, so all three angles are 60°.",
+   "The prism angle A is 60°."
+  ],
+  [
+   "emergence",
+   "Coming out. The angle of emergence is measured where the ray leaves the prism.",
+   "Here e is equal to i."
+  ]
+ ],
+ "end": {
+  "title": "You didn't stop at 45°!",
+  "say": [
+   {
+    "hi": "To bas itna tha.",
+    "dev": "तो बस इतना था।",
+    "en": "So that's all there was to it."
+   },
+   {
+    "hi": "45 degree par mat rukna, question ne deviation poocha tha.",
+    "dev": "फ़ोर्टी फ़ाइव डिग्री पर मत रुकना, क्वेश्चन ने डेविएशन पूछा था।",
+    "en": "Don't stop at 45 degrees; the question asked for the deviation."
+   },
+   {
+    "hi": "Aur yaad rakhna: i aur e equal hon to minimum deviation, aur delta equal to i plus e minus A.",
+    "dev": "और याद रखना, आई और ई इक्वल हों, तो मिनिमम डेविएशन, और डेल्टा, इक्वल टू आई प्लस ई माइनस ए।",
+    "en": "And remember: when i and e are equal it is minimum deviation, and delta equals i plus e minus A."
+   },
+   {
+    "hi": "Lab me bhi prism ka refractive index isi minimum deviation position par measure karte hain.",
+    "dev": "लैब में भी, प्रिज़्म का रिफ़्रैक्टिव इंडेक्स, इसी मिनिमम डेविएशन पोज़ीशन पर मेज़र करते हैं।",
+    "en": "In the lab, too, a prism's refractive index is measured at this minimum deviation position."
+   }
+  ],
+  "remember_at": [
+   1.05,
+   2.12,
+   2.6
+  ]
+ }
+}

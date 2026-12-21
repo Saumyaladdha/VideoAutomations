@@ -1,0 +1,22 @@
+{
+ "lesson": "explainer-demo",
+ "chapter": "Electric Charges and Fields",
+ "compared_with": [
+  "c10-electricity-parallel-01",
+  "c12-lens-real-double-01",
+  "c12-phy-dual-nature-01",
+  "c12-phy-electric-charges-01",
+  "c12-phy-moving-charges-01",
+  "c12-prism-min-deviation-01",
+  "c12-tir-bulb-tank-01",
+  "c12-tir-three-liquids-01"
+ ],
+ "pattern": "T A:mcq A:pick T T T A:mcq T",
+ "errors": [],
+ "warnings": [
+  "variety: same chapter as c12-phy-electric-charges-01: shares the device(s) why",
+  "variety: same opening as the recent lesson c12-phy-dual-nature-01",
+  "variety: same ending as the recent lesson c12-phy-moving-charges-01",
+  "variety: pick asks are in 5 of 9 lessons (budget: 1 in 2): use it only where moving or tapping really teaches"
+ ]
+}

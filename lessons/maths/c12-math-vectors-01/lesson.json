@@ -1,0 +1,728 @@
+{
+ "id": "c12-math-vectors-01",
+ "class": 12,
+ "subject": "Mathematics",
+ "chapter": "Vector Algebra",
+ "topic": "Section formula",
+ "title": "Section formula: R at 2:1",
+ "marks": 2,
+ "pattern": "formula-numerical",
+ "format": "numerical",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "predict",
+  "opening": "real-scene-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "what-if-challenge"
+ },
+ "question": {
+  "text": "A drone starts from a point P and flies in a straight line to a point Q. With respect to its control station at the origin, the position vectors of P and Q are [[p|\\hat{i}+2\\hat{j}−\\hat{k}]] and [[q|4\\hat{i}−\\hat{j}+5\\hat{k}]] respectively. Checkpoints are to be marked on the line PQ using the section formula.\nBased on the above information, answer the following questions :",
+  "parts": [
+   "(iii) (a) Find the [[ask|position vector of the point R]] which divides PQ [[int|internally]] in the ratio [[ratio|2:1]]."
+  ]
+ },
+ "hook": {
+  "title": "Class 12 · Vector Algebra · 2 marks",
+  "text": "Riya says flag A, Kabir says flag B. Who found checkpoint R?"
+ },
+ "intro": [
+  {
+   "hi": "Drone ke route par checkpoint R kahan hai?",
+   "dev": "ड्रोन के रूट पर चेकपॉइंट आर कहाँ है?",
+   "en": "Where is checkpoint R on the drone's route?"
+  },
+  {
+   "hi": "Riya aur Kabir me jhagda ho gaya hai: pehle tum faisla karo, phir 2 marks ki copy.",
+   "dev": "रिया और कबीर में झगड़ा हो गया है, पहले तुम फ़ैसला करो, फिर टू मार्क्स की कॉपी।",
+   "en": "Riya and Kabir have got into an argument: first you decide, then the 2-mark copy."
+  }
+ ],
+ "figures": {
+  "route": "<svg viewBox=\"0 0 400 208\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A drone flies a straight route from P to Q over a valley; the control station O stands on the field, two flags mark the route, and the position vectors are drawn from O\"><defs><clipPath id=\"route-clip\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"202\" rx=\"14\"/></clipPath><linearGradient id=\"route-sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C9E3F9\"/><stop offset=\".55\" stop-color=\"#E6F3FD\"/><stop offset=\".84\" stop-color=\"#FDF4DF\"/></linearGradient><radialGradient id=\"route-sun\"><stop offset=\"0\" stop-color=\"#FFE9A3\"/><stop offset=\".45\" stop-color=\"#FFE9A3\" stop-opacity=\".55\"/><stop offset=\"1\" stop-color=\"#FFE9A3\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"route-far\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B9D0EA\"/><stop offset=\"1\" stop-color=\"#DCE9F5\"/></linearGradient><linearGradient id=\"route-mid\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#A9D8B4\"/><stop offset=\"1\" stop-color=\"#CFEBCF\"/></linearGradient><linearGradient id=\"route-field\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#BFE3A6\"/><stop offset=\"1\" stop-color=\"#8DC97C\"/></linearGradient><radialGradient id=\"route-body\" cx=\".36\" cy=\".26\" r=\".85\"><stop offset=\"0\" stop-color=\"#FBD3EC\"/><stop offset=\".55\" stop-color=\"#DC93C4\"/><stop offset=\"1\" stop-color=\"#C2459A\"/></radialGradient><linearGradient id=\"route-cloth\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F3CB55\"/><stop offset=\".3\" stop-color=\"#FCEBA8\"/><stop offset=\".62\" stop-color=\"#EDBF45\"/><stop offset=\"1\" stop-color=\"#F8DC7E\"/></linearGradient><linearGradient id=\"route-wall\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#FFF6E2\"/><stop offset=\"1\" stop-color=\"#EBD3A6\"/></linearGradient><linearGradient id=\"route-steel\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F4F6F9\"/><stop offset=\"1\" stop-color=\"#AEB9C9\"/></linearGradient></defs><style>svg .sk-bob{animation:sk-bob 1.6s ease-in-out infinite alternate}@keyframes sk-bob{from{transform:translateY(-1.6px)}to{transform:translateY(1.6px)}}@media (prefers-reduced-motion:reduce){svg .sk-bob{animation:none}}</style><g data-p=\"sky\" data-on=\"\"><g clip-path=\"url(#route-clip)\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"202\" fill=\"url(#route-sky)\"/><circle cx=\"369\" cy=\"29\" r=\"25\" fill=\"url(#route-sun)\"/><circle cx=\"369\" cy=\"29\" r=\"9.5\" fill=\"#FFD75E\" stroke=\"#F5B93A\" stroke-width=\"1.2\"/><g fill=\"#FFFFFF\" opacity=\".93\"><ellipse cx=\"146\" cy=\"32.22\" rx=\"29\" ry=\"6.96\"/><circle cx=\"134.4\" cy=\"27\" r=\"9.28\"/><circle cx=\"147.74\" cy=\"22.94\" r=\"12.18\"/><circle cx=\"160.5\" cy=\"27.58\" r=\"8.12\"/></g><ellipse cx=\"147.16\" cy=\"36.86\" rx=\"20.88\" ry=\"2.03\" fill=\"#BDD8F0\" opacity=\".8\"/><g fill=\"#FFFFFF\" opacity=\".93\"><ellipse cx=\"318\" cy=\"47.96\" rx=\"22\" ry=\"5.28\"/><circle cx=\"309.2\" cy=\"44\" r=\"7.04\"/><circle cx=\"319.32\" cy=\"40.92\" r=\"9.24\"/><circle cx=\"329\" cy=\"44.44\" r=\"6.16\"/></g><ellipse cx=\"318.88\" cy=\"51.48\" rx=\"15.84\" ry=\"1.54\" fill=\"#BDD8F0\" opacity=\".8\"/><g fill=\"#FFFFFF\" opacity=\".93\"><ellipse cx=\"22\" cy=\"87.06\" rx=\"17\" ry=\"4.08\"/><circle cx=\"15.2\" cy=\"84\" r=\"5.44\"/><circle cx=\"23.02\" cy=\"81.62\" r=\"7.14\"/><circle cx=\"30.5\" cy=\"84.34\" r=\"4.76\"/></g><ellipse cx=\"22.68\" cy=\"89.78\" rx=\"12.24\" ry=\"1.19\" fill=\"#BDD8F0\" opacity=\".8\"/><path d=\"M3 152C34 128 62 124 92 141C116 154 142 150 170 139C204 126 232 124 262 138C292 152 318 150 344 136C366 125 384 130 397 140V182H3Z\" fill=\"url(#route-far)\"/><path d=\"M3 166C40 150 82 150 124 162C164 173 206 168 244 158C286 147 330 152 362 161C378 165 390 164 397 161V188H3Z\" fill=\"url(#route-mid)\"/><path d=\"M24 162v-6.5\" fill=\"none\" stroke=\"#8A7A5C\" stroke-width=\"1.56\" stroke-linecap=\"round\"/><ellipse cx=\"24\" cy=\"151.86\" rx=\"4.68\" ry=\"5.98\" fill=\"#7DBB86\"/><ellipse cx=\"22.7\" cy=\"150.3\" rx=\"2.08\" ry=\"2.6\" fill=\"#FFFFFF\" opacity=\".22\"/><path d=\"M36 161v-5\" fill=\"none\" stroke=\"#8A7A5C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><ellipse cx=\"36\" cy=\"153.2\" rx=\"3.6\" ry=\"4.6\" fill=\"#8CC592\"/><ellipse cx=\"35\" cy=\"152\" rx=\"1.6\" ry=\"2\" fill=\"#FFFFFF\" opacity=\".22\"/><path d=\"M322 157v-6\" fill=\"none\" stroke=\"#8A7A5C\" stroke-width=\"1.44\" stroke-linecap=\"round\"/><ellipse cx=\"322\" cy=\"147.64\" rx=\"4.32\" ry=\"5.52\" fill=\"#7DBB86\"/><ellipse cx=\"320.8\" cy=\"146.2\" rx=\"1.92\" ry=\"2.4\" fill=\"#FFFFFF\" opacity=\".22\"/><path d=\"M333 158v-4.5\" fill=\"none\" stroke=\"#8A7A5C\" stroke-width=\"1.08\" stroke-linecap=\"round\"/><ellipse cx=\"333\" cy=\"150.98\" rx=\"3.24\" ry=\"4.14\" fill=\"#8CC592\"/><ellipse cx=\"332.1\" cy=\"149.9\" rx=\"1.44\" ry=\"1.8\" fill=\"#FFFFFF\" opacity=\".22\"/><path d=\"M232 163v-4\" fill=\"none\" stroke=\"#8A7A5C\" stroke-width=\"1\" stroke-linecap=\"round\"/><ellipse cx=\"232\" cy=\"156.76\" rx=\"2.88\" ry=\"3.68\" fill=\"#8CC592\"/><ellipse cx=\"231.2\" cy=\"155.8\" rx=\"1.28\" ry=\"1.6\" fill=\"#FFFFFF\" opacity=\".22\"/><path d=\"M3 177C62 170 128 174 200 172C276 170 340 168 397 175V205H3Z\" fill=\"url(#route-field)\"/><path d=\"M3 186C80 180 150 184 230 183C300 182 350 180 397 185\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".28\" stroke-width=\"3\"/><path d=\"M3 196C90 191 170 195 250 193C310 192 360 191 397 195\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".2\" stroke-width=\"4\"/><path d=\"M96 200l-2.5 -5M98.5 200v-6.5M101 200l2.5 -5M246 197l-2.5 -5M248.5 197v-6.5M251 197l2.5 -5M292 202l-2.5 -5M294.5 202v-6.5M297 202l2.5 -5M14 201l-2.5 -5M16.5 201v-6.5M19 201l2.5 -5M326 190l-2.5 -5M328.5 190v-6.5M331 190l2.5 -5\" fill=\"none\" stroke=\"#4E9F5E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"198\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"113\" cy=\"201\" r=\"1.5\" fill=\"#F7B5D8\"/><circle cx=\"262\" cy=\"200\" r=\"1.5\" fill=\"#FFE58A\"/><circle cx=\"268\" cy=\"196\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"305\" cy=\"199\" r=\"1.5\" fill=\"#F7B5D8\"/><circle cx=\"28\" cy=\"197\" r=\"1.5\" fill=\"#FFE58A\"/><circle cx=\"232\" cy=\"201\" r=\"1.5\" fill=\"#FFFFFF\"/><ellipse cx=\"373\" cy=\"203\" rx=\"17\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".14\"/><g transform=\"translate(373 203) scale(0.4 0.4)\"><path d=\"M-5.5,0L-3.6,-44H3.6L5.5,0Z\" fill=\"#B98755\" stroke=\"#1B2A4E\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0,-40L-9,-52M0,-34L8,-46\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-26,-36C-40,-38 -42,-58 -29,-64C-33,-82 -12,-97 4,-89C19,-100 39,-84 31,-66C43,-58 39,-38 26,-36C17,-28 -15,-28 -26,-36Z\" fill=\"#8EC6AC\" stroke=\"#1B2A4E\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16,-58Q-10,-64 -4,-58M8,-72Q14,-78 20,-72M6,-48Q11,-53 16,-48\" fill=\"none\" stroke=\"#668F8B\" stroke-width=\"4.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"345\" cy=\"199\" r=\"5.5\" fill=\"#6FB56F\"/><circle cx=\"352\" cy=\"200\" r=\"4.2\" fill=\"#84C47F\"/></g></g><g data-p=\"O\"><ellipse cx=\"189\" cy=\"199\" rx=\"33\" ry=\"3\" fill=\"#1B2A4E\" opacity=\".15\"/><rect x=\"160\" y=\"184\" width=\"28\" height=\"14\" fill=\"url(#route-wall)\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M156.5 185L174.0 175L191.5 185Z\" fill=\"#E4826A\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M159 184.4H189\" fill=\"none\" stroke=\"#B4533F\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"187.5\" width=\"7.5\" height=\"6\" rx=\"1\" fill=\"#FFE58A\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M167.75 187.5v6\" stroke=\"#1B2A4E\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"177\" y=\"188\" width=\"7\" height=\"10\" rx=\"1\" fill=\"#7DABD2\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"182.4\" cy=\"193.5\" r=\".9\" fill=\"#1B2A4E\"/><path d=\"M166.5 179.4V175.5\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"166\" cy=\"173\" rx=\"5.6\" ry=\"2.5\" transform=\"rotate(-32 166 173)\" fill=\"url(#route-steel)\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M166 173l3.4 -4.4\" stroke=\"#1B2A4E\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"169.6\" cy=\"168.4\" r=\"1.1\" fill=\"#0E8C8C\"/><path d=\"M199 164L205 164L212 198L192 198Z\" fill=\"url(#route-steel)\" opacity=\".8\"/><path d=\"M205 164L197.35 172M197.35 172L208.4 180.5M208.4 180.5L193.85 189M193.85 189L212 198M197.35 172H206.65M195.6 180.5H208.4M193.85 189H210.15\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M199 164L192 198M205 164L212 198\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"196.5\" y=\"162.4\" width=\"11\" height=\"3.2\" rx=\"1.2\" fill=\"#9AA6B8\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"195.4\" cy=\"173\" r=\"2.7\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"210\" cy=\"181\" r=\"2.7\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M202 162.4V158\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln thin s6\" d=\"M193 152A11 11 0 0 1 211 152M187 148A18 18 0 0 1 217 148\"/><circle cx=\"202\" cy=\"158\" r=\"3.6\" fill=\"#1B2A4E\"/><circle cx=\"200.9\" cy=\"156.8\" r=\"1\" fill=\"#FFFFFF\" opacity=\".8\"/><text class=\"lb\" x=\"216\" y=\"182\" text-anchor=\"start\">O</text><text class=\"lb sm\" x=\"152\" y=\"196\" text-anchor=\"end\">station</text></g><path data-p=\"seg\" d=\"M58 100H346\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".75\" stroke-width=\"8\" stroke-linecap=\"round\"/><path data-p=\"seg\" class=\"ln dr\" pathLength=\"1\" d=\"M58 100H346\"/><g data-p=\"P\"><circle class=\"f1\" cx=\"58\" cy=\"100\" r=\"9\" opacity=\".9\"/><circle class=\"t1\" cx=\"58\" cy=\"100\" r=\"4.6\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><circle cx=\"56.6\" cy=\"98.5\" r=\"1.2\" fill=\"#FFFFFF\" opacity=\".75\"/><text class=\"lb t1\" x=\"46\" y=\"107\" text-anchor=\"end\">P</text></g><g data-p=\"Q\"><circle class=\"f2\" cx=\"346\" cy=\"100\" r=\"9\" opacity=\".9\"/><circle class=\"t2\" cx=\"346\" cy=\"100\" r=\"4.6\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><circle cx=\"344.6\" cy=\"98.5\" r=\"1.2\" fill=\"#FFFFFF\" opacity=\".75\"/><text class=\"lb t2\" x=\"358\" y=\"107\" text-anchor=\"start\">Q</text></g><g data-p=\"drone\"><ellipse cx=\"58\" cy=\"192\" rx=\"17\" ry=\"3\" fill=\"#1B2A4E\" opacity=\".13\"/><g class=\"dep\"><g class=\"sk-bob\"><path d=\"M51 40L42 34.5\" fill=\"none\" stroke=\"#773978\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"42\" cy=\"32.4\" rx=\"9\" ry=\"2.1\" fill=\"#FFFFFF\" fill-opacity=\".7\" stroke=\"#773978\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 40L74 34.5\" fill=\"none\" stroke=\"#773978\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"74\" cy=\"32.4\" rx=\"9\" ry=\"2.1\" fill=\"#FFFFFF\" fill-opacity=\".7\" stroke=\"#773978\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M51 50L46.5 60\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41.5 60.2H50.5\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 50L69.5 60\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M74.5 60.2H65.5\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48 46L32 41\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"5.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48 46L32 41\" fill=\"none\" stroke=\"#DC93C4\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M68 46L84 41\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"5.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M68 46L84 41\" fill=\"none\" stroke=\"#DC93C4\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"55.8\" y=\"51\" width=\"4.4\" height=\"4\" fill=\"#9AA6B8\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"57.4\" r=\"3.9\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"57.2\" cy=\"57.8\" r=\"1.9\" fill=\"#8FD0F5\"/><circle cx=\"56.5\" cy=\"57.1\" r=\".7\" fill=\"#FFFFFF\"/><path d=\"M42.5 45C42.5 37.5 50 35.5 58 35.5C66 35.5 73.5 37.5 73.5 45C73.5 50 67 52.2 58 52.2C49 52.2 42.5 50 42.5 45Z\" fill=\"url(#route-body)\" stroke=\"#1B2A4E\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43.8 47.2C49 50.2 67 50.2 72.2 47.2C71 50.4 66 51.3 58 51.3C50 51.3 45 50.4 43.8 47.2Z\" fill=\"#773978\" opacity=\".38\"/><path d=\"M50 36.8C52 31.6 64 31.6 66 36.8C61 38.4 55 38.4 50 36.8Z\" fill=\"#DCEFFA\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M53.4 34.8C55 33.4 57 33.1 58.6 33.1\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M45.7 42.4C47 39.8 49.4 39 51.6 38.8\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" stroke-linecap=\"round\" opacity=\".85\"/><circle cx=\"69\" cy=\"44\" r=\"1.4\" fill=\"#4ADE80\" stroke=\"#1B2A4E\" stroke-width=\".6\"/><rect x=\"29.2\" y=\"36\" width=\"5.6\" height=\"7\" rx=\"1.6\" fill=\"#4A5878\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"32\" cy=\"34.4\" rx=\"13\" ry=\"3\" fill=\"#FFFFFF\" fill-opacity=\".62\" stroke=\"#C2459A\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 34.1Q32 32 41 34.1\" fill=\"none\" stroke=\"#C2459A\" stroke-width=\"1\" stroke-linecap=\"round\" opacity=\".55\"/><circle cx=\"32\" cy=\"34.4\" r=\"1.5\" fill=\"#1B2A4E\"/><rect x=\"81.2\" y=\"36\" width=\"5.6\" height=\"7\" rx=\"1.6\" fill=\"#4A5878\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"84\" cy=\"34.4\" rx=\"13\" ry=\"3\" fill=\"#FFFFFF\" fill-opacity=\".62\" stroke=\"#C2459A\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M75 34.1Q84 32 93 34.1\" fill=\"none\" stroke=\"#C2459A\" stroke-width=\"1\" stroke-linecap=\"round\" opacity=\".55\"/><circle cx=\"84\" cy=\"34.4\" r=\"1.5\" fill=\"#1B2A4E\"/></g></g></g><g data-p=\"flagA\"><ellipse cx=\"154\" cy=\"101\" rx=\"6\" ry=\"2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M154 100V51\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"4.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M154 100V51\" fill=\"none\" stroke=\"#EBD3A6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"dep\"><path d=\"M155 54C163 49.5 173 58.5 184 54.5V78.5C173 82.5 163 73.5 155 78Z\" fill=\"url(#route-cloth)\" stroke=\"#B8860B\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M171.5 55.9C174 56.6 176.5 56.6 179 56V80C176.5 80.6 174 80.6 171.5 79.9Z\" fill=\"#B8860B\" opacity=\".16\"/></g><circle cx=\"154\" cy=\"49\" r=\"3\" fill=\"#F5C445\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"153.1\" cy=\"48.1\" r=\".9\" fill=\"#FFFFFF\" opacity=\".85\"/><text class=\"lb\" x=\"167.5\" y=\"72.5\" text-anchor=\"middle\">A</text><rect x=\"138\" y=\"46\" width=\"52\" height=\"62\" fill=\"transparent\"/></g><g data-p=\"flagB\"><ellipse cx=\"250\" cy=\"101\" rx=\"6\" ry=\"2\" fill=\"#1B2A4E\" opacity=\".16\"/><path d=\"M250 100V51\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"4.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 100V51\" fill=\"none\" stroke=\"#EBD3A6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"dep\"><path d=\"M251 54C259 49.5 269 58.5 280 54.5V78.5C269 82.5 259 73.5 251 78Z\" fill=\"url(#route-cloth)\" stroke=\"#B8860B\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M267.5 55.9C270 56.6 272.5 56.6 275 56V80C272.5 80.6 270 80.6 267.5 79.9Z\" fill=\"#B8860B\" opacity=\".16\"/></g><circle cx=\"250\" cy=\"49\" r=\"3\" fill=\"#F5C445\" stroke=\"#1B2A4E\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"249.1\" cy=\"48.1\" r=\".9\" fill=\"#FFFFFF\" opacity=\".85\"/><text class=\"lb\" x=\"263.5\" y=\"72.5\" text-anchor=\"middle\">B</text><rect x=\"234\" y=\"46\" width=\"52\" height=\"62\" fill=\"transparent\"/></g><g data-p=\"riya\"><path d=\"M150.5 115L154 103\" fill=\"none\" stroke=\"#B8860B\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect class=\"dep\" x=\"84.39\" y=\"106\" width=\"66.61\" height=\"28\" rx=\"14.0\" fill=\"#FFFFFF\" fill-opacity=\".94\" stroke=\"#B8860B\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(99.05 132.4) scale(0.6 0.6)\"><path d=\"M-11,-34C-22,-37 -27,-25 -22,-10C-19.5,-16 -17,-21 -13,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"3.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"3.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.83\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text class=\"lb t7\" x=\"145\" y=\"126.5\" text-anchor=\"end\">Riya</text></g><g data-p=\"kabir\"><path d=\"M246.5 115L250 103\" fill=\"none\" stroke=\"#B8860B\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect class=\"dep\" x=\"172.61\" y=\"106\" width=\"74.39\" height=\"28\" rx=\"14.0\" fill=\"#FFFFFF\" fill-opacity=\".94\" stroke=\"#B8860B\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(187.3 132.4) scale(0.6 0.6)\"><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#73BCBC\" stroke=\"#1B2A4E\" stroke-width=\"3.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"3.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.6,-24C-17,-35 -9,-42.4 1,-42C10,-41.8 16,-35 14.6,-26.5C11.5,-31 7,-34.6 2,-34.8C-3,-34.5 -8,-33 -10.6,-29C-12,-27 -13,-23.5 -14.6,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.83\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text class=\"lb t7\" x=\"241\" y=\"126.5\" text-anchor=\"end\">Kabir</text></g><g data-p=\"cuts\"><path class=\"ln thin\" d=\"M154 92V108M250 92V108\"/></g><g data-p=\"R\"><circle class=\"f5\" cx=\"250\" cy=\"100\" r=\"9\" opacity=\".9\"/><circle class=\"t5\" cx=\"250\" cy=\"100\" r=\"4.6\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><circle cx=\"248.6\" cy=\"98.5\" r=\"1.2\" fill=\"#FFFFFF\" opacity=\".75\"/><text class=\"lb t5\" x=\"261\" y=\"123\" text-anchor=\"start\">R</text></g><g data-p=\"two\"><path class=\"ln thin s6\" d=\"M58 82V74H250V82\"/><text class=\"lb t6\" x=\"154\" y=\"66\" text-anchor=\"middle\">2 parts</text></g><g data-p=\"one\"><path class=\"ln thin s6\" d=\"M250 82V74H346V82\"/><text class=\"lb t6\" x=\"298\" y=\"66\" text-anchor=\"middle\">1 part</text></g><g data-p=\"arrP\"><path class=\"ln s1\" d=\"M202 158L66.35 103.36\"/><path class=\"ln s1\" d=\"M76.56 102.09L66.35 103.36L72.83 111.36\"/><text paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-opacity=\".85\" stroke-width=\"3.4\" stroke-linejoin=\"round\" class=\"lb t1\" x=\"122\" y=\"150\" text-anchor=\"middle\">p</text><path class=\"ln thin s1\" d=\"M117.4 137H126.6M124.1 134.5L126.6 137L124.1 139.5\"/></g><g data-p=\"arrQ\"><path class=\"ln s2\" d=\"M202 158L337.65 103.36\"/><path class=\"ln s2\" d=\"M331.17 111.36L337.65 103.36L327.44 102.09\"/><text paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-opacity=\".85\" stroke-width=\"3.4\" stroke-linejoin=\"round\" class=\"lb t2\" x=\"284\" y=\"150\" text-anchor=\"middle\">q</text><path class=\"ln thin s2\" d=\"M279.4 137H288.6M286.1 134.5L288.6 137L286.1 139.5\"/></g><g data-p=\"w2\"><text paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-opacity=\".85\" stroke-width=\"3.4\" stroke-linejoin=\"round\" class=\"lb g\" x=\"278.85\" y=\"150\" text-anchor=\"end\">2</text></g><g data-p=\"w1\"><text paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-opacity=\".85\" stroke-width=\"3.4\" stroke-linejoin=\"round\" class=\"lb g\" x=\"111.05\" y=\"150\" text-anchor=\"end\">1</text><circle class=\"lb g\" cx=\"114.45\" cy=\"144.6\" r=\"1.5\"/></g><g data-p=\"ans\"><path d=\"M202 158L242.35 109.24\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".7\" stroke-width=\"5\" stroke-linecap=\"round\"/><path class=\"ln dash s5\" d=\"M202 158L244.26 106.93\"/><path class=\"ln dash s5\" d=\"M242.38 117.05L244.26 106.93L234.67 110.68\"/><rect class=\"dep\" x=\"218.9\" y=\"20\" width=\"62.2\" height=\"27\" rx=\"9\" fill=\"#FFFFFF\" fill-opacity=\".92\" stroke=\"#1E8C5A\" stroke-width=\"1.4\"/><text class=\"lb g\" x=\"235\" y=\"40\" text-anchor=\"end\">3</text><text class=\"lb g\" x=\"237.15\" y=\"40\" text-anchor=\"middle\">ı</text><path class=\"ln thin good\" d=\"M234.05 25.6L237.15 22.3L240.25 25.6\"/><text class=\"lb g\" x=\"248.2\" y=\"40\" text-anchor=\"middle\">+</text><text class=\"lb g\" x=\"265.2\" y=\"40\" text-anchor=\"end\">3</text><text class=\"lb g\" x=\"269.15\" y=\"40\" text-anchor=\"middle\">k</text><path class=\"ln thin good\" d=\"M266.05 25.6L269.15 22.3L272.25 25.6\"/></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "route",
+   "title": "Which flag is R?",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "The drone’s route",
+     "say": [
+      {
+       "hi": "Drone P se straight Q tak udta hai, aur control station origin par hai.",
+       "dev": "ड्रोन पी से स्ट्रेट क्यू तक उड़ता है, और कंट्रोल स्टेशन ओरिजिन पर है।",
+       "en": "The drone flies straight from P to Q, and the control station is at the origin."
+      },
+      {
+       "hi": "Checkpoint R, PQ ko internally 2:1 me baantega.",
+       "dev": "चेकपॉइंट आर, पी क्यू को इंटर्नली टू इज़ टू वन में बाँटेगा।",
+       "en": "Checkpoint R will divide PQ internally in 2:1."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "route"
+      },
+      {
+       "at": 0,
+       "type": "question",
+       "label": "Case-based · teachers' bank"
+      },
+      {
+       "at": 0.08,
+       "type": "show",
+       "ids": [
+        "drone"
+       ]
+      },
+      {
+       "at": 0.12,
+       "type": "show",
+       "ids": [
+        "P"
+       ]
+      },
+      {
+       "at": 0.22,
+       "type": "mark",
+       "target": "p",
+       "style": "underline"
+      },
+      {
+       "at": 0.3,
+       "type": "show",
+       "ids": [
+        "seg"
+       ]
+      },
+      {
+       "at": 0.42,
+       "type": "show",
+       "ids": [
+        "Q"
+       ]
+      },
+      {
+       "at": 0.48,
+       "type": "mark",
+       "target": "q",
+       "style": "underline"
+      },
+      {
+       "at": 0.75,
+       "type": "show",
+       "ids": [
+        "O"
+       ]
+      },
+      {
+       "at": 1.12,
+       "type": "mark",
+       "target": "ask",
+       "style": "highlight"
+      },
+      {
+       "at": 1.55,
+       "type": "mark",
+       "target": "int",
+       "style": "underline"
+      },
+      {
+       "at": 1.72,
+       "type": "mark",
+       "target": "ratio",
+       "style": "circle"
+      },
+      {
+       "at": 1.86,
+       "type": "show",
+       "ids": [
+        "flagA"
+       ]
+      },
+      {
+       "at": 1.94,
+       "type": "show",
+       "ids": [
+        "flagB"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Who is right?",
+     "say": [
+      {
+       "hi": "Do students, Riya aur Kabir, me behas hai: Riya kehti hai flag A, Kabir kehta hai flag B.",
+       "dev": "दो स्टूडेंट्स, रिया और कबीर, में बहस है, रिया कहती है फ़्लैग ए, कबीर कहता है फ़्लैग बी।",
+       "en": "Two students, Riya and Kabir, disagree: Riya says flag A, Kabir says flag B."
+      },
+      {
+       "hi": "Kaun sahi hai, aur tum kitne sure ho?",
+       "dev": "कौन सही है, और तुम कितने श्योर हो?",
+       "en": "Who is right, and how sure are you?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.15,
+       "type": "show",
+       "ids": [
+        "riya"
+       ]
+      },
+      {
+       "at": 0.27,
+       "type": "show",
+       "ids": [
+        "kabir"
+       ]
+      },
+      {
+       "at": 1.1,
+       "type": "pulse",
+       "ids": [
+        "flagA",
+        "flagB"
+       ]
+      },
+      {
+       "at": "ok:2.05",
+       "type": "swap",
+       "hide": [
+        "flagA",
+        "flagB",
+        "riya",
+        "kabir"
+       ],
+       "show": [
+        "cuts",
+        "R"
+       ]
+      },
+      {
+       "at": "ok:2.3",
+       "type": "show",
+       "ids": [
+        "two"
+       ]
+      },
+      {
+       "at": "ok:2.6",
+       "type": "show",
+       "ids": [
+        "one"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "device": "confidence-bet",
+      "prompt": "Who is right, Riya or Kabir?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya: the 2 comes first, so R is near P (flag A)",
+        "say": [
+         {
+          "hi": "Flag A par PR aur RQ gino, kaunsa part bada hai, phir socho.",
+          "dev": "फ़्लैग ए पर पी आर और आर क्यू गिनो, कौनसा पार्ट बड़ा है, फिर सोचो।",
+          "en": "At flag A, count PR and RQ: which part is bigger; think again."
+         }
+        ]
+       },
+       {
+        "v": "kabir",
+        "t": "Kabir: PR = 2 parts, RQ = 1 part (flag B)",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Kabir jeet gaya!",
+          "dev": "कबीर जीत गया!",
+          "en": "Kabir wins!"
+         },
+         {
+          "hi": "Zyaadatar log Riya jaisa sochte hain: 2 pehle aaya, to R P ke paas, par baat opposite hai!",
+          "dev": "ज़्यादातर लोग रिया जैसा सोचते हैं, टू पहले आया, तो आर पी के पास, पर बात ऑपोज़िट है!",
+          "en": "Most people think like Riya: the 2 came first, so R is near P, but it is the opposite!"
+         },
+         {
+          "hi": "B par PR 2 parts hai aur RQ 1 part, isliye R, Q ke zyada paas hai.",
+          "dev": "बी पर पी आर टू पार्ट्स है और आर क्यू वन पार्ट, इसलिए आर, क्यू के ज़्यादा पास है।",
+          "en": "At B, PR is 2 parts and RQ is 1 part, so R is closer to Q."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "Both",
+        "say": [
+         {
+          "hi": "Dono ek saath sahi nahi ho sakte, R ek hi point hai, phir socho.",
+          "dev": "दोनों एक साथ सही नहीं हो सकते, आर एक ही पॉइंट है, फिर सोचो।",
+          "en": "Both cannot be right at once, since R is a single point; think again."
+         }
+        ]
+       }
+      ],
+      "sure_say": [
+       {
+        "hi": "Bilkul pakka the, to ek baar route par dhyan se dekho.",
+        "dev": "बिल्कुल पक्का थे, तो एक बार रूट पर ध्यान से देखो।",
+        "en": "You were completely sure, so look at the route carefully once more."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "P se chalo: pehle PR gino, phir RQ.",
+        "dev": "पी से चलो, पहले पी आर गिनो, फिर आर क्यू।",
+        "en": "Start from P: count PR first, then RQ."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "Name the vectors",
+     "say": [
+      {
+       "hi": "Station se P tak ka arrow vector p hai, aur Q tak ka arrow vector q.",
+       "dev": "स्टेशन से पी तक का एरो वेक्टर पी है, और क्यू तक का एरो वेक्टर क्यू।",
+       "en": "The arrow from the station to P is vector p, and the arrow to Q is vector q."
+      },
+      {
+       "hi": "Copy ki pehli line me inhe naam do.",
+       "dev": "कॉपी की पहली लाइन में इन्हें नाम दो।",
+       "en": "Name them in the first line of the copy."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.35,
+       "type": "show",
+       "ids": [
+        "arrP"
+       ]
+      },
+      {
+       "at": 0.8,
+       "type": "show",
+       "ids": [
+        "arrQ"
+       ]
+      },
+      {
+       "at": 1.3,
+       "type": "write",
+       "color": "blue",
+       "text": "Let \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k} and \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k}."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint R",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Aman’s answer",
+     "say": [
+      {
+       "hi": "Ek aur student, Aman, ne yahi question section formula se kiya.",
+       "dev": "एक और स्टूडेंट, अमन, ने यही क्वेश्चन सेक्शन फ़ॉर्मूला से किया।",
+       "en": "Another student, Aman, did this very question with the section formula."
+      },
+      {
+       "hi": "Ab tum examiner ho: kaunsi line sahi, kaunsi galat?",
+       "dev": "अब तुम एग्ज़ामिनर हो, कौनसी लाइन सही, कौनसी ग़लत?",
+       "en": "Now you are the examiner: which line is right, and which is wrong?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "route"
+      },
+      {
+       "at": 0.02,
+       "type": "show",
+       "ids": [
+        "O",
+        "seg",
+        "P",
+        "Q",
+        "drone",
+        "cuts",
+        "R",
+        "two",
+        "one",
+        "arrP",
+        "arrQ"
+       ]
+      },
+      {
+       "at": 0.55,
+       "type": "copy",
+       "who": "Aman",
+       "lines": [
+        "\\vec{r} = {m\\vec{q}+n\\vec{p}/m+n}",
+        "m : n = PR : RQ = 2 : 1",
+        "\\vec{r} = {2\\vec{p}+1⋅\\vec{q}/2+1}"
+       ]
+      },
+      {
+       "at": "ok:1.45",
+       "type": "show",
+       "ids": [
+        "w2"
+       ]
+      },
+      {
+       "at": "ok:1.92",
+       "type": "status",
+       "text": "R is nearer Q: Q’s vector takes the 2",
+       "tone": "green"
+      },
+      {
+       "at": "ok:1.78",
+       "type": "show",
+       "ids": [
+        "w1"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "examine",
+      "device": "be-the-examiner",
+      "prompt": "Mark each line of Aman’s answer",
+      "xp": 15,
+      "lines": [
+       {
+        "ok": true,
+        "say": [
+         {
+          "hi": "Line 1 ko figure se milao: R jis end ke zyada close hai, bada number kis vector ko milna chahiye, phir socho.",
+          "dev": "लाइन वन को फ़िगर से मिलाओ, आर जिस एंड के ज़्यादा क्लोज़ है, बड़ा नंबर किस वेक्टर को मिलना चाहिए, फिर सोचो।",
+          "en": "Check line 1 against the figure: R is closer to one end, so which vector should get the bigger number; think again."
+         }
+        ]
+       },
+       {
+        "ok": true,
+        "say": [
+         {
+          "hi": "PQ ko 2:1 me divide karna matlab pehle PR, phir RQ, phir dekho.",
+          "dev": "पी क्यू को टू इज़ टू वन में डिवाइड करना मतलब पहले पी आर, फिर आर क्यू, फिर देखो।",
+          "en": "Dividing PQ in 2:1 means PR first, then RQ; look again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Line 3 me 2 kis vector par laga hai, aur line 1 me m kis par tha, phir dekho.",
+          "dev": "लाइन थ्री में टू किस वेक्टर पर लगा है, और लाइन वन में एम किस पर था, फिर देखो।",
+          "en": "In line 3, which vector carries the 2, and which one carried m in line 1; look again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Wah, sharp examiner!",
+        "dev": "वाह, शार्प एग्ज़ामिनर!",
+        "en": "Wow, a sharp examiner!"
+       },
+       {
+        "hi": "R, Q ke paas hai, isliye 2 vector q ko milta hai, aur 1 vector p ko.",
+        "dev": "आर, क्यू के पास है, इसलिए टू वेक्टर क्यू को मिलता है, और वन वेक्टर पी को।",
+        "en": "R is near Q, so the 2 goes to vector q, and the 1 to vector p."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Figure dekho: R kis end ke zyada close hai?",
+        "dev": "फ़िगर देखो, आर किस एंड के ज़्यादा क्लोज़ है?",
+        "en": "Look at the figure: which end is R closer to?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s05",
+     "title": "Formula, then values",
+     "say": [
+      {
+       "hi": "To copy me sahi line likho.",
+       "dev": "तो कॉपी में सही लाइन लिखो।",
+       "en": "So write the right line in the copy."
+      },
+      {
+       "hi": "Equal to, 2 vector q plus 1 into vector p, by 2 plus 1; internally hai, isliye upar aur neeche dono plus.",
+       "dev": "इक्वल टू, टू वेक्टर क्यू प्लस वन इनटू वेक्टर पी, बाय टू प्लस वन, इंटरनली है, इसलिए ऊपर और नीचे दोनों प्लस।",
+       "en": "Equals 2 vector q plus 1 into vector p, by 2 plus 1; it is internal, so plus both above and below."
+      },
+      {
+       "hi": "Ab values rakho, aur neeche 3.",
+       "dev": "अब वैल्यूज़ रखो, और नीचे थ्री।",
+       "en": "Now put in the values, and 3 below."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "(iii) (a)"
+      },
+      {
+       "at": 0.45,
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "Position vector of R, dividing PQ internally in the ratio 2:1,"
+      },
+      {
+       "at": 1.1,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "mark": "1",
+       "text": "= {2\\vec{q}+1⋅\\vec{p}/2+1}"
+      },
+      {
+       "at": 1.3,
+       "type": "pulse",
+       "ids": [
+        "w2",
+        "w1"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "text": "= {(8\\hat{i}−2\\hat{j}+10\\hat{k})+(\\hat{i}+2\\hat{j}−\\hat{k})/3}"
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "title": "Add the columns",
+     "say": [
+      {
+       "hi": "Column by column add karo: i cap me 8 plus 1, yaani 9.",
+       "dev": "कॉलम बाय कॉलम ऐड करो, आई कैप में एट प्लस वन, यानी नाइन।",
+       "en": "Add column by column: in i cap, 8 plus 1 is 9."
+      },
+      {
+       "hi": "j cap me minus 2 plus 2, yaani zero, aur k cap me 10 minus 1, yaani 9.",
+       "dev": "जे कैप में माइनस टू प्लस टू, यानी ज़ीरो, और के कैप में टेन माइनस वन, यानी नाइन।",
+       "en": "In j cap, minus 2 plus 2 is zero, and in k cap, 10 minus 1 is 9."
+      }
+     ],
+     "board": [
+      {
+       "at": 1.85,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "text": "= {9\\hat{i}+0\\hat{j}+9\\hat{k}/3}"
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "title": "Divide by 3",
+     "say": [
+      {
+       "hi": "Ab neeche ka 3 bacha hai: R ka position vector kya hai?",
+       "dev": "अब नीचे का थ्री बचा है, आर का पोज़िशन वेक्टर क्या है?",
+       "en": "Now the 3 below is left: what is the position vector of R?"
+      }
+     ],
+     "board": [
+      {
+       "at": "ok:2.4",
+       "type": "write",
+       "indent": 1,
+       "color": "green",
+       "text": "= 3\\hat{i}+3\\hat{k}"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "What is the position vector of R?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "nodiv",
+        "t": "9\\hat{i}+9\\hat{k}",
+        "say": [
+         {
+          "hi": "Ye sirf upar ka sum hai, neeche bhi kuch likha hai, phir socho.",
+          "dev": "ये सिर्फ़ ऊपर का सम है, नीचे भी कुछ लिखा है, फिर सोचो।",
+          "en": "This is only the sum on top; something is written below as well, so think again."
+         }
+        ]
+       },
+       {
+        "v": "j3",
+        "t": "3\\hat{i}+3\\hat{j}+3\\hat{k}",
+        "say": [
+         {
+          "hi": "j cap ka sum zero tha, aur zero by 3 kitna hota hai, phir socho.",
+          "dev": "जे कैप का सम ज़ीरो था, और ज़ीरो बाय थ्री कितना होता है, फिर सोचो।",
+          "en": "The j cap sum was zero, and what is zero by 3; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "3\\hat{i}+3\\hat{k}",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Perfect!",
+          "dev": "परफ़ेक्ट!",
+          "en": "Perfect!"
+         },
+         {
+          "hi": "9 by 3, 3; zero by 3, zero; 9 by 3, 3.",
+          "dev": "नाइन बाय थ्री, थ्री, ज़ीरो बाय थ्री, ज़ीरो, नाइन बाय थ्री, थ्री।",
+          "en": "9 by 3 is 3; zero by 3 is zero; 9 by 3 is 3."
+         },
+         {
+          "hi": "Zero j cap answer me nahi likhte.",
+          "dev": "ज़ीरो जे कैप आंसर में नहीं लिखते।",
+          "en": "Zero j cap is not written in the answer."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har component ko 3 se divide karo.",
+        "dev": "हर कंपोनेंट को थ्री से डिवाइड करो।",
+        "en": "Divide each component by 3."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "title": "The last line",
+     "say": [
+      {
+       "hi": "Ab Hence line: R's position vector is 3 i cap plus 3 k cap.",
+       "dev": "अब हेंस लाइन, आर्स पोज़िशन वेक्टर इज़, थ्री आई कैप प्लस थ्री के कैप।",
+       "en": "Now the Hence line: R's position vector is 3 i cap plus 3 k cap."
+      },
+      {
+       "hi": "Station se R tak ka arrow yahi hai, aur doosra mark isi line par hai.",
+       "dev": "स्टेशन से आर तक का एरो यही है, और दूसरा मार्क इसी लाइन पर है।",
+       "en": "This is the arrow from the station to R, and the second mark is on this very line."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.3,
+       "type": "write",
+       "color": "green",
+       "mark": "1",
+       "text": "Hence, R's position vector is 3\\hat{i}+3\\hat{k}."
+      },
+      {
+       "at": 1.25,
+       "type": "show",
+       "ids": [
+        "ans"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Internal m : n gives {m\\vec{q}+n\\vec{p}/m+n}",
+  "R nearer Q: \\vec{q} takes the bigger number"
+ ],
+ "words": [
+  [
+   "position vector",
+   "The vector from the origin to a point.",
+   "Here it runs from the control station to the drone's point."
+  ],
+  [
+   "with respect to",
+   "Measured from that point.",
+   "P and Q are measured from the control station, which is the origin."
+  ],
+  [
+   "divides internally",
+   "The point lies on the segment, between its two ends.",
+   "R lies on the path, between P and Q."
+  ],
+  [
+   "ratio 2:1",
+   "The first part is 2 when the second part is 1.",
+   "PR is 2 parts and RQ is 1 part, so PQ is 3 parts in all."
+  ],
+  [
+   "respectively",
+   "In the same order.",
+   "The first vector is for P and the second is for Q."
+  ]
+ ],
+ "end": {
+  "title": "Checkpoint R: 3\\hat{i}+3\\hat{k}",
+  "card": "Try it: ratio 1:2. Where is R now?",
+  "card_at": 3.4,
+  "say": [
+   {
+    "hi": "Checkpoint R mil gaya, dono marks copy par hain.",
+    "dev": "चेकपॉइंट आर मिल गया, दोनों मार्क्स कॉपी पर हैं।",
+    "en": "Checkpoint R is found, and both marks are on the copy."
+   },
+   {
+    "hi": "Yaad rakho: m vector q ke saath, n vector p ke saath, neeche m plus n.",
+    "dev": "याद रखो, एम वेक्टर क्यू के साथ, एन वेक्टर पी के साथ, नीचे एम प्लस एन।",
+    "en": "Remember: m goes with vector q, n with vector p, and m plus n below."
+   },
+   {
+    "hi": "R jis end ke paas hai, bada number usi ke vector ko.",
+    "dev": "आर जिस एंड के पास है, बड़ा नंबर उसी के वेक्टर को।",
+    "en": "The end R is near is the one whose vector gets the bigger number."
+   },
+   {
+    "hi": "Ab khud try karo: ratio 1:2 ho, to R kahan hoga?",
+    "dev": "अब ख़ुद ट्राई करो, रेशियो वन इज़ टू टू हो, तो आर कहाँ होगा?",
+    "en": "Now try it yourself: if the ratio were 1:2, where would R be?"
+   },
+   {
+    "hi": "Clue: flag A yaad karo.",
+    "dev": "क्लू, फ़्लैग ए याद करो।",
+    "en": "A clue: remember flag A."
+   }
+  ],
+  "remember_at": [
+   1.5,
+   2.5
+  ]
+ }
+}

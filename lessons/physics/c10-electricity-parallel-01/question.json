@@ -1,0 +1,13 @@
+{
+ "id": "c10-electricity-parallel-01",
+ "class": 10,
+ "subject": "Physics",
+ "chapter": "Electricity",
+ "marks": "3",
+ "source_text": "Practice",
+ "text": "Three resistors of 4 Ω, 6 Ω and 12 Ω are connected in parallel to a 6 V battery. Calculate (a) the equivalent resistance of the combination, and (b) the total current drawn from the battery.",
+ "answer": "R = 2 Ω, I = 3 A",
+ "figure": "",
+ "options": "",
+ "input_file": "/Users/saumyaladdha/newFlow/physics/input/example-batch.md"
+}

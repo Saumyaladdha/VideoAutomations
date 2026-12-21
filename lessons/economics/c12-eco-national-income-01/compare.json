@@ -1,0 +1,16 @@
+{
+ "lesson": "c12-eco-national-income-01",
+ "chapter": "National Income and Related Aggregates",
+ "compared_with": [
+  "c12-eco-national-income-02",
+  "c12-eco-national-income-03"
+ ],
+ "pattern": "T A:lightning A:mcq A:cell",
+ "errors": [],
+ "warnings": [
+  "variety: same chapter as c12-eco-national-income-03: shares the device(s) quick-recall, why",
+  "variety: lightning asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
+  "variety: device \"why\" is in 2 of 3 lessons: choose another way to make this point",
+  "variety: device \"quick-recall\" is in 2 of 3 lessons: choose another way to make this point"
+ ]
+}

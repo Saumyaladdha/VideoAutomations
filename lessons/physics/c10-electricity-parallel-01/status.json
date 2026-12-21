@@ -1,0 +1,52 @@
+{
+ "build": {
+  "state": "done",
+  "at": "2026-12-15T16:31:10",
+  "note": "30 clips, 30 with audio"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-17T18:52:40",
+  "note": "0 errors, 4 warnings"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-15T14:12:43",
+  "note": "30 of 30 clips, 459 s; speed far off: s04"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-15T14:07:31",
+  "note": "1 peers, 0 errors, 0 warnings"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-15T16:54:55",
+  "note": "5:52.64 · 16.1 MB · 18 voice clips · 7 answers"
+ },
+ "test": {
+  "state": "done",
+  "at": "2026-12-15T16:39:38",
+  "note": "3 sizes; the figure size is ignored mid-glide"
+ },
+ "review": {
+  "state": "done",
+  "at": "2026-12-14T17:58:39",
+  "note": ""
+ },
+ "package": {
+  "state": "done",
+  "at": "2026-12-15T11:31:33",
+  "note": "output/Video 01 - Class 10 Electricity - Three resistors in parallel"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-15T16:55:37",
+  "note": "0 errors, 2 warnings"
+ },
+ "videoreview": {
+  "state": "done",
+  "at": "2026-12-15T11:31:16",
+  "note": ""
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:28:00",
+  "note": "history.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:22",
+  "note": "0 errors, 0 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:19:13",
+  "note": "2 peers, 0 errors, 3 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:55",
+  "note": "40 clips, 68 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:20:08",
+  "note": "40 of 40 clips, 417 s"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T14:21:03",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:55:17",
+  "note": "3:42.53 · 15.5 MB · 16 voice clips · 7 answers · 1 warnings (see c12-hist-colonialism-countryside-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:57:08",
+  "note": "0 errors, 2 warnings"
+ }
+}

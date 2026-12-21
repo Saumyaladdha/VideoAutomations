@@ -1,0 +1,99 @@
+{
+ "id": "c12-geo-human-settlements-01",
+ "class": 12,
+ "subject": "Geography",
+ "chapter": "Human Settlements",
+ "chapter_n": 10,
+ "marks": 3,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/geography/ (page images ch01-p001.png to ch17-p003.png and ch01-text.txt to ch17-text.txt; the PDFs are data/sme-cbq/raw/geography/ch01.pdf to ch17.pdf, one per chapter)",
+ "qno": "Q4",
+ "pages": [
+  2
+ ],
+ "type": "Source-Based Question",
+ "pattern": "graph-or-data-interpretation",
+ "format": "case",
+ "why_picked": "The paper has two source-based questions of 3 marks; this is the bank's cleanest table-reading one: three 1-mark parts that need a subtraction, a check of a student's wrong claim against two columns, and a trend with its reason. Its table is NCERT's own Table 2.1.",
+ "challenge": "Hard to show on purpose: the question carries a data table of 5 columns and 6 rows with long headings (Urban Population (in Thousands), % of Total Population) that must stay readable on a 360 px phone, and the student has to work on single cells (10.84 and 17.29; 25,851.9 and 25,941.6; the last column). The table has a title, which the question card cannot show yet. The answers need 'per cent' against 'percentage points' and Indian commas with a decimal (25,851.9 thousand).",
+ "question": {
+  "text": "Study the given table carefully and answer the questions that follow:",
+  "table": {
+   "title": "India - Trends of Urbanisation 1901-1951",
+   "cols": [
+    "Year",
+    "Number of Towns/UAs",
+    "Urban Population (in Thousands)",
+    "% of Total Population",
+    "Decennial Growth (%)"
+   ],
+   "rows": [
+    [
+     "1901",
+     "1,827",
+     "25,851.9",
+     "10.84",
+     "-"
+    ],
+    [
+     "1911",
+     "1,815",
+     "25,941.6",
+     "10.29",
+     "0.35"
+    ],
+    [
+     "1921",
+     "1,949",
+     "28,086.2",
+     "11.18",
+     "8.27"
+    ],
+    [
+     "1931",
+     "2,072",
+     "33,456.0",
+     "11.99",
+     "19.12"
+    ],
+    [
+     "1941",
+     "2,250",
+     "44,153.3",
+     "13.86",
+     "31.97"
+    ],
+    [
+     "1951",
+     "2,843",
+     "62,443.7",
+     "17.29",
+     "41.42"
+    ]
+   ]
+  },
+  "parts": [
+   "4.1 By how many percentage points did the level of urbanisation increase from 1901 to 1951? (1)",
+   "4.2 Rohan says, \"The number of towns decreased in 1911, so the urban population also decreased.\" Is he correct? Give a reason from the table. (1)",
+   "4.3 What trend is seen in the decennial growth of urban population after 1911? Give one reason for the growth of urban population. (1)"
+  ]
+ },
+ "text": "Study the given table carefully and answer the questions that follow:",
+ "model_answer": [
+  {
+   "line": "4.1 The level of urbanisation increased by 6.45 percentage points (from 10.84 per cent to 17.29 per cent).",
+   "mark": "1"
+  },
+  {
+   "line": "4.2 No, he is not correct. The urban population increased slightly from 25,851.9 thousand in 1901 to 25,941.6 thousand in 1911, a growth of 0.35 per cent.",
+   "mark": "1"
+  },
+  {
+   "line": "4.3 The decennial growth increased continuously from 0.35 per cent in 1911 to 41.42 per cent in 1951. Enlargement of urban centres and emergence of new towns played a significant role in this growth.",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/geography.json"
+}

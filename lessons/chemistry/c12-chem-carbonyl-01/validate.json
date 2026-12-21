@@ -1,0 +1,28 @@
+{
+ "lesson": "c12-chem-carbonyl-01",
+ "errors": [],
+ "warnings": [
+  "scene s05 board[4]: \"C6H5COCH3 + H2N–NH–C6H3(NO2)2 \": leave a space between a number and its unit (30 cm, 6 V)"
+ ],
+ "asks": [
+  [
+   "s02a",
+   "two"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s05",
+   "order"
+  ],
+  [
+   "s06",
+   "tiles"
+  ]
+ ],
+ "pattern": "T T T A:two A:mcq T A:order A:tiles T",
+ "speech_minutes": 5.6,
+ "clips": 27
+}

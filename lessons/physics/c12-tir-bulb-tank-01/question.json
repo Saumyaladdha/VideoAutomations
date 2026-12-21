@@ -1,0 +1,13 @@
+{
+ "id": "c12-tir-bulb-tank-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "marks": "3",
+ "source_text": "NCERT · Class 12 Physics",
+ "text": "A small bulb is placed at the bottom of a tank containing water to a depth of 80 cm. What is the area of the surface of water through which light from the bulb can emerge out? Refractive index of water is 1.33.",
+ "answer": "About 2.6 m²",
+ "figure": "",
+ "options": [],
+ "input_file": "input/2026-12-15-exam-first-three.md"
+}

@@ -1,0 +1,229 @@
+{
+ "number": 1,
+ "id": "c10-electricity-parallel-01",
+ "title": "Three resistors in parallel",
+ "class": 10,
+ "subject": "Physics",
+ "chapter": "Electricity",
+ "marks": 3,
+ "source": {
+  "label": "Practice question"
+ },
+ "question": "Three resistors of 4 Ω, 6 Ω and 12 Ω are connected in parallel to a 6 V battery. Calculate (a) the equivalent resistance of the combination, and (b) the total current drawn from the battery.",
+ "answer": "R = 2 Ω, I = 3 A",
+ "status": "final",
+ "packaged_at": "2026-12-15T11:31:33",
+ "video": {
+  "file": "Video 01 - Three resistors in parallel.mp4",
+  "seconds": 225.68,
+  "picture": "h264 780x1688",
+  "sound": "aac 48000 Hz"
+ },
+ "voice": {
+  "clips": 23,
+  "speech_checked": "23 of 23 clips, median similarity 1.00"
+ },
+ "asks": [
+  "pick",
+  "tiles",
+  "mcq",
+  "mcq"
+ ],
+ "sections": [
+  "Read",
+  "Think",
+  "Solve (a)",
+  "Solve (b)",
+  "Write in exam"
+ ],
+ "timeline": [
+  {
+   "t": 0.0,
+   "what": "question",
+   "text": "Question screen, Sir reads the intro",
+   "at": "0:00"
+  },
+  {
+   "t": 18.83,
+   "what": "start",
+   "text": "Student taps \"Solve with Sir\"",
+   "at": "0:18"
+  },
+  {
+   "t": 19.19,
+   "what": "part",
+   "text": "Part 1 · Read",
+   "at": "0:19"
+  },
+  {
+   "t": 47.09,
+   "what": "part",
+   "text": "Part 2 · Think",
+   "at": "0:47"
+  },
+  {
+   "t": 67.88,
+   "what": "ask",
+   "scene": "s04",
+   "kind": "pick",
+   "text": "Ask (pick): Which branch carries the most current?",
+   "at": "1:07"
+  },
+  {
+   "t": 70.28,
+   "what": "answer",
+   "scene": "s04",
+   "text": "Student answers: 4 Ω",
+   "at": "1:10"
+  },
+  {
+   "t": 85.3,
+   "what": "part",
+   "text": "Part 3 · Solve (a)",
+   "at": "1:25"
+  },
+  {
+   "t": 108.97,
+   "what": "ask",
+   "scene": "s06",
+   "kind": "tiles",
+   "text": "Ask (tiles): 1/R = ?",
+   "at": "1:48"
+  },
+  {
+   "t": 111.41,
+   "what": "answer",
+   "scene": "s06",
+   "text": "Student answers: 1/2",
+   "at": "1:51"
+  },
+  {
+   "t": 135.03,
+   "what": "ask",
+   "scene": "s07",
+   "kind": "mcq",
+   "text": "Ask (mcq): Sir wrote R = 1/2 Ω. Is that right?",
+   "at": "2:15"
+  },
+  {
+   "t": 136.65,
+   "what": "answer",
+   "scene": "s07",
+   "text": "Student answers: No, R = 2 Ω",
+   "at": "2:16"
+  },
+  {
+   "t": 158.47,
+   "what": "part",
+   "text": "Part 4 · Solve (b)",
+   "at": "2:38"
+  },
+  {
+   "t": 176.35,
+   "what": "ask",
+   "scene": "s08",
+   "kind": "mcq",
+   "text": "Ask (mcq): I = ?",
+   "at": "2:56"
+  },
+  {
+   "t": 178.5,
+   "what": "answer",
+   "scene": "s08",
+   "text": "Student answers: 3 A",
+   "at": "2:58"
+  },
+  {
+   "t": 192.54,
+   "what": "part",
+   "text": "Part 5 · Write in exam",
+   "at": "3:12"
+  },
+  {
+   "t": 212.74,
+   "what": "end",
+   "text": "End: You solved this yourself!",
+   "at": "3:32"
+  }
+ ],
+ "checks": {
+  "validate": "done",
+  "compare": "done",
+  "voice": "done",
+  "build": "done",
+  "test": "done",
+  "review": "done",
+  "video": "done",
+  "videocheck": "done",
+  "review_verdict": "PASS",
+  "video_verdict": "PASS"
+ },
+ "files": [
+  "README.md",
+  "Video 01 - Three resistors in parallel.mp4",
+  "data/checks/compare.json",
+  "data/checks/dur.json",
+  "data/checks/record.json",
+  "data/checks/screens-1280x720-sheet0.png",
+  "data/checks/screens-1280x720-sheet1.png",
+  "data/checks/screens-1280x720-sheet2.png",
+  "data/checks/screens-360x640-wrong-sheet0.png",
+  "data/checks/screens-360x640-wrong-sheet1.png",
+  "data/checks/screens-360x640-wrong-sheet2.png",
+  "data/checks/screens-360x640-wrong-sheet3.png",
+  "data/checks/screens-390x844-sheet0.png",
+  "data/checks/screens-390x844-sheet1.png",
+  "data/checks/screens-390x844-sheet2.png",
+  "data/checks/speech.json",
+  "data/checks/status.json",
+  "data/checks/test-1280x720.json",
+  "data/checks/test-360x640-wrong.json",
+  "data/checks/test-390x844.json",
+  "data/checks/validate.json",
+  "data/checks/video-sheet-1.png",
+  "data/checks/video-sheet-2.png",
+  "data/checks/video-sheet-3.png",
+  "data/checks/video-sheet-4.png",
+  "data/checks/video-sheet-5.png",
+  "data/checks/videocheck.json",
+  "data/checks/videocheck.md",
+  "data/checks/voice-meta.json",
+  "data/lesson.json",
+  "data/question.json",
+  "data/review-log.md",
+  "data/reviews/round-1-content.md",
+  "data/reviews/round-2-content.md",
+  "data/reviews/round-2-screen.md",
+  "data/reviews/round-3-content.md",
+  "data/reviews/round-3-screen.md",
+  "data/reviews/video-round-1.md",
+  "data/reviews/video-round-2.md",
+  "interactive/audio/end.mp4",
+  "interactive/audio/intro.mp4",
+  "interactive/audio/s01.mp4",
+  "interactive/audio/s02.mp4",
+  "interactive/audio/s03.mp4",
+  "interactive/audio/s04.mp4",
+  "interactive/audio/s04_ok.mp4",
+  "interactive/audio/s04_w1.mp4",
+  "interactive/audio/s04_w2.mp4",
+  "interactive/audio/s05.mp4",
+  "interactive/audio/s06.mp4",
+  "interactive/audio/s06_ok.mp4",
+  "interactive/audio/s06_w1.mp4",
+  "interactive/audio/s06_w2.mp4",
+  "interactive/audio/s07.mp4",
+  "interactive/audio/s07_ok.mp4",
+  "interactive/audio/s07_w0.mp4",
+  "interactive/audio/s07_w2.mp4",
+  "interactive/audio/s08.mp4",
+  "interactive/audio/s08_ok.mp4",
+  "interactive/audio/s08_w0.mp4",
+  "interactive/audio/s08_w1.mp4",
+  "interactive/audio/s09.mp4",
+  "interactive/index.html",
+  "poster.jpg",
+  "script.md",
+  "data/manifest.json"
+ ]
+}

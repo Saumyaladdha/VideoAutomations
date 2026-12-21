@@ -1,0 +1,34 @@
+{
+ "lesson": "c12-chem-solutions-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s01b",
+   "examine"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s05",
+   "tiles"
+  ],
+  [
+   "s07",
+   "estimate"
+  ],
+  [
+   "s08",
+   "catch"
+  ],
+  [
+   "s10",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:examine T A:mcq T T A:tiles T A:estimate A:catch T A:mcq",
+ "speech_minutes": 8.1,
+ "clips": 38
+}

@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:13:42",
+  "note": "accountancy.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:19",
+  "note": "0 errors, 1 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:20:33",
+  "note": "2 peers, 0 errors, 1 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:53",
+  "note": "52 clips, 80 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:41:25",
+  "note": "52 of 52 clips, 727 s; speed far off: s09, s10_w1"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:32:18",
+  "note": "8:37.98 · 27.5 MB · 24 voice clips · 9 answers · 1 warnings (see c12-acc-partnership-basics-03.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:40:13",
+  "note": "0 errors, 1 warnings"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T15:02:50",
+  "note": "0 wrong, 0 unchecked"
+ }
+}

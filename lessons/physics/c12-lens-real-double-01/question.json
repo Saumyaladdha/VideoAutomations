@@ -1,0 +1,13 @@
+{
+ "id": "c12-lens-real-double-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "marks": "3",
+ "source_text": "Practice",
+ "text": "A convex lens has a focal length of 20 cm. Where should an object be placed in front of it so that the lens forms a real image twice the size of the object? Where is the image formed?",
+ "answer": "u = −30 cm (30 cm in front of the lens), v = +60 cm",
+ "figure": "",
+ "options": [],
+ "input_file": "input/2026-12-15-exam-first-three.md"
+}

@@ -1,0 +1,220 @@
+{
+ "name": "Chemistry",
+ "code": "chem",
+ "class": 12,
+ "teacher": {
+  "role": "Chemistry teacher",
+  "terms": "English chemistry terms said the way Indian teachers say them: formulas read out letter by letter (H two S O four), ions with their charge (C u two plus), IUPAC names, reagent, precipitate, mole, kelvin",
+  "scene": "writing a chemical equation on the board"
+ },
+ "screen": {
+  "auto_fractions": true
+ },
+ "formats": {
+  "numerical": {
+   "marks_on": [
+    "write",
+    "point"
+   ]
+  }
+ },
+ "asks": {
+  "avoid": [
+   "circuit",
+   "aim"
+  ],
+  "fit": [
+   "mcq",
+   "tiles",
+   "sort",
+   "order",
+   "catch",
+   "examine",
+   "two",
+   "lightning",
+   "estimate"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "-{1,2}>|=>|<-{1,2}>?|<=>",
+   "write the arrow → (with conditions: \\to{reagent}{condition}); equilibrium is \\eq{}{}"
+  ],
+  [
+   "\\b(?!SN[12]\\b)(?=[A-Za-z]*\\d)(?:[A-Z][a-z]?\\d*){2,}\\b|\\b(?:H|O|N|Cl|Br|I|F)2\\b|\\bO3\\b|\\bS8\\b|\\bP4\\b",
+   "a formula needs subscripts: H_2SO_4, C_6H_5–CO–CH_3, O_2"
+  ],
+  [
+   "[A-Za-z0-9\\])][+−](?=$|[\\s,.;:)\\]|/])",
+   "a charge is a superscript in braces: Cu^{2+}, SO_4^{2−}, e^{−}, H^{+}"
+  ],
+  [
+   "\\bSN[12]\\b",
+   "write S_{N}1 and S_{N}2 (N is a subscript)"
+  ],
+  [
+   "\\b(?:d2sp3|sp3d2|sp3d|dsp2|sp[23])\\b|\\b[1-7][spdf]\\d{1,2}\\b|\\bt2g\\b",
+   "powers and subscripts: d^2sp^3, sp^3, 3d^5, t_{2g}^5 e_g^0"
+  ],
+  [
+   "(?:×\\s?10|\\b(?:mol|kg|cm|dm|L|K|s|g|min|atm|bar|J|kJ))[-−]\\d",
+   "a negative power is written ^{−1}: 10^{−2}, mol^{−1}, K^{−1}"
+  ],
+  [
+   "\\b(?:g|mg|kg|mol|kJ|J|S|L|mL)\\s?/\\s?(?:mol|L|mL|kg|K|cm|s|min|g)\\b",
+   "units in index form, no slash: g mol^{−1}, mol L^{−1}, J K^{−1} mol^{−1}"
+  ],
+  [
+   "\\b(?:cm|dm|m)[23]\\b",
+   "write cm^2, cm^3, dm^3"
+  ],
+  [
+   "\\d\\s?(?:deg|degrees?)\\s?C\\b|°\\s?K\\b|\\d\\s?0C\\b",
+   "write 25 °C; kelvin has no degree sign: 298 K"
+  ],
+  [
+   "\\b\\d+(?:\\.\\d+)?\\s?(?:ml|ML|Ml|ltr|lit|gm|gms|grams?|secs?|mins|hrs?)\\b",
+   "unit symbols: mL, L, g, s, min, h"
+  ],
+  [
+   "[\\w})\\]+−]\\((?:S|L|G|AQ|Aq)\\)",
+   "state symbols are small letters: (s), (l), (g), (aq)"
+  ],
+  [
+   "(?i)sulf",
+   "CBSE and NCERT spell it sulph-: sulphate, sulphuric acid, sulphur"
+  ],
+  [
+   "(?i)(?:di|tri|tetra|penta|hexa)amine[a-z]+\\(",
+   "an NH_3 ligand is ammine (double m): hexaamminecobalt(III) chloride"
+  ],
+  [
+   "(?i)(?:chloro|bromo|cyano|hydroxo)(?!ido)[a-z]*\\((?:0|I{1,3}|IV|VI?)\\)",
+   "anionic ligands end in -ido: chlorido, bromido, cyanido, hydroxido"
+  ],
+  [
+   "(?<![A-Za-z])-(?:OH|CHO|COOH|NH_?2|NO_?2|CH_?3|COCH_?3|CN|NC|X|R|I effect|R effect)\\b",
+   "use – for a bond or group (–OH, –CHO) and − for a minus (−I effect), not a hyphen"
+  ],
+  [
+   "\\b(?:C|N|O|H|M|S|R|Ar)-(?:C|N|O|H|Cl|Br|I|F|X|OH|CO|Mg)\\b(?![a-z])",
+   "a bond takes the long dash: C–Cl, O–H, R–X, M–CO"
+  ],
+  [
+   "\\bE°?(?:cell|cathode|anode)\\b|Λ°?_?m\\b|\\bp?K[abfHwc]\\b|\\bKsp\\b|Δ(?:T[fb]\\b|[rf][GHS]|mix[VH])|\\bt\\s?1/2\\b|t½",
+   "symbols take subscripts: E°_{cell}, Λ_{m}, K_f, K_H, pK_b, K_{sp}, ΔT_f, Δ_{r}G°, Δ_{mix}H, t_{½}"
+  ],
+  [
+   "[Λκπασ°]_(?!\\{)",
+   "after a Greek letter or ° the subscript needs braces: Λ_{m}, κ_{1}, E°_{cell}"
+  ],
+  [
+   "\\b\\d-(?:propan|butan|pentan|hexan)(?:ol|one|al|amine)\\b|\\b\\d-(?:but|pent|hex)(?:ene|yne)\\b",
+   "the locant goes before the suffix: propan-1-ol, butan-2-one, but-2-ene"
+  ]
+ ],
+ "patterns": {
+  "direct-fact": {
+   "format": "mcq",
+   "note": "one fact, mostly a 1-mark MCQ: the deciding line (rule, colour, name or small equation), why the tempting option fails, then the option with its full text"
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "always 1 mark: 'Assertion is true –', 'Reason is true / false –', the link sentence, then the option; the mark is lost on the link"
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "give reason / account for: one point per mark as cause, effect, 'Hence …', with the species, bond or configuration named and one supporting equation"
+  },
+  "procedure-or-format": {
+   "format": "reaction",
+   "note": "complete or balance the equation, do a conversion, write an IUPAC name or a name reaction: one step per line, reagent on the arrow, 1 mark per conversion however many steps"
+  },
+  "formula-numerical": {
+   "format": "numerical",
+   "note": "Given with units, 'Formula :', values put in, '∴ answer with unit'; units in index form; the last mark needs the unit"
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "distinguish by a chemical test or differentiate two terms: a compare table (reagent, what each shows); at 1 mark it is an order with < signs or an MCQ"
+  },
+  "definition-or-statement": {
+   "format": "points",
+   "note": "define / state / name, often with one example or equation: the term as the heading, the textbook sentence under it"
+  },
+  "identify-from-case": {
+   "format": "reaction",
+   "note": "identify A, B, C from formula, colour and test clues: one line per compound '(A) = formula (name)' at ½ each, then 'Reactions :' one equation per line"
+  },
+  "situation-application": {
+   "format": "case",
+   "note": "a lab or daily-life story (pickle, tarnished silver, dirty test tube): name the idea in the first line of each part, quote the clue; a 1-mark story is an MCQ"
+  },
+  "multi-step-numerical": {
+   "format": "numerical",
+   "note": "linked steps (i before ΔT_b, cell constant before Λ_{m}, molar mass before S_8) or a 5-mark question of parts: each part has its own Given, Formula and ∴ line"
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "a table of rates, E° values or half-lives, or a graph: the data sit in a table block, each part reads two rows or one trend; pure calculation from data uses numerical"
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "change one condition (volume, concentration, pH, temperature): state the change first, then the law that gives it, with the factor (27 times) or the new colour"
+  },
+  "standard-derivation-or-proof": {
+   "format": "derivation",
+   "note": "integrated rate law, t_{99%} = 2 t_{90%}, half-life, or a mechanism in steps (S_{N}1, dehydration): one step per line, slow step marked"
+  },
+  "standard-diagram": {
+   "format": "diagram",
+   "note": "isomers of a complex, crystal-field splitting, a labelled cell, a structure or plot: the drawing carries the marks, each part labelled as it is drawn"
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "the 4-mark passage question of Section D (parts of 1 + 1 + 2 with one choice): each part answered from the passage plus the chapter; not in the teachers' bank yet"
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Solutions"
+  },
+  {
+   "n": 2,
+   "name": "Electrochemistry"
+  },
+  {
+   "n": 3,
+   "name": "Chemical Kinetics"
+  },
+  {
+   "n": 4,
+   "name": "The d- and f-Block Elements"
+  },
+  {
+   "n": 5,
+   "name": "Coordination Compounds"
+  },
+  {
+   "n": 6,
+   "name": "Haloalkanes and Haloarenes"
+  },
+  {
+   "n": 7,
+   "name": "Alcohols, Phenols and Ethers"
+  },
+  {
+   "n": 8,
+   "name": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  {
+   "n": 9,
+   "name": "Amines"
+  },
+  {
+   "n": 10,
+   "name": "Biomolecules"
+  }
+ ]
+}

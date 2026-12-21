@@ -1,0 +1,69 @@
+{
+ "id": "c12-bio-inheritance-01",
+ "class": 12,
+ "subject": "Biology",
+ "chapter": "Principles of Inheritance and Variation",
+ "chapter_n": 4,
+ "marks": 4,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/biology/ (page images p001.png to p042.png and text.txt); the same bank as text: data/sme-cbq/raw/biology.md",
+ "qno": "Q5",
+ "pages": [
+  12
+ ],
+ "type": "Case-Based Question",
+ "pattern": "graph-or-data-interpretation",
+ "format": "case",
+ "why_picked": "The longest type the bank has (case-based, 1 + 1 + 2) and the hardest Biology answer to lay out: a pedigree to read, a cross to work and two probabilities, with the 2/3 carrier trap.",
+ "challenge": "Hard to show on purpose: a pedigree and a genetics cross. The pedigree must be drawn as an SVG whose every person can be pointed at and tapped (II-2, I-1, III-1) and given a genotype step by step; the cross Aa × Aa must end in the ratio 1 AA : 2 Aa : 1 aa; the probabilities 1/4 and 2/3 are stacked fractions. There is no pedigree block and no cross block yet, so it is a figure plus a table.",
+ "question": {
+  "text": "Thalassemia is an autosome-linked recessive blood disease in which reduced synthesis of α or β globin chains leads to formation of abnormal haemoglobin and anaemia. The pedigree below shows the inheritance of this disorder in a family.",
+  "parts": [
+   "(a) Is the disorder dominant or recessive? Give one evidence from the pedigree. [1]",
+   "(b) Is it autosomal or X-linked? Justify using the pedigree. [1]",
+   "(c) Write the genotypes of I-1, II-3 and II-4. What is the probability that the next child of II-3 and II-4 will be affected? What is the probability that II-1 is a carrier? [2]"
+  ],
+  "figure": "pedigree"
+ },
+ "text": "Thalassemia is an autosome-linked recessive blood disease in which reduced synthesis of α or β globin chains leads to formation of abnormal haemoglobin and anaemia. The pedigree below shows the inheritance of this disorder in a family.",
+ "model_answer": [
+  {
+   "part": "(a)",
+   "line": "(a) Recessive. II-2 is affected although both her parents (I-1 and I-2) are unaffected; similarly III-1 is affected though both parents (II-3 and II-4) are unaffected.",
+   "mark": "1"
+  },
+  {
+   "part": "(a)",
+   "line": "So the parents must be carriers."
+  },
+  {
+   "part": "(b)",
+   "line": "(b) Autosomal. The affected daughter II-2 has an unaffected father (I-1).",
+   "mark": "1"
+  },
+  {
+   "part": "(b)",
+   "line": "In X-linked recessive inheritance, an affected daughter must receive the defective X from her father, who would then also be affected."
+  },
+  {
+   "part": "(c)",
+   "line": "(c) I-1 = Aa; II-3 = Aa; II-4 = Aa (both are unaffected but have an affected son, III-1 = aa).",
+   "mark": "2"
+  },
+  {
+   "part": "(c)",
+   "line": "Aa × Aa → 1 AA : 2 Aa : 1 aa, so the probability of an affected child = 1/4 (25%)."
+  },
+  {
+   "part": "(c)",
+   "line": "II-1 is unaffected, so he is AA or Aa from an Aa × Aa cross; probability of being a carrier = 2/3."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "Question figure 'pedigree': the pedigree on page 12 (data/sme-cbq/pages/biology/p012.png), drawn as an SVG computed in Python. Generation I: I-1 unaffected male (open square) married to I-2 unaffected female (open circle). Their three children, generation II: II-1 unaffected male, II-2 affected female (filled circle), II-3 unaffected male. II-3 is married to II-4, an unaffected female who is not a child of I-1 and I-2. Their two children, generation III: III-1 affected male (filled square), III-2 unaffected female. Roman numerals I, II, III at the left, the numbers 1, 2, 3, 4 under the symbols, the legend 'Affected' (filled) and 'Unaffected' (open) below. Each person is one part and one tap target; a genotype label under each person is a separate part, hidden until Sir derives it.",
+  "The cross Aa × Aa as a table (gametes A and a of each parent → AA, Aa, Aa, aa): the teachers' answer writes it in one line and has no table.",
+  "Reference only: NCERT Class 12 Biology Figure 4.13 'Symbols used in the human pedigree analysis' (python3 pipeline/tools/ncert.py svg BIO12L 4 \"4.13 Symbols\"). Figure 4.14, the sample pedigrees, has no picture in the table."
+ ],
+ "input_file": "data/picks/biology.json"
+}

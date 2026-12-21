@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:12:42",
+  "note": "biology.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:20",
+  "note": "0 errors, 2 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T13:39:45",
+  "note": "2 peers, 0 errors, 2 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:54",
+  "note": "24 clips, 52 with audio"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T15:07:06",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T15:06:51",
+  "note": "24 of 24 clips, 212 s"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T12:24:48",
+  "note": "2:10.50 · 8.0 MB · 12 voice clips · 4 answers · 1 warnings (see c12-bio-molecular-basis-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T12:25:31",
+  "note": "0 errors, 2 warnings"
+ }
+}

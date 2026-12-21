@@ -1,0 +1,1069 @@
+{
+ "id": "c12-eco-national-income-02",
+ "class": 12,
+ "subject": "Economics",
+ "chapter": "National Income and Related Aggregates",
+ "topic": "Value added method: two firms",
+ "title": "Two firms, equal GVA",
+ "marks": 4,
+ "pattern": "multi-step-numerical",
+ "format": "numerical",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "common-mistake",
+  "opening": "wrong-answer-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "real-life-link"
+ },
+ "question": {
+  "text": "For a hypothetical economy, assuming there are only two firms (X and Y) with [[eq|equal values of Gross Value Added (GVA)]]. On the basis of the following data, estimate the value of [[ask|Domestic Sales of both the firms (X and Y)]] :",
+  "table": {
+   "cols": [
+    "S. No.",
+    "Items",
+    "Amount (in ₹ crore)"
+   ],
+   "rows": [
+    [
+     "(i)",
+     "[[r1|Value of Output of firm Y]]",
+     "700"
+    ],
+    [
+     "(ii)",
+     "[[r2|Purchases by firm X from firm Y]]",
+     "200"
+    ],
+    [
+     "(iii)",
+     "[[r3|Exports by firm X]]",
+     "100"
+    ],
+    [
+     "(iv)",
+     "[[r4|Purchases by firm Y from firm X]]",
+     "150"
+    ],
+    [
+     "(v)",
+     "[[r5|Additions to Stock of firm X]]",
+     "50"
+    ]
+   ]
+  }
+ },
+ "hook": {
+  "title": "Class 12 · National Income and Related Aggregates · 4 marks",
+  "text": "Most students take the wrong firm's purchase here. Can you catch the slip in Kunal's copy?"
+ },
+ "intro": [
+  {
+   "hi": "Do firms X aur Y ek doosre se maal khareedti hain, dono ka GVA equal hai, aur dono ki domestic sales nikalni hain.",
+   "dev": "दो फ़र्म्स एक्स और वाई एक दूसरे से माल ख़रीदती हैं, दोनों का जी वी ए इक्वल है, और दोनों की डोमेस्टिक सेल्स निकालनी हैं।",
+   "en": "Two firms, X and Y, buy goods from each other; both have equal GVA, and we need the domestic sales of both."
+  },
+  {
+   "hi": "Pehle ek copy check karte hain, phir picture se solve.",
+   "dev": "पहले एक कॉपी चेक करते हैं, फिर पिक्चर से सॉल्व।",
+   "en": "First we check a copy, then we solve it with a picture."
+  }
+ ],
+ "figures": {
+  "firms": "<svg viewBox=\"0 0 400 222\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Firm X and firm Y: Y makes output of 700 crore; Y sells 200 crore of goods to X; X sells 150 crore to Y, exports 100 crore and adds 50 crore to stock\"><g data-p=\"fx\" class=\"dep\"><rect class=\"ln s1 f1\" x=\"140\" y=\"38\" width=\"12\" height=\"30\"/><path class=\"ln s1 f1\" d=\"M92 72L92 56L115.3 72L115.3 56L138.7 72L138.7 56L162 72Z\"/><rect class=\"ln s1 f1\" x=\"92\" y=\"72\" width=\"70\" height=\"78\"/><rect class=\"ln s1\" x=\"118\" y=\"128\" width=\"18\" height=\"22\" fill=\"#fff\"/><text class=\"lb t1\" x=\"127\" y=\"98\" text-anchor=\"middle\">Firm X</text></g><g data-p=\"fy\" class=\"dep\"><rect class=\"ln s2 f2\" x=\"310\" y=\"38\" width=\"12\" height=\"30\"/><path class=\"ln s2 f2\" d=\"M262 72L262 56L285.3 72L285.3 56L308.7 72L308.7 56L332 72Z\"/><rect class=\"ln s2 f2\" x=\"262\" y=\"72\" width=\"70\" height=\"78\"/><rect class=\"ln s2\" x=\"288\" y=\"128\" width=\"18\" height=\"22\" fill=\"#fff\"/><text class=\"lb t2\" x=\"297\" y=\"98\" text-anchor=\"middle\">Firm Y</text></g><g data-p=\"yout\"><text class=\"lb t2\" x=\"297.0\" y=\"24\" text-anchor=\"middle\">Output ₹ 700 cr</text></g><g data-p=\"ayx\" data-pick=\"yx\"><path class=\"ln s5 bold flow5\" d=\"M256 92L180 92\"/><path class=\"t5\" d=\"M168 92L180 85L180 99Z\"/><text class=\"lb t5\" x=\"212\" y=\"82\" text-anchor=\"middle\">₹ 200 cr</text><rect x=\"166\" y=\"60\" width=\"92\" height=\"44\" fill=\"transparent\"/></g><g data-p=\"axy\" data-pick=\"xy\"><path class=\"ln s5 bold flow5\" d=\"M168 128L244 128\"/><path class=\"t5\" d=\"M256 128L244 135L244 121Z\"/><text class=\"lb t5\" x=\"212\" y=\"152\" text-anchor=\"middle\">₹ 150 cr</text><rect x=\"166\" y=\"110\" width=\"92\" height=\"48\" fill=\"transparent\"/></g><g data-p=\"gxy\"><rect class=\"hi glow\" x=\"168\" y=\"113\" width=\"88\" height=\"44\" rx=\"8\" opacity=\".55\"/></g><g data-p=\"exp\"><path class=\"ln s6 bold flow6\" d=\"M88 112L28 112\"/><path class=\"t6\" d=\"M16 112L28 105L28 119Z\"/><text class=\"lb t6\" x=\"48\" y=\"100\" text-anchor=\"middle\">Exports</text><text class=\"lb t6\" x=\"48\" y=\"136\" text-anchor=\"middle\">₹ 100 cr</text></g><g data-p=\"stk\"><path class=\"ln s7 bold\" d=\"M112 152L112 164\"/><path class=\"t7\" d=\"M112 176L105 164L119 164Z\"/><rect class=\"ln s7 f7\" x=\"86\" y=\"178\" width=\"58\" height=\"34\" rx=\"4\"/><text class=\"lb sm t7\" x=\"115\" y=\"200\" text-anchor=\"middle\">Stock</text><text class=\"lb t7\" x=\"152\" y=\"203\">+ ₹ 50 cr</text></g></svg>",
+  "bars": "<svg viewBox=\"0 0 400 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stacked bars: Output equals GVA plus intermediate consumption, for firm Y and firm X, drawn to scale\"><g data-p=\"base\" data-on><path class=\"ln\" d=\"M40 162H360\"/><text class=\"lb t1\" x=\"120.0\" y=\"184\" text-anchor=\"middle\">Firm X</text><text class=\"lb t2\" x=\"284.0\" y=\"184\" text-anchor=\"middle\">Firm Y</text></g><g data-p=\"ybar\"><rect class=\"ln s3 f3\" x=\"242\" y=\"74\" width=\"84\" height=\"88\"/><text class=\"lb t3\" x=\"284.0\" y=\"124\" text-anchor=\"middle\">GVA 550</text><rect class=\"ln s4 f4\" x=\"242\" y=\"50\" width=\"84\" height=\"24\"/><text class=\"lb t4\" x=\"284.0\" y=\"68\" text-anchor=\"middle\">IC 150</text><text class=\"lb t2\" x=\"284.0\" y=\"42\" text-anchor=\"middle\">Output 700</text></g><g data-p=\"eq\"><path class=\"ln dash s3\" d=\"M78 74H326\"/><text class=\"lb sm t3\" x=\"202.0\" y=\"68\" text-anchor=\"middle\">equal GVA</text></g><g data-p=\"xg\"><rect class=\"ln s3 f3\" x=\"78\" y=\"74\" width=\"84\" height=\"88\"/><text class=\"lb t3\" x=\"120.0\" y=\"124\" text-anchor=\"middle\">GVA 550</text></g><g data-p=\"xic\"><rect class=\"ln s4 f4\" x=\"78\" y=\"42\" width=\"84\" height=\"32\"/><text class=\"lb t4\" x=\"120.0\" y=\"64\" text-anchor=\"middle\">IC 200</text></g><g data-p=\"xq\"><text class=\"lb t1\" x=\"120.0\" y=\"34\" text-anchor=\"middle\">Output ?</text></g><g data-p=\"xt\"><text class=\"lb t1\" x=\"120.0\" y=\"34\" text-anchor=\"middle\">Output 750</text></g></svg>",
+  "split": "<svg viewBox=\"0 0 400 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Where the output went, drawn to scale: firm X 750 = sold at home + 100 exports + 50 stock; firm Y 700\"><g data-p=\"xrow\"><text class=\"lb t1\" x=\"20\" y=\"24\">Firm X: output 750</text><rect class=\"ln\" x=\"20\" y=\"34\" width=\"360\" height=\"36\" fill=\"#fff\"/></g><g data-p=\"xexp\"><rect class=\"ln s6 f6\" x=\"308\" y=\"34\" width=\"48\" height=\"36\"/><text class=\"lb sm t6\" x=\"332\" y=\"58\" text-anchor=\"middle\">100</text></g><g data-p=\"xexp\"><text class=\"lb sm t6\" x=\"332\" y=\"90\" text-anchor=\"middle\">exports</text></g><g data-p=\"xstk\"><rect class=\"ln s7 f7\" x=\"356\" y=\"34\" width=\"24\" height=\"36\"/><text class=\"lb sm t7\" x=\"368\" y=\"58\" text-anchor=\"middle\">50</text></g><g data-p=\"xstk\"><text class=\"lb sm t7\" x=\"380\" y=\"108\" text-anchor=\"end\">stock</text></g><g data-p=\"xhome\"><rect class=\"ln s8 f8\" x=\"20\" y=\"34\" width=\"288\" height=\"36\"/><text class=\"lb t8\" x=\"164\" y=\"60\" text-anchor=\"middle\">sold at home: ?</text></g><g data-p=\"xans\"><rect class=\"ln s8 f8\" x=\"20\" y=\"34\" width=\"288\" height=\"36\"/><text class=\"lb t8\" x=\"164\" y=\"60\" text-anchor=\"middle\">sold at home: 600</text></g><g data-p=\"yrow\"><text class=\"lb t2\" x=\"20\" y=\"130\">Firm Y: output 700</text><rect class=\"ln\" x=\"20\" y=\"140\" width=\"336\" height=\"36\" fill=\"#fff\"/><text class=\"lb\" x=\"188\" y=\"166\" text-anchor=\"middle\">?</text></g><g data-p=\"yhome\"><rect class=\"ln s8 f8\" x=\"20\" y=\"140\" width=\"336\" height=\"36\"/><text class=\"lb t8\" x=\"188\" y=\"166\" text-anchor=\"middle\">sold at home: 700</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "read",
+   "title": "Kunal's copy",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Spot the slip",
+     "say": [
+      {
+       "hi": "Dekho, ye chaar marks ka question hai: do firms X aur Y ka GVA equal hai, aur dono ki domestic sales nikalni hain.",
+       "dev": "देखो, ये चार मार्क्स का क्वेश्चन है: दो फ़र्म्स एक्स और वाई का जी वी ए इक्वल है, और दोनों की डोमेस्टिक सेल्स निकालनी हैं।",
+       "en": "Look, this is a 4-mark question: two firms, X and Y, have equal GVA, and we must find the domestic sales of both."
+      },
+      {
+       "hi": "Ab ek row dhyan se dekho, X ne Y se do sau crore ka khareeda.",
+       "dev": "अब एक रो ध्यान से देखो, एक्स ने वाई से दो सौ करोड़ का ख़रीदा।",
+       "en": "Now look closely at one row: X bought 200 crore from Y."
+      },
+      {
+       "hi": "Kunal, ek student, ne answer ka Step 1 aise likha.",
+       "dev": "कुणाल, एक स्टूडेंट, ने आंसर का स्टेप वन ऐसे लिखा।",
+       "en": "Kunal, a student, wrote Step 1 of the answer like this."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 0.52,
+       "type": "mark",
+       "target": "eq",
+       "style": "highlight"
+      },
+      {
+       "at": 0.75,
+       "type": "mark",
+       "target": "ask",
+       "style": "highlight"
+      },
+      {
+       "at": 1.59,
+       "type": "mark",
+       "target": "r2",
+       "style": "underline"
+      },
+      {
+       "at": 2.0,
+       "type": "copy",
+       "who": "Kunal",
+       "lines": [
+        "GVA of Y = Output − Y’s purchases",
+        "Y’s purchases = ₹ 200 crore",
+        "GVA = 700 − 200 = ₹ 500 crore"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Be the examiner",
+     "say": [
+      {
+       "hi": "Chalo, ab tum examiner ho.",
+       "dev": "चलो, अब तुम एग्ज़ामिनर हो।",
+       "en": "Come on, now you are the examiner."
+      },
+      {
+       "hi": "Kunal ki kaunsi line galat hai?",
+       "dev": "कुणाल की कौनसी लाइन ग़लत है?",
+       "en": "Which of Kunal's lines is wrong?"
+      }
+     ],
+     "board": [],
+     "ask": {
+      "kind": "examine",
+      "device": "be-the-examiner",
+      "prompt": "Mark each line of Kunal's Step 1",
+      "xp": 15,
+      "lines": [
+       {
+        "ok": true,
+        "say": [
+         {
+          "hi": "Formula to theek hai, GVA matlab output minus apni hi purchases, phir socho.",
+          "dev": "फ़ॉर्मूला तो ठीक है, जी वी ए मतलब आउटपुट माइनस अपनी ही परचेज़ेज़, फिर सोचो।",
+          "en": "The formula is fine: GVA means output minus the firm's own purchases; think again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Do sau crore wali row phir padho, kisne kisse khareeda, phir socho.",
+          "dev": "दो सौ करोड़ वाली रो फिर पढ़ो, किसने किससे ख़रीदा, फिर सोचो।",
+          "en": "Read the 200 crore row again: who bought from whom; think again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Ye do sau line two se aaya, pehle us line ko check karo, phir socho.",
+          "dev": "ये दो सौ लाइन टू से आया, पहले उस लाइन को चेक करो, फिर सोचो।",
+          "en": "This 200 came from line two, so check that line first; think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Wah, examiner wali nazar!",
+        "dev": "वाह, एग्ज़ामिनर वाली नज़र!",
+        "en": "Wow, an examiner's eye!"
+       },
+       {
+        "hi": "Dekho, do sau to X ne khareeda, to wo X ki cost hai, Y ki nahi.",
+        "dev": "देखो, दो सौ तो एक्स ने ख़रीदा, तो वो एक्स की कॉस्ट है, वाई की नहीं।",
+        "en": "See, X bought the 200, so it is X's cost, not Y's."
+       },
+       {
+        "hi": "Aur ek galat line se neeche ka answer bhi galat ho gaya.",
+        "dev": "और एक ग़लत लाइन से नीचे का आंसर भी ग़लत हो गया।",
+        "en": "And one wrong line made the answer below it wrong too."
+       },
+       {
+        "hi": "Chalo, ab ek picture se sahi answer nikalte hain.",
+        "dev": "चलो, अब एक पिक्चर से सही आंसर निकालते हैं।",
+        "en": "Come on, let's find the right answer with a picture."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har number se poocho, ye kis firm ki cost hai?",
+        "dev": "हर नंबर से पूछो, ये किस फ़र्म की कॉस्ट है?",
+        "en": "For every number, ask: which firm's cost is this?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "picture",
+   "title": "Who sells to whom",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "The picture",
+     "say": [
+      {
+       "hi": "Dekho, firm Y ne saat sau crore ka maal banaya, do sau ka X ko becha.",
+       "dev": "देखो, फ़र्म वाई ने सात सौ करोड़ का माल बनाया, दो सौ का एक्स को बेचा।",
+       "en": "Look, firm Y made 700 crore of goods and sold 200 of it to X."
+      },
+      {
+       "hi": "X ne Y ko dedh sau ka becha, sau export kiya, pachaas stock me rakha.",
+       "dev": "एक्स ने वाई को डेढ़ सौ का बेचा, सौ एक्सपोर्ट किया, पचास स्टॉक में रखा।",
+       "en": "X sold 150 to Y, exported 100 and kept 50 in stock."
+      },
+      {
+       "hi": "Ab picture se batao, X ne khud kya kya banaya, yaani X ke output me kya aata hai?",
+       "dev": "अब पिक्चर से बताओ, एक्स ने ख़ुद क्या क्या बनाया, यानी एक्स के आउटपुट में क्या आता है?",
+       "en": "Now tell me from the picture: what did X itself make, that is, what goes into X's output?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "firms"
+      },
+      {
+       "at": 0.12,
+       "type": "show",
+       "ids": [
+        "fy"
+       ]
+      },
+      {
+       "at": 0.45,
+       "type": "show",
+       "ids": [
+        "yout"
+       ]
+      },
+      {
+       "at": 0.62,
+       "type": "show",
+       "ids": [
+        "fx"
+       ]
+      },
+      {
+       "at": 0.85,
+       "type": "show",
+       "ids": [
+        "ayx"
+       ]
+      },
+      {
+       "at": 1.3,
+       "type": "show",
+       "ids": [
+        "axy"
+       ]
+      },
+      {
+       "at": 1.62,
+       "type": "show",
+       "ids": [
+        "exp"
+       ]
+      },
+      {
+       "at": 1.8,
+       "type": "show",
+       "ids": [
+        "stk"
+       ]
+      },
+      {
+       "at": 1.92,
+       "type": "given",
+       "given": [
+        "Output of Y = ₹ 700 crore",
+        "X buys from Y = ₹ 200 crore",
+        "Exports of X = ₹ 100 crore",
+        "Y buys from X = ₹ 150 crore",
+        "Additions to stock of X = ₹ 50 crore",
+        "GVA of X = GVA of Y"
+       ],
+       "asked": [
+        "Domestic sales of X",
+        "Domestic sales of Y"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "given-or-asked",
+      "prompt": "Is it part of firm X's output?",
+      "xp": 10,
+      "bins": [
+       "Part of X's output",
+       "Not X's output"
+      ],
+      "cards": [
+       {
+        "t": "Exports ₹ 100 crore",
+        "bin": 0
+       },
+       {
+        "t": "Bought from Y ₹ 200 crore",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Ye maal Y ne banaya aur X ne khareeda, to ye kiska output hai, phir socho.",
+          "dev": "ये माल वाई ने बनाया और एक्स ने ख़रीदा, तो ये किसका आउटपुट है, फिर सोचो।",
+          "en": "Y made these goods and X bought them, so whose output are they; think again."
+         }
+        ]
+       },
+       {
+        "t": "Added to stock ₹ 50 crore",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Stock wala maal bika nahi, par bana to X ne hi, phir socho.",
+          "dev": "स्टॉक वाला माल बिका नहीं, पर बना तो एक्स ने ही, फिर सोचो।",
+          "en": "The stock was not sold, but who made it; think again."
+         }
+        ]
+       },
+       {
+        "t": "Sold to Y ₹ 150 crore",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Ye maal X ne banaya aur Y ko becha, phir socho.",
+          "dev": "ये माल एक्स ने बनाया और वाई को बेचा, फिर सोचो।",
+          "en": "X made these goods and sold them to Y; think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Perfect, saare cards sahi bin me!",
+        "dev": "परफ़ेक्ट, सारे कार्ड्स सही बिन में!",
+        "en": "Perfect, every card in the right bin!"
+       },
+       {
+        "hi": "Jo X ne khud banaya, wahi X ka output hai, Y se khareeda maal nahi.",
+        "dev": "जो एक्स ने ख़ुद बनाया, वही एक्स का आउटपुट है, वाई से ख़रीदा माल नहीं।",
+        "en": "What X made itself is X's output, not the goods bought from Y."
+       },
+       {
+        "hi": "Ye sort yaad rakhna, abhi kaam aayega.",
+        "dev": "ये सॉर्ट याद रखना, अभी काम आएगा।",
+        "en": "Keep this sort in mind; you'll need it in a moment."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har card ke liye poocho, ye maal kisne banaya?",
+        "dev": "हर कार्ड के लिए पूछो, ये माल किसने बनाया?",
+        "en": "For each card ask: who made these goods?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "The two formulas",
+     "say": [
+      {
+       "hi": "Is question me do formula lagenge, pehla, GVA equal Value of Output minus Intermediate Consumption.",
+       "dev": "इस क्वेश्चन में दो फ़ॉर्मूला लगेंगे, पहला, जी वी ए इक्वल वैल्यू ऑफ़ आउटपुट माइनस इंटरमीडिएट कंज़म्प्शन।",
+       "en": "This question needs two formulas; the first: GVA equals Value of Output minus Intermediate Consumption."
+      },
+      {
+       "hi": "Aur tumhara sort hi doosra formula hai, output desh me bika, export hua, ya stock me raha.",
+       "dev": "और तुम्हारा सॉर्ट ही दूसरा फ़ॉर्मूला है, आउटपुट देश में बिका, एक्सपोर्ट हुआ, या स्टॉक में रहा।",
+       "en": "And your sort is the second formula: output was sold at home, exported, or kept in stock."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.42,
+       "type": "write",
+       "text": "GVA = Value of Output − Intermediate Consumption",
+       "wrap": true
+      },
+      {
+       "at": 1.45,
+       "type": "write",
+       "text": "Value of Output = Domestic Sales + Exports + Change in Stock",
+       "wrap": true
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "title": "The buyer's cost",
+     "say": [
+      {
+       "hi": "To Step 1 me firm Y lo, kyunki output sirf Y ka diya hai.",
+       "dev": "तो स्टेप वन में फ़र्म वाई लो, क्योंकि आउटपुट सिर्फ़ वाई का दिया है।",
+       "en": "So take firm Y in Step 1, because only Y's output is given."
+      },
+      {
+       "hi": "Yaad hai Kunal ki galti, purchase hamesha buyer ki cost hoti hai.",
+       "dev": "याद है कुणाल की ग़लती, पर्चेज़ हमेशा बायर की कॉस्ट होती है।",
+       "en": "Remember Kunal's slip: a purchase is always the buyer's cost."
+      },
+      {
+       "hi": "Picture dekho, dedh sau ka maal X se Y ke paas aaya, to dedh sau Y ki intermediate consumption hai.",
+       "dev": "पिक्चर देखो, डेढ़ सौ का माल एक्स से वाई के पास आया, तो डेढ़ सौ वाई की इंटरमीडिएट कंज़म्प्शन है।",
+       "en": "Look at the picture: 150 of goods came from X to Y, so 150 is Y's intermediate consumption."
+      },
+      {
+       "hi": "To GVA of Y equal saat sau minus dedh sau, yaani paanch sau pachaas crore.",
+       "dev": "तो जी वी ए ऑफ़ वाई इक्वल सात सौ माइनस डेढ़ सौ, यानी पाँच सौ पचास करोड़।",
+       "en": "So GVA of Y equals 700 minus 150, that is, 550 crore."
+      },
+      {
+       "hi": "Samjhe na, ab firm X ki baari.",
+       "dev": "समझे ना, अब फ़र्म एक्स की बारी।",
+       "en": "All clear, so now it's firm X's turn."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.05,
+       "type": "heading",
+       "text": "Step 1: GVA of firm Y"
+      },
+      {
+       "at": 1.38,
+       "type": "write",
+       "text": "A purchase is the buyer's cost",
+       "color": "red",
+       "size": "sm"
+      },
+      {
+       "at": 2.15,
+       "type": "show",
+       "ids": [
+        "gxy"
+       ]
+      },
+      {
+       "at": 2.66,
+       "type": "write",
+       "text": "Intermediate consumption of Y = purchases from X = ₹ 150 crore",
+       "wrap": true
+      },
+      {
+       "at": 3.24,
+       "type": "write",
+       "text": "GVA of Y = 700 − 150 = **₹ 550 crore**",
+       "mark": "1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "step2",
+   "title": "Across to firm X",
+   "scenes": [
+    {
+     "id": "s06",
+     "title": "Equal GVA",
+     "say": [
+      {
+       "hi": "Ab Y ka bar dekho, neeche GVA, upar intermediate consumption.",
+       "dev": "अब वाई का बार देखो, नीचे जी वी ए, ऊपर इंटरमीडिएट कंज़म्प्शन।",
+       "en": "Now look at Y's bar: GVA below, intermediate consumption on top."
+      },
+      {
+       "hi": "Question kehta hai GVA equal hai, to X ka green bar bhi paanch sau pachaas.",
+       "dev": "क्वेश्चन कहता है जी वी ए इक्वल है, तो एक्स का ग्रीन बार भी पाँच सौ पचास।",
+       "en": "The question says the GVA is equal, so X's green bar is also 550."
+      },
+      {
+       "hi": "Ab X ke bar ke upar kya aayega, aur X ka output kitna hoga?",
+       "dev": "अब एक्स के बार के ऊपर क्या आएगा, और एक्स का आउटपुट कितना होगा?",
+       "en": "Now what goes on top of X's bar, and so what is X's output?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "Step 2: Output of firm X"
+      },
+      {
+       "at": 0.05,
+       "type": "fig",
+       "fig": "bars"
+      },
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "ybar"
+       ]
+      },
+      {
+       "at": 1.25,
+       "type": "show",
+       "ids": [
+        "eq"
+       ]
+      },
+      {
+       "at": 1.49,
+       "type": "show",
+       "ids": [
+        "xg"
+       ]
+      },
+      {
+       "at": 2.61,
+       "type": "show",
+       "ids": [
+        "xq"
+       ]
+      },
+      {
+       "at": "ok:1.05",
+       "type": "write",
+       "text": "GVA of X = GVA of Y = ₹ 550 crore (given equal).",
+       "wrap": true
+      },
+      {
+       "at": "ok:1.44",
+       "type": "show",
+       "ids": [
+        "xic"
+       ]
+      },
+      {
+       "at": "ok:1.63",
+       "type": "write",
+       "text": "Intermediate consumption of X = purchases from Y = ₹ 200 crore",
+       "wrap": true
+      },
+      {
+       "at": "ok:2.0",
+       "type": "write",
+       "text": "Output of X = GVA + Intermediate consumption",
+       "wrap": true
+      },
+      {
+       "at": "ok:2.52",
+       "type": "write",
+       "text": "= 550 + 200 = **₹ 750 crore**",
+       "indent": 1,
+       "mark": "1"
+      },
+      {
+       "at": "ok:2.8",
+       "type": "swap",
+       "hide": [
+        "xq"
+       ],
+       "show": [
+        "xt"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "choose-formula",
+      "prompt": "What goes on top of X's GVA, and so what is X's output?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "minus",
+        "t": "550 − 200 = ₹ 350 crore",
+        "say": [
+         {
+          "hi": "Output poora bar hai, aur GVA uska sirf ek hissa.",
+          "dev": "आउटपुट पूरा बार है, और जी वी ए उसका सिर्फ़ एक हिस्सा।",
+          "en": "The output is the whole bar, and GVA is only one part of it."
+         },
+         {
+          "hi": "Kya poora bar apne ek hisse se kam ho sakta hai, phir socho.",
+          "dev": "क्या पूरा बार अपने एक हिस्से से कम हो सकता है, फिर सोचो।",
+          "en": "Can the whole bar be less than one of its parts; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "550 + 200 = ₹ 750 crore",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bahut khoob, tumne sahi purchase pakdi!",
+          "dev": "बहुत ख़ूब, तुमने सही पर्चेज़ पकड़ी!",
+          "en": "Very good, you caught the right purchase!"
+         },
+         {
+          "hi": "X ka GVA bhi paanch sau pachaas, aur X ne Y se do sau ka khareeda, wahi X ki intermediate consumption hai.",
+          "dev": "एक्स का जी वी ए भी पाँच सौ पचास, और एक्स ने वाई से दो सौ का ख़रीदा, वही एक्स की इंटरमीडिएट कंज़म्प्शन है।",
+          "en": "X's GVA is also 550, and X bought 200 from Y; that is X's intermediate consumption."
+         },
+         {
+          "hi": "Output of X equal GVA plus intermediate consumption, yaani paanch sau pachaas plus do sau, saat sau pachaas crore.",
+          "dev": "आउटपुट ऑफ़ एक्स इक्वल जी वी ए प्लस इंटरमीडिएट कंज़म्प्शन, यानी पाँच सौ पचास प्लस दो सौ, सात सौ पचास करोड़।",
+          "en": "Output of X equals GVA plus intermediate consumption: 550 plus 200, that is 750 crore."
+         },
+         {
+          "hi": "Ab dekhte hain ye output gaya kahan.",
+          "dev": "अब देखते हैं ये आउटपुट गया कहाँ।",
+          "en": "Now let's see where this output went."
+         }
+        ]
+       },
+       {
+        "v": "same",
+        "t": "Equal to Y's output, ₹ 700 crore",
+        "say": [
+         {
+          "hi": "Question ne equal kya bola tha, output ya GVA?",
+          "dev": "क्वेश्चन ने इक्वल क्या बोला था, आउटपुट या जी वी ए?",
+          "en": "What did the question say is equal, the output or the GVA?"
+         },
+         {
+          "hi": "Wo phrase phir padho, phir socho.",
+          "dev": "वो फ़्रेज़ फिर पढ़ो, फिर सोचो।",
+          "en": "Read that phrase again, and think again."
+         }
+        ]
+       },
+       {
+        "v": "y150",
+        "t": "550 + 150 = ₹ 700 crore",
+        "say": [
+         {
+          "hi": "Ruko, dedh sau kisne khareeda tha?",
+          "dev": "रुको, डेढ़ सौ किसने ख़रीदा था?",
+          "en": "Wait, who bought the 150?"
+         },
+         {
+          "hi": "Purchase usi ki cost hai jisne khareeda, phir socho.",
+          "dev": "पर्चेज़ उसी की कॉस्ट है जिसने ख़रीदा, फिर सोचो।",
+          "en": "A purchase is the cost of whoever bought it; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Table me wo row dhoondo jisme firm X ne khareeda hai, wahi X ki cost hai.",
+        "dev": "टेबल में वो रो ढूँढो जिसमें फ़र्म एक्स ने ख़रीदा है, वही एक्स की कॉस्ट है।",
+        "en": "Find the row in the table where firm X is the buyer; that is X's cost."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "step3",
+   "title": "Sold at home",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "X's domestic sales",
+     "say": [
+      {
+       "hi": "Ab X ke saat sau pachaas me se sau export hua, pachaas stock me gaya.",
+       "dev": "अब एक्स के सात सौ पचास में से सौ एक्सपोर्ट हुआ, पचास स्टॉक में गया।",
+       "en": "Now, of X's 750, 100 was exported and 50 went into stock."
+      },
+      {
+       "hi": "Board par doosra formula dekho, domestic sales uska sirf ek hissa hai.",
+       "dev": "बोर्ड पर दूसरा फ़ॉर्मूला देखो, डोमेस्टिक सेल्स उसका सिर्फ़ एक हिस्सा है।",
+       "en": "Look at the second formula on the board: domestic sales are only one part of it."
+      },
+      {
+       "hi": "Aur Additions to Stock hi Change in Stock hai, to X ne desh me kitna becha?",
+       "dev": "और एडिशन्स टू स्टॉक ही चेंज इन स्टॉक है, तो एक्स ने देश में कितना बेचा?",
+       "en": "And Additions to Stock is the Change in Stock, so how much did X sell at home?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "Step 3: Domestic sales"
+      },
+      {
+       "at": 0.05,
+       "type": "fig",
+       "fig": "split"
+      },
+      {
+       "at": 0.12,
+       "type": "show",
+       "ids": [
+        "xrow"
+       ]
+      },
+      {
+       "at": 0.45,
+       "type": "show",
+       "ids": [
+        "xexp"
+       ]
+      },
+      {
+       "at": 0.68,
+       "type": "show",
+       "ids": [
+        "xstk"
+       ]
+      },
+      {
+       "at": 1.46,
+       "type": "show",
+       "ids": [
+        "xhome"
+       ]
+      },
+      {
+       "at": 2.05,
+       "type": "pulse",
+       "ids": [
+        "xstk"
+       ]
+      },
+      {
+       "at": "ok:1.0",
+       "type": "write",
+       "text": "Domestic sales of X = Output − Exports − Change in stock",
+       "wrap": true
+      },
+      {
+       "at": "ok:1.55",
+       "type": "write",
+       "text": "= 750 − 100 − 50 = **₹ 600 crore**",
+       "indent": 1,
+       "mark": "1"
+      },
+      {
+       "at": "ok:1.88",
+       "type": "swap",
+       "hide": [
+        "xhome"
+       ],
+       "show": [
+        "xans"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "What are the domestic sales of firm X (in ₹ crore)?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "plus",
+        "t": "700",
+        "say": [
+         {
+          "hi": "Additions word dekh ke stock ko plus kar diya?",
+          "dev": "एडिशन्स वर्ड देख के स्टॉक को प्लस कर दिया?",
+          "en": "Did the word additions make you add the stock?"
+         },
+         {
+          "hi": "Stock wala maal bana to, par kya wo bika, phir socho.",
+          "dev": "स्टॉक वाला माल बना तो, पर क्या वो बिका, फिर सोचो।",
+          "en": "The goods in stock were made, but were they sold; think again."
+         }
+        ]
+       },
+       {
+        "v": "nostock",
+        "t": "650",
+        "say": [
+         {
+          "hi": "Exports to hata diye, par stock me pada maal bhi to nahi bika, phir socho.",
+          "dev": "एक्सपोर्ट्स तो हटा दिए, पर स्टॉक में पड़ा माल भी तो नहीं बिका, फिर सोचो।",
+          "en": "You took off the exports, but the goods lying in stock were not sold either; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "600",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Zabardast, dono cheezein hata di!",
+          "dev": "ज़बरदस्त, दोनों चीज़ें हटा दीं!",
+          "en": "Excellent, you took both off!"
+         },
+         {
+          "hi": "Domestic sales equal Output minus Exports minus Change in stock, yaani saat sau pachaas minus sau minus pachaas, chhe sau crore.",
+          "dev": "डोमेस्टिक सेल्स इक्वल आउटपुट माइनस एक्सपोर्ट्स माइनस चेंज इन स्टॉक, यानी सात सौ पचास माइनस सौ माइनस पचास, छह सौ करोड़।",
+          "en": "Domestic sales equal Output minus Exports minus Change in stock: 750 minus 100 minus 50, that is 600 crore."
+         },
+         {
+          "hi": "Aur yaad rakho, stock wala maal bana par bika nahi, isliye naam addition hai phir bhi minus hota hai.",
+          "dev": "और याद रखो, स्टॉक वाला माल बना पर बिका नहीं, इसलिए नाम एडिशन है फिर भी माइनस होता है।",
+          "en": "And remember, the stock was made but not sold, so though it's called an addition, it is taken off."
+         }
+        ]
+       },
+       {
+        "v": "output",
+        "t": "750",
+        "say": [
+         {
+          "hi": "Kya poora output desh me hi bika?",
+          "dev": "क्या पूरा आउटपुट देश में ही बिका?",
+          "en": "Was all of the output sold at home?"
+         },
+         {
+          "hi": "Kuch bahar gaya, kuch stock me raha, phir socho.",
+          "dev": "कुछ बाहर गया, कुछ स्टॉक में रहा, फिर सोचो।",
+          "en": "Some went abroad and some stayed in stock; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Doosre formula me domestic sales teen parts me se ek hai, baaki do ka kya karoge?",
+        "dev": "दूसरे फ़ॉर्मूला में डोमेस्टिक सेल्स तीन पार्ट्स में से एक है, बाक़ी दो का क्या करोगे?",
+        "en": "In the second formula domestic sales are one of three parts; what will you do with the other two?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "title": "And firm Y?",
+     "say": [
+      {
+       "hi": "Bahut bachche yahin ruk jaate hain, par poocha hai both the firms.",
+       "dev": "बहुत बच्चे यहीं रुक जाते हैं, पर पूछा है बोथ द फ़र्म्स।",
+       "en": "Many students stop here, but it asks for both the firms."
+      },
+      {
+       "hi": "Table me Y ke exports ya stock ki koi row hi nahi, to Y ki domestic sales kitni?",
+       "dev": "टेबल में वाई के एक्सपोर्ट्स या स्टॉक की कोई रो ही नहीं, तो वाई की डोमेस्टिक सेल्स कितनी?",
+       "en": "The table has no row for Y's exports or stock, so what are Y's domestic sales?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.55,
+       "type": "show",
+       "ids": [
+        "yrow"
+       ]
+      },
+      {
+       "at": 0.85,
+       "type": "write",
+       "text": "Firm Y",
+       "size": "sm"
+      },
+      {
+       "at": "ok:1.1",
+       "type": "write",
+       "text": "Firm Y has no exports and no change in stock, so all its output is sold at home.",
+       "wrap": true
+      },
+      {
+       "at": "ok:1.6",
+       "type": "show",
+       "ids": [
+        "yhome"
+       ]
+      },
+      {
+       "at": "ok:2.05",
+       "type": "write",
+       "text": "Domestic sales of Y = Output of Y = **₹ 700 crore**",
+       "wrap": true,
+       "color": "green",
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "And what are the domestic sales of firm Y?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ok",
+        "t": "₹ 700 crore",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi socha!",
+          "dev": "सही सोचा!",
+          "en": "Well reasoned!"
+         },
+         {
+          "hi": "Jo table me diya hi nahi wo nil hai, to Y ka poora output desh me bika.",
+          "dev": "जो टेबल में दिया ही नहीं वो निल है, तो वाई का पूरा आउटपुट देश में बिका।",
+          "en": "What the table does not give is nil, so all of Y's output was sold at home."
+         },
+         {
+          "hi": "Domestic sales of Y equal Output of Y, saat sau crore rupaye.",
+          "dev": "डोमेस्टिक सेल्स ऑफ़ वाई, इक्वल आउटपुट ऑफ़ वाई, सात सौ करोड़ रुपये।",
+          "en": "Domestic sales of Y equal Output of Y, 700 crore rupees."
+         }
+        ]
+       },
+       {
+        "v": "gva",
+        "t": "₹ 550 crore",
+        "say": [
+         {
+          "hi": "Ye to Y ka GVA hai.",
+          "dev": "ये तो वाई का जी वी ए है।",
+          "en": "That is Y's GVA."
+         },
+         {
+          "hi": "Sales me purchases minus nahi hoti, phir socho.",
+          "dev": "सेल्स में पर्चेज़ेज़ माइनस नहीं होतीं, फिर सोचो।",
+          "en": "Sales do not take purchases off; think again."
+         }
+        ]
+       },
+       {
+        "v": "minus200",
+        "t": "₹ 500 crore",
+        "say": [
+         {
+          "hi": "Tumne wo do sau minus kar diya jo Y ne X ko becha.",
+          "dev": "तुमने वो दो सौ माइनस कर दिया जो वाई ने एक्स को बेचा।",
+          "en": "You took off the 200 that Y sold to X."
+         },
+         {
+          "hi": "Kya firm X desh ke bahar hai, phir socho.",
+          "dev": "क्या फ़र्म एक्स देश के बाहर है, फिर सोचो।",
+          "en": "Is firm X outside the country; think again."
+         }
+        ]
+       },
+       {
+        "v": "none",
+        "t": "Cannot be found: the table gives no exports or stock of firm Y",
+        "say": [
+         {
+          "hi": "Ruko, jo cheez table me di hi nahi, exam me usko kitna maante hain, phir socho.",
+          "dev": "रुको, जो चीज़ टेबल में दी ही नहीं, एग्ज़ाम में उसको कितना मानते हैं, फिर सोचो।",
+          "en": "Wait: if the table doesn't give an item at all, what do we take it as in the exam; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Y ke liye Output equal Domestic Sales plus Exports plus Change in Stock likho, aur har part bharo.",
+        "dev": "वाई के लिए आउटपुट इक्वल डोमेस्टिक सेल्स प्लस एक्सपोर्ट्स प्लस चेंज इन स्टॉक लिखो, और हर पार्ट भरो।",
+        "en": "For Y, write Output equals Domestic Sales plus Exports plus Change in Stock, and fill in each part."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "A purchase is the buyer's cost",
+  "Output = GVA + Intermediate consumption",
+  "Domestic sales: take off exports and stock"
+ ],
+ "words": [
+  [
+   "Hypothetical",
+   "Made up for the question, not a real economy.",
+   "The economy here has only two firms, X and Y."
+  ],
+  [
+   "Gross Value Added (GVA)",
+   "The value a firm adds: value of its output less intermediate consumption. Gross because depreciation is not taken off.",
+   "The two firms have equal GVA."
+  ],
+  [
+   "Intermediate consumption",
+   "Goods and services a firm buys from other firms and uses up in production in the year.",
+   "Each firm buys from the other: rows (ii) and (iv)."
+  ],
+  [
+   "Value of output",
+   "The value of everything a firm produces in the year, sold or not.",
+   "Row (i) gives it for firm Y."
+  ],
+  [
+   "Domestic sales",
+   "Sales to buyers inside the country, households and firms alike.",
+   "The question asks for them for both firms."
+  ],
+  [
+   "Additions to stock",
+   "The rise in a firm's stock of goods during the year: closing stock less opening stock.",
+   "Row (v) gives it for firm X."
+  ]
+ ],
+ "end": {
+  "title": "Two firms: X ₹ 600 crore, Y ₹ 700 crore",
+  "card": "GDP in the news = sum of every firm's GVA",
+  "say": [
+   {
+    "hi": "Dekha, X ke chhe sau crore, Y ke saat sau crore, poore chaar marks.",
+    "dev": "देखा, एक्स के छह सौ करोड़, वाई के सात सौ करोड़, पूरे चार मार्क्स।",
+    "en": "See: X's 600 crore and Y's 700 crore, all four marks."
+   },
+   {
+    "hi": "Yaad rakho, purchase hamesha buyer ki cost hai, aur Output equal GVA plus Intermediate consumption.",
+    "dev": "याद रखो, परचेज़ हमेशा बायर की कॉस्ट है, और आउटपुट इक्वल जी वी ए प्लस इंटरमीडिएट कंज़म्प्शन।",
+    "en": "Remember: a purchase is always the buyer's cost, and Output equals GVA plus Intermediate consumption."
+   },
+   {
+    "hi": "Domestic sales ke liye output se exports aur stock dono minus karo.",
+    "dev": "डोमेस्टिक सेल्स के लिए आउटपुट से एक्सपोर्ट्स और स्टॉक दोनों माइनस करो।",
+    "en": "For domestic sales, take both exports and stock off the output."
+   },
+   {
+    "hi": "Aur news wala GDP bhi har firm ka GVA jod ke banta hai, taaki khareeda maal do baar na gina jaaye.",
+    "dev": "और न्यूज़ वाला जी डी पी भी हर फ़र्म का जी वी ए जोड़ के बनता है, ताकि ख़रीदा माल दो बार न गिना जाए।",
+    "en": "And the GDP in the news is also made by adding up every firm's GVA, so that bought goods are not counted twice."
+   }
+  ],
+  "remember_at": [
+   1.35,
+   1.8,
+   2.5
+  ],
+  "card_at": 3.25
+ }
+}

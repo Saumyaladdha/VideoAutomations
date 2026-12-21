@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:28:00",
+  "note": "history.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T19:36:38",
+  "note": "0 errors, 2 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:21:19",
+  "note": "2 peers, 0 errors, 2 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:55",
+  "note": "20 clips, 48 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T19:36:46",
+  "note": "20 of 20 clips, 217 s; speed far off: s01b_w1, s03_w1"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T19:37:14",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:07:48",
+  "note": "1:44.43 · 6.8 MB · 9 voice clips · 4 answers · 1 warnings (see c12-hist-peasants-zamindars-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:08:42",
+  "note": "0 errors, 1 warnings"
+ }
+}

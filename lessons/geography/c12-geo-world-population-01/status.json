@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:28:17",
+  "note": "geography.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:22",
+  "note": "0 errors, 1 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:20:57",
+  "note": "2 peers, 0 errors, 2 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:55",
+  "note": "19 clips, 47 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:22:18",
+  "note": "19 of 19 clips, 192 s"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-17T18:36:23",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:08:17",
+  "note": "2:03.63 · 7.3 MB · 10 voice clips · 4 answers · 1 warnings (see c12-geo-world-population-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:08:59",
+  "note": "0 errors, 2 warnings"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "lesson": "c12-pol-bipolarity-03",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s03",
+   "catch"
+  ],
+  [
+   "s05",
+   "pick"
+  ],
+  [
+   "s06",
+   "examine"
+  ],
+  [
+   "s07",
+   "tiles"
+  ],
+  [
+   "s08",
+   "mcq"
+  ],
+  [
+   "s09",
+   "sort"
+  ],
+  [
+   "s10",
+   "tiles"
+  ]
+ ],
+ "pattern": "T A:mcq A:catch T A:pick A:examine A:tiles A:mcq A:sort A:tiles",
+ "speech_minutes": 8.9,
+ "clips": 42
+}

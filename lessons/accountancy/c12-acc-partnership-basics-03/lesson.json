@@ -1,0 +1,1951 @@
+{
+ "id": "c12-acc-partnership-basics-03",
+ "class": 12,
+ "subject": "Accountancy",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "topic": "Appropriation Account and Capital Accounts",
+ "title": "Two accounts, one hidden charge",
+ "marks": 6,
+ "pattern": "procedure-or-format",
+ "format": "table",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "predict",
+  "opening": "predict-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "next-topic-link"
+ },
+ "question": {
+  "text": "Aarav, Kabir and Zoya started 'GreenLeaf Organics' on 1st April, 2024 with capitals of [[cap|₹ 6,00,000, ₹ 4,00,000 and ₹ 2,00,000]] respectively. Their capitals are [[fl|fluctuating]]. The partnership deed provides that :\n(i) Interest on capital will be allowed @ 8% p.a.\n(ii) Interest on drawings will be charged @ 6% p.a.\n(iii) Zoya will get a salary of ₹ 3,000 per month.\n(iv) Kabir will get a commission of 5% of the net profit [[com|as shown by the Profit and Loss Account]].\n(v) Profits will be shared in the ratio 2 : 2 : 1.\nOn [[oct1|1st October, 2024]] Aarav gave [[loan|a loan of ₹ 1,00,000]] to the firm. The deed [[sil|is silent]] about interest on partners' loans. Aarav withdrew ₹ 10,000 [[eom|at the end of every month]] and Kabir withdrew ₹ 40,000 on [[oct2|1st October, 2024]]. Zoya made no drawings.\nThe net profit for the year ended 31st March, 2025, [[bef|**before**]] interest on Aarav's loan, was [[np|₹ 3,23,000]].\nPrepare the [[ask|Profit and Loss Appropriation Account and the Partners' Capital Accounts]] for the year ended 31st March, 2025."
+ },
+ "hook": {
+  "title": "Class 12 · Partnership: Basic Concepts · 6 marks",
+  "text": "The examiner gives ½ + ½ for the working notes and 5 marks for two accounts. One line of the question hides a catch: guess first whose share it touches."
+ },
+ "intro": [
+  {
+   "hi": "Theek hai, sawaal lamba hai, par ghabrao mat: 6 me se 5 marks sirf do accounts par hain.",
+   "dev": "ठीक है, सवाल लंबा है, पर घबराओ मत, सिक्स में से फ़ाइव मार्क्स सिर्फ़ दो अकाउंट्स पर हैं।",
+   "en": "The question is long, but don't worry: 5 of its 6 marks sit on just two accounts."
+  },
+  {
+   "hi": "Par is question ki ek line me kuch chhupa hai; pehle guess karna, wo kiske share ko chhooti hai.",
+   "dev": "पर इस क्वेश्चन की एक लाइन में कुछ छुपा है, पहले गेस करना, वो किसके शेयर को छूती है।",
+   "en": "But one line of this question hides something; first guess whose share it touches."
+  }
+ ],
+ "figures": {
+  "firm": "<svg viewBox=\"0 0 400 236\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"GreenLeaf Organics: three partners and their capital, Aarav's loan and the profit\"><g data-p=\"firm\" data-on><path class=\"ln fill dep\" d=\"M162 56H238V104H162Z\"/><path class=\"ln\" d=\"M152 58L200 20L248 58\"/><path class=\"ln s3 f3\" d=\"M200 30C190 38 192 48 200 52C208 48 210 38 200 30Z\"/><path class=\"ln thin s3\" d=\"M200 33V51\"/><path class=\"ln thin\" d=\"M193 104V88H207V104\"/><text class=\"lb sm t3\" x=\"200\" y=\"80\" text-anchor=\"middle\">GreenLeaf</text></g><g data-p=\"pA\"><circle class=\"ln s1 f1 dep\" cx=\"50\" cy=\"134\" r=\"11\"/><path class=\"ln s1 f1 dep\" d=\"M32 182Q32 151 50 151Q68 151 68 182Z\"/><text class=\"lb t1\" x=\"68\" y=\"203\" text-anchor=\"middle\">Aarav</text></g><g data-p=\"cA\"><rect class=\"ln s1 f1\" x=\"74\" y=\"128\" width=\"22\" height=\"54\" rx=\"2\"/><path class=\"ln s1\" d=\"M85 124L156.3 102.3\"/><path class=\"f1 s1\" stroke-width=\"1.5\" d=\"M164 100L157.5 106.2L155.2 98.5Z\"/><text class=\"lb sm t1\" x=\"68\" y=\"224\" text-anchor=\"middle\">₹ 6,00,000</text><rect x=\"16\" y=\"122\" width=\"104\" height=\"104\" fill=\"transparent\" data-pick=\"cap\"/></g><g data-p=\"pK\"><circle class=\"ln s2 f2 dep\" cx=\"182\" cy=\"134\" r=\"11\"/><path class=\"ln s2 f2 dep\" d=\"M164 182Q164 151 182 151Q200 151 200 182Z\"/><text class=\"lb t2\" x=\"200\" y=\"203\" text-anchor=\"middle\">Kabir</text></g><g data-p=\"cK\"><rect class=\"ln s2 f2\" x=\"206\" y=\"146\" width=\"22\" height=\"36\" rx=\"2\"/><path class=\"ln s2\" d=\"M217 142L214.7 114\"/><path class=\"f2 s2\" stroke-width=\"1.5\" d=\"M214 106L218.7 113.6L210.7 114.3Z\"/><text class=\"lb sm t2\" x=\"200\" y=\"224\" text-anchor=\"middle\">₹ 4,00,000</text><rect x=\"148\" y=\"140\" width=\"104\" height=\"86\" fill=\"transparent\" data-pick=\"cap\"/></g><g data-p=\"pZ\"><circle class=\"ln s5 f5 dep\" cx=\"350\" cy=\"134\" r=\"11\"/><path class=\"ln s5 f5 dep\" d=\"M332 182Q332 151 350 151Q368 151 368 182Z\"/><text class=\"lb t5\" x=\"332\" y=\"203\" text-anchor=\"middle\">Zoya</text></g><g data-p=\"cZ\"><rect class=\"ln s5 f5\" x=\"304\" y=\"164\" width=\"22\" height=\"18\" rx=\"2\"/><path class=\"ln s5\" d=\"M315 160L244.2 103\"/><path class=\"f5 s5\" stroke-width=\"1.5\" d=\"M238 98L246.7 99.9L241.7 106.1Z\"/><text class=\"lb sm t5\" x=\"332\" y=\"224\" text-anchor=\"middle\">₹ 2,00,000</text><rect x=\"280\" y=\"158\" width=\"104\" height=\"68\" fill=\"transparent\" data-pick=\"cap\"/></g><g data-p=\"loan\"><text class=\"lb sm t7\" x=\"14\" y=\"20\">Loan · 1st Oct</text><rect class=\"ln s7 f7\" x=\"14\" y=\"28\" width=\"96\" height=\"30\" rx=\"4\"/><text class=\"lb sm t7\" x=\"62\" y=\"49\" text-anchor=\"middle\">₹ 1,00,000</text><path class=\"ln s7 dash\" d=\"M50 121C44 100 48 76 56 60\"/><path class=\"ln s7\" d=\"M112 46L150.8 64.5\"/><path class=\"f7 s7\" stroke-width=\"1.5\" d=\"M158 68L149.1 68.2L152.5 60.9Z\"/><rect x=\"6\" y=\"4\" width=\"160\" height=\"66\" fill=\"transparent\" data-pick=\"loan\"/></g><g data-p=\"profit\"><path class=\"ln s3 f3 dep\" d=\"M312 24L332 24L326 33C346 38 350 66 338 74C330 79 314 79 306 74C294 66 298 38 318 33Z\"/><text class=\"lb t3\" x=\"322\" y=\"63\" text-anchor=\"middle\">₹</text><text class=\"lb sm t3\" x=\"322\" y=\"94\" text-anchor=\"middle\">Profit</text><text class=\"lb sm t3\" x=\"322\" y=\"112\" text-anchor=\"middle\">₹ 3,23,000</text><rect x=\"284\" y=\"16\" width=\"80\" height=\"100\" fill=\"transparent\" data-pick=\"profit\"/></g></svg>",
+  "charge": "<svg viewBox=\"0 0 400 132\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rs 3,23,000 splits: Rs 3,000 loan interest to Aarav's Loan A/c, Rs 3,20,000 to the Appropriation A/c\"><path class=\"ln s3 f3 dep\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#1E8C5A;fill:#DDF2E6;filter:drop-shadow(0 2px 2.5px rgba(27,42,78,.22))\" d=\"M44 20L64 20L58 30C80 36 84 70 70 80C62 85 46 85 38 80C24 70 28 36 50 30Z\"/><text class=\"lb t3\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;fill:#1E8C5A\" x=\"54\" y=\"66\" text-anchor=\"middle\">₹</text><text class=\"lb sm t3\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#1E8C5A\" x=\"54\" y=\"108\" text-anchor=\"middle\">₹ 3,23,000</text><path class=\"ln s7\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#B8860B\" d=\"M86 50C110 40 140 34 176 34\"/><path class=\"ln s7\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#B8860B\" d=\"M176 34L205 34\"/><path class=\"f7 s7\" style=\"fill:#FBF0CF;stroke:#B8860B\" stroke-width=\"1.5\" d=\"M214 34L205 38.5L205 29.5Z\"/><text class=\"lb sm t7\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#B8860B\" x=\"150\" y=\"24\" text-anchor=\"middle\">charge</text><rect class=\"ln s7 f7\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#B8860B;fill:#FBF0CF\" x=\"218\" y=\"12\" width=\"174\" height=\"44\" rx=\"5\"/><text class=\"lb sm t7\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#B8860B\" x=\"305\" y=\"30\" text-anchor=\"middle\">Aarav's Loan A/c</text><text class=\"lb sm t7\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#B8860B\" x=\"305\" y=\"49\" text-anchor=\"middle\">₹ 3,000</text><path class=\"ln s3 bold\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#1E8C5A;stroke-width:4\" d=\"M86 62C110 80 140 92 176 92\"/><path class=\"ln s3\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#1E8C5A\" d=\"M176 92L204 92\"/><path class=\"f3 s3\" style=\"fill:#DDF2E6;stroke:#1E8C5A\" stroke-width=\"1.5\" d=\"M214 92L204 97L204 87Z\"/><rect class=\"ln s3 f3\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#1E8C5A;fill:#DDF2E6\" x=\"218\" y=\"70\" width=\"174\" height=\"44\" rx=\"5\"/><text class=\"lb sm t3\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#1E8C5A\" x=\"305\" y=\"88\" text-anchor=\"middle\">Appropriation A/c</text><text class=\"lb sm t3\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#1E8C5A\" x=\"305\" y=\"107\" text-anchor=\"middle\">₹ 3,20,000</text></svg>",
+  "timeline": "<svg viewBox=\"0 0 400 176\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The year from 1st April to 31st March: capital, Aarav's monthly drawings, Kabir's drawing from 1st October\"><g data-p=\"axis\" data-on><text class=\"lb sm\" x=\"79.2\" y=\"62\" text-anchor=\"middle\">A</text><text class=\"lb sm\" x=\"105.5\" y=\"62\" text-anchor=\"middle\">M</text><text class=\"lb sm\" x=\"131.8\" y=\"62\" text-anchor=\"middle\">J</text><text class=\"lb sm\" x=\"158.2\" y=\"62\" text-anchor=\"middle\">J</text><text class=\"lb sm\" x=\"184.5\" y=\"62\" text-anchor=\"middle\">A</text><text class=\"lb sm\" x=\"210.8\" y=\"62\" text-anchor=\"middle\">S</text><text class=\"lb sm\" x=\"237.2\" y=\"62\" text-anchor=\"middle\">O</text><text class=\"lb sm\" x=\"263.5\" y=\"62\" text-anchor=\"middle\">N</text><text class=\"lb sm\" x=\"289.8\" y=\"62\" text-anchor=\"middle\">D</text><text class=\"lb sm\" x=\"316.2\" y=\"62\" text-anchor=\"middle\">J</text><text class=\"lb sm\" x=\"342.5\" y=\"62\" text-anchor=\"middle\">F</text><text class=\"lb sm\" x=\"368.8\" y=\"62\" text-anchor=\"middle\">M</text><path class=\"ln\" d=\"M66 70H382\"/><path class=\"ln thin\" d=\"M66 66V74\"/><path class=\"ln thin\" d=\"M92.3 66V74\"/><path class=\"ln thin\" d=\"M118.7 66V74\"/><path class=\"ln thin\" d=\"M145 66V74\"/><path class=\"ln thin\" d=\"M171.3 66V74\"/><path class=\"ln thin\" d=\"M197.7 66V74\"/><path class=\"ln thin\" d=\"M224 66V74\"/><path class=\"ln thin\" d=\"M250.3 66V74\"/><path class=\"ln thin\" d=\"M276.7 66V74\"/><path class=\"ln thin\" d=\"M303 66V74\"/><path class=\"ln thin\" d=\"M329.3 66V74\"/><path class=\"ln thin\" d=\"M355.7 66V74\"/><path class=\"ln thin\" d=\"M382 66V74\"/><text class=\"lb sm\" x=\"8\" y=\"62\">Month</text></g><g data-p=\"cap\"><rect class=\"ln s6 f6\" x=\"66\" y=\"26\" width=\"316\" height=\"14\" rx=\"3\"/><text class=\"lb sm t6\" x=\"8\" y=\"38\">Capital</text><text class=\"lb sm t6\" x=\"224\" y=\"20\" text-anchor=\"middle\">1st April to 31st March: 12 months</text></g><g data-p=\"aarav\"><text class=\"lb sm t1\" x=\"8\" y=\"99\">Aarav</text><circle class=\"ln s1 f1\" cx=\"92.3\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"118.7\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"145\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"171.3\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"197.7\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"224\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"250.3\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"276.7\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"303\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"329.3\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"355.7\" cy=\"94\" r=\"6.5\"/><circle class=\"ln s1 f1\" cx=\"382\" cy=\"94\" r=\"6.5\"/></g><g data-p=\"first\"><circle class=\"ln s1 bold glow\" cx=\"92.3\" cy=\"94\" r=\"9.5\" fill=\"none\"/></g><g data-p=\"last\"><circle class=\"ln s1 bold glow\" cx=\"382\" cy=\"94\" r=\"9.5\" fill=\"none\"/></g><g data-p=\"out\"><text class=\"lb sm t1\" x=\"92.3\" y=\"120\" text-anchor=\"middle\">11</text><text class=\"lb sm t1\" x=\"378\" y=\"120\" text-anchor=\"middle\">0</text></g><g data-p=\"avg\"><text class=\"lb sm t1\" x=\"237.2\" y=\"120\" text-anchor=\"middle\">average = 5½ months</text></g><g data-p=\"kabir\"><text class=\"lb sm t2\" x=\"8\" y=\"152\">Kabir</text><circle class=\"ln s2 f2\" cx=\"224\" cy=\"147\" r=\"6.5\"/><rect class=\"ln s2 f2\" x=\"232\" y=\"141\" width=\"150\" height=\"12\" rx=\"3\"/></g><g data-p=\"six\"><text class=\"lb sm t2\" x=\"303\" y=\"172\" text-anchor=\"middle\">1st Oct to 31st Mar: 6 months</text></g></svg>",
+  "split": "<svg viewBox=\"0 0 400 108\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Divisible profit Rs 1,76,500 shared 2 : 2 : 1\"><text class=\"lb sm\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px\" x=\"200\" y=\"20\" text-anchor=\"middle\">Divisible profit ₹ 1,76,500 in 2 : 2 : 1</text><rect class=\"ln s1 f1\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#1F6FB2;fill:#DCEBF8\" x=\"16\" y=\"30\" width=\"147.2\" height=\"36\" rx=\"3\"/><text class=\"lb t1\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;fill:#1F6FB2\" x=\"89.6\" y=\"54\" text-anchor=\"middle\">Aarav</text><text class=\"lb sm t1\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#1F6FB2\" x=\"89.6\" y=\"90\" text-anchor=\"middle\">₹ 70,600</text><rect class=\"ln s2 f2\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#D97706;fill:#FDEBD3\" x=\"163.2\" y=\"30\" width=\"147.2\" height=\"36\" rx=\"3\"/><text class=\"lb t2\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;fill:#D97706\" x=\"236.8\" y=\"54\" text-anchor=\"middle\">Kabir</text><text class=\"lb sm t2\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#D97706\" x=\"236.8\" y=\"90\" text-anchor=\"middle\">₹ 70,600</text><rect class=\"ln s5 f5\" style=\"fill:none;stroke:#1B2A4E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke:#7A4FB0;fill:#ECE3F7\" x=\"310.4\" y=\"30\" width=\"73.6\" height=\"36\" rx=\"3\"/><text class=\"lb t5\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;fill:#7A4FB0\" x=\"347.2\" y=\"54\" text-anchor=\"middle\">Zoya</text><text class=\"lb sm t5\" style=\"font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:#7A4FB0\" x=\"347.2\" y=\"90\" text-anchor=\"middle\">₹ 35,300</text></svg>",
+  "ladder": "<svg viewBox=\"0 0 400 206\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three profits to scale: Rs 3,23,000 given, Rs 3,20,000 after loan interest, Rs 1,92,500 after the other appropriations; then Rs 3,24,500 cut into interest on capital, salary, commission and the divisible profit\"><g data-p=\"r1\"><rect class=\"ln s3 f3\" x=\"14\" y=\"4\" width=\"340\" height=\"22\" rx=\"3\"/><text class=\"lb t3\" x=\"22\" y=\"21\">₹ 3,23,000</text><text class=\"lb sm\" x=\"114\" y=\"20\">· given in the question</text><rect x=\"8\" y=\"1\" width=\"384\" height=\"28\" fill=\"transparent\" data-pick=\"given\"/></g><g data-p=\"r2\"><rect class=\"ln s3 f3\" x=\"14\" y=\"47\" width=\"336.8\" height=\"22\" rx=\"3\"/><text class=\"lb t3\" x=\"22\" y=\"64\">₹ 3,20,000</text><text class=\"lb sm\" x=\"114\" y=\"63\">· after loan interest</text><rect x=\"8\" y=\"44\" width=\"384\" height=\"28\" fill=\"transparent\" data-pick=\"ok\"/></g><g data-p=\"pl\"><rect class=\"ln s3 bold glow\" x=\"11\" y=\"44\" width=\"338.8\" height=\"28\" rx=\"5\" fill=\"none\"/><text class=\"lb sm t3\" x=\"22\" y=\"84\">↑ the Profit and Loss A/c shows this one</text></g><g data-p=\"chg\"><rect class=\"ln s7 f7\" x=\"350.8\" y=\"47\" width=\"3.2\" height=\"22\"/><path class=\"ln thin s7\" d=\"M352.4 30V43\"/><text class=\"lb sm t7\" x=\"344.4\" y=\"41\" text-anchor=\"end\">− ₹ 3,000 loan interest (a charge)</text></g><g data-p=\"r3\"><rect class=\"ln s3 f3\" x=\"14\" y=\"89\" width=\"202.6\" height=\"22\" rx=\"3\"/><text class=\"lb t3\" x=\"22\" y=\"106\">₹ 1,92,500</text><text class=\"lb sm\" x=\"224.6\" y=\"105\">after other appropriations</text><rect x=\"8\" y=\"86\" width=\"384\" height=\"28\" fill=\"transparent\" data-pick=\"after\"/></g><g data-p=\"base4\"><rect class=\"ln thin\" x=\"14\" y=\"134\" width=\"341.6\" height=\"22\" rx=\"3\"/></g><g data-p=\"iod\"><text class=\"lb sm\" x=\"392\" y=\"128\" text-anchor=\"end\">₹ 3,20,000 + ₹ 4,500 interest on drawings</text></g><g data-p=\"sIoc\"><rect class=\"ln s6 f6\" x=\"199.8\" y=\"134\" width=\"101.1\" height=\"22\"/><text class=\"lb sm t6\" x=\"296.8\" y=\"172\" text-anchor=\"end\">− 96,000 interest on capital</text></g><g data-p=\"sSal\"><rect class=\"ln s5 f5\" x=\"300.8\" y=\"134\" width=\"37.9\" height=\"22\"/><path class=\"ln thin s5\" d=\"M319.8 156V178\"/><text class=\"lb sm t5\" x=\"334.7\" y=\"187\" text-anchor=\"end\">− 36,000 Zoya's salary</text></g><g data-p=\"sCom\"><rect class=\"ln s2 f2\" x=\"338.7\" y=\"134\" width=\"16.8\" height=\"22\"/><path class=\"ln thin s2\" d=\"M347.2 156V193\"/><text class=\"lb sm t2\" x=\"392\" y=\"202\" text-anchor=\"end\">− 16,000 Kabir's commission</text></g><g data-p=\"sDiv\"><rect class=\"ln s3 f3 bold\" x=\"14\" y=\"134\" width=\"185.8\" height=\"22\" rx=\"3\"/><text class=\"lb sm t3\" x=\"106.9\" y=\"150\" text-anchor=\"middle\">left: ₹ 1,76,500</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "read",
+   "title": "The firm and its money",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "GreenLeaf Organics",
+     "say": [
+      {
+       "hi": "Is 6 marks ke question me GreenLeaf Organics teen doston ki firm hai: Aarav, Kabir aur Zoya.",
+       "dev": "इस सिक्स मार्क्स के क्वेश्चन में ग्रीनलीफ़ ऑर्गैनिक्स तीन दोस्तों की फ़र्म है, आरव, कबीर और ज़ोया।",
+       "en": "In this 6-mark question, GreenLeaf Organics is a firm of three friends: Aarav, Kabir and Zoya."
+      },
+      {
+       "hi": "Ek October ko Aarav ne firm ko ek lakh ka loan diya, par deed is loan ke interest par silent hai.",
+       "dev": "एक अक्टूबर को आरव ने फ़र्म को एक लाख का लोन दिया, पर डीड इस लोन के इंटरेस्ट पर साइलेंट है।",
+       "en": "On 1st October Aarav gave the firm a loan of ₹ 1,00,000, but the deed is silent about interest on this loan."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "firm",
+       "at": 0
+      },
+      {
+       "type": "question",
+       "at": 0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "firm"
+       ],
+       "at": 0.32
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pA"
+       ],
+       "at": 0.73
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pK"
+       ],
+       "at": 0.82
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pZ"
+       ],
+       "at": 0.91
+      },
+      {
+       "type": "mark",
+       "target": "oct1",
+       "style": "underline",
+       "at": 1.1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "loan"
+       ],
+       "at": 1.4
+      },
+      {
+       "type": "mark",
+       "target": "loan",
+       "style": "underline",
+       "at": 1.5
+      },
+      {
+       "type": "mark",
+       "target": "sil",
+       "style": "highlight",
+       "at": 1.85
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Guess first",
+     "say": [
+      {
+       "hi": "Ab guess karo: Aarav ke is loan se kya Zoya ka profit share badlega?",
+       "dev": "अब गेस करो, आरव के इस लोन से क्या ज़ोया का प्रॉफ़िट शेयर बदलेगा?",
+       "en": "Now guess: will this loan of Aarav's change Zoya's share of profit?"
+      }
+     ],
+     "board": [
+      {
+       "type": "pulse",
+       "ids": [
+        "loan"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "pZ"
+       ],
+       "at": 0.65
+      },
+      {
+       "type": "write",
+       "text": "Guess: Zoya's share falls. By how much?",
+       "color": "navy",
+       "at": "ok:1.2"
+      },
+      {
+       "type": "mark",
+       "target": "cap",
+       "style": "underline",
+       "at": "ok:2.2"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "cA",
+        "cK",
+        "cZ"
+       ],
+       "at": "ok:2.3"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "profit"
+       ],
+       "at": "ok:2.75"
+      },
+      {
+       "type": "mark",
+       "target": "bef",
+       "style": "highlight",
+       "at": "ok:3.43"
+      },
+      {
+       "type": "mark",
+       "target": "ask",
+       "style": "highlight",
+       "at": "ok:3.74"
+      },
+      {
+       "type": "write",
+       "text": "Asked: Appropriation A/c, Capital A/cs",
+       "color": "navy",
+       "at": "ok:3.87",
+       "wrap": true
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "estimate-first",
+      "prompt": "Aarav's loan to the firm: does Zoya's share of profit change?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "same",
+        "t": "No change",
+        "say": [
+         {
+          "hi": "Loan Aarav ka hai, ye baat sahi hai.",
+          "dev": "लोन आरव का है, ये बात सही है।",
+          "en": "The loan is Aarav's, that much is right."
+         },
+         {
+          "hi": "Par profit to poori firm ka hai; loan ka asar us par padega ya nahi, phir socho.",
+          "dev": "पर प्रॉफ़िट तो पूरी फ़र्म का है, लोन का असर उस पर पड़ेगा या नहीं, फिर सोचो।",
+          "en": "But the profit belongs to the whole firm, so think again: will the loan touch it or not?"
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "Yes, it falls",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi andaza!",
+          "dev": "सही अंदाज़ा!",
+          "en": "Good guess!"
+         },
+         {
+          "hi": "Share girta hai, par kyun aur kitna, ye end me check karenge.",
+          "dev": "शेयर गिरता है, पर क्यों और कितना, ये एंड में चेक करेंगे।",
+          "en": "Her share falls, but why and by how much, we will check at the end."
+         },
+         {
+          "hi": "Ab baaki story: teeno ka capital chhe lakh, chaar lakh aur do lakh hai, aur saal ka profit teen lakh teis hazaar.",
+          "dev": "अब बाक़ी स्टोरी, तीनों का कैपिटल छह लाख, चार लाख और दो लाख है, और साल का प्रॉफ़िट तीन लाख तेईस हज़ार।",
+          "en": "Now the rest of the story: their capitals are ₹ 6,00,000, ₹ 4,00,000 and ₹ 2,00,000, and the year's profit is ₹ 3,23,000."
+         },
+         {
+          "hi": "Dhyan do, ye profit loan ke interest se before ka hai, aur question do accounts maangta hai.",
+          "dev": "ध्यान दो, ये प्रॉफ़िट लोन के इंटरेस्ट से बिफ़ोर का है, और क्वेश्चन दो अकाउंट्स माँगता है।",
+          "en": "Note: this profit is before the loan interest, and the question wants two accounts."
+         }
+        ]
+       },
+       {
+        "v": "up",
+        "t": "Yes, it rises",
+        "say": [
+         {
+          "hi": "Firm ke paas paisa badha, ye baat sahi hai.",
+          "dev": "फ़र्म के पास पैसा बढ़ा, ये बात सही है।",
+          "en": "The firm has more money, that much is right."
+         },
+         {
+          "hi": "Par kya udhaar ka paisa firm ko free me milta hai, phir socho.",
+          "dev": "पर क्या उधार का पैसा फ़र्म को फ़्री में मिलता है, फिर सोचो।",
+          "en": "But think again: does a firm get borrowed money for free?"
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Socho, firm ne udhaar liya hai; uska asar sirf Aarav par padega, ya poori firm ke profit par?",
+        "dev": "सोचो, फ़र्म ने उधार लिया है, उसका असर सिर्फ़ आरव पर पड़ेगा, या पूरी फ़र्म के प्रॉफ़िट पर?",
+        "en": "Think: the firm has borrowed; does that touch only Aarav, or the whole firm's profit?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "loan",
+   "title": "The loan comes first",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Riya or Mohit?",
+     "say": [
+      {
+       "hi": "Working Note 1 me wahi loan: ye capital nahi, udhaar hai, aur jahan deed silent hai, wahan Partnership Act bolta hai.",
+       "dev": "वर्किंग नोट वन में वही लोन, ये कैपिटल नहीं, उधार है, और जहाँ डीड साइलेंट है, वहाँ पार्टनरशिप ऐक्ट बोलता है।",
+       "en": "Working Note 1 is that same loan: it's not capital, it's money lent, and where the deed is silent, the Partnership Act steps in."
+      },
+      {
+       "hi": "Ye do students, Riya aur Mohit, ki copies hain: batao, loan ka interest kisne sahi treat kiya?",
+       "dev": "ये दो स्टूडेंट्स, रिया और मोहित, की कॉपीज़ हैं, बताओ, लोन का इंटरेस्ट किसने सही ट्रीट किया?",
+       "en": "Here are the copies of two students, Riya and Mohit: tell me, who has treated the loan interest correctly?"
+      }
+     ],
+     "board": [
+      {
+       "type": "heading",
+       "text": "Working Note 1: Interest on Aarav's loan",
+       "at": 0
+      },
+      {
+       "type": "write",
+       "text": "Loan ₹ 1,00,000 (1st October): not capital",
+       "color": "navy",
+       "at": 0.4,
+       "wrap": true
+      },
+      {
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "Deed is silent:",
+          "no interest",
+          "Net profit",
+          "= ₹ 3,23,000"
+         ]
+        },
+        {
+         "name": "Mohit",
+         "lines": [
+          "Interest @ 6% p.a.",
+          "on the loan:",
+          "debited to the",
+          "Appropriation A/c"
+         ]
+        }
+       ],
+       "at": 1.19
+      },
+      {
+       "type": "write",
+       "text": "The deed is silent, so interest is allowed @ 6% p.a. It is a charge: credited to Aarav's Loan A/c.",
+       "color": "red",
+       "at": "ok:1.5",
+       "wrap": true
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Who has treated the loan interest correctly?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya",
+        "say": [
+         {
+          "hi": "Riya ne capital aur drawings wala rule loan par laga diya: deed silent hai, to kuch nahi.",
+          "dev": "रिया ने कैपिटल और ड्रॉइंग्स वाला रूल लोन पर लगा दिया, डीड साइलेंट है, तो कुछ नहीं।",
+          "en": "Riya used the rule for capital and drawings on the loan: the deed is silent, so nothing."
+         },
+         {
+          "hi": "Par loan to udhaar hai, aur silent deed par Act kya kehta hai, phir socho.",
+          "dev": "पर लोन तो उधार है, और साइलेंट डीड पर एक्ट क्या कहता है, फिर सोचो।",
+          "en": "But a loan is money lent, so think again: what does the Act say when the deed is silent?"
+         }
+        ]
+       },
+       {
+        "v": "mohit",
+        "t": "Mohit",
+        "say": [
+         {
+          "hi": "Mohit ka rate theek hai, par usne interest Appropriation Account ke debit me daal diya.",
+          "dev": "मोहित का रेट ठीक है, पर उसने इंटरेस्ट अप्रोप्रिएशन अकाउंट के डेबिट में डाल दिया।",
+          "en": "Mohit's rate is right, but he put the interest on the debit side of the Appropriation Account."
+         },
+         {
+          "hi": "Appropriation Account sirf profit baant-ta hai, kya loan ka interest profit ka hissa hai, phir socho.",
+          "dev": "अप्रोप्रिएशन अकाउंट सिर्फ़ प्रॉफ़िट बाँटता है, क्या लोन का इंटरेस्ट प्रॉफ़िट का हिस्सा है, फिर सोचो।",
+          "en": "The Appropriation Account only divides profit, so think again: is loan interest a share of profit?"
+         }
+        ]
+       },
+       {
+        "v": "neither",
+        "t": "Neither",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Wah, dono ki galti pakad li!",
+          "dev": "वाह, दोनों की गलती पकड़ ली!",
+          "en": "Wow, you caught both mistakes!"
+         },
+         {
+          "hi": "Deed silent ho, to Section 13(d), Indian Partnership Act, 1932 ke hisaab se loan par 6% per annum interest milta hai.",
+          "dev": "डीड साइलेंट हो, तो सेक्शन थर्टीन डी, इंडियन पार्टनरशिप एक्ट, नाइन्टीन थर्टी टू के हिसाब से, लोन पर सिक्स परसेंट पर ऐनम इंटरेस्ट मिलता है।",
+          "en": "When the deed is silent, Section 13(d), Indian Partnership Act, 1932 allows interest on a loan at 6% per annum."
+         },
+         {
+          "hi": "Aur ye ek charge hai, profit ho ya na ho, dena padega, isliye ye Aarav ke Loan Account me credit hota hai.",
+          "dev": "और ये एक चार्ज है, प्रॉफ़िट हो या ना हो, देना पड़ेगा, इसलिए ये आरव के लोन अकाउंट में क्रेडिट होता है।",
+          "en": "And it is a charge, payable whether there is profit or not, so it is credited to Aarav's Loan Account."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Do sawaal poocho: interest milega ya nahi, aur milega to kis account me jaayega.",
+        "dev": "दो सवाल पूछो, इंटरेस्ट मिलेगा या नहीं, और मिलेगा तो किस अकाउंट में जाएगा।",
+        "en": "Ask two things: is interest due at all, and if it is, which account does it go to?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "Six months, not twelve",
+     "say": [
+      {
+       "hi": "To interest dena hai, aur wo Aarav ke Loan Account me jaayega.",
+       "dev": "तो इंटरेस्ट देना है, और वो आरव के लोन अकाउंट में जाएगा।",
+       "en": "So interest is due, and it goes to Aarav's Loan Account."
+      },
+      {
+       "hi": "Loan ek lakh ka hai, rate 6% per annum, aur loan ek October twenty twenty four ko diya gaya.",
+       "dev": "लोन एक लाख का है, रेट सिक्स परसेंट पर ऐनम, और लोन एक अक्टूबर, ट्वेंटी ट्वेंटी फ़ोर को दिया गया।",
+       "en": "The loan is ₹ 1,00,000, the rate 6% per annum, and the loan was given on 1st October, 2024."
+      },
+      {
+       "hi": "Saal ikattis March twenty twenty five ko khatam hota hai, to is saal ka interest kitna hoga?",
+       "dev": "साल इकत्तीस मार्च, ट्वेंटी ट्वेंटी फ़ाइव को ख़त्म होता है, तो इस साल का इंटरेस्ट कितना होगा?",
+       "en": "The year ends on 31st March, 2025; so what is the interest for this year?"
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Interest = ₹ 1,00,000 × {6/100} × {6/12}",
+       "color": "blue",
+       "at": "ans"
+      },
+      {
+       "type": "write",
+       "text": "= ₹ 3,000",
+       "color": "blue",
+       "at": "ok:1.85",
+       "indent": 1
+      },
+      {
+       "type": "draw",
+       "fig": "charge",
+       "at": "ok:2.15"
+      },
+      {
+       "type": "write",
+       "text": "Net profit = ₹ 3,23,000 − ₹ 3,000",
+       "color": "blue",
+       "at": "ok:2.7"
+      },
+      {
+       "type": "write",
+       "text": "= ₹ 3,20,000",
+       "color": "blue",
+       "at": "ok:3.4",
+       "indent": 1,
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "compute",
+      "prompt": "Interest on Aarav's loan for this year?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "full",
+        "t": "₹ 6,000",
+        "say": [
+         {
+          "hi": "Ye poore saal ka interest hai.",
+          "dev": "ये पूरे साल का इंटरेस्ट है।",
+          "en": "That is the interest for a full year."
+         },
+         {
+          "hi": "Loan ek October ko aaya, to wo is saal firm me kitne mahine raha, phir socho.",
+          "dev": "लोन एक अक्टूबर को आया, तो वो इस साल फ़र्म में कितने महीने रहा, फिर सोचो।",
+          "en": "The loan came on 1st October, so think again: how many months was it with the firm this year?"
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "₹ 3,000",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
+         },
+         {
+          "hi": "Ek October se ikattis March tak chhe mahine, to ek lakh par 6% per annum, chhe mahine ka, teen hazaar.",
+          "dev": "एक अक्टूबर से इकत्तीस मार्च तक छह महीने, तो एक लाख पर सिक्स परसेंट पर ऐनम, छह महीने का, तीन हज़ार।",
+          "en": "1st October to 31st March is 6 months, so 6% per annum on ₹ 1,00,000 for 6 months is ₹ 3,000."
+         },
+         {
+          "hi": "Profit is interest se before ka tha, isliye teen lakh teis hazaar me se teen hazaar nikaalo.",
+          "dev": "प्रॉफ़िट इस इंटरेस्ट से बिफ़ोर का था, इसलिए तीन लाख तेईस हज़ार में से तीन हज़ार निकालो।",
+          "en": "The profit was before this interest, so take ₹ 3,000 out of ₹ 3,23,000."
+         },
+         {
+          "hi": "Bache teen lakh bees hazaar, yahi net profit for appropriation hai.",
+          "dev": "बचे तीन लाख बीस हज़ार, यही नेट प्रॉफ़िट फ़ॉर अप्रोप्रिएशन है।",
+          "en": "₹ 3,20,000 is left: this is the net profit for appropriation."
+         }
+        ]
+       },
+       {
+        "v": "eight",
+        "t": "₹ 4,000",
+        "say": [
+         {
+          "hi": "Ye 8% se aaya, jo deed ne capital ke liye diya hai.",
+          "dev": "ये एट परसेंट से आया, जो डीड ने कैपिटल के लिए दिया है।",
+          "en": "That comes from 8%, the rate the deed gives for capital."
+         },
+         {
+          "hi": "Loan capital nahi hai, aur uske liye deed silent hai, to rate kahan se aayega, phir socho.",
+          "dev": "लोन कैपिटल नहीं है, और उसके लिए डीड साइलेंट है, तो रेट कहाँ से आएगा, फिर सोचो।",
+          "en": "A loan is not capital, and the deed is silent on it, so think again: where does the rate come from?"
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Teen cheezein saath rakho: ek lakh, 6% per annum, aur ek October se ikattis March tak ke mahine.",
+        "dev": "तीन चीज़ें साथ रखो, एक लाख, सिक्स परसेंट पर ऐनम, और एक अक्टूबर से इकत्तीस मार्च तक के महीने।",
+        "en": "Keep three things together: ₹ 1,00,000, 6% per annum, and the months from 1st October to 31st March."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "interest",
+   "title": "Interest on capital and drawings",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "Interest on capital",
+     "say": [
+      {
+       "hi": "To net profit ready hai, ab deed ke clauses ek-ek karke.",
+       "dev": "तो नेट प्रॉफ़िट रेडी है, अब डीड के क्लॉज़ेज़ एक एक करके।",
+       "en": "So the net profit is ready; now the clauses of the deed, one by one."
+      },
+      {
+       "hi": "Capital ek April se firm me tha, to 8% poore saal ka lagega.",
+       "dev": "कैपिटल एक अप्रैल से फ़र्म में था, तो एट परसेंट पूरे साल का लगेगा।",
+       "en": "The capital was in the firm from 1st April, so 8% is for the full year."
+      },
+      {
+       "hi": "Aarav ka adtaalis hazaar.",
+       "dev": "आरव का अड़तालीस हज़ार।",
+       "en": "Aarav's is ₹ 48,000."
+      },
+      {
+       "hi": "Kabir ka battis hazaar, aur Zoya ka solah hazaar.",
+       "dev": "कबीर का बत्तीस हज़ार, और ज़ोया का सोलह हज़ार।",
+       "en": "Kabir's is ₹ 32,000, and Zoya's ₹ 16,000."
+      },
+      {
+       "hi": "Teeno milake chhiyaanve hazaar.",
+       "dev": "तीनों मिलाके छियानवे हज़ार।",
+       "en": "Together, ₹ 96,000."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "timeline",
+       "at": 0
+      },
+      {
+       "type": "heading",
+       "text": "Working Note 2: Interest on capital @ 8%",
+       "at": 0.3
+      },
+      {
+       "type": "write",
+       "text": "Aarav: ₹ 6,00,000 × 8% = ₹ 48,000",
+       "color": "blue",
+       "at": 2.2
+      },
+      {
+       "type": "write",
+       "text": "Kabir: ₹ 4,00,000 × 8% = ₹ 32,000",
+       "color": "blue",
+       "at": 3.05
+      },
+      {
+       "type": "write",
+       "text": "Zoya: ₹ 2,00,000 × 8% = ₹ 16,000",
+       "color": "blue",
+       "at": 3.5
+      },
+      {
+       "type": "write",
+       "text": "Total ₹ 96,000",
+       "color": "blue",
+       "at": 4.0
+      },
+      {
+       "type": "show",
+       "ids": [
+        "cap"
+       ],
+       "at": 1.35
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "title": "At the end of every month",
+     "say": [
+      {
+       "hi": "Ab drawings: Aarav ne barah baar das hazaar nikaale, yaani saal me ek lakh bees hazaar.",
+       "dev": "अब ड्रॉइंग्स, आरव ने बारह बार दस हज़ार निकाले, यानी साल में एक लाख बीस हज़ार।",
+       "en": "Now drawings: Aarav took out ₹ 10,000 twelve times, that is ₹ 1,20,000 in the year."
+      },
+      {
+       "hi": "Par ye poora ek lakh bees hazaar poore saal firm se bahar nahi raha.",
+       "dev": "पर ये पूरा एक लाख बीस हज़ार, पूरे साल फ़र्म से बाहर नहीं रहा।",
+       "en": "But the whole ₹ 1,20,000 was not out of the firm for the whole year."
+      },
+      {
+       "hi": "Pehle das hazaar April ke end me nikle, aur last das hazaar ikattis March ko, saal ke last din.",
+       "dev": "पहले दस हज़ार अप्रैल के एंड में निकले, और लास्ट दस हज़ार इकत्तीस मार्च को, साल के लास्ट दिन।",
+       "en": "The first ₹ 10,000 left at the end of April, and the last ₹ 10,000 on 31st March, the last day of the year."
+      },
+      {
+       "hi": "Interest in periods ke average par lagta hai, to average period kitne mahine ka hoga?",
+       "dev": "इंटरेस्ट इन पीरियड्स के एवरेज पर लगता है, तो एवरेज पीरियड कितने महीने का होगा?",
+       "en": "Interest is charged on the average of these periods; so how many months is the average period?"
+      }
+     ],
+     "board": [
+      {
+       "type": "heading",
+       "text": "Working Note 3: Interest on drawings @ 6%",
+       "at": 0.3
+      },
+      {
+       "type": "write",
+       "text": "Aarav: ₹ 10,000 at the end of every month = ₹ 1,20,000",
+       "color": "blue",
+       "at": 0.7,
+       "wrap": true
+      },
+      {
+       "type": "write",
+       "text": "Average period = 5½ months",
+       "color": "blue",
+       "at": "ans"
+      },
+      {
+       "type": "write",
+       "text": "Interest = ₹ 1,20,000 × {6/100} × {5.5/12}",
+       "color": "blue",
+       "at": "ok:3.2"
+      },
+      {
+       "type": "write",
+       "text": "= ₹ 3,300",
+       "color": "blue",
+       "at": "ok:3.85",
+       "indent": 1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "aarav"
+       ],
+       "at": 0.35
+      },
+      {
+       "type": "show",
+       "ids": [
+        "first"
+       ],
+       "at": 2.2
+      },
+      {
+       "type": "show",
+       "ids": [
+        "last"
+       ],
+       "at": 2.75
+      },
+      {
+       "type": "show",
+       "ids": [
+        "out"
+       ],
+       "at": "ok:1.45"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "avg"
+       ],
+       "at": "ok:2.5"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "Average period of Aarav's drawings (months)?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ok",
+        "t": "5½",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Hisaab pakka!",
+          "dev": "हिसाब पक्का!",
+          "en": "Sound working!"
+         },
+         {
+          "hi": "April ke end wali drawing gyarah mahine bahar rahi, aur ikattis March wali zero mahine.",
+          "dev": "अप्रैल के एंड वाली ड्रॉइंग ग्यारह महीने बाहर रही, और इकत्तीस मार्च वाली ज़ीरो महीने।",
+          "en": "The drawing at the end of April stayed out 11 months, and the one on 31st March 0 months."
+         },
+         {
+          "hi": "Gyarah aur zero ka average, saadhe paanch mahine.",
+          "dev": "ग्यारह और ज़ीरो का एवरेज, साढ़े पाँच महीने।",
+          "en": "The average of 11 and 0 is 5½ months."
+         },
+         {
+          "hi": "To interest, ek lakh bees hazaar par 6%, saadhe paanch mahine ka, teen hazaar teen sau.",
+          "dev": "तो इंटरेस्ट, एक लाख बीस हज़ार पर सिक्स परसेंट, साढ़े पाँच महीने का, तीन हज़ार तीन सौ।",
+          "en": "So the interest is 6% on ₹ 1,20,000 for 5½ months: ₹ 3,300."
+         }
+        ]
+       },
+       {
+        "v": "mid",
+        "t": "6",
+        "say": [
+         {
+          "hi": "Chhe mahine tab hota, jab har drawing mahine ke middle me hoti.",
+          "dev": "छह महीने तब होता, जब हर ड्रॉइंग महीने के मिडल में होती।",
+          "en": "6 months would be right if every drawing were in the middle of the month."
+         },
+         {
+          "hi": "Yahan har drawing mahine ke end me hai, phir socho.",
+          "dev": "यहाँ हर ड्रॉइंग महीने के एंड में है, फिर सोचो।",
+          "en": "Here every drawing is at the end of the month; think again."
+         }
+        ]
+       },
+       {
+        "v": "beg",
+        "t": "6½",
+        "say": [
+         {
+          "hi": "Saadhe chhe mahine tab hota, jab drawing mahine ki beginning me hoti.",
+          "dev": "साढ़े छह महीने तब होता, जब ड्रॉइंग महीने की बिगिनिंग में होती।",
+          "en": "6½ months would be right if the drawings were at the beginning of the month."
+         },
+         {
+          "hi": "Yahan har das hazaar mahine ke end me nikla, to wo kitni der bahar raha, phir socho.",
+          "dev": "यहाँ हर दस हज़ार महीने के एंड में निकला, तो वो कितनी देर बाहर रहा, फिर सोचो।",
+          "en": "Here each ₹ 10,000 left at the end of the month, so think again: how long was it out?"
+         }
+        ]
+       },
+       {
+        "v": "year",
+        "t": "12",
+        "say": [
+         {
+          "hi": "Barah mahine tab hote, jab poora ek lakh bees hazaar ek April ko hi nikal jaata.",
+          "dev": "बारह महीने तब होते, जब पूरा एक लाख बीस हज़ार एक अप्रैल को ही निकल जाता।",
+          "en": "12 months would be right only if the whole ₹ 1,20,000 had left on 1st April."
+         },
+         {
+          "hi": "Pehli drawing kab nikli aur last kab, phir socho.",
+          "dev": "पहली ड्रॉइंग कब निकली और लास्ट कब, फिर सोचो।",
+          "en": "Think again: when did the first drawing leave, and when did the last?"
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Pehli drawing kitne mahine bahar rahi, aur last kitne, dono ka average lo.",
+        "dev": "पहली ड्रॉइंग कितने महीने बाहर रही, और लास्ट कितने, दोनों का एवरेज लो।",
+        "en": "Take the months the first drawing was out and the months the last was out, and average the two."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s07",
+     "title": "Kabir's one withdrawal",
+     "say": [
+      {
+       "hi": "Ab Kabir ki date pehchano, wahi ek October, jo loan ki thi.",
+       "dev": "अब कबीर की डेट पहचानो, वही एक अक्टूबर, जो लोन की थी।",
+       "en": "Now recognise Kabir's date: the same 1st October as the loan."
+      },
+      {
+       "hi": "Ek hi drawing hai, to koi average nahi, chaalis hazaar par 6%, chhe mahine ka, barah sau.",
+       "dev": "एक ही ड्रॉइंग है, तो कोई एवरेज नहीं, चालीस हज़ार पर सिक्स परसेंट, छह महीने का, बारह सौ।",
+       "en": "There is one drawing, so no average: 6% on ₹ 40,000 for 6 months is ₹ 1,200."
+      },
+      {
+       "hi": "Zoya ne kuch nahi nikaala, to teen hazaar teen sau aur barah sau, total saadhe chaar hazaar.",
+       "dev": "ज़ोया ने कुछ नहीं निकाला, तो तीन हज़ार तीन सौ और बारह सौ, टोटल साढ़े चार हज़ार।",
+       "en": "Zoya drew nothing, so ₹ 3,300 and ₹ 1,200 make a total of ₹ 4,500."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Kabir: ₹ 40,000 for 6 months (1st October to 31st March).",
+       "color": "blue",
+       "at": 0.75,
+       "wrap": true
+      },
+      {
+       "type": "write",
+       "text": "Interest = ₹ 40,000 × {6/100} × {6/12}",
+       "color": "blue",
+       "at": 1.45
+      },
+      {
+       "type": "write",
+       "text": "= ₹ 1,200",
+       "color": "blue",
+       "at": 1.9,
+       "indent": 1,
+       "mark": "½"
+      },
+      {
+       "type": "write",
+       "text": "Total = ₹ 3,300 + ₹ 1,200 = ₹ 4,500",
+       "color": "blue",
+       "at": 2.35
+      },
+      {
+       "type": "hide",
+       "ids": [
+        "first",
+        "last"
+       ],
+       "at": 0.1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "kabir"
+       ],
+       "at": 0.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "six"
+       ],
+       "at": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "title": "What is left to share",
+   "scenes": [
+    {
+     "id": "s08",
+     "title": "Commission on which profit?",
+     "say": [
+      {
+       "hi": "Profit ke do figures ban chuke: diya hua teen lakh teis hazaar, aur loan interest ke baad teen lakh bees hazaar.",
+       "dev": "प्रॉफ़िट के दो फ़िगर्स बन चुके, दिया हुआ तीन लाख तेईस हज़ार, और लोन इंटरेस्ट के बाद तीन लाख बीस हज़ार।",
+       "en": "So far we have two profit figures: the ₹ 3,23,000 given, and ₹ 3,20,000 after the loan interest."
+      },
+      {
+       "hi": "Ab deed ke do clauses bache: Zoya ki salary teen hazaar mahina, to barah mahine ki chhattis hazaar.",
+       "dev": "अब डीड के दो क्लॉज़ेज़ बचे, ज़ोया की सैलरी तीन हज़ार महीना, तो बारह महीने की छत्तीस हज़ार।",
+       "en": "Two clauses of the deed are left: Zoya's salary is ₹ 3,000 a month, so ₹ 36,000 for twelve months."
+      },
+      {
+       "hi": "Kabir ko 5% commission milta hai, net profit as shown by the Profit and Loss Account ka.",
+       "dev": "कबीर को फ़ाइव परसेंट कमीशन मिलता है, नेट प्रॉफ़िट ऐज़ शोन बाय द प्रॉफ़िट एंड लॉस अकाउंट का।",
+       "en": "Kabir gets a 5% commission on the net profit as shown by the Profit and Loss Account."
+      },
+      {
+       "hi": "Teesra figure baaki appropriations ke baad ka hai, to Kabir ka 5% kis profit par lagega?",
+       "dev": "तीसरा फ़िगर बाक़ी अप्रोप्रिएशन्स के बाद का है, तो कबीर का फ़ाइव परसेंट किस प्रॉफ़िट पर लगेगा?",
+       "en": "A third figure is the profit after the other appropriations; so on which profit is Kabir's 5% taken?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "ladder",
+       "at": 0
+      },
+      {
+       "type": "heading",
+       "text": "Working Note 4: Salary, commission, divisible profit",
+       "at": 0.2
+      },
+      {
+       "type": "show",
+       "ids": [
+        "r1"
+       ],
+       "at": 0.5
+      },
+      {
+       "type": "show",
+       "ids": [
+        "r2",
+        "chg"
+       ],
+       "at": 0.8
+      },
+      {
+       "type": "write",
+       "text": "Zoya's salary = ₹ 3,000 × 12 = ₹ 36,000",
+       "color": "blue",
+       "at": 1.8
+      },
+      {
+       "type": "show",
+       "ids": [
+        "r3"
+       ],
+       "at": 3.1
+      },
+      {
+       "type": "write",
+       "text": "Kabir's commission = 5% of ₹ 3,20,000",
+       "color": "blue",
+       "at": "ans"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "pl"
+       ],
+       "at": "ok:1.4"
+      },
+      {
+       "type": "write",
+       "text": "= ₹ 16,000",
+       "color": "blue",
+       "at": "ok:2.6",
+       "indent": 1
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "choose-formula",
+      "prompt": "Kabir's 5% is taken on which profit?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "given",
+        "t": "₹ 3,23,000: the profit given",
+        "say": [
+         {
+          "hi": "Tumne question ka diya hua profit hi le liya, par wo kis account ka figure hai?",
+          "dev": "तुमने क्वेश्चन का दिया हुआ प्रॉफ़िट ही ले लिया, पर वो किस अकाउंट का फ़िगर है?",
+          "en": "You took the profit the question gives, but which account's figure is it?"
+         },
+         {
+          "hi": "Deed ke words dobara padho, phir socho.",
+          "dev": "डीड के वर्ड्स दोबारा पढ़ो, फिर सोचो।",
+          "en": "Read the deed's words once more, then think again."
+         }
+        ]
+       },
+       {
+        "v": "after",
+        "t": "₹ 1,92,500: after other appropriations",
+        "say": [
+         {
+          "hi": "Deed ye nahi kehti ki commission baaki appropriations ke baad lagega.",
+          "dev": "डीड ये नहीं कहती, कि कमीशन बाक़ी अप्रोप्रिएशन्स के बाद लगेगा।",
+          "en": "The deed does not say the commission comes after the other appropriations."
+         },
+         {
+          "hi": "Commission kis account ke profit par hai, deed ke words me dekho, phir socho.",
+          "dev": "कमीशन किस अकाउंट के प्रॉफ़िट पर है, डीड के वर्ड्स में देखो, फिर सोचो।",
+          "en": "Check the deed's words, then think again: the commission is on which account's profit?"
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "₹ 3,20,000: after loan interest",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi base!",
+          "dev": "सही बेस!",
+          "en": "The right base!"
+         },
+         {
+          "hi": "Profit and Loss Account har charge ke baad ka profit dikhata hai, yaani loan interest ke baad, teen lakh bees hazaar.",
+          "dev": "प्रॉफ़िट एंड लॉस अकाउंट हर चार्ज के बाद का प्रॉफ़िट दिखाता है, यानी लोन इंटरेस्ट के बाद, तीन लाख बीस हज़ार।",
+          "en": "The Profit and Loss Account shows the profit after every charge, that is after the loan interest: ₹ 3,20,000."
+         },
+         {
+          "hi": "Uska 5%, solah hazaar.",
+          "dev": "उसका फ़ाइव परसेंट, सोलह हज़ार।",
+          "en": "5% of it is ₹ 16,000."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Deed ke words padho: kis account me dikhaya gaya profit?",
+        "dev": "डीड के वर्ड्स पढ़ो, किस अकाउंट में दिखाया गया प्रॉफ़िट?",
+        "en": "Read the deed's words: the profit shown in which account?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s09",
+     "title": "Divisible profit, 2 : 2 : 1",
+     "say": [
+      {
+       "hi": "Ab dekho, divisible profit kaise nikalta hai.",
+       "dev": "अब देखो, डिविज़िबल प्रॉफ़िट कैसे निकलता है।",
+       "en": "Now watch how the divisible profit is worked out."
+      },
+      {
+       "hi": "Interest on capital, salary aur commission deduct honge, kyunki ye partners ko profit me se milte hain.",
+       "dev": "इंटरेस्ट ऑन कैपिटल, सैलरी और कमीशन डिडक्ट होंगे, क्योंकि ये पार्टनर्स को प्रॉफ़िट में से मिलते हैं।",
+       "en": "Interest on capital, salary and commission are deducted, because the partners get them out of profit."
+      },
+      {
+       "hi": "Interest on drawings partners firm ko dete hain, ye firm ki income hai, isliye saadhe chaar hazaar add hoga.",
+       "dev": "इंटरेस्ट ऑन ड्रॉइंग्स पार्टनर्स फ़र्म को देते हैं, ये फ़र्म की इनकम है, इसलिए साढ़े चार हज़ार ऐड होगा।",
+       "en": "The partners pay interest on drawings to the firm; it is the firm's income, so ₹ 4,500 is added."
+      },
+      {
+       "hi": "To bacha divisible profit, ek lakh chhihattar hazaar paanch sau.",
+       "dev": "तो बचा डिविज़िबल प्रॉफ़िट, एक लाख छिहत्तर हज़ार पाँच सौ।",
+       "en": "So the divisible profit left is ₹ 1,76,500."
+      },
+      {
+       "hi": "2 is to 2 is to 1 me Aarav aur Kabir ko sattar hazaar chhe sau, aur Zoya ko paintees hazaar teen sau.",
+       "dev": "टू इज़ टू टू इज़ टू वन में, आरव और कबीर को सत्तर हज़ार छह सौ, और ज़ोया को पैंतीस हज़ार तीन सौ।",
+       "en": "In 2 : 2 : 1, Aarav and Kabir get ₹ 70,600 each and Zoya ₹ 35,300."
+      }
+     ],
+     "board": [
+      {
+       "type": "show",
+       "ids": [
+        "base4"
+       ],
+       "at": 0.44
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sIoc"
+       ],
+       "at": 1.1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sSal"
+       ],
+       "at": 1.35
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sCom"
+       ],
+       "at": 1.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "iod"
+       ],
+       "at": 2.5
+      },
+      {
+       "type": "write",
+       "text": "Divisible profit = 3,20,000 + 4,500 − 96,000 − 36,000 − 16,000 = ₹ 1,76,500",
+       "color": "blue",
+       "at": 3.2,
+       "wrap": true
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sDiv"
+       ],
+       "at": 3.6
+      },
+      {
+       "type": "draw",
+       "fig": "split",
+       "at": 4.1
+      },
+      {
+       "type": "write",
+       "text": "Shared 2 : 2 : 1: Aarav ₹ 70,600; Kabir ₹ 70,600; Zoya ₹ 35,300",
+       "color": "blue",
+       "at": 4.6,
+       "wrap": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "appr",
+   "title": "Appropriation Account",
+   "scenes": [
+    {
+     "id": "s10",
+     "title": "Which side of the account?",
+     "say": [
+      {
+       "hi": "To working notes ho gaye, ab 3 marks wala account, aur iska rule ek hi hai.",
+       "dev": "तो वर्किंग नोट्स हो गए, अब थ्री मार्क्स वाला अकाउंट, और इसका रूल एक ही है।",
+       "en": "So the working notes are done; now the 3-mark account, and it has just one rule."
+      },
+      {
+       "hi": "Jo partners ko profit me se milta hai, wo debit; jo is account me aata hai, wo credit.",
+       "dev": "जो पार्टनर्स को प्रॉफ़िट में से मिलता है, वो डेबिट, जो इस अकाउंट में आता है, वो क्रेडिट।",
+       "en": "What the partners get out of profit is a debit; what comes into this account is a credit."
+      },
+      {
+       "hi": "Jaise net profit is account me aata hai, isliye credit side par, By Profit and Loss Account.",
+       "dev": "जैसे नेट प्रॉफ़िट इस अकाउंट में आता है, इसलिए क्रेडिट साइड पर, बाय प्रॉफ़िट एंड लॉस अकाउंट।",
+       "en": "For example, the net profit comes into this account, so it is on the credit side: By Profit and Loss Account."
+      },
+      {
+       "hi": "Ab baaki paanch items ko unke sahi box me rakho, aur dekho, kya koi item yahan aata hi nahi?",
+       "dev": "अब बाक़ी पाँच आइटम्स को उनके सही बॉक्स में रखो, और देखो, क्या कोई आइटम यहाँ आता ही नहीं?",
+       "en": "Now put the other five items in their right boxes, and see whether some item does not come here at all."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Dr.: what partners get out of profit",
+       "color": "navy",
+       "size": "sm",
+       "at": 1.1
+      },
+      {
+       "type": "write",
+       "text": "Cr.: what comes into this account",
+       "color": "navy",
+       "size": "sm",
+       "at": 1.6
+      },
+      {
+       "type": "account",
+       "id": "a1",
+       "hold": true,
+       "at": 2.25,
+       "title": "Profit and Loss Appropriation Account",
+       "period": "for the year ended 31st March, 2025",
+       "dr": [
+        [
+         "To Interest on Capital :",
+         ""
+        ],
+        [
+         "› Aarav 48,000",
+         ""
+        ],
+        [
+         "› Kabir 32,000",
+         ""
+        ],
+        [
+         "› Zoya 16,000",
+         "96,000"
+        ],
+        [
+         "To Zoya's Salary",
+         "36,000"
+        ],
+        [
+         "To Kabir's Commission",
+         "16,000"
+        ],
+        [
+         "To Profit transferred to :",
+         ""
+        ],
+        [
+         "› Aarav's Capital A/c 70,600",
+         ""
+        ],
+        [
+         "› Kabir's Capital A/c 70,600",
+         ""
+        ],
+        [
+         "› Zoya's Capital A/c 35,300",
+         "1,76,500"
+        ]
+       ],
+       "cr": [
+        [
+         "By Profit and Loss A/c (Net Profit)",
+         "3,20,000"
+        ],
+        [
+         "By Interest on Drawings :",
+         ""
+        ],
+        [
+         "› Aarav 3,300",
+         ""
+        ],
+        [
+         "› Kabir 1,200",
+         "4,500"
+        ]
+       ],
+       "total": [
+        "3,24,500",
+        "3,24,500"
+       ]
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "cr0"
+       ],
+       "at": 2.9
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "dr0",
+        "dr1",
+        "dr2",
+        "dr3"
+       ],
+       "at": "ok:1.1"
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "dr4"
+       ],
+       "at": "ok:1.3"
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "dr5"
+       ],
+       "at": "ok:1.45"
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "cr1",
+        "cr2",
+        "cr3"
+       ],
+       "at": "ok:2.3"
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "given-or-asked",
+      "prompt": "Appropriation A/c: which side?",
+      "xp": 15,
+      "bins": [
+       "Dr.",
+       "Cr.",
+       "Not in this A/c"
+      ],
+      "cards": [
+       {
+        "t": "Salary",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Salary Zoya ko profit me se milti hai; rule ke hisaab se wo kis side jaayegi, phir socho.",
+          "dev": "सैलरी ज़ोया को प्रॉफ़िट में से मिलती है, रूल के हिसाब से वो किस साइड जाएगी, फिर सोचो।",
+          "en": "Zoya gets her salary out of profit, so think again: by the rule, which side does it go on?"
+         }
+        ]
+       },
+       {
+        "t": "Loan interest",
+        "bin": 2,
+        "say": [
+         {
+          "hi": "Loan ka interest appropriation hai ya charge, Working Note 1 yaad karo, phir socho.",
+          "dev": "लोन का इंटरेस्ट अप्रोप्रिएशन है या चार्ज, वर्किंग नोट वन याद करो, फिर सोचो।",
+          "en": "Recall Working Note 1 and think again: is loan interest an appropriation or a charge?"
+         }
+        ]
+       },
+       {
+        "t": "Commission",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Commission Kabir ko profit me se milta hai, bilkul salary ki tarah, phir socho.",
+          "dev": "कमीशन कबीर को प्रॉफ़िट में से मिलता है, बिल्कुल सैलरी की तरह, फिर सोचो।",
+          "en": "Kabir gets the commission out of profit, just like a salary; think again."
+         }
+        ]
+       },
+       {
+        "t": "Interest on capital",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Interest on capital firm partners ko deti hai; ye is account me aata hai ya yahan se jaata hai, phir socho.",
+          "dev": "इंटरेस्ट ऑन कैपिटल फ़र्म पार्टनर्स को देती है, ये इस अकाउंट में आता है या यहाँ से जाता है, फिर सोचो।",
+          "en": "The firm pays interest on capital to the partners, so think again: does it come into this account or go out of it?"
+         }
+        ]
+       },
+       {
+        "t": "Interest on drawings",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Ye interest partners firm ko dete hain; firm ke liye ye aana hai ya jaana, phir socho.",
+          "dev": "ये इंटरेस्ट पार्टनर्स फ़र्म को देते हैं, फ़र्म के लिए ये आना है या जाना, फिर सोचो।",
+          "en": "The partners pay this interest to the firm, so think again: for the firm, is it coming in or going out?"
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Har item sahi box me!",
+        "dev": "हर आइटम सही बॉक्स में!",
+        "en": "Every item in the right box!"
+       },
+       {
+        "hi": "Interest on capital, salary aur commission partners ko profit me se milte hain, isliye teeno debit side par.",
+        "dev": "इंटरेस्ट ऑन कैपिटल, सैलरी और कमीशन पार्टनर्स को प्रॉफ़िट में से मिलते हैं, इसलिए तीनों डेबिट साइड पर।",
+        "en": "Interest on capital, salary and commission go to the partners out of profit, so all three are on the debit side."
+       },
+       {
+        "hi": "Interest on drawings firm ki income hai, isliye credit side par.",
+        "dev": "इंटरेस्ट ऑन ड्रॉइंग्स फ़र्म की इनकम है, इसलिए क्रेडिट साइड पर।",
+        "en": "Interest on drawings is the firm's income, so it is on the credit side."
+       },
+       {
+        "hi": "Aur loan ka interest charge tha, Working Note 1 me hi nikal gaya, isliye is account me kahin nahi.",
+        "dev": "और लोन का इंटरेस्ट चार्ज था, वर्किंग नोट वन में ही निकल गया, इसलिए इस अकाउंट में कहीं नहीं।",
+        "en": "And the loan interest was a charge, already taken out in Working Note 1, so it is nowhere in this account."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har item par ek hi sawaal poocho: ye partners ko milta hai, account me aata hai, ya pehle hi nikal chuka hai?",
+        "dev": "हर आइटम पर एक ही सवाल पूछो, ये पार्टनर्स को मिलता है, अकाउंट में आता है, या पहले ही निकल चुका है?",
+        "en": "Ask one question of each item: does it go to the partners, come into the account, or has it already been taken out?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s11",
+     "title": "Profit transferred, totals",
+     "say": [
+      {
+       "hi": "Ab bacha ek lakh chhihattar hazaar paanch sau teeno ke Capital Accounts me transfer hota hai, 2 is to 2 is to 1 me.",
+       "dev": "अब बचा एक लाख छिहत्तर हज़ार पाँच सौ, तीनों के कैपिटल अकाउंट्स में ट्रांसफ़र होता है, टू इज़ टू टू इज़ टू वन में।",
+       "en": "Now the ₹ 1,76,500 left is transferred to the three Capital Accounts, in 2 : 2 : 1."
+      },
+      {
+       "hi": "Dono sides ka total teen lakh chaubees hazaar paanch sau aata hai.",
+       "dev": "दोनों साइड्स का टोटल, तीन लाख चौबीस हज़ार पाँच सौ आता है।",
+       "en": "Both sides total ₹ 3,24,500."
+      },
+      {
+       "hi": "Totals equal hain, aur examiner ke 3 marks isi account par hain.",
+       "dev": "टोटल्स ईक्वल हैं, और एग्ज़ामिनर के थ्री मार्क्स इसी अकाउंट पर हैं।",
+       "en": "The totals are equal, and the examiner's 3 marks sit on this account."
+      }
+     ],
+     "board": [
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "dr6"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "dr7",
+        "dr8",
+        "dr9"
+       ],
+       "at": 0.7
+      },
+      {
+       "type": "reveal",
+       "ref": "a1",
+       "rows": [
+        "total"
+       ],
+       "mark": "3",
+       "at": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "title": "Partners' Capital Accounts",
+   "scenes": [
+    {
+     "id": "s12",
+     "title": "The credit side",
+     "say": [
+      {
+       "hi": "Ab pehle account ka har debit, ek partner ke Capital Account me credit banta hai.",
+       "dev": "अब पहले अकाउंट का हर डेबिट, एक पार्टनर के कैपिटल अकाउंट में क्रेडिट बनता है।",
+       "en": "Now every debit of the first account becomes a credit in a partner's Capital Account."
+      },
+      {
+       "hi": "Exam copy me dono sides side by side likhte hain, aur credit side par pehle opening capital, By Balance b d.",
+       "dev": "एग्ज़ाम कॉपी में दोनों साइड्स साइड बाय साइड लिखते हैं, और क्रेडिट साइड पर पहले ओपनिंग कैपिटल, बाय बैलेंस बी डी।",
+       "en": "In the exam copy both sides are written side by side, and on the credit side first the opening capital, By Balance b/d."
+      },
+      {
+       "hi": "Phir interest on capital, aur Zoya ki salary, sirf uske column me.",
+       "dev": "फिर इंटरेस्ट ऑन कैपिटल, और ज़ोया की सैलरी, सिर्फ़ उसके कॉलम में।",
+       "en": "Then interest on capital, and Zoya's salary, only in her column."
+      },
+      {
+       "hi": "Ab Kabir ka commission, solah hazaar, tap karke batao, kis cell me jaayega?",
+       "dev": "अब कबीर का कमीशन, सोलह हज़ार, टैप करके बताओ, किस सेल में जाएगा?",
+       "en": "Now Kabir's commission of sixteen thousand: tap the cell it goes in."
+      }
+     ],
+     "board": [
+      {
+       "type": "account",
+       "id": "c1",
+       "hold": true,
+       "at": 0.9,
+       "partners": [
+        "Aarav",
+        "Kabir",
+        "Zoya"
+       ],
+       "title": "Partners' Capital Accounts",
+       "period": "for the year ended 31st March, 2025",
+       "dr": [
+        [
+         "To Drawings",
+         "1,20,000",
+         "40,000",
+         "–"
+        ],
+        [
+         "To Interest on Drawings",
+         "3,300",
+         "1,200",
+         "–"
+        ],
+        [
+         "To Balance c/d",
+         "5,95,300",
+         "4,77,400",
+         "2,87,300"
+        ]
+       ],
+       "cr": [
+        [
+         "By Balance b/d",
+         "6,00,000",
+         "4,00,000",
+         "2,00,000"
+        ],
+        [
+         "By Interest on Capital",
+         "48,000",
+         "32,000",
+         "16,000"
+        ],
+        [
+         "By Salary",
+         "–",
+         "–",
+         "36,000"
+        ],
+        [
+         "By Commission",
+         "–",
+         "16,000",
+         "–"
+        ],
+        [
+         "By P&L Appropriation A/c",
+         "70,600",
+         "70,600",
+         "35,300"
+        ]
+       ],
+       "total": [
+        [
+         "7,18,600",
+         "5,18,600",
+         "2,87,300"
+        ],
+        [
+         "7,18,600",
+         "5,18,600",
+         "2,87,300"
+        ]
+       ]
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "cr0"
+       ],
+       "at": 1.75
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "cr1"
+       ],
+       "at": 2.3
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "cr2"
+       ],
+       "at": 2.7
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "cr3"
+       ],
+       "at": "ok:1.5"
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "cr4"
+       ],
+       "at": "ok:2.6"
+      }
+     ],
+     "ask": {
+      "kind": "cell",
+      "device": "where-in-grid",
+      "prompt": "Kabir's commission ₹ 16,000: which cell?",
+      "xp": 10,
+      "rows": 2,
+      "cols": 3,
+      "rowh": [
+       "Dr.",
+       "Cr."
+      ],
+      "colh": [
+       "Aarav",
+       "Kabir",
+       "Zoya"
+      ],
+      "bracket": "none",
+      "ok": [
+       2,
+       2
+      ],
+      "value": "16,000",
+      "wrong": [
+       {
+        "cell": [
+         1,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Column sahi hai, par commission se Kabir ka capital increase hota hai ya decrease, phir socho.",
+          "dev": "कॉलम सही है, पर कमीशन से कबीर का कैपिटल इंक्रीज़ होता है या डिक्रीज़, फिर सोचो।",
+          "en": "The column is right, but think again: does a commission increase or decrease Kabir's capital?"
+         }
+        ]
+       },
+       {
+        "cell": [
+         2,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Side sahi hai, par deed me commission kis partner ko milta hai, phir socho.",
+          "dev": "साइड सही है, पर डीड में कमीशन किस पार्टनर को मिलता है, फिर सोचो।",
+          "en": "The side is right, but think again: which partner gets the commission in the deed?"
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Pehle socho capital increase hota hai ya decrease, phir dekho commission kiska hai.",
+        "dev": "पहले सोचो कैपिटल इंक्रीज़ होता है या डिक्रीज़, फिर देखो कमीशन किसका है।",
+        "en": "First ask whether the capital increases or decreases, then whose commission it is."
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Sahi cell!",
+        "dev": "सही सेल!",
+        "en": "Right cell!"
+       },
+       {
+        "hi": "Commission se Kabir ka capital increase hota hai, isliye credit side, sirf Kabir ke column me.",
+        "dev": "कमीशन से कबीर का कैपिटल इंक्रीज़ होता है, इसलिए क्रेडिट साइड, सिर्फ़ कबीर के कॉलम में।",
+        "en": "The commission increases Kabir's capital, so it is on the credit side, only in Kabir's column."
+       },
+       {
+        "hi": "Aur last me profit ka share, By P and L Appropriation Account.",
+        "dev": "और लास्ट में प्रॉफ़िट का शेयर, बाय पी एंड एल अप्रोप्रिएशन अकाउंट।",
+        "en": "And last the share of profit, By P&L Appropriation Account."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s13",
+     "title": "Aarav's closing balance",
+     "say": [
+      {
+       "hi": "Ab debit side: drawings aur interest on drawings capital ko kam karte hain, isliye debit side par.",
+       "dev": "अब डेबिट साइड, ड्रॉइंग्स और इंटरेस्ट ऑन ड्रॉइंग्स कैपिटल को कम करते हैं, इसलिए डेबिट साइड पर।",
+       "en": "Now the debit side: drawings and interest on drawings reduce the capital, so they go on the debit side."
+      },
+      {
+       "hi": "Dono sides ka difference Balance c d hai, jo debit side par likhte hain.",
+       "dev": "दोनों साइड्स का डिफ़रेंस बैलेंस सी डी है, जो डेबिट साइड पर लिखते हैं।",
+       "en": "The difference of the two sides is the Balance c/d, written on the debit side."
+      },
+      {
+       "hi": "To Aarav ka Balance c d kitna hoga?",
+       "dev": "तो आरव का बैलेंस सी डी कितना होगा?",
+       "en": "So what is Aarav's Balance c/d?"
+      }
+     ],
+     "board": [
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "dr0"
+       ],
+       "at": 0.45
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "dr1"
+       ],
+       "at": 1.05
+      },
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "dr2"
+       ],
+       "at": "ans"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "Aarav's Balance c/d (₹)?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "loanint",
+        "t": "5,98,300",
+        "say": [
+         {
+          "hi": "Tumne loan ka teen hazaar interest Aarav ke capital me jod diya.",
+          "dev": "तुमने लोन का तीन हज़ार इंटरेस्ट आरव के कैपिटल में जोड़ दिया।",
+          "en": "You added the ₹ 3,000 loan interest to Aarav's capital."
+         },
+         {
+          "hi": "Wo interest kis account me credit hua tha, phir socho.",
+          "dev": "वो इंटरेस्ट किस अकाउंट में क्रेडिट हुआ था, फिर सोचो।",
+          "en": "Think again: which account was that interest credited to?"
+         }
+        ]
+       },
+       {
+        "v": "iod",
+        "t": "6,01,900",
+        "say": [
+         {
+          "hi": "Tumne interest on drawings ko Aarav ke capital me jod diya.",
+          "dev": "तुमने इंटरेस्ट ऑन ड्रॉइंग्स को आरव के कैपिटल में जोड़ दिया।",
+          "en": "You added interest on drawings to Aarav's capital."
+         },
+         {
+          "hi": "Aarav ye interest firm ko deta hai ya firm se leta hai, phir socho.",
+          "dev": "आरव ये इंटरेस्ट फ़र्म को देता है, या फ़र्म से लेता है, फिर सोचो।",
+          "en": "Think again: does Aarav pay this interest to the firm, or get it from the firm?"
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "5,95,300",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bahut badhiya!",
+          "dev": "बहुत बढ़िया!",
+          "en": "Very good!"
+         },
+         {
+          "hi": "Saat lakh atharah hazaar chhe sau me se drawings aur interest on drawings nikaalo, to paanch lakh pachaanve hazaar teen sau.",
+          "dev": "सात लाख अठारह हज़ार छह सौ में से, ड्रॉइंग्स और इंटरेस्ट ऑन ड्रॉइंग्स निकालो, तो पाँच लाख पचानवे हज़ार तीन सौ।",
+          "en": "The credit side totals ₹ 7,18,600; take out drawings and interest on drawings and you get ₹ 5,95,300."
+         },
+         {
+          "hi": "Isi tarah Kabir ka chaar lakh sattattar hazaar chaar sau, aur Zoya ka do lakh sattaasi hazaar teen sau.",
+          "dev": "इसी तरह कबीर का चार लाख सतहत्तर हज़ार चार सौ, और ज़ोया का दो लाख सत्तासी हज़ार तीन सौ।",
+          "en": "In the same way Kabir's is ₹ 4,77,400 and Zoya's ₹ 2,87,300."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Credit side ke teen rows jodo, phir debit side ke do rows nikaalo, loan ko chhue bina.",
+        "dev": "क्रेडिट साइड के तीन रोज़ जोड़ो, फिर डेबिट साइड के दो रोज़ निकालो, लोन को छुए बिना।",
+        "en": "Add Aarav's three credit rows, then take out his two debit rows, without touching the loan."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s14",
+     "title": "Totals and the check",
+     "say": [
+      {
+       "hi": "To har partner ke dono sides ke totals equal ho gaye, aur 2 marks isi account par hain.",
+       "dev": "तो हर पार्टनर के दोनों साइड्स के टोटल्स ईक्वल हो गए, और टू मार्क्स इसी अकाउंट पर हैं।",
+       "en": "So both sides total equal for each partner, and 2 marks sit on this account."
+      },
+      {
+       "hi": "Check: dono accounts tally karte hain, Appropriation Account teen lakh chaubees hazaar paanch sau par.",
+       "dev": "चेक, दोनों अकाउंट्स टैली करते हैं, अप्रोप्रिएशन अकाउंट तीन लाख चौबीस हज़ार पाँच सौ पर।",
+       "en": "Check: both accounts tally, the Appropriation Account at ₹ 3,24,500."
+      },
+      {
+       "hi": "Aur loan ka teen hazaar Aarav ke Loan Account me hai, in dono accounts me kahin nahi.",
+       "dev": "और लोन का तीन हज़ार आरव के लोन अकाउंट में है, इन दोनों अकाउंट्स में कहीं नहीं।",
+       "en": "And the ₹ 3,000 on the loan is in Aarav's Loan Account, nowhere in these two accounts."
+      },
+      {
+       "hi": "Ab pehla guess check karo: loan interest na hota, to Zoya ko paintees hazaar aath sau sattar milte.",
+       "dev": "अब पहला गेस चेक करो, लोन इंटरेस्ट ना होता, तो ज़ोया को पैंतीस हज़ार आठ सौ सत्तर मिलते।",
+       "en": "Now check your first guess: without the loan interest, Zoya would get ₹ 35,870."
+      },
+      {
+       "hi": "Zoya ka loan se koi lena-dena nahi, phir bhi use paanch sau sattar kam mile!",
+       "dev": "ज़ोया का लोन से कोई लेना-देना नहीं, फिर भी उसे पाँच सौ सत्तर कम मिले!",
+       "en": "Zoya has nothing to do with the loan, and still she gets ₹ 570 less!"
+      }
+     ],
+     "board": [
+      {
+       "type": "reveal",
+       "ref": "c1",
+       "rows": [
+        "total"
+       ],
+       "mark": "2",
+       "at": 0.45
+      },
+      {
+       "type": "write",
+       "text": "Checks: both accounts tally (Appropriation A/c ₹ 3,24,500).",
+       "color": "green",
+       "at": 1.6,
+       "wrap": true
+      },
+      {
+       "type": "write",
+       "text": "Loan interest ₹ 3,000 is in Aarav's Loan A/c.",
+       "color": "green",
+       "at": 2.55,
+       "wrap": true
+      },
+      {
+       "type": "write",
+       "text": "Your guess, checked: without the loan interest Zoya gets ₹ 35,870; with it ₹ 35,300.",
+       "color": "green",
+       "at": 3.45,
+       "wrap": true
+      },
+      {
+       "type": "write",
+       "text": "The loan cost her ₹ 570.",
+       "color": "green",
+       "at": 4.6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Deed silent on a loan: 6% p.a., a charge",
+  "Charge first, then the Appropriation A/c",
+  "Loan interest: Loan A/c, not Capital A/c"
+ ],
+ "words": [
+  [
+   "Partnership deed",
+   "The written agreement among the partners.",
+   "Here it gives rates for capital and drawings, a salary, a commission and the ratio."
+  ],
+  [
+   "Is silent",
+   "Says nothing about it.",
+   "The deed says nothing about interest on Aarav's loan."
+  ],
+  [
+   "Fluctuating capital",
+   "Every item of a partner goes into one Capital Account, so the capital changes each year.",
+   "Interest, salary, drawings and profit all go to each partner's Capital Account."
+  ],
+  [
+   "Charge against profit",
+   "An expense the firm must pay whether there is profit or not.",
+   "It is deducted before the profit is divided."
+  ],
+  [
+   "Appropriation of profit",
+   "A division of profit among the partners.",
+   "Interest on capital, salary, commission and the shares are appropriations."
+  ],
+  [
+   "Drawings",
+   "Money a partner takes out of the firm for personal use.",
+   "Aarav takes ₹ 10,000 every month; Kabir takes ₹ 40,000 once."
+  ],
+  [
+   "Average period",
+   "The average time for which the drawings stay out of the firm in the year.",
+   "Interest on Aarav's drawings is charged for this period."
+  ],
+  [
+   "Balance c/d",
+   "Balance carried down: the closing figure that makes both sides equal.",
+   "Each partner's closing capital on 31st March, 2025."
+  ],
+  [
+   "p.a.",
+   "Per annum: for one full year.",
+   "8% p.a. on capital means 8% of the capital for the whole year."
+  ]
+ ],
+ "end": {
+  "title": "One charge decided two accounts",
+  "card": "Next: a partner's loan at dissolution",
+  "say": [
+   {
+    "hi": "Dekha, ek chhupa hua charge, aur usne net profit, commission aur har share badal diya.",
+    "dev": "देखा, एक छुपा हुआ चार्ज, और उसने नेट प्रॉफ़िट, कमीशन और हर शेयर बदल दिया।",
+    "en": "You saw it: one hidden charge, and it changed the net profit, the commission and every share."
+   },
+   {
+    "hi": "Yaad rakho: deed loan par silent ho, to 6% per annum, aur wo ek charge hai.",
+    "dev": "याद रखो, डीड लोन पर साइलेंट हो, तो सिक्स परसेंट पर ऐनम, और वो एक चार्ज है।",
+    "en": "Remember: if the deed is silent on a loan, it is 6% per annum, and it is a charge."
+   },
+   {
+    "hi": "Charge pehle deduct hota hai, phir Appropriation Account khulta hai.",
+    "dev": "चार्ज पहले डिडक्ट होता है, फिर अप्रोप्रिएशन अकाउंट खुलता है।",
+    "en": "The charge comes off first, then the Appropriation Account opens."
+   },
+   {
+    "hi": "Aur loan ka interest Loan Account me jaata hai, Capital Account me nahi.",
+    "dev": "और लोन का इंटरेस्ट लोन अकाउंट में जाता है, कैपिटल अकाउंट में नहीं।",
+    "en": "And loan interest goes to the Loan Account, not the Capital Account."
+   },
+   {
+    "hi": "Ye Loan Account dissolution me phir milega, jab firm band hoti hai, aur wahan partner ka loan capital se pehle chukaya jaata hai.",
+    "dev": "ये लोन अकाउंट डिसॉल्यूशन में फिर मिलेगा, जब फ़र्म बंद होती है, और वहाँ पार्टनर का लोन कैपिटल से पहले चुकाया जाता है।",
+    "en": "You will meet this Loan Account again at dissolution, when a firm is closed, and there a partner's loan is paid before capital."
+   }
+  ],
+  "remember_at": [
+   1.5,
+   2.5,
+   3.5
+  ],
+  "card_at": 4.3
+ }
+}

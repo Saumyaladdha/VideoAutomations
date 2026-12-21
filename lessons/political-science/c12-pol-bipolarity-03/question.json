@@ -1,0 +1,56 @@
+{
+ "id": "c12-pol-bipolarity-03",
+ "class": 12,
+ "subject": "Political Science",
+ "chapter": "The End of Bipolarity",
+ "chapter_n": 1,
+ "marks": 6,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/cbqs.md, section 'Chapter 1: The End of Bipolarity' (page images: data/sme-cbq/pages/all-subjects/p135.png to p138.png; p139 to p142 repeat it)",
+ "qno": "Q6",
+ "pages": [
+  137,
+  138
+ ],
+ "type": "Long-Answer Question (6 marks: 'Examine any three reasons')",
+ "pattern": "conceptual-reasoning",
+ "format": "points",
+ "why_picked": "The 6-mark long answer is 24 of the paper's 80 marks, and India-Russia relations is the third most asked topic of the chapter. It is the subject's longest copy: opening line, three headed paragraphs, closing line.",
+ "challenge": "Hard to show on purpose: 184 words of prose on a phone board. The bodies of the three points are 241, 299 and 294 characters against a point block of 200 and a plain line of 44, so each point must be split over a point and wrapped lines, with its 2 marks on the last line. There is no figure, no number to work out and no case to tap: 4 to 6 asks must come from choosing headings, sorting facts under them ('India benefits' or 'Russia benefits') and catching 'after the disintegration' and 'any three' in the question.",
+ "question": {
+  "text": "Examine any three reasons for the friendly and cooperative relations between India and Russia after the disintegration of the Soviet Union."
+ },
+ "text": "Examine any three reasons for the friendly and cooperative relations between India and Russia after the disintegration of the Soviet Union.",
+ "model_answer": [
+  {
+   "line": "**Ans.** India has maintained good relations with all the post-communist countries, but its strongest relations are with Russia. The main reasons are:"
+  },
+  {
+   "line": "**1.** **Shared vision of a multipolar world:** Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation, every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.",
+   "n": "1.",
+   "head": "Shared vision of a multipolar world",
+   "text": "Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation, every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.",
+   "mark": "2"
+  },
+  {
+   "line": "**2.** **Strategic and political cooperation:** More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001. India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism, access to Central Asia and balancing its relations with China.",
+   "n": "2.",
+   "head": "Strategic and political cooperation",
+   "text": "More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001. India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism, access to Central Asia and balancing its relations with China.",
+   "mark": "2"
+  },
+  {
+   "line": "**3.** **Cooperation in defence, energy and science:** Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia. Russia is important for India’s oil needs and nuclear energy plans, and it helped India’s space industry by giving the cryogenic rocket when India needed it.",
+   "n": "3.",
+   "head": "Cooperation in defence, energy and science",
+   "text": "Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia. Russia is important for India’s oil needs and nuclear energy plans, and it helped India’s space industry by giving the cryogenic rocket when India needed it.",
+   "mark": "2"
+  },
+  {
+   "line": "Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/political-science.json"
+}

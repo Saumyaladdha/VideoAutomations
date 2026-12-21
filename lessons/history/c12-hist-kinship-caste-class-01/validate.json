@@ -1,0 +1,38 @@
+{
+ "lesson": "c12-hist-kinship-caste-class-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s01a",
+   "two"
+  ],
+  [
+   "s01b",
+   "catch"
+  ],
+  [
+   "s03",
+   "sort"
+  ],
+  [
+   "s05",
+   "mcq"
+  ],
+  [
+   "s06",
+   "pick"
+  ],
+  [
+   "s09",
+   "mcq"
+  ],
+  [
+   "s11",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:two A:catch T T A:sort T T A:mcq A:pick T T T A:mcq T A:mcq",
+ "speech_minutes": 10.4,
+ "clips": 41
+}

@@ -1,0 +1,563 @@
+{
+ "id": "c12-lens-real-double-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "topic": "Lens formula and magnification",
+ "title": "Convex lens: real image, 2×",
+ "marks": 3,
+ "source": {
+  "label": "Practice question"
+ },
+ "style": {
+  "hook": "examiner",
+  "opening": "given-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "what-if-challenge"
+ },
+ "question": {
+  "text": "A [[lens|convex lens]] has a [[f|focal length of 20 cm]]. [[u|Where should an object be placed]] in front of it so that the lens forms a [[img|real image twice the size]] of the object? [[v|Where is the image formed]]?"
+ },
+ "hook": {
+  "title": "Practice · Class 12 · Ray Optics · 3 marks",
+  "text": "Three marks, and one sign decides two of them. Can you spot which one?"
+ },
+ "intro": [
+  {
+   "hi": "Teen marks ka lens question hai, aur examiner har line ke marks alag deta hai.",
+   "dev": "तीन मार्क्स का लेंस क्वेश्चन है, और एग्ज़ामिनर हर लाइन के मार्क्स अलग देता है।",
+   "en": "This is a three-mark lens question, and the examiner gives marks for each line separately."
+  },
+  {
+   "hi": "Par in teen me se do marks sirf ek sign par tike hain, to chalo use pakadte hain.",
+   "dev": "पर इन तीन में से दो मार्क्स, सिर्फ़ एक साइन पर टिके हैं, तो चलो उसे पकड़ते हैं।",
+   "en": "But two of those three marks rest on a single sign, so let's catch it."
+  }
+ ],
+ "figures": {
+  "lens": "<svg viewBox=\"0 0 400 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A convex lens on its principal axis with F and 2F marked on both sides\"><g data-p=\"base\" data-on><path class=\"ln thin\" d=\"M8 72H392\"/><path class=\"fill2\" d=\"M160 28Q184 72 160 116Q136 72 160 28Z\"/></g><g data-p=\"fpts\"><path class=\"ln thin\" d=\"M24 67V77\"/><text class=\"lb sm\" x=\"24\" y=\"93\" text-anchor=\"middle\">2F</text><path class=\"ln thin\" d=\"M92 67V77\"/><text class=\"lb sm\" x=\"92\" y=\"93\" text-anchor=\"middle\">F</text><path class=\"ln thin\" d=\"M228 67V77\"/><text class=\"lb sm\" x=\"228\" y=\"93\" text-anchor=\"middle\">F</text><path class=\"ln thin\" d=\"M296 67V77\"/><text class=\"lb sm\" x=\"296\" y=\"93\" text-anchor=\"middle\">2F</text></g><g data-p=\"obj\"><path class=\"ln dr\" pathLength=\"1\" d=\"M58 72V44.8M52.5 53.3L58 44.8L63.5 53.3\"/><text class=\"lb sm g\" x=\"12\" y=\"35.8\">object at 30 cm</text></g><g data-p=\"img\"><path class=\"ln good dr\" pathLength=\"1\" d=\"M364 72V126.4M358.5 117.9L364 126.4L369.5 117.9\"/><text class=\"lb sm g\" x=\"352\" y=\"114\" text-anchor=\"end\">image at 60 cm</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "given",
+   "title": "Given and To find",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Read the question",
+     "say": [
+      {
+       "hi": "Chalo, saath me dekhte hain ki question kya de raha hai, aur kya maang raha hai.",
+       "dev": "चलो, साथ में देखते हैं कि क्वेश्चन क्या दे रहा है, और क्या माँग रहा है।",
+       "en": "Come, let's see together what the question gives and what it asks for."
+      },
+      {
+       "hi": "Convex lens hai, focal length 20 cm, aur image real chahiye, object se double size ki.",
+       "dev": "कॉन्वेक्स लेंस है, फ़ोकल लेंथ ट्वेंटी सेंटीमीटर, और इमेज रियल चाहिए, ऑब्जेक्ट से डबल साइज़ की।",
+       "en": "It is a convex lens of focal length 20 cm, and the image must be real and twice the size of the object."
+      },
+      {
+       "hi": "Poocha hai ki object kahan rakhein, aur image kahan banegi.",
+       "dev": "पूछा है कि ऑब्जेक्ट कहाँ रखें, और इमेज कहाँ बनेगी।",
+       "en": "It asks where to place the object, and where the image forms."
+      },
+      {
+       "hi": "To copy me sabse pehle Given aur To find likho: f plus 20 cm, image real aur double, aur nikalna hai u aur v.",
+       "dev": "तो कॉपी में सबसे पहले, गिवन और टू फ़ाइंड लिखो, एफ़ प्लस ट्वेंटी सेंटीमीटर, इमेज रियल और डबल, और निकालना है यू और वी।",
+       "en": "So first write Given and To find in your copy: f is plus 20 cm, the image is real and double, and we need u and v."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 1.08,
+       "type": "mark",
+       "target": "lens",
+       "style": "underline"
+      },
+      {
+       "at": 1.3,
+       "type": "mark",
+       "target": "f",
+       "style": "underline"
+      },
+      {
+       "at": 1.6,
+       "type": "mark",
+       "target": "img",
+       "style": "underline"
+      },
+      {
+       "at": 2.3,
+       "type": "mark",
+       "target": "u",
+       "style": "highlight"
+      },
+      {
+       "at": 2.75,
+       "type": "mark",
+       "target": "v",
+       "style": "highlight"
+      },
+      {
+       "at": 3.3,
+       "type": "given",
+       "given": [
+        "convex lens",
+        "f = +20 cm",
+        "real image, 2× size"
+       ],
+       "asked": [
+        "object distance u",
+        "image distance v"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Guess first",
+     "say": [
+      {
+       "hi": "Calculation se pehle ek guess karo.",
+       "dev": "कैलकुलेशन से पहले, एक गेस करो।",
+       "en": "Before calculating, make a guess."
+      },
+      {
+       "hi": "Ek hint: real image tabhi banti hai jab object F se door ho, yaani lens se 20 cm se zyada.",
+       "dev": "एक हिंट, रियल इमेज तभी बनती है, जब ऑब्जेक्ट एफ़ से दूर हो, यानी लेंस से ट्वेंटी सेंटीमीटर से ज़्यादा।",
+       "en": "One hint: a real image forms only when the object is beyond F, that is, more than 20 cm from the lens."
+      },
+      {
+       "hi": "To batao, object lens se kitni door rakha hoga?",
+       "dev": "तो बताओ, ऑब्जेक्ट लेंस से कितनी दूर रखा होगा?",
+       "en": "So tell me, how far from the lens is the object placed?"
+      }
+     ],
+     "board": [],
+     "ask": {
+      "kind": "estimate",
+      "device": "estimate-first",
+      "prompt": "Guess first: how far from the lens is the object?",
+      "xp": 10,
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "cm",
+      "answer": 30,
+      "close": 5,
+      "start": 0,
+      "ok_say": [
+       {
+        "hi": "Theek hai, guess lock ho gaya!",
+        "dev": "ठीक है, गेस लॉक हो गया!",
+        "en": "All right, your guess is locked!"
+       },
+       {
+        "hi": "Ab calculation se u nikalte hain, phir ise tumhare guess se milayenge.",
+        "dev": "अब कैलकुलेशन से यू निकालते हैं, फिर इसे तुम्हारे गेस से मिलाएँगे।",
+        "en": "Now we find u by calculation, then we will compare it with your guess."
+       }
+      ],
+      "far_say": [
+       {
+        "hi": "Guess lock ho gaya, koi baat nahi!",
+        "dev": "गेस लॉक हो गया, कोई बात नहीं!",
+        "en": "Your guess is locked, no problem!"
+       },
+       {
+        "hi": "Object asal me kahan hona chahiye, ye calculation batayegi, phir guess se milayenge.",
+        "dev": "ऑब्जेक्ट असल में कहाँ होना चाहिए, ये कैलकुलेशन बताएगी, फिर गेस से मिलाएँगे।",
+        "en": "The calculation will tell us where the object must really be, then we will compare it with the guess."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "title": "The sign of m",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Plus or minus?",
+     "say": [
+      {
+       "hi": "Ab magnification m dekho: image double size ki hai, to m ki value 2 hai.",
+       "dev": "अब मैग्निफ़िकेशन एम देखो, इमेज डबल साइज़ की है, तो एम की वैल्यू टू है।",
+       "en": "Now look at the magnification m: the image is double the size, so the value of m is 2."
+      },
+      {
+       "hi": "Par m ke saath sign bhi lagta hai: upright image ke liye plus, inverted image ke liye minus.",
+       "dev": "पर एम के साथ साइन भी लगता है, अपराइट इमेज के लिए प्लस, इनवर्टेड इमेज के लिए माइनस।",
+       "en": "But m also carries a sign: plus for an upright image, minus for an inverted image."
+      },
+      {
+       "hi": "Yahan image real hai, to m plus 2 likhoge ya minus 2, aur kitne sure ho?",
+       "dev": "यहाँ इमेज रियल है, तो एम प्लस टू लिखोगे, या माइनस टू, और कितने श्योर हो?",
+       "en": "Here the image is real, so will you write m as plus 2 or minus 2, and how sure are you?"
+      }
+     ],
+     "board": [
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "Real image is inverted, so m = −2",
+       "color": "green",
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "device": "units-or-sign",
+      "prompt": "The image is real. What do you write for m?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "plus",
+        "t": "m = +2",
+        "say": [
+         {
+          "hi": "Plus sign ka matlab hai upright image, par real image screen par kaisi banti hai?",
+          "dev": "प्लस साइन का मतलब है अपराइट इमेज, पर रियल इमेज स्क्रीन पर कैसी बनती है?",
+          "en": "A plus sign means an upright image, but how does a real image appear on a screen?"
+         },
+         {
+          "hi": "Phir socho.",
+          "dev": "फिर सोचो।",
+          "en": "Think again."
+         }
+        ]
+       },
+       {
+        "v": "minus",
+        "t": "m = −2",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Exactly right!"
+         },
+         {
+          "hi": "Real image hamesha inverted hoti hai, isliye m equal to minus 2, aur is sign ka half mark pakka.",
+          "dev": "रियल इमेज हमेशा इनवर्टेड होती है, इसलिए एम इक्वल टू माइनस टू, और इस साइन का हाफ़ मार्क पक्का।",
+          "en": "A real image is always inverted, so m equals minus 2, and the half mark for this sign is secure."
+         }
+        ]
+       }
+      ],
+      "sure_say": [
+       {
+        "hi": "Confidence achha hai, par isi sign par sabse zyada marks kat-te hain.",
+        "dev": "कॉन्फ़िडेंस अच्छा है, पर इसी साइन पर सबसे ज़्यादा मार्क्स कटते हैं।",
+        "en": "Confidence is good, but this very sign is where most marks are lost."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "formula",
+   "title": "Lens formula",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Formula and values",
+     "say": [
+      {
+       "hi": "To lens ke liye m equal to v by u hota hai, isliye v equal to minus 2u.",
+       "dev": "तो लेंस के लिए, एम इक्वल टू वी बाय यू होता है, इसलिए वी इक्वल टू माइनस टू यू।",
+       "en": "For a lens, m equals v by u, so v equals minus 2u."
+      },
+      {
+       "hi": "Lens hai, to lens formula lagega: 1 by v minus 1 by u equal to 1 by f.",
+       "dev": "लेंस है, तो लेंस फ़ॉर्मूला लगेगा, वन बाय वी, माइनस वन बाय यू, इक्वल टू वन बाय एफ़।",
+       "en": "It is a lens, so the lens formula applies: 1 by v minus 1 by u equals 1 by f."
+      },
+      {
+       "hi": "Ab isme v ke liye minus 2u rakho, aur f ke liye plus 20.",
+       "dev": "अब इसमें वी के लिए माइनस टू यू रखो, और एफ़ के लिए प्लस ट्वेंटी।",
+       "en": "Now put minus 2u for v, and plus 20 for f."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "lens",
+       "size": "s"
+      },
+      {
+       "at": 0.35,
+       "type": "write",
+       "text": "m = {v/u}, so v = −2u",
+       "color": "blue",
+       "eq": true,
+       "mark": "½"
+      },
+      {
+       "at": 1.4,
+       "type": "write",
+       "text": "Lens formula: {1/v} − {1/u} = {1/f}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 2.35,
+       "type": "write",
+       "text": "{1/−2u} − {1/u} = {1/20}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 2.8,
+       "type": "show",
+       "ids": [
+        "fpts"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "title": "Solve for u",
+     "say": [
+      {
+       "hi": "To dono fractions ka denominator 2u banao, to doosra fraction 2 by 2u ho gaya.",
+       "dev": "तो दोनों फ़्रैक्शन्स का डिनॉमिनेटर टू यू बनाओ, तो दूसरा फ़्रैक्शन, टू बाय टू यू हो गया।",
+       "en": "Make the denominator of both fractions 2u, so the second fraction becomes 2 by 2u."
+      },
+      {
+       "hi": "Dono ko add karo, to minus 3 by 2u equal to 1 by 20.",
+       "dev": "दोनों को ऐड करो, तो माइनस थ्री बाय टू यू, इक्वल टू वन बाय ट्वेंटी।",
+       "en": "Add the two, and minus 3 by 2u equals 1 by 20."
+      },
+      {
+       "hi": "Ab cross-multiply karke batao, u kitna aaya?",
+       "dev": "अब क्रॉस मल्टिप्लाई करके बताओ, यू कितना आया?",
+       "en": "Now cross-multiply and tell me, what does u come to?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.55,
+       "type": "write",
+       "text": "−{1/2u} − {2/2u} = {1/20}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 1.4,
+       "type": "write",
+       "text": "−{3/2u} = {1/20}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "2u = −60, so u = −30 cm",
+       "color": "green",
+       "eq": true,
+       "mark": "1"
+      },
+      {
+       "at": "ok:2.45",
+       "type": "show",
+       "ids": [
+        "obj"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "Cross-multiply: what is u?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "m2",
+        "t": "−10 cm",
+        "say": [
+         {
+          "hi": "Ye tab aata jab v equal to plus 2u rakhte, par copy me v minus 2u hai.",
+          "dev": "ये तब आता, जब वी इक्वल टू प्लस टू यू रखते, पर कॉपी में वी माइनस टू यू है।",
+          "en": "You would get this with v equal to plus 2u, but the copy has v as minus 2u."
+         },
+         {
+          "hi": "Last line se dobara cross-multiply karo, phir socho.",
+          "dev": "लास्ट लाइन से दोबारा क्रॉस मल्टिप्लाई करो, फिर सोचो।",
+          "en": "Cross-multiply again from the last line, then think again."
+         }
+        ]
+       },
+       {
+        "v": "nosign",
+        "t": "+30 cm",
+        "say": [
+         {
+          "hi": "Last line ke left side par ek minus sign tha, cross-multiply me wo kahan gaya?",
+          "dev": "लास्ट लाइन के लेफ़्ट साइड पर एक माइनस साइन था, क्रॉस मल्टिप्लाई में वो कहाँ गया?",
+          "en": "There was a minus sign on the left side of the last line; where did it go when you cross-multiplied?"
+         },
+         {
+          "hi": "Sign ke saath phir socho.",
+          "dev": "साइन के साथ फिर सोचो।",
+          "en": "Think again, with the sign."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "−30 cm",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Yahi to chahiye tha!",
+          "dev": "यही तो चाहिए था!",
+          "en": "That is exactly what we needed!"
+         },
+         {
+          "hi": "2u equal to minus 60, isliye u equal to minus 30 cm, aur ye poore ek mark ki line hai.",
+          "dev": "टू यू इक्वल टू माइनस सिक्स्टी, इसलिए यू इक्वल टू माइनस थर्टी सेंटीमीटर, और ये पूरे एक मार्क की लाइन है।",
+          "en": "2u equals minus 60, so u equals minus 30 cm, and this line carries one full mark."
+         },
+         {
+          "hi": "Ab apna guess milao: object lens se 30 cm door hai, F aur 2F ke beech.",
+          "dev": "अब अपना गेस मिलाओ, ऑब्जेक्ट लेंस से थर्टी सेंटीमीटर दूर है, एफ़ और टू एफ़ के बीच।",
+          "en": "Now compare your guess: the object is 30 cm from the lens, between F and 2F."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "The answer",
+     "say": [
+      {
+       "hi": "Ab v nikalo: v equal to minus 2u, yaani minus 2 into minus 30, to plus 60 cm.",
+       "dev": "अब वी निकालो, वी इक्वल टू माइनस टू यू, यानी माइनस टू इनटू माइनस थर्टी, तो प्लस सिक्स्टी सेंटीमीटर।",
+       "en": "Now find v: v equals minus 2u, that is minus 2 times minus 30, so plus 60 cm."
+      },
+      {
+       "hi": "Minus u ka matlab object lens ke saamne hai, aur plus v ka matlab image lens ke peeche.",
+       "dev": "माइनस यू का मतलब, ऑब्जेक्ट लेंस के सामने है, और प्लस वी का मतलब, इमेज लेंस के पीछे।",
+       "en": "Minus u means the object is in front of the lens, and plus v means the image is behind the lens."
+      },
+      {
+       "hi": "To last me answer sentence me likho: object lens ke saamne 30 cm par, aur image peeche 60 cm par, real, inverted aur double size ki.",
+       "dev": "तो लास्ट में आंसर सेंटेंस में लिखो, ऑब्जेक्ट लेंस के सामने थर्टी सेंटीमीटर पर, और इमेज पीछे सिक्स्टी सेंटीमीटर पर, रियल, इनवर्टेड और डबल साइज़ की।",
+       "en": "So finish by writing the answer as a sentence: the object 30 cm in front of the lens, and the image 60 cm behind it, real, inverted and double the size."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "The answer"
+      },
+      {
+       "at": 0.35,
+       "type": "write",
+       "text": "v = −2u = +60 cm",
+       "color": "green",
+       "eq": true,
+       "mark": "½"
+      },
+      {
+       "at": 0.9,
+       "type": "show",
+       "ids": [
+        "img"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "text": "Object: 30 cm in front of the lens",
+       "color": "green",
+       "size": "sm"
+      },
+      {
+       "at": 2.6,
+       "type": "write",
+       "text": "Image: 60 cm behind, real, inverted, 2×",
+       "color": "green",
+       "size": "sm",
+       "mark": "½"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Real image ⇒ inverted ⇒ m is negative",
+  "Lens: m = {v/u} and {1/v} − {1/u} = {1/f}",
+  "End with a sentence: where, what kind"
+ ],
+ "words": [
+  [
+   "focal length",
+   "The distance from the lens to its principal focus F.",
+   "Here f = +20 cm, positive because the lens is convex."
+  ],
+  [
+   "magnification",
+   "Image height divided by object height. It carries a sign.",
+   "Here its size is 2; its sign is yours to decide."
+  ],
+  [
+   "real image",
+   "An image formed where the light rays actually meet, so it can be caught on a screen.",
+   "Here the lens must form a real image."
+  ]
+ ],
+ "end": {
+  "title": "Three marks, one sign",
+  "say": [
+   {
+    "hi": "To teeno marks copy par aa gaye.",
+    "dev": "तो तीनों मार्क्स कॉपी पर आ गए।",
+    "en": "So all three marks are on the copy."
+   },
+   {
+    "hi": "Yaad rakhna, real image inverted hoti hai, isliye m minus.",
+    "dev": "याद रखना, रियल इमेज इनवर्टेड होती है, इसलिए एम माइनस।",
+    "en": "Remember, a real image is inverted, so m is negative."
+   },
+   {
+    "hi": "Lens me m equal to v by u, aur formula 1 by v minus 1 by u equal to 1 by f.",
+    "dev": "लेंस में एम इक्वल टू वी बाय यू, और फ़ॉर्मूला, वन बाय वी, माइनस वन बाय यू, इक्वल टू वन बाय एफ़।",
+    "en": "For a lens m equals v by u, and the formula is 1 by v minus 1 by u equals 1 by f."
+   },
+   {
+    "hi": "Aur answer ko hamesha ek sentence me khatam karo: kahan, aur kaisi image.",
+    "dev": "और आंसर को हमेशा एक सेंटेंस में ख़त्म करो, कहाँ, और कैसी इमेज।",
+    "en": "And always finish the answer with a sentence: where, and what kind of image."
+   },
+   {
+    "hi": "Ab khud try karo: image virtual, yaani upright, aur double size ki chahiye, to object kahan rakhoge?",
+    "dev": "अब ख़ुद ट्राई करो, इमेज वर्चुअल, यानी अपराइट, और डबल साइज़ की चाहिए, तो ऑब्जेक्ट कहाँ रखोगे?",
+    "en": "Now try it yourself: if the image must be virtual, that is upright, and double the size, where will you place the object?"
+   }
+  ],
+  "remember_at": [
+   1.3,
+   2.2,
+   3.3
+  ],
+  "card": "Try: virtual image, 2×. Where is the object?",
+  "card_at": 4.3
+ }
+}

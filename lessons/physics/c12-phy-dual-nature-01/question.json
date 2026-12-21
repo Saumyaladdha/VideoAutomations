@@ -1,0 +1,83 @@
+{
+ "id": "c12-phy-dual-nature-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Dual Nature of Radiation and Matter",
+ "chapter_n": 11,
+ "marks": 4,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/physics.md (page images: data/sme-cbq/pages/physics/p001.png to p057.png)",
+ "qno": "Q5",
+ "pages": [
+  43,
+  44
+ ],
+ "type": "Case-based study",
+ "pattern": "situation-application",
+ "format": "case",
+ "why_picked": "The Section D type (a passage with four 1-mark MCQs) on a real device; one sub-part is a numerical with powers of ten, one reads a graph, two are reasons, so one lesson shows every kind of sub-part",
+ "challenge": "The question card is long: a passage, four stems and sixteen options. It needs a scene of its own and one short copy per sub-part, each ending 'Answer: (B)' with the option's text. Sub-part (ii) needs a graph of V_0 against ν that is computed, not sketched: slope triangle h/e, intercept ν_0 on the frequency axis, intercept −φ_0/e below it. Sub-part (i) is one stacked fraction of two powers of ten and mixes eV with J (2.14 × 1.6 × 10^{−19}). The bank's line of sub-part (i) has three '=' on one line and must be split into one operation per line.",
+ "question": {
+  "source": {
+   "title": "Case-based study",
+   "text": "Automatic street lights use a photocell. Its cathode is coated with caesium, of work function 2.14 eV. In daylight, photoelectrons from the cathode keep a relay switched so that the lamps stay off. At dusk the current drops and the lamps switch on. Take h = 6.63 × 10^{−34} J s and 1 eV = 1.6 × 10^{−19} J."
+  },
+  "text": "Read the passage and answer the questions that follow.",
+  "parts": [
+   "(i) The threshold frequency of caesium is about:\n(A) 2.6 × 10^{14} Hz   (B) 5.2 × 10^{14} Hz   (C) 7.8 × 10^{14} Hz   (D) 1.0 × 10^{15} Hz",
+   "(ii) A graph of stopping potential against frequency for this cell is a straight line whose slope equals:\n(A) h   (B) e/h   (C) h/e   (D) φ_{0}/e",
+   "(iii) When the daylight becomes brighter at the same frequency:\n(A) the stopping potential increases   (B) the saturation current increases   (C) the threshold frequency decreases   (D) nothing changes",
+   "(iv) If only light of wavelength 700 nm (photon energy ≈ 1.77 eV) falls on the cell:\n(A) electrons are emitted with 0.37 eV   (B) electrons are emitted with 1.77 eV   (C) no electrons are emitted   (D) electrons are emitted only if the light is bright"
+  ]
+ },
+ "text": "Read the passage and answer the questions that follow.",
+ "model_answer": [
+  {
+   "line": "**(i)**"
+  },
+  {
+   "line": "ν_{0} = {φ_{0}/h} = {2.14 × 1.6 × 10^{−19}/6.63 × 10^{−34}} = {3.42 × 10^{−19}/6.63 × 10^{−34}}"
+  },
+  {
+   "line": "ν_{0} ≈ 5.2 × 10^{14} Hz"
+  },
+  {
+   "line": "**Answer: (B)**",
+   "mark": "1"
+  },
+  {
+   "line": "**(ii)** From Einstein's equation:"
+  },
+  {
+   "line": "eV_0 = hν − φ_{0}"
+  },
+  {
+   "line": "V_0 = ({h/e})ν − {φ_{0}/e}"
+  },
+  {
+   "line": "This is a straight line (y = mx + c) with slope h/e."
+  },
+  {
+   "line": "[Figure in the bank] Graph of V_0 (vertical axis) against ν (horizontal axis): a straight line that crosses the ν-axis at ν_{0}; a small triangle on the line labelled 'slope = h/e'; the line continued dashed below the axis to the intercept −φ_{0}/e on the V_0 axis.",
+   "figure": "v0-nu-graph"
+  },
+  {
+   "line": "**Answer: (C)**",
+   "mark": "1"
+  },
+  {
+   "line": "**(iii)** Brighter light means more photons per second, so more photoelectrons and a larger saturation current. V_0 and ν_{0} do not depend on intensity. **Answer: (B)**",
+   "mark": "1"
+  },
+  {
+   "line": "**(iv)** 1.77 eV < 2.14 eV, so no photon has enough energy to free an electron, however bright the light. **Answer: (C)**",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "v0-nu-graph: stopping potential V_0 against frequency ν for caesium. An SVG computed in Python from the real numbers: line V_0 = (h/e)ν − φ_0/e with h/e = 4.14 × 10^{−15} V s, crossing the ν-axis at ν_0 = 5.2 × 10^{14} Hz and meeting the V_0 axis at −2.14 V (dashed below the axis). Parts to reveal in order: axes, line, ν_0, slope triangle, intercept. The bank's own figure is on page 44; NCERT's printed version is Figure 11.5 (python3 pipeline/tools/ncert.py figures PHY12L 11), for reference only.",
+  "Optional for the passage: a block sketch of the photocell and relay (light, cathode, anode, relay, lamp). Not in the bank."
+ ],
+ "input_file": "data/picks/physics.json"
+}

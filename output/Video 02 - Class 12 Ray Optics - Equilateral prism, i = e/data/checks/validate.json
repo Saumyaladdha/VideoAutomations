@@ -1,0 +1,26 @@
+{
+ "lesson": "c12-prism-min-deviation-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s04",
+   "sort"
+  ],
+  [
+   "s05",
+   "mcq"
+  ],
+  [
+   "s06",
+   "tiles"
+  ],
+  [
+   "s07",
+   "aim"
+  ]
+ ],
+ "pattern": "T T T A:sort A:mcq A:tiles A:aim T",
+ "speech_minutes": 5.1,
+ "clips": 23
+}

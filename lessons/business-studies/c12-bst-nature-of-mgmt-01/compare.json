@@ -1,0 +1,14 @@
+{
+ "lesson": "c12-bst-nature-of-mgmt-01",
+ "chapter": "Nature and Significance of Management",
+ "compared_with": [
+  "c12-bst-nature-of-mgmt-02",
+  "c12-bst-nature-of-mgmt-03"
+ ],
+ "pattern": "A:two T T A:catch A:mcq T",
+ "errors": [],
+ "warnings": [
+  "variety: s01: device \"predict-then-see\" does not usually suit a two ask (suits mcq, pick, slider, estimate)",
+  "variety: two asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
+ ]
+}

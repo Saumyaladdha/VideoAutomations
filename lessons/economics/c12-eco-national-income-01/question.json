@@ -1,0 +1,49 @@
+{
+ "id": "c12-eco-national-income-01",
+ "class": 12,
+ "subject": "Economics",
+ "chapter": "National Income and Related Aggregates",
+ "chapter_n": 1,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/economics.md (page images: data/sme-cbq/pages/economics/p001.png to p004.png)",
+ "qno": "Q2",
+ "pages": [
+  1,
+  2
+ ],
+ "type": "Assertion–Reason (1 mark)",
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "why_picked": "The commonest 1-mark reasoning item in Economics (misconception-check is 11.1% of the past-year questions, 146 of 197 at 1 mark): two statements to judge, with one word of the Assertion flipped (non-durable for durable).",
+ "challenge": "A statement-based question with almost nothing to draw: two long statements (141 and 137 characters with their labels) and four options of up to 111 characters must sit on a phone card; the answer line carries the option's full text (59 characters, so it needs a wrapped line); the bank prints the answer first, but the board must hold it back until the student has judged A and R; there is no Link step because A is false; all of it in about 100 seconds for 1 mark.",
+ "question": {
+  "text": "Read the following statements: Assertion (A) and Reason (R). Choose the correct option from those given below:\nAssertion (A) : Goods such as cars, refrigerators etc. are non-durable in nature, regardless of whether they are used by households or firms.\nReason (R) : Consumer durable goods and capital goods have a common feature of durability, even though they may have different end users.",
+  "options": [
+   "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+   "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+   "(C) Assertion (A) is true, but Reason (R) is false.",
+   "(D) Assertion (A) is false, but Reason (R) is true."
+  ]
+ },
+ "text": "Read the following statements: Assertion (A) and Reason (R). Choose the correct option from those given below:\nAssertion (A) : Goods such as cars, refrigerators etc. are non-durable in nature, regardless of whether they are used by households or firms.\nReason (R) : Consumer durable goods and capital goods have a common feature of durability, even though they may have different end users.",
+ "model_answer": [
+  {
+   "line": "**Answer:** (D) **Assertion (A) is false, but Reason (R) is true.**",
+   "mark": "1"
+  },
+  {
+   "line": "**Assertion (A):** Cars and refrigerators are not non-durable goods. They last for many years, so they are durable goods, whether households or firms use them. So A is **false**.",
+   "head": "Assertion (A)",
+   "text": "Cars and refrigerators are not non-durable goods. They last for many years, so they are durable goods, whether households or firms use them. So A is **false**."
+  },
+  {
+   "line": "**Reason (R):** Consumer durable goods (used by households) and capital goods (used by firms) both last for many years. Only their end users are different. So R is **true**.",
+   "head": "Reason (R)",
+   "text": "Consumer durable goods (used by households) and capital goods (used by firms) both last for many years. Only their end users are different. So R is **true**."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/economics.json"
+}

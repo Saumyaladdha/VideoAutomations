@@ -1,0 +1,22 @@
+{
+ "validate": {
+  "state": "done",
+  "at": "2026-12-17T18:52:42",
+  "note": "0 errors, 5 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-15T19:32:54",
+  "note": "4 peers, 0 errors, 3 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-15T19:32:54",
+  "note": "18 clips, 0 with audio"
+ },
+ "test": {
+  "state": "done",
+  "at": "2026-12-15T19:37:21",
+  "note": "3 sizes, wrong answers once"
+ }
+}

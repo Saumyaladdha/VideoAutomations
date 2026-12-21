@@ -1,0 +1,50 @@
+{
+ "id": "c12-hist-peasants-zamindars-01",
+ "class": 12,
+ "subject": "History",
+ "chapter": "Peasants, Zamindars and the State",
+ "chapter_n": 8,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/history/text.txt (page images: data/sme-cbq/pages/history/p001.png to p050.png; the same bank as data/sme-cbq/raw/history.md)",
+ "qno": "Q1",
+ "pages": [
+  30
+ ],
+ "type": "Assertion–Reason (1 mark)",
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "why_picked": "Assertion–Reason is 10 of the bank's 21 one-mark questions and 101 of the 102 misconception-check questions of past papers are 1 mark; this one has the neatest trap: (R) is true and is the very reason why (A) is false.",
+ "challenge": "A 1-mark copy with no working: the mark sits only on the option line, yet the lesson must show two separate truth checks and a link that runs the wrong way (R does not explain A, it defeats A). One word, 'ineffective', decides it and must be caught on the question card. Four near-identical long options must stay readable on a phone, and the whole thing must fit in about 100 seconds with at most two asks.",
+ "question": {
+  "text": "Two statements are given below as Assertion (A) and Reason (R). Read them carefully and choose the correct option :\nAssertion (A) : Deserting the village was an ineffective form of resistance for peasants in Mughal India.\nReason (R) : Uncultivated land was relatively easy to get and there was competition over labour resources.",
+  "options": [
+   "A. Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "B. Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "C. (A) is true, but (R) is false.",
+   "D. (A) is false, but (R) is true."
+  ]
+ },
+ "text": "Two statements are given below as Assertion (A) and Reason (R). Read them carefully and choose the correct option :\nAssertion (A) : Deserting the village was an ineffective form of resistance for peasants in Mughal India.\nReason (R) : Uncultivated land was relatively easy to get and there was competition over labour resources.",
+ "model_answer": [
+  {
+   "line": "Ans. D. (A) is false, but (R) is true.",
+   "mark": "1"
+  },
+  {
+   "line": "Explanation : (R) is true, and it shows why (A) is false."
+  },
+  {
+   "line": "Peasants who left a village could find uncultivated land elsewhere, and their labour was in demand."
+  },
+  {
+   "line": "So desertion was an effective weapon in their hands."
+  },
+  {
+   "line": "They used it when the panchayat failed to bring about a compromise over excessive revenue demands."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/history.json"
+}

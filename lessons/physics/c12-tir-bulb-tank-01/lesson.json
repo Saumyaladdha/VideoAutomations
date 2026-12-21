@@ -1,0 +1,726 @@
+{
+ "id": "c12-tir-bulb-tank-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "topic": "Total internal reflection",
+ "title": "Bulb under water: bright circle",
+ "marks": 3,
+ "source": {
+  "label": "NCERT · Class 12 Physics"
+ },
+ "style": {
+  "hook": "real-life",
+  "opening": "given-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "exam-tip"
+ },
+ "question": {
+  "text": "A [[bulb|small bulb]] is placed at the bottom of a tank containing water to [[h|a depth of 80 cm]]. What is [[area|the area of the surface of water]] through which light from the bulb can emerge out? [[n|Refractive index of water is 1.33]]."
+ },
+ "hook": {
+  "title": "NCERT · Class 12 · Ray Optics · 3 marks",
+  "text": "From above, a pool light shows as a bright round patch. How big is that patch?"
+ },
+ "intro": [
+  {
+   "hi": "Raat ko swimming pool ko upar se dekho, to neeche lagi light water par ek bright round patch jaisi dikhti hai.",
+   "dev": "रात को स्विमिंग पूल को ऊपर से देखो, तो नीचे लगी लाइट, वॉटर पर एक ब्राइट राउंड पैच जैसी दिखती है।",
+   "en": "Look down at a swimming pool at night: the light fixed below shows as a bright round patch on the water."
+  },
+  {
+   "hi": "Teen marks ka ye question usi patch ka area poochta hai.",
+   "dev": "तीन मार्क्स का ये क्वेश्चन, उसी पैच का एरिया पूछता है।",
+   "en": "This three-mark question asks for the area of that very patch."
+  }
+ ],
+ "figures": {
+  "tank": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Side view of a water tank with a bulb at the bottom centre and rays of light going up to the surface\"><g data-p=\"water\"><rect class=\"fill lq\" x=\"13.3\" y=\"60.0\" width=\"373.4\" height=\"84.0\"/><path class=\"ln thin\" d=\"M12.0 60.0H388.0\"/></g><ellipse data-p=\"disc\" class=\"hi\" cx=\"200.0\" cy=\"60.0\" rx=\"95.8\" ry=\"5.0\"/><g data-p=\"tank\" data-on><path class=\"ln\" d=\"M12.0 26.0V144.0H388.0V26.0\"/></g><g data-p=\"lbw\"><text class=\"lb sm\" x=\"22.0\" y=\"46.0\">air</text><text class=\"lb sm b\" x=\"22.0\" y=\"134.0\">water, n = 1.33</text></g><g data-p=\"bulb\"><path class=\"hi\" d=\"M193.0 144.0A7.0 7.0 0 0 1 207.0 144.0Z\"/><text class=\"lb sm\" x=\"200.0\" y=\"161.0\" text-anchor=\"middle\">bulb</text></g><g data-p=\"fan\"><path class=\"ray\" style=\"stroke-width:2.2\" d=\"M188.6 140.3L171.5 134.7\"/><path class=\"ray\" style=\"stroke-width:2.2\" d=\"M192.9 134.3L182.4 119.7\"/><path class=\"ray\" style=\"stroke-width:2.2\" d=\"M200.0 132.0L200.0 114.0\"/><path class=\"ray\" style=\"stroke-width:2.2\" d=\"M207.1 134.3L217.6 119.7\"/><path class=\"ray\" style=\"stroke-width:2.2\" d=\"M211.4 140.3L228.5 134.7\"/></g><g data-p=\"sym\" style=\"opacity:.6\"><path class=\"ray\" d=\"M200.0 144.0L104.2 60.0L70.2 60.0\"/><path class=\"arrow\" d=\"M70.2 60.0L79.2 55.8L79.2 64.2Z\"/></g><g data-p=\"st0\"><path class=\"ln dash\" d=\"M222.5 30.0L222.5 84.0\"/><path class=\"ray\" d=\"M200.0 144.0L222.5 60.0\"/><path class=\"arrow\" d=\"M213.5 93.5L215.3 103.2L207.2 101.1Z\"/><path class=\"ray\" d=\"M222.5 60.0L237.7 18.7\"/><path class=\"arrow\" d=\"M237.7 18.7L238.5 28.6L230.6 25.7Z\"/></g><g data-p=\"st1\"><path class=\"ln dash\" d=\"M248.5 30.0L248.5 84.0\"/><path class=\"ray\" d=\"M200.0 144.0L248.5 60.0\"/><path class=\"arrow\" d=\"M228.9 93.9L228.1 103.8L220.8 99.6Z\"/><path class=\"ray\" d=\"M248.5 60.0L277.8 27.1\"/><path class=\"arrow\" d=\"M277.8 27.1L274.9 36.7L268.6 31.1Z\"/></g><g data-p=\"st2\"><path class=\"ln dash\" d=\"M275.6 30.0L275.6 84.0\"/><path class=\"ray\" d=\"M200.0 144.0L275.6 60.0\"/><path class=\"arrow\" d=\"M244.6 94.5L241.7 104.0L235.5 98.3Z\"/><path class=\"ray\" d=\"M275.6 60.0L314.8 39.9\"/><path class=\"arrow\" d=\"M314.8 39.9L308.7 47.8L304.9 40.3Z\"/></g><g data-p=\"st3\"><path class=\"ln dash\" d=\"M295.8 30.0L295.8 84.0\"/><path class=\"ray\" d=\"M295.8 60.0L329.8 60.0\"/><path class=\"arrow\" d=\"M329.8 60.0L320.8 64.2L320.8 55.8Z\"/></g><g data-p=\"st4 tir\"><path class=\"ln dash\" d=\"M345.5 30.0L345.5 84.0\"/><path class=\"ray\" d=\"M200.0 144.0L345.5 60.0\"/><path class=\"arrow\" d=\"M283.9 95.6L278.2 103.7L274.0 96.4Z\"/><path class=\"ray\" d=\"M345.5 60.0L382.7 81.5\"/><path class=\"arrow\" d=\"M382.7 81.5L372.8 80.6L377.0 73.4Z\"/></g><g data-p=\"lbic\"><path class=\"ln thin\" d=\"M283.0 71.2A17.0 17.0 0 0 0 295.8 77.0\"/><text class=\"mth\" x=\"280.9\" y=\"96.8\" text-anchor=\"middle\">i<tspan dy=\"4\" font-size=\"12\">c</tspan></text></g><g data-p=\"arcB\"><path class=\"ln thin\" d=\"M200.0 122.0A22.0 22.0 0 0 1 216.5 129.5\"/><text class=\"mth\" x=\"216.9\" y=\"110.7\" text-anchor=\"middle\">i<tspan dy=\"4\" font-size=\"12\">c</tspan></text></g><path data-p=\"trc\" class=\"ln thin\" d=\"M200.0 69.0H209.0V60.0\"/><text data-p=\"lbr\" class=\"lb g\" x=\"247.9\" y=\"51.0\" text-anchor=\"middle\">r</text><text data-p=\"lbh\" class=\"lb b\" x=\"191.0\" y=\"107.0\" text-anchor=\"end\">h</text><g data-p=\"trh\" data-pick=\"h\"><path class=\"ln\" style=\"stroke-width:3.4\" d=\"M200.0 144.0L200.0 60.0\"/><rect x=\"182.0\" y=\"74.0\" width=\"32\" height=\"40.0\" fill=\"transparent\"/></g><g data-p=\"trr\" data-pick=\"r\"><path class=\"ln\" style=\"stroke-width:3.4\" d=\"M200.0 60.0L295.8 60.0\"/><rect x=\"214.0\" y=\"46.0\" width=\"59.8\" height=\"23\" fill=\"transparent\"/></g><g data-p=\"trs\" data-pick=\"ray\"><path class=\"ray\" d=\"M200.0 144.0L295.8 60.0\"/><path class=\"arrow\" d=\"M256.1 94.8L252.1 103.9L246.5 97.6Z\"/><path d=\"M217.2 128.9L284.3 70.1\" fill=\"none\" stroke=\"transparent\" stroke-width=\"24\"/></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "given",
+   "title": "Given and To find",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Read the question",
+     "say": [
+      {
+       "hi": "Chalo, dekhte hain question me kya diya hai.",
+       "dev": "चलो, देखते हैं क्वेश्चन में क्या दिया है।",
+       "en": "Come, let's see what the question gives us."
+      },
+      {
+       "hi": "Tank ke bottom par ek small bulb hai, aur water 80 centimetre deep hai.",
+       "dev": "टैंक के बॉटम पर एक स्मॉल बल्ब है, और वॉटर एटी सेंटीमीटर डीप है।",
+       "en": "A small bulb sits at the bottom of a tank, and the water is 80 centimetres deep."
+      },
+      {
+       "hi": "Water ka refractive index 1.33 diya hai.",
+       "dev": "वॉटर का रिफ़्रैक्टिव इंडेक्स, वन पॉइंट थ्री थ्री दिया है।",
+       "en": "The refractive index of water is given as 1.33."
+      },
+      {
+       "hi": "Aur poocha hai surface ka wo area, jahan se light bahar aati hai.",
+       "dev": "और पूछा है सरफ़ेस का वो एरिया, जहाँ से लाइट बाहर आती है।",
+       "en": "And it asks for the area of the surface through which the light comes out."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 1.3,
+       "type": "mark",
+       "target": "bulb",
+       "style": "underline"
+      },
+      {
+       "at": 1.72,
+       "type": "mark",
+       "target": "h",
+       "style": "underline"
+      },
+      {
+       "at": 2.45,
+       "type": "mark",
+       "target": "n",
+       "style": "underline"
+      },
+      {
+       "at": 3.3,
+       "type": "mark",
+       "target": "area",
+       "style": "highlight"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Start the copy",
+     "say": [
+      {
+       "hi": "Exam copy ki pehli do cheezein: Given, aur To find.",
+       "dev": "एग्ज़ाम कॉपी की पहली दो चीज़ें, गिवन, और टू फ़ाइंड।",
+       "en": "The first two things in an exam copy: Given, and To find."
+      },
+      {
+       "hi": "Given me h equal to 0.80 metre aur n equal to 1.33; To find me bright circle ka area, A equal to pi r square.",
+       "dev": "गिवन में, एच इक्वल टू ज़ीरो पॉइंट एट ज़ीरो मीटर, और एन इक्वल टू वन पॉइंट थ्री थ्री, टू फ़ाइंड में, ब्राइट सर्कल का एरिया, ए इक्वल टू पाई आर स्क्वेयर।",
+       "en": "Under Given, h = 0.80 metre and n = 1.33; under To find, the area of the bright circle, A = πr²."
+      },
+      {
+       "hi": "Dhyan rakho, area poocha hai, isliye pehle radius r nikalenge, phir area.",
+       "dev": "ध्यान रखो, एरिया पूछा है, इसलिए पहले रेडियस आर निकालेंगे, फिर एरिया।",
+       "en": "Keep in mind that the area is asked, so we will find the radius r first, then the area."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.55,
+       "type": "given",
+       "given": [
+        "h = 80 cm = 0.80 m",
+        "n = 1.33"
+       ],
+       "asked": [
+        "area of the bright circle",
+        "A = πr^2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "circle",
+   "title": "Why a circle",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "The last ray out",
+     "say": [
+      {
+       "hi": "Ye tank ka side view hai: bottom par bulb, aur usse rays har direction me jaati hain.",
+       "dev": "ये टैंक का साइड व्यू है, बॉटम पर बल्ब, और उससे रेज़ हर डायरेक्शन में जाती हैं।",
+       "en": "This is a side view of the tank: the bulb at the bottom, with rays leaving it in every direction."
+      },
+      {
+       "hi": "Ye thodi tilted ray surface par normal se door bend hokar air me nikal jaati hai.",
+       "dev": "ये थोड़ी टिल्टेड रे, सरफ़ेस पर नॉर्मल से दूर बेंड होकर, एयर में निकल जाती है।",
+       "en": "This slightly tilted ray bends away from the normal at the surface and goes out into the air."
+      },
+      {
+       "hi": "Ab ray ko aur tilt karo, aur batao, bahar nikalne wali last ray kaunsi hai?",
+       "dev": "अब रे को और टिल्ट करो, और बताओ, बाहर निकलने वाली लास्ट रे कौनसी है?",
+       "en": "Now tilt the ray further, and tell me: which is the last ray that gets out?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "tank"
+      },
+      {
+       "at": 0.15,
+       "type": "show",
+       "ids": [
+        "water",
+        "lbw"
+       ]
+      },
+      {
+       "at": 0.5,
+       "type": "show",
+       "ids": [
+        "bulb"
+       ]
+      },
+      {
+       "at": 0.75,
+       "type": "show",
+       "ids": [
+        "fan"
+       ]
+      },
+      {
+       "at": 1.1,
+       "type": "swap",
+       "hide": [
+        "fan"
+       ],
+       "show": [
+        "st0"
+       ]
+      },
+      {
+       "at": 1.55,
+       "type": "status",
+       "text": "comes out, bends a little",
+       "tone": "blue"
+      },
+      {
+       "at": "ok:1.55",
+       "type": "show",
+       "ids": [
+        "lbic"
+       ]
+      },
+      {
+       "at": "ok:2.2",
+       "type": "swap",
+       "hide": [
+        "st3",
+        "trs",
+        "lbic"
+       ],
+       "show": [
+        "tir"
+       ]
+      },
+      {
+       "at": "ok:2.3",
+       "type": "status",
+       "text": "no light out: all reflected back",
+       "tone": "red"
+      },
+      {
+       "at": "ok:2.6",
+       "type": "write",
+       "text": "Beyond i_c: total internal reflection",
+       "color": "blue",
+       "size": "sm"
+      },
+      {
+       "at": "ok:3.25",
+       "type": "swap",
+       "hide": [
+        "tir"
+       ],
+       "show": [
+        "st3",
+        "trs",
+        "lbic",
+        "sym",
+        "disc"
+       ]
+      },
+      {
+       "at": "ok:3.35",
+       "type": "status",
+       "text": "light comes out only in this circle",
+       "tone": "green"
+      },
+      {
+       "at": "ok:3.6",
+       "type": "write",
+       "text": "So light comes out only inside a circle",
+       "color": "blue",
+       "size": "sm",
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "slider",
+      "device": "explore-by-moving",
+      "prompt": "Tilt the ray: which is the last one out?",
+      "xp": 10,
+      "start": 0,
+      "states": [
+       {
+        "parts": [
+         "st0"
+        ],
+        "label": "Tilt 1 of 5",
+        "status": "comes out, bends a little",
+        "tone": "blue"
+       },
+       {
+        "parts": [
+         "st1"
+        ],
+        "label": "Tilt 2 of 5",
+        "status": "comes out, bends more",
+        "tone": "blue"
+       },
+       {
+        "parts": [
+         "st2"
+        ],
+        "label": "Tilt 3 of 5",
+        "status": "comes out, close to the surface",
+        "tone": "blue"
+       },
+       {
+        "parts": [
+         "st3",
+         "trs"
+        ],
+        "label": "Tilt 4 of 5",
+        "status": "skims the surface: last ray out ✓",
+        "tone": "green",
+        "goal": true
+       },
+       {
+        "parts": [
+         "st4"
+        ],
+        "label": "Tilt 5 of 5",
+        "status": "no light out: all reflected back",
+        "tone": "red"
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Yahi to dekhna tha!",
+        "dev": "यही तो देखना था!",
+        "en": "That is exactly what we wanted to see!"
+       },
+       {
+        "hi": "Ye last ray surface ko graze karti hai, aur iska angle of incidence hi critical angle, i c, hai.",
+        "dev": "ये लास्ट रे सरफ़ेस को ग्रेज़ करती है, और इसका एंगल ऑफ़ इंसिडेंस ही, क्रिटिकल एंगल, आई सी, है।",
+        "en": "This last ray grazes the surface, and its angle of incidence is the critical angle, i_c."
+       },
+       {
+        "hi": "Isse zyada tilt par ray poori water me reflect ho jaati hai, yaani total internal reflection.",
+        "dev": "इससे ज़्यादा टिल्ट पर, रे पूरी वॉटर में रिफ़्लेक्ट हो जाती है, यानी टोटल इंटरनल रिफ़्लेक्शन।",
+        "en": "Tilted any more than this, the whole ray reflects back into the water: total internal reflection."
+       },
+       {
+        "hi": "Rays har direction me jaati hain, isliye light sirf ek circle ke andar se bahar aati hai.",
+        "dev": "रेज़ हर डायरेक्शन में जाती हैं, इसलिए लाइट, सिर्फ़ एक सर्कल के अंदर से बाहर आती है।",
+        "en": "Rays go in every direction, so the light comes out only from inside one circle."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Slider ko dheere dheere aage slide karo, aur har baar dekho ray surface par kya karti hai.",
+        "dev": "स्लाइडर को धीरे धीरे आगे स्लाइड करो, और हर बार देखो, रे सरफ़ेस पर क्या करती है।",
+        "en": "Slide the slider forward slowly, and each time watch what the ray does at the surface."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "radius",
+   "title": "Find r",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Critical angle",
+     "say": [
+      {
+       "hi": "To ab r ke liye pehle critical angle nikalte hain.",
+       "dev": "तो अब आर के लिए, पहले क्रिटिकल एंगल निकालते हैं।",
+       "en": "So now, to get r, we first find the critical angle."
+      },
+      {
+       "hi": "Critical angle par ray air me 90 degree par nikalti hai, isliye sin i c equal to 1 by n.",
+       "dev": "क्रिटिकल एंगल पर रे एयर में, नाइंटी डिग्री पर निकलती है, इसलिए साइन आई सी इक्वल टू वन बाय एन।",
+       "en": "At the critical angle the ray comes out at 90 degrees in air, so sin i_c = 1/n."
+      },
+      {
+       "hi": "n ki value rakho: 1 by 1.33, jo 0.752 aata hai.",
+       "dev": "एन की वैल्यू रखो, वन बाय वन पॉइंट थ्री थ्री, जो ज़ीरो पॉइंट सेवन फ़ाइव टू आता है।",
+       "en": "Put in the value of n: 1 by 1.33, which comes to 0.752."
+      },
+      {
+       "hi": "Sin ki table se i c approximately 48.8 degree, aur tan i c approximately 1.14.",
+       "dev": "साइन की टेबल से, आई सी अप्रॉक्सिमेटली फ़ोर्टी एट पॉइंट एट डिग्री, और टैन आई सी, अप्रॉक्सिमेटली वन पॉइंट वन फ़ोर।",
+       "en": "From the sine table, i_c is approximately 48.8 degrees, and tan i_c is approximately 1.14."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "tank"
+      },
+      {
+       "at": 1.25,
+       "type": "pulse",
+       "ids": [
+        "lbic"
+       ]
+      },
+      {
+       "at": 1.7,
+       "type": "write",
+       "text": "sin i_c = {1/n}",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": 2.4,
+       "type": "write",
+       "text": "sin i_c = {1/1.33} = 0.752",
+       "color": "blue",
+       "eq": true,
+       "mark": "½"
+      },
+      {
+       "at": 3.3,
+       "type": "write",
+       "text": "i_c ≈ 48.8°,  tan i_c ≈ 1.14",
+       "color": "blue",
+       "eq": true
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "title": "The triangle",
+     "say": [
+      {
+       "hi": "Ab ye right triangle dekho: bulb se upar surface tak vertical side, surface par doosri side, aur khud last ray.",
+       "dev": "अब ये राइट ट्रायएंगल देखो, बल्ब से ऊपर सरफ़ेस तक वर्टिकल साइड, सरफ़ेस पर दूसरी साइड, और ख़ुद लास्ट रे।",
+       "en": "Now look at this right triangle: a vertical side from the bulb up to the surface, a second side along the surface, and the last ray itself."
+      },
+      {
+       "hi": "Normal aur vertical side parallel hain, isliye bulb par bhi angle i c banta hai.",
+       "dev": "नॉर्मल और वर्टिकल साइड पैरेलल हैं, इसलिए बल्ब पर भी, एंगल आई सी बनता है।",
+       "en": "The normal and the vertical side are parallel, so the angle at the bulb is also i_c."
+      },
+      {
+       "hi": "To batao, kaunsi side bright circle ka radius r hai?",
+       "dev": "तो बताओ, कौनसी साइड, ब्राइट सर्कल का रेडियस आर है?",
+       "en": "So tell me: which side is the radius r of the bright circle?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.4,
+       "type": "show",
+       "ids": [
+        "trh",
+        "trc"
+       ]
+      },
+      {
+       "at": 0.68,
+       "type": "show",
+       "ids": [
+        "trr"
+       ]
+      },
+      {
+       "at": 1.6,
+       "type": "show",
+       "ids": [
+        "arcB"
+       ]
+      },
+      {
+       "at": "ans",
+       "type": "show",
+       "ids": [
+        "lbr",
+        "lbh"
+       ]
+      },
+      {
+       "at": "ok:2.55",
+       "type": "write",
+       "text": "tan i_c = {r/h},  so  r = h tan i_c",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ok:3.4",
+       "type": "write",
+       "text": "r = 0.80 × 1.14 ≈ 0.91 m",
+       "color": "blue",
+       "eq": true,
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "device": "where-on-figure",
+      "prompt": "Which side of the triangle is r?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "h",
+        "t": "vertical side",
+        "say": [
+         {
+          "hi": "Ye vertical side to bulb se surface tak ki depth hai, jo question me di hui hai.",
+          "dev": "ये वर्टिकल साइड तो बल्ब से सरफ़ेस तक की डेप्थ है, जो क्वेश्चन में दी हुई है।",
+          "en": "This vertical side is the depth from the bulb to the surface, which the question gives."
+         },
+         {
+          "hi": "Bright circle kahan banta hai, ye dekho, phir socho.",
+          "dev": "ब्राइट सर्कल कहाँ बनता है, ये देखो, फिर सोचो।",
+          "en": "See where the bright circle forms, then think again."
+         }
+        ]
+       },
+       {
+        "v": "r",
+        "t": "surface side",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi side chuni!",
+          "dev": "सही साइड चुनी!",
+          "en": "You chose the right side!"
+         },
+         {
+          "hi": "Circle surface par banta hai, to surface wali side radius r hai, aur vertical side depth h.",
+          "dev": "सर्कल सरफ़ेस पर बनता है, तो सरफ़ेस वाली साइड रेडियस आर है, और वर्टिकल साइड डेप्थ एच।",
+          "en": "The circle forms on the surface, so the side along the surface is the radius r, and the vertical side is the depth h."
+         },
+         {
+          "hi": "Angle i c ke saamne r hai aur saath me h, to tan i c equal to r by h, yaani r equal to h tan i c.",
+          "dev": "एंगल आई सी के सामने आर है, और साथ में एच, तो टैन आई सी इक्वल टू आर बाय एच, यानी आर इक्वल टू एच टैन आई सी।",
+          "en": "Opposite the angle i_c is r and next to it is h, so tan i_c = r/h, that is r = h tan i_c."
+         },
+         {
+          "hi": "Values rakho: 0.80 into 1.14, to r approximately 0.91 metre.",
+          "dev": "वैल्यूज़ रखो, ज़ीरो पॉइंट एट ज़ीरो इनटू वन पॉइंट वन फ़ोर, तो आर अप्रॉक्सिमेटली ज़ीरो पॉइंट नाइन वन मीटर।",
+          "en": "Put in the values: 0.80 times 1.14, so r is approximately 0.91 metre."
+         }
+        ]
+       },
+       {
+        "v": "ray",
+        "t": "slanted side",
+        "say": [
+         {
+          "hi": "Ye slanted side to last ray ka path hai, triangle ka hypotenuse.",
+          "dev": "ये स्लांटेड साइड तो लास्ट रे का पाथ है, ट्रायएंगल का हाइपॉटेन्यूज़।",
+          "en": "This slanted side is the path of the last ray, the hypotenuse of the triangle."
+         },
+         {
+          "hi": "Radius circle ke centre se uske edge tak hota hai, phir socho.",
+          "dev": "रेडियस, सर्कल के सेंटर से उसके एज तक होता है, फिर सोचो।",
+          "en": "A radius runs from the centre of a circle to its edge; think again."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "title": "Find the area",
+   "scenes": [
+    {
+     "id": "s06",
+     "title": "Area of the circle",
+     "say": [
+      {
+       "hi": "To radius mil gaya, par question ne area poocha tha.",
+       "dev": "तो रेडियस मिल गया, पर क्वेश्चन ने एरिया पूछा था।",
+       "en": "So we have the radius, but the question asked for the area."
+      },
+      {
+       "hi": "Isliye A equal to pi r square likho, yaani 3.14 into 0.91 ka square.",
+       "dev": "इसलिए ए इक्वल टू पाई आर स्क्वेयर लिखो, यानी थ्री पॉइंट वन फ़ोर, इनटू ज़ीरो पॉइंट नाइन वन का स्क्वेयर।",
+       "en": "So write A = πr², that is 3.14 times the square of 0.91."
+      },
+      {
+       "hi": "Ise calculate karo aur batao, area kitna aata hai?",
+       "dev": "इसे कैलकुलेट करो और बताओ, एरिया कितना आता है?",
+       "en": "Calculate it and tell me: what does the area come to?"
+      }
+     ],
+     "board": [
+      {
+       "at": 1.3,
+       "type": "write",
+       "text": "A = πr^2 = 3.14 × (0.91)^2",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "A = 3.14 × 0.83 ≈ 2.6 m^2",
+       "color": "green",
+       "eq": true,
+       "mark": "1"
+      },
+      {
+       "at": "ok:2.45",
+       "type": "write",
+       "text": "Light emerges from a circle of area ≈ 2.6 m^2",
+       "color": "green",
+       "size": "sm"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "So the area A comes to…",
+      "xp": 10,
+      "options": [
+       {
+        "v": "nopi",
+        "t": "0.83 m^2",
+        "say": [
+         {
+          "hi": "Ye to sirf 0.91 ka square hai, yaani r square.",
+          "dev": "ये तो सिर्फ़ ज़ीरो पॉइंट नाइन वन का स्क्वेयर है, यानी आर स्क्वेयर।",
+          "en": "That is only the square of 0.91, that is r squared."
+         },
+         {
+          "hi": "Board par likha formula poora lagao, phir socho.",
+          "dev": "बोर्ड पर लिखा फ़ॉर्मूला पूरा लगाओ, फिर सोचो।",
+          "en": "Apply the whole formula written on the board, then think again."
+         }
+        ]
+       },
+       {
+        "v": "circ",
+        "t": "5.7 m^2",
+        "say": [
+         {
+          "hi": "Ye 2 pi r se aata hai, jo circle ka circumference hai.",
+          "dev": "ये टू पाई आर से आता है, जो सर्कल का सरकमफ़्रेंस है।",
+          "en": "That comes from 2πr, which is the circumference of the circle."
+         },
+         {
+          "hi": "Hume area chahiye, board ka formula dekho, phir socho.",
+          "dev": "हमें एरिया चाहिए, बोर्ड का फ़ॉर्मूला देखो, फिर सोचो।",
+          "en": "We need the area; look at the formula on the board and think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "2.6 m^2",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Kya baat hai!",
+          "dev": "क्या बात है!",
+          "en": "Well done!"
+         },
+         {
+          "hi": "0.91 ka square 0.83 hai, aur 3.14 into 0.83 approximately 2.6 metre square.",
+          "dev": "ज़ीरो पॉइंट नाइन वन का स्क्वेयर, ज़ीरो पॉइंट एट थ्री है, और थ्री पॉइंट वन फ़ोर इनटू ज़ीरो पॉइंट एट थ्री, अप्रॉक्सिमेटली टू पॉइंट सिक्स मीटर स्क्वेयर।",
+          "en": "The square of 0.91 is 0.83, and 3.14 times 0.83 is approximately 2.6 square metres."
+         },
+         {
+          "hi": "Last me answer ek sentence me likho: light approximately 2.6 metre square ke circle se bahar aati hai.",
+          "dev": "लास्ट में आंसर एक सेंटेंस में लिखो, लाइट अप्रॉक्सिमेटली टू पॉइंट सिक्स मीटर स्क्वेयर के सर्कल से बाहर आती है।",
+          "en": "At the end, write the answer as a sentence: light comes out through a circle of approximately 2.6 square metres."
+         },
+         {
+          "hi": "Dekho, humne area likha hai, radius par nahi ruke.",
+          "dev": "देखो, हमने एरिया लिखा है, रेडियस पर नहीं रुके।",
+          "en": "See, we wrote the area; we did not stop at the radius."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "sin i_c = {1/n}, then r = h tan i_c",
+  "Area asked: go on to A = πr^2",
+  "One step per line; answer with its unit"
+ ],
+ "words": [
+  [
+   "critical angle",
+   "The angle of incidence in the denser medium for which the refracted ray just grazes the surface.",
+   "Here it is the angle of the last ray that gets out of the water."
+  ],
+  [
+   "total internal reflection",
+   "Beyond the critical angle, all the light is reflected back into the denser medium.",
+   "Rays tilted more than the last ray stay inside the water."
+  ],
+  [
+   "refractive index",
+   "A number that tells how strongly a medium bends light coming from air.",
+   "For the water in this tank, n = 1.33."
+  ]
+ ],
+ "end": {
+  "title": "Bright circle: area ≈ 2.6 m^2",
+  "card": "Full marks: every step on its own line.",
+  "say": [
+   {
+    "hi": "To pool ki light round patch kyun dikhti hai, ab tum jaante ho.",
+    "dev": "तो पूल की लाइट राउंड पैच क्यों दिखती है, अब तुम जानते हो।",
+    "en": "So now you know why a pool light looks like a round patch."
+   },
+   {
+    "hi": "Exam ke liye yaad rakho: pehle sin i c equal to 1 by n, phir r equal to h tan i c.",
+    "dev": "एग्ज़ाम के लिए याद रखो, पहले साइन आई सी इक्वल टू वन बाय एन, फिर आर इक्वल टू एच टैन आई सी।",
+    "en": "For the exam, remember: first sin i_c = 1/n, then r = h tan i_c."
+   },
+   {
+    "hi": "Area poocha ho to radius par mat ruko, A equal to pi r square tak jao.",
+    "dev": "एरिया पूछा हो तो रेडियस पर मत रुको, ए इक्वल टू पाई आर स्क्वेयर तक जाओ।",
+    "en": "When the area is asked, do not stop at the radius; go on to A = πr²."
+   },
+   {
+    "hi": "Aur har step alag line me likho, last me answer unit ke saath, tabhi poore marks milte hain.",
+    "dev": "और हर स्टेप अलग लाइन में लिखो, लास्ट में आंसर यूनिट के साथ, तभी पूरे मार्क्स मिलते हैं।",
+    "en": "And write every step on its own line, with the answer and its unit at the end; that is how you get full marks."
+   }
+  ],
+  "remember_at": [
+   1.4,
+   2.3,
+   3.2
+  ]
+ }
+}

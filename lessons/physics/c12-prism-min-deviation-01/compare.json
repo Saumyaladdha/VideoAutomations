@@ -1,0 +1,12 @@
+{
+ "lesson": "c12-prism-min-deviation-01",
+ "chapter": "Ray Optics",
+ "compared_with": [
+  "c10-electricity-parallel-01"
+ ],
+ "pattern": "T T T A:sort A:mcq A:tiles A:aim T",
+ "errors": [],
+ "warnings": [
+  "variety: same opening, skeleton as the recent lesson c10-electricity-parallel-01"
+ ]
+}

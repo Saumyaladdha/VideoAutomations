@@ -1,0 +1,38 @@
+{
+ "lesson": "c12-phy-moving-charges-01",
+ "errors": [],
+ "warnings": [
+  "scene s10 board[0]: \"= 4π × 10−7 × 100 × 2/2 × 0.1\": write a fraction as {a/b} so it is stacked, not a/b on one line",
+  "lesson: two \"tiles\" asks in a row (s09, s12); vary the way the student answers",
+  "scene s02: about 12 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "two"
+  ],
+  [
+   "s05",
+   "pick"
+  ],
+  [
+   "s06",
+   "mcq"
+  ],
+  [
+   "s07",
+   "lightning"
+  ],
+  [
+   "s09",
+   "tiles"
+  ],
+  [
+   "s12",
+   "tiles"
+  ]
+ ],
+ "pattern": "T A:two T T A:pick A:mcq A:lightning T A:tiles T T A:tiles T",
+ "speech_minutes": 8.2,
+ "clips": 32
+}

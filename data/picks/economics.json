@@ -1,0 +1,222 @@
+{
+ "subject": "Economics",
+ "slug": "economics",
+ "class": 12,
+ "source": "data/sme-cbq/raw/economics.md (page images: data/sme-cbq/pages/economics/p001.png to p004.png)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "National Income and Related Aggregates"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-eco-national-income-01",
+   "chapter_n": 1,
+   "chapter": "National Income and Related Aggregates",
+   "qno": "Q2",
+   "marks": 1,
+   "type": "Assertion–Reason (1 mark)",
+   "bank_tag": "SQP: CBSE Sample Question Paper 2026-27 (Economics 030) Q7",
+   "pattern": "misconception-check",
+   "format": "assertion-reason",
+   "why_picked": "The commonest 1-mark reasoning item in Economics (misconception-check is 11.1% of the past-year questions, 146 of 197 at 1 mark): two statements to judge, with one word of the Assertion flipped (non-durable for durable).",
+   "challenge": "A statement-based question with almost nothing to draw: two long statements (141 and 137 characters with their labels) and four options of up to 111 characters must sit on a phone card; the answer line carries the option's full text (59 characters, so it needs a wrapped line); the bank prints the answer first, but the board must hold it back until the student has judged A and R; there is no Link step because A is false; all of it in about 100 seconds for 1 mark.",
+   "pages": [
+    1,
+    2
+   ],
+   "question": {
+    "text": "Read the following statements: Assertion (A) and Reason (R). Choose the correct option from those given below:\nAssertion (A) : Goods such as cars, refrigerators etc. are non-durable in nature, regardless of whether they are used by households or firms.\nReason (R) : Consumer durable goods and capital goods have a common feature of durability, even though they may have different end users.",
+    "options": [
+     "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+     "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+     "(C) Assertion (A) is true, but Reason (R) is false.",
+     "(D) Assertion (A) is false, but Reason (R) is true."
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "**Answer:** (D) **Assertion (A) is false, but Reason (R) is true.**",
+     "mark": "1"
+    },
+    {
+     "line": "**Assertion (A):** Cars and refrigerators are not non-durable goods. They last for many years, so they are durable goods, whether households or firms use them. So A is **false**.",
+     "head": "Assertion (A)",
+     "text": "Cars and refrigerators are not non-durable goods. They last for many years, so they are durable goods, whether households or firms use them. So A is **false**."
+    },
+    {
+     "line": "**Reason (R):** Consumer durable goods (used by households) and capital goods (used by firms) both last for many years. Only their end users are different. So R is **true**.",
+     "head": "Reason (R)",
+     "text": "Consumer durable goods (used by households) and capital goods (used by firms) both last for many years. Only their end users are different. So R is **true**."
+    }
+   ],
+   "marks_note": "The bank prints [1] once, after the last line of the solution; it is the mark of the answer, so it is recorded on the answer line.",
+   "verified": "No numbers to compute; the two facts were re-checked. A: the teachers' solution of a past-year question in data/pyq-bank (economics-ch01-q049, 2025 Set 58/1/3) lists cars and refrigerators as durable consumption goods, used for more than one year, so 'non-durable' is false. R: consumer durables (bought by households) and capital goods (bought by firms) are both durable and differ in their end user, which is how the textbook chapter on national income classifies final goods, so R is true. The NCERT look-up tool holds no Economics book, so the textbook page itself was not re-read in this run. Only option (D) says A false and R true; its text is copied character for character from the question. Question, options and answer compared word for word with the bank text and pages 1 and 2. Marks: 1."
+  },
+  {
+   "lesson_id": "c12-eco-national-income-02",
+   "chapter_n": 1,
+   "chapter": "National Income and Related Aggregates",
+   "qno": "Q4",
+   "marks": 4,
+   "type": "Short answer (4 marks)",
+   "bank_tag": "PYQ: CBSE 2026, set 58/1/1 Q13(A)",
+   "pattern": "multi-step-numerical",
+   "format": "numerical",
+   "why_picked": "The signature Economics numerical: a data table in the question and a chain of linked steps (multi-step-numerical is 8.8% of the past-year questions, 90 of 155 in this chapter), here with two firms that buy from each other.",
+   "challenge": "Hard to show on purpose. The question is a three-column data table of five items whose item text is up to 31 characters wide; each item belongs to firm X or firm Y and the student must sort them before any formula works (X's purchases from Y are X's intermediate consumption, not Y's). The formulas are in words and far longer than one board line (the longest bank line is 87 characters with three '=' on it), so each must be split into a formula line and an indented figures line without changing the teachers' steps. Every result needs ₹ and 'crore'. The last step rests on something the table does not say (firm Y has no exports and no change in stock), which the board must state as a sentence. Four results, 1 mark each, in about 5 minutes.",
+   "pages": [
+    2,
+    3
+   ],
+   "question": {
+    "text": "For a hypothetical economy, assuming there are only two firms (X and Y) with equal values of Gross Value Added (GVA). On the basis of the following data, estimate the value of Domestic Sales of both the firms (X and Y) :",
+    "table": {
+     "cols": [
+      "S. No.",
+      "Items",
+      "Amount (in ₹ crore)"
+     ],
+     "rows": [
+      [
+       "(i)",
+       "Value of Output of firm Y",
+       "700"
+      ],
+      [
+       "(ii)",
+       "Purchases by firm X from firm Y",
+       "200"
+      ],
+      [
+       "(iii)",
+       "Exports by firm X",
+       "100"
+      ],
+      [
+       "(iv)",
+       "Purchases by firm Y from firm X",
+       "150"
+      ],
+      [
+       "(v)",
+       "Additions to Stock of firm X",
+       "50"
+      ]
+     ]
+    }
+   },
+   "model_answer": [
+    {
+     "line": "**Formulas used**"
+    },
+    {
+     "line": "GVA = Value of Output – Intermediate Consumption"
+    },
+    {
+     "line": "Value of Output = Domestic Sales + Exports + Change in Stock"
+    },
+    {
+     "line": "**Step 1: GVA of firm Y**"
+    },
+    {
+     "line": "Intermediate consumption of Y = purchases from X = ₹ 150 crore"
+    },
+    {
+     "line": "GVA of Y = 700 – 150 = **₹ 550 crore**",
+     "mark": "1"
+    },
+    {
+     "line": "**Step 2: Output of firm X**"
+    },
+    {
+     "line": "GVA of X = GVA of Y = ₹ 550 crore (given equal). Intermediate consumption of X = purchases from Y = ₹ 200 crore"
+    },
+    {
+     "line": "Output of X = GVA + Intermediate consumption = 550 + 200 = **₹ 750 crore**",
+     "mark": "1"
+    },
+    {
+     "line": "**Step 3: Domestic sales**"
+    },
+    {
+     "line": "Domestic sales of X = Output – Exports – Change in stock = 750 – 100 – 50 = **₹ 600 crore**",
+     "mark": "1"
+    },
+    {
+     "line": "Firm Y has no exports and no change in stock, so all its output is sold at home."
+    },
+    {
+     "line": "Domestic sales of Y = Output of Y = **₹ 700 crore**",
+     "mark": "1"
+    }
+   ],
+   "figure_needs": [
+    "Optional, not in the bank: a flow picture of the two firms (two boxes, X and Y; an arrow X to Y marked ₹ 150 crore, an arrow Y to X marked ₹ 200 crore, an arrow out of X marked 'Exports ₹ 100 crore', a small stock box on X marked '+ ₹ 50 crore'), computed in Python as an SVG. The bank prints no figure for this question; the question's data table is not a figure, it goes on the question card."
+   ],
+   "verified": "Recomputed in Python. GVA of Y = 700 − 150 = 550; GVA of X = GVA of Y = 550; Output of X = 550 + 200 = 750; Domestic sales of X = 750 − 100 − 50 = 600; Domestic sales of Y = Output of Y = 700 (all ₹ crore). Cross-checks: Output of X − purchases from Y = 750 − 200 = 550 = GVA of X; 600 + 100 + 50 = 750. The same values come from the CBSE scheme's route in data/pyq-bank (economics-ch01-q183, 2026 Set 58/1/1): Domestic sales of X = 550 − 100 − 50 + 200 = 600, of Y = 550 + 150 = 700. Marks on the lines: 1 + 1 + 1 + 1 = 4. The minus signs are the bank's en dashes, kept as typed."
+  },
+  {
+   "lesson_id": "c12-eco-national-income-03",
+   "chapter_n": 1,
+   "chapter": "National Income and Related Aggregates",
+   "qno": "Q6",
+   "marks": 6,
+   "type": "Long answer (6 marks)",
+   "bank_tag": "PYQ: CBSE 2025, set 58/1/1 Q17(a)",
+   "pattern": "opinion-or-evaluation",
+   "format": "points",
+   "why_picked": "The 6-mark Economics shape: two unrelated parts of 3 marks. Part (i) is recall in headed points ('explain any two precautions'), part (ii) gives a quoted statement to 'defend or refute', where the verdict line itself earns a mark.",
+   "challenge": "Hard to show on purpose: a statement-based reasoning answer with no number to work and no figure, about 190 words of writing. Two parts with their own labels and marks (3 + 3) must stay apart on one board; the verdict 'refuted' must stand alone on its own marked line before any reason; the marks are uneven (1½ + 1½ + 1 + 1 + 1); the last point is 216 characters and a point block holds 200, so it must be split without losing the teachers' words; the bank's bracketed 'other valid precautions' line is for the teacher, not the copy; the one formula is in words (per capita availability = GDP ÷ population).",
+   "pages": [
+    4
+   ],
+   "question": {
+    "text": "(i) Explain any two precautions to be adopted while estimating National Income by Expenditure method. (3)\n(ii) \"Higher Gross Domestic Product (GDP) always means higher per capita availability of goods in the economy.\" Defend or refute the given statement as the index of welfare of the people of that country. (3)"
+   },
+   "model_answer": [
+    {
+     "line": "**(i) Precautions in the expenditure method (any two)**"
+    },
+    {
+     "line": "**1) Expenditure on intermediate goods is not included.** Only final expenditure (consumption, investment, government and net exports) is counted. Adding spending on raw materials would count their value twice (double counting).",
+     "n": "1)",
+     "head": "Expenditure on intermediate goods is not included",
+     "text": "Only final expenditure (consumption, investment, government and net exports) is counted. Adding spending on raw materials would count their value twice (double counting).",
+     "mark": "1½"
+    },
+    {
+     "line": "**2) Transfer payments are not included.** Expenditure such as old-age pensions, scholarships and unemployment allowances is not made in return for any good or service, so it is not part of national income.",
+     "n": "2)",
+     "head": "Transfer payments are not included",
+     "text": "Expenditure such as old-age pensions, scholarships and unemployment allowances is not made in return for any good or service, so it is not part of national income.",
+     "mark": "1½"
+    },
+    {
+     "line": "(Other valid precautions: purchase of second-hand goods and of financial assets such as shares and bonds is excluded, because no new output is produced.)"
+    },
+    {
+     "line": "**(ii) Refuted**"
+    },
+    {
+     "line": "The statement is **refuted**: a higher GDP does not always mean more goods per person.",
+     "mark": "1"
+    },
+    {
+     "line": "**Population growth:** per capita availability = GDP ÷ population. If population grows faster than GDP, each person gets fewer goods even though GDP has risen.\nExample: GDP rises by 5% but population rises by 7%, so GDP per head falls.",
+     "head": "Population growth",
+     "text": "per capita availability = GDP ÷ population. If population grows faster than GDP, each person gets fewer goods even though GDP has risen.",
+     "then": "Example: GDP rises by 5% but population rises by 7%, so GDP per head falls.",
+     "mark": "1"
+    },
+    {
+     "line": "**Distribution of GDP:** if the extra GDP goes mainly to a small rich section, most people do not get more goods. Also GDP ignores non-monetary exchanges and harmful externalities (such as pollution), so it is not a perfect index of welfare.",
+     "head": "Distribution of GDP",
+     "text": "if the extra GDP goes mainly to a small rich section, most people do not get more goods. Also GDP ignores non-monetary exchanges and harmful externalities (such as pollution), so it is not a perfect index of welfare.",
+     "mark": "1"
+    }
+   ],
+   "verified": "Part (i): both precautions and the two in the bracketed line (second-hand goods, financial assets) are among the value points of the CBSE scheme for this question in data/pyq-bank (economics-ch01-q225, 2025 Set 58/1/1: intermediate goods, second-hand goods, financial assets and transfer expenditure are not included), and agree with NCERT. Part (ii): the scheme also opens 'The given statement is refuted.' The example was recomputed in Python: GDP × 1.05 and population × 1.07 give GDP per head × 0.981, a fall of 1.87%, so 'GDP per head falls' is right. Marks on the lines: 1½ + 1½ + 1 + 1 + 1 = 6, that is 3 for each part, as the question prints."
+  }
+ ],
+ "notes": "The bank holds one chapter and six questions (Q1 to Q6), read in full on the four page images. (1) Q1 (not picked): the bank's answer is (D) (i), (ii) and (iii), but the solution of the same question in data/pyq-bank (economics-ch01-q044, 2026 Set 58/1/1) is (A) (i) and (ii); the teachers must confirm against the CBSE marking scheme before Q1 becomes a lesson. (2) Q3: the name is spelt 'Shahid' and then 'Sahid' in the question. (3) Q5: NVAFC and GVAMP are printed without subscripts, and (ii) calls total value added 'the correct value of output'. (4) Q4: the bank gives 1 mark per result; the CBSE scheme gives ½ per line (2 marks for the formula lines, 2 for the figures). The last step assumes firm Y has no exports and no change in stock; the data table is silent on this, and the CBSE scheme reaches the same ₹ 700 crore. (5) Q2: the bank prints the answer before the two checks and one [1] at the end. (6) Q6: part (i) is recall and part (ii) is the evaluation; the lesson is tagged opinion-or-evaluation, while data/pyq-bank tags the question definition-or-statement. (7) Picking rule not fully met: the bank's story (Q3, 3 marks) and its case (Q5, 4 marks) sit in the same middle-marks slot as the data-table numerical (Q4), and only one of them can be picked with three different marks. Q4 was chosen as the hard-to-show numerical; Q2 and Q6(ii) are the statement-based reasoning questions. No error of fact was found in the three picked answers. The exam tags (CBSE 2026, CBSE 2025, SQP 2026-27) are the bank's own."
+}

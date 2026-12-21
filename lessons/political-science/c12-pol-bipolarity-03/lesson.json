@@ -1,0 +1,1464 @@
+{
+ "id": "c12-pol-bipolarity-03",
+ "class": 12,
+ "subject": "Political Science",
+ "chapter": "The End of Bipolarity",
+ "topic": "India and Russia after 1991",
+ "title": "India and Russia: three reasons",
+ "marks": 6,
+ "pattern": "conceptual-reasoning",
+ "format": "points",
+ "source": {
+  "label": "Competency-based question · teachers' bank"
+ },
+ "style": {
+  "hook": "two-students",
+  "opening": "predict-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "next-topic-link"
+ },
+ "question": {
+  "text": "[[cmd|Examine]] [[n|any three]] reasons for the [[rel|friendly and cooperative relations]] between India and Russia [[when|after the disintegration]] of the Soviet Union."
+ },
+ "hook": {
+  "title": "Class 12 · The End of Bipolarity · 6 marks",
+  "text": "One tap before any explaining: Riya writes the Bhilai steel plant, Aman more than 80 agreements. Both are true. Whose point scores?"
+ },
+ "intro": [
+  {
+   "hi": "Ye long answer ek dosti ki story hai, India aur Russia ki.",
+   "dev": "ये लॉन्ग आंसर एक दोस्ती की स्टोरी है, इंडिया और रशिया की।",
+   "en": "This long answer is the story of a friendship, between India and Russia."
+  },
+  {
+   "hi": "Aur shuru me hi ek quick challenge hai, bas ek tap, dekhte hain tum pakad paate ho ya nahi.",
+   "dev": "और शुरू में ही एक क्विक चैलेंज है, बस एक टैप, देखते हैं तुम पकड़ पाते हो या नहीं।",
+   "en": "And there is a quick challenge right at the start, just one tap; let us see if you can catch it."
+  }
+ ],
+ "figures": {
+  "split": "<svg viewBox=\"0 0 400 204\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riya and Aman with their first facts; then a time line cut at December 1991: India and the USSR before it, India and Russia after it\"><g data-p=\"riya\"><g transform=\"translate(34 70) scale(1.14 1.14)\"><path d=\"M-15.2,-30C-18.5,-22 -18.5,-15 -14.5,-10.5L14.5,-10.5C18.5,-15 18.5,-22 15.2,-30Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.2,-30C-18.5,-22 -18.8,-10 -16.5,0H16.5C18.8,-10 18.5,-22 15.2,-30Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"1.93\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.93\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.49\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect class=\"ln\" style=\"fill:#FFFDF6\" x=\"60\" y=\"22\" width=\"136\" height=\"48\" rx=\"8\"/><text class=\"lb sm\" x=\"128\" y=\"42\" text-anchor=\"middle\">Soviet aid:</text><text class=\"lb sm\" x=\"128\" y=\"62\" text-anchor=\"middle\">Bhilai plant</text><text class=\"lb sm t8\" x=\"34\" y=\"88\" text-anchor=\"middle\">Riya</text></g><g data-p=\"aman\"><g transform=\"translate(226 70) scale(1.14 1.14)\"><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#73BCBC\" stroke=\"#1B2A4E\" stroke-width=\"1.93\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.93\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.6,-24C-17,-35 -9,-42.4 1,-42C10,-41.8 16,-35 14.6,-26.5C11.5,-31 7,-34.6 2,-34.8C-3,-34.5 -8,-33 -10.6,-29C-12,-27 -13,-23.5 -14.6,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.49\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect class=\"ln\" style=\"fill:#FFFDF6\" x=\"252\" y=\"22\" width=\"136\" height=\"48\" rx=\"8\"/><text class=\"lb sm\" x=\"320\" y=\"42\" text-anchor=\"middle\">More than 80</text><text class=\"lb sm\" x=\"320\" y=\"62\" text-anchor=\"middle\">agreements</text><text class=\"lb sm t6\" x=\"226\" y=\"88\" text-anchor=\"middle\">Aman</text></g><g data-p=\"yes\"><path class=\"ln good\" style=\"stroke-width:4\" d=\"M362 30l7 8l14 -18\"/></g><g data-p=\"before\"><rect class=\"f5\" x=\"18\" y=\"98\" width=\"176\" height=\"74\" rx=\"10\"/><text class=\"lb t5\" x=\"106\" y=\"166\" text-anchor=\"middle\">India + USSR</text></g><g data-p=\"after\"><rect class=\"f2\" x=\"206\" y=\"98\" width=\"176\" height=\"74\" rx=\"10\"/><text class=\"lb t2\" x=\"294\" y=\"166\" text-anchor=\"middle\">India + Russia</text></g><g data-p=\"axis\"><path class=\"ln\" d=\"M16 122H378\"/><path class=\"ln\" style=\"fill:var(--navy)\" d=\"M386 122l-12 -6v12z\"/></g><g data-p=\"cut\"><path class=\"ln s4 bold\" d=\"M200 92l-6 12l12 12l-12 12l12 12l-12 12l12 12l-6 6\"/><text class=\"lb sm t4\" x=\"200\" y=\"192\" text-anchor=\"middle\">December 1991</text></g><g data-p=\"rdot\"><path class=\"ln thin s5\" d=\"M128 72V116\"/><circle class=\"ln s5 f5\" cx=\"128\" cy=\"122\" r=\"6\"/></g><g data-p=\"adot\"><path class=\"ln thin s2\" d=\"M320 72V116\"/><circle class=\"ln s2 f2\" cx=\"320\" cy=\"122\" r=\"6\"/><text class=\"lb sm t2\" x=\"320\" y=\"144\" text-anchor=\"middle\">2001</text></g><g data-p=\"no\"><path class=\"ray\" d=\"M62 24L194 68M62 68L194 24\"/><text class=\"lb sm r\" x=\"128\" y=\"144\" text-anchor=\"middle\">no marks here</text></g></svg>",
+  "worlds": "<svg viewBox=\"0 0 400 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The shape of the copy; then three world orders: one superpower, two blocs, several powers; then the multipolar world with collective security, talks and the UN\"><g data-p=\"sk1\"><rect class=\"ln\" style=\"fill:#fff\" x=\"40\" y=\"8\" width=\"320\" height=\"30\" rx=\"8\"/><text class=\"lb sm\" x=\"200\" y=\"28\" text-anchor=\"middle\">Opening line</text></g><g data-p=\"sk2\"><rect class=\"ln s7 f7\" x=\"40\" y=\"50\" width=\"100\" height=\"50\" rx=\"8\"/><text class=\"lb sm t7\" x=\"90\" y=\"70\" text-anchor=\"middle\">Point 1</text><text class=\"lb sm t7\" x=\"90\" y=\"90\" text-anchor=\"middle\">2 marks</text><rect class=\"ln s7 f7\" x=\"150\" y=\"50\" width=\"100\" height=\"50\" rx=\"8\"/><text class=\"lb sm t7\" x=\"200\" y=\"70\" text-anchor=\"middle\">Point 2</text><text class=\"lb sm t7\" x=\"200\" y=\"90\" text-anchor=\"middle\">2 marks</text><rect class=\"ln s7 f7\" x=\"260\" y=\"50\" width=\"100\" height=\"50\" rx=\"8\"/><text class=\"lb sm t7\" x=\"310\" y=\"70\" text-anchor=\"middle\">Point 3</text><text class=\"lb sm t7\" x=\"310\" y=\"90\" text-anchor=\"middle\">2 marks</text></g><g data-p=\"sk3\"><rect class=\"ln\" style=\"fill:#fff\" x=\"40\" y=\"112\" width=\"320\" height=\"30\" rx=\"8\"/><text class=\"lb sm\" x=\"200\" y=\"132\" text-anchor=\"middle\">Closing line</text></g><g data-p=\"skg\"><rect class=\"glow\" x=\"34\" y=\"4\" width=\"332\" height=\"38\" rx=\"10\" style=\"fill:none;stroke:#F2C200;stroke-width:3\"/></g><g data-p=\"frame\"><path class=\"ln dash\" d=\"M134 22V124M266 22V124\"/></g><g data-p=\"w1\" data-pick=\"one\"><circle class=\"ln s8 f8 dep\" cx=\"68\" cy=\"44\" r=\"20\"/><path class=\"ln thin s8\" d=\"M68 64L30 90\"/><circle class=\"ln thin s8 f8\" cx=\"30\" cy=\"98\" r=\"8\"/><path class=\"ln thin s8\" d=\"M68 64L56 90\"/><circle class=\"ln thin s8 f8\" cx=\"56\" cy=\"98\" r=\"8\"/><path class=\"ln thin s8\" d=\"M68 64L82 90\"/><circle class=\"ln thin s8 f8\" cx=\"82\" cy=\"98\" r=\"8\"/><path class=\"ln thin s8\" d=\"M68 64L108 90\"/><circle class=\"ln thin s8 f8\" cx=\"108\" cy=\"98\" r=\"8\"/><text class=\"lb sm t8\" x=\"68\" y=\"136\" text-anchor=\"middle\">One superpower</text><rect x=\"4\" y=\"18\" width=\"126\" height=\"126\" fill=\"transparent\"/></g><g data-p=\"w2\" data-pick=\"two\"><circle class=\"ln s4 f4 dep\" cx=\"168\" cy=\"46\" r=\"16\"/><path class=\"ln thin s4\" d=\"M168 62L148 90\"/><circle class=\"ln thin s4 f4\" cx=\"148\" cy=\"98\" r=\"8\"/><path class=\"ln thin s4\" d=\"M168 62L182 90\"/><circle class=\"ln thin s4 f4\" cx=\"182\" cy=\"98\" r=\"8\"/><circle class=\"ln s4 f4 dep\" cx=\"232\" cy=\"46\" r=\"16\"/><path class=\"ln thin s4\" d=\"M232 62L218 90\"/><circle class=\"ln thin s4 f4\" cx=\"218\" cy=\"98\" r=\"8\"/><path class=\"ln thin s4\" d=\"M232 62L252 90\"/><circle class=\"ln thin s4 f4\" cx=\"252\" cy=\"98\" r=\"8\"/><path class=\"ln s4\" d=\"M192 40l8 6l-8 6M208 40l-8 6l8 6\"/><text class=\"lb sm t4\" x=\"200\" y=\"136\" text-anchor=\"middle\">Two blocs</text><rect x=\"138\" y=\"18\" width=\"124\" height=\"126\" fill=\"transparent\"/></g><g data-p=\"w3\" data-pick=\"multi\"><circle class=\"ln s6 f6 dep\" cx=\"332\" cy=\"40\" r=\"11\"/><circle class=\"ln s6 f6 dep\" cx=\"362.4\" cy=\"62.1\" r=\"11\"/><circle class=\"ln s6 f6 dep\" cx=\"350.8\" cy=\"97.9\" r=\"11\"/><circle class=\"ln s6 f6 dep\" cx=\"313.2\" cy=\"97.9\" r=\"11\"/><circle class=\"ln s6 f6 dep\" cx=\"301.6\" cy=\"62.1\" r=\"11\"/><text class=\"lb sm t6\" x=\"332\" y=\"136\" text-anchor=\"middle\">Several powers</text><rect x=\"270\" y=\"18\" width=\"126\" height=\"126\" fill=\"transparent\"/></g><g data-p=\"g3\"><rect class=\"glow\" x=\"276\" y=\"20\" width=\"114\" height=\"126\" rx=\"14\" style=\"fill:none;stroke:#F2C200;stroke-width:3\"/></g><g data-p=\"big\"><circle class=\"ln s6 f6 dep\" cx=\"200\" cy=\"24\" r=\"14\"/><circle class=\"ln s6 f6 dep\" cx=\"245.7\" cy=\"57.2\" r=\"14\"/><circle class=\"ln s6 f6 dep\" cx=\"228.2\" cy=\"110.8\" r=\"14\"/><circle class=\"ln s6 f6 dep\" cx=\"171.8\" cy=\"110.8\" r=\"14\"/><circle class=\"ln s6 f6 dep\" cx=\"154.3\" cy=\"57.2\" r=\"14\"/></g><g data-p=\"mlab\"><text class=\"lb t6\" x=\"322\" y=\"138\" text-anchor=\"middle\">Multipolar world</text></g><g data-p=\"ring\"><circle class=\"flow7\" cx=\"200\" cy=\"72\" r=\"48\"/><path class=\"ln thin s7\" d=\"M92 72H148\"/><text class=\"lb sm t7\" x=\"14\" y=\"66\">Collective</text><text class=\"lb sm t7\" x=\"14\" y=\"84\">security</text></g><g data-p=\"talk\"><ellipse class=\"ln s1 f1\" cx=\"322\" cy=\"30\" rx=\"64\" ry=\"18\"/><path class=\"ln s1 f1\" d=\"M282 42l-16 14l26 -9z\"/><text class=\"lb sm t1\" x=\"322\" y=\"35\" text-anchor=\"middle\">Talks, not force</text></g><g data-p=\"un\"><rect class=\"ln\" style=\"fill:#fff\" x=\"178\" y=\"58\" width=\"44\" height=\"28\" rx=\"6\"/><text class=\"lb\" x=\"200\" y=\"78\" text-anchor=\"middle\">UN</text></g></svg>",
+  "gains": "<svg viewBox=\"0 0 400 142\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"India and Russia joined by more than 80 agreements; India gains on Kashmir, energy, terrorism information, Central Asia and China\"><g data-p=\"ind\"><circle class=\"ln s1 f1 dep\" cx=\"64\" cy=\"40\" r=\"28\"/><text class=\"lb t1\" x=\"64\" y=\"46\" text-anchor=\"middle\">India</text></g><g data-p=\"rus\"><circle class=\"ln s2 f2 dep\" cx=\"336\" cy=\"40\" r=\"28\"/><text class=\"lb t2\" x=\"336\" y=\"46\" text-anchor=\"middle\">Russia</text></g><g data-p=\"deal\"><path class=\"ln bold\" d=\"M94 40H306\"/><text class=\"lb sm\" x=\"200\" y=\"30\" text-anchor=\"middle\">More than 80 agreements</text><text class=\"lb sm\" x=\"200\" y=\"60\" text-anchor=\"middle\">Strategic Agreement, 2001</text></g><g data-p=\"glab\"><path class=\"flow3\" d=\"M46 110C38 96 42 84 54 74\"/><path class=\"ln s3\" style=\"fill:var(--c3)\" d=\"M58 68l-11 6l9 7z\"/><text class=\"lb sm t3\" x=\"14\" y=\"128\">India benefits</text></g><g data-p=\"hA\"><g transform=\"translate(24 101) scale(0.64 0.64)\"><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#73BCBC\" stroke=\"#1B2A4E\" stroke-width=\"3.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"3.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.6,-24C-17,-35 -9,-42.4 1,-42C10,-41.8 16,-35 14.6,-26.5C11.5,-31 7,-34.6 2,-34.8C-3,-34.5 -8,-33 -10.6,-29C-12,-27 -13,-23.5 -14.6,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.64\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text class=\"lb sm t6\" x=\"40\" y=\"96\">Aman:</text><text class=\"lb sm\" x=\"78\" y=\"96\">Strategic and political cooperation</text></g><g data-p=\"hZ\"><g transform=\"translate(24 131) scale(0.64 0.64)\"><path d=\"M-11,-34C-22,-37 -27,-25 -22,-10C-19.5,-16 -17,-21 -13,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#B299D1\" stroke=\"#1B2A4E\" stroke-width=\"3.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"3.42\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.64\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text class=\"lb sm t8\" x=\"40\" y=\"126\">Zoya:</text><text class=\"lb sm\" x=\"78\" y=\"126\">Cooperation in defence, energy and science</text></g><g data-p=\"xz\"><path class=\"ray\" d=\"M76 121L296 126\"/></g><g data-p=\"ta\"><path class=\"ln good\" style=\"stroke-width:4\" d=\"M266 94l5.6 6.4l11.2 -14.4\"/></g><g data-p=\"c1\"><rect class=\"ln thin s3 f3\" x=\"128\" y=\"77\" width=\"58.8\" height=\"26\" rx=\"13\"/><text class=\"lb sm t3\" x=\"157.4\" y=\"95\" text-anchor=\"middle\">Kashmir</text></g><g data-p=\"c2\"><rect class=\"ln thin s3 f3\" x=\"194.8\" y=\"77\" width=\"52.4\" height=\"26\" rx=\"13\"/><text class=\"lb sm t3\" x=\"221\" y=\"95\" text-anchor=\"middle\">Energy</text></g><g data-p=\"c3\"><rect class=\"ln thin s3 f3\" x=\"255.2\" y=\"77\" width=\"103.6\" height=\"26\" rx=\"13\"/><text class=\"lb sm t3\" x=\"307\" y=\"95\" text-anchor=\"middle\">Terrorism info</text></g><g data-p=\"c4\"><rect class=\"ln thin s3 f3\" x=\"128\" y=\"109\" width=\"90.8\" height=\"26\" rx=\"13\"/><text class=\"lb sm t3\" x=\"173.4\" y=\"127\" text-anchor=\"middle\">Central Asia</text></g><g data-p=\"c5\"><rect class=\"ln thin s3 f3\" x=\"226.8\" y=\"109\" width=\"97.2\" height=\"26\" rx=\"13\"/><text class=\"lb sm t3\" x=\"275.4\" y=\"127\" text-anchor=\"middle\">China balance</text></g></svg>",
+  "twoway": "<svg viewBox=\"0 0 400 206\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A two-way street: oil, nuclear energy and the cryogenic rocket go to India; Russia gains a market for its arms\"><g data-p=\"ind\"><circle class=\"ln s1 f1 dep\" cx=\"64\" cy=\"104\" r=\"32\"/><text class=\"lb t1\" x=\"64\" y=\"110\" text-anchor=\"middle\">India</text></g><g data-p=\"rus\"><circle class=\"ln s2 f2 dep\" cx=\"336\" cy=\"104\" r=\"32\"/><text class=\"lb t2\" x=\"336\" y=\"110\" text-anchor=\"middle\">Russia</text></g><g data-p=\"to_in\"><path class=\"flow1\" d=\"M300 84C250 38 150 38 100 84\"/><path class=\"ln s1\" style=\"fill:var(--c1)\" d=\"M98 86l4 -13l8 9z\"/></g><g data-p=\"to_ru\"><path class=\"flow2\" d=\"M100 124C150 170 250 170 300 124\"/><path class=\"ln s2\" style=\"fill:var(--c2)\" d=\"M302 122l-4 13l-8 -9z\"/></g><g data-p=\"q\"><text class=\"lb t1\" x=\"200\" y=\"30\" text-anchor=\"middle\">?</text><text class=\"lb t2\" x=\"200\" y=\"192\" text-anchor=\"middle\">?</text></g><g data-p=\"both\"><text class=\"lb t3\" x=\"200\" y=\"110\" text-anchor=\"middle\">Both sides gain</text></g><g data-p=\"l_in\"><text class=\"lb sm t1\" x=\"200\" y=\"26\" text-anchor=\"middle\">Oil, nuclear energy, cryogenic rocket</text></g><g data-p=\"l_ru\"><text class=\"lb sm t2\" x=\"200\" y=\"192\" text-anchor=\"middle\">Russia: a market for its arms</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "read",
+   "title": "Which facts count?",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "The story",
+     "say": [
+      {
+       "hi": "India aur Russia pakke dost hain, aur examiner poochhta hai, kyon.",
+       "dev": "इंडिया और रशिया पक्के दोस्त हैं, और एग्ज़ामिनर पूछता है, क्यों।",
+       "en": "India and Russia are firm friends, and the examiner asks why."
+      },
+      {
+       "hi": "Any three reasons chahiye, aur Examine yaani har reason khol kar likho.",
+       "dev": "एनी थ्री रीज़न्स चाहिए, और एग्ज़ामिन यानी हर रीज़न खोल कर लिखो।",
+       "en": "He wants any three reasons, and Examine means you open up each reason."
+      },
+      {
+       "hi": "Ab do classmates ki copy dekho, Riya ne pehla reason likha Bhilai steel plant, aur Aman ne more than 80 agreements.",
+       "dev": "अब दो क्लासमेट्स की कॉपी देखो, रिया ने पहला रीज़न लिखा भिलाई स्टील प्लांट, और अमन ने मोर दैन एटी एग्रीमेंट्स।",
+       "en": "Now look at two classmates' copies: Riya wrote the Bhilai steel plant as her first reason, and Aman wrote more than 80 agreements."
+      }
+     ],
+     "board": [
+      {
+       "type": "question",
+       "at": 0,
+       "label": "CBQ · Teachers' bank"
+      },
+      {
+       "type": "fig",
+       "fig": "split",
+       "at": 0.3
+      },
+      {
+       "type": "mark",
+       "target": "rel",
+       "style": "highlight",
+       "at": 0.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "riya"
+       ],
+       "at": 2.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "aman"
+       ],
+       "at": 2.74
+      },
+      {
+       "type": "mark",
+       "target": "n",
+       "style": "underline",
+       "at": 1.15
+      },
+      {
+       "type": "mark",
+       "target": "cmd",
+       "style": "underline",
+       "at": 1.55
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "riya"
+       ],
+       "at": 2.5
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "aman"
+       ],
+       "at": 2.9
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Quick challenge",
+     "say": [
+      {
+       "hi": "Ab jaldi batao, Riya aur Aman me se marks kisko milenge?",
+       "dev": "अब जल्दी बताओ, रिया और अमन में से मार्क्स किसको मिलेंगे?",
+       "en": "Quick, tell me: between Riya and Aman, who gets the marks?"
+      }
+     ],
+     "board": [
+      {
+       "type": "pulse",
+       "ids": [
+        "riya"
+       ],
+       "at": 0.45
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "aman"
+       ],
+       "at": 0.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "yes"
+       ],
+       "at": "ans"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "bet": true,
+      "device": "confidence-bet",
+      "prompt": "Quick! Whose first fact earns marks?",
+      "xp": 10,
+      "sure_say": [
+       {
+        "hi": "Itne pakke the, to ek baar aur dekho.",
+        "dev": "इतने पक्के थे, तो एक बार और देखो।",
+        "en": "You were so sure; take one more look."
+       }
+      ],
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya’s point",
+        "say": [
+         {
+          "hi": "Riya ka fact sahi hai, par ye kis desh ke saath tha, aur kab?",
+          "dev": "रिया का फ़ैक्ट सही है, पर ये किस देश के साथ था, और कब?",
+          "en": "Riya's fact is correct, but which country was it with, and when?"
+         },
+         {
+          "hi": "Question ko ek baar aur padho, phir socho.",
+          "dev": "क्वेश्चन को एक बार और पढ़ो, फिर सोचो।",
+          "en": "Read the question once more, and think again."
+         }
+        ]
+       },
+       {
+        "v": "aman",
+        "t": "Aman’s point",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Kya baat hai!",
+          "dev": "क्या बात है!",
+          "en": "Brilliant!"
+         },
+         {
+          "hi": "Marks Aman ke point ko milte hain, jabki Riya ka fact bhi sach hai.",
+          "dev": "मार्क्स अमन के पॉइंट को मिलते हैं, जबकि रिया का फ़ैक्ट भी सच है।",
+          "en": "The marks go to Aman's point, although Riya's fact is true as well."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "Both points",
+        "say": [
+         {
+          "hi": "Sach hona kaafi nahi hai, question ne ek time limit di hai.",
+          "dev": "सच होना काफ़ी नहीं है, क्वेश्चन ने एक टाइम लिमिट दी है।",
+          "en": "Being true is not enough; the question has set a time limit."
+         },
+         {
+          "hi": "Use question me dhundho, phir socho.",
+          "dev": "उसे क्वेश्चन में ढूँढो, फिर सोचो।",
+          "en": "Find it in the question, and think again."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "The phrase that decides",
+     "say": [
+      {
+       "hi": "Ruko, dono facts NCERT me hain, aur dono sach hain.",
+       "dev": "रुको, दोनों फ़ैक्ट्स एन सी ई आर टी में हैं, और दोनों सच हैं।",
+       "en": "Wait, both facts are in NCERT, and both are true."
+      },
+      {
+       "hi": "To question ke kaun se words Riya ke fact ko bahar kar dete hain?",
+       "dev": "तो क्वेश्चन के कौन से वर्ड्स रिया के फ़ैक्ट को बाहर कर देते हैं?",
+       "en": "So which words of the question knock Riya's fact out?"
+      }
+     ],
+     "board": [
+      {
+       "type": "mark",
+       "target": "when",
+       "style": "highlight",
+       "at": "ans"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "axis",
+        "cut"
+       ],
+       "at": "ok:1.3"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "after",
+        "adot"
+       ],
+       "at": "ok:1.75"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "before",
+        "rdot"
+       ],
+       "at": "ok:2.3"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "no"
+       ],
+       "at": "ok:2.8"
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "yes"
+       ],
+       "at": "ok:3.5"
+      }
+     ],
+     "ask": {
+      "kind": "catch",
+      "device": "trap-word",
+      "prompt": "Tap the words that rule Riya’s fact out",
+      "xp": 10,
+      "options": [
+       {
+        "v": "when",
+        "t": "after the disintegration",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul sahi pakda!",
+          "dev": "बिल्कुल सही पकड़ा!",
+          "en": "Spot on!"
+         },
+         {
+          "hi": "After the disintegration yaani December 1991 ke baad, jab Soviet Union toota aur Russia uska successor state bana.",
+          "dev": "आफ़्टर द डिसइंटीग्रेशन यानी दिसंबर उन्नीस सौ इक्यानवे के बाद, जब सोवियत यूनियन टूटा और रशिया उसका सक्सेसर स्टेट बना।",
+          "en": "After the disintegration means after December 1991, when the Soviet Union broke up and Russia became its successor state."
+         },
+         {
+          "hi": "Riya ka Bhilai wala fact USSR ke time ka hai, sach hai, par is question me uske koi marks nahi.",
+          "dev": "रिया का भिलाई वाला फ़ैक्ट यू एस एस आर के टाइम का है, सच है, पर इस क्वेश्चन में उसके कोई मार्क्स नहीं।",
+          "en": "Riya's Bhilai fact is from the time of the USSR; it is true, but it earns no marks in this question."
+         },
+         {
+          "hi": "To yaad rakho, har fact December 1991 ke baad ka, aur desh ka naam Russia, chalo ab copy shuru karte hain.",
+          "dev": "तो याद रखो, हर फ़ैक्ट दिसंबर उन्नीस सौ इक्यानवे के बाद का, और देश का नाम रशिया, चलो अब कॉपी शुरू करते हैं।",
+          "en": "So remember: every fact from after December 1991, and the country is Russia; come on, let's start the copy."
+         }
+        ]
+       },
+       {
+        "v": "n",
+        "t": "any three",
+        "say": [
+         {
+          "hi": "Any three sirf ginti batata hai, kitne points likhne hain.",
+          "dev": "एनी थ्री सिर्फ़ गिनती बताता है, कितने पॉइंट्स लिखने हैं।",
+          "en": "Any three only gives the count of points."
+         },
+         {
+          "hi": "Riya ka fact kis time ka hai, wo batane wale words dhundho, phir socho.",
+          "dev": "रिया का फ़ैक्ट किस टाइम का है, वो बताने वाले वर्ड्स ढूँढो, फिर सोचो।",
+          "en": "Find the words about the time of Riya's fact, and think again."
+         }
+        ]
+       },
+       {
+        "v": "cmd",
+        "t": "Examine",
+        "say": [
+         {
+          "hi": "Examine batata hai kaise likhna hai, ye koi fact bahar nahi karta.",
+          "dev": "एग्ज़ामिन बताता है कैसे लिखना है, ये कोई फ़ैक्ट बाहर नहीं करता।",
+          "en": "Examine tells you how to write; it rules no fact out."
+         },
+         {
+          "hi": "Time batane wale words dhundho, phir socho.",
+          "dev": "टाइम बताने वाले वर्ड्स ढूँढो, फिर सोचो।",
+          "en": "Find the words that give the time, and think again."
+         }
+        ]
+       },
+       {
+        "v": "rel",
+        "t": "friendly and cooperative relations",
+        "say": [
+         {
+          "hi": "Riya ka fact bhi dosti ka hi hai, to ye words use bahar nahi karte.",
+          "dev": "रिया का फ़ैक्ट भी दोस्ती का ही है, तो ये वर्ड्स उसे बाहर नहीं करते।",
+          "en": "Riya's fact is about the friendship too, so these words do not rule it out."
+         },
+         {
+          "hi": "Time batane wale words dhundho, phir socho.",
+          "dev": "टाइम बताने वाले वर्ड्स ढूँढो, फिर सोचो।",
+          "en": "Find the words that give the time, and think again."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "title": "Reason 1: what both want",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "The opening line",
+     "say": [
+      {
+       "hi": "Copy ka structure dekho: opening line, teen headed points do do marks ke, aur closing line.",
+       "dev": "कॉपी का स्ट्रक्चर देखो, ओपनिंग लाइन, तीन हेडेड पॉइंट्स दो दो मार्क्स के, और क्लोज़िंग लाइन।",
+       "en": "Look at the shape of the copy: an opening line, three headed points of 2 marks each, and a closing line."
+      },
+      {
+       "hi": "Opening line likho: India has maintained good relations with all the post-communist countries, but its strongest relations are with Russia.",
+       "dev": "ओपनिंग लाइन लिखो, इंडिया हैज़ मेंटेन्ड गुड रिलेशन्स विद ऑल द पोस्ट-कम्युनिस्ट कंट्रीज़, बट इट्स स्ट्रॉन्गेस्ट रिलेशन्स आर विद रशिया।",
+       "en": "Write the opening line: India has maintained good relations with all the post-communist countries, but its strongest relations are with Russia."
+      },
+      {
+       "hi": "Phir likho, the main reasons are, aur ab pehla reason.",
+       "dev": "फिर लिखो, द मेन रीज़न्स आर, और अब पहला रीज़न।",
+       "en": "Then write: the main reasons are; and now the first reason."
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "worlds",
+       "at": 0.05
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sk1"
+       ],
+       "at": 0.25
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sk2"
+       ],
+       "at": 0.45
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sk3"
+       ],
+       "at": 0.8
+      },
+      {
+       "type": "show",
+       "ids": [
+        "skg"
+       ],
+       "at": 1.05
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "India has maintained good relations with all the post-communist countries,",
+       "at": 1.35
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "indent": 1,
+       "color": "blue",
+       "text": "but its strongest relations are with Russia. The main reasons are:",
+       "at": 1.8
+      }
+     ]
+    },
+    {
+     "id": "s05",
+     "title": "Which world?",
+     "say": [
+      {
+       "hi": "Board par teen tarah ki duniya hain: ek superpower wali, do blocs wali, aur kai powers wali.",
+       "dev": "बोर्ड पर तीन तरह की दुनिया हैं, एक सुपरपावर वाली, दो ब्लॉक्स वाली, और कई पावर्स वाली।",
+       "en": "The board shows three kinds of world: one with a single superpower, one with two blocs, and one with several powers."
+      },
+      {
+       "hi": "Cold War me do blocs the, aur 1991 ke baad sirf ek superpower bacha, US.",
+       "dev": "कोल्ड वॉर में दो ब्लॉक्स थे, और उन्नीस सौ इक्यानवे के बाद सिर्फ़ एक सुपरपावर बचा, यू एस।",
+       "en": "In the Cold War there were two blocs, and after 1991 only one superpower was left, the US."
+      },
+      {
+       "hi": "India aur Russia dono kaisi duniya chahte hain?",
+       "dev": "इंडिया और रशिया दोनों कैसी दुनिया चाहते हैं?",
+       "en": "What kind of world do India and Russia both want?"
+      }
+     ],
+     "board": [
+      {
+       "type": "swap",
+       "hide": [
+        "sk1",
+        "sk2",
+        "sk3",
+        "skg"
+       ],
+       "show": [
+        "frame",
+        "w1"
+       ],
+       "at": 0.35
+      },
+      {
+       "type": "show",
+       "ids": [
+        "w2"
+       ],
+       "at": 0.6
+      },
+      {
+       "type": "show",
+       "ids": [
+        "w3"
+       ],
+       "at": 0.85
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "w2"
+       ],
+       "at": 1.2
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "w1"
+       ],
+       "at": 1.75
+      },
+      {
+       "type": "show",
+       "ids": [
+        "g3"
+       ],
+       "at": "ans"
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "w3"
+       ],
+       "at": "ok:2.4"
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "device": "predict-then-see",
+      "prompt": "Reason 1: which world do both want?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "one",
+        "t": "One superpower",
+        "say": [
+         {
+          "hi": "Ye to wahi duniya hai jo 1991 ke baad bani.",
+          "dev": "ये तो वही दुनिया है, जो उन्नीस सौ इक्यानवे के बाद बनी।",
+          "en": "That is the very world that came after 1991."
+         },
+         {
+          "hi": "Vision us duniya ka hai jo dono banana chahte hain, phir socho.",
+          "dev": "विज़न उस दुनिया का है, जो दोनों बनाना चाहते हैं, फिर सोचो।",
+          "en": "A vision is about the world both want to build; think again."
+         }
+        ]
+       },
+       {
+        "v": "two",
+        "t": "Two blocs",
+        "say": [
+         {
+          "hi": "Do blocs wali duniya to Cold War thi, jo 1991 me khatam hui.",
+          "dev": "दो ब्लॉक्स वाली दुनिया तो कोल्ड वॉर थी, जो उन्नीस सौ इक्यानवे में ख़त्म हुई।",
+          "en": "The world of two blocs was the Cold War, which ended in 1991."
+         },
+         {
+          "hi": "Dono har desh ki independent foreign policy maante hain, phir socho.",
+          "dev": "दोनों हर देश की इंडिपेंडेंट फ़ॉरेन पॉलिसी मानते हैं, फिर सोचो।",
+          "en": "Both believe in an independent foreign policy for every country; think again."
+         }
+        ]
+       },
+       {
+        "v": "multi",
+        "t": "Several powers that co-exist",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Wah!",
+          "dev": "वाह!",
+          "en": "Wow!"
+         },
+         {
+          "hi": "Kai powers saath saath co-exist karein, isi ko book kehti hai multipolar world.",
+          "dev": "कई पावर्स साथ साथ को-एग्ज़िस्ट करें, इसी को बुक कहती है मल्टीपोलर वर्ल्ड।",
+          "en": "Several powers co-existing side by side: that's what the book calls a multipolar world."
+         },
+         {
+          "hi": "Ye vision dono ka shared hai, isliye heading hai: Shared vision of a multipolar world.",
+          "dev": "ये विज़न दोनों का शेयर्ड है, इसलिए हेडिंग है, शेयर्ड विज़न ऑफ़ अ मल्टीपोलर वर्ल्ड।",
+          "en": "Both share this vision, so the heading is: Shared vision of a multipolar world."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "Inside the vision",
+     "say": [
+      {
+       "hi": "Chalo, is multipolar duniya ko zara paas se dekhte hain.",
+       "dev": "चलो, इस मल्टीपोलर दुनिया को ज़रा पास से देखते हैं।",
+       "en": "Come, let's look at this multipolar world up close."
+      },
+      {
+       "hi": "Ek aur classmate, Zoya, ne is vision par chaar lines likhi hain, aur aaj examiner tum ho.",
+       "dev": "एक और क्लासमेट, ज़ोया, ने इस विज़न पर चार लाइन्स लिखी हैं, और आज एग्ज़ामिनर तुम हो।",
+       "en": "Another classmate, Zoya, has written four lines on this vision, and today you are the examiner."
+      },
+      {
+       "hi": "Har line par tick ya cross lagao, batao, kaunsi lines galat hain?",
+       "dev": "हर लाइन पर टिक या क्रॉस लगाओ, बताओ, कौनसी लाइन्स ग़लत हैं?",
+       "en": "Put a tick or a cross on each line: which lines are wrong?"
+      }
+     ],
+     "board": [
+      {
+       "type": "swap",
+       "hide": [
+        "frame",
+        "w1",
+        "w2",
+        "w3",
+        "g3"
+       ],
+       "show": [
+        "big",
+        "mlab"
+       ],
+       "at": 0.4
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ring"
+       ],
+       "at": 0.8
+      },
+      {
+       "type": "copy",
+       "who": "Zoya",
+       "lines": [
+        "Several powers co-exist",
+        "Security is collective",
+        "Conflicts are settled by the superpower",
+        "Each country joins one of two blocs"
+       ],
+       "at": 1.0
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "big"
+       ],
+       "at": 2.2
+      },
+      {
+       "type": "point",
+       "n": "1.",
+       "head": "Shared vision of a multipolar world:",
+       "text": "Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation,",
+       "at": "ok:1.1"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "talk"
+       ],
+       "at": "ok:1.6"
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.",
+       "mark": "2",
+       "at": "ok:3.3"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "un"
+       ],
+       "at": "ok:3.6"
+      }
+     ],
+     "ask": {
+      "kind": "examine",
+      "device": "be-the-examiner",
+      "prompt": "Mark each line of Zoya’s vision",
+      "xp": 15,
+      "lines": [
+       {
+        "ok": true
+       },
+       {
+        "ok": true
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Is line ko vision ke hisaab se dobara padho.",
+          "dev": "इस लाइन को विज़न के हिसाब से दोबारा पढ़ो।",
+          "en": "Read this line again against the vision."
+         },
+         {
+          "hi": "Several powers ki duniya me jhagde kaise suljhenge, phir socho.",
+          "dev": "सेवरल पावर्स की दुनिया में झगड़े कैसे सुलझेंगे, फिर सोचो।",
+          "en": "In a world of several powers, how will conflicts be settled; think again."
+         }
+        ]
+       },
+       {
+        "ok": false,
+        "say": [
+         {
+          "hi": "Har desh ki foreign policy kaun tay kare?",
+          "dev": "हर देश की फ़ॉरेन पॉलिसी कौन तय करे?",
+          "en": "Who should decide each country's foreign policy?"
+         },
+         {
+          "hi": "Is line ko dobara padho, phir socho.",
+          "dev": "इस लाइन को दोबारा पढ़ो, फिर सोचो।",
+          "en": "Read this line again, and think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Multipolar duniya me sab powers saath saath hain, koi kisi ka boss nahi.",
+        "dev": "मल्टीपोलर दुनिया में सब पावर्स साथ साथ हैं, कोई किसी का बॉस नहीं।",
+        "en": "In a multipolar world all powers stand side by side; no one is anyone’s boss."
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Kya examiner ho!",
+        "dev": "क्या एग्ज़ामिनर हो!",
+        "en": "What an examiner!"
+       },
+       {
+        "hi": "Teesri line galat thi, is vision me conflicts negotiation se settle hote hain, kisi ek superpower se nahi.",
+        "dev": "तीसरी लाइन ग़लत थी, इस विज़न में कॉन्फ़्लिक्ट्स नेगोशिएशन से सेटल होते हैं, किसी एक सुपरपावर से नहीं।",
+        "en": "The third line was wrong: in this vision conflicts are settled through negotiation, not by one superpower."
+       },
+       {
+        "hi": "Aur chauthi bhi, vision me har desh apni foreign policy khud tay karta hai, kisi bloc me nahi bandhta.",
+        "dev": "और चौथी भी, विज़न में हर देश अपनी फ़ॉरेन पॉलिसी ख़ुद तय करता है, किसी ब्लॉक में नहीं बँधता।",
+        "en": "And the fourth too: in the vision every country decides its own foreign policy and is tied to no bloc."
+       },
+       {
+        "hi": "Ab copy par likho: every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.",
+        "dev": "अब कॉपी पर लिखो, एवरी कंट्री हैज़ ऐन इंडिपेंडेंट फ़ॉरेन पॉलिसी, एंड बॉडीज़ लाइक द यू एन आर स्ट्रेंथन्ड एंड डेमोक्रटाइज़्ड।",
+        "en": "Now write on the copy: every country has an independent foreign policy, and bodies like the UN are strengthened and democratised."
+       },
+       {
+        "hi": "Democratised yaani UN ke decisions me zyada deshon ki awaaz, aur pehle point ke poore do marks.",
+        "dev": "डेमोक्रटाइज़्ड यानी यू एन के डिसीज़न्स में ज़्यादा देशों की आवाज़, और पहले पॉइंट के पूरे दो मार्क्स।",
+        "en": "Democratised means more countries have a say in UN decisions; and point 1 gets its full 2 marks."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "title": "Reason 2: the agreements",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "Point 2: the heading",
+     "say": [
+      {
+       "hi": "Ab doosra reason, aur yaad hai Aman ka fact, wo yahin kaam aata hai.",
+       "dev": "अब दूसरा रीज़न, और याद है अमन का फ़ैक्ट, वो यहीं काम आता है।",
+       "en": "Now the second reason, and remember Aman's fact: this is where it comes in."
+      },
+      {
+       "hi": "India aur Russia ne more than 80 bilateral agreements sign kiye, Indo-Russian Strategic Agreement of 2001 ke part ke taur par.",
+       "dev": "इंडिया और रशिया ने मोर दैन एटी बाइलैटरल एग्रीमेंट्स साइन किए, इंडो-रशियन स्ट्रैटेजिक एग्रीमेंट ऑफ़ टू थाउज़ंड वन के पार्ट के तौर पर।",
+       "en": "India and Russia signed more than 80 bilateral agreements, as part of the Indo-Russian Strategic Agreement of 2001."
+      },
+      {
+       "hi": "Ab is fact par Aman aur Zoya ki headings alag hain, tumhe kiski sahi lagti hai?",
+       "dev": "अब इस फ़ैक्ट पर अमन और ज़ोया की हेडिंग्स अलग हैं, तुम्हें किसकी सही लगती है?",
+       "en": "Now Aman and Zoya have put different headings on this fact; whose looks right to you?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "gains",
+       "at": 0.1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ind",
+        "rus"
+       ],
+       "at": 0.55
+      },
+      {
+       "type": "show",
+       "ids": [
+        "deal"
+       ],
+       "at": 1.35
+      },
+      {
+       "type": "show",
+       "ids": [
+        "hA"
+       ],
+       "at": 2.25
+      },
+      {
+       "type": "show",
+       "ids": [
+        "hZ"
+       ],
+       "at": 2.42
+      },
+      {
+       "type": "show",
+       "ids": [
+        "xz",
+        "ta"
+       ],
+       "at": "ans"
+      },
+      {
+       "type": "point",
+       "n": "2.",
+       "head": "Strategic and political cooperation:",
+       "text": "More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001.",
+       "at": "ok:2.3"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "next-step",
+      "prompt": "Whose heading fits the fact?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "aman",
+        "t": "Aman",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Exactly right!"
+         },
+         {
+          "hi": "Agreements ek strategic aur political rishta banate hain, bilateral yaani do deshon ke beech.",
+          "dev": "एग्रीमेंट्स एक स्ट्रैटेजिक और पॉलिटिकल रिश्ता बनाते हैं, बाइलैटरल यानी दो देशों के बीच।",
+          "en": "Agreements build a strategic and political relationship; bilateral means between two countries."
+         },
+         {
+          "hi": "Heading likho, Strategic and political cooperation, phir Aman ka fact.",
+          "dev": "हेडिंग लिखो, स्ट्रैटेजिक एंड पॉलिटिकल कोऑपरेशन, फिर अमन का फ़ैक्ट।",
+          "en": "Write the heading, Strategic and political cooperation, then Aman's fact."
+         }
+        ]
+       },
+       {
+        "v": "zoya",
+        "t": "Zoya",
+        "say": [
+         {
+          "hi": "Zoya ki heading teesre reason ki hai, jahan arms aur oil ki baat hogi.",
+          "dev": "ज़ोया की हेडिंग तीसरे रीज़न की है, जहाँ आर्म्स और ऑयल की बात होगी।",
+          "en": "Zoya's heading belongs to the third reason, about arms and oil."
+         },
+         {
+          "hi": "Agreements kis tarah ka rishta banate hain, phir socho.",
+          "dev": "एग्रीमेंट्स किस तरह का रिश्ता बनाते हैं, फिर सोचो।",
+          "en": "What kind of relationship do agreements build; think again."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "Both",
+        "say": [
+         {
+          "hi": "Ek fact ke upar ek hi heading aati hai, aur ye do alag reasons ki headings hain.",
+          "dev": "एक फ़ैक्ट के ऊपर एक ही हेडिंग आती है, और ये दो अलग रीज़न्स की हेडिंग्स हैं।",
+          "en": "One fact takes one heading, and these are the headings of two different reasons."
+         },
+         {
+          "hi": "Agreements kis tarah ka rishta banate hain, phir socho.",
+          "dev": "एग्रीमेंट्स किस तरह का रिश्ता बनाते हैं, फिर सोचो।",
+          "en": "What kind of relationship do agreements build; think again."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "title": "What Examine wants",
+     "say": [
+      {
+       "hi": "Bahut bachche yahin ruk jaate hain: heading, ek fact, aur agla point.",
+       "dev": "बहुत बच्चे यहीं रुक जाते हैं, हेडिंग, एक फ़ैक्ट, और अगला पॉइंट।",
+       "en": "Many students stop right here: a heading, one fact, and on to the next point."
+      },
+      {
+       "hi": "Point 1 me humne heading ke baad poora vision khol kar likha tha.",
+       "dev": "पॉइंट वन में हमने हेडिंग के बाद पूरा विज़न खोल कर लिखा था।",
+       "en": "In point 1 we wrote out the whole vision after the heading."
+      },
+      {
+       "hi": "Aur command word hai Examine, to batao, point 2 me abhi kya missing hai?",
+       "dev": "और कमांड वर्ड है एग्ज़ामिन, तो बताओ, पॉइंट टू में अभी क्या मिसिंग है?",
+       "en": "And the command word is Examine, so tell me: what is point 2 still missing?"
+      }
+     ],
+     "board": [
+      {
+       "type": "swap",
+       "hide": [
+        "hA",
+        "hZ",
+        "xz",
+        "ta"
+       ],
+       "show": [
+        "glab"
+       ],
+       "at": "ok:1.5"
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism,",
+       "at": "ok:2.25"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c1"
+       ],
+       "at": "ok:2.45"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c2"
+       ],
+       "at": "ok:2.6"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c3"
+       ],
+       "at": "ok:2.85"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c4"
+       ],
+       "at": "ok:3.3"
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "indent": 1,
+       "color": "blue",
+       "text": "access to Central Asia and balancing its relations with China.",
+       "mark": "2",
+       "at": "ok:3.35"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c5"
+       ],
+       "at": "ok:3.7"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "next-step",
+      "prompt": "‘Examine’: what must point 2 still say?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "none",
+        "t": "Nothing: the fact is enough",
+        "say": [
+         {
+          "hi": "Heading aur ek fact se Examine poora nahi hota.",
+          "dev": "हेडिंग और एक फ़ैक्ट से एग्ज़ामिन पूरा नहीं होता।",
+          "en": "A heading and one fact do not complete Examine."
+         },
+         {
+          "hi": "Point 1 ko dekho, wahan heading ke baad kitna likha tha, phir socho.",
+          "dev": "पॉइंट वन को देखो, वहाँ हेडिंग के बाद कितना लिखा था, फिर सोचो।",
+          "en": "Look at point 1 and how much was written after the heading; think again."
+         }
+        ]
+       },
+       {
+        "v": "who",
+        "t": "Who gains, on which issues",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ye hui na baat!",
+          "dev": "ये हुई न बात!",
+          "en": "That's the way!"
+         },
+         {
+          "hi": "Examine ka matlab hai reason ko kholna, yahan, kisko kya mila, aur kis issue par.",
+          "dev": "एग्ज़ामिन का मतलब है रीज़न को खोलना, यहाँ, किसको क्या मिला, और किस इशू पर।",
+          "en": "Examine means opening up the reason; here, who gained what, and on which issue."
+         },
+         {
+          "hi": "Copy par likho: India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism.",
+          "dev": "कॉपी पर लिखो, इंडिया बेनिफ़िट्स ऑन इशूज़ लाइक कश्मीर, एनर्जी सप्लाइज़, शेयरिंग इन्फ़ॉर्मेशन ऑन इंटरनैशनल टेररिज़्म।",
+          "en": "Write on the copy: India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism."
+         },
+         {
+          "hi": "Phir: access to Central Asia and balancing its relations with China.",
+          "dev": "फिर, ऐक्सेस टू सेंट्रल एशिया, एंड बैलेंसिंग इट्स रिलेशन्स विद चाइना।",
+          "en": "Then: access to Central Asia and balancing its relations with China."
+         }
+        ]
+       },
+       {
+        "v": "hist",
+        "t": "The history of the friendship",
+        "say": [
+         {
+          "hi": "Purani kahani is question ne maangi hi nahi.",
+          "dev": "पुरानी कहानी इस क्वेश्चन ने माँगी ही नहीं।",
+          "en": "This question never asked for the old story."
+         },
+         {
+          "hi": "Wo to 1991 se pehle ki baat ho jaati hai, phir socho.",
+          "dev": "वो तो उन्नीस सौ इक्यानवे से पहले की बात हो जाती है, फिर सोचो।",
+          "en": "That slides back to before 1991; think again."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "title": "Reason 3: who gains what?",
+   "scenes": [
+    {
+     "id": "s09",
+     "title": "Sort the facts",
+     "say": [
+      {
+       "hi": "Dosti tabhi chalti hai jab dono taraf kuch mile, ek path Russia se India, ek India se Russia.",
+       "dev": "दोस्ती तभी चलती है जब दोनों तरफ़ कुछ मिले, एक पाथ रशिया से इंडिया, एक इंडिया से रशिया।",
+       "en": "A friendship lasts only when both sides gain: one road from Russia to India, one from India to Russia."
+      },
+      {
+       "hi": "Teesra reason hai cooperation in defence, energy and science, aur yahin bachche direction galat likh dete hain.",
+       "dev": "तीसरा रीज़न है कोऑपरेशन इन डिफ़ेंस, एनर्जी एंड साइंस, और यहीं बच्चे डायरेक्शन ग़लत लिख देते हैं।",
+       "en": "The third reason is cooperation in defence, energy and science, and this is where students get the direction wrong."
+      },
+      {
+       "hi": "Har fact par poochho, zaroorat kiski thi, to batao, har card kis box me jayega?",
+       "dev": "हर फ़ैक्ट पर पूछो, ज़रूरत किसकी थी, तो बताओ, हर कार्ड किस बॉक्स में जाएगा?",
+       "en": "For each fact ask whose need it was; so, which box does each card go into?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "twoway",
+       "at": 0.1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ind",
+        "rus"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "to_in",
+        "q"
+       ],
+       "at": 0.72
+      },
+      {
+       "type": "show",
+       "ids": [
+        "to_ru"
+       ],
+       "at": 0.9
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "to_in",
+        "to_ru"
+       ],
+       "at": 1.8
+      },
+      {
+       "type": "swap",
+       "hide": [
+        "q"
+       ],
+       "show": [
+        "l_ru"
+       ],
+       "at": "ok:1.45"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "l_in"
+       ],
+       "at": "ok:1.85"
+      },
+      {
+       "type": "show",
+       "ids": [
+        "both"
+       ],
+       "at": "ok:1.95"
+      },
+      {
+       "type": "point",
+       "n": "3.",
+       "head": "Cooperation in defence, energy and science:",
+       "text": "Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia.",
+       "at": "ok:2.2"
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "predict-then-see",
+      "prompt": "Where does each fact go?",
+      "xp": 15,
+      "bins": [
+       "India benefits",
+       "Russia benefits"
+      ],
+      "cards": [
+       {
+        "t": "Oil needs",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Oil ki zaroorat kisko hai, phir socho.",
+          "dev": "ऑयल की ज़रूरत किसको है, फिर सोचो।",
+          "en": "Who needs the oil; think again."
+         }
+        ]
+       },
+       {
+        "t": "Arms market",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Arms bechta kaun hai, phir socho.",
+          "dev": "आर्म्स बेचता कौन है, फिर सोचो।",
+          "en": "Who sells the arms; think again."
+         }
+        ]
+       },
+       {
+        "t": "Cryogenic rocket",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Rocket ki zaroorat kisko thi, phir socho.",
+          "dev": "रॉकेट की ज़रूरत किसको थी, फिर सोचो।",
+          "en": "Who needed the rocket; think again."
+         }
+        ]
+       },
+       {
+        "t": "Nuclear energy",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Nuclear plans kiske hain, phir socho.",
+          "dev": "न्यूक्लियर प्लान्स किसके हैं, फिर सोचो।",
+          "en": "Whose nuclear plans are these; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har card par do sawaal: diya kisne, aur zaroorat kiski thi.",
+        "dev": "हर कार्ड पर दो सवाल, दिया किसने, और ज़रूरत किसकी थी।",
+        "en": "Two questions for every card: who gave it, and who needed it?"
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Shabaash!",
+        "dev": "शाबाश!",
+        "en": "Well done!"
+       },
+       {
+        "hi": "Is answer me Russia ka ek benefit hai, uske arms ka market, baaki teeno India ke hain.",
+        "dev": "इस आंसर में रशिया का एक बेनिफ़िट है, उसके आर्म्स का मार्केट, बाक़ी तीनों इंडिया के हैं।",
+        "en": "In this answer Russia has one benefit, the market for its arms; the other three are India's."
+       },
+       {
+        "hi": "Isliye point 3 shuru hota hai: Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia.",
+        "dev": "इसलिए पॉइंट थ्री शुरू होता है, रशिया बेनिफ़िट्स बिकॉज़ इंडिया इज़ वन ऑफ़ द लार्जेस्ट मार्केट्स फ़ॉर इट्स आर्म्स, एंड द इंडियन मिलिट्री गेट्स मोस्ट ऑफ़ इट्स हार्डवेयर फ़्रॉम रशिया।",
+        "en": "So point 3 begins: Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s10",
+     "title": "Finish the copy",
+     "say": [
+      {
+       "hi": "To pehli line me Russia ka benefit aa gaya, ab India ka.",
+       "dev": "तो पहली लाइन में रशिया का बेनिफ़िट आ गया, अब इंडिया का।",
+       "en": "So the first line has Russia's benefit; now India's."
+      },
+      {
+       "hi": "Likho: Russia is important for India’s oil needs and nuclear energy plans.",
+       "dev": "लिखो, रशिया इज़ इम्पॉर्टेंट फ़ॉर इंडियाज़ ऑयल नीड्स एंड न्यूक्लियर एनर्जी प्लान्स।",
+       "en": "Write: Russia is important for India’s oil needs and nuclear energy plans."
+      },
+      {
+       "hi": "Phir: and it helped India’s space industry by giving the cryogenic rocket when India needed it.",
+       "dev": "फिर, एंड इट हेल्प्ड इंडियाज़ स्पेस इंडस्ट्री बाय गिविंग द क्रायोजेनिक रॉकेट व्हेन इंडिया नीडेड इट।",
+       "en": "Then: and it helped India’s space industry by giving the cryogenic rocket when India needed it."
+      },
+      {
+       "hi": "Ab socho, koi chautha sach reason bhi likh do, to kitne extra marks milenge?",
+       "dev": "अब सोचो, कोई चौथा सच रीज़न भी लिख दो, तो कितने एक्स्ट्रा मार्क्स मिलेंगे?",
+       "en": "Now think: if you also write a fourth true reason, how many extra marks do you get?"
+      }
+     ],
+     "board": [
+      {
+       "type": "pulse",
+       "ids": [
+        "l_in"
+       ],
+       "at": 1.2
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "Russia is important for India’s oil needs and nuclear energy plans,",
+       "at": 1.4
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "indent": 1,
+       "color": "blue",
+       "text": "and it helped India’s space industry by giving the cryogenic rocket when India needed it.",
+       "mark": "2",
+       "at": 2.45
+      },
+      {
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "text": "Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative.",
+       "at": "ok:2.3"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "what-if",
+      "prompt": "A fourth true reason: extra marks?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "0",
+        "t": "0",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi jawab!",
+          "dev": "सही जवाब!",
+          "en": "Right answer!"
+         },
+         {
+          "hi": "Any three yaani teen points, har ek ke do marks, chautha kitna bhi sach ho, uske koi marks nahi.",
+          "dev": "एनी थ्री यानी तीन पॉइंट्स, हर एक के दो मार्क्स, चौथा कितना भी सच हो, उसके कोई मार्क्स नहीं।",
+          "en": "Any three means three points of 2 marks each; a fourth, however true, earns nothing."
+         },
+         {
+          "hi": "Last me closing line: Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative.",
+          "dev": "लास्ट में क्लोज़िंग लाइन, दस, म्यूचुअल बेनिफ़िट, ट्रस्ट एंड अ हिस्ट्री ऑफ़ फ़्रेंडशिप हैव केप्ट इंडो-रशियन रिलेशन्स कोऑपरेटिव।",
+          "en": "Last, the closing line: Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative."
+         },
+         {
+          "hi": "Lo, copy poori, teen headed points, har ek ke do marks.",
+          "dev": "लो, कॉपी पूरी, तीन हेडेड पॉइंट्स, हर एक के दो मार्क्स।",
+          "en": "There, the copy is complete: three headed points, 2 marks each."
+         }
+        ]
+       },
+       {
+        "v": "1",
+        "t": "1",
+        "say": [
+         {
+          "hi": "Question ne kitne reasons maange the, wahi count hote hain.",
+          "dev": "क्वेश्चन ने कितने रीज़न्स माँगे थे, वही काउंट होते हैं।",
+          "en": "Only as many reasons as the question asked for are counted."
+         },
+         {
+          "hi": "Any three ka matlab yaad karo, phir socho.",
+          "dev": "एनी थ्री का मतलब याद करो, फिर सोचो।",
+          "en": "Remember what any three means, and think again."
+         }
+        ]
+       },
+       {
+        "v": "2",
+        "t": "2",
+        "say": [
+         {
+          "hi": "Har point ke do marks hain, par sirf teen points ke.",
+          "dev": "हर पॉइंट के दो मार्क्स हैं, पर सिर्फ़ तीन पॉइंट्स के।",
+          "en": "Each point carries 2 marks, but only three points do."
+         },
+         {
+          "hi": "Question ne kitne reasons maange the, phir socho.",
+          "dev": "क्वेश्चन ने कितने रीज़न्स माँगे थे, फिर सोचो।",
+          "en": "How many reasons did the question ask for; think again."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "After December 1991: Russia, not the USSR",
+  "Each reason: heading, fact, then open it up",
+  "Multipolar: several powers co-exist"
+ ],
+ "words": [
+  [
+   "disintegration",
+   "Breaking up into parts. The Soviet Union broke up into 15 countries in December 1991.",
+   "The question asks only about the years after it."
+  ],
+  [
+   "post-communist countries",
+   "Countries that were communist earlier and gave it up after the collapse of the Soviet bloc.",
+   "The opening line: India has good relations with all of them."
+  ],
+  [
+   "collective security",
+   "An attack on any country is regarded as a threat to all countries and needs a collective response.",
+   "Part of the shared vision in point 1."
+  ],
+  [
+   "negotiation",
+   "Settling a conflict by talks, not by force.",
+   "Point 1: conflicts are settled through negotiation."
+  ],
+  [
+   "independent foreign policy",
+   "A country decides for itself how to deal with other countries, without orders from a big power.",
+   "Point 1: every country has one."
+  ],
+  [
+   "democratised",
+   "Made more democratic: more countries get a say in the decisions.",
+   "Point 1: bodies like the UN are strengthened and democratised."
+  ],
+  [
+   "bilateral agreement",
+   "An agreement between two countries.",
+   "Point 2: more than 80 of them between India and Russia."
+  ],
+  [
+   "strategic",
+   "About a country's long-term security and interests.",
+   "Point 2: the Indo-Russian Strategic Agreement of 2001."
+  ],
+  [
+   "hardware (military)",
+   "Weapons and equipment: aircraft, tanks, ships, missiles.",
+   "Point 3: the Indian military gets most of it from Russia."
+  ],
+  [
+   "Central Asia",
+   "The region of Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan, once republics of the USSR.",
+   "Point 2: India gets access to it."
+  ],
+  [
+   "cryogenic rocket",
+   "A rocket engine that burns fuels kept as very cold liquids; it lifts heavy satellites.",
+   "Point 3: Russia gave it when India needed it."
+  ],
+  [
+   "mutual benefit",
+   "Both sides gain.",
+   "The closing line."
+  ]
+ ],
+ "end": {
+  "title": "Three reasons, 6 marks",
+  "card": "Next chapter: who are these several powers?",
+  "say": [
+   {
+    "hi": "Dekha, Riya aur Aman me fark sirf ek phrase ka tha, aur wo tumne khud pakda.",
+    "dev": "देखा, रिया और अमन में फ़र्क़ सिर्फ़ एक फ़्रेज़ का था, और वो तुमने ख़ुद पकड़ा।",
+    "en": "See, the difference between Riya and Aman was just one phrase, and you caught it yourself."
+   },
+   {
+    "hi": "After the disintegration yaani December 1991 ke baad, to Russia likho, USSR nahi.",
+    "dev": "आफ़्टर द डिसइंटीग्रेशन यानी दिसंबर उन्नीस सौ इक्यानवे के बाद, तो रशिया लिखो, यू एस एस आर नहीं।",
+    "en": "After the disintegration means after December 1991, so write Russia, not the USSR."
+   },
+   {
+    "hi": "Har reason me heading, fact, phir use kholo, jaise kisko kya benefit mila, tabhi Examine ka answer poora hota hai.",
+    "dev": "हर रीज़न में हेडिंग, फ़ैक्ट, फिर उसे खोलो, जैसे किसको क्या बेनिफ़िट मिला, तभी एग्ज़ामिन का आंसर पूरा होता है।",
+    "en": "Each reason needs a heading, a fact, and then opening it up, such as who benefits; only then is Examine answered."
+   },
+   {
+    "hi": "Aur multipolar yaani kai powers saath saath co-exist karein.",
+    "dev": "और मल्टीपोलर यानी कई पावर्स साथ साथ को-एग्ज़िस्ट करें।",
+    "en": "And multipolar means several powers co-existing side by side."
+   },
+   {
+    "hi": "Ye powers kaun hain, wo agla chapter batata hai, Contemporary Centres of Power, jaise European Union, ASEAN aur China.",
+    "dev": "ये पावर्स कौन हैं, वो अगला चैप्टर बताता है, कंटेम्पररी सेंटर्स ऑफ़ पावर, जैसे यूरोपियन यूनियन, आसियान और चाइना।",
+    "en": "Who these powers are is the next chapter, Contemporary Centres of Power, such as the European Union, ASEAN and China."
+   }
+  ],
+  "remember_at": [
+   1.35,
+   2.4,
+   3.4
+  ],
+  "card_at": 4.15
+ }
+}

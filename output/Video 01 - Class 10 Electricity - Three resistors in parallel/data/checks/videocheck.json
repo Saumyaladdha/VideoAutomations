@@ -1,0 +1,602 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "checked_at": "2026-12-15T11:26:08",
+ "result": "PASS",
+ "errors": [],
+ "warnings": [],
+ "measures": {
+  "length": "3:45",
+  "seconds": 225.68,
+  "picture": "h264 780x1688",
+  "sound": "aac 48000 Hz",
+  "size_MB": 10.1,
+  "mean_volume_dB": -27.2,
+  "max_volume_dB": -7.0,
+  "loudness_LUFS": -23.7,
+  "voice_lines_in_video": 15,
+  "longest_gap_s": 2.8,
+  "speech_checked": "23 of 23 clips, median similarity 1.00"
+ },
+ "timeline": [
+  {
+   "t": 0.0,
+   "what": "question",
+   "text": "Question screen, Sir reads the intro",
+   "at": "0:00"
+  },
+  {
+   "t": 18.83,
+   "what": "start",
+   "text": "Student taps \"Solve with Sir\"",
+   "at": "0:18"
+  },
+  {
+   "t": 19.19,
+   "what": "part",
+   "text": "Part 1 · Read",
+   "at": "0:19"
+  },
+  {
+   "t": 47.09,
+   "what": "part",
+   "text": "Part 2 · Think",
+   "at": "0:47"
+  },
+  {
+   "t": 67.88,
+   "what": "ask",
+   "scene": "s04",
+   "kind": "pick",
+   "text": "Ask (pick): Which branch carries the most current?",
+   "at": "1:07"
+  },
+  {
+   "t": 70.28,
+   "what": "answer",
+   "scene": "s04",
+   "text": "Student answers: 4 Ω",
+   "at": "1:10"
+  },
+  {
+   "t": 85.3,
+   "what": "part",
+   "text": "Part 3 · Solve (a)",
+   "at": "1:25"
+  },
+  {
+   "t": 108.97,
+   "what": "ask",
+   "scene": "s06",
+   "kind": "tiles",
+   "text": "Ask (tiles): 1/R = ?",
+   "at": "1:48"
+  },
+  {
+   "t": 111.41,
+   "what": "answer",
+   "scene": "s06",
+   "text": "Student answers: 1/2",
+   "at": "1:51"
+  },
+  {
+   "t": 135.03,
+   "what": "ask",
+   "scene": "s07",
+   "kind": "mcq",
+   "text": "Ask (mcq): Sir wrote R = 1/2 Ω. Is that right?",
+   "at": "2:15"
+  },
+  {
+   "t": 136.65,
+   "what": "answer",
+   "scene": "s07",
+   "text": "Student answers: No, R = 2 Ω",
+   "at": "2:16"
+  },
+  {
+   "t": 158.47,
+   "what": "part",
+   "text": "Part 4 · Solve (b)",
+   "at": "2:38"
+  },
+  {
+   "t": 176.35,
+   "what": "ask",
+   "scene": "s08",
+   "kind": "mcq",
+   "text": "Ask (mcq): I = ?",
+   "at": "2:56"
+  },
+  {
+   "t": 178.5,
+   "what": "answer",
+   "scene": "s08",
+   "text": "Student answers: 3 A",
+   "at": "2:58"
+  },
+  {
+   "t": 192.54,
+   "what": "part",
+   "text": "Part 5 · Write in exam",
+   "at": "3:12"
+  },
+  {
+   "t": 212.74,
+   "what": "end",
+   "text": "End: You solved this yourself!",
+   "at": "3:32"
+  }
+ ],
+ "frames": [
+  {
+   "file": "frames/01_0-01_question.jpg",
+   "t": 1.5,
+   "at": "0:01",
+   "what": "Question screen",
+   "clip": "intro",
+   "sir": "Ye Class 10 Electricity ka question hai, teen marks ka. Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain. Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na."
+  },
+  {
+   "file": "frames/02_0-08_mid-intro.jpg",
+   "t": 8.87,
+   "at": "0:08",
+   "what": "Middle of voice line intro",
+   "clip": "intro",
+   "sir": "Ye Class 10 Electricity ka question hai, teen marks ka. Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain. Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na."
+  },
+  {
+   "file": "frames/03_0-17_after-intro.jpg",
+   "t": 17.47,
+   "at": "0:17",
+   "what": "End of voice line intro",
+   "clip": "intro",
+   "sir": "Ye Class 10 Electricity ka question hai, teen marks ka. Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain. Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na."
+  },
+  {
+   "file": "frames/04_0-21_lesson-starts.jpg",
+   "t": 21.33,
+   "at": "0:21",
+   "what": "Just after \"Solve with Sir\"",
+   "clip": "s01",
+   "sir": "Theek hai, to chalo ise saath me dekhte hain. Ghabrao mat, hum ek-ek step karke chalenge. Pehle question ko aaram se padhte hain."
+  },
+  {
+   "file": "frames/05_0-28_after-s01.jpg",
+   "t": 28.02,
+   "at": "0:28",
+   "what": "End of voice line s01",
+   "clip": "s01",
+   "sir": "Theek hai, to chalo ise saath me dekhte hain. Ghabrao mat, hum ek-ek step karke chalenge. Pehle question ko aaram se padhte hain."
+  },
+  {
+   "file": "frames/06_0-37_mid-s02.jpg",
+   "t": 37.44,
+   "at": "0:37",
+   "what": "Middle of voice line s02",
+   "clip": "s02",
+   "sir": "Teen resistors hain, 4 ohm, 6 ohm aur 12 ohm ke. Ye teeno parallel me connected hain. Aur battery 6 volt ki hai. Hume do cheezein nikalni hain: equivalent resistance, aur battery se nikalne wala total current."
+  },
+  {
+   "file": "frames/07_0-46_after-s02.jpg",
+   "t": 46.27,
+   "at": "0:46",
+   "what": "End of voice line s02",
+   "clip": "s02",
+   "sir": "Teen resistors hain, 4 ohm, 6 ohm aur 12 ohm ke. Ye teeno parallel me connected hain. Aur battery 6 volt ki hai. Hume do cheezein nikalni hain: equivalent resistance, aur battery se nikalne wala total current."
+  },
+  {
+   "file": "frames/08_0-54_mid-s03.jpg",
+   "t": 54.29,
+   "at": "0:54",
+   "what": "Middle of voice line s03",
+   "clip": "s03",
+   "sir": "Ab parallel ka matlab samjho. Har resistor ke dono ends same do points se connected hain, isliye har ek par poore 6 volt milte hain. Par current har branch me alag-alag jaata hai."
+  },
+  {
+   "file": "frames/09_1-01_after-s03.jpg",
+   "t": 61.23,
+   "at": "1:01",
+   "what": "End of voice line s03",
+   "clip": "s03",
+   "sir": "Ab parallel ka matlab samjho. Har resistor ke dono ends same do points se connected hain, isliye har ek par poore 6 volt milte hain. Par current har branch me alag-alag jaata hai."
+  },
+  {
+   "file": "frames/10_1-07_after-s04.jpg",
+   "t": 67.63,
+   "at": "1:07",
+   "what": "End of voice line s04",
+   "clip": "s04",
+   "sir": "To batao, sabse zyada current kis branch me jaayega?"
+  },
+  {
+   "file": "frames/11_1-09_ask-s04.jpg",
+   "t": 69.08,
+   "at": "1:09",
+   "what": "Ask (pick): Which branch carries the most current?",
+   "clip": "s04",
+   "sir": "To batao, sabse zyada current kis branch me jaayega?"
+  },
+  {
+   "file": "frames/12_1-12_answered-s04.jpg",
+   "t": 72.08,
+   "at": "1:12",
+   "what": "Student answers: 4 Ω",
+   "clip": "s04_ok",
+   "sir": "Sahi pakda! Voltage same hai, to jahan resistance kam, wahan current zyada. I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai."
+  },
+  {
+   "file": "frames/13_1-17_mid-s04_ok.jpg",
+   "t": 77.67,
+   "at": "1:17",
+   "what": "Middle of voice line s04_ok",
+   "clip": "s04_ok",
+   "sir": "Sahi pakda! Voltage same hai, to jahan resistance kam, wahan current zyada. I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai."
+  },
+  {
+   "file": "frames/14_1-24_after-s04_ok.jpg",
+   "t": 84.47,
+   "at": "1:24",
+   "what": "End of voice line s04_ok",
+   "clip": "s04_ok",
+   "sir": "Sahi pakda! Voltage same hai, to jahan resistance kam, wahan current zyada. I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai."
+  },
+  {
+   "file": "frames/15_1-34_mid-s05.jpg",
+   "t": 94.77,
+   "at": "1:34",
+   "what": "Middle of voice line s05",
+   "clip": "s05",
+   "sir": "Ab part (a), equivalent resistance. Parallel me resistance directly add nahi hote, unke reciprocal add hote hain. Values rakho: 1 by 4, plus 1 by 6, plus 1 by 12. Ab bas in teeno fractions ko add karna hai."
+  },
+  {
+   "file": "frames/16_1-43_after-s05.jpg",
+   "t": 103.98,
+   "at": "1:43",
+   "what": "End of voice line s05",
+   "clip": "s05",
+   "sir": "Ab part (a), equivalent resistance. Parallel me resistance directly add nahi hote, unke reciprocal add hote hain. Values rakho: 1 by 4, plus 1 by 6, plus 1 by 12. Ab bas in teeno fractions ko add karna hai."
+  },
+  {
+   "file": "frames/17_1-48_after-s06.jpg",
+   "t": 108.72,
+   "at": "1:48",
+   "what": "End of voice line s06",
+   "clip": "s06",
+   "sir": "To batao, 1 by R kitna aaya?"
+  },
+  {
+   "file": "frames/18_1-50_ask-s06.jpg",
+   "t": 110.17,
+   "at": "1:50",
+   "what": "Ask (tiles): 1/R = ?",
+   "clip": "s06",
+   "sir": "To batao, 1 by R kitna aaya?"
+  },
+  {
+   "file": "frames/19_1-53_answered-s06.jpg",
+   "t": 113.21,
+   "at": "1:53",
+   "what": "Student answers: 1/2",
+   "clip": "s06_ok",
+   "sir": "Bilkul! LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai."
+  },
+  {
+   "file": "frames/20_1-58_mid-s06_ok.jpg",
+   "t": 118.5,
+   "at": "1:58",
+   "what": "Middle of voice line s06_ok",
+   "clip": "s06_ok",
+   "sir": "Bilkul! LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai."
+  },
+  {
+   "file": "frames/21_2-04_after-s06_ok.jpg",
+   "t": 124.97,
+   "at": "2:04",
+   "what": "End of voice line s06_ok",
+   "clip": "s06_ok",
+   "sir": "Bilkul! LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai."
+  },
+  {
+   "file": "frames/22_2-14_after-s07.jpg",
+   "t": 134.78,
+   "at": "2:14",
+   "what": "End of voice line s07",
+   "clip": "s07",
+   "sir": "To answer aa gaya, R = 1 by 2 ohm. Ruko, ek baar check kar lete hain. Kya ye sahi hai?"
+  },
+  {
+   "file": "frames/23_2-16_ask-s07.jpg",
+   "t": 136.23,
+   "at": "2:16",
+   "what": "Ask (mcq): Sir wrote R = 1/2 Ω. Is that right?",
+   "clip": "s07",
+   "sir": "To answer aa gaya, R = 1 by 2 ohm. Ruko, ek baar check kar lete hain. Kya ye sahi hai?"
+  },
+  {
+   "file": "frames/24_2-18_answered-s07.jpg",
+   "t": 138.45,
+   "at": "2:18",
+   "what": "Student answers: No, R = 2 Ω",
+   "clip": "s07_ok",
+   "sir": "Sahi pakda! Hamne 1 by R nikala tha, R nahi, isliye ise flip karo: R = 2 ohm. Bahut bachche yahin ruk jaate hain, aur marks kat jaate hain. Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai."
+  },
+  {
+   "file": "frames/25_2-27_mid-s07_ok.jpg",
+   "t": 147.45,
+   "at": "2:27",
+   "what": "Middle of voice line s07_ok",
+   "clip": "s07_ok",
+   "sir": "Sahi pakda! Hamne 1 by R nikala tha, R nahi, isliye ise flip karo: R = 2 ohm. Bahut bachche yahin ruk jaate hain, aur marks kat jaate hain. Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai."
+  },
+  {
+   "file": "frames/26_2-37_after-s07_ok.jpg",
+   "t": 157.64,
+   "at": "2:37",
+   "what": "End of voice line s07_ok",
+   "clip": "s07_ok",
+   "sir": "Sahi pakda! Hamne 1 by R nikala tha, R nahi, isliye ise flip karo: R = 2 ohm. Bahut bachche yahin ruk jaate hain, aur marks kat jaate hain. Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai."
+  },
+  {
+   "file": "frames/27_2-47_mid-s08.jpg",
+   "t": 167.41,
+   "at": "2:47",
+   "what": "Middle of voice line s08",
+   "clip": "s08",
+   "sir": "Ab part (b), total current. Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain. Is par Ohm's law lagao, to total current kitna aayega?"
+  },
+  {
+   "file": "frames/28_2-56_after-s08.jpg",
+   "t": 176.1,
+   "at": "2:56",
+   "what": "End of voice line s08",
+   "clip": "s08",
+   "sir": "Ab part (b), total current. Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain. Is par Ohm's law lagao, to total current kitna aayega?"
+  },
+  {
+   "file": "frames/29_2-57_ask-s08.jpg",
+   "t": 177.55,
+   "at": "2:57",
+   "what": "Ask (mcq): I = ?",
+   "clip": "s08",
+   "sir": "Ab part (b), total current. Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain. Is par Ohm's law lagao, to total current kitna aayega?"
+  },
+  {
+   "file": "frames/30_3-00_answered-s08.jpg",
+   "t": 180.3,
+   "at": "3:00",
+   "what": "Student answers: 3 A",
+   "clip": "s08_ok",
+   "sir": "Bahut badhiya! 6 by 2, yaani 3 ampere. Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere."
+  },
+  {
+   "file": "frames/31_3-05_mid-s08_ok.jpg",
+   "t": 185.41,
+   "at": "3:05",
+   "what": "Middle of voice line s08_ok",
+   "clip": "s08_ok",
+   "sir": "Bahut badhiya! 6 by 2, yaani 3 ampere. Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere."
+  },
+  {
+   "file": "frames/32_3-11_after-s08_ok.jpg",
+   "t": 191.71,
+   "at": "3:11",
+   "what": "End of voice line s08_ok",
+   "clip": "s08_ok",
+   "sir": "Bahut badhiya! 6 by 2, yaani 3 ampere. Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere."
+  },
+  {
+   "file": "frames/33_3-22_mid-s09.jpg",
+   "t": 202.6,
+   "at": "3:22",
+   "what": "Middle of voice line s09",
+   "clip": "s09",
+   "sir": "To dono parts ho gaye, ab exam me aise likho. Pehle parallel ka formula. Phir values rakhkar 1 by R nikalo. Phir use flip karke R likho, unit ke saath. Aur last me Ohm's law se current, ampere me."
+  },
+  {
+   "file": "frames/34_3-32_after-s09.jpg",
+   "t": 212.4,
+   "at": "3:32",
+   "what": "End of voice line s09",
+   "clip": "s09",
+   "sir": "To dono parts ho gaye, ab exam me aise likho. Pehle parallel ka formula. Phir values rakhkar 1 by R nikalo. Phir use flip karke R likho, unit ke saath. Aur last me Ohm's law se current, ampere me."
+  },
+  {
+   "file": "frames/35_3-43_after-end.jpg",
+   "t": 223.84,
+   "at": "3:43",
+   "what": "End of voice line end",
+   "clip": "end",
+   "sir": "Dekha? Ye question tumne khud solve kiya. Bas yaad rakhna: parallel me reciprocal add hote hain, aur last me flip karna mat bhoolna."
+  },
+  {
+   "file": "frames/36_3-44_end-card.jpg",
+   "t": 224.88,
+   "at": "3:44",
+   "what": "Last frame",
+   "clip": "end",
+   "sir": "Dekha? Ye question tumne khud solve kiya. Bas yaad rakhna: parallel me reciprocal add hote hain, aur last me flip karna mat bhoolna."
+  }
+ ],
+ "sheets": [
+  {
+   "file": "sheet-1.png",
+   "frames": "#1–#8",
+   "from": "0:01",
+   "to": "0:54"
+  },
+  {
+   "file": "sheet-2.png",
+   "frames": "#9–#16",
+   "from": "1:01",
+   "to": "1:43"
+  },
+  {
+   "file": "sheet-3.png",
+   "frames": "#17–#24",
+   "from": "1:48",
+   "to": "2:18"
+  },
+  {
+   "file": "sheet-4.png",
+   "frames": "#25–#32",
+   "from": "2:27",
+   "to": "3:11"
+  },
+  {
+   "file": "sheet-5.png",
+   "frames": "#33–#36",
+   "from": "3:22",
+   "to": "3:44"
+  }
+ ],
+ "speech": {
+  "intro": {
+   "score": 0.989,
+   "expected": "Ye Class 10 Electricity ka question hai, teen marks ka. Dekhne me easy lagta hai, par part (a) ke last step par bahut bachchon ke marks kat jaate hain. Pehle apni copy me khud try karo, aur kahin atak jao to main hoon na.",
+   "heard": "ये क्लास 10 Electricity का question है 3 मार्क्स का। देखने में easy लगता है पर part a के last step पर बहुत बच्चों के marks कट जाते हैं। पहले अपनी copy में खुद try करो और कहीं अटक जाओ तो मैं हूँ ना।",
+   "diffs": [
+    "said instead: \"class\" → \"klaasa\""
+   ]
+  },
+  "s01": {
+   "score": 1.0,
+   "expected": "Theek hai, to chalo ise saath me dekhte hain. Ghabrao mat, hum ek-ek step karke chalenge. Pehle question ko aaram se padhte hain.",
+   "heard": "ठीक है। तो चलो इसे साथ में देखते हैं। घबराओ मत, हम 1 1 step करके चलेंगे। पहले question को आराम से पढ़ते हैं।",
+   "diffs": []
+  },
+  "s02": {
+   "score": 0.994,
+   "expected": "Teen resistors hain, 4 ohm, 6 ohm aur 12 ohm ke. Ye teeno parallel me connected hain. Aur battery 6 volt ki hai. Hume do cheezein nikalni hain: equivalent resistance, aur battery se nikalne wala total current.",
+   "heard": "3 resistors हैं 4 ohm, 6 ohm, और 12 ohm के। ये तीनों parallel में connected हैं और battery 6 volt की है। हमें 2 चीज़ें निकालनी हैं: equivalent resistance और battery से निकलने वाला total current।",
+   "diffs": []
+  },
+  "s03": {
+   "score": 0.994,
+   "expected": "Ab parallel ka matlab samjho. Har resistor ke dono ends same do points se connected hain, isliye har ek par poore 6 volt milte hain. Par current har branch me alag-alag jaata hai.",
+   "heard": "अब parallel का मतलब समझो। हर resistor के दोनों ends same 2 point से connected हैं, इसीलिए हर एक पर पूरे 6 volt मिलते हैं। पर current हर branch में अलग-अलग जाता है।",
+   "diffs": []
+  },
+  "s04": {
+   "score": 1.0,
+   "expected": "To batao, sabse zyada current kis branch me jaayega?",
+   "heard": "तो बताओ सबसे ज़्यादा current किस branch में जाएगा?",
+   "diffs": []
+  },
+  "s04_ok": {
+   "score": 1.0,
+   "expected": "Sahi pakda! Voltage same hai, to jahan resistance kam, wahan current zyada. I = V by R se, 4 ohm wali branch me 1.5 ampere jaata hai.",
+   "heard": "सही पकड़ा! Voltage same है तो जहाँ resistance कम वहाँ current ज़्यादा। I = V / R से 4 ohm वाली branch में 1.5 ampere जाता है।",
+   "diffs": []
+  },
+  "s04_w1": {
+   "score": 1.0,
+   "expected": "6 ohm na sabse kam hai, na sabse zyada. Voltage teeno par same hai, to current sirf resistance se decide hoga, phir socho.",
+   "heard": "6 ohm ना सबसे कम है ना सबसे ज़्यादा। Voltage तीनों पर same है तो current सिर्फ़ resistance से decide होगा। फिर सोचो।",
+   "diffs": []
+  },
+  "s04_w2": {
+   "score": 1.0,
+   "expected": "12 ohm ka resistance sabse zyada hai, to wahan se current ka jaana sabse difficult hai. Phir socho.",
+   "heard": "12 ohm का resistance सबसे ज़्यादा है, तो वहाँ से current का जाना सबसे difficult है। फिर सोचो।",
+   "diffs": []
+  },
+  "s05": {
+   "score": 1.0,
+   "expected": "Ab part (a), equivalent resistance. Parallel me resistance directly add nahi hote, unke reciprocal add hote hain. Values rakho: 1 by 4, plus 1 by 6, plus 1 by 12. Ab bas in teeno fractions ko add karna hai.",
+   "heard": "अब part a: equivalent resistance. Parallel में resistance directly add नहीं होते, उनके reciprocal add होते हैं। Values रखो: 1 / 4 + 1 / 6 + 1 / 12. अब बस इन तीनों fractions को add करना है।",
+   "diffs": []
+  },
+  "s06": {
+   "score": 1.0,
+   "expected": "To batao, 1 by R kitna aaya?",
+   "heard": "तो बताओ 1 / R कितना आया?",
+   "diffs": []
+  },
+  "s06_ok": {
+   "score": 1.0,
+   "expected": "Bilkul! LCM 12 lo, to 3 by 12, plus 2 by 12, plus 1 by 12, yaani 6 by 12, jo 1 by 2 hai.",
+   "heard": "बिल्कुल LCM 12 लो तो 3/12 + 2/12 + 1/12 यानी 6/12 जो 1/2 है",
+   "diffs": []
+  },
+  "s06_w1": {
+   "score": 0.949,
+   "expected": "Ye to numerators aur denominators alag-alag add kar diye. Fractions add karne se pehle denominator same karna padta hai, phir socho.",
+   "heard": "यह तो न्यूमैरेटर और डिनॉमिनेटर अलग-अलग ऐड कर दिए। फ़्रैक्शंस ऐड करने से पहले डिनॉमिनेटर सेम करना पड़ता है। फिर सोचो।",
+   "diffs": [
+    "said instead: \"fractions\" → \"fraikshansa\""
+   ]
+  },
+  "s06_w2": {
+   "score": 0.921,
+   "expected": "Ye to 4, 6 aur 12 ko directly add kar diya. Parallel me reciprocal add hote hain, phir socho.",
+   "heard": "यह तो 4 6 और 12 को डायरेक्टली ऐड कर दिया। पैरलेल में रेसिप्रोकल ऐड होते हैं। फिर सोचो।",
+   "diffs": [
+    "said instead: \"reciprocal\" → \"resiprokala\""
+   ]
+  },
+  "s07": {
+   "score": 0.984,
+   "expected": "To answer aa gaya, R = 1 by 2 ohm. Ruko, ek baar check kar lete hain. Kya ye sahi hai?",
+   "heard": "तो आंसर आ गया R = 1/2 ओम। रुको एक बार चेक कर लेते हैं, क्या यह सही है?",
+   "diffs": []
+  },
+  "s07_w0": {
+   "score": 1.0,
+   "expected": "Dhyan se dekho, left side me 1 by R likha hai, R nahi. Phir socho.",
+   "heard": "ध्यान से देखो लेफ्ट साइड में 1/R लिखा है, R नहीं। फिर सोचो।",
+   "diffs": []
+  },
+  "s07_ok": {
+   "score": 1.0,
+   "expected": "Sahi pakda! Hamne 1 by R nikala tha, R nahi, isliye ise flip karo: R = 2 ohm. Bahut bachche yahin ruk jaate hain, aur marks kat jaate hain. Check bhi ho gaya: parallel me R smallest resistor, 4 ohm, se bhi kam hona chahiye, aur 2 ohm kam hai.",
+   "heard": "सही पकड़ा, हमने 1/R निकाला था R नहीं, इसलिए इसे फ़्लिप करो, R = 2 ओम। बहुत बच्चे यहीं रुक जाते हैं और मार्क्स कट जाते हैं। चेक भी हो गया, पैरलेल में R स्मॉलेस्ट रेसिस्टर 4 ओम से भी कम होना चाहिए और 2 ओम कम है।",
+   "diffs": []
+  },
+  "s07_w2": {
+   "score": 0.982,
+   "expected": "12 to LCM tha, answer nahi. 1 by R = 1 by 2 hai, to R kya hoga, phir socho.",
+   "heard": "12 तो LCM था, आंसर नहीं। 1/R = 1/2 है, तो R क्या होगा? फिर सोचो।",
+   "diffs": []
+  },
+  "s08": {
+   "score": 0.968,
+   "expected": "Ab part (b), total current. Battery ke liye teeno resistors milkar ek single 2 ohm resistor jaise hain, jis par poore 6 volt hain. Is par Ohm's law lagao, to total current kitna aayega?",
+   "heard": "अब पार्ट B, टोटल करेंट। बैटरी के लिए तीनों रेसिस्टर्स मिलकर एक सिंगल 2 ओम रेसिस्टर जैसे हैं जिस पर पूरे 6 वोल्ट हैं। इस पर ओम्स लॉ लगाओ, तो टोटल करेंट कितना आएगा?",
+   "diffs": []
+  },
+  "s08_w0": {
+   "score": 0.959,
+   "expected": "Ye to V aur R ko multiply kar diya. Ohm's law V = I R hai; ise I ke liye rearrange karo, phir socho.",
+   "heard": "यह तो V और R को मल्टिप्लाई कर दिया। ओम्स लॉ V = IR है। इसे I के लिए रीअरेंज करो, फिर सोचो।",
+   "diffs": [
+    "said instead: \"rearrange\" → \"reearenja\""
+   ]
+  },
+  "s08_w1": {
+   "score": 0.967,
+   "expected": "Yahan R ko V se divide kar diya. V = I R ko I ke liye dhyan se rearrange karo, phir socho.",
+   "heard": "यहां R को V से डिवाइड कर दिया। V = IR को I के लिए ध्यान से रीअरेंज करो, फिर सोचो।",
+   "diffs": [
+    "said instead: \"rearrange\" → \"reearenja\""
+   ]
+  },
+  "s08_ok": {
+   "score": 1.0,
+   "expected": "Bahut badhiya! 6 by 2, yaani 3 ampere. Aur check bhi kar lo: teeno branches ka current 1.5 plus 1 plus 0.5, poora 3 ampere.",
+   "heard": "bohot badhiya 6/2 yaani 3 ampere aur check bhi kar lo teeno branches ka current 1.5 + 1 + 0.5 pura 3 ampere",
+   "diffs": []
+  },
+  "s09": {
+   "score": 1.0,
+   "expected": "To dono parts ho gaye, ab exam me aise likho. Pehle parallel ka formula. Phir values rakhkar 1 by R nikalo. Phir use flip karke R likho, unit ke saath. Aur last me Ohm's law se current, ampere me.",
+   "heard": "toh dono parts ho gaye ab exam mein aise likho pehle parallel ka formula fir values rakhkar 1/R nikalo fir use flip karke R likho unit ke saath aur last mein ohms law se current ampere mein",
+   "diffs": []
+  },
+  "end": {
+   "score": 1.0,
+   "expected": "Dekha? Ye question tumne khud solve kiya. Bas yaad rakhna: parallel me reciprocal add hote hain, aur last me flip karna mat bhoolna.",
+   "heard": "dekha ye question tumne khud solve kiya bas yaad rakhna parallel mein reciprocal add hote hain aur last mein flip karna mat bhoolna",
+   "diffs": []
+  }
+ }
+}

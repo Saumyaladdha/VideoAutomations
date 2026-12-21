@@ -1,0 +1,25 @@
+{
+ "lesson": "c12-tir-bulb-tank-01",
+ "errors": [],
+ "warnings": [
+  "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
+  "scene s02: about 18 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s03",
+   "slider"
+  ],
+  [
+   "s05",
+   "pick"
+  ],
+  [
+   "s06",
+   "tiles"
+  ]
+ ],
+ "pattern": "T T A:slider T A:pick A:tiles",
+ "speech_minutes": 4.6,
+ "clips": 16
+}

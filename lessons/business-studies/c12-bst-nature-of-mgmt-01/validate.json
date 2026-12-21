@@ -1,0 +1,26 @@
+{
+ "lesson": "c12-bst-nature-of-mgmt-01",
+ "errors": [],
+ "warnings": [
+  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.8 to 1.7 min)",
+  "lesson: 3 asks for 1 marks (expected 1 to 2)",
+  "lesson: the lesson should open with Sir talking, not with an ask"
+ ],
+ "asks": [
+  [
+   "s01",
+   "two"
+  ],
+  [
+   "s03",
+   "catch"
+  ],
+  [
+   "s04",
+   "mcq"
+  ]
+ ],
+ "pattern": "A:two T T A:catch A:mcq T",
+ "speech_minutes": 3.3,
+ "clips": 22
+}

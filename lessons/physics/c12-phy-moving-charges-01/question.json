@@ -1,0 +1,114 @@
+{
+ "id": "c12-phy-moving-charges-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Moving Charges and Magnetism",
+ "chapter_n": 4,
+ "marks": 5,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/physics.md (page images: data/sme-cbq/pages/physics/p001.png to p057.png)",
+ "qno": "Q6",
+ "pages": [
+  16,
+  17
+ ],
+ "type": "Long answer",
+ "pattern": "standard-derivation-or-proof",
+ "format": "derivation",
+ "why_picked": "Derivations are 12% of the past-year questions and the Section E long answer is a derivation (3) plus a numerical (2); this one has the hardest notation of the bank and a figure that must be right",
+ "challenge": "Hard to show on purpose. The derivation has a closed-loop integral (∮dl), a fraction whose denominator carries a fractional power ((x^2 + R^2)^{3/2}: the 3/2 is stacked inside a superscript and may be too small on a phone), and one line of the bank that is far longer than a board line (B = ∮dB cos θ = … ∮dl, about 53 characters: split it with an indented continuation line, keeping the teachers' steps). The figure is three-dimensional: a loop seen at an angle, the element dl at the top, r from dl to P, dB at P perpendicular to r, its components dB_x and dB_{⊥}, the angle θ, R, x, O and the current I. The cancelling of the perpendicular components needs a second element at the bottom of the loop, which the bank's figure does not draw. Part (b) ends with a cube-root step ((x^2 + R^2)^{1/2} = 2R) that students skip.",
+ "question": {
+  "text": "(a) Using the Biot–Savart law, derive the magnetic field at a point on the axis of a circular loop of radius R carrying current I, at a distance x from its centre. (3)\n(b) A coil of 100 turns and radius 10 cm carries 2 A. Find the field at its centre, and the distance along the axis at which the field falls to one-eighth of this value. (2)"
+ },
+ "text": "(a) Using the Biot–Savart law, derive the magnetic field at a point on the axis of a circular loop of radius R carrying current I, at a distance x from its centre. (3)\n(b) A coil of 100 turns and radius 10 cm carries 2 A. Find the field at its centre, and the distance along the axis at which the field falls to one-eighth of this value. (2)",
+ "model_answer": [
+  {
+   "line": "**(a)**"
+  },
+  {
+   "line": "[Figure in the bank] A circular loop of radius R, centre O, carrying current I, seen at an angle. The element dl is at the top of the loop. P is on the axis at distance x from O; r joins dl to P. At P the field dB is drawn perpendicular to r, with its components dB_x along the axis and dB_{⊥} perpendicular to it; θ is the angle between dB and the axis.",
+   "figure": "loop-axis"
+  },
+  {
+   "line": "**Field of one element:** By the Biot–Savart law, the element dl at the top of the loop gives at P"
+  },
+  {
+   "line": "dB = {μ_{0}/4π} · {I dl sin 90°/r^2}, r^2 = x^2 + R^2"
+  },
+  {
+   "line": "dB = {μ_{0}/4π} · {I dl/x^2 + R^2}",
+   "mark": "½"
+  },
+  {
+   "line": "(dl is perpendicular to r for every element of the loop.)"
+  },
+  {
+   "line": "**Resolve dB:** dB has a component dB_x = dB cos θ along the axis and dB_{⊥} = dB sin θ perpendicular to it. For diametrically opposite elements the perpendicular components are equal and opposite, so they cancel.",
+   "mark": "1"
+  },
+  {
+   "line": "**Add the axial components:** from the figure,"
+  },
+  {
+   "line": "cos θ = {R/r} = {R/(x^2 + R^2)^{1/2}}"
+  },
+  {
+   "line": "B = ∮dB cos θ = {μ_{0}I/4π(x^2 + R^2)} · {R/(x^2 + R^2)^{1/2}} ∮dl"
+  },
+  {
+   "line": "**Use ∮dl = 2πR:**"
+  },
+  {
+   "line": "B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR",
+   "mark": "1"
+  },
+  {
+   "line": "B = {μ_{0}IR^2/2(x^2 + R^2)^{3/2}}",
+   "mark": "½"
+  },
+  {
+   "line": "The field is along the axis, in the direction given by the right-hand thumb rule."
+  },
+  {
+   "line": "**(b)**"
+  },
+  {
+   "line": "**Given:**"
+  },
+  {
+   "line": "N = 100, R = 0.1 m, I = 2 A"
+  },
+  {
+   "line": "**Field at the centre (x = 0):**"
+  },
+  {
+   "line": "B_0 = {μ_{0}NI/2R} = {4π × 10^{−7} × 100 × 2/2 × 0.1}"
+  },
+  {
+   "line": "B_0 = 1.26 × 10^{−3} T",
+   "mark": "1"
+  },
+  {
+   "line": "**Point where B = B_0/8:**"
+  },
+  {
+   "line": "{B/B_0} = {R^3/(x^2 + R^2)^{3/2}} = {1/8}"
+  },
+  {
+   "line": "(x^2 + R^2)^{1/2} = 2R"
+  },
+  {
+   "line": "x^2 = 3R^2 ⇒ x = √{3} R = 1.732 × 10"
+  },
+  {
+   "line": "x ≈ 17.3 cm",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "loop-axis: the current loop and the field at an axial point. An SVG computed in Python: the loop as an ellipse (a circle seen at an angle), O, R, the element dl at the top, the line r to P, the distance x along the dashed axis, dB at P drawn exactly perpendicular to r (check with a dot product), dB_x, dB_{⊥} and θ, the current arrow I. Add a second element at the bottom of the loop with its dB, so the cancelling of the perpendicular components can be shown with a swap. The bank's own figure is on page 16; NCERT's printed version is Figure 4.9 (python3 pipeline/tools/ncert.py figures PHY12L 4).",
+  "Part (b) needs no new figure: reuse loop-axis with x = √3 R marked."
+ ],
+ "input_file": "data/picks/physics.json"
+}

@@ -1,0 +1,248 @@
+{
+ "subject": "Physics",
+ "slug": "physics",
+ "class": 12,
+ "source": "data/sme-cbq/raw/physics.md (page images: data/sme-cbq/pages/physics/p001.png to p057.png)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "Electric Charges and Fields",
+  "Electrostatic Potential and Capacitance",
+  "Current Electricity",
+  "Moving Charges and Magnetism",
+  "Magnetism and Matter",
+  "Electromagnetic Induction",
+  "Alternating Current",
+  "Electromagnetic Waves",
+  "Ray Optics and Optical Instruments",
+  "Wave Optics",
+  "Dual Nature of Radiation and Matter",
+  "Atoms",
+  "Nuclei",
+  "Semiconductor Electronics"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-phy-electric-charges-01",
+   "chapter_n": 1,
+   "chapter": "Electric Charges and Fields",
+   "qno": "Q2",
+   "marks": 1,
+   "type": "Assertion–Reason",
+   "pattern": "misconception-check",
+   "format": "assertion-reason",
+   "why_picked": "The 1-mark type that fills 4 of the 16 Section A questions; the bank's clearest Check A / Check R / Link / Answer layout; a real-life story (lightning and a car) with no numbers at all",
+   "challenge": "The bank prints no options for its Assertion–Reason questions and gives only 'Answer: (A)'. The question card needs the four standard options and the answer line needs the full text of (A). The wording printed in the past-year papers held in data/pyq-bank (for example physics-ch01-q029) is: (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Both Assertion (A) and Reason (R) are false. This is not in the teachers' bank: get it confirmed. Also hard: a word-only answer in Physics. Three long sentences must become three short point blocks with no formula and no Given block, and the lesson has only 40 to 100 s for three decisions (is A true, is R true, does R explain A).",
+   "pages": [
+    1
+   ],
+   "question": {
+    "text": "Assertion (A): A person sitting inside a closed car is safe if lightning strikes the car.\nReason (R): The electrostatic field inside a closed conducting shell is zero."
+   },
+   "model_answer": [
+    {
+     "line": "**Check A:** The metal body of the car is a closed conducting shell. The charge of the lightning flows over its outer surface to the ground and does not enter the inside. So A is true."
+    },
+    {
+     "line": "**Check R:** For a closed conducting shell with no charge inside, the field everywhere inside is zero (electrostatic shielding). So R is true."
+    },
+    {
+     "line": "**Link:** The person is safe exactly because the field inside the shell is zero. So R correctly explains A."
+    },
+    {
+     "line": "**Answer: (A)**",
+     "mark": "1"
+    }
+   ],
+   "figure_needs": [
+    "None in the bank. Optional small sketch, computed as an SVG in Python: a car body as a closed metal shell, the lightning charge running over the outer surface to the ground, 'E = 0' inside. Show 'E = 0' only after the student has judged R."
+   ],
+   "verified": "No numbers. Facts checked against NCERT Class 12 Physics, chapter 2 (electrostatics of conductors, electrostatic shielding): the field inside a cavity of a conductor with no charge in it is zero whatever the charge or field outside, and this is why a car body shields a passenger. A true, R true, R explains A: answer (A) stands. R as printed says 'closed conducting shell' without 'with no charge inside'; the bank's Check R adds that condition."
+  },
+  {
+   "lesson_id": "c12-phy-dual-nature-01",
+   "chapter_n": 11,
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": "Q5",
+   "marks": 4,
+   "type": "Case-based study",
+   "pattern": "situation-application",
+   "format": "case",
+   "why_picked": "The Section D type (a passage with four 1-mark MCQs) on a real device; one sub-part is a numerical with powers of ten, one reads a graph, two are reasons, so one lesson shows every kind of sub-part",
+   "challenge": "The question card is long: a passage, four stems and sixteen options. It needs a scene of its own and one short copy per sub-part, each ending 'Answer: (B)' with the option's text. Sub-part (ii) needs a graph of V_0 against ν that is computed, not sketched: slope triangle h/e, intercept ν_0 on the frequency axis, intercept −φ_0/e below it. Sub-part (i) is one stacked fraction of two powers of ten and mixes eV with J (2.14 × 1.6 × 10^{−19}). The bank's line of sub-part (i) has three '=' on one line and must be split into one operation per line.",
+   "pages": [
+    43,
+    44
+   ],
+   "question": {
+    "source": {
+     "title": "Case-based study",
+     "text": "Automatic street lights use a photocell. Its cathode is coated with caesium, of work function 2.14 eV. In daylight, photoelectrons from the cathode keep a relay switched so that the lamps stay off. At dusk the current drops and the lamps switch on. Take h = 6.63 × 10^{−34} J s and 1 eV = 1.6 × 10^{−19} J."
+    },
+    "text": "Read the passage and answer the questions that follow.",
+    "parts": [
+     "(i) The threshold frequency of caesium is about:\n(A) 2.6 × 10^{14} Hz   (B) 5.2 × 10^{14} Hz   (C) 7.8 × 10^{14} Hz   (D) 1.0 × 10^{15} Hz",
+     "(ii) A graph of stopping potential against frequency for this cell is a straight line whose slope equals:\n(A) h   (B) e/h   (C) h/e   (D) φ_{0}/e",
+     "(iii) When the daylight becomes brighter at the same frequency:\n(A) the stopping potential increases   (B) the saturation current increases   (C) the threshold frequency decreases   (D) nothing changes",
+     "(iv) If only light of wavelength 700 nm (photon energy ≈ 1.77 eV) falls on the cell:\n(A) electrons are emitted with 0.37 eV   (B) electrons are emitted with 1.77 eV   (C) no electrons are emitted   (D) electrons are emitted only if the light is bright"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "**(i)**"
+    },
+    {
+     "line": "ν_{0} = {φ_{0}/h} = {2.14 × 1.6 × 10^{−19}/6.63 × 10^{−34}} = {3.42 × 10^{−19}/6.63 × 10^{−34}}"
+    },
+    {
+     "line": "ν_{0} ≈ 5.2 × 10^{14} Hz"
+    },
+    {
+     "line": "**Answer: (B)**",
+     "mark": "1"
+    },
+    {
+     "line": "**(ii)** From Einstein's equation:"
+    },
+    {
+     "line": "eV_0 = hν − φ_{0}"
+    },
+    {
+     "line": "V_0 = ({h/e})ν − {φ_{0}/e}"
+    },
+    {
+     "line": "This is a straight line (y = mx + c) with slope h/e."
+    },
+    {
+     "line": "[Figure in the bank] Graph of V_0 (vertical axis) against ν (horizontal axis): a straight line that crosses the ν-axis at ν_{0}; a small triangle on the line labelled 'slope = h/e'; the line continued dashed below the axis to the intercept −φ_{0}/e on the V_0 axis.",
+     "figure": "v0-nu-graph"
+    },
+    {
+     "line": "**Answer: (C)**",
+     "mark": "1"
+    },
+    {
+     "line": "**(iii)** Brighter light means more photons per second, so more photoelectrons and a larger saturation current. V_0 and ν_{0} do not depend on intensity. **Answer: (B)**",
+     "mark": "1"
+    },
+    {
+     "line": "**(iv)** 1.77 eV < 2.14 eV, so no photon has enough energy to free an electron, however bright the light. **Answer: (C)**",
+     "mark": "1"
+    }
+   ],
+   "figure_needs": [
+    "v0-nu-graph: stopping potential V_0 against frequency ν for caesium. An SVG computed in Python from the real numbers: line V_0 = (h/e)ν − φ_0/e with h/e = 4.14 × 10^{−15} V s, crossing the ν-axis at ν_0 = 5.2 × 10^{14} Hz and meeting the V_0 axis at −2.14 V (dashed below the axis). Parts to reveal in order: axes, line, ν_0, slope triangle, intercept. The bank's own figure is on page 44; NCERT's printed version is Figure 11.5 (python3 pipeline/tools/ncert.py figures PHY12L 11), for reference only.",
+    "Optional for the passage: a block sketch of the photocell and relay (light, cathode, anode, relay, lamp). Not in the bank."
+   ],
+   "verified": "Recomputed in Python. (i) φ_0 = 2.14 × 1.6 × 10^{−19} = 3.424 × 10^{−19} J; ν_0 = 3.424 × 10^{−19} ÷ 6.63 × 10^{−34} = 5.16 × 10^{14} Hz, nearest option 5.2 × 10^{14} Hz: (B) correct. (ii) eV_0 = hν − φ_0 gives V_0 = (h/e)ν − φ_0/e, slope h/e = 4.14 × 10^{−15} V s: (C) correct. (iii) intensity changes the number of photons, so the saturation current: (B) correct. (iv) 1240 ÷ 700 = 1.77 eV < 2.14 eV, no emission; threshold wavelength 1240 ÷ 2.14 = 579 nm: (C) correct. Marks 1 + 1 + 1 + 1 = 4."
+  },
+  {
+   "lesson_id": "c12-phy-moving-charges-01",
+   "chapter_n": 4,
+   "chapter": "Moving Charges and Magnetism",
+   "qno": "Q6",
+   "marks": 5,
+   "type": "Long answer",
+   "pattern": "standard-derivation-or-proof",
+   "format": "derivation",
+   "why_picked": "Derivations are 12% of the past-year questions and the Section E long answer is a derivation (3) plus a numerical (2); this one has the hardest notation of the bank and a figure that must be right",
+   "challenge": "Hard to show on purpose. The derivation has a closed-loop integral (∮dl), a fraction whose denominator carries a fractional power ((x^2 + R^2)^{3/2}: the 3/2 is stacked inside a superscript and may be too small on a phone), and one line of the bank that is far longer than a board line (B = ∮dB cos θ = … ∮dl, about 53 characters: split it with an indented continuation line, keeping the teachers' steps). The figure is three-dimensional: a loop seen at an angle, the element dl at the top, r from dl to P, dB at P perpendicular to r, its components dB_x and dB_{⊥}, the angle θ, R, x, O and the current I. The cancelling of the perpendicular components needs a second element at the bottom of the loop, which the bank's figure does not draw. Part (b) ends with a cube-root step ((x^2 + R^2)^{1/2} = 2R) that students skip.",
+   "pages": [
+    16,
+    17
+   ],
+   "question": {
+    "text": "(a) Using the Biot–Savart law, derive the magnetic field at a point on the axis of a circular loop of radius R carrying current I, at a distance x from its centre. (3)\n(b) A coil of 100 turns and radius 10 cm carries 2 A. Find the field at its centre, and the distance along the axis at which the field falls to one-eighth of this value. (2)"
+   },
+   "model_answer": [
+    {
+     "line": "**(a)**"
+    },
+    {
+     "line": "[Figure in the bank] A circular loop of radius R, centre O, carrying current I, seen at an angle. The element dl is at the top of the loop. P is on the axis at distance x from O; r joins dl to P. At P the field dB is drawn perpendicular to r, with its components dB_x along the axis and dB_{⊥} perpendicular to it; θ is the angle between dB and the axis.",
+     "figure": "loop-axis"
+    },
+    {
+     "line": "**Field of one element:** By the Biot–Savart law, the element dl at the top of the loop gives at P"
+    },
+    {
+     "line": "dB = {μ_{0}/4π} · {I dl sin 90°/r^2}, r^2 = x^2 + R^2"
+    },
+    {
+     "line": "dB = {μ_{0}/4π} · {I dl/x^2 + R^2}",
+     "mark": "½"
+    },
+    {
+     "line": "(dl is perpendicular to r for every element of the loop.)"
+    },
+    {
+     "line": "**Resolve dB:** dB has a component dB_x = dB cos θ along the axis and dB_{⊥} = dB sin θ perpendicular to it. For diametrically opposite elements the perpendicular components are equal and opposite, so they cancel.",
+     "mark": "1"
+    },
+    {
+     "line": "**Add the axial components:** from the figure,"
+    },
+    {
+     "line": "cos θ = {R/r} = {R/(x^2 + R^2)^{1/2}}"
+    },
+    {
+     "line": "B = ∮dB cos θ = {μ_{0}I/4π(x^2 + R^2)} · {R/(x^2 + R^2)^{1/2}} ∮dl"
+    },
+    {
+     "line": "**Use ∮dl = 2πR:**"
+    },
+    {
+     "line": "B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR",
+     "mark": "1"
+    },
+    {
+     "line": "B = {μ_{0}IR^2/2(x^2 + R^2)^{3/2}}",
+     "mark": "½"
+    },
+    {
+     "line": "The field is along the axis, in the direction given by the right-hand thumb rule."
+    },
+    {
+     "line": "**(b)**"
+    },
+    {
+     "line": "**Given:**"
+    },
+    {
+     "line": "N = 100, R = 0.1 m, I = 2 A"
+    },
+    {
+     "line": "**Field at the centre (x = 0):**"
+    },
+    {
+     "line": "B_0 = {μ_{0}NI/2R} = {4π × 10^{−7} × 100 × 2/2 × 0.1}"
+    },
+    {
+     "line": "B_0 = 1.26 × 10^{−3} T",
+     "mark": "1"
+    },
+    {
+     "line": "**Point where B = B_0/8:**"
+    },
+    {
+     "line": "{B/B_0} = {R^3/(x^2 + R^2)^{3/2}} = {1/8}"
+    },
+    {
+     "line": "(x^2 + R^2)^{1/2} = 2R"
+    },
+    {
+     "line": "x^2 = 3R^2 ⇒ x = √{3} R = 1.732 × 10"
+    },
+    {
+     "line": "x ≈ 17.3 cm",
+     "mark": "1"
+    }
+   ],
+   "figure_needs": [
+    "loop-axis: the current loop and the field at an axial point. An SVG computed in Python: the loop as an ellipse (a circle seen at an angle), O, R, the element dl at the top, the line r to P, the distance x along the dashed axis, dB at P drawn exactly perpendicular to r (check with a dot product), dB_x, dB_{⊥} and θ, the current arrow I. Add a second element at the bottom of the loop with its dB, so the cancelling of the perpendicular components can be shown with a swap. The bank's own figure is on page 16; NCERT's printed version is Figure 4.9 (python3 pipeline/tools/ncert.py figures PHY12L 4).",
+    "Part (b) needs no new figure: reuse loop-axis with x = √3 R marked."
+   ],
+   "verified": "Recomputed in Python. (a) Summing the Biot–Savart field of 20,000 elements of a loop (R = 0.1 m, I = 2 A, x = 0.05 m) gives 8.9918 × 10^{−6} T, the same as μ_0IR^2/2(x^2 + R^2)^{3/2}. cos θ = R/r is right for θ measured between dB and the axis, as the bank's figure draws it. Marks ½ + 1 + 1 + ½ = 3. (b) B_0 = 4π × 10^{−7} × 100 × 2 ÷ (2 × 0.1) = 1.2566 × 10^{−3} T, bank 1.26 × 10^{−3} T. B/B_0 = R^3/(x^2 + R^2)^{3/2} = 1/8 gives (x^2 + R^2)^{1/2} = 2R, x = √3 R = 0.1732 m = 17.3 cm; check B/B_0 at this x = 0.1250. Marks 1 + 1 = 2. Total 5."
+  }
+ ],
+ "notes": "Read all 84 questions of the bank (14 chapters × 6) on the 57 page images. The three picks were recomputed in Python and are right; for the other 81 the playbook's earlier re-check stands (no wrong final answer). Doubts to put to the teachers: (1) No Assertion–Reason question prints its four options, and all 14 answers are (A). (2) Ch 4 Q6(b), picked: the line 'x = √3 R = 1.732 × 10' has no unit (cm is meant); kept as printed. (3) Ch 7 Q6(a): current is written i = i_0 sin(ωt + φ) but tan φ = (X_L − X_C)/R; the signs disagree. (4) Ch 13 Q2: '0.9 MeV × 236 ≈ 200 MeV'; the product is 212. (5) Ch 8 Q3: microwaves given as 1 mm to 30 cm; NCERT says 0.1 m to 1 mm. (6) Ch 5 Q6: I is current in (a) and moment of inertia in (b). (7) Ch 2 Q4 and Ch 14 Q4(a) ask for a drawing but show no mark for it. (8) Case-based questions here are four 1-mark MCQs; board papers use 1 + 1 + 2 with a choice. (9) The playbook was written from an earlier copy of the bank without figures; this copy has 21 figures."
+}

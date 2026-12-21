@@ -1,0 +1,181 @@
+{
+ "intro": {
+  "hash": "b398595e7d85aa57",
+  "expected": "Do marks ka ye prism question ek line ka lagta hai. Zyaadatar bachche yahan 45 degree likh dete hain, aur yahin unke marks kat-te hain. 45 degree me kya galti hai, pehle khud socho, phir saath me dekhte hain.",
+  "heard": "2 marks का ये prism question 1 line का लगता है ज्यादातर बच्चे यहां 45° लिख देते हैं और यहीं उनके marks कटते हैं। 45° में क्या गलती है, पहले खुद सोचो फिर साथ में देखते हैं।",
+  "score": 0.994,
+  "diffs": [
+   "missing: \"te\""
+  ]
+ },
+ "s01": {
+  "hash": "464aa72754af4b4b",
+  "expected": "Chalo, ise saath me padhte hain; do marks ka hai, aaram se ho jaayega. Ek equilateral prism hai, yaani teeno angles 60 degree ke. Ek ray isme se aise pass hoti hai ki angle of incidence aur angle of emergence equal hain. Aur dono, prism ke angle ke three-fourth hain.",
+  "heard": "चलो, इसे साथ में पढ़ते हैं। 2 marks का है, आराम से हो जाएगा। एक equilateral prism है, यानी तीनों angles 60° के। एक ray इसमें से ऐसे pass होती है कि angle of incidence और angle of emergence equal हैं और दोनों prism के angle के 3/4 हैं।",
+  "score": 0.974,
+  "diffs": [
+   "said instead: \"fourth\" → \"by 4\""
+  ]
+ },
+ "s02": {
+  "hash": "e557d280d74c8769",
+  "expected": "To prism ka angle A, 60 degree hai. Aur i, e ke equal hai, aur dono A ke three-fourth.",
+  "heard": "तो prism का angle A 60° है और i e के equal है और दोनों A के 3/4",
+  "score": 0.93,
+  "diffs": [
+   "said instead: \"fourth\" → \"by 4\""
+  ]
+ },
+ "s03": {
+  "hash": "6b575ba4472ea0b5",
+  "expected": "Pehle deviation ka matlab samjho. Ray prism me ghuste waqt bhi bend hoti hai, aur bahar nikalte waqt bhi, aur dono baar base ki taraf. Apni original direction se ray jitna turn hui, wahi angle of deviation hai. Aur ek special case yaad rakho: jab i aur e equal hon, to deviation sabse kam hota hai, ise minimum deviation kehte hain.",
+  "heard": "पहले deviation का मतलब समझो। ray prism में घुसते वक्त भी bend होती है और बाहर निकलते वक्त भी और दोनों बार base की तरफ। अपनी original direction से ray जितना turn हुई, वही angle of deviation है और एक special case याद रखो, जब i और e equal हों तो deviation सबसे कम होता है। इसे minimum deviation कहते हैं।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04": {
+  "hash": "c3df67ef175f3fea",
+  "expected": "To chalo, pehle i nikalte hain. i, A ka three-fourth hai, yaani 60 ka three-fourth, 45 degree. Exam me kai bachche is line ke baad pen rok dete hain, aur likh dete hain: answer, 45 degree. To batao, is question me kya given hai, aur kya find karna hai?",
+  "heard": "तो चलो, पहले i निकालते हैं। i A का 3/4 है, यानी 60 का 3/4, 45° exam में कई बच्चे इस line के बाद pen रोक देते हैं, और लिख देते हैं answer 45° तो बताओ, इस question में क्या given है और क्या find करना है?",
+  "score": 0.949,
+  "diffs": [
+   "said instead: \"fourth\" → \"by 4\"",
+   "said instead: \"fourth\" → \"by 4\""
+  ]
+ },
+ "s04_ok": {
+  "hash": "8c4abdfaa8657310",
+  "expected": "Shabaash! Poore question me sirf ek cheez poochi gayi hai, angle of deviation. 45 degree to i hai, delta nahi, isliye wahan pen rokna nahi hai.",
+  "heard": "शाबाश! पूरे question में सिर्फ एक चीज पूछी गई है angle of deviation 45° तो i है delta नहीं, इसलिए वहां pen रोकना नहीं है।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04_hint": {
+  "hash": "f89a15f76ffbb349",
+  "expected": "Har card ke liye dekho, question ne ye bataya hai, ya nikalne ko kaha hai, phir socho.",
+  "heard": "हर card के लिए देखो, question ने ये बताया है, या निकालने को कहा है? फिर सोचो।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04_w1": {
+  "hash": "a8e39f30e5c8adab",
+  "expected": "Question me deviation ki koi value likhi hai kya? Dhyan se padho, phir socho.",
+  "heard": "Question में deviation की कोई value लिखी है क्या? ध्यान से पढ़ो, फिर सोचो।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s04_w3": {
+  "hash": "f0313b323c526b12",
+  "expected": "Isi baat se to humne 45 degree nikala, par kya question ne ise nikalne ko kaha tha? Question ki wording dobara dekho, phir socho.",
+  "heard": "इसी बात से तो हमने 45° निकाला, पर क्या question ने इसे निकालने को कहा था? Question की wording दोबारा देखो, फिर सोचो।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s05": {
+  "hash": "1247434a4538f9ca",
+  "expected": "To ab deviation nikalna hai, aur question me i aur e equal hain, yaani ye minimum deviation ka case hai. Yaad hai, ray do baar bend hoti hai: ek baar prism me ghuste waqt, ek baar bahar nikalte waqt. Dono bends add karo to total deviation milta hai; to i, e aur A se deviation ka relation kya hoga, aur tum kitne sure ho?",
+  "heard": "तो, अब deviation निकालना है और question में i और e equal हैं। यानी ये minimum deviation का case है। याद है? ray दो बार bend होती है, एक बार prism में घुसते वक्त, एक बार बाहर निकलते वक्त। दोनों bends add करो तो total deviation मिलता है। तो i, e और A से deviation का relation क्या होगा? और तुम कितने sure हो?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s05_w0": {
+  "hash": "0b3ffb48b3d1f57a",
+  "expected": "Isme prism ka angle A aaya hi nahi. Kya prism ka angle deviation par asar nahi daalega? Phir socho.",
+  "heard": "इसमें prism का angle A आया ही नहीं। क्या prism का angle deviation पर असर नहीं डालेगा? फिर सोचो।",
+  "score": 0.988,
+  "diffs": []
+ },
+ "s05_ok": {
+  "hash": "3f4140d117fbcd7d",
+  "expected": "Bilkul! Andar ke do angles ka sum hamesha A hota hai, isliye deviation, i plus e minus A.",
+  "heard": "bilkul andar ke do angles ka sum hamesha A hota hai isiliye deviation i plus e minus A",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s05_w2": {
+  "hash": "11f9ba2ec90e000e",
+  "expected": "Ye formula sirf thin prism ke liye hai, jab A bahut small ho. Yahan A 60 degree hai, aur n diya bhi nahi. Phir socho.",
+  "heard": "ye formula sirf thin prism ke liye hai jab A bahut small ho yaha A 60 degree hai aur n diya bhi nahi phir socho",
+  "score": 0.988,
+  "diffs": [
+   "said instead: \"yahan\" → \"yaha\""
+  ]
+ },
+ "s05_sure": {
+  "hash": "e16e7f075c12eebc",
+  "expected": "Itne sure the, par ye relation yahan fit nahi hota.",
+  "heard": "इतने sure थे पर ये relation यहां fit नहीं होता।",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s06": {
+  "hash": "86f00aadf5679d64",
+  "expected": "To formula mil gaya, ab bas values rakhni hain. i aur e dono 45 degree, aur A 60 degree. To deviation kitna aayega?",
+  "heard": "to formula mil gaya ab bas values rakhni hai i aur e dono 45 degree aur A 60 degree to deviation kitna aayega",
+  "score": 0.99,
+  "diffs": [
+   "said instead: \"hain\" → \"hai\""
+  ]
+ },
+ "s06_ok": {
+  "hash": "59c0e988e2b277be",
+  "expected": "Bahut badhiya! 90 me se 60 gaye, to 30 degree, aur unit degree likhna mat bhoolna.",
+  "heard": "bahut badhiya 90 me se 60 gaye to 30 degree aur unit degree likhna mat bhulna",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s06_w1": {
+  "hash": "5fcec20a9427e807",
+  "expected": "Ye sirf 45 plus 45 hai, A abhi baaki hai. Phir socho.",
+  "heard": "ye sirf 45 plus 45 hai A abhi baaki hai phir socho",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s06_w2": {
+  "hash": "b31c94ea27243f4a",
+  "expected": "Tumne A ko add kar diya, par formula me A minus hota hai. Phir socho.",
+  "heard": "tumne A ko add kar diya par formule me A minus hota hai phir socho",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s07": {
+  "hash": "2d83b8e884cf2765",
+  "expected": "Ab ek baar mila ke dekho, kya 30 degree sach me sabse kam deviation hai? Yahan ray ki tail pakad ke tum ray ko ghuma sakte ho, aur i badalta jaayega. Neeche graph me har i ke liye deviation ka ek dot lagta jaayega, to dots par nazar rakhna. To ray ko dono taraf ghuma ke dekho, aur batao, kis i par deviation sabse kam hota hai?",
+  "heard": "अब एक बार मिला के देखो क्या 30° सच में सबसे कम deviation है? यहां ray की tail पकड़ के तुम ray को घुमा सकते हो, और i बदलता जाएगा। नीचे graph में हर i के लिए deviation का एक dot लगता जाएगा, तो dots पर नज़र रखना। तो ray को दोनों तरफ़ घुमा के देखो और बताओ किस i पर deviation सबसे कम होता है?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s07_ok": {
+  "hash": "a0e4f9455de4fe48",
+  "expected": "Haan, yahi! Dekha, dono taraf deviation increase hota hai, aur beech me, jab i aur e dono 45 degree hain, tab sabse kam, 30 degree, yaani hamara answer. Aur tab andar wali ray base ke parallel chalti hai.",
+  "heard": "haan yahi dekha dono taraf deviation increase hota hai aur beech mein jab i aur e dono 45 degree hain tab sabse kam 30 degree yaani hamara answer aur tab andar waali ray base ke parallel chalti hai",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s07_hint": {
+  "hash": "887edcce0e166b64",
+  "expected": "Tail ko dono taraf ghuma ke dekho, aur jahan dot sabse neeche aaye, wahin tail chhod do.",
+  "heard": "tail ko dono taraf ghuma ke dekho aur jahan dot sabse niche aaye wahin tail chhod do",
+  "score": 1.0,
+  "diffs": []
+ },
+ "s08": {
+  "hash": "c52522d80ce46efc",
+  "expected": "Ab ise exam ki copy me utaarte hain: bas teen lines. Pehli line: i aur e equal hain, yaani minimum deviation. Doosri line: i ki value, 45 degree. Teesri line par formula, values, aur answer: 30 degree.",
+  "heard": "ab ise exam ki copy me utarte hai bas teen lines pehli line i aur e equal hai yaani minimum deviation dusri line i ki value 45 degree teesri line par formula values aur answer 30 degree",
+  "score": 0.988,
+  "diffs": [
+   "said instead: \"hain\" → \"hai\"",
+   "said instead: \"hain\" → \"hai\""
+  ]
+ },
+ "end": {
+  "hash": "c45d41996f186b73",
+  "expected": "To bas itna tha. 45 degree par mat rukna, question ne deviation poocha tha. Aur yaad rakhna: i aur e equal hon to minimum deviation, aur delta equal to i plus e minus A. Lab me bhi prism ka refractive index isi minimum deviation position par measure karte hain.",
+  "heard": "to bas itna tha 45 degree par mat rukna question ne deviation poocha tha aur yaad rakhna i aur e equal ho to minimum deviation aur delta equal to i plus e minus a lab mein bhi prism ka refractive index isi minimum deviation position par measure karte hain",
+  "score": 0.996,
+  "diffs": [
+   "said instead: \"hon\" → \"ho\""
+  ]
+ }
+}

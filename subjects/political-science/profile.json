@@ -1,0 +1,198 @@
+{
+ "name": "Political Science",
+ "code": "pol",
+ "class": 12,
+ "teacher": {
+  "role": "Political Science teacher who tells politics as a short story of people, dates and decisions, then dictates the answer as numbered points with a heading each",
+  "terms": "names and terms said the way Indian teachers say them: Soviet Union, U-S-S-R, Mikhail Gorbachev (Gor-ba-chov), Boris Yeltsin, perestroika, glasnost, Shock Therapy, bipolar, unipolar, multipolar, veto, ASEAN (aa-si-yaan), SAARC (saark), NAM, Emergency, coalition, Mandal; a year is said in full (unnees sau pachaasi for 1985), a 6-mark answer is 'long answer'",
+  "scene": "writing a numbered, headed point on the board and underlining the command word of the question"
+ },
+ "screen": {
+  "auto_fractions": false
+ },
+ "formats": {
+  "mcq": {
+   "given": "never"
+  },
+  "case": {
+   "given": "never"
+  },
+  "table": {
+   "given": "never"
+  }
+ },
+ "length": {
+  "1": [
+   45,
+   100,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "fit": [
+   "catch",
+   "order",
+   "sort",
+   "mcq",
+   "examine",
+   "two",
+   "lightning"
+  ],
+  "avoid": [
+   "circuit",
+   "aim",
+   "slider"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "\\bU\\.\\s?S\\.\\s?S\\.\\s?R\\b|\\bU\\.\\s?N\\.\\s?O\\b|\\bUNO\\b|\\bU\\.\\s?S\\.\\s?A\\b",
+   "no dots in short names, as NCERT prints them: USSR, UN, US (never UNO)"
+  ],
+  [
+   "Gorbachov|Gorbachyov|Gorbachav|Gorbachew|Gorbacheve|Mikhael|Michail|Mikhial|Yelstin|Yeltsen|Yeltzin",
+   "spell the names as NCERT and the teachers' bank do: Mikhail Gorbachev, Boris Yeltsin"
+  ],
+  [
+   "Nagarno|Karabagh|Nagorno Karabakh|Tajikstan|Tadjikistan|Tazikistan|Azerbaijhan|Azarbaijan|Azerbijan|Lithuvania|Lithunia|Kazakstan|Kyrgystan|Chechenya|Dagistan|Byelorussia",
+   "spell the republics as NCERT does: Nagorno-Karabakh, Tajikistan, Azerbaijan, Lithuania, Kazakhstan, Kyrgyzstan, Chechnya, Dagestan, Belarus"
+  ],
+  [
+   "\\b[Rr]oubles?\\b",
+   "NCERT and the bank spell it 'ruble'"
+  ],
+  [
+   "\\bAsean\\b|\\bSaarc\\b|\\bNato\\b|\\bBrics\\b|\\bSafta\\b|\\bOpec\\b",
+   "organisations in capitals: ASEAN, SAARC, NATO, BRICS, SAFTA, OPEC"
+  ],
+  [
+   "\\b(?:19|20)\\d0['’]s\\b|(?<![\\w’'])['’]\\d\\d\\b(?!\\d)",
+   "write the year in full and decades without an apostrophe: 1991, the 1990s"
+  ],
+  [
+   "\\bWW\\s?-?\\s?(?:II|I|2|1)\\b|\\bWorld War\\s?-?\\s?[12]\\b",
+   "write 'First World War' and 'Second World War', as NCERT does"
+  ],
+  [
+   "\\betc\\b\\.?",
+   "never 'etc.' on the copy: name the items, or stop after the last one"
+  ],
+  [
+   "\\b[Gg]ovt\\b\\.?|\\bb/w\\b|\\bw/o\\b|\\s&\\s",
+   "no short forms on the copy: government, between, without, and"
+  ],
+  [
+   "\\bAns\\b\\s?[.:\\-]|\\bSol\\b\\s?[.:\\-]",
+   "write the full word on the board: 'Answer:'"
+  ]
+ ],
+ "patterns": {
+  "direct-fact": {
+   "format": "mcq",
+   "note": "39.4%: at 1 mark (263) a one-line MCQ, fill in the blank or time-order MCQ: the deciding year or name, then 'Answer: (B) full text'. At 2, 4 and 6 marks ('mention any two', 'support with four examples') it is format points: a heading and a sentence per mark."
+  },
+  "definition-or-statement": {
+   "format": "points",
+   "note": "31.4%: 'state / describe / explain any two (four, three)'. Numbered points: bold heading with a colon, then one sentence per mark the point carries. No opening line unless the question makes a claim."
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "10.7%: 'why', 'explain any two reasons', 'examine any three reasons'. Each point is a cause and what it led to; at 6 marks an unmarked opening line and a closing line frame three or four points."
+  },
+  "opinion-or-evaluation": {
+   "format": "points",
+   "note": "4.6%: 'Can it be called', 'Do you agree', 'Assess', 'How far'. The first word is the verdict (Yes / No / I largely agree), then the points that support it. The verdict line carries no mark of its own."
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "4.2%: 'distinguish / differentiate' is a compare table with Basis as the first column, one row per mark. The time-order and match MCQs filed here take format mcq."
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "4.0%: Assertion and Reason (37) or Statement I and Statement II (12), nearly all at 1 mark. Two statements are judged one by one with no Link step; Assertion and Reason adds the Link. 'Which statement is false' MCQs take format mcq."
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "2.3%: a passage (or a cartoon) with three or four parts, 4 marks. Each part has its label; an MCQ part is answered with the letter and full text; a written part quotes the passage's own words."
+  },
+  "identify-from-case": {
+   "format": "case",
+   "note": "2.1%: a passage or picture to identify from, and the map with clues (14). Name it alone first, then the reason. Map questions wait for the map block; a match question is answered as a two-column table."
+  },
+  "situation-application": {
+   "format": "points",
+   "note": "0.7%: 'suggest two measures', 'give an example from your daily life'. There is no printed case, so the copy is headed points; the example must be a real, named one from NCERT."
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "0.1% (3 questions): a bar graph of Plan outlays or seats won. Quote the figure read from the graph, then say what it shows. The graph needs its printed data."
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "0.1% (3 questions): 'what would have happened if'. Each point is one consequence with its reason; no verdict line."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "The End of Bipolarity"
+  },
+  {
+   "n": 2,
+   "name": "Contemporary Centres of Power"
+  },
+  {
+   "n": 3,
+   "name": "Contemporary South Asia"
+  },
+  {
+   "n": 4,
+   "name": "International Organisations"
+  },
+  {
+   "n": 5,
+   "name": "Security in the Contemporary World"
+  },
+  {
+   "n": 6,
+   "name": "Environment and Natural Resources"
+  },
+  {
+   "n": 7,
+   "name": "Globalisation"
+  },
+  {
+   "n": 8,
+   "name": "Challenges of Nation-Building"
+  },
+  {
+   "n": 9,
+   "name": "Era of One-Party Dominance"
+  },
+  {
+   "n": 10,
+   "name": "Politics of Planned Development"
+  },
+  {
+   "n": 11,
+   "name": "India's External Relations"
+  },
+  {
+   "n": 12,
+   "name": "Challenges to and Restoration of the Congress System"
+  },
+  {
+   "n": 13,
+   "name": "The Crisis of Democratic Order"
+  },
+  {
+   "n": 14,
+   "name": "Regional Aspirations"
+  },
+  {
+   "n": 15,
+   "name": "Recent Developments in Indian Politics"
+  }
+ ]
+}

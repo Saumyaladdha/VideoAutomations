@@ -1,0 +1,36 @@
+{
+ "lesson": "c12-bio-inheritance-01",
+ "errors": [],
+ "warnings": [
+  "scene s06b board[0]: \"(c) I-1 = Aa; II-3 = Aa; II-4 \": three or more \"=\" on one line: one operation per line"
+ ],
+ "asks": [
+  [
+   "s02",
+   "lightning"
+  ],
+  [
+   "s04",
+   "mcq"
+  ],
+  [
+   "s05",
+   "pick"
+  ],
+  [
+   "s06",
+   "sort"
+  ],
+  [
+   "s07",
+   "tiles"
+  ],
+  [
+   "s08",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:lightning T A:mcq A:pick T A:sort T A:tiles A:mcq T",
+ "speech_minutes": 6.7,
+ "clips": 39
+}

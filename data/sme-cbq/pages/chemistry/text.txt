@@ -1,0 +1,1573 @@
+
+
+===== page 1 =====
+             Chapter 1 : Solutions
+
+1.​  1 mole of liquid A and 2 moles of liquid B make a solution
+    having a total vapour pressure of 40 torr. The vapour
+    pressures of pure A and pure B are 30 torr and 45 torr
+     respectively. The above solution :​                    (1 Mark)
+      (A)​  is an ideal solution.
+      (B)​ shows negative deviation from Raoult's law.
+      (C)​ shows positive deviation from Raoult's law.
+     (D)​  is a maximum boiling azeotrope.
+
+    Answer : (A) is an ideal solution.
+     Solution :
+        Given : nA = 1 mol, nB = 2 mol ; pA° = 30 torr, pB° = 45
+           torr ; observed p(total) = 40 torr
+        xA = 1 / (1 + 2) = 1/3  ; xB = 2 / (1 + 2) = 2/3
+        By Raoult's law : p(total) = pA° xA + pB° xB = (30 × 1/3) +
+         (45 × 2/3) = 10 + 30 = 40 torr
+        Observed vapour pressure (40 torr) = vapour pressure
+          calculated from Raoult's law (40 torr).
+     ∴ The solution obeys Raoult's law, i.e. it is an ideal
+           solution.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Aquatic species are more comfortable in cold
+    water than in warm water.
+    Reason (R) : Solubility of oxygen gas in water decreases
+    with increase in temperature.
+     Select the most appropriate answer from the options given
+    below :
+
+===== page 2 =====
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (A) Both (A) and (R) are true and (R) is the correct
+     explanation of (A).
+    Explanation :
+                •​ Assertion is true – Aquatic animals breathe the oxygen
+            dissolved in water. Cold water contains more dissolved
+          oxygen than warm water, so aquatic species are more
+           comfortable in cold water.
+                •​ Reason is true – Dissolution of a gas in a liquid is an
+           exothermic process. On increasing the temperature, the
+           value of KH increases, so the solubility of O2 in water
+           decreases.
+                •​ Since the lower solubility of oxygen in warm water is the
+          cause of the discomfort, R is the correct explanation of
+             A.
+
+3.​  Explain why, on addition of 1 mol of KCl to 1 litre of water,
+    the boiling point of water increases, while the addition of 1
+    mol of methyl alcohol to 1 litre of water decreases the
+     boiling point.​ (2 Marks)
+
+    Answer :
+       (i) Addition of KCl :
+                •​ KCl is a non-volatile solute. It dissociates into K+ and Cl−
+            ions and lowers the vapour pressure of water.
+
+===== page 3 =====
+                •​ So the solution has to be heated to a higher
+           temperature to make its vapour pressure equal to the
+           atmospheric pressure. Hence, the boiling point increases
+            (elevation in boiling point).​                               [1]
+       (ii) Addition of methyl alcohol :
+                •​ Methyl alcohol is a volatile liquid, more volatile than
+           water (b.p. of CH3OH = 337.7 K). It increases the vapour
+           pressure of the solution.
+                •​ Since the vapour pressure of the solution becomes
+           higher than that of pure water, it becomes equal to the
+           atmospheric pressure at a lower temperature. Hence,
+           the boiling point decreases.​                              [1]
+
+4.​  Shweta mixed two liquids A and B of 10 mL each. After
+    mixing, the volume of the solution was found to be 20.2 mL.​
+     (3 Marks)
+              (i)​ Why was there a volume change after mixing the
+               liquids ?
+              (ii)​ Will there be an increase or decrease in
+             temperature after mixing ?
+               (iii)​ Give one example of this type of solution.
+
+    Answer :
+       (i)
+                •​ The volume after mixing (20.2 mL) is more than the sum
+            of the volumes of the components (10 mL + 10 mL = 20
+           mL), i.e. ΔmixV > 0.
+                •​ This happens because A–B interactions are weaker than
+         A–A and B–B interactions, so the molecules move slightly
+            apart. The solution shows positive deviation from
+            Raoult's law.​                                               [1]
+
+===== page 4 =====
+       (ii)
+                •​ The temperature will decrease. Energy is absorbed to
+           break the stronger A–A and B–B interactions, so mixing
+                is endothermic (ΔmixH > 0).​                              [1]
+       (iii)
+                •​ Example : Ethanol + acetone (or carbon disulphide +
+            acetone).​                                                   [1]
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  The value of van't Hoff factor for ethanoic acid in
+            benzene is found to be close to 0.5. Explain.​     (1)
+              (ii)​ Determine the osmotic pressure of a solution
+            prepared by dissolving 2.32 × 10−2 g of K2SO4 in 2 L
+              of solution at 25 °C, assuming that K2SO4 is
+             completely dissociated. (R = 0.082 L atm K−1 mol−1,
+            Molar mass of K2SO4 = 174 g mol−1)​               (2)
+               (iii)​ When 25.6 g of sulphur was dissolved in 1000 g of
+             benzene, the freezing point was lowered by 0.512
+               K. Calculate the molecular formula of sulphur (Sx).
+              (Kf for benzene = 5.12 K kg mol−1, Atomic mass of
+             sulphur = 32 g mol−1)​                                (2)
+
+    Answer :
+       (i)
+                •​ Ethanoic acid molecules associate in benzene to form
+           dimers through hydrogen bonding, so the number of
+            solute particles is reduced to nearly half. Hence, the
+            van't Hoff factor is close to 0.5.​                          [1]
+       (ii)
+        Given : w = 2.32 × 10−2 g ; M = 174 g mol−1 ; V = 2 L ; T = 25
+        °C = 298 K ; R = 0.082 L atm K−1 mol−1
+
+===== page 5 =====
+         K2SO4 → 2K+ + SO42− , so i = 3
+        Formula : π = i (w / M) (1 / V) R T​                    [½]
+        n = 2.32 × 10−2 / 174 = 1.333 × 10−4 mol ; C = 1.333 × 10−4 / 2 =
+          6.67 × 10−5 mol L−1​                                   [½]
+        π = 3 × 6.67 × 10−5 × 0.082 × 298 = 4.89 × 10−3 atm
+     ∴ Osmotic pressure of the solution = 4.89 × 10−3 atm​ [1]
+       (iii)
+        Given : w2 = 25.6 g ; w1 = 1000 g ; ΔTf = 0.512 K ; Kf = 5.12 K
+        kg mol−1
+        Formula : M2 = (Kf × w2 × 1000) / (ΔTf × w1)​            [½]
+        M2 = (5.12 × 25.6 × 1000) / (0.512 × 1000) = 256 g mol−1​   [½]
+         For Sx : 32 × x = 256 , so x = 256 / 32 = 8
+     ∴ Molecular formula of sulphur = S8​                    [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​  At the same temperature, CO2 gas is more soluble
+               in water than O2 gas. Which one of them will have
+           a higher value of KH and why ?​                   (1)
+              (ii)​ How does the size of blood cells change when
+             placed in an aqueous solution containing more
+             than 0.9% (mass/volume) sodium chloride ?​     (1)
+               (iii)​ 1 molal aqueous solution of an electrolyte A2B3 is
+          60% ionised. Calculate the boiling point of the
+               solution. (Given : Kb for H2O = 0.52 K kg mol−1)​  (3)
+
+    Answer :
+       (i)
+                •​ O2 will have the higher value of KH, because at a given
+            pressure, the higher the value of KH, the lower is the
+
+===== page 6 =====
+        solubility of the gas. O2 is less soluble in water than CO2.​
+        [1]
+(ii)
+        •​ A solution with more than 0.9% NaCl is hypertonic. Water
+      moves out of the blood cells by osmosis, so the blood
+        cells shrink.​                                                 [1]
+(iii)
+    Given : m = 1 mol kg−1 ; α = 60% = 0.6 ; Kb = 0.52 K kg mol−1 ;
+    Tb° = 373.15 K
+     A2B3 → 2A3+ + 3B2− , so number of ions, n = 5
+         i = 1 + α (n − 1) = 1 + 0.6 × (5 − 1) = 1 + 2.4 = 3.4​             [1]
+    ΔTb = i Kb m = 3.4 × 0.52 × 1 = 1.768 K​                      [1]
+    Tb = Tb° + ΔTb = 373.15 + 1.768 = 374.918 K
+  ∴ Boiling point of the solution = 374.918 K (≈ 374.92 K)​
+      [1]
+
+===== page 7 =====
+          Chapter 2 : Electrochemistry
+
+1.​  Consider the following cell at 298 K : Mg(s) | Mg2+ (1.0 M) ||
+     Cu2+ (1.0 M) | Cu(s). How can we increase the emf of the cell
+    using the same substances ?​                         (1 Mark)
+      (A)​ By decreasing only the [Mg2+] to 0.1 M
+      (B)​ By decreasing only the [Cu2+] to 0.1 M
+      (C)​ By increasing both [Mg2+] and [Cu2+] to 2.0 M
+     (D)​ By increasing only the [Mg2+] to 2.0 M
+
+    Answer : (A) By decreasing only the [Mg2+] to 0.1 M
+     Solution :
+           Cell reaction : Mg(s) + Cu2+(aq) → Mg2+(aq) + Cu(s) ; n = 2
+         Nernst equation : Ecell = E°cell − (0.059 / 2) log ([Mg2+] /
+           [Cu2+])
+       When [Mg2+] = 0.1 M and [Cu2+] = 1.0 M : Ecell = E°cell −
+         0.0295 log (0.1 / 1.0) = E°cell + 0.0295 V
+     ∴ Decreasing [Mg2+] makes the ratio [Mg2+]/[Cu2+] smaller,
+         so the emf of the cell increases.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : For a Daniell cell, Zn | Zn2+ (1 M) || Cu2+ (1 M) |
+    Cu with E°cell = 1.1 V, if the external opposing potential is
+    more than 1.1 V, the electrons flow from Cu to Zn.
+    Reason (R) : The cell acts like a galvanic cell.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+
+===== page 8 =====
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (C) (A) is true, but (R) is false.
+    Explanation :
+                •​ Assertion is true – When an external opposing potential
+           greater than 1.1 V is applied, the cell reaction is
+            reversed. Electrons flow from Cu to Zn, zinc is deposited
+            at the zinc electrode and copper dissolves at the copper
+            electrode.
+                •​ Reason is false – Under this condition the cell does not
+           act as a galvanic cell. It acts as an electrolytic cell, in
+           which electrical energy is used to carry out a non-
+          spontaneous chemical reaction.
+
+3.​  Resistance of a conductivity cell filled with 0.2 mol L−1 KCl
+     solution is 200 Ω. If the resistance of the same cell when
+      filled with 0.05 mol L−1 KCl solution is 620 Ω, calculate the
+     conductivity and molar conductivity of 0.05 mol L−1 KCl
+     solution. The conductivity of 0.2 mol L−1 KCl solution is
+    0.0248 S cm−1.​(2 Marks)
+
+    Answer :
+        Given : For 0.2 mol L−1 KCl : R1 = 200 Ω, κ1 = 0.0248 S cm−1 ;
+         For 0.05 mol L−1 KCl : R2 = 620 Ω, C = 0.05 mol L−1
+           Cell constant, G* = κ1 × R1 = 0.0248 × 200 = 4.96 cm−1​    [½]
+          Conductivity, κ2 = G* / R2 = 4.96 / 620 = 0.008 S cm−1​   [½]
+        Formula : Λm = (κ × 1000) / C​                        [½]
+      Λm = (0.008 × 1000) / 0.05 = 160 S cm2 mol−1
+     ∴ κ = 0.008 S cm−1 ; Λm = 160 S cm2 mol−1​          [½]
+
+===== page 9 =====
+4.​  When a steady current of 2 A was passed through two
+     electrolytic cells A and B containing electrolytes ZnSO4 and
+    CuSO4 connected in series, 2 g of Cu were deposited at the
+    cathode of cell B. How long did the current flow ? What
+    mass of Zn was deposited at the cathode of cell A ? [Atomic
+    mass : Cu = 63.5 g mol−1, Zn = 65 g mol−1 ; 1 F = 96500 C
+     mol−1]​   (3 Marks)
+
+    Answer :
+        Given : I = 2 A ; mass of Cu deposited = 2 g ; cells are
+         connected in series, so the same quantity of electricity
+         passes through both.
+          Cu2+ + 2e− → Cu ; 63.5 g of Cu is deposited by 2 × 96500 C​
+         [½]
+        Charge required to deposit 2 g of Cu, Q = (2 × 96500 × 2) /
+          63.5 = 6078.7 C
+         Time, t = Q / I = 6078.7 / 2 = 3039.4 s (≈ 50.7 min)​         [1]
+        By Faraday's second law : m(Cu) / m(Zn) = E(Cu) / E(Zn) =
+           (63.5 / 2) / (65 / 2) = 31.75 / 32.5​                     [½]
+        m(Zn) = (2 × 32.5) / 31.75 = 2.05 g
+     ∴ Time = 3039.4 s ; Mass of Zn deposited = 2.05 g​   [1]
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  Conductivity of 2 × 10−3 M methanoic acid is 8 ×
+               10−5 S cm−1. Calculate its molar conductivity and
+            degree of dissociation if Λ°m for methanoic acid is
+           404 S cm2 mol−1.​                                    (3)
+              (ii)​ Calculate the ΔrG° and log Kc for the given
+              reaction at 298 K : Ni(s) + 2Ag+(aq) ⇌ Ni2+(aq) +
+               2Ag(s). Given : E°Ni2+/Ni = −0.25 V, E°Ag+/Ag =
+             +0.80 V, 1 F = 96500 C mol−1​                        (2)
+
+===== page 10 =====
+    Answer :
+       (i)
+        Given : C = 2 × 10−3 mol L−1 ; κ = 8 × 10−5 S cm−1 ; Λ°m = 404 S
+        cm2 mol−1
+        Formula : Λm = (κ × 1000) / C ; α = Λm / Λ°m​            [1]
+      Λm = (8 × 10−5 × 1000) / (2 × 10−3) = 40 S cm2 mol−1​        [1]
+        α = 40 / 404 = 0.099
+     ∴ Λm = 40 S cm2 mol−1 ; α = 0.099​                       [1]
+       (ii)
+           E°cell = E°cathode − E°anode = 0.80 − (−0.25) = 1.05 V ; n =
+         2
+        ΔrG° = −nFE°cell = −2 × 96500 × 1.05 = −202650 J mol−1 =
+         −202.65 kJ mol−1​                                             [1]
+          log Kc = nE°cell / 0.059 = (2 × 1.05) / 0.059 = 35.59
+     ∴ ΔrG° = −202.65 kJ mol−1 ; log Kc = 35.59​             [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​  Calculate the standard Gibbs energy (ΔrG°) of the
+              following reaction at 25 °C : 2Au(s) + 3Ca2+(1 M) →
+              2Au3+(1 M) + 3Ca(s). Predict whether the reaction
+                 will be spontaneous or not at 25 °C. (E°Au3+/Au =
+              +1.5 V, E°Ca2+/Ca = −2.87 V, 1 F = 96500 C mol−1)​ (3)
+              (ii)​ Tarnished silver contains Ag2S. Can this tarnish be
+           removed by placing tarnished silverware in an
+            aluminium pan containing an inert electrolytic
+              solution such as NaCl ? The standard electrode
+              potential for the half reaction Ag2S(s) + 2e− →
+              2Ag(s) + S2− is −0.71 V and for Al3+ + 3e− → Al(s) is
+              −1.66 V.​                                               (2)
+
+===== page 11 =====
+Answer :
+(i)
+     In the given reaction, Ca2+ is reduced (cathode) and Au is
+     oxidised (anode) ; n = 6
+     E°cell = E°cathode − E°anode = (−2.87) − (+1.5) = −4.37 V​[1]
+    ΔrG° = −nFE°cell = −6 × 96500 × (−4.37) = +2530230 J mol−1
+    = +2530.23 kJ mol−1​                                          [1]
+  ∴ Since ΔrG° is positive (E°cell is negative), the
+     reaction is not spontaneous at 25 °C.​                    [1]
+(ii)
+        •​ Yes, the tarnish can be removed. E° of Al3+/Al (−1.66 V) is
+      more negative than E° of Ag2S/Ag (−0.71 V), so
+      aluminium acts as a stronger reducing agent and
+      reduces Ag2S to silver.​                                     [1]
+        •​ 3Ag2S(s) + 2Al(s) → 6Ag(s) + 2Al3+(aq) + 3S2−(aq) ; E°cell
+      = (−0.71) − (−1.66) = +0.95 V. As E°cell is positive, the
+       reaction is feasible.​                                       [1]
+
+===== page 12 =====
+         Chapter 3 : Chemical Kinetics
+
+1.​  The half-life periods of decomposition of NH3 for different
+      initial pressures are given below :​                    (1 Mark)
+     Initial pressure p (torr) :  704   ,  75   ,  34.5
+     Half-life t½ (min) :  80   ,  80   ,  80
+    The order of the reaction is :
+      (A)​ zero order
+      (B)​  first order
+      (C)​ 0.5
+     (D)​ second order
+
+    Answer : (B) first order
+     Solution :
+        The half-life (80 min) is the same for all initial pressures,
+               i.e. it is independent of the initial concentration.
+         For a first order reaction, t½ = 0.693 / k, which does not
+        depend on [R]0. (For a zero order reaction, t½ = [R]0 / 2k
+        would change with the initial pressure.)
+     ∴ The reaction is of first order.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Hydrolysis of an ester follows first order
+     kinetics.
+    Reason (R) : The concentration of water does not get altered
+   much during the reaction.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+
+===== page 13 =====
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (A) Both (A) and (R) are true and (R) is the correct
+     explanation of (A).
+    Explanation :
+                •​ Assertion is true – Acid hydrolysis of an ester,
+          CH3COOC2H5 + H2O → CH3COOH + C2H5OH (in presence
+            of H+), is a pseudo first order reaction : Rate = k′
+           [CH3COOC2H5], where k′ = k[H2O].
+                •​ Reason is true – Water is present in large excess, so its
+           concentration remains nearly constant during the
+             reaction. Hence the rate depends only on the
+           concentration of the ester, which explains A.
+
+3.​  The following reaction takes place in one step : 2A + B → 2C.
+   How will the rate of the above reaction change if the volume
+     of the reaction vessel is decreased to one third of its original
+    volume ? Will there be any change in the order of reaction
+    with the reduced volume ?​                           (2 Marks)
+
+    Answer :
+    Change in rate :
+                •​ Since the reaction takes place in one step (elementary
+             reaction), Rate = k[A]2[B].
+                •​ On decreasing the volume to one third, the
+           concentration of each reactant becomes three times.
+        New rate = k(3[A])2(3[B]) = 27 k[A]2[B]. Hence, the rate of
+            reaction increases 27 times.​                              [1]
+
+===== page 14 =====
+    Order of reaction :
+                •​ No, the order of the reaction does not change; it remains
+           2 + 1 = 3. A change in volume changes only the
+            concentrations, not the powers of the concentration
+           terms in the rate law.​                                      [1]
+
+4.​  For the reaction A + B → Products, the following initial rates
+    were obtained at various initial concentrations of reactants :​
+     (3 Marks)
+     Expt. 1 : [A] = 0.1 mol L−1 , [B] = 0.1 mol L−1 , Initial rate =
+    0.05 mol L−1 s−1
+     Expt. 2 : [A] = 0.2 mol L−1 , [B] = 0.1 mol L−1 , Initial rate =
+    0.10 mol L−1 s−1
+     Expt. 3 : [A] = 0.1 mol L−1 , [B] = 0.2 mol L−1 , Initial rate =
+    0.05 mol L−1 s−1
+    Determine the order of the reaction with respect to A and B
+    and the overall order of the reaction.
+
+    Answer :
+         Let the rate law be : Rate = k[A]x[B]y
+         Rate1 = k(0.1)x(0.1)y = 0.05  …(1) ; Rate2 = k(0.2)x(0.1)y = 0.10
+          …(2) ; Rate3 = k(0.1)x(0.2)y = 0.05  …(3)
+          Dividing (2) by (1) : 0.10 / 0.05 = (0.2 / 0.1)x ⇒ 2 = 2x ⇒ x
+         = 1
+     ∴ Order with respect to A = 1​                            [1]
+          Dividing (3) by (1) : 0.05 / 0.05 = (0.2 / 0.1)y ⇒ 1 = 2y ⇒ y
+         = 0
+     ∴ Order with respect to B = 0​                            [1]
+         Rate = k[A]1[B]0 = k[A]
+     ∴ Overall order of the reaction = 1 + 0 = 1​             [1]
+
+===== page 15 =====
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  The initial concentration of N2O5 in the first order
+              reaction N2O5(g) → 2NO2(g) + ½ O2(g) was 1.2 × 10−2
+           mol L−1. The concentration of N2O5 after 60 minutes
+           was 0.2 × 10−2 mol L−1. Calculate the rate constant
+              of the reaction at 318 K. [log 6 = 0.778]​          (3)
+              (ii)​ Account for the following :
+                  (I)​ We cannot determine the order of a reaction
+               by taking into consideration the balanced
+                 chemical equation.​                            (1)
+                 (II)​ A bimolecular reaction may become
+                    kinetically of first order under a specified
+                    condition.​                                      (1)
+
+    Answer :
+       (i)
+        Given : [R]0 = 1.2 × 10−2 mol L−1 ; [R] = 0.2 × 10−2 mol L−1 ; t =
+        60 min
+        Formula : k = (2.303 / t) log ([R]0 / [R])​                    [1]
+         k = (2.303 / 60) log (1.2 × 10−2 / 0.2 × 10−2) = (2.303 / 60) log
+         6 = (2.303 / 60) × 0.778​                                       [1]
+     ∴ k = 0.0298 min−1 (2.98 × 10−2 min−1)​                    [1]
+       (ii) (I)
+                •​ The order of a reaction is determined experimentally
+          from the rate law. The powers of the concentration terms
+              in the rate law may or may not be equal to the
+            stoichiometric coefficients in the balanced equation,
+          because most reactions occur in a sequence of steps
+         and the rate depends on the slowest step. (Example :
+           CHCl3 + Cl2 → CCl4 + HCl has Rate = k[CHCl3][Cl2]½)​    [1]
+
+===== page 16 =====
+     (II)
+                •​ When one of the two reactants is present in large
+            excess, its concentration does not change appreciably
+           during the reaction. The rate then depends only on the
+           other reactant, so the reaction becomes pseudo first
+             order. (Example : acid hydrolysis of ethyl acetate in
+           excess water)​                                              [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​  The rate of a chemical reaction doubles for an
+              increase of 10 K in absolute temperature from 298
+               K. Calculate the activation energy (Ea). [2.303 R =
+              19.15 J K−1 mol−1, log 2 = 0.3]​                      (3)
+              (ii)​ For the reaction 2H2O2 → 2H2O + O2 (in presence of
+                I− in alkaline medium), the proposed mechanism
+                  is :
+             Step I : H2O2 + I− → H2O + IO−  (slow)
+             Step II : H2O2 + IO− → H2O + I− + O2  (fast)
+                  (I)​ Write the rate law for the reaction.​          (1)
+                 (II)​ Write the overall order and molecularity of
+                  the reaction.​                                   (1)
+
+    Answer :
+       (i)
+        Given : T1 = 298 K ; T2 = 308 K ; k2 = 2k1 ; 2.303 R = 19.15 J
+           K−1 mol−1
+        Formula : log (k2 / k1) = [Ea / 2.303 R] × [(T2 − T1) / (T1 T2)]​
+            [1]
+          log 2 = [Ea / 19.15] × [(308 − 298) / (298 × 308)]
+           0.3 = [Ea / 19.15] × [10 / 91784]​                             [1]
+        Ea = (0.3 × 19.15 × 91784) / 10 = 52729 J mol−1
+
+===== page 17 =====
+  ∴ Ea = 52.73 kJ mol−1​                                      [1]
+(ii) (I)
+        •​ Step I is the slow (rate determining) step, involving one
+      molecule of H2O2 and one I− ion. Rate = k[H2O2][I−]​    [1]
+(II)
+        •​ Overall order = 1 + 1 = 2. Molecularity = 2 (bimolecular),
+       since the rate determining step involves two reacting
+       species, H2O2 and I−.​                                      [1]
+
+===== page 18 =====
+     Chapter 4 : The d- and f-Block Elements
+
+1.​  While doing qualitative analysis in the chemistry lab,
+    Abhishek added yellow coloured potassium chromate
+     solution into a test tube. He was surprised to see the colour
+     of the solution changing immediately to orange. He realised
+     that the test tube was not clean and contained a few drops
+     of some liquid. Which of the following substances is most
+     likely to be present in the test tube before adding potassium
+    chromate solution ?​                                  (1 Mark)
+      (A)​ Sodium hydrogen carbonate solution
+      (B)​ Methyl orange solution
+      (C)​ Sodium hydroxide solution
+     (D)​ HCl solution
+
+    Answer : (D) HCl solution
+     Solution :
+        The yellow chromate ion changes to the orange
+         dichromate ion when the solution is acidified :
+         2CrO42− + 2H+ → Cr2O72− + H2O
+     ∴ The liquid present must supply H+ ions, i.e. it is HCl
+           solution.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Fe2+ acts as a reducing agent.
+    Reason (R) : Fe3+ state is stable due to 3d5 configuration.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+
+===== page 19 =====
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (A) Both (A) and (R) are true and (R) is the correct
+     explanation of (A).
+    Explanation :
+                •​ Assertion is true – Fe2+ is readily oxidised to Fe3+, so it
+           acts as a reducing agent.
+                •​ Reason is true – Fe2+ ([Ar] 3d6) loses one electron to give
+             Fe3+ ([Ar] 3d5), which has a stable half-filled
+            configuration. Because the Fe3+ state is stable, Fe2+
+            readily gives up an electron. Hence R explains A.
+
+3.​  When FeCr2O4 is fused with Na2CO3 in the presence of air, it
+     gives a yellow solution of compound (A). Compound (A) on
+     acidification gives compound (B). Compound (B) on reaction
+    with KCl forms an orange coloured compound (C). An
+     acidified solution of compound (C) oxidises iodide to (D).
+     Identify (A), (B), (C) and (D).​                         (2 Marks)
+
+    Answer :
+          (A) = Na2CrO4 (sodium chromate, yellow)​             [½]
+           (B) = Na2Cr2O7 (sodium dichromate)​                  [½]
+          (C) = K2Cr2O7 (potassium dichromate, orange)​         [½]
+          (D) = I2 (iodine)​                                    [½]
+    Reactions involved :
+         4FeCr2O4 + 8Na2CO3 + 7O2 → 8Na2CrO4 + 2Fe2O3 + 8CO2
+         2Na2CrO4 + 2H+ → Na2Cr2O7 + 2Na+ + H2O
+         Na2Cr2O7 + 2KCl → K2Cr2O7 + 2NaCl
+
+===== page 20 =====
+          Cr2O72− + 14H+ + 6I− → 2Cr3+ + 3I2 + 7H2O
+
+4.​  The following ions are given : Cr2+, Cu2+, Cu+, Fe2+, Fe3+, Mn3+.
+     Identify the ion which is :​                          (3 Marks)
+              (i)​  a strong reducing agent.
+              (ii)​ unstable in aqueous solution.
+               (iii)​ a strong oxidising agent.
+    Give a suitable reason in each case.
+
+    Answer :
+       (i)
+                •​ Cr2+ is a strong reducing agent. Its configuration
+          changes from d4 to d3 (Cr3+) on oxidation; d3 has a stable
+              half-filled t2g level. The most stable oxidation state of
+          chromium is +3.​                                            [1]
+       (ii)
+                •​ Cu+ is unstable in aqueous solution. It undergoes
+            disproportionation : 2Cu+(aq) → Cu2+(aq) + Cu(s). Cu2+
+            (aq) is more stable because its much more negative
+           hydration enthalpy more than compensates for the
+          second ionisation enthalpy of Cu.​                        [1]
+       (iii)
+                •​ Mn3+ is a strong oxidising agent. On reduction, Mn3+
+          changes to Mn2+, which has a stable half-filled d5
+             configuration.​                                              [1]
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  From the given data of E° values, answer the
+              following questions :​                               (3)
+             E°(M2+/M) / V : Cr = −0.91 , Mn = −1.18 , Fe =
+             −0.44 , Co = −0.28 , Ni = −0.25 , Cu = +0.34
+
+===== page 21 =====
+            (I)​ Why do E°(M2+/M) values show an irregular
+             trend ?
+           (II)​ Why is the E°(Cu2+/Cu) value exceptionally
+               positive ?
+           (III)​       Why is the E°(Mn2+/Mn) value highly
+             negative ?
+       (ii)​ Write the ionic equations for the oxidising action
+          of potassium permanganate in its reaction with I−
+          in both acidic and alkaline solutions.​             (2)
+
+Answer :
+(i) (I)
+        •​ The irregular trend is due to the irregular variation of
+       ionisation enthalpies (ΔiH1 + ΔiH2) and sublimation
+       (atomisation) enthalpies across the series.​             [1]
+(II)
+        •​ Copper has a high enthalpy of atomisation and a low
+       enthalpy of hydration of Cu2+. The high energy needed to
+      change Cu(s) to Cu2+(aq) is not balanced by its hydration
+       enthalpy. Hence E°(Cu2+/Cu) is positive.​                [1]
+(III)
+        •​ Mn2+ ([Ar] 3d5) has a stable half-filled d5 configuration,
+      so Mn is easily oxidised to Mn2+. Hence E°(Mn2+/Mn) is
+       highly negative.​                                           [1]
+(ii)
+        •​ In acidic solution : 10I− + 2MnO4− + 16H+ → 2Mn2+ + 8H2O
+      + 5I2​   [1]
+        •​ In neutral or faintly alkaline solution : 2MnO4− + H2O + I−
+   → 2MnO2 + 2OH− + IO3−​                                   [1]
+
+===== page 22 =====
+6.​  Answer the following :​                              (5 Marks)
+              (i)​ A black-brown coloured solid (A) when fused with
+          KOH in the presence of air produces a dark green
+             coloured compound (B), which on electrolytic
+              oxidation in alkaline medium gives a dark purple
+             coloured compound (C). Identify (A), (B) and (C).
+             Write the reactions involved.​                      (3)
+              (ii)​ What happens when an acidic solution of the
+             green compound (B) is allowed to stand for some
+             time ? Write the equation involved. What is this
+             type of reaction called ?​                            (2)
+
+    Answer :
+       (i)
+          (A) = MnO2 (manganese dioxide, black-brown) ; (B) =
+        K2MnO4 (potassium manganate, dark green) ; (C) = KMnO4
+         (potassium permanganate, dark purple)​             [1½]
+        2MnO2 + 4KOH + O2 → 2K2MnO4 + 2H2O​               [½]
+       MnO42− → MnO4− + e− (electrolytic oxidation in alkaline
+           solution)​ [1]
+       (ii)
+                •​ In acidic solution, the green manganate ion changes
+             into purple permanganate ion and a brown precipitate
+            of MnO2 : 3MnO42− + 4H+ → 2MnO4− + MnO2 + 2H2O​     [1]
+                •​ Mn (+6) is simultaneously oxidised to +7 (MnO4−) and
+          reduced to +4 (MnO2). This type of reaction is called a
+            disproportionation reaction.​                             [1]
+
+===== page 23 =====
+      Chapter 5 : Coordination Compounds
+
+1.​  On adding AgNO3 solution to 1 mole of the complex
+     NiCl2·4NH3, two moles of AgCl are formed. The secondary
+    valency of Ni in the complex will be :​                (1 Mark)
+      (A)​ 4
+      (B)​ 2
+      (C)​ 3
+     (D)​ 6
+
+    Answer : (A) 4
+     Solution :
+        Two moles of AgCl show that both Cl− ions are outside the
+          coordination sphere, so the complex is [Ni(NH3)4]Cl2.
+         Ni is bonded to four NH3 molecules, so the secondary
+         valency (coordination number) of Ni is 4.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : [Co(NH3)5SO4]Cl gives a white precipitate with
+     silver nitrate solution.
+    Reason (R) : The complex dissociates to give Cl− and SO42−
+     ions.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+===== page 24 =====
+    Answer : (C) (A) is true, but (R) is false.
+    Explanation :
+                •​ Assertion is true – [Co(NH3)5SO4]Cl ionises as
+            [Co(NH3)5SO4]+ + Cl−, and the free Cl− ion gives a white
+            precipitate of AgCl with AgNO3.
+                •​ Reason is false – The sulphate group is inside the
+           coordination sphere (bound by secondary valency), so it
+                is not released as SO42−. Only Cl− is released.
+
+3.​   PdCl2·2KCl does not give a precipitate of AgCl with AgNO3
+     solution. Write the structural formula and IUPAC name of
+    the complex.​ (2 Marks)
+
+    Answer :
+                •​ No precipitate of AgCl shows that no Cl− ion is present
+           outside the coordination sphere. All four Cl− ions are
+            ligands of Pd and the two K+ ions are counter ions.
+          Structural formula : K2[PdCl4]​                               [1]
+        IUPAC name : Potassium tetrachloridopalladate(II)​     [1]
+
+4.​  When a coordination compound CoCl3·6NH3 is mixed with
+    excess of AgNO3 solution, 3 moles of AgCl are precipitated
+    per mole of the compound. Write the structural formula of
+    the complex, its IUPAC name, its hybridisation and
+    magnetic behaviour on the basis of valence bond theory.
+    [Atomic number : Co = 27]​                          (3 Marks)
+
+    Answer :
+                •​ Three moles of AgCl per mole show that all three Cl− ions
+           are outside the coordination sphere and the six NH3
+           molecules are the ligands.
+          Structural formula : [Co(NH3)6]Cl3​                          [1]
+
+===== page 25 =====
+        IUPAC name : Hexaamminecobalt(III) chloride​          [1]
+                •​ Co3+ = [Ar] 3d6. In the presence of NH3, the 3d electrons
+            pair up, leaving two 3d orbitals empty.
+          Hybridisation : d2sp3 (octahedral, inner orbital complex)​[½]
+         Magnetic behaviour : No unpaired electron, hence
+          diamagnetic.​                                      [½]
+
+5.​  For the complex [Fe(en)2Cl2]Cl, identify :​           (5 Marks)
+              (i)​  the oxidation number of iron.​                     (1)
+              (ii)​ the hybridisation and the shape of the complex.​(1)
+               (iii)​ the magnetic behaviour of the complex.​         (1)
+            (iv)​ whether the complex shows optical isomerism. If
+               so, which isomer is optically active ?​             (1)
+            (v)​ the IUPAC name of the complex. (Atomic number
+              of Fe = 26)​                                           (1)
+
+    Answer :
+       (i)
+         x + 2(0) + 2(−1) = +1 ⇒ x = +3. Oxidation number of Fe = +3​
+            [1]
+       (ii)
+                •​ Fe3+ = [Ar] 3d5. en is a strong field ligand, so the 3d
+            electrons pair up, leaving two 3d orbitals empty.
+            Hybridisation : d2sp3 ; Shape : octahedral​               [1]
+       (iii)
+                •​ Paramagnetic, as there is one unpaired electron (μ = √3
+          = 1.73 BM).​                                                  [1]
+      (iv)
+                •​ Yes. The cis isomer of [Fe(en)2Cl2]+ has no plane of
+          symmetry and its mirror image is non-superimposable,
+
+===== page 26 =====
+           so it is optically active. The trans isomer is optically
+              inactive.​                                                    [1]
+     (v)
+          Dichloridobis(ethane-1,2-diamine)iron(III) chloride​      [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​  Give reasons :
+                  (I)​  [Ni(CO)4] is diamagnetic whereas [NiCl4]2− is
+                 paramagnetic. [Atomic number : Ni = 28]​   (1)
+                 (II)​ CO is a stronger complexing agent than NH3.​
+                      (1)
+                (III)​ The trans isomer of the complex [Co(en)2Cl2]+
+                        is optically inactive.​                           (1)
+              (ii)​ Using crystal field theory, write the number of
+             unpaired electrons in octahedral complexes of Fe3+
+               in the presence of (I) a strong field ligand and (II)
+           a weak field ligand. [Atomic number : Fe = 26]​  (2)
+
+    Answer :
+       (i) (I)
+                •​ CO is a strong field ligand and causes pairing of
+             electrons; Ni(0) 3d84s2 becomes 3d10, so [Ni(CO)4] has no
+           unpaired electron (diamagnetic). Cl− is a weak field
+            ligand and does not cause pairing; Ni2+ (3d8) keeps two
+           unpaired electrons in [NiCl4]2− (paramagnetic).​        [1]
+     (II)
+                •​ CO forms a σ bond with the metal and also accepts
+            electrons from a filled metal d orbital into its vacant
+           antibonding π* orbital (π back bonding). This synergic
+            effect strengthens the M–CO bond, whereas NH3 forms
+            only a σ bond.​                                             [1]
+
+===== page 27 =====
+(III)
+        •​ The trans isomer of [Co(en)2Cl2]+ has a plane of
+      symmetry, so its mirror image is superimposable on it.
+      Hence it is optically inactive.​                             [1]
+(ii)
+     Fe3+ = [Ar] 3d5
+      (I) Strong field ligand (Δo > P) : electrons pair up, t2g5 eg0
+  ⇒ 1 unpaired electron​                                      [1]
+      (II) Weak field ligand (Δo < P) : no pairing, t2g3 eg2 ⇒ 5
+     unpaired electrons​                                           [1]
+
+===== page 28 =====
+     Chapter 6 : Haloalkanes and Haloarenes
+
+1.​  Polyhalogen compounds have wide applications in industry
+    and agriculture. DDT is also a very important polyhalogen
+    compound. It is a :​                                   (1 Mark)
+      (A)​ greenhouse gas
+      (B)​  fertilizer
+      (C)​ biodegradable insecticide
+     (D)​ non-biodegradable insecticide
+
+    Answer : (D) non-biodegradable insecticide
+     Solution :
+       DDT (p,p′-dichlorodiphenyltrichloroethane) is an
+           insecticide.
+           It is not metabolised rapidly by animals; it gets deposited
+        and stored in the fatty tissues. Hence, it is non-
+         biodegradable.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Nucleophilic substitution of iodoethane is
+     easier than that of chloroethane.
+    Reason (R) : Bond enthalpy of the C–I bond is less than that
+     of the C–Cl bond.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+
+===== page 29 =====
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (A) Both (A) and (R) are true and (R) is the correct
+     explanation of (A).
+    Explanation :
+                •​ Assertion is true – Iodoethane reacts faster than
+           chloroethane in nucleophilic substitution (reactivity : R–I
+           > R–Br > R–Cl).
+                •​ Reason is true – The C–I bond is longer and has a lower
+          bond enthalpy than the C–Cl bond, so it breaks more
+             easily (I− is a better leaving group). Hence R explains A.
+
+3.​  Out of chlorobenzene and benzyl chloride, which one gets
+     easily hydrolysed by aqueous NaOH and why ?​    (2 Marks)
+
+    Answer :
+         Benzyl chloride (C6H5CH2Cl) is easily hydrolysed.​         [1]
+                •​ Benzyl chloride ionises to give the benzyl carbocation,
+           which is stabilised by resonance with the benzene ring.
+          Hence it is hydrolysed easily.
+                •​ In chlorobenzene, the C–Cl bond acquires partial double
+          bond character due to resonance, so it is not hydrolysed
+          under ordinary conditions.​                               [1]
+
+===== page 30 =====
+4.​  A compound (A) with molecular formula C4H9I, which is a
+    primary alkyl halide, reacts with alcoholic KOH to give
+    compound (B). Compound (B) reacts with HI to give (C),
+    which is an isomer of (A). When (A) reacts with Na metal in
+    the presence of dry ether, it gives a compound (D), C8H18,
+    which is different from the compound formed when n-butyl
+     iodide reacts with sodium. Write the structures of (A), (B),
+     (C) and (D). Write the chemical equation when compound
+     (A) is reacted with alcoholic KOH.​                  (3 Marks)
+
+    Answer :
+          (A) = (CH3)2CH–CH2–I (1-Iodo-2-methylpropane)​      [½]
+           (B) = (CH3)2C=CH2 (2-Methylpropene)​                 [½]
+          (C) = (CH3)3C–I (2-Iodo-2-methylpropane)​            [½]
+          (D) = (CH3)2CH–CH2–CH2–CH(CH3)2 (2,5-Dimethylhexane)​
+         [½]
+    Equation :
+         (CH3)2CH–CH2–I + KOH (alc.) → (CH3)2C=CH2 + KI + H2O
+         (on heating)​                                                  [1]
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  Answer the following :
+                  (I)​ Which isomer of C4H9Br is most reactive
+                 towards SN1 reaction ?​                       (1)
+                 (II)​ Predict the alkene that would be formed by
+                 dehydrohalogenation of 1-bromo-1-
+                  methylcyclohexane.​                           (1)
+                (III)​   Although chlorine shows a strong −I effect,
+                  yet it is ortho/para-directing in electrophilic
+                 aromatic substitution reactions. Why ?​     (1)
+
+===== page 31 =====
+              (ii)​ Write the major product in the following
+              reactions :​                                            (2)
+                  (I)​ 2C6H5Cl + 2Na → (dry ether)
+                 (II)​ p-O2N–C6H4–CH(CH3)2 + Br2 → (heat)
+
+    Answer :
+       (i) (I) (CH3)3C–Br (2-Bromo-2-methylpropane), as it forms the
+    most stable tertiary carbocation.​                                [1]
+
+
+     (II) 1-Methylcyclohexene is the major product (Saytzeff rule);
+    methylenecyclohexane is the minor product.​                   [1]
+
+
+     (III) Chlorine withdraws electrons by the −I effect and releases
+     electrons by the +R effect. The −I effect deactivates the ring,
+    but the +R effect stabilises the carbocation formed by attack at
+     the ortho and para positions. Hence reactivity is controlled by
+     the −I effect and orientation by the +R effect, so chlorine is
+     ortho/para-directing.​                                             [1]
+
+
+       (ii) (I) 2C6H5Cl + 2Na → C6H5–C6H5 (biphenyl) + 2NaCl  (Fittig
+     reaction)​ [1]
+
+
+     (II) p-O2N–C6H4–C(Br)(CH3)2 [1-(2-Bromopropan-2-yl)-4-
+     nitrobenzene] + HBr  (free radical bromination at the benzylic
+     carbon)​  [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​ Compound ‘X’ with molecular formula C4H9Br
+              reacts with aqueous KOH to give an alcohol. The
+              rate of this reaction depends only on the
+
+===== page 32 =====
+         concentration of compound ‘X’. When an optically
+         active isomer ‘Y’ of compound ‘X’ was treated with
+        aqueous KOH solution, the rate of reaction was
+        found to depend on the concentrations of both ‘Y’
+        and aqueous KOH.​                                 (3)
+            (I)​ Write the structural formulae of both ‘X’ and
+                   ‘Y’.
+           (II)​ Out of ‘X’ and ‘Y’, which one will undergo
+             racemisation and why ?
+           (III)​    Out of ‘X’ and ‘Y’, which one will form the
+             product with inversion of configuration and
+          why ?
+       (ii)​ An alkyl halide (A) of molecular formula C6H13Cl on
+         treatment with alcoholic KOH gives two isomeric
+         alkenes (B) and (C) of molecular formula C6H12.
+        Both alkenes on hydrogenation give 2,3-
+         dimethylbutane. Write the structures of (A), (B)
+        and (C).​                                              (2)
+
+Answer :
+(i) (I) X = (CH3)3C–Br (2-Bromo-2-methylpropane) : its hydrolysis
+follows SN1, so the rate depends only on [X].​               [½]
+        •​ Y = CH3–CH(Br)–CH2–CH3 (2-Bromobutane) : it is optically
+       active (C-2 is chiral) and is hydrolysed by SN2, so the
+       rate depends on [Y] and [OH−].​                    [½]
+
+===== page 33 =====
+(II) X, because it reacts by the SN1 mechanism through a
+planar carbocation, which the nucleophile can attack from
+either side, leading to racemisation.​                             [1]
+(III) Y, because it reacts by the SN2 mechanism; OH− attacks
+from the side opposite to Br (backside attack), so the
+configuration is inverted.​                                         [1]
+(ii)(A) = (CH3)2CH–C(Cl)(CH3)2 (2-Chloro-2,3-dimethylbutane)​ [1]
+     (B) = CH2=C(CH3)–CH(CH3)2 (2,3-Dimethylbut-1-ene)​    [½]
+     (C) = (CH3)2C=C(CH3)2 (2,3-Dimethylbut-2-ene)​         [½]
+        •​ Both alkenes on hydrogenation give (CH3)2CH–CH(CH3)2
+       (2,3-dimethylbutane).
+
+===== page 34 =====
+     Chapter 7 : Alcohols, Phenols and Ethers
+
+1.​  A compound (X) with the molecular formula C3H8O can be
+     oxidised by strong oxidising agents to another compound
+     (Y) whose molecular formula is C3H6O2. The compound (X)
+      is :​  (1 Mark)
+      (A)​ CH3–CH2–O–CH3
+      (B)​ CH3–CH(OH)–CH3
+      (C)​ CH3–CH2–CH2–OH
+     (D)​ None of the above
+
+    Answer : (C) CH3–CH2–CH2–OH
+     Solution :
+         C3H6O2 is propanoic acid, CH3CH2COOH.
+       A strong oxidising agent oxidises a primary alcohol to the
+          carboxylic acid with the same number of carbon atoms :
+        CH3CH2CH2OH + 2[O] → CH3CH2COOH + H2O  (acidified
+        KMnO4)
+     ∴ X is propan-1-ol. (Propan-2-ol would give propanone,
+         C3H6O, and the ether is not oxidised.)
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Ortho- and para-nitrophenols can be
+    separated by steam distillation.
+    Reason (R) : Ortho isomer associates through intermolecular
+    hydrogen bonding while para isomer associates through
+    intramolecular hydrogen bonding.
+     Select the most appropriate answer from the options given
+    below :
+
+===== page 35 =====
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (C) (A) is true, but (R) is false.
+    Explanation :
+                •​ Assertion is true – Ortho- and para-nitrophenols are
+           separated by steam distillation; o-nitrophenol is steam
+              volatile.
+                •​ Reason is false – It is the reverse. o-Nitrophenol has
+            intramolecular hydrogen bonding (steam volatile), while
+            p-nitrophenol has intermolecular hydrogen bonding,
+           which associates its molecules and makes it less volatile.
+
+3.​  For the pair phenol and cyclohexanol, answer the following :​
+     (2 Marks)
+              (i)​ Why is phenol more acidic than cyclohexanol ?
+              (ii)​ Give one chemical test to distinguish between the
+              two.
+
+    Answer :
+       (i)
+                •​ The phenoxide ion is stabilised by resonance, as its
+           negative charge is delocalised over the benzene ring,
+          whereas in the cyclohexoxide ion the negative charge is
+            localised on oxygen. Hence phenol is more acidic than
+            cyclohexanol.​                                              [1]
+
+===== page 36 =====
+       (ii)
+                •​ Neutral FeCl3 test : Phenol gives a violet colour with
+            neutral FeCl3 solution, whereas cyclohexanol does not.​[1]
+
+4.​  Answer the following :​                              (3 Marks)
+              (i)​  Can sodium propoxide and t-butyl chloride be
+            used for the preparation of t-butyl propyl ether ?
+             Give a suitable explanation. Justify your answer
+            by suggesting the appropriate starting materials
+              required for the preparation of t-butyl propyl
+                 ether.​                                                 (2)
+              (ii)​ Give the IUPAC name of the above mentioned
+                 ether.​                                                 (1)
+
+    Answer :
+       (i)
+                •​ No. Sodium propoxide is a strong nucleophile as well as
+         a strong base. With a tertiary halide, elimination
+           predominates over substitution, so 2-methylpropene is
+          formed and not the ether : (CH3)3C–Cl + CH3CH2CH2ONa
+      → (CH3)2C=CH2 + CH3CH2CH2OH + NaCl​                  [1]
+                •​ Appropriate starting materials : 1-chloropropane
+           (primary halide) and sodium tert-butoxide (SN2) :
+          (CH3)3C–ONa + CH3CH2CH2–Cl → (CH3)3C–O–CH2CH2CH3 +
+           NaCl​   [1]
+       (ii)
+         2-Methyl-2-propoxypropane​                                [1]
+
+5.​  An organic compound ‘A’ with molecular formula C2H6O
+     reacts with active metals such as sodium to give compound
+      ‘B’ and hydrogen gas. ‘A’ on treatment with iodine and
+    sodium hydroxide gives ‘C’, and in the presence of H2SO4 at
+
+===== page 37 =====
+    413 K gives ‘D’ (C4H10O). ‘D’ on reaction with excess of HI
+     gives ‘E’. Identify ‘A’, ‘B’, ‘C’, ‘D’ and ‘E’ and write all the
+     reactions involved.​                                 (5 Marks)
+
+    Answer :
+       A = CH3CH2OH (Ethanol) ; B = CH3CH2ONa (Sodium
+          ethoxide) ; C = CHI3 (Iodoform)​                     [1½]
+       D = CH3CH2–O–CH2CH3 (Ethoxyethane) ; E = CH3CH2I
+         (Iodoethane)​                                                 [1]
+    Reactions :
+        2CH3CH2OH + 2Na → 2CH3CH2ONa + H2​               [½]
+        CH3CH2OH + 4I2 + 6NaOH → CHI3 + HCOONa + 5NaI +
+        5H2O  (on heating)​                                 [½]
+        2CH3CH2OH → CH3CH2–O–CH2CH3 + H2O  (conc. H2SO4, 413
+           K)​  [½]
+        CH3CH2–O–CH2CH3 + 2HI (excess) → 2CH3CH2I + H2O​     [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​ Why is the C–O bond length in phenols less than
+              that in methanol ?​                                  (1)
+              (ii)​ Arrange the following in order of increasing
+              boiling point : Ethoxyethane, Butanal, Butanol, n-
+             Butane​                                               (1)
+               (iii)​ Arrange the following compounds in the increasing
+             order of their acidic strength : 3,5-dinitrophenol, 4-
+             methylphenol, phenol, 2,4,6-trinitrophenol​       (1)
+            (iv)​ What happens when (write equations) :​          (2)
+                  (I)​ Phenol is distilled with zinc dust ?
+                 (II)​ Anisole is treated with HBr ?
+
+===== page 38 =====
+Answer :
+(i)
+        •​ In phenol, the lone pair of oxygen is in conjugation with
+       the ring (resonance), so the C–O bond acquires partial
+      double bond character. Also, the carbon attached to
+      oxygen is sp2 hybridised in phenol but sp3 hybridised in
+       methanol. Hence the C–O bond is shorter in phenol (136
+     pm) than in methanol (142 pm).​                          [1]
+(ii)
+    n-Butane < Ethoxyethane < Butanal < Butanol​            [1]
+        •​ Butanol molecules are associated through
+       intermolecular hydrogen bonding, so it has the highest
+       boiling point; n-butane has only weak van der Waals
+        forces.
+(iii)
+     4-Methylphenol < Phenol < 3,5-Dinitrophenol < 2,4,6-
+     Trinitrophenol​                                                [1]
+        •​ The electron-releasing –CH3 group decreases acidic
+       strength, while electron-withdrawing –NO2 groups
+       increase it.
+(iv) (I)
+    C6H5OH + Zn → C6H6 (benzene) + ZnO  (on heating)​     [1]
+(II)
+    C6H5–O–CH3 + HBr → C6H5OH (phenol) + CH3Br (methyl
+     bromide)​[1]
+
+===== page 39 =====
+  Chapter 8 : Aldehydes, Ketones and Carboxylic
+                      Acids
+
+1.​  A compound (A) with molecular formula C5H10O forms a
+    phenylhydrazone and gives negative Tollens' and iodoform
+     tests. The compound on reduction gives n-pentane. The
+    compound (A) is :​                                     (1 Mark)
+      (A)​ Pentan-3-one
+      (B)​ Pentanal
+      (C)​ Pentanol
+     (D)​ Pentan-2-one
+
+    Answer : (A) Pentan-3-one
+     Solution :
+         Formation of a phenylhydrazone shows a carbonyl
+        compound; a negative Tollens' test shows that it is a
+          ketone.
+       A negative iodoform test shows the absence of a CH3CO–
+         group, and reduction to n-pentane shows an unbranched
+          chain.
+     ∴ A is CH3CH2–CO–CH2CH3 (pentan-3-one).
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Benzaldehyde is less reactive than ethanal
+    towards nucleophilic addition reactions.
+    Reason (R) : Ethanal is more sterically hindered.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+
+===== page 40 =====
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (C) (A) is true, but (R) is false.
+    Explanation :
+                •​ Assertion is true – The polarity of the carbonyl group of
+          benzaldehyde is reduced by resonance with the benzene
+             ring, so its carbonyl carbon is less electrophilic than that
+            of ethanal.
+                •​ Reason is false – Ethanal (CH3–CHO) carries only a small
+           methyl group, so it is less sterically hindered than
+          benzaldehyde (C6H5–CHO).
+
+3.​  Answer the following :​                                (2 Marks)
+              (i)​  Carboxylic acid is more acidic than phenol. Give
+               reason.​                                               (1)
+              (ii)​ Give a chemical test to distinguish between
+            benzaldehyde and acetophenone.​                 (1)
+
+    Answer :
+       (i)
+                •​ The carboxylate ion is stabilised by two equivalent
+           resonance structures in which the negative charge is on
+           the more electronegative oxygen atoms. The phenoxide
+            ion has non-equivalent resonance structures in which the
+           negative charge is also on less electronegative carbon
+           atoms. Hence the carboxylate ion is more stable and
+            carboxylic acids are more acidic than phenol.​          [1]
+
+===== page 41 =====
+       (ii) Iodoform test : On heating with I2 and NaOH, acetophenone
+     gives a yellow precipitate of iodoform (CHI3), whereas
+    benzaldehyde does not.​                                 [½]
+        C6H5–CO–CH3 + 3I2 + 4NaOH → C6H5COONa + CHI3 + 3NaI
+        + 3H2O​  [½]
+
+4.​  An organic compound ‘A’ (molecular formula C8H8O) gives
+    the 2,4-DNP test. It does not give Tollens' test, but gives a
+    yellow precipitate ‘B’ with NaOH and I2. On drastic
+     oxidation, it gives a carboxylic acid ‘C’ with formula C7H6O2.
+     Identify ‘A’, ‘B’ and ‘C’ and write the reactions involved.​
+     (3 Marks)
+
+    Answer :
+       A = C6H5–CO–CH3 (Acetophenone)​                    [½]
+       B = CHI3 (Iodoform)​                                [½]
+       C = C6H5–COOH (Benzoic acid)​                       [½]
+
+===== page 42 =====
+    Reactions :
+
+
+
+
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  Carry out the following conversions :​             (2)
+                  (I)​ Ethanal to but-2-enal
+                 (II)​ Propanoic acid to ethane
+              (ii)​ An alkene A with molecular formula C5H10 on
+              ozonolysis gives a mixture of two compounds B
+           and C. Compound B gives a positive Fehling's test
+           and also reacts with iodine and NaOH solution.
+           Compound C does not give Fehling's test but forms
+             iodoform. Identify the compounds A, B and C.​  (3)
+
+===== page 43 =====
+    Answer :
+       (i) (I) 2CH3–CHO → CH3–CH(OH)–CH2–CHO  (dil. NaOH) ;
+       CH3–CH(OH)–CH2–CHO → CH3–CH=CH–CHO + H2O  (heat)​[1]
+     (II) CH3CH2COOH + NaOH → CH3CH2COONa + H2O ;
+    CH3CH2COONa + NaOH → CH3–CH3 + Na2CO3  (CaO, heat)​    [1]
+
+
+
+       (ii) A = (CH3)2C=CH–CH3 (2-Methylbut-2-ene) ;
+      B = CH3–CHO (Ethanal) ;
+      C = CH3–CO–CH3 (Propanone)​                         [1½]
+                •​ B gives Fehling's test, so it is an aldehyde; it also gives
+           the iodoform test, so it has a CH3CO– group : B is
+            ethanal. C does not give Fehling's test but gives
+           iodoform, so it is a methyl ketone : C is propanone.​  [½]
+         (CH3)2C=CH–CH3 + O3 → ozonide → CH3–CO–CH3 + CH3–CHO
+         (Zn / H2O)​                                                    [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​  An organic compound (A) having molecular
+             formula C4H8O gives an orange-red precipitate
+             with 2,4-DNP reagent. It does not reduce Tollens'
+             reagent but gives a yellow precipitate of iodoform
+           on heating with NaOH and I2. Compound (A) on
+             reduction with NaBH4 gives compound (B), which
+            undergoes dehydration on heating with conc.
+            H2SO4 to form compound (C). Compound (C) on
+              ozonolysis gives two molecules of ethanal. Identify
+                 (A), (B) and (C) and write their structures. Write the
+              reactions of compound (A) with (I) NaOH/I2 and
+               (II) NaBH4.​                                         (3)
+
+===== page 44 =====
+       (ii)​ Give reasons :
+            (I)​ Oxidation of propanal is easier than that of
+             propanone.​                                     (1)
+           (II)​ α-Hydrogen of aldehydes and ketones is
+              acidic in nature.​                               (1)
+
+Answer :
+(i) A = CH3–CO–CH2–CH3 (Butan-2-one) ; B = CH3–CH(OH)–CH2–
+CH3 (Butan-2-ol) ; C = CH3–CH=CH–CH3 (But-2-ene)​        [1½]
+      (I) CH3–CO–CH2–CH3 + 3I2 + 4NaOH → CH3CH2COONa +
+    CHI3 + 3NaI + 3H2O​                                          [1]
+      (II) CH3–CO–CH2–CH3 + 2[H] → CH3–CH(OH)–CH2–CH3
+     (NaBH4)​ [½]
+(ii) (I) In propanal, the carbonyl carbon carries a hydrogen
+atom, and oxidation involves only cleavage of this C–H bond,
+which occurs easily. Propanone has no such hydrogen; its
+oxidation needs cleavage of a C–C bond, which requires strong
+oxidising agents.​                                                  [1]
+(II) The acidity of α-hydrogen is due to the strong electron-
+withdrawing effect of the carbonyl group and the resonance
+stabilisation of the conjugate base (enolate ion).​              [1]
+
+===== page 45 =====
+              Chapter 9 : Amines
+
+1.​  An amine ‘X’ reacts with Hinsberg's reagent and the product
+    obtained is insoluble in alkali. The amine ‘X’ is :​     (1 Mark)
+      (A)​ (CH3)2NH
+      (B)​ (CH3)3N
+      (C)​ CH3–CH2–NH2
+     (D)​ C6H5–NH2
+
+    Answer : (A) (CH3)2NH
+     Solution :
+       A secondary amine gives N,N-
+         dimethylbenzenesulphonamide (C6H5SO2N(CH3)2), which
+         has no hydrogen on nitrogen. It is not acidic and hence
+          insoluble in alkali.
+          (CH3)3N does not react, and primary amines give alkali-
+          soluble products.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : Acetanilide is less basic than aniline.
+    Reason (R) : Acetylation of aniline results in decrease of
+     electron density on nitrogen.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+     (D)​ (A) is false, but (R) is true.
+
+===== page 46 =====
+    Answer : (A) Both (A) and (R) are true and (R) is the correct
+     explanation of (A).
+    Explanation :
+                •​ Assertion is true – Acetanilide is a weaker base than
+              aniline.
+                •​ Reason is true – In acetanilide, the lone pair on
+            nitrogen is delocalised over the carbonyl group by
+           resonance. This decreases the electron density on
+            nitrogen and its availability for protonation. Hence R
+            explains A.
+
+3.​  Write an isomer of C3H9N which gives the foul smell of
+    isocyanide when treated with chloroform and ethanolic
+    NaOH. Write the chemical equation involved.​       (2 Marks)
+
+    Answer :
+        CH3–CH2–CH2–NH2 (Propan-1-amine)​                       [1]
+                •​ Only primary amines give the foul smell of isocyanide on
+           heating with chloroform and ethanolic alkali
+           (carbylamine reaction).
+        CH3CH2CH2NH2 + CHCl3 + 3NaOH → CH3CH2CH2NC + 3NaCl
+        + 3H2O  (heat)​                                               [1]
+
+4.​  Give the structures of A, B and C in the following reactions :​
+     (3 Marks)
+              (i)​  CH3CH2Cl —(KCN)→ A —(LiAlH4)→ B —(HNO2, 0
+           °C)→ C
+              (ii)​ C6H5NO2 —(Fe/HCl)→ A —(NaNO2 + HCl, 273 K)→ B
+           —(C6H5OH)→ C
+
+===== page 47 =====
+    Answer :
+       (i) A = CH3–CH2–C≡N (Propanenitrile) ;
+     B = CH3–CH2–CH2–NH2 (Propan-1-amine) ;
+     C = CH3–CH2–CH2–OH (Propan-1-ol)​                     [1½]
+       (ii) A = C6H5NH2 (Aniline) ;
+    B = C6H5N2+Cl− (Benzenediazonium chloride) ;
+    C = C6H5–N=N–C6H4–OH (p-Hydroxyazobenzene, orange dye)​
+     [1½]
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  In a chemistry practical class, the teacher gave his
+             students an amine ‘X’ having molecular formula
+            C2H7N and asked the students to identify the type
+              of amine. One of the students, Neeta, observed
+              that it reacts with C6H5SO2Cl to give a compound
+            which dissolves in NaOH solution. Can you help
+            Neeta to identify the compound ‘X’ ?​             (1)
+              (ii)​ Arrange the following in the increasing order of
+               their pKb values in aqueous phase : C6H5NH2,
+              (CH3)2NH, NH3, CH3NH2, (CH3)3N​                    (1)
+               (iii)​ Aniline on nitration gives a considerable amount
+              of meta product along with ortho and para
+              products. Why ?​                                     (1)
+            (iv)​ Convert aniline to :​                                 (2)
+                  (I)​ p-bromoaniline
+                 (II)​ phenol
+
+===== page 48 =====
+Answer :
+(i)
+        •​ The product formed with C6H5SO2Cl dissolves in NaOH,
+      so the hydrogen on its nitrogen is acidic. Hence ‘X’ is a
+      primary amine : X = CH3–CH2–NH2 (Ethanamine).​       [1]
+(ii)
+     (CH3)2NH < CH3NH2 < (CH3)3N < NH3 < C6H5NH2​            [1]
+        •​ In water, the combined effect of +I effect, solvation and
+        steric hindrance gives the order 2° > 1° > 3° in basic
+       strength. Aniline is the weakest base, as its lone pair is
+       delocalised over the benzene ring.
+(iii)
+        •​ In the strongly acidic nitrating medium, aniline is
+      protonated to form the anilinium ion (C6H5NH3+), which is
+       deactivating and meta directing. Hence a significant
+      amount of the meta derivative is also formed.​         [1]
+(iv) (I)
+    C6H5NH2 + (CH3CO)2O → C6H5NHCOCH3 (acetanilide) +
+    CH3COOH  (pyridine)
+    C6H5NHCOCH3 + Br2 → p-Br–C6H4–NHCOCH3 + HBr
+    (CH3COOH)
+    p-Br–C6H4–NHCOCH3 + H2O → p-Br–C6H4–NH2 (p-
+     bromoaniline) + CH3COOH  (H+ or OH−)​                   [1]
+(II)
+    C6H5NH2 + NaNO2 + 2HCl → C6H5N2+Cl− + NaCl + 2H2O
+     (273–278 K)
+     C6H5N2+Cl− + H2O → C6H5OH + N2 + HCl  (warm)​           [1]
+
+===== page 49 =====
+6.​  An amide ‘A’ with molecular formula C7H7ON undergoes
+    Hoffmann bromamide degradation reaction to give amine
+      ‘B’. ‘B’ on treatment with nitrous acid at 273–278 K forms ‘C’
+    and on treatment with chloroform and ethanolic potassium
+    hydroxide forms ‘D’. ‘C’ on treatment with ethanol gives ‘E’.
+     Identify ‘A’, ‘B’, ‘C’, ‘D’ and ‘E’ and write the sequence of
+    chemical equations.​                                (5 Marks)
+
+    Answer :
+       A = C6H5CONH2 (Benzamide) ; B = C6H5NH2 (Aniline) ; C =
+         C6H5N2+Cl− (Benzenediazonium chloride)
+       D = C6H5NC (Phenyl isocyanide) ; E = C6H6 (Benzene)​  [2½]
+    Reactions :
+        C6H5CONH2 + Br2 + 4NaOH → C6H5NH2 + Na2CO3 + 2NaBr +
+         2H2O​    [½]
+         C6H5NH2 + NaNO2 + 2HCl → C6H5N2+Cl− + NaCl + 2H2O
+         (273–278 K)​                                        [½]
+         C6H5NH2 + CHCl3 + 3KOH → C6H5NC + 3KCl + 3H2O  (heat)​
+         [½]
+         C6H5N2+Cl− + CH3CH2OH → C6H6 + N2 + CH3CHO + HCl​     [1]
+
+===== page 50 =====
+           Chapter 10 : Biomolecules
+
+1.​  Which of the following is/are examples of denaturation of
+     protein ?​(1 Mark)
+      (A)​ Coagulation of egg white
+      (B)​ Curdling of milk
+      (C)​ Clotting of blood
+     (D)​ Both (A) and (B)
+
+    Answer : (D) Both (A) and (B)
+     Solution :
+         Coagulation of egg white on boiling is a common example
+          of denaturation.
+          Curdling of milk, caused by the lactic acid formed by
+          bacteria present in milk, is another example.
+         In both cases, a change in temperature or pH destroys the
+         2° and 3° structures of the protein.
+
+2.​  Given below are two statements labelled as Assertion (A)
+    and Reason (R).​                                       (1 Mark)
+     Assertion (A) : The pentaacetate of glucose does not react
+    with H2N–OH.
+    Reason (R) : It indicates the absence of a free –CHO group
+     in glucose.
+     Select the most appropriate answer from the options given
+    below :
+      (A)​ Both (A) and (R) are true and (R) is the correct
+         explanation of (A).
+      (B)​ Both (A) and (R) are true, but (R) is not the correct
+         explanation of (A).
+      (C)​ (A) is true, but (R) is false.
+
+===== page 51 =====
+     (D)​ (A) is false, but (R) is true.
+
+    Answer : (A) Both (A) and (R) are true and (R) is the correct
+     explanation of (A).
+    Explanation :
+                •​ Assertion is true – The pentaacetate of glucose does
+           not react with hydroxylamine (H2N–OH).
+                •​ Reason is true – This shows the absence of a free –CHO
+           group, i.e. glucose exists in the cyclic hemiacetal form.
+          Hence R explains A.
+
+3.​  Give reasons for the following :​                      (2 Marks)
+              (i)​  The melting points of α-amino acids are generally
+             higher than those of the corresponding carboxylic
+               acids.
+              (ii)​ Amino acids show amphoteric behaviour.
+
+    Answer :
+       (i) In α-amino acids, the carboxyl group loses a proton and the
+    amino group accepts a proton, giving a dipolar ion (zwitter
+     ion) : H2N–CH(R)–COOH ⇌ H3N+–CH(R)–COO−. Due to this salt-
+      like nature, there are strong electrostatic attractions between
+     the ions. Hence their melting points are higher than those of the
+    corresponding carboxylic acids.​                                  [1]
+       (ii) In the zwitter ionic form, amino acids react with both acids
+    and bases. The –COO− group accepts a proton from an acid and
+     the –NH3+ group gives a proton to a base. Hence they show
+    amphoteric behaviour.​                                            [1]
+
+4.​  How do you explain the presence of the following in the
+    open chain structure of glucose ?​                  (3 Marks)
+              (i)​  All the six carbon atoms are in a straight chain.
+
+===== page 52 =====
+              (ii)​ Five –OH groups, which are attached to different
+            carbon atoms.
+               (iii)​ An aldehyde group.
+
+    Answer :
+       (i) On prolonged heating with HI, glucose forms n-hexane,
+    which shows that all six carbon atoms are linked in a straight
+     chain. CHO–(CHOH)4–CH2OH → CH3–(CH2)4–CH3  (HI, heat)​  [1]
+
+
+       (ii) Acetylation of glucose with acetic anhydride gives glucose
+     pentaacetate, which confirms the presence of five –OH groups.
+     Since it is a stable compound, the five –OH groups are attached
+     to different carbon atoms.​                                        [1]
+       (iii Glucose is oxidised by a mild oxidising agent like bromine
+    water to gluconic acid, a six carbon carboxylic acid. This shows
+     that the carbonyl group is present as an aldehyde group. CHO–
+    (CHOH)4–CH2OH + [O] → COOH–(CHOH)4–CH2OH  (Br2 water)​[1]
+
+5.​  Answer the following :​                              (5 Marks)
+              (i)​  The two strands in DNA are not identical but
+            complementary. Explain. What products would be
+            formed when DNA is hydrolysed ?​                 (2)
+              (ii)​ What is the difference between a nucleoside and a
+              nucleotide ?​                                         (1)
+               (iii)​ Why can vitamin C not be stored in our body ?​  (1)
+            (iv)​ What is the difference between a native protein
+           and a denatured protein ?​                         (1)
+
+    Answer :
+      (i)In the DNA double helix, the two chains are held together by
+    hydrogen bonds between specific pairs of bases : adenine pairs
+
+===== page 53 =====
+     with thymine and cytosine pairs with guanine. Hence the two
+     strands are complementary to each other.​                      [1]
+                •​ On hydrolysis, DNA gives β-D-2-deoxyribose (pentose
+            sugar), phosphoric acid and the nitrogenous bases
+           adenine, guanine, cytosine and thymine.​               [1]
+       (ii) A nucleoside contains a pentose sugar and a nitrogenous
+     base, whereas a nucleotide contains a pentose sugar, a
+     nitrogenous base and a phosphate group (nucleoside linked to
+    phosphoric acid at the 5′-position of the sugar).​                [1]
+
+
+       (iii) Vitamin C is a water-soluble vitamin and is readily excreted
+      in urine. Hence it cannot be stored in the body and must be
+     supplied regularly in the diet.​                                     [1]
+
+
+     (iv)A native protein has its unique three-dimensional (2° and
+     3°) structure and is biologically active. In a denatured protein,
+     the 2° and 3° structures are destroyed (only the 1° structure
+     remains) and it loses its biological activity.​                     [1]
+
+6.​  Answer the following :​                              (5 Marks)
+              (i)​  What are the hydrolysis products of (I) lactose and
+               (II) maltose ?​                                       (2)
+              (ii)​ Give the basic structural difference between starch
+           and cellulose.​                                       (1)
+               (iii)​ Write the product obtained when D-glucose reacts
+             with H2N–OH.​                                        (1)
+            (iv)​ Name the vitamin which is responsible for the
+             coagulation of blood.​                               (1)
+
+===== page 54 =====
+Answer :
+(i) (I) C12H22O11 (Lactose) + H2O → β-D-Galactose + β-D-Glucose
+(H+)​ [1]
+(II) C12H22O11 (Maltose) + H2O → 2 α-D-Glucose  (H+)​          [1]
+(ii) Starch is a polymer of α-D-glucose units, whereas cellulose
+is a polymer of β-D-glucose units.​                                [1]
+(iii) CHO–(CHOH)4–CH2OH + NH2OH → CH(=N–OH)–(CHOH)4–
+CH2OH (glucose oxime) + H2O​                                    [1]
+(iv) Vitamin K​ [1]

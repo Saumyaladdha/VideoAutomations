@@ -1,0 +1,50 @@
+{
+ "id": "c12-bio-molecular-basis-01",
+ "class": 12,
+ "subject": "Biology",
+ "chapter": "Molecular Basis of Inheritance",
+ "chapter_n": 5,
+ "marks": 1,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/biology/ (page images p001.png to p042.png and text.txt); the same bank as text: data/sme-cbq/raw/biology.md",
+ "qno": "Q2",
+ "pages": [
+  14
+ ],
+ "type": "Assertion–Reason",
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "why_picked": "Assertion–Reason is one third of the teachers' bank (26 of 78) and 4 of the 16 one-mark questions of the board paper; this one turns on a swapped direction, the commonest trap of the chapter.",
+ "challenge": "The whole answer is a direction: 5′→3′ against 3′→5′. The board must show true prime marks, the two template strands with opposite polarity and the continuous and discontinuous new strands. That needs NCERT's replicating-fork figure with our own large labels over its small printed ones; plain text lines cannot show two antiparallel strands.",
+ "question": {
+  "text": "Assertion (A): Replication on one of the template strands of DNA is discontinuous.\nReason (R): DNA-dependent DNA polymerases catalyse polymerisation only in the 3′→5′ direction.\nSelect the correct answer from the options given below:",
+  "options": [
+   "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+   "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+   "(C) Assertion (A) is true, but Reason (R) is false.",
+   "(D) Assertion (A) is false, but Reason (R) is true."
+  ]
+ },
+ "text": "Assertion (A): Replication on one of the template strands of DNA is discontinuous.\nReason (R): DNA-dependent DNA polymerases catalyse polymerisation only in the 3′→5′ direction.\nSelect the correct answer from the options given below:",
+ "model_answer": [
+  {
+   "line": "Correct option: (C) Assertion (A) is true, but Reason (R) is false.",
+   "mark": "1"
+  },
+  {
+   "line": "Explanation: A is true. R is false: DNA polymerases catalyse polymerisation only in the 5′→3′ direction."
+  },
+  {
+   "line": "Because of this, replication is continuous on the template with 3′→5′ polarity and discontinuous on the template with 5′→3′ polarity."
+  },
+  {
+   "line": "The discontinuous fragments are later joined by DNA ligase."
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "The question prints no figure. The lesson needs NCERT Class 12 Biology Figure 5.8 'Replicating Fork' (python3 pipeline/tools/ncert.py svg BIO12L 5 5.8 --max 640; viewBox 0 0 589 640, crop it): template DNA with 5′ and 3′ ends, continuous synthesis on one side, discontinuous on the other.",
+  "On top of it, as our own parts: the 5′ and 3′ end labels written large, an arrow along each new strand (both 5′→3′), tags 'continuous' and 'discontinuous', and a mark where DNA ligase joins the fragments."
+ ],
+ "input_file": "data/picks/biology.json"
+}

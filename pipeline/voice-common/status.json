@@ -1,0 +1,12 @@
+{
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:01:10",
+  "note": "28 of 28 clips, 132 s; speed far off: ms_3, ms_4, ms_10, ms_12, ms_13, ms_14"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-18T14:01:16",
+  "note": "0 wrong, 0 unchecked"
+ }
+}

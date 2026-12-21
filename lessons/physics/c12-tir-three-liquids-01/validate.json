@@ -1,0 +1,28 @@
+{
+ "lesson": "c12-tir-three-liquids-01",
+ "errors": [],
+ "warnings": [
+  "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
+  "lesson: no picture in the opening: show the situation as a figure within the first 10 seconds (pipeline/rules/visual-first.md)",
+  "scene s02: about 18 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "scene s04: about 13 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "scene s05: about 18 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "sort"
+  ],
+  [
+   "s04",
+   "tiles"
+  ],
+  [
+   "s05",
+   "two"
+  ]
+ ],
+ "pattern": "T A:sort T A:tiles A:two",
+ "speech_minutes": 5.5,
+ "clips": 18
+}

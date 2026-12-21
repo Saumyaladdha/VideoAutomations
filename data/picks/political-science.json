@@ -1,0 +1,146 @@
+{
+ "subject": "Political Science",
+ "slug": "political-science",
+ "class": 12,
+ "source": "data/sme-cbq/raw/cbqs.md, section 'Chapter 1: The End of Bipolarity' (page images: data/sme-cbq/pages/all-subjects/p135.png to p138.png; p139 to p142 repeat it)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "The End of Bipolarity"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-pol-bipolarity-01",
+   "chapter_n": 1,
+   "chapter": "The End of Bipolarity",
+   "qno": "Q1",
+   "marks": 1,
+   "type": "One-Mark Question (MCQ: arrange in chronological order)",
+   "pattern": "direct-fact",
+   "format": "mcq",
+   "why_picked": "The time-order MCQ comes in almost every paper (about 30 past-year questions, 7 on these Soviet events alone); the answer is an order, not a fact, so it tests how the board shows arranging.",
+   "challenge": "Hard to show on purpose: four events must be arranged by the student before the options appear, but the only arranging tool is the 'order' ask on a 'slots' block, which takes taps in order and cannot show years or gaps. A time line to scale puts 1985, 1989 and 1991 within about 30 px of a 400 px figure (gaps 68, 4 and 2 years), so the axis must be broken. If the years are shown on the events, the ask is answered; if not, the copy line lacks them until Sir adds them. The four options are look-alike strings of roman numbers. All of it must fit 1 mark: about 100 seconds, 1 or 2 asks.",
+   "pages": [
+    135
+   ],
+   "question": {
+    "text": "Arrange the following in chronological order and choose the correct option:",
+    "parts": [
+     "(i) Mikhail Gorbachev became General Secretary of the Communist Party",
+     "(ii) Socialist Revolution in Russia",
+     "(iii) The Berlin Wall was broken by the people",
+     "(iv) Disintegration of the USSR"
+    ],
+    "options": [
+     "(A) (i), (ii), (iv), (iii)",
+     "(B) (ii), (i), (iii), (iv)",
+     "(C) (ii), (iii), (i), (iv)",
+     "(D) (iii), (ii), (i), (iv)"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "**Ans. (B) (ii), (i), (iii), (iv)**",
+     "mark": "1"
+    },
+    {
+     "line": "Socialist Revolution in Russia (1917); Gorbachev became General Secretary (1985); fall of the Berlin Wall (November 1989); disintegration of the USSR (December 1991)."
+    }
+   ],
+   "marks_split": "1 mark for the option (the bank prints only the total).",
+   "figure_needs": [
+    "Optional: a time line 1917 to 1991 with a broken axis between 1917 and 1985, as an SVG computed in Python (pipeline/rules/figure-guide.md). The four events are parts that appear as the student places them. Years come from the bank's answer line. No map."
+   ],
+   "verified": "Python: sorted the four events by date (Socialist Revolution 1917; Gorbachev General Secretary 1985; Berlin Wall broken 9 November 1989; USSR disintegrated December 1991) -> (ii), (i), (iii), (iv) = option (B) only; gaps 68, 4 and 2 years. All four years agree with the CBSE-marked solutions in data/pyq-bank (political-science-ch01-q019, the same four events, CBSE 2025 Set 59/6/1, where the same order is option (A): the teachers re-ordered the options). Question, options and answer compared word for word with data/sme-cbq/raw/cbqs.md and page image p135. The NCERT look-up tool has no Political Science, so NCERT wording was checked through the past-year solutions."
+  },
+  {
+   "lesson_id": "c12-pol-bipolarity-02",
+   "chapter_n": 1,
+   "chapter": "The End of Bipolarity",
+   "qno": "Q3",
+   "marks": 2,
+   "type": "Two-Mark Question (short answer: judgement, 'Can ... be called the best way? Explain.')",
+   "pattern": "opinion-or-evaluation",
+   "format": "points",
+   "why_picked": "The 'Can it be called / Do you agree' short answer: the past-year bank marks this very question as competency-based (opinion-or-evaluation, 35 of the subject's 92 are CBQs). The copy opens with a verdict, which students skip.",
+   "challenge": "The answer is a verdict ('No') plus two headed paragraphs: nothing to compute or draw. The body of point 1 is 222 characters against a point block of 200, so it must be split without changing the teachers' words. The phrase in single quotes must keep its quote marks. The closing judgement ('A gradual change would have been better.') sits inside point 2. The student's work (verdict, the two headings) must fit 2 asks and 165 seconds.",
+   "pages": [
+    136
+   ],
+   "question": {
+    "text": "Can Shock Therapy be called the best way to make transition from authoritarian socialist system to liberal capitalist system after the disintegration of Soviet Union? Explain."
+   },
+   "model_answer": [
+    {
+     "line": "**Ans.** No, Shock Therapy cannot be called the best way of transition, because it brought ruin to the economies and disaster upon the people of the region."
+    },
+    {
+     "line": "**1.** **Economic collapse:** The large state-controlled industries were sold at throwaway prices in what was called ‘the largest garage sale in history’. The value of the ruble fell sharply, and Russia’s real GDP in 1999 was below what it was in 1989.",
+     "n": "1.",
+     "head": "Economic collapse",
+     "text": "The large state-controlled industries were sold at throwaway prices in what was called ‘the largest garage sale in history’. The value of the ruble fell sharply, and Russia’s real GDP in 1999 was below what it was in 1989.",
+     "mark": "1"
+    },
+    {
+     "line": "**2.** **Social hardship:** The old system of social welfare was destroyed, government subsidies were withdrawn and large sections of people were pushed into poverty. A gradual change would have been better.",
+     "n": "2.",
+     "head": "Social hardship",
+     "text": "The old system of social welfare was destroyed, government subsidies were withdrawn and large sections of people were pushed into poverty. A gradual change would have been better.",
+     "mark": "1"
+    }
+   ],
+   "marks_split": "Not printed in the bank (only '2 marks'). 1 + 1 on the two points is CBSE's own split for this question (data/pyq-bank political-science-ch01-q063, CBSE 2025 Set 59/1/1: 'Answer: 1 + 1'); the verdict line carries no mark of its own.",
+   "verified": "No numbers to compute beyond the two years (1999 is 10 years after 1989: Python). Facts checked against the CBSE-marked solutions of Chapter 1 in data/pyq-bank: 'the largest garage sale in history' (industries sold at throwaway prices), the value of the ruble declined, 'The real GDP of Russia in 1999 was below what it was in 1989', the old system of social welfare destroyed, withdrawal of government subsidies pushed large sections of the people into poverty, 'ruin to the economies and disaster' for the people of the region: all found. CBSE's own answer to the same question also opens 'No, shock therapy was not the best way of transition.' Text compared word for word with cbqs.md and page image p136."
+  },
+  {
+   "lesson_id": "c12-pol-bipolarity-03",
+   "chapter_n": 1,
+   "chapter": "The End of Bipolarity",
+   "qno": "Q6",
+   "marks": 6,
+   "type": "Long-Answer Question (6 marks: 'Examine any three reasons')",
+   "pattern": "conceptual-reasoning",
+   "format": "points",
+   "why_picked": "The 6-mark long answer is 24 of the paper's 80 marks, and India-Russia relations is the third most asked topic of the chapter. It is the subject's longest copy: opening line, three headed paragraphs, closing line.",
+   "challenge": "Hard to show on purpose: 184 words of prose on a phone board. The bodies of the three points are 241, 299 and 294 characters against a point block of 200 and a plain line of 44, so each point must be split over a point and wrapped lines, with its 2 marks on the last line. There is no figure, no number to work out and no case to tap: 4 to 6 asks must come from choosing headings, sorting facts under them ('India benefits' or 'Russia benefits') and catching 'after the disintegration' and 'any three' in the question.",
+   "pages": [
+    137,
+    138
+   ],
+   "question": {
+    "text": "Examine any three reasons for the friendly and cooperative relations between India and Russia after the disintegration of the Soviet Union."
+   },
+   "model_answer": [
+    {
+     "line": "**Ans.** India has maintained good relations with all the post-communist countries, but its strongest relations are with Russia. The main reasons are:"
+    },
+    {
+     "line": "**1.** **Shared vision of a multipolar world:** Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation, every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.",
+     "n": "1.",
+     "head": "Shared vision of a multipolar world",
+     "text": "Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation, every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.",
+     "mark": "2"
+    },
+    {
+     "line": "**2.** **Strategic and political cooperation:** More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001. India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism, access to Central Asia and balancing its relations with China.",
+     "n": "2.",
+     "head": "Strategic and political cooperation",
+     "text": "More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001. India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism, access to Central Asia and balancing its relations with China.",
+     "mark": "2"
+    },
+    {
+     "line": "**3.** **Cooperation in defence, energy and science:** Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia. Russia is important for India’s oil needs and nuclear energy plans, and it helped India’s space industry by giving the cryogenic rocket when India needed it.",
+     "n": "3.",
+     "head": "Cooperation in defence, energy and science",
+     "text": "Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia. Russia is important for India’s oil needs and nuclear energy plans, and it helped India’s space industry by giving the cryogenic rocket when India needed it.",
+     "mark": "2"
+    },
+    {
+     "line": "Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative."
+    }
+   ],
+   "marks_split": "Not printed in the bank (only '6 marks'). 2 + 2 + 2 on the three points is CBSE's split for three-point long answers on this topic (data/pyq-bank political-science-ch01-q163 and q165: 'Answer: 2 + 2 + 2'). The opening and closing lines carry no marks: no CBSE scheme gives marks for an introduction or a conclusion.",
+   "verified": "Facts checked against the CBSE-marked solutions of Chapter 1 in data/pyq-bank (q109, q122, q123, q163, q164, q165): shared vision of a multipolar world order (co-existence of several powers, collective security, negotiated settlements, independent foreign policy, UN strengthened and democratised); 'More than 80 bilateral agreements ... as part of the Indo-Russian Strategic Agreement of 2001'; India benefits on Kashmir, energy supplies, information on international terrorism, access to Central Asia, balancing relations with China; the Indian military gets most of its hardware from Russia; oil, nuclear energy plans, the cryogenic rocket: all found. One softer wording: the bank says 'one of the largest markets for its arms'; NCERT and CBSE say 'the second largest arms market for Russia' (not wrong; kept as the bank wrote it). 2001 is 10 years after 1991 (Python), so every point is from after the disintegration, as the question asks. Word count of the answer: 184 (Python). Text compared word for word with cbqs.md and page images p137, p138."
+  }
+ ],
+ "notes": "The bank holds one chapter and six questions (16 marks): Q1 time-order MCQ, Q2 two statements, Q3 and Q4 two-mark answers, Q5 map, Q6 long answer. (1) It has no story, case, passage or cartoon question, so none of the three picks is source-based; the map (Q5) is the only question with a stimulus and the map block is not built. (2) Three different marks force 1, 2 and 6; both the 2-mark and the 6-mark answers are headed points, so two picks share the format 'points' (patterns differ: direct-fact, opinion-or-evaluation, conceptual-reasoning). (3) The bank prints no marks split; the marks on the lines follow CBSE's schemes for the same questions (see each pick's marks_split). (4) Q6: 'one of the largest markets for its arms' is softer than NCERT's 'second largest arms market for Russia'; kept as written. 'Energy' comes in both point 2 and point 3. (5) Q3: the closing judgement 'A gradual change would have been better.' sits inside point 2. (6) Q4 (not picked): 'not save the disintegration' should read 'not prevent'; CBSE gave this question 4 marks (2 + 2) in 2026, the bank gives 2. (7) Q1 has the events of CBSE 2025 Set 59/6/1 with the options re-ordered; the bank does not print that source, so the lessons say only 'teachers' bank'. (8) The 6-mark answer is 184 words; CBSE's limit is 170 to 180. No wrong fact found in the three picks."
+}

@@ -1,0 +1,12 @@
+{
+ "validate": {
+  "state": "failed",
+  "at": "2026-12-16T17:57:46",
+  "note": "40 errors, 63 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:34:37",
+  "note": "38 clips, 28 with audio"
+ }
+}

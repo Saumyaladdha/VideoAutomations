@@ -1,0 +1,45 @@
+{
+ "id": "c12-pol-bipolarity-02",
+ "class": 12,
+ "subject": "Political Science",
+ "chapter": "The End of Bipolarity",
+ "chapter_n": 1,
+ "marks": 2,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/cbqs.md, section 'Chapter 1: The End of Bipolarity' (page images: data/sme-cbq/pages/all-subjects/p135.png to p138.png; p139 to p142 repeat it)",
+ "qno": "Q3",
+ "pages": [
+  136
+ ],
+ "type": "Two-Mark Question (short answer: judgement, 'Can ... be called the best way? Explain.')",
+ "pattern": "opinion-or-evaluation",
+ "format": "points",
+ "why_picked": "The 'Can it be called / Do you agree' short answer: the past-year bank marks this very question as competency-based (opinion-or-evaluation, 35 of the subject's 92 are CBQs). The copy opens with a verdict, which students skip.",
+ "challenge": "The answer is a verdict ('No') plus two headed paragraphs: nothing to compute or draw. The body of point 1 is 222 characters against a point block of 200, so it must be split without changing the teachers' words. The phrase in single quotes must keep its quote marks. The closing judgement ('A gradual change would have been better.') sits inside point 2. The student's work (verdict, the two headings) must fit 2 asks and 165 seconds.",
+ "question": {
+  "text": "Can Shock Therapy be called the best way to make transition from authoritarian socialist system to liberal capitalist system after the disintegration of Soviet Union? Explain."
+ },
+ "text": "Can Shock Therapy be called the best way to make transition from authoritarian socialist system to liberal capitalist system after the disintegration of Soviet Union? Explain.",
+ "model_answer": [
+  {
+   "line": "**Ans.** No, Shock Therapy cannot be called the best way of transition, because it brought ruin to the economies and disaster upon the people of the region."
+  },
+  {
+   "line": "**1.** **Economic collapse:** The large state-controlled industries were sold at throwaway prices in what was called ‘the largest garage sale in history’. The value of the ruble fell sharply, and Russia’s real GDP in 1999 was below what it was in 1989.",
+   "n": "1.",
+   "head": "Economic collapse",
+   "text": "The large state-controlled industries were sold at throwaway prices in what was called ‘the largest garage sale in history’. The value of the ruble fell sharply, and Russia’s real GDP in 1999 was below what it was in 1989.",
+   "mark": "1"
+  },
+  {
+   "line": "**2.** **Social hardship:** The old system of social welfare was destroyed, government subsidies were withdrawn and large sections of people were pushed into poverty. A gradual change would have been better.",
+   "n": "2.",
+   "head": "Social hardship",
+   "text": "The old system of social welfare was destroyed, government subsidies were withdrawn and large sections of people were pushed into poverty. A gradual change would have been better.",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/political-science.json"
+}

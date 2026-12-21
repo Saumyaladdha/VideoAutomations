@@ -1,0 +1,122 @@
+{
+ "s03_w1": {
+  "hash": "2b5cbd695a08",
+  "seconds": 8.13,
+  "speech": 7.38,
+  "words": 14,
+  "wps": 1.9,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:00",
+  "takes": 1,
+  "how": "take of 2"
+ },
+ "s03_w2": {
+  "hash": "3688717212cb",
+  "seconds": 8.77,
+  "speech": 8.02,
+  "words": 15,
+  "wps": 1.87,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:01",
+  "takes": 1,
+  "how": "take of 2"
+ },
+ "intro": {
+  "hash": "e2c83b40b5a9",
+  "seconds": 6.43,
+  "speech": 5.68,
+  "words": 13,
+  "wps": 2.29,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:05",
+  "takes": 1,
+  "how": "take of 2"
+ },
+ "s01": {
+  "hash": "1c8b9614393d",
+  "seconds": 19.39,
+  "speech": 18.64,
+  "words": 37,
+  "wps": 1.98,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T14:20:32",
+  "takes": 2,
+  "how": "take of 2"
+ },
+ "s03_ok": {
+  "hash": "6f522e2f085d",
+  "seconds": 7.85,
+  "speech": 7.1,
+  "words": 16,
+  "wps": 2.25,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:10",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "s03_hint": {
+  "hash": "fd9f3f0fd106",
+  "seconds": 3.5,
+  "speech": 2.75,
+  "words": 7,
+  "wps": 2.55,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:10",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "end": {
+  "hash": "bcf139f4f921",
+  "seconds": 6.46,
+  "speech": 5.71,
+  "words": 12,
+  "wps": 2.1,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T14:20:32",
+  "takes": 2,
+  "how": "take of 2"
+ },
+ "s02": {
+  "hash": "e03e9fe132b7",
+  "seconds": 7.7,
+  "speech": 6.95,
+  "words": 12,
+  "wps": 1.73,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:17",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "s03": {
+  "hash": "817e0e161a44",
+  "seconds": 10.45,
+  "speech": 9.7,
+  "words": 24,
+  "wps": 2.47,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:18",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "s03_w0": {
+  "hash": "a42dad2bcdca",
+  "seconds": 6.69,
+  "speech": 5.94,
+  "words": 14,
+  "wps": 2.36,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-18T13:43:18",
+  "takes": 1,
+  "how": "take of 3"
+ }
+}

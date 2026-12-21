@@ -1,0 +1,97 @@
+{
+ "id": "c12-geo-primary-activities-01",
+ "class": 12,
+ "subject": "Geography",
+ "chapter": "Primary Activities",
+ "chapter_n": 4,
+ "marks": 5,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/pages/geography/ (page images ch01-p001.png to ch17-p003.png and ch01-text.txt to ch17-text.txt; the PDFs are data/sme-cbq/raw/geography/ch01.pdf to ch17.pdf, one per chapter)",
+ "qno": "Q4",
+ "pages": [
+  2
+ ],
+ "type": "Long Answer Question (two cases, comparison)",
+ "pattern": "compare-or-differentiate",
+ "format": "table",
+ "why_picked": "The 5-mark 'distinguish' answer is a table in the CBSE marking scheme, and 6 of the bank's long and short answers are comparison tables. This one starts from two small cases (Tenzin and Peter), so the student must first name both types and then compare them on five bases.",
+ "challenge": "Hard to show on purpose: the answer is a three-column table (Basis · Nomadic herding · Commercial livestock rearing) whose cells are full sentences of 64 to 113 characters. The board's comparison table takes about 60 characters a cell, and on a 360 px phone two such columns give about 14 characters a line, so one row runs to 8 or 9 lines. The five rows must be written one by one with 1 mark each, the student must place statements on the right side, and nothing of the teachers' wording may be cut to make it fit.",
+ "question": {
+  "source": {
+   "title": "Read the given cases and answer the question that follows:",
+   "text": "Case 1: Tenzin's family moves with its sheep from the plains to the mountain pastures in summers and returns in winters. The animals give the family food, clothing and shelter.\nCase 2: Peter rears only cattle on a permanent farm. The farm is divided into fenced parcels and its meat is packed and sent to other countries."
+  },
+  "text": "Identify the types of animal rearing shown in Case 1 and Case 2. Compare them on the basis of any five points."
+ },
+ "text": "Identify the types of animal rearing shown in Case 1 and Case 2. Compare them on the basis of any five points.",
+ "model_answer": [
+  {
+   "line": "Case 1 shows **nomadic herding (pastoral nomadism)** and Case 2 shows **commercial livestock rearing (ranching)**."
+  },
+  {
+   "line": "Basis: Purpose | Nomadic herding: It is a primitive subsistence activity. Herders rely on animals for food, clothing, shelter, tools and transport. | Commercial livestock rearing: It is a commercial activity. Meat, wool, hides and skin are exported to different world markets.",
+   "mark": "1"
+  },
+  {
+   "line": "Basis: Movement | Nomadic herding: Herders move from one place to another with their livestock in search of pastures and water. | Commercial livestock rearing: It is practised on permanent ranches. Animals are only moved from one fenced parcel to another.",
+   "mark": "1"
+  },
+  {
+   "line": "Basis: Capital and method | Nomadic herding: It is carried on by tradition with the help of natural pastures. | Commercial livestock rearing: It is more organised and capital intensive, and is run on a scientific basis.",
+   "mark": "1"
+  },
+  {
+   "line": "Basis: Animals | Nomadic herding: A wide variety of animals is kept in different regions, such as cattle, sheep, goats, camel, yak and reindeer. | Commercial livestock rearing: It is a specialised activity in which only one type of animal is reared, such as sheep, cattle, goats or horses.",
+   "mark": "1"
+  },
+  {
+   "line": "Basis: Main areas | Nomadic herding: North Africa to Mongolia and Central China, tundra region of Eurasia, South-west Africa and Madagascar. | Commercial livestock rearing: New Zealand, Australia, Argentina, Uruguay and United States of America.",
+   "mark": "1"
+  },
+  {
+   "line": "(Five points of comparison, 1 mark each)"
+  }
+ ],
+ "answer_tables": [
+  {
+   "kind": "table",
+   "table_kind": "compare",
+   "cols": [
+    "Basis",
+    "Nomadic herding",
+    "Commercial livestock rearing"
+   ],
+   "rows": [
+    [
+     "Purpose",
+     "It is a primitive subsistence activity. Herders rely on animals for food, clothing, shelter, tools and transport.",
+     "It is a commercial activity. Meat, wool, hides and skin are exported to different world markets."
+    ],
+    [
+     "Movement",
+     "Herders move from one place to another with their livestock in search of pastures and water.",
+     "It is practised on permanent ranches. Animals are only moved from one fenced parcel to another."
+    ],
+    [
+     "Capital and method",
+     "It is carried on by tradition with the help of natural pastures.",
+     "It is more organised and capital intensive, and is run on a scientific basis."
+    ],
+    [
+     "Animals",
+     "A wide variety of animals is kept in different regions, such as cattle, sheep, goats, camel, yak and reindeer.",
+     "It is a specialised activity in which only one type of animal is reared, such as sheep, cattle, goats or horses."
+    ],
+    [
+     "Main areas",
+     "North Africa to Mongolia and Central China, tundra region of Eurasia, South-west Africa and Madagascar.",
+     "New Zealand, Australia, Argentina, Uruguay and United States of America."
+    ]
+   ],
+   "marks": "1 mark for each row (five rows = 5 marks); the opening line that names the two types carries no separate mark in the bank's note",
+   "note": "In the lesson this is {\"type\": \"table\", \"kind\": \"compare\", \"hold\": true} with one \"reveal\" and \"mark\": \"1\" per row. The Basis column is bold in the bank. The model_answer lines 2 to 6 are these rows written out as 'Basis: … | Nomadic herding: … | Commercial livestock rearing: …'; only the cell texts are the teachers' words."
+  }
+ ],
+ "figure_needs": [],
+ "input_file": "data/picks/geography.json"
+}

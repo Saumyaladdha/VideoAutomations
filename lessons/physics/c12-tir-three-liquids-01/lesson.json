@@ -1,0 +1,679 @@
+{
+ "id": "c12-tir-three-liquids-01",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Ray Optics",
+ "topic": "Total internal reflection",
+ "title": "TIR: three liquid layers",
+ "marks": 3,
+ "source": {
+  "label": "CBSE 2026 · Physics 55/1/1 · Q28"
+ },
+ "style": {
+  "hook": "two-students",
+  "opening": "given-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "recap-trap"
+ },
+ "question": {
+  "text": "(a) State [[a|the two conditions under which total internal reflection occurs]]. (b) A transparent container contains layers of three immiscible transparent liquids A, B and C of [[idx|refractive indices n, 3n/4 and 2n/3]], respectively. A laser beam is incident at [[ab|the interface between A and B]] at [[th|an angle θ]]. Prove that [[pr|the beam does not enter region C at all for sin θ ≥ 2/3]]."
+ },
+ "hook": {
+  "title": "CBSE 2026 · Class 12 · Ray Optics · 3 marks",
+  "text": "Two students wrote the last line of this proof. One symbol cost one of them half a mark. Can you spot it?"
+ },
+ "intro": [
+  {
+   "hi": "Is 3 marks ke proof ki last line do students ne likhi, aur ek ka half mark kat gaya.",
+   "dev": "इस थ्री मार्क्स के प्रूफ़ की लास्ट लाइन, दो स्टूडेंट्स ने लिखी, और एक का हाफ़ मार्क कट गया।",
+   "en": "Two students wrote the last line of this 3-mark proof, and one of them lost half a mark."
+  },
+  {
+   "hi": "Dono ki line me fark sirf ek symbol ka tha; dekhte hain, tum use pakad paate ho ya nahi.",
+   "dev": "दोनों की लाइन में फ़र्क़, सिर्फ़ एक सिंबल का था, देखते हैं, तुम उसे पकड़ पाते हो या नहीं।",
+   "en": "Their lines differed by just one symbol; let's see whether you can catch it."
+  }
+ ],
+ "figures": {
+  "layers": "<svg viewBox=\"0 0 400 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three liquid layers A, B and C, and a laser ray in A meeting the A–B boundary at angle theta\"><path data-p=\"box\" data-on class=\"ln\" d=\"M14.0 4.0V142.0H386.0V4.0\"/><rect data-p=\"layA\" class=\"fill lq\" style=\"opacity:1\" x=\"14.0\" y=\"92.0\" width=\"372.0\" height=\"50.0\"/><path data-p=\"layA\" class=\"ln thin\" d=\"M14.0 92.0H386.0\"/><g data-p=\"layA\"><text class=\"lb\" x=\"24\" y=\"123.5\">A:</text><text class=\"lb\" x=\"64\" y=\"123.5\" text-anchor=\"middle\">n</text></g><rect data-p=\"layB\" class=\"fill lq\" style=\"opacity:0.62\" x=\"14.0\" y=\"48.0\" width=\"372.0\" height=\"44.0\"/><path data-p=\"layB\" class=\"ln thin\" d=\"M14.0 48.0H386.0\"/><g data-p=\"layB\"><text class=\"lb\" x=\"24\" y=\"76.5\">B:</text><text class=\"lb\" style=\"font-size:17px\" x=\"64.0\" y=\"66.5\" text-anchor=\"middle\">3n</text><path class=\"ln thin\" d=\"M52.0 70.0H76.0\"/><text class=\"lb\" style=\"font-size:17px\" x=\"64.0\" y=\"84.5\" text-anchor=\"middle\">4</text></g><rect data-p=\"layC\" class=\"fill lq\" style=\"opacity:0.3\" x=\"14.0\" y=\"10.0\" width=\"372.0\" height=\"38.0\"/><path data-p=\"layC\" class=\"ln thin\" d=\"M14.0 10.0H386.0\"/><g data-p=\"layC\"><text class=\"lb\" x=\"24\" y=\"35.5\">C:</text><text class=\"lb\" style=\"font-size:17px\" x=\"64.0\" y=\"25.5\" text-anchor=\"middle\">2n</text><path class=\"ln thin\" d=\"M52.0 29.0H76.0\"/><text class=\"lb\" style=\"font-size:17px\" x=\"64.0\" y=\"43.5\" text-anchor=\"middle\">3</text></g><path data-p=\"ray1\" class=\"ray dr\" pathLength=\"1\" d=\"M101.0 142.0L150.0 92.0\"/><path data-p=\"ray1\" class=\"arrow\" d=\"M128.6 113.8L125.3 123.2L119.3 117.3Z\"/><path data-p=\"nrm1\" class=\"ln dash\" d=\"M150.0 60.0V130.0\"/><path data-p=\"nrm1\" class=\"ln thin\" d=\"M150.0 112.0A20.0 20.0 0 0 1 136.0 106.3\"/><text data-p=\"nrm1\" class=\"mth\" x=\"137.9\" y=\"127.1\" text-anchor=\"middle\">θ</text><path data-p=\"ray2\" class=\"ray dr\" pathLength=\"1\" d=\"M150.0 92.0L264.4 48.0\"/><path data-p=\"ray2\" class=\"arrow\" d=\"M217.1 66.2L210.2 73.3L207.2 65.5Z\"/><path data-p=\"ray2\" class=\"ln thin\" d=\"M150.0 77.0A15.0 15.0 0 0 1 164.0 86.6\"/><text data-p=\"ray2\" class=\"mth\" x=\"165.9\" y=\"74.4\" text-anchor=\"middle\">r<tspan dy=\"4\" font-size=\"11\">1</tspan></text><path data-p=\"nrm2\" class=\"ln dash\" d=\"M264.4 18.0V80.0\"/><path data-p=\"nrm2\" class=\"ln thin\" d=\"M264.4 63.0A15.0 15.0 0 0 1 250.4 53.4\"/><text data-p=\"nrm2\" class=\"mth\" x=\"248.5\" y=\"76.6\" text-anchor=\"middle\">r<tspan dy=\"4\" font-size=\"11\">1</tspan></text><path data-p=\"rfl\" class=\"ray dr\" pathLength=\"1\" d=\"M264.4 48.0L346.7 79.7\"/><path data-p=\"rfl\" class=\"arrow\" d=\"M318.0 68.6L308.1 69.3L311.1 61.5Z\"/><text data-p=\"noC\" class=\"lb g\" style=\"font-size:17px\" x=\"174.0\" y=\"35.0\" text-anchor=\"middle\">no light in C</text></svg>"
+ },
+ "sections": [
+  {
+   "id": "given",
+   "title": "Given and To do",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Read the question",
+     "say": [
+      {
+       "hi": "Chalo, question padhte hain; isme do parts hain.",
+       "dev": "चलो, क्वेश्चन पढ़ते हैं, इसमें दो पार्ट्स हैं।",
+       "en": "Come, let's read the question; it has two parts."
+      },
+      {
+       "hi": "Part a me total internal reflection ki do conditions state karni hain.",
+       "dev": "पार्ट ए में, टोटल इंटरनल रिफ़्लेक्शन की दो कंडीशंस स्टेट करनी हैं।",
+       "en": "In part (a) we have to state the two conditions for total internal reflection."
+      },
+      {
+       "hi": "Part b me teen liquids A, B aur C hain, refractive index n, 3n by 4 aur 2n by 3.",
+       "dev": "पार्ट बी में, तीन लिक्विड्स, ए, बी और सी हैं, रिफ़्रैक्टिव इंडेक्स, एन, थ्री एन बाय फ़ोर, और टू एन बाय थ्री।",
+       "en": "In part (b) there are three liquids, A, B and C, with refractive indices n, 3n/4 and 2n/3."
+      },
+      {
+       "hi": "Laser beam A–B interface par angle θ par girti hai.",
+       "dev": "लेज़र बीम, ए बी इंटरफ़ेस पर, एंगल थीटा पर गिरती है।",
+       "en": "A laser beam falls on the interface between A and B at an angle θ."
+      },
+      {
+       "hi": "Prove karna hai: sin θ greater than or equal to 2 by 3 ho, to beam C me nahi jaati.",
+       "dev": "प्रूव करना है, साइन थीटा, ग्रेटर दैन ऑर इक्वल टू, टू बाय थ्री हो, तो बीम सी में नहीं जाती।",
+       "en": "We have to prove that when sin θ is greater than or equal to 2/3, the beam does not enter C at all."
+      },
+      {
+       "hi": "To copy me pehle Given aur To find likho.",
+       "dev": "तो कॉपी में पहले, गिवन और टू फ़ाइंड लिखो।",
+       "en": "So in your copy, write Given and To find first."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 1.35,
+       "type": "mark",
+       "target": "a",
+       "style": "highlight"
+      },
+      {
+       "at": 2.6,
+       "type": "mark",
+       "target": "idx",
+       "style": "underline"
+      },
+      {
+       "at": 3.25,
+       "type": "mark",
+       "target": "ab",
+       "style": "underline"
+      },
+      {
+       "at": 3.65,
+       "type": "mark",
+       "target": "th",
+       "style": "underline"
+      },
+      {
+       "at": 4.25,
+       "type": "mark",
+       "target": "pr",
+       "style": "highlight"
+      },
+      {
+       "at": 5.35,
+       "type": "given",
+       "given": [
+        "n_A = n",
+        "n_B = {3n/4}",
+        "n_C = {2n/3}",
+        "ray meets A–B at θ"
+       ],
+       "asked": [
+        "(a) two conditions for TIR",
+        "(b) show: no light in C for sin θ ≥ {2/3}"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parta",
+   "title": "Part (a)",
+   "scenes": [
+    {
+     "id": "s02",
+     "title": "Two conditions",
+     "say": [
+      {
+       "hi": "Ab part a: total internal reflection, yaani TIR, ki do conditions likhni hain.",
+       "dev": "अब पार्ट ए, टोटल इंटरनल रिफ़्लेक्शन, यानी टी आई आर, की दो कंडीशंस लिखनी हैं।",
+       "en": "Now part (a): we have to write the two conditions for total internal reflection, that is, TIR."
+      },
+      {
+       "hi": "TIR me light boundary se poori ki poori wapas usi medium me laut aati hai, doosre medium me jaati hi nahi.",
+       "dev": "टी आई आर में, लाइट बाउंड्री से पूरी की पूरी, वापस उसी मीडियम में लौट आती है, दूसरे मीडियम में जाती ही नहीं।",
+       "en": "In TIR, all of the light comes back from the boundary into the same medium; none of it enters the second medium."
+      },
+      {
+       "hi": "To in 4 cards me se kaun si do conditions TIR ke liye zaroori hain?",
+       "dev": "तो इन चार कार्ड्स में से, कौन सी दो कंडीशंस, टी आई आर के लिए ज़रूरी हैं?",
+       "en": "So which two of these four cards are the conditions that TIR needs?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.55,
+       "type": "write",
+       "text": "(a) Conditions for TIR:",
+       "color": "blue"
+      },
+      {
+       "at": "ok:1.3",
+       "type": "write",
+       "text": "1. Light: from denser to rarer medium",
+       "color": "blue",
+       "mark": "½"
+      },
+      {
+       "at": "ok:2.3",
+       "type": "write",
+       "text": "2. Angle of incidence > critical angle",
+       "color": "blue",
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "sort",
+      "device": "why",
+      "prompt": "Which two conditions does TIR need?",
+      "xp": 10,
+      "bins": [
+       "Needed for TIR",
+       "Not needed"
+      ],
+      "cards": [
+       {
+        "t": "rarer to denser",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Rarer se denser me jaate waqt, ray normal ki taraf bend hoti hai.",
+          "dev": "रेयरर से डेंसर में जाते वक़्त, रे नॉर्मल की तरफ़ बेंड होती है।",
+          "en": "Going from rarer to denser, the ray bends towards the normal."
+         },
+         {
+          "hi": "Aise me kya wo kabhi poori wapas laut sakti hai, phir socho.",
+          "dev": "ऐसे में, क्या वो कभी पूरी वापस लौट सकती है, फिर सोचो।",
+          "en": "Think again: can it ever be sent back completely that way?"
+         }
+        ]
+       },
+       {
+        "t": "i > critical angle",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Small angle par to light doosre medium me nikal hi jaati hai.",
+          "dev": "स्मॉल एंगल पर तो, लाइट दूसरे मीडियम में निकल ही जाती है।",
+          "en": "At a small angle the light simply passes into the second medium."
+         },
+         {
+          "hi": "To angle par bhi koi limit honi chahiye na, phir socho.",
+          "dev": "तो एंगल पर भी, कोई लिमिट होनी चाहिए ना, फिर सोचो।",
+          "en": "So there has to be some limit on the angle too; think again."
+         }
+        ]
+       },
+       {
+        "t": "laser light only",
+        "bin": 1,
+        "say": [
+         {
+          "hi": "Is question me laser hai, par TIR ka rule har light ke liye same hai.",
+          "dev": "इस क्वेश्चन में लेज़र है, पर टी आई आर का रूल, हर लाइट के लिए सेम है।",
+          "en": "This question has a laser, but the rule for TIR is the same for any light."
+         },
+         {
+          "hi": "Kya ye sach me TIR ki condition hai, phir socho.",
+          "dev": "क्या ये सच में, टी आई आर की कंडीशन है, फिर सोचो।",
+          "en": "Think again: is this really a condition for TIR?"
+         }
+        ]
+       },
+       {
+        "t": "denser to rarer",
+        "bin": 0,
+        "say": [
+         {
+          "hi": "Light tabhi wapas laut sakti hai, jab ray normal se door bend ho rahi ho.",
+          "dev": "लाइट तभी वापस लौट सकती है, जब रे नॉर्मल से दूर बेंड हो रही हो।",
+          "en": "Light can come back only when the ray is bending away from the normal."
+         },
+         {
+          "hi": "Ray normal se door kis taraf jaate waqt bend hoti hai, phir socho.",
+          "dev": "रे नॉर्मल से दूर, किस तरफ़ जाते वक़्त बेंड होती है, फिर सोचो।",
+          "en": "Think again: going which way does a ray bend away from the normal?"
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Wah, dono conditions sahi chuni!",
+        "dev": "वाह, दोनों कंडीशंस सही चुनीं!",
+        "en": "Lovely, you picked both conditions correctly!"
+       },
+       {
+        "hi": "Pehli condition: light denser medium se rarer medium me jaa rahi ho.",
+        "dev": "पहली कंडीशन, लाइट डेंसर मीडियम से, रेयरर मीडियम में जा रही हो।",
+        "en": "The first condition: light must be going from a denser medium to a rarer medium."
+       },
+       {
+        "hi": "Doosri condition: angle of incidence, critical angle se bada ho.",
+        "dev": "दूसरी कंडीशन, एंगल ऑफ़ इंसिडेंस, क्रिटिकल एंगल से बड़ा हो।",
+        "en": "The second condition: the angle of incidence must be greater than the critical angle."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "title": "Part (b): the proof",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Snell at A–B",
+     "say": [
+      {
+       "hi": "Ab part b ka proof, ek small diagram ke saath: neeche A, uske upar B, top par C.",
+       "dev": "अब पार्ट बी का प्रूफ़, एक स्मॉल डायग्राम के साथ, नीचे ए, उसके ऊपर बी, टॉप पर सी।",
+       "en": "Now the proof of part (b), with a small diagram: A at the bottom, B above it, C on top."
+      },
+      {
+       "hi": "Laser A se aakar A–B boundary par girti hai, aur θ normal se measure hota hai.",
+       "dev": "लेज़र ए से आकर, ए बी बाउंड्री पर गिरती है, और थीटा, नॉर्मल से मेज़र होता है।",
+       "en": "The laser comes through A and meets the A–B boundary, and θ is measured from the normal."
+      },
+      {
+       "hi": "B ka index A se kam hai, isliye ray normal se door bend hoti hai, angle r_1 par.",
+       "dev": "बी का इंडेक्स ए से कम है, इसलिए रे नॉर्मल से दूर बेंड होती है, एंगल आर वन पर।",
+       "en": "B has a smaller index than A, so the ray bends away from the normal, at angle r_1."
+      },
+      {
+       "hi": "Yahan Snell's law likho: n sin θ equal to 3n by 4 sin r_1.",
+       "dev": "यहाँ स्नेल्स लॉ लिखो, एन साइन थीटा, इक्वल टू, थ्री एन बाय फ़ोर, साइन आर वन।",
+       "en": "Write Snell's law here: n sin θ = 3n/4 sin r_1."
+      },
+      {
+       "hi": "B ki dono boundaries parallel hain, isliye ray B–C boundary par bhi angle r_1 par hi pahunchti hai.",
+       "dev": "बी की दोनों बाउंड्रीज़ पैरेलल हैं, इसलिए रे, बी सी बाउंड्री पर भी, एंगल आर वन पर ही पहुँचती है।",
+       "en": "The two boundaries of B are parallel, so the ray reaches the B–C boundary at angle r_1 too."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.3,
+       "type": "fig",
+       "fig": "layers",
+       "size": "s"
+      },
+      {
+       "at": 0.6,
+       "type": "show",
+       "ids": [
+        "layA"
+       ]
+      },
+      {
+       "at": 0.76,
+       "type": "show",
+       "ids": [
+        "layB"
+       ]
+      },
+      {
+       "at": 0.92,
+       "type": "show",
+       "ids": [
+        "layC"
+       ]
+      },
+      {
+       "at": 1.1,
+       "type": "show",
+       "ids": [
+        "ray1"
+       ]
+      },
+      {
+       "at": 1.6,
+       "type": "show",
+       "ids": [
+        "nrm1"
+       ]
+      },
+      {
+       "at": 2.5,
+       "type": "show",
+       "ids": [
+        "ray2"
+       ]
+      },
+      {
+       "at": 3.45,
+       "type": "write",
+       "text": "(b) At A–B: n sin θ = {3n/4} sin r_1",
+       "color": "blue",
+       "eq": true,
+       "mark": "½"
+      },
+      {
+       "at": 4.55,
+       "type": "show",
+       "ids": [
+        "nrm2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s04",
+     "title": "Snell at B–C",
+     "say": [
+      {
+       "hi": "To B–C boundary par bhi Snell's law: 3n by 4 sin r_1 equal to 2n by 3 sin r_2, jahan r_2, C ke andar ka angle hota.",
+       "dev": "तो बी सी बाउंड्री पर भी स्नेल्स लॉ, थ्री एन बाय फ़ोर, साइन आर वन, इक्वल टू, टू एन बाय थ्री, साइन आर टू, जहाँ आर टू, सी के अंदर का एंगल होता।",
+       "en": "So Snell's law at the B–C boundary as well: 3n/4 sin r_1 = 2n/3 sin r_2, where r_2 would be the angle inside C."
+      },
+      {
+       "hi": "Dono lines me 3n by 4 sin r_1 common hai, isliye n sin θ equal to 2n by 3 sin r_2.",
+       "dev": "दोनों लाइन्स में, थ्री एन बाय फ़ोर साइन आर वन, कॉमन है, इसलिए, एन साइन थीटा, इक्वल टू, टू एन बाय थ्री, साइन आर टू।",
+       "en": "Both lines have 3n/4 sin r_1 in common, so n sin θ = 2n/3 sin r_2."
+      },
+      {
+       "hi": "To batao, is line se sin r_2 equal to kitna sin θ aayega?",
+       "dev": "तो बताओ, इस लाइन से, साइन आर टू, इक्वल टू, कितना साइन थीटा आएगा?",
+       "en": "So tell me, from this line, sin r_2 equals how many times sin θ?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.4,
+       "type": "write",
+       "text": "At B–C: {3n/4} sin r_1 = {2n/3} sin r_2",
+       "color": "blue",
+       "eq": true,
+       "mark": "½"
+      },
+      {
+       "at": 1.6,
+       "type": "write",
+       "text": "So n sin θ = {2n/3} sin r_2",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "text": "sin r_2 = {3/2} sin θ",
+       "color": "blue",
+       "eq": true,
+       "mark": "½"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "sin r_2 = ? × sin θ",
+      "xp": 10,
+      "options": [
+       {
+        "v": "mid",
+        "t": "3/4",
+        "say": [
+         {
+          "hi": "3 by 4 to B ke index se aaya tha, par B wala term dono lines se hat chuka hai.",
+          "dev": "थ्री बाय फ़ोर तो, बी के इंडेक्स से आया था, पर बी वाला टर्म, दोनों लाइन्स से हट चुका है।",
+          "en": "3/4 came from the index of B, but the B term has already dropped out of both lines."
+         },
+         {
+          "hi": "Ab line me sirf n aur 2n by 3 bache hain, unhe dekho, phir socho.",
+          "dev": "अब लाइन में, सिर्फ़ एन, और टू एन बाय थ्री बचे हैं, उन्हें देखो, फिर सोचो।",
+          "en": "Only n and 2n/3 are left in the line now; look at them and think again."
+         }
+        ]
+       },
+       {
+        "v": "flip",
+        "t": "2/3",
+        "say": [
+         {
+          "hi": "2 by 3 to abhi sin r_2 ke saath multiply ho raha hai.",
+          "dev": "टू बाय थ्री तो अभी, साइन आर टू के साथ, मल्टिप्लाई हो रहा है।",
+          "en": "Right now 2/3 is multiplying sin r_2."
+         },
+         {
+          "hi": "Use doosri side le jaoge to wo kya ban jaayega, phir socho.",
+          "dev": "उसे दूसरी साइड ले जाओगे, तो वो क्या बन जाएगा, फिर सोचो।",
+          "en": "Think again: what does it become when you take it to the other side?"
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "3/2",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ye hui na baat!",
+          "dev": "ये हुई ना बात!",
+          "en": "That's the way!"
+         },
+         {
+          "hi": "Dono side se n cancel ho gaya, aur 2 by 3 doosri side jaakar 3 by 2 ban gaya, to sin r_2 equal to 3 by 2 sin θ.",
+          "dev": "दोनों साइड से, एन कैंसल हो गया, और टू बाय थ्री, दूसरी साइड जाकर, थ्री बाय टू बन गया, तो साइन आर टू, इक्वल टू, थ्री बाय टू, साइन थीटा।",
+          "en": "On both sides n cancels, and 2/3 becomes 3/2 on the other side, so sin r_2 = 3/2 sin θ."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s05",
+     "title": "The last line",
+     "say": [
+      {
+       "hi": "To ab last line: yaad rakho, kisi bhi angle ka sine 1 se bada nahi ho sakta.",
+       "dev": "तो अब लास्ट लाइन, याद रखो, किसी भी एंगल का साइन, वन से बड़ा नहीं हो सकता।",
+       "en": "So now the last line: remember, the sine of any angle can never be more than 1."
+      },
+      {
+       "hi": "Riya aur Aman, dono ne yahi line apni copy me likhi.",
+       "dev": "रिया और अमन, दोनों ने यही लाइन, अपनी कॉपी में लिखी।",
+       "en": "Riya and Aman both wrote this line in their copies."
+      },
+      {
+       "hi": "Riya ne sin θ equal to 2 by 3 likha, aur Aman ne sin θ greater than or equal to 2 by 3.",
+       "dev": "रिया ने, साइन थीटा, इक्वल टू, टू बाय थ्री लिखा, और अमन ने, साइन थीटा, ग्रेटर दैन ऑर इक्वल टू, टू बाय थ्री।",
+       "en": "Riya wrote sin θ = 2/3, and Aman wrote sin θ ≥ 2/3."
+      },
+      {
+       "hi": "To batao, is last line ka half mark kisko milega?",
+       "dev": "तो बताओ, इस लास्ट लाइन का हाफ़ मार्क, किसको मिलेगा?",
+       "en": "So tell me, who gets the half mark for this last line?"
+      }
+     ],
+     "board": [
+      {
+       "at": 1.25,
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "sin θ = {2/3}",
+          "⇒ TIR"
+         ]
+        },
+        {
+         "name": "Aman",
+         "lines": [
+          "sin θ ≥ {2/3}",
+          "⇒ sin r_2 ≥ 1",
+          "⇒ TIR"
+         ]
+        }
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "write",
+       "text": "sin θ ≥ {2/3} ⇒ sin r_2 ≥ 1: not possible",
+       "color": "blue",
+       "eq": true
+      },
+      {
+       "at": "ok:3.15",
+       "type": "show",
+       "ids": [
+        "rfl"
+       ]
+      },
+      {
+       "at": "ok:3.3",
+       "type": "write",
+       "text": "So TIR at B–C: no light enters C",
+       "color": "green",
+       "mark": "½"
+      },
+      {
+       "at": "ok:3.7",
+       "type": "show",
+       "ids": [
+        "noC"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Who gets the last ½ mark?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya",
+        "say": [
+         {
+          "hi": "Riya ne sirf ek value check ki, sin θ equal to 2 by 3.",
+          "dev": "रिया ने सिर्फ़ एक वैल्यू चेक की, साइन थीटा, इक्वल टू, टू बाय थ्री।",
+          "en": "Riya checked only one value, sin θ = 2/3."
+         },
+         {
+          "hi": "Question ki condition me kaun sa symbol likha hai, use dobara dekho, phir socho.",
+          "dev": "क्वेश्चन की कंडीशन में, कौन सा सिंबल लिखा है, उसे दोबारा देखो, फिर सोचो।",
+          "en": "Look again at the symbol in the question's condition, and think again."
+         }
+        ]
+       },
+       {
+        "v": "aman",
+        "t": "Aman",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Exactly right!"
+         },
+         {
+          "hi": "Question me greater than or equal to hai: equal wala case bhi, aur usse upar ke saare angles bhi.",
+          "dev": "क्वेश्चन में, ग्रेटर दैन ऑर इक्वल टू है, इक्वल वाला केस भी, और उससे ऊपर के सारे एंगल्स भी।",
+          "en": "The question says greater than or equal to: the equal case, and every angle above it as well."
+         },
+         {
+          "hi": "Sine 1 se upar ja nahi sakta, aur theek 1 par ray boundary ke along chalti hai, C ke andar nahi.",
+          "dev": "साइन, वन से ऊपर जा नहीं सकता, और ठीक वन पर, रे बाउंड्री के अलॉन्ग चलती है, सी के अंदर नहीं।",
+          "en": "A sine cannot go above 1, and at exactly 1 the ray runs along the boundary, not inside C."
+         },
+         {
+          "hi": "Isliye B–C par total internal reflection hota hai, aur C me light jaati hi nahi.",
+          "dev": "इसलिए बी सी पर, टोटल इंटरनल रिफ़्लेक्शन होता है, और सी में लाइट जाती ही नहीं।",
+          "en": "So there is total internal reflection at B–C, and no light enters C at all."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "Both",
+        "say": [
+         {
+          "hi": "Dono lines ek jaisi lagti hain, par dono me ek symbol alag hai.",
+          "dev": "दोनों लाइन्स एक जैसी लगती हैं, पर दोनों में, एक सिंबल अलग है।",
+          "en": "The two lines look alike, but one symbol in them is different."
+         },
+         {
+          "hi": "Kya sirf ek value likhne se question ki poori condition cover hoti hai, phir socho.",
+          "dev": "क्या सिर्फ़ एक वैल्यू लिखने से, क्वेश्चन की पूरी कंडीशन कवर होती है, फिर सोचो।",
+          "en": "Think again: does writing just one value cover the question's whole condition?"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "TIR: denser → rarer, and i > critical angle",
+  "Snell's law at each boundary, then combine",
+  "Write ≥ as in the question, not just ="
+ ],
+ "words": [
+  [
+   "immiscible",
+   "Liquids that do not mix with each other.",
+   "A, B and C stay in three separate layers."
+  ],
+  [
+   "interface",
+   "The boundary where two media meet.",
+   "A–B and B–C are the two interfaces here."
+  ],
+  [
+   "normal",
+   "The line drawn perpendicular to a boundary.",
+   "θ and r_1 are measured from it."
+  ]
+ ],
+ "end": {
+  "title": "No light enters C: proved!",
+  "card": "Copy the question's symbol: ≥, not =",
+  "say": [
+   {
+    "hi": "Shabaash, 3 marks ki poori copy tumne khud likhi.",
+    "dev": "शाबाश, थ्री मार्क्स की पूरी कॉपी, तुमने ख़ुद लिखी।",
+    "en": "Well done, you wrote the whole 3-mark copy yourself."
+   },
+   {
+    "hi": "Yaad rakho, TIR ki do conditions: denser se rarer, aur angle of incidence critical angle se bada.",
+    "dev": "याद रखो, टी आई आर की दो कंडीशंस, डेंसर से रेयरर, और एंगल ऑफ़ इंसिडेंस, क्रिटिकल एंगल से बड़ा।",
+    "en": "Remember the two conditions for TIR: denser to rarer, and the angle of incidence greater than the critical angle."
+   },
+   {
+    "hi": "Layers ho, to har boundary par Snell's law likho, phir lines jod do.",
+    "dev": "लेयर्स हों, तो हर बाउंड्री पर स्नेल्स लॉ लिखो, फिर लाइन्स जोड़ दो।",
+    "en": "With layers, write Snell's law at each boundary, then join the lines."
+   },
+   {
+    "hi": "Aur last line me question wala symbol hi likho, greater than or equal to, sirf equal to nahi.",
+    "dev": "और लास्ट लाइन में, क्वेश्चन वाला सिंबल ही लिखो, ग्रेटर दैन ऑर इक्वल टू, सिर्फ़ इक्वल टू नहीं।",
+    "en": "And in the last line write the question's own symbol, greater than or equal to, not just equal to."
+   }
+  ],
+  "remember_at": [
+   1.3,
+   2.3,
+   3.3
+  ]
+ }
+}

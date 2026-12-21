@@ -1,0 +1,30 @@
+{
+ "lesson": "c12-prism-min-deviation-01",
+ "errors": [],
+ "warnings": [
+  "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
+  "scene s05: about 15 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "scene s07: about 13 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s04",
+   "sort"
+  ],
+  [
+   "s05",
+   "mcq"
+  ],
+  [
+   "s06",
+   "tiles"
+  ],
+  [
+   "s07",
+   "aim"
+  ]
+ ],
+ "pattern": "T T T A:sort A:mcq A:tiles A:aim T",
+ "speech_minutes": 5.1,
+ "clips": 23
+}

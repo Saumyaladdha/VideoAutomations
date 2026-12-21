@@ -1,0 +1,154 @@
+{
+ "id": "c12-math-determinants-01",
+ "class": 12,
+ "subject": "Mathematics",
+ "chapter": "Determinants",
+ "chapter_n": 4,
+ "marks": 4,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/maths.recovered.txt (formulas recovered as text from data/sme-cbq/raw/maths.docx)",
+ "qno": "Chapter 4 · Case Based Q2",
+ "pages": [],
+ "type": "Competency Based – Case Based Question",
+ "pattern": "situation-application",
+ "format": "case",
+ "why_picked": "The bank's only 3 × 3 system: a shop story becomes AX = B, then |A|, then the inverse by cofactors and the adjoint (or the product A^2 − 5A). The long pick: a case study with three sub-parts and an OR.",
+ "challenge": "Grids everywhere: a 3 × 3 matrix times a column equal to a column on one line; nine cofactors; adj A; a fraction in front of a 3 × 3 grid; in the OR path a 3 × 3 product whose nine cells each hold a sum such as 10+2+3. Matrix brackets and determinant bars must not be mixed, and a line with two 3 × 3 grids is wider than a phone.",
+ "question": {
+  "text": "Gautam buys 5 pens, 3 bags and 1 instrument box and pays a sum of ₹ 160. From the same shop, Vikram buys 2 pens, 1 bag and 3 instrument boxes and pays a sum of ₹ 190. Also Ankur buys 1 pen, 2 bags and 4 instrument boxes and pays a sum of ₹ 250.\nBased on the above information, answer the following questions :",
+  "parts": [
+   "(i) Convert the given above situation into a matrix equation of the form AX = B.",
+   "(ii) Find |A|.",
+   "(iii) (a) Find A^{−1}.",
+   "OR",
+   "(iii) (b) Determine P = A^2 − 5A."
+  ]
+ },
+ "text": "Gautam buys 5 pens, 3 bags and 1 instrument box and pays a sum of ₹ 160. From the same shop, Vikram buys 2 pens, 1 bag and 3 instrument boxes and pays a sum of ₹ 190. Also Ankur buys 1 pen, 2 bags and 4 instrument boxes and pays a sum of ₹ 250.\nBased on the above information, answer the following questions :",
+ "model_answer": [
+  {
+   "line": "Let the cost of one pen, one bag and one instrument box be ₹ x, ₹ y and ₹ z respectively."
+  },
+  {
+   "line": "(i)"
+  },
+  {
+   "line": "According to the given information,"
+  },
+  {
+   "line": "5x+3y+z = 160"
+  },
+  {
+   "line": "2x+y+3z = 190"
+  },
+  {
+   "line": "x+2y+4z = 250"
+  },
+  {
+   "line": "In matrix form, \\mat{5,3,1;2,1,3;1,2,4}\\mat{x;y;z} = \\mat{160;190;250}, that is, AX = B,"
+  },
+  {
+   "line": "where A = \\mat{5,3,1;2,1,3;1,2,4},"
+  },
+  {
+   "line": "X = \\mat{x;y;z},"
+  },
+  {
+   "line": "B = \\mat{160;190;250}",
+   "mark": "1"
+  },
+  {
+   "line": "(ii)"
+  },
+  {
+   "line": "|A| = 5(4−6)−3(8−3)+1(4−1)"
+  },
+  {
+   "line": "= −10−15+3"
+  },
+  {
+   "line": "= −22",
+   "mark": "1"
+  },
+  {
+   "line": "(iii) (a)"
+  },
+  {
+   "line": "Since |A| = −22 ≠ 0, A^{−1} exists."
+  },
+  {
+   "line": "Cofactors of the elements of A:"
+  },
+  {
+   "line": "A_{11} = −2,"
+  },
+  {
+   "line": "A_{12} = −5,"
+  },
+  {
+   "line": "A_{13} = 3"
+  },
+  {
+   "line": "A_{21} = −10,"
+  },
+  {
+   "line": "A_{22} = 19,"
+  },
+  {
+   "line": "A_{23} = −7"
+  },
+  {
+   "line": "A_{31} = 8,"
+  },
+  {
+   "line": "A_{32} = −13,"
+  },
+  {
+   "line": "A_{33} = −1"
+  },
+  {
+   "line": "adj A = \\mat{−2,−10,8;−5,19,−13;3,−7,−1}"
+  },
+  {
+   "line": "∴ A^{−1} = {1/|A|} adj A"
+  },
+  {
+   "line": "= −{1/22} \\mat{−2,−10,8;−5,19,−13;3,−7,−1}"
+  },
+  {
+   "line": "= {1/22} \\mat{2,10,−8;5,−19,13;−3,7,1}",
+   "mark": "2"
+  },
+  {
+   "line": "OR"
+  },
+  {
+   "line": "(iii) (b)"
+  },
+  {
+   "line": "A^2 = \\mat{5,3,1;2,1,3;1,2,4}\\mat{5,3,1;2,1,3;1,2,4}"
+  },
+  {
+   "line": "= \\mat{25+6+1,15+3+2,5+9+4;10+2+3,6+1+6,2+3+12;5+4+4,3+2+8,1+6+16}"
+  },
+  {
+   "line": "= \\mat{32,20,18;15,13,17;13,13,23}"
+  },
+  {
+   "line": "5A = \\mat{25,15,5;10,5,15;5,10,20}"
+  },
+  {
+   "line": "∴ P = A^2−5A"
+  },
+  {
+   "line": "= \\mat{32−25,20−15,18−5;15−10,13−5,17−15;13−5,13−10,23−20}"
+  },
+  {
+   "line": "= \\mat{7,5,13;5,8,2;8,3,3}",
+   "mark": "2"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/maths.json"
+}

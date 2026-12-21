@@ -1,0 +1,26 @@
+{
+ "lesson": "c12-lens-real-double-01",
+ "errors": [],
+ "warnings": [
+  "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
+  "lesson: no picture in the opening: show the situation as a figure within the first 10 seconds (pipeline/rules/visual-first.md)",
+  "scene s06: about 12 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+ ],
+ "asks": [
+  [
+   "s02",
+   "estimate"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s05",
+   "tiles"
+  ]
+ ],
+ "pattern": "T A:estimate A:mcq T A:tiles T",
+ "speech_minutes": 4.2,
+ "clips": 16
+}

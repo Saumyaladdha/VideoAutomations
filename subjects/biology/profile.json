@@ -1,0 +1,222 @@
+{
+ "name": "Biology",
+ "code": "bio",
+ "class": 12,
+ "teacher": {
+  "role": "Biology teacher",
+  "terms": "biology terms and scientific names such as meiosis, endosperm, corpus luteum, E. coli, Bacillus thuringiensis, heterozygous, five prime to three prime, said the way Indian teachers say them",
+  "scene": "pointing at a labelled diagram on the board"
+ },
+ "screen": {
+  "auto_fractions": true
+ },
+ "formats": {
+  "numerical": {
+   "given": "optional"
+  }
+ },
+ "length": {
+  "1": [
+   40,
+   100,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "avoid": [
+   "circuit",
+   "aim"
+  ],
+  "fit": [
+   "pick",
+   "catch",
+   "sort",
+   "order",
+   "examine",
+   "two",
+   "lightning",
+   "tiles",
+   "estimate",
+   "slider"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "[35]['’`´](?!s)",
+   "use the prime mark for strand ends: 5′ and 3′ (not an apostrophe)"
+  ],
+  [
+   "[35]′\\s?(?:-+>?|to)\\s?[35]′",
+   "write the direction with an arrow: 5′→3′"
+  ],
+  [
+   "-->|->|=>",
+   "use the arrow → between steps and in crosses"
+  ],
+  [
+   "\\bI[AB]\\s?I[AB]\\b|\\bI[AB]i\\b|\\bI[AB]\\b(?=\\s*(?:allele|and|,|\\)|$))",
+   "ABO alleles carry superscripts: I^{A}, I^{B}, i (write I^{A}i, I^{A}I^{B})"
+  ],
+  [
+   "\\b(?:CO2|H2O|CH4|NH3|O2|N2|H2S|H2L2|Ca2\\+|Ca\\+\\+)(?![\\w_])",
+   "subscripts and charges as markup: CO_2, CH_4, NH_3, H_2L_2, Ca^{2+}"
+  ],
+  [
+   "\\b[pq]2\\b|\\b2\\s?p\\s?[x×*]\\s?q\\b",
+   "Hardy–Weinberg terms: p^2, q^2, 2pq"
+  ],
+  [
+   "\\b4[5-8]\\s?X[XYO0]{0,3}\\b",
+   "karyotype as the teachers write it, with the comma: 47, XX, +21 · 47, XXY · 45, X (XO)"
+  ],
+  [
+   "\\d(?:nm|bp|kb|cc|mya|kJ|kcal)\\b|\\d°\\s?C",
+   "leave a space before the unit: 0.34 nm, 900 cc, 37 °C"
+  ],
+  [
+   "\\b(?:fetus|fetal|hemoglobin|anemia|feces|fecal|diarrhea|fertiliz\\w+|hybridiz\\w+|polymeriz\\w+|oestrogens?|hemophilia|thalassaemia|color)\\b",
+   "NCERT spelling: foetus, haemoglobin, anaemia, faeces, diarrhoea, fertilisation, hybridisation, polymerisation, estrogen, haemophilia, thalassemia, colour"
+  ],
+  [
+   "\\b(?:Downs?|Turners?|Klinefelters?) [Ss]yndrome\\b",
+   "NCERT writes Down’s syndrome, Turner’s syndrome, Klinefelter’s syndrome"
+  ],
+  [
+   "\\b(?:m-RNA|t-RNA|r-RNA|M-RNA|Dna|Rna|D\\.N\\.A\\.?|R\\.N\\.A\\.?)\\b",
+   "write DNA, RNA, mRNA, tRNA, rRNA, hnRNA"
+  ],
+  [
+   "\\betc\\b\\.?",
+   "never end an exam answer with ‘etc.’: name the points, or write ‘Any two:’ and name two"
+  ],
+  [
+   "\\bb/w\\b|\\bw\\.r\\.t\\.?|\\bw/o\\b|\\s&\\s|\\bbcoz\\b|\\bi\\.e\\b(?!\\.)",
+   "no shorthand on the copy: write between, with respect to, without, and, because, i.e."
+  ],
+  [
+   "\\b(?:[Mm]ale|[Ff]emale) gamete cell\\b|\\bsperm cells?\\b|\\begg cells? of (?:a |the )?(?:woman|human)",
+   "use the textbook term: sperm, ovum, male gamete, egg (in the embryo sac)"
+  ]
+ ],
+ "patterns": {
+  "definition-or-statement": {
+   "format": "points",
+   "note": "26%: name first, then one point per mark with the NCERT keyword as its heading; ‘Any two:’ lists name exactly two"
+  },
+  "direct-fact": {
+   "format": "mcq",
+   "note": "25%: 1-mark MCQ with a small story: ‘Correct option: (B) full text’ plus the reason; at 2 or 3 marks the same facts are written as points"
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "9%: the answer in 2 to 4 words first, then the cause → effect chain in NCERT words"
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "6.5%: verdict on A, verdict on R, the corrected fact, then the option with its full text; a swapped pair or direction is the usual trap"
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "6%: a pedigree, hormone graph, gel, pyramid or data table: every claim points at a person, curve, band or bar of the figure"
+  },
+  "compare-or-differentiate": {
+   "format": "table",
+   "note": "6%: a compare table with a Basis column, one row per mark, both sides on the same basis"
+  },
+  "procedure-or-format": {
+   "format": "points",
+   "note": "5%: numbered steps in the textbook order joined by →; a genetic cross is worked as a Punnett table (format table) and ends in a ratio"
+  },
+  "standard-diagram": {
+   "format": "diagram",
+   "note": "4.5%: the figure with its labels (½ per label in board schemes), then the points asked; NCERT’s figure or a computed SVG"
+  },
+  "situation-application": {
+   "format": "case",
+   "note": "4%: a patient, farmer, couple or lab story: name the idea, then apply it to the person in the story"
+  },
+  "identify-from-case": {
+   "format": "case",
+   "note": "4%: symptoms → disease → pathogen, or karyotype → syndrome: the clue words from the case are quoted, then the name"
+  },
+  "multi-step-numerical": {
+   "format": "numerical",
+   "note": "1%: Hardy–Weinberg, population size, PCR copies, species–area: formula line, numbers line, answer with unit; no Given block in the teachers’ answers"
+  },
+  "formula-numerical": {
+   "format": "numerical",
+   "note": "1%: one relation (NPP = GPP − R, birth rate, DNA length, gamete counts): formula = numbers = answer with the full unit"
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "0.7%: change one thing (a mutated repressor, no corpus luteum, one base inserted): the prediction first, then the mechanism step by step"
+  },
+  "opinion-or-evaluation": {
+   "format": "points",
+   "note": "0.3%: a stand in the first line (MTP, amniocentesis ban, GM crops), two reasons from NCERT, a closing line"
+  },
+  "standard-derivation-or-proof": {
+   "format": "derivation",
+   "note": "0.1%: only the Hardy–Weinberg expansion (p + q)^2 = p^2 + 2pq + q^2 = 1, one step per line"
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "not labelled in the past-year questions; the bank’s passage cases (Basmati patent, MTP Act) are taught as cases: quote the phrase, then the NCERT point"
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+   "n": 2,
+   "name": "Human Reproduction"
+  },
+  {
+   "n": 3,
+   "name": "Reproductive Health"
+  },
+  {
+   "n": 4,
+   "name": "Principles of Inheritance and Variation"
+  },
+  {
+   "n": 5,
+   "name": "Molecular Basis of Inheritance"
+  },
+  {
+   "n": 6,
+   "name": "Evolution"
+  },
+  {
+   "n": 7,
+   "name": "Human Health and Disease"
+  },
+  {
+   "n": 8,
+   "name": "Microbes in Human Welfare"
+  },
+  {
+   "n": 9,
+   "name": "Biotechnology: Principles and Processes"
+  },
+  {
+   "n": 10,
+   "name": "Biotechnology and its Applications"
+  },
+  {
+   "n": 11,
+   "name": "Organisms and Populations"
+  },
+  {
+   "n": 12,
+   "name": "Ecosystem"
+  },
+  {
+   "n": 13,
+   "name": "Biodiversity and Conservation"
+  }
+ ]
+}

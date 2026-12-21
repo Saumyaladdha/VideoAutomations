@@ -1,0 +1,11 @@
+{
+ "lesson": "c12-acc-partnership-basics-02",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "compared_with": [
+  "c12-acc-partnership-basics-01",
+  "c12-acc-partnership-basics-03"
+ ],
+ "pattern": "T A:mcq T A:pick A:mcq T A:tiles T A:mcq A:lightning",
+ "errors": [],
+ "warnings": []
+}

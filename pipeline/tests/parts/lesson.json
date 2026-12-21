@@ -1,0 +1,252 @@
+{
+ "id": "parts-test",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Test",
+ "title": "Parts test",
+ "marks": 3,
+ "pattern": "multi-step-numerical",
+ "format": "numerical",
+ "topic": "test",
+ "source": {
+  "label": "Practice question"
+ },
+ "style": {
+  "hook": "trap",
+  "opening": "given-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "exam-tip"
+ },
+ "question": {
+  "text": "Two identical spheres carry [[q|+8 µC and −2 µC]] at 30 cm.",
+  "parts": [
+   "(a) Find the force before contact.",
+   "(b) Find the force after contact.",
+   "(c) OR: State the nature of the force after contact."
+  ]
+ },
+ "hook": {
+  "title": "Test",
+  "text": "Parts."
+ },
+ "intro": [
+  {
+   "hi": "Ye parts ka test hai.",
+   "dev": "Ye parts ka test hai.",
+   "en": "Ye parts ka test hai."
+  },
+  {
+   "hi": "Teen parts hain.",
+   "dev": "Teen parts hain.",
+   "en": "Teen parts hain."
+  }
+ ],
+ "figures": {},
+ "parts": [
+  {
+   "key": "a",
+   "label": "(a)",
+   "title": "Force before contact",
+   "marks": 1
+  },
+  {
+   "key": "b",
+   "label": "(b)",
+   "title": "Force after contact",
+   "marks": 2,
+   "carry": [
+    "From (a): F_1 = 1.6 N, attractive"
+   ],
+   "say": [
+    {
+     "hi": "Part (a) se F_1 equal to 1.6 newton mila tha.",
+     "dev": "Part (a) se F_1 equal to 1.6 newton mila tha.",
+     "en": "Part (a) se F_1 equal to 1.6 newton mila tha."
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "label": "(c)",
+   "title": "Nature after contact",
+   "marks": 2,
+   "alt": "b"
+  }
+ ],
+ "sections": [
+  {
+   "id": "read",
+   "title": "Read",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Read",
+     "say": [
+      {
+       "hi": "Question padho.",
+       "dev": "Question padho.",
+       "en": "Question padho."
+      },
+      {
+       "hi": "Charges dekho.",
+       "dev": "Charges dekho.",
+       "en": "Charges dekho."
+      }
+     ],
+     "board": [
+      {
+       "type": "question",
+       "at": 0
+      },
+      {
+       "type": "mark",
+       "target": "q",
+       "style": "underline",
+       "at": 1.3
+      },
+      {
+       "type": "given",
+       "given": [
+        "q_1 = +8 µC",
+        "q_2 = −2 µC",
+        "r = 0.3 m"
+       ],
+       "asked": [
+        "F before, F after"
+       ],
+       "at": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pa",
+   "title": "(a) Before contact",
+   "part": "a",
+   "scenes": [
+    {
+     "id": "s02",
+     "title": "Coulomb",
+     "say": [
+      {
+       "hi": "Part (a) me Coulomb ka law lagao.",
+       "dev": "Part (a) me Coulomb ka law lagao.",
+       "en": "Part (a) me Coulomb ka law lagao."
+      },
+      {
+       "hi": "F equal to k q1 q2 by r square.",
+       "dev": "F equal to k q1 q2 by r square.",
+       "en": "F equal to k q1 q2 by r square."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "F_1 = {9 × 10^9 × 8 × 10^{−6} × 2 × 10^{−6}/0.09}",
+       "at": 0.5
+      },
+      {
+       "type": "write",
+       "text": "F_1 = 1.6 N (attractive)",
+       "color": "green",
+       "mark": "1",
+       "at": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pb",
+   "title": "(b) After contact",
+   "part": "b",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Share",
+     "say": [
+      {
+       "hi": "Contact ke baad charge equal baant jaata hai.",
+       "dev": "Contact ke baad charge equal baant jaata hai.",
+       "en": "Contact ke baad charge equal baant jaata hai."
+      },
+      {
+       "hi": "Har sphere par plus 3 micro coulomb.",
+       "dev": "Har sphere par plus 3 micro coulomb.",
+       "en": "Har sphere par plus 3 micro coulomb."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "q′ = {8 − 2/2} = +3 µC each",
+       "mark": "1",
+       "at": 0.6
+      },
+      {
+       "type": "write",
+       "text": "F_2 = 0.9 N (repulsive)",
+       "color": "green",
+       "mark": "1",
+       "at": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pc",
+   "title": "(c) Nature",
+   "part": "c",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Nature",
+     "say": [
+      {
+       "hi": "Dono par ab positive charge hai.",
+       "dev": "Dono par ab positive charge hai.",
+       "en": "Dono par ab positive charge hai."
+      },
+      {
+       "hi": "Isliye force repulsive hai.",
+       "dev": "Isliye force repulsive hai.",
+       "en": "Isliye force repulsive hai."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "Both charges positive ⇒ repulsive",
+       "color": "green",
+       "mark": "2",
+       "at": 1.4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Share charge on contact",
+  "Like charges repel"
+ ],
+ "words": [],
+ "end": {
+  "title": "Done",
+  "say": [
+   {
+    "hi": "Ho gaya.",
+    "dev": "Ho gaya.",
+    "en": "Ho gaya."
+   },
+   {
+    "hi": "Parts chal gaye.",
+    "dev": "Parts chal gaye.",
+    "en": "Parts chal gaye."
+   }
+  ]
+ }
+}

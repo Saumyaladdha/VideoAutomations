@@ -1,0 +1,155 @@
+{
+ "subject": "Business Studies",
+ "slug": "business-studies",
+ "class": 12,
+ "source": "data/sme-cbq/raw/business-studies.md (page images: data/sme-cbq/pages/business-studies/p001.png to p004.png)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "Nature and Significance of Management"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-bst-nature-of-mgmt-01",
+   "chapter_n": 1,
+   "chapter": "Nature and Significance of Management",
+   "qno": "Q1",
+   "marks": 1,
+   "type": "MCQ (1 mark)",
+   "bank_tag": "PYQ: CBSE 2026, set 66/1/1 Q9",
+   "pattern": "situation-application",
+   "format": "mcq",
+   "why_picked": "The commonest 1-mark Business Studies item: a mini case with rupee figures where one word (effective against efficient) decides the option.",
+   "challenge": "A 1-mark copy whose two reasoning sentences are each far longer than one board line; the mark sits only on the answer line; the ₹ figures are clues, not a sum; case, reasoning and one ask must fit in about 100 seconds.",
+   "pages": [
+    1
+   ],
+   "question": {
+    "text": "'CARO Tech Solutions' aimed at development of a software system for the company's growing operations. The project was to be completed within six months with a budget of ₹ 12,00,000.\nThe software development team successfully completed its project on time by outsourcing a part of the project, leading to an additional expense of ₹ 2,00,000.\nFrom the following, identify whether the software development team is :",
+    "options": [
+     "(A) Efficient and Effective",
+     "(B) Efficient but not effective",
+     "(C) Effective but not efficient",
+     "(D) Neither efficient nor effective"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "**Effectiveness** means completing the given task (achieving the goal) on time. The team finished the software within six months, so it was **effective**."
+    },
+    {
+     "line": "**Efficiency** means doing the task at minimum cost, with the right use of resources. The team spent ₹ 2,00,000 more than the budget of ₹ 12,00,000, so it was **not efficient**."
+    },
+    {
+     "line": "**Answer:** (C) Effective but not efficient",
+     "mark": "1"
+    }
+   ],
+   "verified": "Python: budget ₹ 12,00,000 + extra ₹ 2,00,000 = ₹ 14,00,000 spent, which is more than the budget (16.7% over), so not efficient; finished within the six months, so effective: option (C). Same answer as the CBSE scheme in data/pyq-bank (business-studies-ch01-q001, 2026 Set 66/1/1). Question, options and answer compared word for word with the bank text and page 1. Marks on the answer line: 1."
+  },
+  {
+   "lesson_id": "c12-bst-nature-of-mgmt-02",
+   "chapter_n": 1,
+   "chapter": "Nature and Significance of Management",
+   "qno": "Q3",
+   "marks": 3,
+   "type": "Short answer (3 marks)",
+   "bank_tag": "PYQ: CBSE 2024, set 66/3/1 Q21",
+   "pattern": "identify-from-case",
+   "format": "case",
+   "why_picked": "The signature Business Studies question: a long story, 'quoting lines, identify and state'; identify-from-case is 31.5% of the past-year questions.",
+   "challenge": "Hard to show on purpose: a 159-word case as the question card on a phone, and three quotes of 13 to 22 words that the student must find in it and that must then sit inside the points; two quotes are cut with '...' and one joins two separate sentences, so it cannot be one tappable piece; the card scrolls away while the points are written.",
+   "pages": [
+    2
+   ],
+   "question": {
+    "source": {
+     "text": "Two ambitious friends, Sana and Mihir, having passion for creating innovative software applications, established a tech startup named 'Quick Solutions'. Their software was developed in such a way that it caters to the needs of all sections. Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs. They faced countless challenges from competing with large and well-established companies. But they learned from their mistakes and continuously improved their product. Slowly, their software gained recognition for its quality and uniqueness and the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise. Within two years, the customer base increased manifold. Now, Sana and Mihir decided to make additional capital investment and hired more employees. They invested in research and development and expanded their product line to meet emerging market demands. 'Quick Solutions' ultimately became the industry leader because of the tireless efforts of Sana and Mihir."
+    },
+    "text": "Quoting lines, identify and state the objectives of management discussed in the above case which 'Quick Solutions' seeks to achieve."
+   },
+   "model_answer": [
+    {
+     "line": "The case shows the three **organisational objectives** of management: survival, profit and growth."
+    },
+    {
+     "line": "**1) Survival:** \"Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs.\"\nManagement must earn enough revenue to cover costs so that the business continues to exist.",
+     "n": "1)",
+     "head": "Survival",
+     "quote": "Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs.",
+     "text": "Management must earn enough revenue to cover costs so that the business continues to exist.",
+     "mark": "1"
+    },
+    {
+     "line": "**2) Profit:** \"... the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise.\"\nProfit covers costs and risks and gives an incentive to carry on the business.",
+     "n": "2)",
+     "head": "Profit",
+     "quote": "... the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise.",
+     "text": "Profit covers costs and risks and gives an incentive to carry on the business.",
+     "mark": "1"
+    },
+    {
+     "line": "**3) Growth:** \"... decided to make additional capital investment and hired more employees ... expanded their product line ...\"\nGrowth (more capital, employees, products, customers) shows the long-term success of the business.",
+     "n": "3)",
+     "head": "Growth",
+     "quote": "... decided to make additional capital investment and hired more employees ... expanded their product line ...",
+     "text": "Growth (more capital, employees, products, customers) shows the long-term success of the business.",
+     "mark": "1"
+    }
+   ],
+   "verified": "Python: every quoted fragment (4 fragments in 3 quotes, split at '...') is word for word in the case, and the three quotes come in the order of the case. Survival, profit and growth are the three organisational objectives of NCERT; the CBSE scheme in data/pyq-bank (business-studies-ch01-q068, 2024 Set 66/3/1) names the same three. Marks 1 + 1 + 1 = 3. The opening line carries no mark."
+  },
+  {
+   "lesson_id": "c12-bst-nature-of-mgmt-03",
+   "chapter_n": 1,
+   "chapter": "Nature and Significance of Management",
+   "qno": "Q6",
+   "marks": 6,
+   "type": "Long answer (6 marks)",
+   "bank_tag": "PYQ: CBSE 2023, set 66/4/1 Q31(a)",
+   "pattern": "definition-or-statement",
+   "format": "points",
+   "why_picked": "The commonest pattern of the subject (definition-or-statement, 41.3%) at its longest: a pure recall answer of headed points.",
+   "challenge": "Hard to show on purpose: three headed points of 2 marks, each 57 to 66 words (heading, two or three sentences, an example or a closing line). One point is 326 to 403 characters, but a point block holds 200, so each must be split into a point and wrapped lines without losing the bank's words; about 185 words of writing with no case to hang asks on.",
+   "pages": [
+    3,
+    4
+   ],
+   "question": {
+    "text": "Explain the following characteristics of management :",
+    "parts": [
+     "(i) Management is a goal-oriented process",
+     "(ii) Management is a continuous process",
+     "(iii) Management is all pervasive"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "**(i) Management is a goal-oriented process:**\nAn organisation has a set of basic goals, which are the reason for its existence. Management unites the efforts of different individuals to achieve these goals. Its success is judged by how far the goals are achieved.\nExample: a company aiming to sell 5,000 heaters in winter plans, organises and directs all its efforts towards this target.",
+     "n": "(i)",
+     "head": "Management is a goal-oriented process",
+     "text": "An organisation has a set of basic goals, which are the reason for its existence. Management unites the efforts of different individuals to achieve these goals. Its success is judged by how far the goals are achieved.",
+     "then": "Example: a company aiming to sell 5,000 heaters in winter plans, organises and directs all its efforts towards this target.",
+     "mark": "2"
+    },
+    {
+     "line": "**(ii) Management is a continuous process:**\nManagement is a series of functions (planning, organising, staffing, directing and controlling) performed by all managers, again and again, as long as the organisation exists. A manager performs these functions simultaneously, not one after another and then stops.\nExample: a manager may plan next month's production in the morning, recruit staff in the afternoon and check today's output in the evening.",
+     "n": "(ii)",
+     "head": "Management is a continuous process",
+     "text": "Management is a series of functions (planning, organising, staffing, directing and controlling) performed by all managers, again and again, as long as the organisation exists. A manager performs these functions simultaneously, not one after another and then stops.",
+     "then": "Example: a manager may plan next month's production in the morning, recruit staff in the afternoon and check today's output in the evening.",
+     "mark": "2"
+    },
+    {
+     "line": "**(iii) Management is all pervasive:**\nThe activities of management are common to all organisations, whether economic, social or political, big or small, in any country. A school, a hospital, a political party and a business firm all need management.\nThe basic functions are the same everywhere; only the way they are carried out differs with culture and conditions.",
+     "n": "(iii)",
+     "head": "Management is all pervasive",
+     "text": "The activities of management are common to all organisations, whether economic, social or political, big or small, in any country. A school, a hospital, a political party and a business firm all need management.",
+     "then": "The basic functions are the same everywhere; only the way they are carried out differs with culture and conditions.",
+     "mark": "2"
+    }
+   ],
+   "verified": "Python: marks 2 + 2 + 2 = 6; the three headings are the question's own words, in its order; the five functions listed are planning, organising, staffing, directing, controlling. Each point was compared with the CBSE scheme in data/pyq-bank (business-studies-ch01-q118, 2023 Set 66/4/1): same ideas, 2 marks each. The figure 5,000 heaters is the bank's own example, written with an Indian comma."
+  }
+ ],
+ "notes": "No error of fact found in the three answers. Doubts: (1) the bank's header says questions not tagged PYQ are new, but all six are tagged PYQ; the year and set of each tag match data/pyq-bank. (2) Q3: the bank gives 1 mark per objective as a whole; the CBSE scheme splits it ½ for the quoted line + ½ for the statement, and quotes a different sentence for Profit ('Slowly, their software gained recognition … started making profits.'); both quotes are in the case. (3) Q1 adds 'on time' to the meaning of effectiveness; NCERT says 'doing the right task, completing activities and achieving goals'. (4) Q6 is three points of 2 marks, not six points of 1 mark. (5) 'Goregram' in Q5 is as CBSE printed it. (6) The bank prints amounts as '₹ 12,00,000' with a space after ₹; the playbook (written from notes) says no space. \"bank_tag\" is an extra key; pick.py does not carry it into question.json."
+}

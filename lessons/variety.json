@@ -1,0 +1,2889 @@
+{
+ "lessons": [
+  {
+   "id": "c10-electricity-parallel-01",
+   "class": 10,
+   "chapter": "Electricity",
+   "topic": "",
+   "title": "Three resistors in parallel",
+   "style": {
+    "hook": "trap",
+    "opening": "read-and-mark",
+    "skeleton": "explain-then-solve",
+    "exam": "student-orders",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s04",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s06",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s07",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s08",
+     "mcq",
+     "compute"
+    ],
+    [
+     "s09",
+     "circuit",
+     "build-it"
+    ],
+    [
+     "s10",
+     "order",
+     "order-the-copy"
+    ]
+   ],
+   "kinds": [
+    "circuit",
+    "mcq",
+    "order",
+    "pick",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 4,
+   "scenes": 10,
+   "parts": [
+    "Read",
+    "Think",
+    "Solve (a)",
+    "Solve (b)",
+    "Build it",
+    "Write in exam"
+   ],
+   "praise": [
+    [
+     "s04",
+     "Sahi pakda!"
+    ],
+    [
+     "s06",
+     "Bilkul!"
+    ],
+    [
+     "s07",
+     "Shabaash, dono"
+    ],
+    [
+     "s08",
+     "Bahut badhiya!"
+    ],
+    [
+     "s09",
+     "Wah, ammeter"
+    ],
+    [
+     "s10",
+     "Perfect, ye"
+    ]
+   ],
+   "bare_prompts": [
+    "s06"
+   ],
+   "made": 1797246805.4628282,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-prism-min-deviation-01",
+   "class": 12,
+   "chapter": "Ray Optics",
+   "topic": "",
+   "title": "Equilateral prism, i = e",
+   "style": {
+    "hook": "common-mistake",
+    "opening": "read-and-mark",
+    "skeleton": "explain-then-solve",
+    "exam": "sir-dictates",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s04",
+     "sort",
+     "given-or-asked"
+    ],
+    [
+     "s05",
+     "mcq",
+     "choose-formula"
+    ],
+    [
+     "s06",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s07",
+     "aim",
+     "explore-by-moving"
+    ]
+   ],
+   "kinds": [
+    "aim",
+    "bet",
+    "mcq",
+    "sort",
+    "tiles"
+   ],
+   "first_ask": 4,
+   "scenes": 8,
+   "parts": [
+    "Equilateral prism",
+    "See it",
+    "Solve",
+    "Check",
+    "Three exam lines"
+   ],
+   "praise": [
+    [
+     "s04",
+     "Shabaash!"
+    ],
+    [
+     "s05",
+     "Bilkul!"
+    ],
+    [
+     "s06",
+     "Bahut badhiya!"
+    ],
+    [
+     "s07",
+     "Haan, yahi!"
+    ]
+   ],
+   "bare_prompts": [
+    "s06"
+   ],
+   "made": 1797246805.463083,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-tir-bulb-tank-01",
+   "class": 12,
+   "chapter": "Ray Optics",
+   "topic": "total internal reflection",
+   "title": "Bulb under water: bright circle",
+   "style": {
+    "hook": "real-life",
+    "opening": "given-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "exam-tip"
+   },
+   "asks": [
+    [
+     "s03",
+     "slider",
+     "explore-by-moving"
+    ],
+    [
+     "s05",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s06",
+     "tiles",
+     "compute"
+    ]
+   ],
+   "kinds": [
+    "pick",
+    "slider",
+    "tiles"
+   ],
+   "first_ask": 3,
+   "scenes": 6,
+   "parts": [
+    "Given and To find",
+    "Why a circle",
+    "Find r",
+    "Find the area"
+   ],
+   "praise": [
+    [
+     "s03",
+     "Yahi to dekhna tha!"
+    ],
+    [
+     "s05",
+     "Sahi side chuni!"
+    ],
+    [
+     "s06",
+     "Kya baat hai!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797341815.8969684,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-lens-real-double-01",
+   "class": 12,
+   "chapter": "Ray Optics",
+   "topic": "lens formula and magnification",
+   "title": "Convex lens: real image, 2×",
+   "style": {
+    "hook": "examiner",
+    "opening": "given-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s02",
+     "estimate",
+     "estimate-first"
+    ],
+    [
+     "s03",
+     "mcq",
+     "units-or-sign"
+    ],
+    [
+     "s05",
+     "tiles",
+     "compute"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "estimate",
+    "mcq",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 6,
+   "parts": [
+    "Given and To find",
+    "The sign of m",
+    "Lens formula"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Theek hai,"
+    ],
+    [
+     "s03",
+     "Ekdum sahi!"
+    ],
+    [
+     "s05",
+     "Yahi to chahiye tha!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797341817.1044014,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-tir-three-liquids-01",
+   "class": 12,
+   "chapter": "Ray Optics",
+   "topic": "total internal reflection",
+   "title": "TIR: three liquid layers",
+   "style": {
+    "hook": "two-students",
+    "opening": "given-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s02",
+     "sort",
+     "why"
+    ],
+    [
+     "s04",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s05",
+     "two",
+     "compare-answers"
+    ]
+   ],
+   "kinds": [
+    "sort",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 2,
+   "scenes": 5,
+   "parts": [
+    "Given and To do",
+    "Part (a)",
+    "Part (b): the proof"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Wah, dono"
+    ],
+    [
+     "s04",
+     "Ye hui na baat!"
+    ],
+    [
+     "s05",
+     "Ekdum sahi!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797341828.4209201,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-bst-nature-of-mgmt-01",
+   "class": 12,
+   "chapter": "Nature and Significance of Management",
+   "topic": "effectiveness and efficiency",
+   "title": "Effective or efficient?",
+   "style": {
+    "hook": "speed",
+    "opening": "real-scene-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "exam-tip"
+   },
+   "asks": [
+    [
+     "s01",
+     "two",
+     "predict-then-see"
+    ],
+    [
+     "s03",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s04",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "catch",
+    "mcq",
+    "two"
+   ],
+   "first_ask": 1,
+   "scenes": 6,
+   "parts": [
+    "You are the manager",
+    "Efficient?",
+    "The bill",
+    "Your verdict"
+   ],
+   "praise": [
+    [
+     "s01",
+     "Achha guess!"
+    ],
+    [
+     "s03",
+     "Sahi pakda!"
+    ],
+    [
+     "s04",
+     "Perfect!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421256.7120838,
+   "subject": "business-studies"
+  },
+  {
+   "id": "c12-bst-nature-of-mgmt-02",
+   "class": 12,
+   "chapter": "Nature and Significance of Management",
+   "topic": "objectives of management",
+   "title": "Objectives in a startup case",
+   "style": {
+    "hook": "real-life",
+    "opening": "draw-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s03",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s04",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s05",
+     "tiles",
+     "next-step"
+    ],
+    [
+     "s06",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "mcq",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 3,
+   "scenes": 7,
+   "parts": [
+    "The case",
+    "Start the copy",
+    "Points 2 and 3"
+   ],
+   "praise": [
+    [
+     "s03",
+     "Sahi socha!"
+    ],
+    [
+     "s04",
+     "Ekdum sahi,"
+    ],
+    [
+     "s05",
+     "Ye hui na baat!"
+    ],
+    [
+     "s06",
+     "Kya baat hai!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421256.7128036,
+   "subject": "business-studies"
+  },
+  {
+   "id": "c12-bst-nature-of-mgmt-03",
+   "class": 12,
+   "chapter": "Nature and Significance of Management",
+   "topic": "characteristics of management",
+   "title": "Explain three characteristics",
+   "style": {
+    "hook": "trap",
+    "opening": "recall-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s04",
+     "mcq",
+     "why"
+    ],
+    [
+     "s06",
+     "order",
+     "order-the-copy"
+    ],
+    [
+     "s07",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s08",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s09",
+     "mcq",
+     "spot-the-slip"
+    ],
+    [
+     "s11",
+     "mcq",
+     "what-if"
+    ]
+   ],
+   "kinds": [
+    "lightning",
+    "mcq",
+    "order",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 11,
+   "parts": [
+    "Meera's team",
+    "Where the 2 marks sit",
+    "(i) Goal-oriented",
+    "(ii) Continuous",
+    "(iii) All pervasive"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Achha khela,"
+    ],
+    [
+     "s04",
+     "Bilkul!"
+    ],
+    [
+     "s06",
+     "Bahut khoob!"
+    ],
+    [
+     "s07",
+     "Ekdum sahi!"
+    ],
+    [
+     "s08",
+     "Shabaash!"
+    ],
+    [
+     "s09",
+     "Bahut badhiya!"
+    ],
+    [
+     "s11",
+     "Zabardast!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421256.713441,
+   "subject": "business-studies"
+  },
+  {
+   "id": "c12-math-integrals-01",
+   "class": 12,
+   "chapter": "Integrals",
+   "topic": "properties of definite integrals",
+   "title": "Is this integral really 3?",
+   "style": {
+    "hook": "examiner",
+    "opening": "wrong-answer-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s02",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s04",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s05",
+     "mcq",
+     "confidence-bet"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "mcq",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 2,
+   "scenes": 6,
+   "parts": [
+    "Riya's last minute",
+    "Riya or Aman?",
+    "The letter"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Aman sahi hai!"
+    ],
+    [
+     "s04",
+     "Bilkul!"
+    ],
+    [
+     "s05",
+     "Shabaash!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421291.7529612,
+   "subject": "maths"
+  },
+  {
+   "id": "c12-math-determinants-01",
+   "class": 12,
+   "chapter": "Determinants",
+   "topic": "inverse of a matrix by the adjoint",
+   "title": "Three bills, one matrix",
+   "style": {
+    "hook": "real-life",
+    "opening": "draw-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "estimate",
+     "estimate-first"
+    ],
+    [
+     "s03",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s07",
+     "mcq",
+     "units-or-sign"
+    ],
+    [
+     "s09",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s10",
+     "mcq",
+     "units-or-sign"
+    ]
+   ],
+   "kinds": [
+    "estimate",
+    "mcq",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 10,
+   "parts": [
+    "The three bills",
+    "Bills to AX = B",
+    "The value of |A|",
+    "Nine cofactors",
+    "Cofactors to adj A",
+    "The inverse and the sign of |A|"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Bahut paas,"
+    ],
+    [
+     "s03",
+     "Sahi row pakdi!"
+    ],
+    [
+     "s07",
+     "Sahi, aur"
+    ],
+    [
+     "s09",
+     "Sahi cell!"
+    ],
+    [
+     "s10",
+     "Perfect finish!"
+    ]
+   ],
+   "bare_prompts": [
+    "s07"
+   ],
+   "made": 1797421291.7539394,
+   "subject": "maths"
+  },
+  {
+   "id": "c12-math-vectors-01",
+   "class": 12,
+   "chapter": "Vector Algebra",
+   "topic": "section formula",
+   "title": "Section formula: R at 2:1",
+   "style": {
+    "hook": "predict",
+    "opening": "real-scene-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s02",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s04",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s07",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "examine",
+    "mcq"
+   ],
+   "first_ask": 2,
+   "scenes": 8,
+   "parts": [
+    "Which flag is R?",
+    "Checkpoint R"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Kabir jeet gaya!"
+    ],
+    [
+     "s04",
+     "Wah, sharp examiner!"
+    ],
+    [
+     "s07",
+     "Perfect!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421291.7544062,
+   "subject": "maths"
+  },
+  {
+   "id": "c12-bio-molecular-basis-01",
+   "class": 12,
+   "chapter": "Molecular Basis of Inheritance",
+   "topic": "dna replication: the replicating fork",
+   "title": "Replicating fork: A and R",
+   "style": {
+    "hook": "two-students",
+    "opening": "read-and-mark",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "next-topic-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s04",
+     "tiles",
+     "units-or-sign"
+    ],
+    [
+     "s05",
+     "mcq",
+     "confidence-bet"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "catch",
+    "mcq",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 7,
+   "parts": [
+    "Riya or Aman?",
+    "Check A and R on the fork",
+    "The reason and the option",
+    "Write the answer"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Yahi direction"
+    ],
+    [
+     "s04",
+     "Sahi pakda!"
+    ],
+    [
+     "s05",
+     "Perfect!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421362.360839,
+   "subject": "biology"
+  },
+  {
+   "id": "c12-bio-health-disease-01",
+   "class": 12,
+   "chapter": "Human Health and Disease",
+   "topic": "structure of an antibody molecule",
+   "title": "Antibody: name P, Q and R",
+   "style": {
+    "hook": "common-mistake",
+    "opening": "draw-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "exam-tip"
+   },
+   "asks": [
+    [
+     "s02",
+     "estimate",
+     "estimate-first"
+    ],
+    [
+     "s04",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s05",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s07",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "estimate",
+    "lightning",
+    "mcq",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 7,
+   "parts": [
+    "Your guess",
+    "(a) P and Q on the Y",
+    "(b) R on the Y",
+    "(b) Check your guess",
+    "(b) The cells"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Wah, chaar hi hain!"
+    ],
+    [
+     "s04",
+     "Sahi pehchana!"
+    ],
+    [
+     "s05",
+     "Dono chains"
+    ],
+    [
+     "s07",
+     "Shabaash, bilkul theek!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421362.3613873,
+   "subject": "biology"
+  },
+  {
+   "id": "c12-bio-inheritance-01",
+   "class": 12,
+   "chapter": "Principles of Inheritance and Variation",
+   "topic": "pedigree analysis",
+   "title": "Reading a thalassemia pedigree",
+   "style": {
+    "hook": "surprise",
+    "opening": "recall-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s02",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s04",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s05",
+     "pick",
+     "what-if"
+    ],
+    [
+     "s06",
+     "sort",
+     "next-step"
+    ],
+    [
+     "s07",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s08",
+     "mcq",
+     "confidence-bet"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "lightning",
+    "mcq",
+    "pick",
+    "sort",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 11,
+   "parts": [
+    "The case",
+    "True or false?",
+    "(a) Dominant or recessive?",
+    "(b) Autosomal or X-linked?",
+    "(c) Three genotypes",
+    "(c) Two chances",
+    "(c) Why 2/3"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Zabardast!"
+    ],
+    [
+     "s04",
+     "Bahut badhiya!"
+    ],
+    [
+     "s05",
+     "Bilkul!"
+    ],
+    [
+     "s06",
+     "Sahi sort kiya!"
+    ],
+    [
+     "s07",
+     "Ekdum sahi!"
+    ],
+    [
+     "s08",
+     "Shabaash!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421362.3617485,
+   "subject": "biology"
+  },
+  {
+   "id": "c12-acc-partnership-basics-01",
+   "class": 12,
+   "chapter": "Accounting for Partnership: Basic Concepts",
+   "topic": "charge and appropriation",
+   "title": "Partners' salary: which account?",
+   "style": {
+    "hook": "surprise",
+    "opening": "wrong-answer-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s03",
+     "sort",
+     "why"
+    ],
+    [
+     "s04",
+     "mcq",
+     "why"
+    ]
+   ],
+   "kinds": [
+    "examine",
+    "mcq",
+    "sort"
+   ],
+   "first_ask": 2,
+   "scenes": 6,
+   "parts": [
+    "Rohan's copy",
+    "Charge or appropriation?",
+    "Check A and Check R",
+    "Link and answer"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Badhiya, examiner!"
+    ],
+    [
+     "s03",
+     "Shabaash!"
+    ],
+    [
+     "s04",
+     "Sahi pakda!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421422.9012995,
+   "subject": "accountancy"
+  },
+  {
+   "id": "c12-acc-partnership-basics-02",
+   "class": 12,
+   "chapter": "Accounting for Partnership: Basic Concepts",
+   "topic": "interest on capital against profit",
+   "title": "Interest on capital vs profit",
+   "style": {
+    "hook": "two-students",
+    "opening": "given-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s02",
+     "mcq",
+     "what-if"
+    ],
+    [
+     "s04",
+     "pick",
+     "predict-then-see"
+    ],
+    [
+     "s05",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s07",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s09",
+     "mcq",
+     "choose-formula"
+    ],
+    [
+     "s10",
+     "lightning",
+     "quick-recall"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "lightning",
+    "mcq",
+    "pick",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 10,
+   "parts": [
+    "You keep the books",
+    "Due or allowed?",
+    "Interest or share?",
+    "A bigger profit",
+    "A year of loss"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Bilkul sahi!"
+    ],
+    [
+     "s04",
+     "Zabardast!"
+    ],
+    [
+     "s05",
+     "Kya baat hai!"
+    ],
+    [
+     "s07",
+     "Perfect, yahi"
+    ],
+    [
+     "s09",
+     "Ye hui na baat!"
+    ],
+    [
+     "s10",
+     "Wah!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421422.9018495,
+   "subject": "accountancy"
+  },
+  {
+   "id": "c12-acc-partnership-basics-03",
+   "class": 12,
+   "chapter": "Accounting for Partnership: Basic Concepts",
+   "topic": "appropriation account and capital accounts",
+   "title": "Two accounts, one hidden charge",
+   "style": {
+    "hook": "predict",
+    "opening": "predict-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "next-topic-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "mcq",
+     "estimate-first"
+    ],
+    [
+     "s03",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s04",
+     "mcq",
+     "compute"
+    ],
+    [
+     "s06",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s08",
+     "mcq",
+     "choose-formula"
+    ],
+    [
+     "s10",
+     "sort",
+     "given-or-asked"
+    ],
+    [
+     "s12",
+     "cell",
+     "where-in-grid"
+    ],
+    [
+     "s13",
+     "tiles",
+     "compute"
+    ]
+   ],
+   "kinds": [
+    "cell",
+    "mcq",
+    "sort",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 2,
+   "scenes": 14,
+   "parts": [
+    "The firm and its money",
+    "The loan comes first",
+    "Interest on capital and drawings",
+    "What is left to share",
+    "Appropriation Account",
+    "Partners' Capital Accounts"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Sahi andaza!"
+    ],
+    [
+     "s03",
+     "Wah, dono"
+    ],
+    [
+     "s04",
+     "Bilkul!"
+    ],
+    [
+     "s06",
+     "Hisaab pakka!"
+    ],
+    [
+     "s08",
+     "Sahi base!"
+    ],
+    [
+     "s10",
+     "Har item sahi box me!"
+    ],
+    [
+     "s12",
+     "Sahi cell!"
+    ],
+    [
+     "s13",
+     "Bahut badhiya!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421422.9023407,
+   "subject": "accountancy"
+  },
+  {
+   "id": "c12-phy-electric-charges-01",
+   "class": 12,
+   "chapter": "Electric Charges and Fields",
+   "topic": "electrostatic shielding",
+   "title": "Lightning and a closed car",
+   "style": {
+    "hook": "real-life",
+    "opening": "real-scene-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "exam-tip"
+   },
+   "asks": [
+    [
+     "s02",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s03",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s04",
+     "mcq",
+     "why"
+    ]
+   ],
+   "kinds": [
+    "catch",
+    "lightning",
+    "mcq"
+   ],
+   "first_ask": 2,
+   "scenes": 5,
+   "parts": [
+    "The storm",
+    "Check A: the card",
+    "Check R and the Link"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Bahut badhiya!"
+    ],
+    [
+     "s03",
+     "Sahi pakda!"
+    ],
+    [
+     "s04",
+     "Bilkul sahi!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421454.2049024,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-phy-dual-nature-01",
+   "class": 12,
+   "chapter": "Dual Nature of Radiation and Matter",
+   "topic": "photoelectric effect",
+   "title": "Street-light photocell",
+   "style": {
+    "hook": "trap",
+    "opening": "predict-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s02",
+     "pick",
+     "predict-then-see"
+    ],
+    [
+     "s04",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s05",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s06",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s07",
+     "tiles",
+     "what-if"
+    ],
+    [
+     "s08",
+     "mcq",
+     "what-if"
+    ]
+   ],
+   "kinds": [
+    "examine",
+    "mcq",
+    "pick",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 8,
+   "parts": [
+    "The street lamp",
+    "The case",
+    "(i) Threshold frequency",
+    "(ii) Slope of the graph",
+    "(iii) Brighter daylight",
+    "(iv) Only 700 nm light"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Sahi, halki"
+    ],
+    [
+     "s04",
+     "Shabaash, tumne"
+    ],
+    [
+     "s05",
+     "Sahi pakda,"
+    ],
+    [
+     "s06",
+     "Bilkul, h"
+    ],
+    [
+     "s07",
+     "Bilkul, nu"
+    ],
+    [
+     "s08",
+     "Ekdum sahi,"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421454.2058272,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-phy-moving-charges-01",
+   "class": 12,
+   "chapter": "Moving Charges and Magnetism",
+   "topic": "magnetic field on the axis of a circular loop",
+   "title": "Field on the axis of a loop",
+   "style": {
+    "hook": "two-students",
+    "opening": "wrong-answer-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s05",
+     "pick",
+     "predict-then-see"
+    ],
+    [
+     "s06",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s07",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s09",
+     "tiles",
+     "choose-formula"
+    ],
+    [
+     "s12",
+     "tiles",
+     "compute"
+    ]
+   ],
+   "kinds": [
+    "lightning",
+    "mcq",
+    "pick",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 2,
+   "scenes": 13,
+   "parts": [
+    "Riya or Aman?",
+    "(a) Field on the axis of a loop",
+    "(a) Which part survives?",
+    "(a) Add round the loop",
+    "(b) Coil of 100 turns",
+    "(b) Where B is one-eighth"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Bilkul, Aman"
+    ],
+    [
+     "s05",
+     "Wah, kya baat hai!"
+    ],
+    [
+     "s06",
+     "Yahi to!"
+    ],
+    [
+     "s07",
+     "Badhiya!"
+    ],
+    [
+     "s09",
+     "Shabaash!"
+    ],
+    [
+     "s12",
+     "Perfect!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421454.2065322,
+   "subject": "physics"
+  },
+  {
+   "id": "c12-chem-d-block-01",
+   "class": 12,
+   "chapter": "The d- and f-Block Elements",
+   "topic": "chromate and dichromate",
+   "title": "Yellow turned orange",
+   "style": {
+    "hook": "predict",
+    "opening": "predict-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s02",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s03",
+     "tiles",
+     "next-step"
+    ],
+    [
+     "s04",
+     "sort",
+     "why"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "mcq",
+    "sort",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 5,
+   "parts": [
+    "The mystery tube",
+    "Which bottle?"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Achha guess, acid!"
+    ],
+    [
+     "s03",
+     "Waah, H plus!"
+    ],
+    [
+     "s04",
+     "Bilkul, sirf"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421860.27397,
+   "subject": "chemistry"
+  },
+  {
+   "id": "c12-chem-carbonyl-01",
+   "class": 12,
+   "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+   "topic": "tests that identify a carbonyl compound",
+   "title": "Four clues name A, B and C",
+   "style": {
+    "hook": "surprise",
+    "opening": "recall-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "next-topic-link"
+   },
+   "asks": [
+    [
+     "s02a",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s03",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s05",
+     "order",
+     "order-the-copy"
+    ],
+    [
+     "s06",
+     "tiles",
+     "compute"
+    ]
+   ],
+   "kinds": [
+    "mcq",
+    "order",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 4,
+   "scenes": 9,
+   "parts": [
+    "Four tubes name A, B and C",
+    "Reaction 1 · 2,4-DNP test",
+    "Reaction 2 · the yellow precipitate",
+    "Reaction 3 · drastic oxidation"
+   ],
+   "praise": [
+    [
+     "s02a",
+     "Kya baat hai!"
+    ],
+    [
+     "s03",
+     "Ye hui na baat!"
+    ],
+    [
+     "s05",
+     "Bilkul sahi:"
+    ],
+    [
+     "s06",
+     "Shabaash!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421860.2749255,
+   "subject": "chemistry"
+  },
+  {
+   "id": "c12-chem-solutions-01",
+   "class": 12,
+   "chapter": "Solutions",
+   "topic": "van't hoff factor in colligative numericals",
+   "title": "Count the particles first",
+   "style": {
+    "hook": "common-mistake",
+    "opening": "wrong-answer-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "exam-tip"
+   },
+   "asks": [
+    [
+     "s01b",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s03",
+     "mcq",
+     "why"
+    ],
+    [
+     "s05",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s07",
+     "estimate",
+     "estimate-first"
+    ],
+    [
+     "s08",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s10",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "catch",
+    "estimate",
+    "examine",
+    "mcq",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 12,
+   "parts": [
+    "Three vessels, one copy",
+    "(i) Why close to 0.5?",
+    "(ii) Osmotic pressure",
+    "(iii) The formula of sulphur"
+   ],
+   "praise": [
+    [
+     "s01b",
+     "Zabardast, dono"
+    ],
+    [
+     "s03",
+     "Sahi pakda!"
+    ],
+    [
+     "s05",
+     "Ekdum sahi!"
+    ],
+    [
+     "s07",
+     "Bahut badhiya,"
+    ],
+    [
+     "s08",
+     "Shabaash, wahi words!"
+    ],
+    [
+     "s10",
+     "Wah, sahi line!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797421860.275928,
+   "subject": "chemistry"
+  },
+  {
+   "id": "c12-hist-peasants-zamindars-01",
+   "class": 12,
+   "chapter": "Peasants, Zamindars and the State",
+   "topic": "deserting the village as resistance",
+   "title": "Peasants who left the village",
+   "style": {
+    "hook": "real-life",
+    "opening": "real-scene-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s01b",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s02",
+     "mcq",
+     "why"
+    ],
+    [
+     "s03",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "mcq",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 4,
+   "parts": [
+    "Two checks"
+   ],
+   "praise": [
+    [
+     "s01b",
+     "Shaabaash, land"
+    ],
+    [
+     "s02",
+     "Kya baat"
+    ],
+    [
+     "s03",
+     "Bilkul theek,"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422280.2712965,
+   "subject": "history"
+  },
+  {
+   "id": "c12-hist-colonialism-countryside-01",
+   "class": 12,
+   "chapter": "Colonialism and the Countryside",
+   "topic": "deeds and the ryot's debt",
+   "title": "A deed of hire, 1873",
+   "style": {
+    "hook": "predict",
+    "opening": "draw-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s01b",
+     "pick",
+     "predict-then-see"
+    ],
+    [
+     "s02",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s03",
+     "catch",
+     "given-or-asked"
+    ],
+    [
+     "s04",
+     "mcq",
+     "compute"
+    ],
+    [
+     "s05",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s06",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "catch",
+    "examine",
+    "mcq",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 8,
+   "parts": [
+    "The deal",
+    "(5.1) The very same",
+    "(5.2) Two questions, one mark",
+    "(5.3) Source, then chapter",
+    "(5.3) The Bombay Deccan",
+    "(5.3) The ryots’ complaint"
+   ],
+   "praise": [
+    [
+     "s01b",
+     "Wah, pakad liya!"
+    ],
+    [
+     "s02",
+     "Bahut khoob,"
+    ],
+    [
+     "s03",
+     "Haan, yahi!"
+    ],
+    [
+     "s04",
+     "Zabardast, thereof"
+    ],
+    [
+     "s05",
+     "Ekdum sahi!"
+    ],
+    [
+     "s06",
+     "Kamaal!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422280.2720878,
+   "subject": "history"
+  },
+  {
+   "id": "c12-hist-kinship-caste-class-01",
+   "class": 12,
+   "chapter": "Kinship, Caste and Class",
+   "topic": "dharmasutras and dharmashastras: norms and practice",
+   "title": "Two views on the Dharmashastras",
+   "style": {
+    "hook": "trap",
+    "opening": "predict-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s01a",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s01b",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s03",
+     "sort",
+     "predict-then-see"
+    ],
+    [
+     "s05",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s06",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s09",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s11",
+     "mcq",
+     "compare-answers"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "catch",
+    "mcq",
+    "pick",
+    "sort",
+    "two"
+   ],
+   "first_ask": 2,
+   "scenes": 16,
+   "parts": [
+    "Two claims",
+    "One test",
+    "Second view: (I)–(IV)",
+    "The turn: (V)",
+    "First view: (VI)–(VIII)",
+    "Rule vs practice: (IX)–(XII)",
+    "Your own stand"
+   ],
+   "praise": [
+    [
+     "s01a",
+     "Achha guess,"
+    ],
+    [
+     "s01b",
+     "Ye hui na baat!"
+    ],
+    [
+     "s03",
+     "Bahut badhiya!"
+    ],
+    [
+     "s05",
+     "Yahi hai turn!"
+    ],
+    [
+     "s06",
+     "Wah, figure"
+    ],
+    [
+     "s09",
+     "Bilkul, tumne"
+    ],
+    [
+     "s11",
+     "Shabaash, tumne"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422280.2725194,
+   "subject": "history"
+  },
+  {
+   "id": "c12-geo-world-population-01",
+   "class": 12,
+   "chapter": "The World Population: Distribution, Density and Growth",
+   "topic": "demographic transition: reading the curve",
+   "title": "Country Z on the curve",
+   "style": {
+    "hook": "predict",
+    "opening": "predict-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "next-topic-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "estimate",
+     "estimate-first"
+    ],
+    [
+     "s03",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s04",
+     "pick",
+     "where-on-figure"
+    ]
+   ],
+   "kinds": [
+    "estimate",
+    "mcq",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 5,
+   "parts": [
+    "Meet Country Z",
+    "Find Country Z",
+    "The exam copy"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Badhiya guess!"
+    ],
+    [
+     "s03",
+     "Kamaal!"
+    ],
+    [
+     "s04",
+     "Wah!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422297.5243945,
+   "subject": "geography"
+  },
+  {
+   "id": "c12-geo-human-settlements-01",
+   "class": 12,
+   "chapter": "Human Settlements",
+   "topic": "trends of urbanisation: reading the table",
+   "title": "Towns fell, people rose",
+   "style": {
+    "hook": "trap",
+    "opening": "recall-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "exam-tip"
+   },
+   "asks": [
+    [
+     "s02",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s03",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s04",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s05",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s07",
+     "mcq",
+     "compare-answers"
+    ]
+   ],
+   "kinds": [
+    "catch",
+    "lightning",
+    "mcq",
+    "pick",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 7,
+   "parts": [
+    "4.1 Level of urbanisation",
+    "4.2 Rohan's 'so'",
+    "4.3 Trend and a reason"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Achha khela!"
+    ],
+    [
+     "s03",
+     "Sahi pehchana!"
+    ],
+    [
+     "s04",
+     "Zabardast, saal"
+    ],
+    [
+     "s05",
+     "Ye hui"
+    ],
+    [
+     "s07",
+     "Bahut khoob,"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422297.5249963,
+   "subject": "geography"
+  },
+  {
+   "id": "c12-geo-primary-activities-01",
+   "class": 12,
+   "chapter": "Primary Activities",
+   "topic": "nomadic herding and commercial livestock rearing",
+   "title": "Tenzin's sheep, Peter's ranch",
+   "style": {
+    "hook": "common-mistake",
+    "opening": "wrong-answer-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s02",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s03",
+     "mcq",
+     "choose-formula"
+    ],
+    [
+     "s04",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s06",
+     "sort",
+     "given-or-asked"
+    ],
+    [
+     "s07",
+     "cell",
+     "where-in-grid"
+    ],
+    [
+     "s08",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s09",
+     "tiles",
+     "compute"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "cell",
+    "examine",
+    "mcq",
+    "sort",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 11,
+   "parts": [
+    "Two cases, two types",
+    "Five bases, one row each",
+    "Main areas on the map",
+    "Five different bases"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Shabaash, examiner,"
+    ],
+    [
+     "s03",
+     "Sahi socha,"
+    ],
+    [
+     "s04",
+     "Kya baat"
+    ],
+    [
+     "s06",
+     "Kamaal kar"
+    ],
+    [
+     "s07",
+     "Bilkul theek!"
+    ],
+    [
+     "s08",
+     "Ekdum perfect,"
+    ],
+    [
+     "s09",
+     "Sahi pakda!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422297.5254445,
+   "subject": "geography"
+  },
+  {
+   "id": "c12-pol-bipolarity-01",
+   "class": 12,
+   "chapter": "The End of Bipolarity",
+   "topic": "chronology: 1917 to 1991",
+   "title": "Four events, oldest first",
+   "style": {
+    "hook": "predict",
+    "opening": "given-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "pick",
+     "where-on-figure"
+    ],
+    [
+     "s03",
+     "order",
+     "order-the-copy"
+    ],
+    [
+     "s04",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "mcq",
+    "order",
+    "pick"
+   ],
+   "first_ask": 2,
+   "scenes": 4,
+   "parts": [
+    "The curator’s wall",
+    "On the map",
+    "The hooks",
+    "The catalogue"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Sahi curator!"
+    ],
+    [
+     "s03",
+     "Bilkul sahi!"
+    ],
+    [
+     "s04",
+     "Zabardast!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422319.8058224,
+   "subject": "political-science"
+  },
+  {
+   "id": "c12-pol-bipolarity-02",
+   "class": 12,
+   "chapter": "The End of Bipolarity",
+   "topic": "shock therapy",
+   "title": "Shock Therapy: the best way?",
+   "style": {
+    "hook": "surprise",
+    "opening": "real-scene-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s02",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s04",
+     "mcq",
+     "why"
+    ],
+    [
+     "s05",
+     "tiles",
+     "estimate-first"
+    ],
+    [
+     "s06",
+     "lightning",
+     "quick-recall"
+    ]
+   ],
+   "kinds": [
+    "lightning",
+    "mcq",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 3,
+   "scenes": 7,
+   "parts": [
+    "Where, and when",
+    "Best way, or not?",
+    "The verdict line",
+    "One reason for each mark"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Sahi faisla!"
+    ],
+    [
+     "s04",
+     "Bahut khoob!"
+    ],
+    [
+     "s05",
+     "Sahi proof!"
+    ],
+    [
+     "s06",
+     "Shabaash, plan"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422319.807186,
+   "subject": "political-science"
+  },
+  {
+   "id": "c12-pol-bipolarity-03",
+   "class": 12,
+   "chapter": "The End of Bipolarity",
+   "topic": "india and russia after 1991",
+   "title": "India and Russia: three reasons",
+   "style": {
+    "hook": "two-students",
+    "opening": "predict-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "next-topic-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s03",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s05",
+     "pick",
+     "predict-then-see"
+    ],
+    [
+     "s06",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s07",
+     "tiles",
+     "next-step"
+    ],
+    [
+     "s08",
+     "mcq",
+     "next-step"
+    ],
+    [
+     "s09",
+     "sort",
+     "predict-then-see"
+    ],
+    [
+     "s10",
+     "tiles",
+     "what-if"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "catch",
+    "examine",
+    "mcq",
+    "pick",
+    "sort",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 10,
+   "parts": [
+    "Which facts count?",
+    "Reason 1: what both want",
+    "Reason 2: the agreements",
+    "Reason 3: who gains what?"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Kya baat hai!"
+    ],
+    [
+     "s03",
+     "Bilkul sahi pakda!"
+    ],
+    [
+     "s05",
+     "Wah!"
+    ],
+    [
+     "s06",
+     "Kya examiner ho!"
+    ],
+    [
+     "s07",
+     "Ekdum sahi!"
+    ],
+    [
+     "s08",
+     "Ye hui na baat!"
+    ],
+    [
+     "s09",
+     "Shabaash!"
+    ],
+    [
+     "s10",
+     "Sahi jawab!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422319.8081908,
+   "subject": "political-science"
+  },
+  {
+   "id": "c12-eco-national-income-01",
+   "class": 12,
+   "chapter": "National Income and Related Aggregates",
+   "topic": "consumer durables and capital goods",
+   "title": "Cars, fridges: durable or not?",
+   "style": {
+    "hook": "trap",
+    "opening": "recall-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "recap-trap"
+   },
+   "asks": [
+    [
+     "s02",
+     "lightning",
+     "quick-recall"
+    ],
+    [
+     "s03",
+     "mcq",
+     "why"
+    ],
+    [
+     "s04",
+     "cell",
+     "where-in-grid"
+    ]
+   ],
+   "kinds": [
+    "cell",
+    "lightning",
+    "mcq"
+   ],
+   "first_ask": 2,
+   "scenes": 4,
+   "parts": [
+    "Durable or not?",
+    "R on its own"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Yaad rakho,"
+    ],
+    [
+     "s03",
+     "Sahi pakda!"
+    ],
+    [
+     "s04",
+     "Sahi, R"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422592.5860999,
+   "subject": "economics"
+  },
+  {
+   "id": "c12-eco-national-income-02",
+   "class": 12,
+   "chapter": "National Income and Related Aggregates",
+   "topic": "value added method: two firms",
+   "title": "Two firms, equal GVA",
+   "style": {
+    "hook": "common-mistake",
+    "opening": "wrong-answer-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "real-life-link"
+   },
+   "asks": [
+    [
+     "s02",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s03",
+     "sort",
+     "given-or-asked"
+    ],
+    [
+     "s06",
+     "mcq",
+     "choose-formula"
+    ],
+    [
+     "s07",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s08",
+     "mcq",
+     "next-step"
+    ]
+   ],
+   "kinds": [
+    "examine",
+    "mcq",
+    "sort",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 8,
+   "parts": [
+    "Kunal's copy",
+    "Who sells to whom",
+    "Across to firm X",
+    "Sold at home"
+   ],
+   "praise": [
+    [
+     "s02",
+     "Wah, examiner"
+    ],
+    [
+     "s03",
+     "Perfect, saare"
+    ],
+    [
+     "s06",
+     "Bahut khoob,"
+    ],
+    [
+     "s07",
+     "Zabardast, dono"
+    ],
+    [
+     "s08",
+     "Sahi socha!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422592.5868049,
+   "subject": "economics"
+  },
+  {
+   "id": "c12-eco-national-income-03",
+   "class": 12,
+   "chapter": "National Income and Related Aggregates",
+   "topic": "expenditure method precautions; gdp as an index of welfare",
+   "title": "Higher GDP, more per head?",
+   "style": {
+    "hook": "real-life",
+    "opening": "real-scene-first",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s03",
+     "mcq",
+     "predict-then-see"
+    ],
+    [
+     "s04",
+     "tiles",
+     "why"
+    ],
+    [
+     "s05",
+     "catch",
+     "trap-word"
+    ],
+    [
+     "s06",
+     "two",
+     "compare-answers"
+    ],
+    [
+     "s07",
+     "tiles",
+     "what-if"
+    ],
+    [
+     "s08",
+     "mcq",
+     "confidence-bet"
+    ],
+    [
+     "s09",
+     "lightning",
+     "quick-recall"
+    ]
+   ],
+   "kinds": [
+    "bet",
+    "catch",
+    "lightning",
+    "mcq",
+    "tiles",
+    "two"
+   ],
+   "first_ask": 3,
+   "scenes": 9,
+   "parts": [
+    "You, the officer",
+    "(i) What the method leaves out",
+    "(ii) Defend or refute?",
+    "(ii) Reason 1: more people",
+    "(ii) Reason 2: who gets it"
+   ],
+   "praise": [
+    [
+     "s03",
+     "Bilkul sahi pakda!"
+    ],
+    [
+     "s04",
+     "Ekdum sahi!"
+    ],
+    [
+     "s05",
+     "Sahi pakda, always!"
+    ],
+    [
+     "s06",
+     "Shabaash, dono"
+    ],
+    [
+     "s07",
+     "Wah, sahi socha!"
+    ],
+    [
+     "s08",
+     "Bahut badhiya,"
+    ],
+    [
+     "s09",
+     "Badhiya!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797422592.5874674,
+   "subject": "economics"
+  }
+ ],
+ "counts": {
+  "hook": {
+   "trap": 6,
+   "common-mistake": 5,
+   "real-life": 6,
+   "examiner": 2,
+   "two-students": 5,
+   "speed": 1,
+   "predict": 6,
+   "surprise": 4
+  },
+  "opening": {
+   "read-and-mark": 3,
+   "given-first": 5,
+   "real-scene-first": 6,
+   "draw-first": 4,
+   "recall-first": 5,
+   "wrong-answer-first": 6,
+   "predict-first": 6
+  },
+  "skeleton": {
+   "explain-then-solve": 2,
+   "exam-copy": 33
+  },
+  "exam": {
+   "student-orders": 1,
+   "sir-dictates": 1,
+   "copy-on-board": 33
+  },
+  "ending": {
+   "what-if-challenge": 8,
+   "real-life-link": 8,
+   "exam-tip": 6,
+   "recap-trap": 8,
+   "next-topic-link": 5
+  },
+  "devices": {
+   "order-the-copy": 4,
+   "where-on-figure": 11,
+   "build-it": 1,
+   "compare-answers": 11,
+   "compute": 16,
+   "given-or-asked": 5,
+   "choose-formula": 6,
+   "explore-by-moving": 2,
+   "estimate-first": 7,
+   "units-or-sign": 3,
+   "why": 10,
+   "predict-then-see": 8,
+   "next-step": 20,
+   "trap-word": 8,
+   "confidence-bet": 10,
+   "what-if": 6,
+   "spot-the-slip": 1,
+   "quick-recall": 10,
+   "be-the-examiner": 8,
+   "where-in-grid": 3
+  },
+  "kinds": {
+   "circuit": 1,
+   "mcq": 33,
+   "order": 4,
+   "pick": 16,
+   "tiles": 22,
+   "two": 11,
+   "aim": 1,
+   "bet": 13,
+   "sort": 10,
+   "slider": 1,
+   "estimate": 5,
+   "catch": 9,
+   "lightning": 10,
+   "examine": 8,
+   "cell": 3
+  },
+  "praise": {
+   "Sahi pakda!": 8,
+   "Bilkul!": 6,
+   "Shabaash, dono": 2,
+   "Bahut badhiya!": 7,
+   "Wah, ammeter": 1,
+   "Perfect, ye": 1,
+   "Shabaash!": 8,
+   "Haan, yahi!": 2,
+   "Yahi to dekhna tha!": 1,
+   "Sahi side chuni!": 1,
+   "Kya baat hai!": 5,
+   "Theek hai,": 1,
+   "Ekdum sahi!": 8,
+   "Yahi to chahiye tha!": 1,
+   "Wah, dono": 2,
+   "Ye hui na baat!": 6,
+   "Achha guess!": 1,
+   "Perfect!": 4,
+   "Sahi socha!": 2,
+   "Ekdum sahi,": 2,
+   "Achha khela,": 1,
+   "Bahut khoob!": 2,
+   "Zabardast!": 4,
+   "Aman sahi hai!": 1,
+   "Bahut paas,": 1,
+   "Sahi row pakdi!": 1,
+   "Sahi, aur": 1,
+   "Sahi cell!": 2,
+   "Perfect finish!": 1,
+   "Kabir jeet gaya!": 1,
+   "Wah, sharp examiner!": 1,
+   "Yahi direction": 1,
+   "Wah, chaar hi hain!": 1,
+   "Sahi pehchana!": 2,
+   "Dono chains": 1,
+   "Shabaash, bilkul theek!": 1,
+   "Sahi sort kiya!": 1,
+   "Badhiya, examiner!": 1,
+   "Bilkul sahi!": 3,
+   "Perfect, yahi": 1,
+   "Wah!": 3,
+   "Sahi andaza!": 1,
+   "Hisaab pakka!": 1,
+   "Sahi base!": 1,
+   "Har item sahi box me!": 1,
+   "Sahi, halki": 1,
+   "Shabaash, tumne": 2,
+   "Sahi pakda,": 1,
+   "Bilkul, h": 1,
+   "Bilkul, nu": 1,
+   "Bilkul, Aman": 1,
+   "Wah, kya baat hai!": 1,
+   "Yahi to!": 1,
+   "Badhiya!": 2,
+   "Achha guess, acid!": 1,
+   "Waah, H plus!": 1,
+   "Bilkul, sirf": 1,
+   "Bilkul sahi:": 1,
+   "Zabardast, dono": 2,
+   "Bahut badhiya,": 2,
+   "Shabaash, wahi words!": 1,
+   "Wah, sahi line!": 1,
+   "Shaabaash, land": 1,
+   "Kya baat": 2,
+   "Bilkul theek,": 1,
+   "Wah, pakad liya!": 1,
+   "Bahut khoob,": 3,
+   "Zabardast, thereof": 1,
+   "Kamaal!": 2,
+   "Achha guess,": 1,
+   "Yahi hai turn!": 1,
+   "Wah, figure": 1,
+   "Bilkul, tumne": 1,
+   "Badhiya guess!": 1,
+   "Achha khela!": 1,
+   "Zabardast, saal": 1,
+   "Ye hui": 1,
+   "Shabaash, examiner,": 1,
+   "Sahi socha,": 1,
+   "Kamaal kar": 1,
+   "Bilkul theek!": 1,
+   "Ekdum perfect,": 1,
+   "Sahi curator!": 1,
+   "Sahi faisla!": 1,
+   "Sahi proof!": 1,
+   "Shabaash, plan": 1,
+   "Bilkul sahi pakda!": 2,
+   "Kya examiner ho!": 1,
+   "Sahi jawab!": 1,
+   "Yaad rakho,": 1,
+   "Sahi, R": 1,
+   "Wah, examiner": 1,
+   "Perfect, saare": 1,
+   "Sahi pakda, always!": 1,
+   "Wah, sahi socha!": 1
+  }
+ }
+}

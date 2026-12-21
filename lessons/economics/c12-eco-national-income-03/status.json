@@ -1,0 +1,37 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:33:12",
+  "note": "economics.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:21",
+  "note": "0 errors, 0 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:20:59",
+  "note": "2 peers, 0 errors, 5 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:55",
+  "note": "38 clips, 66 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:23:17",
+  "note": "38 of 38 clips, 518 s"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:08:01",
+  "note": "5:37.40 · 19.5 MB · 19 voice clips · 9 answers · 1 warnings (see c12-eco-national-income-03.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:11:07",
+  "note": "0 errors, 2 warnings"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "lesson": "c12-geo-primary-activities-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "examine"
+  ],
+  [
+   "s03",
+   "mcq"
+  ],
+  [
+   "s04",
+   "mcq"
+  ],
+  [
+   "s06",
+   "sort"
+  ],
+  [
+   "s07",
+   "cell"
+  ],
+  [
+   "s08",
+   "mcq"
+  ],
+  [
+   "s09",
+   "tiles"
+  ]
+ ],
+ "pattern": "T A:examine A:mcq A:mcq T T A:sort A:cell A:mcq T A:tiles",
+ "speech_minutes": 8.4,
+ "clips": 40
+}

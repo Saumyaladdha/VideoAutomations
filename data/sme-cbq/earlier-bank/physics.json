@@ -1,0 +1,2363 @@
+{
+ "source": "physics-cbq.txt",
+ "subject": "Physics",
+ "class": "12",
+ "questions": [
+  {
+   "id_hint": "c12-ch01-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electric Charges and Fields",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A point charge q placed at the centre of a closed cube gives a flux q/ε₀ through it. The same charge is now moved to one corner of the cube. The flux through the cube becomes:  \n(A) q/ε₀  \n(B) q/6ε₀  \n(C) q/8ε₀  \n(D) q/24ε₀",
+   "options": [
+    [
+     "A",
+     "q/ε₀"
+    ],
+    [
+     "B",
+     "q/6ε₀"
+    ],
+    [
+     "C",
+     "q/8ε₀"
+    ],
+    [
+     "D",
+     "q/24ε₀"
+    ]
+   ],
+   "teacher_solution": "By Gauss's law, the total flux coming out of a point charge q is\n\ntotal=q0\n\nWhen q sits at a corner, 8 identical cubes meet at that corner and together enclose it completely. By symmetry, each cube receives an equal share of the flux.\n\nFlux through our cube:\n\nΦ=18q0\n\nΦ=q80\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch01-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electric Charges and Fields",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** A person sitting inside a closed car is safe if lightning strikes the car.  \n**Reason (R):** The electrostatic field inside a closed conducting shell is zero.",
+   "options": [],
+   "teacher_solution": "**Check A:** The metal body of the car is a closed conducting shell. The charge of the lightning flows over its outer surface to the ground and does not enter the inside. So A is true.\n\n**Check R:** For a closed conducting shell with no charge inside, the field everywhere inside is zero (electrostatic shielding). So R is true.\n\n**Link:** The person is safe exactly because the field inside the shell is zero. So R correctly explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch01-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electric Charges and Fields",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "Two identical small conducting spheres carry charges +8 µC and −2 µC and are 30 cm apart. They are touched together and put back at the same separation. Find the force between them before and after contact, and state how its nature changes.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nq1=+8 μC=8×10-6 C\n\nq2=-2 μC=-2×10-6 C\n\nr=30 cm=0.3 m\n\n**Formula used (Coulomb's law):**\n\nF=140|q1q2|r2, 140=9×109 N m2 C-2\n\n**Force before contact:**\n\n|  |  |\n| :-: | :-: |\n| F1=9×109×8×10-6×2×10-6(0.3)2 |   |\n| F1=0.1440.09 |   |\n| F1=1.6 N (attractive) | \\\\\\[½\\\\\\] |\n\n**Charge after contact:** identical spheres share the total charge equally.\n\n|  |  |\n| :-: | :-: |\n| q'=q1+q22=8+(-2)2 |   |\n| q'=+3 μC on each sphere | \\\\\\[½\\\\\\] |\n\n**Force after contact:**\n\n|  |  |\n| :-: | :-: |\n| F2=9×109×(3×10-6)2(0.3)2 |   |\n| F2=0.0810.09 |   |\n| F2=0.9 N (repulsive) | \\\\\\[½\\\\\\] |\n\n**Conclusion:** The force decreases from 1.6 N to 0.9 N (F₂ : F₁ = 9 : 16), and it changes from **attractive to repulsive** because both spheres now carry positive charge. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch01-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electric Charges and Fields",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A water molecule has a dipole moment of 6.2 × 10⁻³⁰ C m. It is placed in a uniform electric field of 2 × 10⁵ N/C.  \n(a) Find the maximum torque on it.  \n(b) Find the work needed to turn it from stable to unstable equilibrium.  \n(c) Explain why the molecule does not move along the field even though it rotates.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\np=6.2×10-30 C m\n\nE=2×105 N C-1\n\n**(a) Maximum torque**\n\n**Formula used:**\n\n\\=pEsin\n\nThe torque is maximum when θ = 90° (sin θ = 1):\n\n|  |  |\n| :-: | :-: |\n| max=pE |   |\n| max=6.2×10-30×2×105 |   |\n| max=1.24×10-24 N m | \\\\\\[1\\\\\\] |\n\n**(b) Work from stable to unstable equilibrium**\n\n**Formula used:**\n\nW=pE(cos1-cos2)\n\nStable equilibrium: θ₁ = 0°. Unstable equilibrium: θ₂ = 180°.\n\n|  |  |\n| :-: | :-: |\n| W=pE(cos0°-cos180°) |   |\n| W=pE\\\\\\[1-(-1)\\\\\\]=2pE |   |\n| W=2×1.24×10-24 |   |\n| W=2.48×10-24 J | \\\\\\[1\\\\\\] |\n\n**(c) Why there is no translation**\n\nIn a uniform field the charges +q and −q feel forces +qE and −qE. These are equal and opposite, so the net force is zero and the dipole does not move along the field. \\[½\\]  \nThe two forces act along different lines, so they form a couple, which only rotates the dipole towards the field direction. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch01-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electric Charges and Fields",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nIn a Millikan-type experiment, a tiny oil drop of mass 3.2 × 10⁻¹⁵ kg is held at rest between two horizontal plates. The upper plate is positive, and the uniform field between the plates is 1 × 10⁵ N/C. Take g = 10 m/s² and e = 1.6 × 10⁻¹⁹ C.\n\n(i) The magnitude of the charge on the drop is:  \n(A) 1.6 × 10⁻¹⁹ C      (B) 3.2 × 10⁻¹⁹ C      (C) 6.4 × 10⁻¹⁹ C      (D) 3.2 × 10⁻²⁰ C\n\n(ii) The drop carries:  \n(A) 2 excess protons      (B) 2 excess electrons      (C) 1 excess electron      (D) 4 excess electrons\n\n(iii) If the field is suddenly doubled, the drop:  \n(A) stays at rest      (B) falls with acceleration g      (C) rises with acceleration g      (D) rises with acceleration 2g\n\n(iv) The experiment shows that the charge on a drop is always an integral multiple of e. This property is called:  \n(A) conservation of charge      (B) additivity of charge      (C) quantisation of charge      (D) electrostatic induction",
+   "options": [
+    [
+     "A",
+     "1.6 × 10⁻¹⁹ C      (B) 3.2 × 10⁻¹⁹ C      (C) 6.4 × 10⁻¹⁹ C      (D) 3.2 × 10⁻²⁰ C"
+    ],
+    [
+     "A",
+     "2 excess protons      (B) 2 excess electrons      (C) 1 excess electron      (D) 4 excess electrons"
+    ],
+    [
+     "A",
+     "stays at rest      (B) falls with acceleration g      (C) rises with acceleration g      (D) rises with acceleration 2g"
+    ],
+    [
+     "A",
+     "conservation of charge      (B) additivity of charge      (C) quantisation of charge      (D) electrostatic induction"
+    ]
+   ],
+   "teacher_solution": "**(i)** The drop is at rest, so the electric force balances its weight:\n\nqE=mg\n\nq=mgE=3.2×10-15×101×105\n\nq=3.2×10-19 C\n\n**Answer: (B)** \\[1\\]\n\n**(ii)** Number of excess charges:\n\nn=qe=3.2×10-191.6×10-19=2\n\nThe upper plate is positive, so E points downward. The electric force must point upward to balance gravity, i.e. opposite to E. Hence the charge is negative: 2 excess electrons.\n\n**Answer: (B)** \\[1\\]\n\n**(iii)** When the field is doubled:\n\nFe=q(2E)=2mg (upward)\n\nFnet=2mg-mg=mg (upward)\n\na=Fnetm=g (upward)\n\n**Answer: (C)** \\[1\\]\n\n**(iv)** Charge always appears as q = ne, where n is an integer. This is quantisation of charge.\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch01-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electric Charges and Fields",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) State Gauss's law. Use it to find the electric field due to a thin, infinite plane sheet of uniform surface charge density σ. (3)  \n(b) Two large, thin parallel plates A (left) and B (right) carry surface charge densities +2σ and −σ, where σ = 8.85 × 10⁻¹⁰ C/m². Find the magnitude and direction of the electric field to the left of A, between the plates and to the right of B. (2)",
+   "options": [],
+   "teacher_solution": "**(a) Gauss's law:** The total electric flux through any closed surface is equal to 1/ε₀ times the net charge enclosed by that surface. \\[½\\]\n\n∮EdA=qenc0\n\n**Gaussian surface:** Take a cylinder of cross-section area A, with its axis perpendicular to the sheet and extending equally on both sides of it. \\[½\\]\n\n**Flux through the cylinder:** By symmetry, E is perpendicular to the sheet and points away from it on both sides.  \nCurved surface: E ⊥ dA, so its flux is zero.  \nEach flat face: E ∥ dA, so the flux through each is EA.\n\n|  |  |\n| :-: | :-: |\n| Φ=EA+EA+0=2EA | \\\\\\[1\\\\\\] |\n\n**Charge enclosed:**\n\nqenc=σA\n\n**Apply Gauss's law:**\n\n|  |  |\n| :-: | :-: |\n| 2EA=σA0 | \\\\\\[½\\\\\\] |\n| E=20 | \\\\\\[½\\\\\\] |\n\nThe field does not depend on the distance from the sheet. It points away from the sheet when σ is positive.\n\n**(b) Field of two plates**\n\n**Given:**\n\nA=+2, B=-\n\n\\=8.85×10-10 C m-2, 0=8.85×10-12 C2 N-1 m-2\n\n**Formula used:** field of a single sheet\n\nE=||20\n\n**Field of each plate:**\n\n|  |  |\n| :-: | :-: |\n| 0=8.85×10-108.85×10-12=100 N C-1 |   |\n| EA=220=100 N C-1 (away from A) |   |\n| EB=20=50 N C-1 (towards B) | \\\\\\[½\\\\\\] |\n\n**Add the fields in each region (take right as positive):**\n\n|  |  |\n| :-: | :-: |\n| Left of A: E=-100+50=-50 |   |\n| EI=50 N C-1, towards the left | \\\\\\[½\\\\\\] |\n| Between A and B: E=+100+50 |   |\n| EII=150 N C-1, from A to B | \\\\\\[½\\\\\\] |\n| Right of B: E=+100-50 |   |\n| EIII=50 N C-1, towards the right | \\\\\\[½\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch02-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electrostatic Potential and Capacitance",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A parallel plate capacitor is charged by a battery and then disconnected. A dielectric slab of dielectric constant K is now pushed in to fill the gap completely. Which statement is correct?  \n(A) The charge on the plates becomes K times.  \n(B) The potential difference between the plates becomes K times.  \n(C) The energy stored becomes 1/K times.  \n(D) The capacitance becomes 1/K times.",
+   "options": [
+    [
+     "A",
+     "The charge on the plates becomes K times."
+    ],
+    [
+     "B",
+     "The potential difference between the plates becomes K times."
+    ],
+    [
+     "C",
+     "The energy stored becomes 1/K times."
+    ],
+    [
+     "D",
+     "The capacitance becomes 1/K times."
+    ]
+   ],
+   "teacher_solution": "The battery is disconnected, so the charge Q has nowhere to go: Q stays constant.\n\nFilling the gap with a dielectric multiplies the capacitance by K:\n\nC'=KC\n\nNew potential difference:\n\nV'=QC'=QKC=VK\n\nNew energy stored:\n\nU'=Q22C'=Q22KC=UK\n\n**Check the options:** Q is unchanged, so (A) is wrong; V decreases, so (B) is wrong; C increases, so (D) is wrong. Only (C) is correct.\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch02-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electrostatic Potential and Capacitance",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** Two equipotential surfaces can never intersect.  \n**Reason (R):** At a point of intersection the electric field would have two different directions, which is not possible.",
+   "options": [],
+   "teacher_solution": "The electric field at any point is perpendicular to the equipotential surface through that point.\n\nIf two equipotential surfaces crossed, the crossing point would have two different normals, so the field there would have two directions. A field has only one direction at a point, so this is impossible. Hence A is true.\n\nR states exactly this reason, so R is true and explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch02-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electrostatic Potential and Capacitance",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "A 4 µF capacitor is charged to 200 V and disconnected from the battery. It is then joined in parallel to an identical uncharged capacitor. Find the energy lost and state where it goes.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nC1=C2=4 μF=4×10-6 F\n\nV1=200 V, V2=0\n\n**Formula used:**\n\nU=12CV2, Vcommon=C1V1+C2V2C1+C2\n\n**Initial energy:**\n\n|  |  |\n| :-: | :-: |\n| U1=12×4×10-6×(200)2 |   |\n| U1=0.08 J | \\\\\\[½\\\\\\] |\n\n**Common potential (charge is conserved):**\n\n|  |  |\n| :-: | :-: |\n| V=4×10-6×200+08×10-6 |   |\n| V=100 V | \\\\\\[½\\\\\\] |\n\n**Final energy and loss:**\n\n|  |  |\n| :-: | :-: |\n| U2=12×8×10-6×(100)2=0.04 J |   |\n| U=U1-U2=0.08-0.04 |   |\n| U=0.04 J | \\\\\\[½\\\\\\] |\n\nThis energy is lost as heat in the connecting wires (Joule heating) and as electromagnetic radiation while charge flows between the capacitors. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch02-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electrostatic Potential and Capacitance",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A technician has many identical capacitors of 2 µF, each able to withstand at most 250 V. The circuit needs a 3 µF capacitor that can work across 1000 V. Suggest the arrangement using the fewest capacitors and draw it.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nC=2 μF, Vmax=250 V (each)\n\nCeq=3 μF, V=1000 V\n\n**Capacitors in series in one row:** the 1000 V must be shared so that no capacitor gets more than 250 V.\n\n|  |  |\n| :-: | :-: |\n| n=VVmax=1000250=4 | \\\\\\[1\\\\\\] |\n\n**Capacitance of one row (identical capacitors in series):**\n\n|  |  |\n| :-: | :-: |\n| Crow=Cn=24=0.5 μF | \\\\\\[1\\\\\\] |\n\n**Rows needed in parallel:**\n\n|  |  |\n| :-: | :-: |\n| m=CeqCrow=30.5=6 |   |\n| N=mn=6×4 |   |\n| N=24 capacitors: 6 parallel rows of 4 in series | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 3,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch02-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electrostatic Potential and Capacitance",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nA defibrillator restarts a heart by sending a short, strong current pulse through the chest. Its main part is a 70 µF capacitor charged to 5000 V. When the paddles touch the patient, the capacitor discharges in about 2 ms.\n\n(i) The energy stored in the capacitor is:  \n(A) 175 J      (B) 350 J      (C) 875 J      (D) 1750 J\n\n(ii) The charge on the capacitor is:  \n(A) 0.035 C      (B) 0.35 C      (C) 3.5 C      (D) 0.0035 C\n\n(iii) The average power delivered during the 2 ms discharge is about:  \n(A) 4.4 kW      (B) 44 kW      (C) 438 kW      (D) 4.4 MW\n\n(iv) To store more energy at the same 5000 V without changing the plate size, the designer should:  \n(A) increase the plate separation      (B) fill the gap with a material of higher dielectric constant      (C) reduce the plate area      (D) remove the dielectric",
+   "options": [
+    [
+     "A",
+     "175 J      (B) 350 J      (C) 875 J      (D) 1750 J"
+    ],
+    [
+     "A",
+     "0.035 C      (B) 0.35 C      (C) 3.5 C      (D) 0.0035 C"
+    ],
+    [
+     "A",
+     "4.4 kW      (B) 44 kW      (C) 438 kW      (D) 4.4 MW"
+    ],
+    [
+     "A",
+     "increase the plate separation      (B) fill the gap with a material of higher dielectric constant      (C) reduce the plate area      (D) remove the dielectric"
+    ]
+   ],
+   "teacher_solution": "**Given:**\n\nC=70 μF=70×10-6 F, V=5000 V, t=2×10-3 s\n\n**(i)**\n\nU=12CV2=12×70×10-6×(5000)2\n\nU=35×10-6×25×106\n\nU=875 J\n\n**Answer: (C)** \\[1\\]\n\n**(ii)**\n\nQ=CV=70×10-6×5000\n\nQ=0.35 C\n\n**Answer: (B)** \\[1\\]\n\n**(iii)**\n\nP=Ut=8752×10-3\n\nP=4.38×105 W≈438 kW\n\n**Answer: (C)** \\[1\\]\n\n**(iv)** At fixed V, U = ½CV² increases with C. Since C = Kε₀A/d, a larger K gives a larger C and more stored energy.\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch02-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electrostatic Potential and Capacitance",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) A parallel plate capacitor has plate area A and separation d. A dielectric slab of dielectric constant K and thickness t (t \\< d) is placed between the plates. Derive an expression for its capacitance. (3)  \n(b) For A = 0.01 m², d = 4 mm, t = 2 mm and K = 4, find the capacitance with and without the slab. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\nLet the plates carry charges +Q and −Q, so the surface charge density is σ = Q/A. In the air gaps the field is \\[½\\]\n\nE0=0=Q0A\n\nInside the slab the field is reduced K times: \\[½\\]\n\nE=E0K\n\nThe potential difference is the sum over the air path (d − t) and the slab path t:\n\n|  |  |\n| :-: | :-: |\n| V=E0(d-t)+E0K t |   |\n| V=Q0A(d-t+tK) | \\\\\\[1\\\\\\] |\n\nCapacitance C = Q/V:\n\n|  |  |\n| :-: | :-: |\n| C=QQ0A(d-t+tK) |   |\n| C=0Ad-t+tK | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n**Given:**\n\nA=0.01 m2, d=4×10-3 m, t=2×10-3 m, K=4\n\n0=8.85×10-12 F m-1\n\n**Without slab:**\n\n|  |  |\n| :-: | :-: |\n| C0=0Ad=8.85×10-12×0.014×10-3 |   |\n| C0=2.21×10-11 F=22.1 pF | \\\\\\[1\\\\\\] |\n\n**With slab:**\n\n|  |  |\n| :-: | :-: |\n| d-t+tK=4×10-3-2×10-3+0.5×10-3=2.5×10-3 m |   |\n| C=8.85×10-12×0.012.5×10-3 |   |\n| C=3.54×10-11 F=35.4 pF | \\\\\\[1\\\\\\] |\n\nThe slab raises the capacitance 1.6 times.",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch03-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Current Electricity",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "Two wires A and B are made of the same metal and have equal mass. Wire A is twice as long as wire B. The ratio of their resistances RA : RB is:  \n(A) 1 : 2  \n(B) 2 : 1  \n(C) 4 : 1  \n(D) 1 : 4",
+   "options": [
+    [
+     "A",
+     "1 : 2"
+    ],
+    [
+     "B",
+     "2 : 1"
+    ],
+    [
+     "C",
+     "4 : 1"
+    ],
+    [
+     "D",
+     "1 : 4"
+    ]
+   ],
+   "teacher_solution": "Same metal and same mass, so the same volume V (V = m/ρdensity).\n\nVolume V = lA, so the area is\n\nA=Vl\n\nSubstitute in R = ρl/A:\n\nR=ρlV/l=l2V\n\nRl2\n\nRARB=(lAlB)2=(2)2=4\n\nRA:RB=4:1\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch03-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Current Electricity",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** Standard resistance coils are made of manganin rather than copper.  \n**Reason (R):** Manganin has a high resistivity and a very small temperature coefficient of resistance.",
+   "options": [],
+   "teacher_solution": "A standard resistor must keep the same value when the room temperature changes.\n\nManganin's temperature coefficient is tiny (about 10⁻⁵ °C⁻¹), so its resistance hardly changes with temperature. Its high resistivity also means a short length of wire is enough. So A is true and R is true.\n\nThese properties are exactly why manganin is chosen, so R explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch03-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Current Electricity",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "A copper wire of cross-section 1.0 × 10⁻⁷ m² carries a current of 1.5 A. The free-electron density of copper is 8.5 × 10²⁸ m⁻³.  \n(a) Find the drift speed of the electrons.  \n(b) A room bulb glows almost the instant the switch is pressed, even though electrons drift this slowly. Explain why.",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Given:**\n\nA=1.0×10-7 m2, I=1.5 A\n\nn=8.5×1028 m-3, e=1.6×10-19 C\n\n**Formula used:**\n\n|  |  |\n| :-: | :-: |\n| I=neAvdvd=IneA | \\\\\\[½\\\\\\] |\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| vd=1.58.5×1028×1.6×10-19×1.0×10-7 |   |\n| vd=1.51.36×103 |   |\n| vd=1.1×10-3 m s-1 | \\\\\\[½\\\\\\] |\n\n**(b)** When the switch is closed, the electric field is set up along the whole circuit almost at the speed of light. \\[½\\]  \nFree electrons everywhere in the wire, including those already inside the filament, start drifting at the same moment. So current flows in the bulb immediately; no electron has to travel from the switch to the bulb. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch03-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Current Electricity",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A car battery has an emf of 12 V and an internal resistance of 0.02 Ω. While the engine is being started, the starter motor draws a current of 100 A.  \n(a) Find the terminal voltage of the battery during starting.  \n(b) Find the power wasted inside the battery.  \n(c) The headlights, connected across the same battery, dim while the engine is being started. Explain.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\n\\=12 V, r=0.02 Ω, I=100 A\n\n**(a)**\n\n**Formula used:**\n\nV=-Ir\n\n|  |  |\n| :-: | :-: |\n| V=12-100×0.02=12-2 |   |\n| V=10 V | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n**Formula used:**\n\nPloss=I2r\n\n|  |  |\n| :-: | :-: |\n| Ploss=(100)2×0.02 |   |\n| Ploss=200 W | \\\\\\[1\\\\\\] |\n\n**(c)** The large current causes a large voltage drop Ir inside the battery, so the terminal voltage falls from 12 V to 10 V. \\[½\\]  \nHeadlight power P = V²/R falls with it:\n\nP'P=(1012)2≈0.69\n\nSo the lights give only about 69% of their normal power and look dim. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch03-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Current Electricity",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nA house is supplied at 220 V. All appliances are connected in parallel. At one time a 1100 W room heater, four 100 W bulbs and a 200 W television are all switched on.\n\n(i) The resistance of the heater element when hot is:  \n(A) 22 Ω      (B) 44 Ω      (C) 88 Ω      (D) 200 Ω\n\n(ii) The total current drawn from the mains is about:  \n(A) 5.0 A      (B) 6.8 A      (C) 7.7 A      (D) 9.1 A\n\n(iii) The most suitable fuse for this circuit is:  \n(A) 2 A      (B) 5 A      (C) 10 A      (D) 30 A\n\n(iv) By mistake two of the 100 W, 220 V bulbs are joined in series across 220 V. Their total power is:  \n(A) 25 W      (B) 50 W      (C) 100 W      (D) 200 W",
+   "options": [
+    [
+     "A",
+     "22 Ω      (B) 44 Ω      (C) 88 Ω      (D) 200 Ω"
+    ],
+    [
+     "A",
+     "5.0 A      (B) 6.8 A      (C) 7.7 A      (D) 9.1 A"
+    ],
+    [
+     "A",
+     "2 A      (B) 5 A      (C) 10 A      (D) 30 A"
+    ],
+    [
+     "A",
+     "25 W      (B) 50 W      (C) 100 W      (D) 200 W"
+    ]
+   ],
+   "teacher_solution": "**(i)**\n\nR=V2P=(220)21100=484001100\n\nR=44 Ω\n\n**Answer: (B)** \\[1\\]\n\n**(ii)** In parallel, the powers add:\n\nPtotal=1100+4×100+200=1700 W\n\nI=PtotalV=1700220\n\nI≈7.7 A\n\n**Answer: (C)** \\[1\\]\n\n**(iii)** The fuse must carry 7.7 A safely but melt soon after an overload. 5 A would blow in normal use and 30 A would not protect the wiring, so 10 A is the right choice.\n\n**Answer: (C)** \\[1\\]\n\n**(iv)**\n\nRbulb=(220)2100=484 Ω\n\nRseries=2×484=968 Ω\n\nP=V2Rseries=48400968\n\nP=50 W\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch03-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Current Electricity",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) State Kirchhoff's junction and loop rules. Use them to obtain the balance condition of a Wheatstone bridge. (3)  \n(b) A platinum resistance thermometer S is used as the fourth arm of a Wheatstone bridge with P = Q = 100 Ω. At room temperature the bridge balances with R = 120 Ω. After the sensor is placed in a warm liquid, balance is restored with R = 126 Ω. If the temperature coefficient of resistance of platinum is 4 × 10⁻³ °C⁻¹, find the rise in temperature. (2)",
+   "options": [],
+   "teacher_solution": "**(a) Kirchhoff's rules**\n\n**Junction rule:** At any junction, the sum of currents entering equals the sum of currents leaving (conservation of charge). \\[½\\]\n\n∑Iin=∑Iout\n\n**Loop rule:** Around any closed loop, the algebraic sum of the emfs equals the algebraic sum of the IR products (conservation of energy). \\[½\\]\n\n∑=∑IR\n\n**Wheatstone bridge:**\n\nP is in arm AB, Q in BC, R in AD and S in DC; the battery is across AC and the galvanometer across BD. At balance no current flows through G (Ig = 0). So P and Q carry the same current I₁, and R and S carry the same current I₂. \\[½\\]\n\n**Loop ABDA (no emf):**\n\n|  |  |\n| :-: | :-: |\n| I1P-I2R=0⇒I1P=I2R | \\\\\\[½\\\\\\] |\n\n**Loop BCDB (no emf):**\n\n|  |  |\n| :-: | :-: |\n| I1Q-I2S=0⇒I1Q=I2S | \\\\\\[½\\\\\\] |\n\n**Divide the two equations:**\n\n|  |  |\n| :-: | :-: |\n| PQ=RS | \\\\\\[½\\\\\\] |\n\n**(b)**\n\n**Given:**\n\nP=Q=100 Ω, R0=120 Ω, R'=126 Ω\n\n\\=4×10-3 °C-1\n\nWith P = Q, the balance condition gives S = R.\n\n|  |  |\n| :-: | :-: |\n| S0=120 Ω (room temperature), S=126 Ω (warm) | \\\\\\[½\\\\\\] |\n\n**Formula used:**\n\n|  |  |\n| :-: | :-: |\n| S=S0(1+T)⇒ΔT=S-S0S0 | \\\\\\[½\\\\\\] |\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| T=126-1204×10-3×120=60.48 |   |\n| T=12.5 °C | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch04-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Moving Charges and Magnetism",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "An electron and a proton with the same kinetic energy enter a uniform magnetic field at right angles to it. Then:  \n(A) the electron moves in a larger circle  \n(B) the proton moves in a larger circle  \n(C) both move in circles of equal radius  \n(D) both pass through undeflected",
+   "options": [
+    [
+     "A",
+     "the electron moves in a larger circle"
+    ],
+    [
+     "B",
+     "the proton moves in a larger circle"
+    ],
+    [
+     "C",
+     "both move in circles of equal radius"
+    ],
+    [
+     "D",
+     "both pass through undeflected"
+    ]
+   ],
+   "teacher_solution": "The magnetic force provides the centripetal force:\n\nqvB=mv2rr=mvqB\n\nWrite momentum in terms of kinetic energy K:\n\nK=12mv2mv=2mK\n\nr=2mKqB\n\nq (magnitude), K and B are the same for both, so r ∝ √m.\n\nrpre=mpme=1836≈43\n\nThe heavier proton moves in the larger circle.\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch04-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Moving Charges and Magnetism",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** The kinetic energy of a charged particle moving in a uniform magnetic field does not change.  \n**Reason (R):** The magnetic force on a moving charge is always perpendicular to its velocity, so it does no work.",
+   "options": [],
+   "teacher_solution": "Magnetic force:\n\nF=q(vB)\n\nThis is always perpendicular to v.\n\nPower delivered by the force:\n\nP=Fv=0\n\nNo work is done, so by the work–energy theorem the kinetic energy (and speed) stays constant; only the direction of motion changes. A and R are both true and R explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch04-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Moving Charges and Magnetism",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "(a) Two long parallel wires of a power line are 0.5 m apart and each carries 100 A in the same direction. Find the force per metre between them and state its nature.  \n(b) A loosely wound spring hangs vertically. When a current is passed through it, it contracts. Explain why.",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Given:**\n\nI1=I2=100 A, d=0.5 m\n\n**Formula used:**\n\nFl=0I1I22πd\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| Fl=410-7×100×1002×0.5 |   |\n| Fl=2×10-71040.5 |   |\n| Fl=4×10-3 N m-1 (attractive) | \\\\\\[½ + ½\\\\\\] |\n\nCurrents in the same direction attract.\n\n**(b)** In a spring, neighbouring turns carry current in the same direction. \\[½\\]  \nParallel currents in the same direction attract each other, so the turns pull together and the spring contracts. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 1.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch04-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Moving Charges and Magnetism",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A lab galvanometer has a resistance of 15 Ω and gives full-scale deflection for 4 mA.  \n(a) How will you convert it into a voltmeter of range 0–12 V?  \n(b) How will you convert it into an ammeter of range 0–6 A?  \n(c) Why must an ammeter have a very low resistance?",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nG=15 Ω, Ig=4 mA=4×10-3 A\n\n**(a) Voltmeter (0–12 V):** connect a high resistance R in series.\n\n**Formula used:**\n\nV=Ig(G+R)⇒R=VIg-G\n\n|  |  |\n| :-: | :-: |\n| R=124×10-3-15=3000-15 |   |\n| R=2985 Ω in series | \\\\\\[1\\\\\\] |\n\n**(b) Ammeter (0–6 A):** connect a low resistance S (shunt) in parallel.\n\n**Formula used:**\n\nIgG=(I-Ig)SS=IgGI-Ig\n\n|  |  |\n| :-: | :-: |\n| S=4×10-3×156-0.004=0.065.996 |   |\n| S≈0.01 Ω in parallel | \\\\\\[1\\\\\\] |\n\n**(c)** An ammeter is connected in series, so its resistance adds to the circuit resistance. A very low resistance keeps the current almost unchanged, so the ammeter reads the true current. \\[1\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 3,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch04-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Moving Charges and Magnetism",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nIn a velocity selector, crossed fields E = 3 × 10⁴ V/m and B = 0.02 T act on a beam of ions. Only ions of one speed pass straight through a slit. These ions then enter a region with only the magnetic field B = 0.02 T, where they move in semicircles and strike a detector. Take mp = 1.67 × 10⁻²⁷ kg and e = 1.6 × 10⁻¹⁹ C.\n\n(i) The speed of the ions that pass straight through is:  \n(A) 6 × 10⁵ m/s      (B) 1.5 × 10⁶ m/s      (C) 3 × 10⁶ m/s      (D) 6 × 10⁶ m/s\n\n(ii) An ion moving faster than this speed is:  \n(A) undeflected      (B) deflected in the direction of the magnetic force      (C) deflected in the direction of the electric force      (D) brought to rest\n\n(iii) The radius of the path of a proton in the second region is about:  \n(A) 0.39 m      (B) 0.78 m      (C) 1.56 m      (D) 7.8 m\n\n(iv) An alpha particle (charge 2e, mass 4mp) with the same speed moves in a circle of radius:  \n(A) half that of the proton      (B) equal to that of the proton      (C) twice that of the proton      (D) four times that of the proton",
+   "options": [
+    [
+     "A",
+     "6 × 10⁵ m/s      (B) 1.5 × 10⁶ m/s      (C) 3 × 10⁶ m/s      (D) 6 × 10⁶ m/s"
+    ],
+    [
+     "A",
+     "undeflected      (B) deflected in the direction of the magnetic force      (C) deflected in the direction of the electric force      (D) brought to rest"
+    ],
+    [
+     "A",
+     "0.39 m      (B) 0.78 m      (C) 1.56 m      (D) 7.8 m"
+    ],
+    [
+     "A",
+     "half that of the proton      (B) equal to that of the proton      (C) twice that of the proton      (D) four times that of the proton"
+    ]
+   ],
+   "teacher_solution": "**(i)** For no deflection, the electric and magnetic forces balance:\n\nqE=qvBv=EB=3×1040.02\n\nv=1.5×106 m s-1\n\n**Answer: (B)** \\[1\\]\n\n**(ii)** The magnetic force qvB grows with v, but the electric force qE does not. For v \\> E/B, qvB \\> qE, so the ion bends in the direction of the magnetic force.\n\n**Answer: (B)** \\[1\\]\n\n**(iii)**\n\nr=mvqB=1.67×10-27×1.5×1061.6×10-19×0.02\n\nr=2.505×10-213.2×10-21\n\nr≈0.78 m\n\n**Answer: (B)** \\[1\\]\n\n**(iv)** At the same v and B, r ∝ m/q:\n\nrrp=4mp/2emp/e=2\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch04-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Moving Charges and Magnetism",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Using the Biot–Savart law, derive the magnetic field at a point on the axis of a circular loop of radius R carrying current I, at a distance x from its centre. (3)  \n(b) A coil of 100 turns and radius 10 cm carries 2 A. Find the field at its centre, and the distance along the axis at which the field falls to one-eighth of this value. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Field of one element:** By the Biot–Savart law, the element dl at the top of the loop gives at P\n\n|  |  |\n| :-: | :-: |\n| dB=04I dl sin90°r2, r2=x2+R2 |   |\n| dB=04I dlx2+R2 | \\\\\\[½\\\\\\] |\n\n(dl is perpendicular to r for every element of the loop.)\n\n**Resolve dB:** dB has a component dBx = dB cos θ along the axis and dB⊥ = dB sin θ perpendicular to it. For diametrically opposite elements the perpendicular components are equal and opposite, so they cancel. \\[1\\]\n\n**Add the axial components:** from the figure,\n\ncos=Rr=R(x2+R2)1/2\n\nB=∮dBcos=0I4(x2+R2)R(x2+R2)1/2∮dl\n\n**Use** **∮****dl = 2πR:**\n\n|  |  |\n| :-: | :-: |\n| B=0IR4(x2+R2)3/2×2πR | \\\\\\[1\\\\\\] |\n| B=0IR22(x2+R2)3/2 | \\\\\\[½\\\\\\] |\n\nThe field is along the axis, in the direction given by the right-hand thumb rule.\n\n**(b)**\n\n**Given:**\n\nN=100, R=0.1 m, I=2 A\n\n**Field at the centre (x = 0):**\n\n|  |  |\n| :-: | :-: |\n| B0=0NI2R=410-7×100×22×0.1 |   |\n| B0=1.26×10-3 T | \\\\\\[1\\\\\\] |\n\n**Point where B = B₀/8:**\n\n|  |  |\n| :-: | :-: |\n| BB0=R3(x2+R2)3/2=18 |   |\n| (x2+R2)1/2=2R |   |\n| x2=3R2x=3 R=1.732×10 |   |\n| x≈17.3 cm | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    1,
+    1,
+    0.5,
+    1,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch05-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Magnetism and Matter",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A paramagnetic salt shows a magnetisation of 8 A/m at 4 K in a field of 0.6 T. If it is kept at 16 K in a field of 0.2 T, its magnetisation will be about:  \n(A) 0.67 A/m  \n(B) 2 A/m  \n(C) 6 A/m  \n(D) 32 A/m",
+   "options": [
+    [
+     "A",
+     "0.67 A/m"
+    ],
+    [
+     "B",
+     "2 A/m"
+    ],
+    [
+     "C",
+     "6 A/m"
+    ],
+    [
+     "D",
+     "32 A/m"
+    ]
+   ],
+   "teacher_solution": "**Curie's law:** for a paramagnet,\n\nMBT\n\n**Take the ratio:**\n\nM2M1=B2B1T1T2=0.20.6416=112\n\nM2=812\n\nM2≈0.67 A m-1\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch05-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Magnetism and Matter",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** A superconductor placed in a magnetic field expels the field lines from its interior completely.  \n**Reason (R):** A superconductor behaves as a perfect diamagnet, with susceptibility χ = −1.",
+   "options": [],
+   "teacher_solution": "Relative permeability:\n\nr=1+=1+(-1)=0\n\nField inside:\n\nB=0rH=0\n\nSo no field lines exist inside the superconductor (Meissner effect). A is true.\n\nR is true, and it is the reason for A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch05-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Magnetism and Matter",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "A student measures the magnetic susceptibility of a material as −2.1 × 10⁻⁵.  \n(a) Classify the material and find its relative permeability.  \n(b) A thin rod of it is placed in a non-uniform field near the pole of a strong magnet. How will it behave?",
+   "options": [],
+   "teacher_solution": "**(a)** χ is small and negative, so the material is **diamagnetic**. \\[½\\]\n\n|  |  |\n| :-: | :-: |\n| r=1+=1-0.000021 |   |\n| r=0.999979 | \\\\\\[½\\\\\\] |\n\n**(b)** A diamagnetic material moves from the stronger to the weaker part of a non-uniform field, so the rod is weakly repelled from the pole. \\[½\\]  \nIf it is free to rotate in a uniform field, it settles perpendicular to the field. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch05-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Magnetism and Matter",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A solenoid with 1000 turns per metre carries a current of 2 A. Its core is made of iron of relative permeability 400. Find:  \n(a) the magnetic intensity H in the core  \n(b) the magnetic field B in the core  \n(c) the magnetisation M of the core",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nn=1000 m-1, I=2 A, r=400\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| H=nI=1000×2 |   |\n| H=2000 A m-1 | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n|  |  |\n| :-: | :-: |\n| B=0rH=410-7×400×2000 |   |\n| B≈1.0 T | \\\\\\[1\\\\\\] |\n\n**(c)**\n\n|  |  |\n| :-: | :-: |\n| \\\\=r-1=399 |   |\n| M=χH=399×2000 |   |\n| M≈7.98×105 A m-1 | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 3,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch05-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Magnetism and Matter",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nAn engineer is choosing materials for a sensor. A lab report lists three samples at room temperature:\n\n|  |  |\n| :-: | :-: |\n| \\*\\*Sample\\*\\* | \\*\\*Susceptibility χ\\*\\* |\n| P | −1.6 × 10⁻⁵ |\n| Q | \\\\+2.3 × 10⁻⁵ |\n| R | \\\\+5500 |\n\n(i) The ferromagnetic sample is:  \n(A) P      (B) Q      (C) R      (D) none of them\n\n(ii) If sample Q is cooled from 300 K to 150 K, its susceptibility will:  \n(A) halve      (B) double      (C) stay the same      (D) become negative\n\n(iii) Placed in a non-uniform field, the sample that moves towards the weaker region is:  \n(A) P      (B) Q      (C) R      (D) both Q and R\n\n(iv) When sample R is heated above its Curie temperature, it becomes:  \n(A) diamagnetic      (B) paramagnetic      (C) more strongly ferromagnetic      (D) a superconductor",
+   "options": [
+    [
+     "A",
+     "P      (B) Q      (C) R      (D) none of them"
+    ],
+    [
+     "A",
+     "halve      (B) double      (C) stay the same      (D) become negative"
+    ],
+    [
+     "A",
+     "P      (B) Q      (C) R      (D) both Q and R"
+    ],
+    [
+     "A",
+     "diamagnetic      (B) paramagnetic      (C) more strongly ferromagnetic      (D) a superconductor"
+    ]
+   ],
+   "teacher_solution": "**(i)** A very large positive χ (thousands) is typical only of ferromagnets. **Answer: (C)** \\[1\\]\n\n**(ii)** Q has small positive χ, so it is paramagnetic. By Curie's law χ ∝ 1/T:\n\n21=T1T2=300150=2\n\n**Answer: (B)** \\[1\\]\n\n**(iii)** P has negative χ, so it is diamagnetic and is pushed towards the weaker field. **Answer: (A)** \\[1\\]\n\n**(iv)** Above the Curie temperature the domain structure breaks up and a ferromagnet behaves like a paramagnet. **Answer: (B)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch05-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Magnetism and Matter",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) A rectangular coil of N turns and area A carries a current I in a uniform magnetic field B. The normal to the coil makes an angle θ with B. Derive the torque on the coil and show that it behaves as a magnetic dipole. (3)  \n(b) A compass needle of magnetic moment 0.2 A m² and moment of inertia 5 × 10⁻⁶ kg m² oscillates in a uniform magnetic field with a period of 0.314 s (= π/10 s). Find the field. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\nLet the coil have sides a and b, with the sides of length a perpendicular to B (shown as ⊙ and ⊗ in the figure). The forces on the two sides of length b are equal, opposite and along the same line, so they cancel. \\[½\\]\n\nEach side of length a feels a force\n\nF=NIaB\n\nThe two forces are equal and opposite but act along different lines, so they form a couple. \\[½\\]\n\nThe perpendicular distance between the two forces is b sin θ (figure). Torque of the couple:\n\n|  |  |\n| :-: | :-: |\n| \\\\=Fbsin=NIaBbsin |   |\n| \\\\=NIABsin | \\\\\\[1\\\\\\] |\n\nDefine the magnetic moment m = NIA, directed along the normal (right-hand rule). Then\n\n\\=mB\n\nThis is the same form as the torque on a bar magnet of moment m, so the current-carrying coil behaves as a magnetic dipole of moment NIA. \\[1\\]\n\n**(b)**\n\n**Given:**\n\nm=0.2 A m2, I=5×10-6 kg m2, T=10 s\n\n**Formula used:**\n\n|  |  |\n| :-: | :-: |\n| T=2ImBB=42ImT2 | \\\\\\[1\\\\\\] |\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| B=42×5×10-60.2×2/100 |   |\n| B=4×5×10-6×1000.2=2×10-30.2 |   |\n| B=0.01 T | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch06-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Induction",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A strong bar magnet is dropped down a long vertical copper pipe. It takes much longer to come out than it would to fall freely through the same height. The main reason is that:  \n(A) copper is attracted by the magnet  \n(B) eddy currents induced in the pipe oppose the magnet's motion  \n(C) air trapped inside the pipe slows the magnet  \n(D) the copper pipe shields the magnet from gravity",
+   "options": [
+    [
+     "A",
+     "copper is attracted by the magnet"
+    ],
+    [
+     "B",
+     "eddy currents induced in the pipe oppose the magnet's motion"
+    ],
+    [
+     "C",
+     "air trapped inside the pipe slows the magnet"
+    ],
+    [
+     "D",
+     "the copper pipe shields the magnet from gravity"
+    ]
+   ],
+   "teacher_solution": "As the magnet falls, the magnetic flux through each ring of the pipe below and above it keeps changing.\n\nBy Faraday's law this changing flux induces an emf, and because copper is a good conductor, large circulating (eddy) currents flow in the pipe wall.\n\nBy Lenz's law these currents oppose the cause, i.e. the motion of the magnet: the ring below repels it and the ring above attracts it. This retarding force makes the magnet fall slowly.\n\n**Other options:** Copper is not magnetic, so (A) is wrong; the pipe is open, so (C) is negligible; gravity cannot be shielded, so (D) is wrong.\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch06-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Induction",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** An induction cooktop heats a steel pan placed on it, but not a glass dish.  \n**Reason (R):** Eddy currents are induced only in conducting bodies placed in a changing magnetic field.",
+   "options": [],
+   "teacher_solution": "The coil under the cooktop carries a high-frequency AC, so it produces a rapidly changing magnetic field.\n\nThe steel pan is a conductor, so large eddy currents are induced in it and heat it (I²R heating). Glass is an insulator, so no current can flow and it is not heated. So A is true.\n\nR is true and is exactly the reason for A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch06-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Induction",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "A jet plane with a wingspan of 30 m flies horizontally at 250 m/s. The vertical component of the Earth's magnetic field there is 4 × 10⁻⁵ T.  \n(a) Find the emf induced between the wing tips.  \n(b) A passenger connects a voltmeter between the wing tips using wires inside the plane. Will it show this emf? Give a reason.",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Given:**\n\nl=30 m, v=250 m s-1, BV=4×10-5 T\n\n**Formula used (motional emf):**\n\ne=BVvl\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| e=4×10-5×250×30 |   |\n| e=0.3 V | \\\\\\[1\\\\\\] |\n\n**(b)** No. \\[½\\]  \nThe voltmeter and its connecting wires move with the plane through the same field, so an equal emf is induced in them as well. The two emfs cancel around the closed circuit, so no current flows through the voltmeter. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch06-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Induction",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A coil of self-inductance 0.5 H carries a steady current of 4 A. When the switch is opened, the current falls to zero in 0.02 s.  \n(a) Find the average emf induced in the coil.  \n(b) Find the energy that was stored in the coil.  \n(c) Explain why a spark is seen at the switch when it is opened.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nL=0.5 H, I1=4 A, I2=0, Δt=0.02 s\n\n**(a)**\n\n**Formula used:**\n\n|e|=LIt\n\n|  |  |\n| :-: | :-: |\n| \\|e\\|=0.5×4-00.02 |   |\n| \\|e\\|=100 V | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n**Formula used:**\n\nU=12LI2\n\n|  |  |\n| :-: | :-: |\n| U=12×0.5×(4)2 |   |\n| U=4 J | \\\\\\[1\\\\\\] |\n\n**(c)** The fast fall of current induces a large emf (100 V here) that tries to keep the current flowing. \\[½\\]  \nThis emf appears across the tiny gap of the opening switch, ionises the air, and the stored energy of 4 J is released as a spark. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch06-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Induction",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nA bicycle dynamo has a coil of 100 turns, each of area 0.01 m², rotating in a uniform magnetic field of 0.2 T. At a normal riding speed the coil turns 10 times per second.\n\n(i) The peak emf of the dynamo is about:  \n(A) 1.3 V      (B) 6.3 V      (C) 12.6 V      (D) 126 V\n\n(ii) The emf is zero at the instant when the plane of the coil is:  \n(A) parallel to the field      (B) perpendicular to the field      (C) at 45° to the field      (D) at 60° to the field\n\n(iii) If the rider doubles the speed, so that the coil turns 20 times per second:  \n(A) only the peak emf doubles      (B) only the frequency doubles      (C) both the peak emf and the frequency double      (D) neither changes\n\n(iv) The energy conversion in the dynamo is:  \n(A) electrical to mechanical      (B) mechanical to electrical      (C) chemical to electrical      (D) heat to electrical",
+   "options": [
+    [
+     "A",
+     "1.3 V      (B) 6.3 V      (C) 12.6 V      (D) 126 V"
+    ],
+    [
+     "A",
+     "parallel to the field      (B) perpendicular to the field      (C) at 45° to the field      (D) at 60° to the field"
+    ],
+    [
+     "A",
+     "only the peak emf doubles      (B) only the frequency doubles      (C) both the peak emf and the frequency double      (D) neither changes"
+    ],
+    [
+     "A",
+     "electrical to mechanical      (B) mechanical to electrical      (C) chemical to electrical      (D) heat to electrical"
+    ]
+   ],
+   "teacher_solution": "**Given:**\n\nN=100, A=0.01 m2, B=0.2 T, f=10 Hz\n\n**(i)**\n\n\\=2πf=2×3.14×10=62.8 rad s-1\n\ne0=NBAω=100×0.2×0.01×62.8\n\ne0≈12.6 V\n\n**Answer: (C)** \\[1\\]\n\n**(ii)** The emf is e = NBAω sin ωt, where ωt is the angle between the normal to the coil and B. It is zero when sin ωt = 0, i.e. the normal is along B and the plane of the coil is perpendicular to B (flux is maximum, its rate of change is zero).\n\n**Answer: (B)** \\[1\\]\n\n**(iii)** Doubling the speed doubles ω, so e₀ = NBAω doubles and the frequency f = ω/2π also doubles.\n\n**Answer: (C)** \\[1\\]\n\n**(iv)** The rider's mechanical work turns the coil, and induction converts it into electrical energy.\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch06-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Induction",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Define mutual inductance. Derive an expression for the mutual inductance of two long coaxial solenoids of the same length l, the inner of radius r₁ with n₁ turns per unit length and the outer with n₂ turns per unit length. (3)  \n(b) For l = 0.5 m, r₁ = 2 cm, n₁ = 2000 m⁻¹ and n₂ = 1000 m⁻¹, find M. Also find the emf induced in the inner solenoid when the current in the outer one changes at 50 A/s. (2)",
+   "options": [],
+   "teacher_solution": "**(a) Definition:** The mutual inductance of two coils is the magnetic flux linked with one coil per unit current in the other coil. \\[½\\]\n\nN11=MI2\n\nA current I₂ in the outer solenoid produces a uniform field inside it: \\[½\\]\n\nB2=0n2I2\n\nThe inner solenoid has n₁l turns, each of area πr₁². Flux linked with it:\n\n|  |  |\n| :-: | :-: |\n| N11=(n1l)(r12)(0n2I2) | \\\\\\[1\\\\\\] |\n\nCompare with N₁Φ₁ = MI₂:\n\n|  |  |\n| :-: | :-: |\n| M=0n1n2r12 l | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n**Given:**\n\nl=0.5 m, r1=0.02 m, n1=2000 m-1, n2=1000 m-1, dI2dt=50 A s-1\n\n**Mutual inductance:**\n\n|  |  |\n| :-: | :-: |\n| M=410-7×2000×1000××(0.02)2×0.5 |   |\n| M=2.513×1.257×10-3×0.5 |   |\n| M≈1.58×10-3 H | \\\\\\[1\\\\\\] |\n\n**Induced emf:**\n\n|  |  |\n| :-: | :-: |\n| e=MdI2dt=1.58×10-3×50 |   |\n| e≈0.079 V | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch07-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Alternating Current",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A series LCR circuit is connected to an AC source whose frequency equals the resonant frequency of the circuit. Which statement is correct?  \n(A) The impedance of the circuit is maximum.  \n(B) The current lags the voltage by 90°.  \n(C) The power factor of the circuit is 1.  \n(D) The voltage across the inductor is zero.",
+   "options": [
+    [
+     "A",
+     "The impedance of the circuit is maximum."
+    ],
+    [
+     "B",
+     "The current lags the voltage by 90°."
+    ],
+    [
+     "C",
+     "The power factor of the circuit is 1."
+    ],
+    [
+     "D",
+     "The voltage across the inductor is zero."
+    ]
+   ],
+   "teacher_solution": "At resonance the two reactances are equal:\n\nXL=XC\n\n**Impedance:**\n\nZ=R2+(XL-XC)2=R\n\nThis is the minimum value, so (A) is wrong.\n\n**Phase angle:**\n\ntan=XL-XCR=0⇒=0\n\nCurrent and voltage are in phase, so (B) is wrong.\n\n**Power factor:**\n\ncos=RZ=1\n\nSo (C) is correct. (D) is wrong because VL = IXL is not zero; it is only cancelled by VC.\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch07-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Alternating Current",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** A choke coil is used instead of a resistor to limit the current in an AC circuit such as a tube light.  \n**Reason (R):** An ideal inductor consumes no average power because the current and voltage across it differ in phase by 90°.",
+   "options": [],
+   "teacher_solution": "Average power in an AC circuit:\n\nP=VrmsIrmscos\n\nFor an ideal inductor φ = 90°, so cos φ = 0 and P = 0.\n\nA choke limits the current through its reactance XL = ωL without wasting energy, whereas a resistor would waste I²R as heat. So A is true, R is true, and R explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch07-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Alternating Current",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "A heater rated 1100 W runs on the 220 V (rms), 50 Hz household supply.  \n(a) Find the peak voltage of the supply.  \n(b) Find the peak current through the heater.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nVrms=220 V, P=1100 W\n\n**(a)**\n\n**Formula used:**\n\nV0=2 Vrms\n\n|  |  |\n| :-: | :-: |\n| V0=1.414×220 |   |\n| V0≈311 V | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n|  |  |\n| :-: | :-: |\n| Irms=PVrms=1100220=5 A | \\\\\\[½\\\\\\] |\n| I0=2 Irms=1.414×5 |   |\n| I0≈7.07 A | \\\\\\[½\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch07-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Alternating Current",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A step-down transformer at a local substation converts 2200 V to 220 V. It supplies 4.4 kW to houses, and its efficiency is 90%.  \n(a) Find the ratio of primary to secondary turns.  \n(b) Find the current in the secondary and in the primary.  \n(c) Give two causes of energy loss in a real transformer, with one way to reduce each.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nVp=2200 V, Vs=220 V, Ps=4400 W, =0.9\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| NpNs=VpVs=2200220 |   |\n| Np:Ns=10:1 | \\\\\\[½\\\\\\] |\n\n**(b)** Secondary current:\n\n|  |  |\n| :-: | :-: |\n| Is=PsVs=4400220 |   |\n| Is=20 A | \\\\\\[½\\\\\\] |\n\nPrimary current (input power = output/efficiency):\n\n|  |  |\n| :-: | :-: |\n| Pp=Ps=44000.9≈4889 W |   |\n| Ip=PpVp=48892200 |   |\n| Ip≈2.22 A | \\\\\\[1\\\\\\] |\n\n**(c)** Any two \\[½ + ½\\]:\n\n|  |  |\n| :-: | :-: |\n| \\*\\*Energy loss\\*\\* | \\*\\*How to reduce it\\*\\* |\n| Eddy currents in the iron core | Use a laminated core |\n| Copper (I²R) loss in the windings | Use thick copper wire |\n| Hysteresis loss in the core | Use soft iron with a narrow hysteresis loop |\n| Flux leakage | Wind primary and secondary one over the other |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch07-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Alternating Current",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nA radio picks one station out of many by using a series LCR circuit. The circuit has a fixed inductor of 25 µH and a variable capacitor. It responds strongly only when its resonant frequency matches the station's frequency. Take π² ≈ 9.87.\n\n(i) To receive a station broadcasting at 1 MHz, the capacitance should be about:  \n(A) 0.1 nF      (B) 1 nF      (C) 10 nF      (D) 1 µF\n\n(ii) To tune to a station of higher frequency, the capacitance should be:  \n(A) increased      (B) decreased      (C) kept the same      (D) removed\n\n(iii) To make the radio pick a station more sharply, with less overlap from nearby stations, the resistance of the circuit should be:  \n(A) increased      (B) decreased      (C) made equal to XL      (D) made equal to XC\n\n(iv) At resonance, the phase difference between the current and the applied voltage is:  \n(A) 0      (B) π/4      (C) π/2      (D) π",
+   "options": [
+    [
+     "A",
+     "0.1 nF      (B) 1 nF      (C) 10 nF      (D) 1 µF"
+    ],
+    [
+     "A",
+     "increased      (B) decreased      (C) kept the same      (D) removed"
+    ],
+    [
+     "A",
+     "increased      (B) decreased      (C) made equal to XL      (D) made equal to XC"
+    ],
+    [
+     "A",
+     "0      (B) π/4      (C) π/2      (D) π"
+    ]
+   ],
+   "teacher_solution": "**(i)**\n\n**Given:**\n\nL=25×10-6 H, f=1×106 Hz\n\n**Formula used:**\n\nf=12LCC=142f2L\n\n**Calculation:**\n\nC=14×9.87×1012×25×10-6=19.87×108\n\nC≈1.0×10-9 F=1 nF\n\n**Answer: (B)** \\[1\\]\n\n**(ii)** f₀ = 1/(2π√LC): a higher f₀ needs a smaller C. **Answer: (B)** \\[1\\]\n\n**(iii)** Sharpness is measured by the quality factor\n\nQ=1RLC\n\nA smaller R gives a larger Q and a sharper resonance. **Answer: (B)** \\[1\\]\n\n**(iv)** At resonance Z = R, so the current is in phase with the voltage. **Answer: (A)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch07-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Alternating Current",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) A series LCR circuit is connected to an AC source v = v₀ sin ωt. Using a phasor diagram, derive its impedance and the phase angle between current and voltage. State the condition for resonance. (3)  \n(b) In such a circuit R = 40 Ω, XL = 100 Ω and XC = 70 Ω, and the supply is 220 V (rms). Find the current, the power factor and the average power consumed. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\nThe same current i = i₀ sin(ωt + φ) flows through R, L and C. Taking the current phasor as reference:  \nVR = i₀R is in phase with the current,  \nVL = i₀XL leads the current by 90°,  \nVC = i₀XC lags the current by 90°. \\[1\\]\n\nVL and VC are opposite, so their resultant is (VL − VC), perpendicular to VR. The source voltage is the vector sum (Pythagoras): \\[½\\]\n\nv02=VR2+(VL-VC)2\n\nv02=i02\\[R2+(XL-XC)2\\]\n\n**Impedance Z = v₀/i₀:** \\[½\\]\n\nZ=R2+(XL-XC)2\n\n**Phase angle (from the figure):** \\[½\\]\n\ntan=VL-VCVR=XL-XCR\n\n**Resonance:** XL = XC, so Z = R is minimum and the current is maximum. \\[½\\]\n\n0L=10C0=1LC\n\n**(b)**\n\n**Given:**\n\nR=40 Ω, XL=100 Ω, XC=70 Ω, Vrms=220 V\n\n**Impedance and current:**\n\n|  |  |\n| :-: | :-: |\n| Z=402+(100-70)2=1600+900=50 Ω |   |\n| Irms=VrmsZ=22050 |   |\n| Irms=4.4 A | \\\\\\[1\\\\\\] |\n\n**Power factor:**\n\n|  |  |\n| :-: | :-: |\n| cos=RZ=4050 |   |\n| cos=0.8 | \\\\\\[½\\\\\\] |\n\n**Average power:**\n\n|  |  |\n| :-: | :-: |\n| P=Irms2R=(4.4)2×40=19.36×40 |   |\n| P≈774 W | \\\\\\[½\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch08-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Waves",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A TV remote control, a UV water purifier and a kitchen oven that heats food by making water molecules vibrate use radiations P, Q and R respectively. The correct match is:  \n(A) P – infrared, Q – ultraviolet, R – microwaves  \n(B) P – microwaves, Q – X-rays, R – infrared  \n(C) P – radio waves, Q – ultraviolet, R – gamma rays  \n(D) P – infrared, Q – gamma rays, R – radio waves",
+   "options": [
+    [
+     "A",
+     "P – infrared, Q – ultraviolet, R – microwaves"
+    ],
+    [
+     "B",
+     "P – microwaves, Q – X-rays, R – infrared"
+    ],
+    [
+     "C",
+     "P – radio waves, Q – ultraviolet, R – gamma rays"
+    ],
+    [
+     "D",
+     "P – infrared, Q – gamma rays, R – radio waves"
+    ]
+   ],
+   "teacher_solution": "**Remote (P):** It uses an infrared LED: invisible, low-energy and safe for short-range signalling. P = infrared.\n\n**Purifier (Q):** UV photons have enough energy to damage the DNA of germs and kill them. Q = ultraviolet.\n\n**Oven (R):** Microwaves of about 2.45 GHz are absorbed by water molecules, which vibrate and heat the food. R = microwaves.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch08-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Waves",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** While a capacitor is being charged, a magnetic field exists in the gap between its plates, even though no charge crosses the gap.  \n**Reason (R):** A changing electric flux in the gap gives a displacement current, which produces a magnetic field just like a conduction current.",
+   "options": [],
+   "teacher_solution": "During charging, the charge on the plates changes, so the electric field and the electric flux ΦE in the gap change with time.\n\nThis gives a displacement current\n\nid=0dEdt≠0\n\nBy the Ampere–Maxwell law, id produces a magnetic field in the gap just as a conduction current does. A and R are true and R explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch08-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Waves",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "In a plane electromagnetic wave travelling in vacuum, the magnetic field has an amplitude of 2 × 10⁻⁸ T and a frequency of 2 × 10¹⁰ Hz.  \n(a) Find the amplitude of the electric field and the wavelength.  \n(b) Name the part of the spectrum it belongs to and give one use.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nB0=2×10-8 T, f=2×1010 Hz, c=3×108 m s-1\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| E0=cB0=3×108×2×10-8 |   |\n| E0=6 V m-1 | \\\\\\[½\\\\\\] |\n| \\\\=cf=3×1082×1010 |   |\n| \\\\=1.5×10-2 m=1.5 cm | \\\\\\[½\\\\\\] |\n\n**(b)** A wavelength of 1.5 cm lies in the range 1 mm to 30 cm, so the wave is a **microwave**. \\[½\\]  \nUse: radar, microwave ovens or satellite communication (any one). \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch08-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Waves",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A parallel plate capacitor with circular plates of radius 10 cm is being charged by a constant current of 0.15 A.  \n(a) Find the displacement current between the plates.  \n(b) Find the rate of change of the electric field between the plates.  \n(c) Find the magnetic field between the plates at 5 cm from the axis.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nR=0.1 m, i=0.15 A, r=0.05 m\n\n**(a)** Current is continuous, so the displacement current in the gap equals the conduction current in the leads:\n\n|  |  |\n| :-: | :-: |\n| id=0.15 A | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n**Formula used:**\n\nid=0AdEdtdEdt=id0R2\n\n|  |  |\n| :-: | :-: |\n| dEdt=0.158.85×10-12×3.14×0.01=0.152.78×10-13 |   |\n| dEdt≈5.4×1011 V m-1 s-1 | \\\\\\[1\\\\\\] |\n\n**(c)** A circle of radius r inside the plates encloses only the fraction r²/R² of the displacement current. Ampere–Maxwell law:\n\n|  |  |\n| :-: | :-: |\n| B(2πr)=0idr2R2 |   |\n| B=0idr2R2=2×10-7×0.15×0.05(0.1)2 | \\\\\\[½\\\\\\] |\n| B=1.5×10-7 T | \\\\\\[½\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch08-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Waves",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nSunlight reaching the Earth contains many electromagnetic radiations. The ozone layer high in the atmosphere absorbs most of the harmful short-wavelength part. Gases such as CO₂ let visible light reach the ground but trap the longer-wavelength radiation that the warm ground gives off, keeping the Earth warm. Mobile phones and Wi-Fi also use electromagnetic waves, of much longer wavelength.\n\n(i) The ozone layer protects us mainly by absorbing:  \n(A) infrared rays      (B) ultraviolet rays      (C) radio waves      (D) microwaves\n\n(ii) The radiation trapped by CO₂ that causes the greenhouse effect is:  \n(A) ultraviolet      (B) X-rays      (C) infrared      (D) gamma rays\n\n(iii) The correct order of increasing wavelength is:  \n(A) X-rays \\< UV \\< infrared \\< microwaves      (B) UV \\< X-rays \\< microwaves \\< infrared      (C) microwaves \\< infrared \\< UV \\< X-rays      (D) infrared \\< UV \\< X-rays \\< microwaves\n\n(iv) In vacuum, the speed of ultraviolet waves compared with microwaves is:  \n(A) greater      (B) smaller      (C) the same      (D) zero",
+   "options": [
+    [
+     "A",
+     "infrared rays      (B) ultraviolet rays      (C) radio waves      (D) microwaves"
+    ],
+    [
+     "A",
+     "ultraviolet      (B) X-rays      (C) infrared      (D) gamma rays"
+    ],
+    [
+     "A",
+     "X-rays \\< UV \\< infrared \\< microwaves      (B) UV \\< X-rays \\< microwaves \\< infrared      (C) microwaves \\< infrared \\< UV \\< X-rays      (D) infrared \\< UV \\< X-rays \\< microwaves"
+    ],
+    [
+     "A",
+     "greater      (B) smaller      (C) the same      (D) zero"
+    ]
+   ],
+   "teacher_solution": "**(i)** Ozone absorbs harmful ultraviolet radiation from the Sun. **Answer: (B)** \\[1\\]\n\n**(ii)** The warm ground emits infrared radiation, which CO₂ absorbs and traps. **Answer: (C)** \\[1\\]\n\n**(iii)** Order of wavelength in the spectrum: γ \\< X-rays \\< UV \\< visible \\< infrared \\< microwaves \\< radio. **Answer: (A)** \\[1\\]\n\n**(iv)** All electromagnetic waves travel in vacuum at the same speed:\n\nc=100=3×108 m s-1\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch08-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Electromagnetic Waves",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Using a capacitor being charged, show why Ampere's circuital law needs a displacement current. Write the Ampere–Maxwell law. (2)  \n(b) State any two properties of electromagnetic waves. (1)  \n(c) The electric field of a plane EM wave in vacuum is Ey = 60 sin(0.5 × 10³ x + 1.5 × 10¹¹ t) V/m. Find its wavelength, frequency, the amplitude of the magnetic field and the direction of propagation. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\nApply Ampere's law to the loop C around the wire leading to the capacitor. For the flat surface S₁ bounded by C, the current i crosses it:\n\n∮Bdl=0i\n\nFor the pot-shaped surface S₂, also bounded by C but passing between the plates, no conduction current crosses it:\n\n∮Bdl=0\n\nThe same loop gives two different answers, so Ampere's law is incomplete. \\[1\\]\n\nBetween the plates the electric flux is changing. Maxwell added the displacement current id = ε₀ dΦE/dt, which equals i, so both surfaces give the same result: \\[1\\]\n\n∮Bdl=0(ic+0dEdt)\n\n**(b)** Any two \\[½ + ½\\]:  \nThey are transverse: E, B and the direction of travel are mutually perpendicular.  \nThey need no material medium.  \nIn vacuum they all travel at c = 1/√(µ₀ε₀).  \nE₀/B₀ = c.  \nThey carry energy and momentum.\n\n**(c)**\n\n**Given (compare with E = E₀ sin(kx + ωt)):**\n\nE0=60 V m-1, k=0.5×103 m-1, =1.5×1011 rad s-1\n\n**Wavelength:**\n\n|  |  |\n| :-: | :-: |\n| \\\\=2k=6.28500 |   |\n| ≈1.26×10-2 m | \\\\\\[½\\\\\\] |\n\n**Frequency:**\n\n|  |  |\n| :-: | :-: |\n| f=2=1.5×10116.28 |   |\n| f≈2.39×1010 Hz | \\\\\\[½\\\\\\] |\n\n**Magnetic field amplitude** (check: ω/k = 3 × 10⁸ m/s = c):\n\n|  |  |\n| :-: | :-: |\n| B0=E0c=603×108 |   |\n| B0=2×10-7 T | \\\\\\[½\\\\\\] |\n\n**Direction:** the phase is (kx + ωt), so the wave travels along the **negative x-direction**. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 4.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch09-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Ray Optics and Optical Instruments",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A coin lies at the bottom of a beaker filled with water (n = 4/3) to a depth of 12 cm. Seen from directly above, the coin appears raised by:  \n(A) 3 cm  \n(B) 4 cm  \n(C) 9 cm  \n(D) 16 cm",
+   "options": [
+    [
+     "A",
+     "3 cm"
+    ],
+    [
+     "B",
+     "4 cm"
+    ],
+    [
+     "C",
+     "9 cm"
+    ],
+    [
+     "D",
+     "16 cm"
+    ]
+   ],
+   "teacher_solution": "**Given:** real depth = 12 cm, n = 4/3.\n\n**Apparent depth (viewed normally):**\n\napparent depth=real depthn=124/3=12×34=9 cm\n\n**Apparent shift:**\n\nshift=12-9\n\nshift=3 cm\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch09-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Ray Optics and Optical Instruments",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** A biconvex glass lens (n = 1.5) acts as a diverging lens when immersed in carbon disulphide (n = 1.63).  \n**Reason (R):** The focal length of a lens depends on the refractive index of the lens material relative to the surrounding medium.",
+   "options": [],
+   "teacher_solution": "**Lens maker's formula in a medium:**\n\n1f=(nlensnmedium-1)(1R1-1R2)\n\nFor a biconvex lens, (1/R₁ − 1/R₂) is positive.\n\nnlensnmedium-1=1.51.63-1=0.92-1\\<0\n\nSo f is negative and the lens diverges: A is true. R is true and is the reason.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch09-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Ray Optics and Optical Instruments",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "An optical fibre has a core of refractive index 1.50 and a cladding of refractive index 1.44.  \n(a) Find the critical angle at the core–cladding boundary.  \n(b) Why must the cladding have a lower refractive index than the core?",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Given:**\n\nn1=1.50 (core), n2=1.44 (cladding)\n\n**Formula used:**\n\nsinC=n2n1\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| sinC=1.441.50=0.96 | \\\\\\[½\\\\\\] |\n| C=sin-1(0.96)≈73.7° | \\\\\\[½\\\\\\] |\n\n**(b)** Total internal reflection can happen only when light travels from a denser to a rarer medium. \\[½\\]  \nWith a lower-index cladding, light striking the core–cladding boundary at more than 73.7° is totally reflected again and again, so it stays trapped in the core. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch09-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Ray Optics and Optical Instruments",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A thin convex lens of focal length 20 cm is placed in contact with a thin concave lens of focal length 30 cm. An object is kept 90 cm from the combination.  \n(a) Find the power and focal length of the combination.  \n(b) Find the position of the image.  \n(c) Find the magnification and state the nature of the image.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nf1=+20 cm, f2=-30 cm, u=-90 cm\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| P=1f1+1f2=10.20+1-0.30 |   |\n| P=5-3.33 |   |\n| P≈+1.67 D |   |\n| f=1P=0.6 m=60 cm (converging) | \\\\\\[1\\\\\\] |\n\n**(b)** Lens formula:\n\n|  |  |\n| :-: | :-: |\n| 1v-1u=1f |   |\n| 1v=160+1-90=3-2180=1180 |   |\n| v=+180 cm | \\\\\\[1\\\\\\] |\n\nThe image is 180 cm on the other side of the lens.\n\n**(c)**\n\n|  |  |\n| :-: | :-: |\n| m=vu=180-90 |   |\n| m=-2 | \\\\\\[½\\\\\\] |\n\nThe image is **real, inverted and twice the size** of the object. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch09-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Ray Optics and Optical Instruments",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nA school astronomy club builds a refracting telescope to view the Moon. They use an objective lens of focal length 100 cm and an eyepiece of focal length 5 cm. In normal adjustment the final image is formed at infinity.\n\n(i) The magnifying power in normal adjustment is:  \n(A) 5      (B) 20      (C) 95      (D) 105\n\n(ii) The distance between the objective and the eyepiece is:  \n(A) 5 cm      (B) 95 cm      (C) 100 cm      (D) 105 cm\n\n(iii) To see fainter stars and finer detail, the club should:  \n(A) use an objective of larger diameter      (B) use an objective of smaller diameter      (C) use an eyepiece of longer focal length      (D) shorten the tube\n\n(iv) The final image of the Moon seen through this telescope is:  \n(A) erect and real      (B) inverted and virtual      (C) erect and virtual      (D) inverted and real",
+   "options": [
+    [
+     "A",
+     "5      (B) 20      (C) 95      (D) 105"
+    ],
+    [
+     "A",
+     "5 cm      (B) 95 cm      (C) 100 cm      (D) 105 cm"
+    ],
+    [
+     "A",
+     "use an objective of larger diameter      (B) use an objective of smaller diameter      (C) use an eyepiece of longer focal length      (D) shorten the tube"
+    ],
+    [
+     "A",
+     "erect and real      (B) inverted and virtual      (C) erect and virtual      (D) inverted and real"
+    ]
+   ],
+   "teacher_solution": "**Given:**\n\nfo=100 cm, fe=5 cm\n\n**(i)**\n\nm=fofe=1005\n\nm=20\n\n**Answer: (B)** \\[1\\]\n\n**(ii)** In normal adjustment the focal points coincide:\n\nL=fo+fe=100+5\n\nL=105 cm\n\n**Answer: (D)** \\[1\\]\n\n**(iii)** A wider objective collects more light (fainter stars become visible) and has a higher resolving power (finer detail). **Answer: (A)** \\[1\\]\n\n**(iv)** The objective forms a real, inverted image; the eyepiece magnifies it as a virtual image. So the final image is inverted and virtual. **Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch09-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Ray Optics and Optical Instruments",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) With a labelled ray diagram, derive the relation between the refractive index of the material of a prism, its angle A and its angle of minimum deviation δm. (3)  \n(b) A prism of angle 60° gives a minimum deviation of 30°. Find the refractive index of its glass and the critical angle for this glass in air. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\nA ray incident at angle i on face AB refracts at angle r₁, travels along QR, refracts again at face AC at angle r₂ and emerges at angle e. δ is the angle between the incident and emergent rays. \\[½\\]\n\n**Geometry of the prism:** \\[½\\]\n\nr1+r2=A\n\n\\=i+e-A\n\n**Minimum deviation:** the ray passes symmetrically, so i = e and r₁ = r₂ = r. Then\n\n|  |  |\n| :-: | :-: |\n| 2r=Ar=A2 |   |\n| m=2i-Ai=A+m2 | \\\\\\[1\\\\\\] |\n\n**Snell's law at face AB:**\n\n|  |  |\n| :-: | :-: |\n| n=sinisinr |   |\n| n=sin(A+m2)sin(A2) | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n**Given:**\n\nA=60°, m=30°\n\n**Refractive index:**\n\n|  |  |\n| :-: | :-: |\n| n=sin(60°+30°2)sin(60°2)=sin45°sin30°=0.7070.5 |   |\n| n=1.414 (=2) | \\\\\\[1\\\\\\] |\n\n**Critical angle:**\n\n|  |  |\n| :-: | :-: |\n| sinC=1n=12 |   |\n| C=45° | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch10-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Wave Optics",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A Young's double-slit set-up gives fringes of width β in air. The whole apparatus is now immersed in water (n = 4/3) without any other change. The new fringe width is:  \n(A) 4β/3  \n(B) 3β/4  \n(C) β  \n(D) 16β/9",
+   "options": [
+    [
+     "A",
+     "4β/3"
+    ],
+    [
+     "B",
+     "3β/4"
+    ],
+    [
+     "C",
+     "β"
+    ],
+    [
+     "D",
+     "16β/9"
+    ]
+   ],
+   "teacher_solution": "**Fringe width in air:**\n\n\\=λDd\n\n**Wavelength in water:** frequency stays the same, speed falls n times, so\n\nw=n\n\n**New fringe width:**\n\n'=wDd=n=4/3\n\n'=34\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch10-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Wave Optics",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** In single-slit diffraction, the central bright band becomes wider when the slit is made narrower.  \n**Reason (R):** The angular width of the central maximum is 2λ/a, where a is the slit width.",
+   "options": [],
+   "teacher_solution": "The first minimum is at a sin θ = λ, so θ ≈ λ/a.\n\nThe central maximum lies between the first minima on both sides:\n\nangular width=2=2a\n\nWhen a decreases, 2λ/a increases, so the central band widens. A and R are true and R explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch10-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Wave Optics",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "(a) Why do two separate sodium lamps placed side by side not give a sustained interference pattern?  \n(b) In a Young's double-slit experiment the maximum intensity on the screen is I₀. Find the intensity at a point where the path difference is λ/3.",
+   "options": [],
+   "teacher_solution": "**(a)** Light from two independent lamps has a phase difference that changes randomly and very rapidly (atoms emit independently), so the sources are not coherent. \\[½\\]  \nThe bright and dark fringes shift millions of times per second, so the eye sees only uniform brightness. \\[½\\]\n\n**(b)**\n\n**Given:**\n\nx=3, Imax=I0\n\n**Formula used:**\n\n\\=2x, I=I0cos22\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| \\\\=23=23 | \\\\\\[½\\\\\\] |\n| I=I0cos2(3)=I0×(12)2 |   |\n| I=I04 | \\\\\\[½\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch10-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Wave Optics",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "In a Young's double-slit experiment the slits are 0.5 mm apart and the screen is 1.0 m away. A student measures the fringe width as 1.2 mm.  \n(a) Find the wavelength of the light used.  \n(b) Find the distance of the third bright fringe from the central fringe.  \n(c) Find the new fringe width if the screen distance is doubled and the slit separation is halved.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nd=0.5 mm=0.5×10-3 m, D=1.0 m, =1.2×10-3 m\n\n**(a)**\n\n**Formula used:**\n\n\\=λDd=βdD\n\n|  |  |\n| :-: | :-: |\n| \\\\=1.2×10-3×0.5×10-31.0 |   |\n| \\\\=6×10-7 m=600 nm | \\\\\\[1\\\\\\] |\n\n**(b)**\n\n|  |  |\n| :-: | :-: |\n| yn=nλDd=nβ |   |\n| y3=3×1.2 |   |\n| y3=3.6 mm | \\\\\\[1\\\\\\] |\n\n**(c)**\n\n|  |  |\n| :-: | :-: |\n| '=(2D)d/2=4 λDd=4=4×1.2 |   |\n| '=4.8 mm | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 3,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch10-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Wave Optics",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nIn a physics lab, a red laser of wavelength 630 nm is shone on a single slit 0.1 mm wide. A diffraction pattern with a broad central bright band and fainter side bands is seen on a screen 2 m away.\n\n(i) The angular position of the first minimum is:  \n(A) 3.15 × 10⁻³ rad      (B) 6.3 × 10⁻³ rad      (C) 1.26 × 10⁻² rad      (D) 6.3 × 10⁻⁴ rad\n\n(ii) The linear width of the central bright band on the screen is about:  \n(A) 1.26 cm      (B) 2.52 cm      (C) 5.04 cm      (D) 0.63 cm\n\n(iii) If the slit is made 0.2 mm wide, the width of the central band:  \n(A) doubles      (B) halves      (C) stays the same      (D) becomes four times\n\n(iv) If the red laser is replaced by a blue laser, the central band:  \n(A) becomes wider      (B) becomes narrower      (C) stays the same      (D) disappears",
+   "options": [
+    [
+     "A",
+     "3.15 × 10⁻³ rad      (B) 6.3 × 10⁻³ rad      (C) 1.26 × 10⁻² rad      (D) 6.3 × 10⁻⁴ rad"
+    ],
+    [
+     "A",
+     "1.26 cm      (B) 2.52 cm      (C) 5.04 cm      (D) 0.63 cm"
+    ],
+    [
+     "A",
+     "doubles      (B) halves      (C) stays the same      (D) becomes four times"
+    ],
+    [
+     "A",
+     "becomes wider      (B) becomes narrower      (C) stays the same      (D) disappears"
+    ]
+   ],
+   "teacher_solution": "**Given:**\n\n\\=630×10-9 m, a=0.1×10-3 m, D=2 m\n\n**(i)**\n\nasin=a=630×10-90.1×10-3\n\n\\=6.3×10-3 rad\n\n**Answer: (B)** \\[1\\]\n\n**(ii)**\n\nw=2λDa=2×6.3×10-3×2\n\nw=2.52×10-2 m=2.52 cm\n\n**Answer: (B)** \\[1\\]\n\n**(iii)** w ∝ 1/a, so doubling a halves the width. **Answer: (B)** \\[1\\]\n\n**(iv)** w ∝ λ, and blue light has a shorter wavelength than red, so the band becomes narrower. **Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch10-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Wave Optics",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) State Huygens' principle. Using it, prove Snell's law of refraction for a plane wavefront going from a rarer medium (speed v₁) to a denser medium (speed v₂). (3)  \n(b) Light of wavelength 600 nm in air enters glass of refractive index 1.5. Find its frequency, speed and wavelength in glass. (2)",
+   "options": [],
+   "teacher_solution": "**(a) Huygens' principle:** Every point on a wavefront acts as a source of secondary wavelets that spread out with the speed of the wave. The new wavefront at a later time is the forward envelope (common tangent) of these wavelets. \\[1\\]\n\nA plane wavefront AB meets the surface at angle i, with A just touching the surface. In the time t that the disturbance from B takes to reach C in medium 1, the wavelet from A travels into medium 2: \\[½\\]\n\nBC=v1t, AE=v2t\n\nThe refracted wavefront CE is the tangent drawn from C to the wavelet of radius v₂t about A. It makes angle r with the surface. \\[½\\]\n\n**From triangles ABC and AEC:** \\[½\\]\n\nsini=BCAC=v1tAC\n\nsinr=AEAC=v2tAC\n\n**Divide, and use n = c/v:** \\[½\\]\n\nsinisinr=v1v2=c/n1c/n2\n\nsinisinr=n2n1\n\nThis is Snell's law.\n\n**(b)**\n\n**Given:**\n\n\\=600×10-9 m, n=1.5, c=3×108 m s-1\n\n**Frequency (does not change on refraction):**\n\n|  |  |\n| :-: | :-: |\n| f=c=3×108600×10-9 |   |\n| f=5×1014 Hz | \\\\\\[½\\\\\\] |\n\n**Speed in glass:**\n\n|  |  |\n| :-: | :-: |\n| v=cn=3×1081.5 |   |\n| v=2×108 m s-1 | \\\\\\[½\\\\\\] |\n\n**Wavelength in glass:**\n\n|  |  |\n| :-: | :-: |\n| '=n=6001.5 |   |\n| '=400 nm | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch11-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "Light of a fixed frequency, above the threshold, falls on a photosensitive metal. If the intensity of the light is doubled:  \n(A) the photocurrent doubles and the maximum kinetic energy stays the same  \n(B) the photocurrent stays the same and the maximum kinetic energy doubles  \n(C) both the photocurrent and the maximum kinetic energy double  \n(D) the stopping potential doubles",
+   "options": [
+    [
+     "A",
+     "the photocurrent doubles and the maximum kinetic energy stays the same"
+    ],
+    [
+     "B",
+     "the photocurrent stays the same and the maximum kinetic energy doubles"
+    ],
+    [
+     "C",
+     "both the photocurrent and the maximum kinetic energy double"
+    ],
+    [
+     "D",
+     "the stopping potential doubles"
+    ]
+   ],
+   "teacher_solution": "Intensity is proportional to the number of photons arriving per second. Doubling it doubles the number of photons, and each photon ejects at most one electron, so the photocurrent doubles.\n\nEach photon still has energy hν, so by Einstein's equation\n\nKmax=hν-0\n\nKmax does not change.\n\nStopping potential V₀ = Kmax/e also stays the same, so (D) is wrong.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch11-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** A metal surface emits no electrons under very bright red light, but does emit them under faint violet light.  \n**Reason (R):** Photoelectric emission occurs only if the energy hν of each photon is at least equal to the work function of the metal.",
+   "options": [],
+   "teacher_solution": "Energy of one photon E = hν. Red light has a lower frequency than violet light.\n\nOne photon is absorbed by one electron. For red light hν \\< φ₀, so no electron can escape, however many photons arrive. For violet light hν \\> φ₀, so electrons are emitted even when the light is faint. A is true.\n\nR states this condition and explains A.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch11-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "(a) An electron is accelerated from rest through 100 V in an electron microscope. Find its de Broglie wavelength.  \n(b) Would a proton accelerated through the same potential have a longer or shorter wavelength? By what factor?",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Given:** V = 100 V\n\n**Formula used:**\n\n\\=h2meV=1.227V nm\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| \\\\=1.227100=1.22710 |   |\n| ≈0.123 nm | \\\\\\[1\\\\\\] |\n\n**(b)** For the same charge and the same V,\n\n|  |  |\n| :-: | :-: |\n| \\\\=h2mqV1m | \\\\\\[½\\\\\\] |\n| ep=mpme=1836≈43 |   |\n\nThe proton's wavelength is **shorter, by a factor of about 43**. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch11-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "Light of wavelength 400 nm falls on a metal of work function 2.0 eV. (Take hc = 1240 eV nm.)  \n(a) Find the maximum kinetic energy of the emitted electrons.  \n(b) Find the stopping potential.  \n(c) Find the threshold wavelength of the metal.",
+   "options": [],
+   "teacher_solution": "**Given:**\n\n\\=400 nm, 0=2.0 eV, hc=1240 eV nm\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| E=hc=1240400=3.1 eV | \\\\\\[½\\\\\\] |\n| Kmax=E-0=3.1-2.0 |   |\n| Kmax=1.1 eV | \\\\\\[½\\\\\\] |\n\n**(b)**\n\n|  |  |\n| :-: | :-: |\n| eV0=Kmax |   |\n| V0=1.1 V | \\\\\\[1\\\\\\] |\n\n**(c)**\n\n|  |  |\n| :-: | :-: |\n| 0=hc0=12402.0 |   |\n| 0=620 nm | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    1
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch11-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nAutomatic street lights use a photocell. Its cathode is coated with caesium, of work function 2.14 eV. In daylight, photoelectrons from the cathode keep a relay switched so that the lamps stay off. At dusk the current drops and the lamps switch on. Take h = 6.63 × 10⁻³⁴ J s and 1 eV = 1.6 × 10⁻¹⁹ J.\n\n(i) The threshold frequency of caesium is about:  \n(A) 2.6 × 10¹⁴ Hz      (B) 5.2 × 10¹⁴ Hz      (C) 7.8 × 10¹⁴ Hz      (D) 1.0 × 10¹⁵ Hz\n\n(ii) A graph of stopping potential against frequency for this cell is a straight line whose slope equals:  \n(A) h      (B) e/h      (C) h/e      (D) φ₀/e\n\n(iii) When the daylight becomes brighter at the same frequency:  \n(A) the stopping potential increases      (B) the saturation current increases      (C) the threshold frequency decreases      (D) nothing changes\n\n(iv) If only light of wavelength 700 nm (photon energy ≈ 1.77 eV) falls on the cell:  \n(A) electrons are emitted with 0.37 eV      (B) electrons are emitted with 1.77 eV      (C) no electrons are emitted      (D) electrons are emitted only if the light is bright",
+   "options": [
+    [
+     "A",
+     "2.6 × 10¹⁴ Hz      (B) 5.2 × 10¹⁴ Hz      (C) 7.8 × 10¹⁴ Hz      (D) 1.0 × 10¹⁵ Hz"
+    ],
+    [
+     "A",
+     "h      (B) e/h      (C) h/e      (D) φ₀/e"
+    ],
+    [
+     "A",
+     "the stopping potential increases      (B) the saturation current increases      (C) the threshold frequency decreases      (D) nothing changes"
+    ],
+    [
+     "A",
+     "electrons are emitted with 0.37 eV      (B) electrons are emitted with 1.77 eV      (C) no electrons are emitted      (D) electrons are emitted only if the light is bright"
+    ]
+   ],
+   "teacher_solution": "**(i)**\n\n0=0h=2.14×1.6×10-196.63×10-34=3.42×10-196.63×10-34\n\n0≈5.2×1014 Hz\n\n**Answer: (B)** \\[1\\]\n\n**(ii)** From Einstein's equation:\n\neV0=hν-0\n\nV0=(he)-0e\n\nThis is a straight line (y = mx + c) with slope h/e.\n\n**Answer: (C)** \\[1\\]\n\n**(iii)** Brighter light means more photons per second, so more photoelectrons and a larger saturation current. V₀ and ν₀ do not depend on intensity. **Answer: (B)** \\[1\\]\n\n**(iv)** 1.77 eV \\< 2.14 eV, so no photon has enough energy to free an electron, however bright the light. **Answer: (C)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch11-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Dual Nature of Radiation and Matter",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Write Einstein's photoelectric equation. Use it to explain (i) the existence of a threshold frequency, (ii) why the maximum kinetic energy does not depend on intensity, and (iii) why emission is instantaneous. (3)  \n(b) In an experiment, light of frequency 8 × 10¹⁴ Hz needs a stopping potential of 1.30 V, and light of 6 × 10¹⁴ Hz needs 0.47 V. Find Planck's constant and the work function of the metal. (2)",
+   "options": [],
+   "teacher_solution": "**(a) Einstein's equation:** \\[1\\]\n\nKmax=hν-0=h(-0)\n\n**(i) Threshold frequency:** Kmax cannot be negative, so emission needs\n\n|  |  |\n| :-: | :-: |\n| hν00=0h | \\\\\\[½\\\\\\] |\n\n**(ii) No dependence on intensity:** Kmax depends only on hν and φ₀. Intensity changes only the number of photons, not the energy of each, so it changes the number of electrons but not Kmax. \\[½\\]\n\n**(iii) Instantaneous emission:** Light is absorbed as whole photons. One photon gives all its energy to one electron in a single event, so there is no time lag even in very faint light. \\[1\\]\n\n**(b)**\n\n**Given:**\n\n1=8×1014 Hz, V1=1.30 V\n\n2=6×1014 Hz, V2=0.47 V\n\n**Formula used:**\n\neV0=hν-0\n\n**Write it for both readings and subtract:**\n\neV1=h1-0\n\neV2=h2-0\n\ne(V1-V2)=h(1-2)\n\n**Planck's constant:**\n\n|  |  |\n| :-: | :-: |\n| h=e(V1-V2)1-2=1.6×10-19×0.832×1014 |   |\n| h≈6.64×10-34 J s | \\\\\\[1\\\\\\] |\n\n**Work function:**\n\n|  |  |\n| :-: | :-: |\n| 0=h1-eV1 |   |\n| h1=6.64×10-34×8×10141.6×10-19 eV=3.32 eV |   |\n| 0=3.32-1.30 |   |\n| 0≈2.02 eV | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    0.5,
+    0.5,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch12-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Atoms",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "A sample of hydrogen atoms is excited to the n = 4 level. The maximum number of different spectral lines that can be emitted as the atoms return to the ground state is:  \n(A) 3  \n(B) 4  \n(C) 6  \n(D) 10",
+   "options": [
+    [
+     "A",
+     "3"
+    ],
+    [
+     "B",
+     "4"
+    ],
+    [
+     "C",
+     "6"
+    ],
+    [
+     "D",
+     "10"
+    ]
+   ],
+   "teacher_solution": "An electron in n = 4 can jump down to any lower level, and from there to any level below that.\n\nCount the possible transitions:\n\n4→3, 4→2, 4→1, 3→2, 3→1, 2→1, which is 6 lines.\n\nCheck with the formula:\n\nN=n(n-1)2=4×32=6\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch12-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Atoms",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** In the α-particle scattering experiment, a very small fraction of α-particles is deflected through angles greater than 90°.  \n**Reason (R):** The positive charge and almost all the mass of an atom are concentrated in a tiny nucleus.",
+   "options": [],
+   "teacher_solution": "Most α-particles pass far from the nucleus through empty space and are hardly deflected.\n\nOnly those coming very close to the tiny, heavy, positive nucleus feel a strong Coulomb repulsion and are turned back. Since the nucleus is so small, very few particles do this. A is true.\n\nR gives exactly this reason.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch12-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Atoms",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "The ground-state energy of hydrogen is −13.6 eV.  \n(a) Find the energy of the electron in the n = 2 level and the energy needed to ionise the atom from this level.  \n(b) Find the wavelength of the photon emitted in the transition n = 3 → n = 2, and name its colour. (Take hc = 1240 eV nm.)",
+   "options": [],
+   "teacher_solution": "**Formula used:**\n\nEn=-13.6n2 eV\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| E2=-13.64=-3.4 eV | \\\\\\[½\\\\\\] |\n| Ionisation energy from n=2=3.4 eV | \\\\\\[½\\\\\\] |\n\n**(b)**\n\n|  |  |\n| :-: | :-: |\n| E3=-13.69=-1.51 eV |   |\n| E=E3-E2=-1.51-(-3.4)=1.89 eV |   |\n| \\\\=hcE=12401.89 |   |\n| ≈656 nm | \\\\\\[1\\\\\\] |\n\nThis wavelength is **red** light (the Hα line of the Balmer series).",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1
+   ],
+   "step_marks_total": 2.0,
+   "has_given": false,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch12-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Atoms",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "Using Bohr's postulates, show that for a hydrogen atom  \n(a) the radius of the n-th orbit is proportional to n², and  \n(b) the orbital speed of the electron is proportional to 1/n.  \n(c) Find the ratio of the radii, and of the speeds, for the n = 2 and n = 1 orbits.",
+   "options": [],
+   "teacher_solution": "**Centripetal force = Coulomb force:**\n\nmv2r=ke2r2mv2r=ke2 ...(1)\n\n**Bohr's quantisation condition:**\n\n|  |  |\n| :-: | :-: |\n| mvr=nh2 ...(2) | \\\\\\[½\\\\\\] |\n\n**(a) Radius:** dividing (1) by (2),\n\nv=2πke2nh ...(3)\n\nPutting (3) into (2):\n\n|  |  |\n| :-: | :-: |\n| r=nh2πmv=n2h242mke2 |   |\n| rnn2 | \\\\\\[1\\\\\\] |\n\n**(b) Speed:** from (3),\n\n|  |  |\n| :-: | :-: |\n| vn1n | \\\\\\[½\\\\\\] |\n\n**(c) Ratios:**\n\n|  |  |\n| :-: | :-: |\n| r2r1=2212 |   |\n| r2r1=4 |   |\n| v2v1=12 |   |\n| v2:v1=1:2 | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    1,
+    0.5,
+    1
+   ],
+   "step_marks_total": 3.0,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch12-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Atoms",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nWhen hydrogen gas in a discharge tube is viewed through a spectrometer, four bright visible lines are seen: red, blue-green, blue and violet. They belong to the Balmer series. Bohr explained that each line is emitted when an electron jumps from a higher orbit to a fixed lower orbit, and the photon energy equals the difference of the two energy levels. Take E₁ = −13.6 eV and hc = 1240 eV nm.\n\n(i) In the Balmer series the electron jumps down to:  \n(A) n = 1      (B) n = 2      (C) n = 3      (D) n = 4\n\n(ii) The shortest wavelength of the Balmer series (series limit) is about:  \n(A) 122 nm      (B) 365 nm      (C) 656 nm      (D) 820 nm\n\n(iii) Lines of the Lyman series lie in the:  \n(A) infrared region      (B) visible region      (C) ultraviolet region      (D) microwave region\n\n(iv) The energy needed to remove the electron from a hydrogen atom in its ground state is:  \n(A) 3.4 eV      (B) 10.2 eV      (C) 12.1 eV      (D) 13.6 eV",
+   "options": [
+    [
+     "A",
+     "n = 1      (B) n = 2      (C) n = 3      (D) n = 4"
+    ],
+    [
+     "A",
+     "122 nm      (B) 365 nm      (C) 656 nm      (D) 820 nm"
+    ],
+    [
+     "A",
+     "infrared region      (B) visible region      (C) ultraviolet region      (D) microwave region"
+    ],
+    [
+     "A",
+     "3.4 eV      (B) 10.2 eV      (C) 12.1 eV      (D) 13.6 eV"
+    ]
+   ],
+   "teacher_solution": "**(i)** By definition, Balmer lines end on n = 2. **Answer: (B)** \\[1\\]\n\n**(ii)** The series limit is the jump n = ∞ → n = 2:\n\nE=0-(-3.4)=3.4 eV\n\n\\=12403.4\n\n≈365 nm\n\n**Answer: (B)** \\[1\\]\n\n**(iii)** Lyman lines end on n = 1. The smallest energy gap is 10.2 eV (λ ≈ 122 nm), so all of them are ultraviolet. **Answer: (C)** \\[1\\]\n\n**(iv)** Ionisation energy = 0 − (−13.6 eV) = 13.6 eV. **Answer: (D)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch12-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Atoms",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Using Bohr's model, derive an expression for the total energy of the electron in the n-th orbit of a hydrogen atom, and show that it equals −13.6/n² eV. (3)  \n(b) An electron jumps from n = 4 to n = 2. Find the energy and wavelength of the emitted photon, and name the series it belongs to. (2)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Kinetic energy:** from mv²/r = ke²/r²,\n\n|  |  |\n| :-: | :-: |\n| K=12mv2=ke22r | \\\\\\[½\\\\\\] |\n\n**Potential energy:**\n\n|  |  |\n| :-: | :-: |\n| U=-ke2r | \\\\\\[½\\\\\\] |\n\n**Total energy:**\n\n|  |  |\n| :-: | :-: |\n| E=K+U=ke22r-ke2r |   |\n| E=-ke22r | \\\\\\[½\\\\\\] |\n\n**Put in the Bohr radius:**\n\n|  |  |\n| :-: | :-: |\n| rn=n2h242mke2 |   |\n| En=-ke2242mke2n2h2 |   |\n| En=-22mk2e4n2h2 | \\\\\\[1\\\\\\] |\n\n**Value:** putting the values of m, e, h and k, the constant equals 2.18 × 10⁻¹⁸ J = 13.6 eV.\n\n|  |  |\n| :-: | :-: |\n| En=-13.6n2 eV | \\\\\\[½\\\\\\] |\n\n**(b)**\n\n**Given:** n₁ = 2, n₂ = 4\n\n**Formula used:**\n\nE=13.6(1n12-1n22) eV\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| E=13.6(14-116)=13.6×316 |   |\n| E=2.55 eV | \\\\\\[½\\\\\\] |\n| \\\\=hcE=12402.55 |   |\n| ≈486 nm | \\\\\\[1\\\\\\] |\n\nThe photon is blue-green, and since the jump ends on n = 2 it belongs to the **Balmer series** (Hβ line). \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5,
+    1,
+    0.5
+   ],
+   "step_marks_total": 5.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch13-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Nuclei",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "The ratio of the nuclear radius of ¹²⁵Te to that of ²⁷Al is:  \n(A) 125 : 27  \n(B) 25 : 9  \n(C) 5 : 3  \n(D) √125 : √27",
+   "options": [
+    [
+     "A",
+     "125 : 27"
+    ],
+    [
+     "B",
+     "25 : 9"
+    ],
+    [
+     "C",
+     "5 : 3"
+    ],
+    [
+     "D",
+     "√125 : √27"
+    ]
+   ],
+   "teacher_solution": "**Formula:** nuclear radius depends on mass number as\n\nR=R0A1/3RA1/3\n\n**Ratio:**\n\nRTeRAl=(12527)1/3=53\n\nSo RTe : RAl = 5 : 3.\n\n**Answer: (C)** \\[1\\]",
+   "final_option": "C",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch13-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Nuclei",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** Energy is released when a heavy nucleus such as ²³⁵U splits into two medium-mass nuclei.  \n**Reason (R):** The binding energy per nucleon of medium-mass nuclei is greater than that of heavy nuclei.",
+   "options": [],
+   "teacher_solution": "For uranium, BE/A ≈ 7.6 MeV. For the fragments (A ≈ 90–140), BE/A ≈ 8.5 MeV.\n\nAfter fission the nucleons are more tightly bound. The gain, about 0.9 MeV × 236 ≈ 200 MeV, is released as energy. A is true.\n\nR gives exactly this reason.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch13-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Nuclei",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "Find the mass defect, the binding energy and the binding energy per nucleon of the helium nucleus ⁴₂He.  \nGiven: m(⁴₂He) = 4.002603 u, m(¹₁H) = 1.007825 u, mn = 1.008665 u, 1 u = 931.5 MeV/c².",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nZ=2, N=2, A=4\n\n**Formula used:**\n\nm=ZmH+Nmn-mnucleus\n\nEb=Δm×931.5 MeV\n\n**Mass defect:**\n\n|  |  |\n| :-: | :-: |\n| m=2(1.007825)+2(1.008665)-4.002603 |   |\n| m=2.015650+2.017330-4.002603 |   |\n| m=0.030377 u | \\\\\\[½\\\\\\] |\n\n**Binding energy:**\n\n|  |  |\n| :-: | :-: |\n| Eb=0.030377×931.5 |   |\n| Eb≈28.3 MeV | \\\\\\[1\\\\\\] |\n\n**Binding energy per nucleon:**\n\n|  |  |\n| :-: | :-: |\n| EbA=28.34 |   |\n| EbA≈7.07 MeV/nucleon | \\\\\\[½\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    1,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch13-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Nuclei",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "A nuclear power reactor produces 1000 MW of power. Each fission of ²³⁵U releases 200 MeV.  \n(a) How many fissions take place per second?  \n(b) How much ²³⁵U is used up in one day?  \n(c) Why does a nucleus with a higher binding energy per nucleon count as more stable?",
+   "options": [],
+   "teacher_solution": "**Given:**\n\nP=1000 MW=109 W\n\nE=200 MeV=200×1.6×10-13 J=3.2×10-11 J\n\n**(a)**\n\n|  |  |\n| :-: | :-: |\n| n=PE=1093.2×10-11 |   |\n| n=3.125×1019 fissions per second | \\\\\\[1\\\\\\] |\n\n**(b)**\n\nFissions per day=3.125×1019×86400=2.7×1024\n\n235 g of U contains 6.02 × 10²³ nuclei, so\n\n|  |  |\n| :-: | :-: |\n| m=2.7×10246.02×1023×235 g |   |\n| m≈1.05 kg per day | \\\\\\[1\\\\\\] |\n\n**(c)** Binding energy per nucleon is the energy needed, on average, to pull one nucleon out of the nucleus. The larger it is, the more energy it takes to break the nucleus apart, so the nucleus is more tightly bound and more stable. \\[1\\]",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 3,
+   "has_given": true,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch13-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Nuclei",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nThe Sun has been shining for about 4.5 billion years. In its core, at about 1.5 × 10⁷ K, four hydrogen nuclei fuse step by step into one helium nucleus. The net reaction releases about 26.7 MeV. Such fusion needs very high temperatures, because the positively charged nuclei must come very close together. Scientists are trying to build fusion reactors on Earth because fusion fuel is plentiful and leaves little radioactive waste.\n\n(i) The very high temperature is needed for fusion mainly to:  \n(A) ionise the atoms      (B) give the nuclei enough kinetic energy to overcome Coulomb repulsion      (C) produce neutrons      (D) increase the density\n\n(ii) In the fusion of light nuclei, energy is released because:  \n(A) the total number of nucleons increases      (B) the binding energy per nucleon of the product is higher      (C) the mass of the products is greater      (D) electrons are destroyed\n\n(iii) The energy released per nucleon in the solar reaction is about:  \n(A) 0.7 MeV      (B) 3.3 MeV      (C) 6.7 MeV      (D) 26.7 MeV\n\n(iv) Compared with fission, controlled fusion on Earth is:  \n(A) easier, because it needs a low temperature      (B) already widely used      (C) hard, because the plasma must be held at extremely high temperature      (D) impossible in principle",
+   "options": [
+    [
+     "A",
+     "ionise the atoms      (B) give the nuclei enough kinetic energy to overcome Coulomb repulsion      (C) produce neutrons      (D) increase the density"
+    ],
+    [
+     "A",
+     "the total number of nucleons increases      (B) the binding energy per nucleon of the product is higher      (C) the mass of the products is greater      (D) electrons are destroyed"
+    ],
+    [
+     "A",
+     "0.7 MeV      (B) 3.3 MeV      (C) 6.7 MeV      (D) 26.7 MeV"
+    ],
+    [
+     "A",
+     "easier, because it needs a low temperature      (B) already widely used      (C) hard, because the plasma must be held at extremely high temperature      (D) impossible in principle"
+    ]
+   ],
+   "teacher_solution": "**(i)** Nuclei repel each other. Only at very high temperature do they move fast enough to come within the range of the nuclear force. **Answer: (B)** \\[1\\]\n\n**(ii)** The helium nucleus has a much higher BE/A (≈ 7.07 MeV) than hydrogen isotopes, and the increase in binding energy is released. **Answer: (B)** \\[1\\]\n\n**(iii)** Four protons, so 4 nucleons take part:\n\n26.74≈6.7 MeV per nucleon\n\n**Answer: (C)** \\[1\\]\n\n**(iv)** No material container can hold a plasma at about 10⁸ K, so magnetic confinement is needed, and this is still experimental. **Answer: (C)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch13-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Nuclei",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Draw the graph of binding energy per nucleon against mass number. Write any three important conclusions from it, and use it to explain the release of energy in fission and fusion. (3)  \n(b) Find the energy released in the reaction ²₁H + ²₁H → ³₂He + n.  \nGiven: m(²₁H) = 2.014102 u, m(³₂He) = 3.016029 u, mn = 1.008665 u, 1 u = 931.5 MeV/c². (2)",
+   "options": [],
+   "teacher_solution": "**(a) Graph:** \\[1\\]\n\n**Conclusions:** \\[1\\]\n\n  - BE/A is nearly constant, about 8 MeV, for 30 \\< A \\< 170, so nuclear forces are short-range and saturate.\n  - The peak is about 8.75 MeV near A = 56 (iron), so these nuclei are the most stable.\n  - BE/A falls slowly for heavy nuclei (≈ 7.6 MeV for A = 238) and is low for light nuclei (except peaks such as ⁴He).\n\n**Energy release:** \\[1\\]\n\n  - **Fission:** a heavy nucleus (low BE/A) splits into two medium nuclei (higher BE/A). Binding increases, so energy is released.\n  - **Fusion:** two light nuclei (low BE/A) join into a heavier nucleus with higher BE/A, so energy is released.\n\n**(b)**\n\n**Formula used:**\n\nQ=\\[mreactants-mproducts\\]×931.5 MeV\n\n**Mass of reactants:**\n\n2×2.014102=4.028204 u\n\n**Mass of products:**\n\n3.016029+1.008665=4.024694 u\n\n**Mass defect:**\n\n|  |  |\n| :-: | :-: |\n| m=4.028204-4.024694 |   |\n| m=0.003510 u | \\\\\\[1\\\\\\] |\n\n**Energy released:**\n\n|  |  |\n| :-: | :-: |\n| Q=0.003510×931.5 |   |\n| Q≈3.27 MeV | \\\\\\[1\\\\\\] |",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5,
+   "has_given": false,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch14-q01",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Semiconductor Electronics",
+   "qno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "kind_of_answer": "step solve or reason",
+   "question": "Pure silicon is doped with a small amount of indium (Group 13). The resulting semiconductor is:  \n(A) n-type, with electrons as majority carriers  \n(B) p-type, with holes as majority carriers  \n(C) intrinsic  \n(D) n-type, with holes as majority carriers",
+   "options": [
+    [
+     "A",
+     "n-type, with electrons as majority carriers"
+    ],
+    [
+     "B",
+     "p-type, with holes as majority carriers"
+    ],
+    [
+     "C",
+     "intrinsic"
+    ],
+    [
+     "D",
+     "n-type, with holes as majority carriers"
+    ]
+   ],
+   "teacher_solution": "Silicon has 4 valence electrons. Indium has 3.\n\nEach indium atom forms only 3 covalent bonds with its silicon neighbours. The missing bond is a **hole**, so indium is an acceptor impurity.\n\nHoles become the majority carriers, so the material is p-type.\n\n**Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch14-q02",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Semiconductor Electronics",
+   "qno": 2,
+   "type": "Assertion–Reason",
+   "marks": 1,
+   "kind_of_answer": "three checks (A, R, link)",
+   "question": "**Assertion (A):** The resistance of a semiconductor decreases as its temperature rises.  \n**Reason (R):** As the temperature rises, more electrons gain enough energy to cross the small band gap into the conduction band, so the number of charge carriers increases.",
+   "options": [],
+   "teacher_solution": "In a semiconductor the band gap is small (≈ 1.1 eV for Si). Heat breaks covalent bonds and creates electron–hole pairs.\n\nMore carriers means higher conductivity, so resistance falls even though collisions also increase. A is true.\n\nR gives the correct reason.\n\n**Answer: (A)** \\[1\\]",
+   "final_option": "A",
+   "step_marks": [
+    1
+   ],
+   "step_marks_total": 1,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch14-q03",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Semiconductor Electronics",
+   "qno": 3,
+   "type": "Short answer",
+   "marks": 2,
+   "kind_of_answer": "step solve",
+   "question": "(a) Silicon (Eg ≈ 1.1 eV) is a semiconductor while diamond (Eg ≈ 5.4 eV) is an insulator, although both have the same crystal structure. Explain why.  \n(b) A photodiode is made from a semiconductor with a band gap of 2.0 eV. Can it detect light of wavelength 600 nm? (Take hc = 1240 eV nm.)",
+   "options": [],
+   "teacher_solution": "**(a)** At room temperature, thermal energy can lift some electrons across silicon's small gap of 1.1 eV, so it conducts a little. \\[½\\]  \nDiamond's gap of 5.4 eV is far too large for thermal energy to cross, so its conduction band stays empty and it is an insulator. \\[½\\]\n\n**(b)**\n\n**Given:** λ = 600 nm, Eg = 2.0 eV\n\n**Formula used:**\n\nE=hc\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| E=1240600 |   |\n| E≈2.07 eV | \\\\\\[½\\\\\\] |\n\nSince 2.07 eV \\> 2.0 eV, each photon can create an electron–hole pair. **Yes, the photodiode can detect this light.** \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 2.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch14-q04",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Semiconductor Electronics",
+   "qno": 4,
+   "type": "Short answer",
+   "marks": 3,
+   "kind_of_answer": "step solve",
+   "question": "(a) Explain, with a labelled diagram, how the depletion region and the barrier potential are formed in a p-n junction. (2)  \n(b) A silicon diode (knee voltage 0.7 V) is connected in forward bias in series with a 200 Ω resistor across a 5 V battery. Find the current. What will the current be if the battery is reversed? (1)",
+   "options": [],
+   "teacher_solution": "**(a)**\n\n**Diffusion:** the p-side has many holes and the n-side many electrons. Electrons diffuse from n to p and holes from p to n, recombining near the junction. \\[½\\]\n\n**Depletion region:** near the junction, the n-side is left with uncovered positive donor ions and the p-side with negative acceptor ions. This thin layer with no free carriers is the depletion region. \\[½\\]\n\n**Barrier potential:** the ions set up an electric field from n to p. It opposes further diffusion, and the corresponding potential difference V0 (≈ 0.7 V for Si) is the barrier potential. Equilibrium is reached when diffusion current = drift current. \\[1\\]\n\n**(b)**\n\n**Given:** V = 5 V, VD = 0.7 V, R = 200 Ω\n\n**Formula used:**\n\nI=V-VDR\n\n**Calculation:**\n\n|  |  |\n| :-: | :-: |\n| I=5-0.7200=4.3200 |   |\n| I=21.5 mA | \\\\\\[½\\\\\\] |\n\nWhen the battery is reversed, the diode is in reverse bias and only a tiny saturation current (of order μA) flows, so **I ≈ 0**. \\[½\\]",
+   "final_option": null,
+   "step_marks": [
+    0.5,
+    0.5,
+    1,
+    0.5,
+    0.5
+   ],
+   "step_marks_total": 3.0,
+   "has_given": true,
+   "has_formula": true
+  },
+  {
+   "id_hint": "c12-ch14-q05",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Semiconductor Electronics",
+   "qno": 5,
+   "type": "Case-based study",
+   "marks": 4,
+   "kind_of_answer": "four sub-questions on one passage",
+   "question": "*Read the passage and answer the questions that follow.*\n\nA mobile-phone charger converts 220 V, 50 Hz AC from the mains into a steady DC of about 5 V. Inside, a step-down transformer first lowers the voltage. A bridge of diodes then turns the AC into pulsating DC, and a capacitor smooths out the ripples. A diode conducts only when it is forward biased, which is why it can rectify AC.\n\n(i) The property of a diode used for rectification is that it:  \n(A) amplifies the signal      (B) conducts mainly in one direction      (C) emits light      (D) stores charge\n\n(ii) The output of a full-wave rectifier fed with 50 Hz AC has a ripple frequency of:  \n(A) 25 Hz      (B) 50 Hz      (C) 100 Hz      (D) 200 Hz\n\n(iii) In a full-wave rectifier using a centre-tapped transformer, the number of diodes is:  \n(A) 1      (B) 2      (C) 3      (D) 4\n\n(iv) The capacitor connected across the load acts as a:  \n(A) rectifier      (B) filter      (C) amplifier      (D) oscillator",
+   "options": [
+    [
+     "A",
+     "amplifies the signal      (B) conducts mainly in one direction      (C) emits light      (D) stores charge"
+    ],
+    [
+     "A",
+     "25 Hz      (B) 50 Hz      (C) 100 Hz      (D) 200 Hz"
+    ],
+    [
+     "A",
+     "1      (B) 2      (C) 3      (D) 4"
+    ],
+    [
+     "A",
+     "rectifier      (B) filter      (C) amplifier      (D) oscillator"
+    ]
+   ],
+   "teacher_solution": "**(i)** A diode has low resistance in forward bias and very high resistance in reverse bias, so current flows only one way. **Answer: (B)** \\[1\\]\n\n**(ii)** Both half-cycles give an output pulse, so there are two pulses per input cycle:\n\nfout=2×50\n\nfout=100 Hz\n\n**Answer: (C)** \\[1\\]\n\n**(iii)** A centre-tap full-wave rectifier uses 2 diodes, one for each half-cycle. (A bridge rectifier uses 4.) **Answer: (B)** \\[1\\]\n\n**(iv)** The capacitor charges at the peaks and discharges slowly through the load between them, filling the gaps and smoothing the output. It is a filter. **Answer: (B)** \\[1\\]",
+   "final_option": "B",
+   "step_marks": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 4,
+   "has_given": false,
+   "has_formula": false
+  },
+  {
+   "id_hint": "c12-ch14-q06",
+   "class": "12",
+   "subject": "Physics",
+   "chapter": "Semiconductor Electronics",
+   "qno": 6,
+   "type": "Long answer",
+   "marks": 5,
+   "kind_of_answer": "theory + derivation + numerical",
+   "question": "(a) Draw the circuit of a full-wave rectifier using a centre-tapped transformer. Explain how it works and draw the input and output waveforms. (3)  \n(b) Draw the I-V characteristics of a p-n junction diode in forward and reverse bias, and mark the knee voltage and the breakdown voltage. (2)",
+   "options": [],
+   "teacher_solution": "**(a) Circuit:** \\[1\\]\n\n**Working:** \\[1\\]\n\n  - The centre tap is the reference point. In each half-cycle, the ends A and B of the secondary are at opposite potentials.\n  - **Positive half-cycle:** A is positive with respect to the centre tap, so D₁ is forward biased and conducts, while D₂ is reverse biased. Current flows through RL in the direction of the arrow.\n  - **Negative half-cycle:** B is positive, so D₂ conducts and D₁ is off. Current again flows through RL **in the same direction** (along the arrow).\n  - So both halves of the input give output of the same polarity: a pulsating DC.\n\n**Waveforms:** \\[1\\]\n\n**(b) I-V characteristics:** \\[1\\]\n\n**Key features:** \\[1\\]\n\n  - **Forward bias:** the current is almost zero until the knee voltage (≈ 0.7 V for Si, 0.3 V for Ge), then it rises steeply.\n  - **Reverse bias:** only a very small reverse saturation current (μA) flows, until at the breakdown voltage Vbr the reverse current suddenly becomes very large.",
+   "final_option": null,
+   "step_marks": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "step_marks_total": 5,
+   "has_given": false,
+   "has_formula": false
+  }
+ ],
+ "needs_a_person": [
+  "c12-ch04-q03 (Short answer, 2 marks): step marks in the solution add up to 1",
+  "c12-ch07-q04 (Short answer, 3 marks): step marks in the solution add up to 2",
+  "c12-ch08-q06 (Long answer, 5 marks): step marks in the solution add up to 4"
+ ],
+ "note": "Formulas may be flattened in a text export (q/8ε₀ can read \"q80\"). Re-read them from the original document before a lesson is built."
+}

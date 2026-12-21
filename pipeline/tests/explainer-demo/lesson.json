@@ -1,0 +1,745 @@
+{
+ "id": "explainer-demo",
+ "class": 12,
+ "subject": "Physics",
+ "chapter": "Electric Charges and Fields",
+ "topic": "Electrostatic shielding",
+ "title": "Riya, a car and a lightning bolt",
+ "marks": 1,
+ "pattern": "misconception-check",
+ "format": "assertion-reason",
+ "source": {
+  "label": "Practice question"
+ },
+ "style": {
+  "hook": "surprise",
+  "opening": "predict-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "real-life-link"
+ },
+ "question": {
+  "text": "Assertion (A): A person sitting inside a [[car|closed car]] [[safe|is safe]] if [[strike|lightning strikes]] the car.\nReason (R): The electrostatic field inside a [[shell|closed conducting shell]] [[zero|is zero]].",
+  "options": [
+   "(A) Both A and R are true and R is the correct explanation of A.",
+   "(B) Both A and R are true and R is not the correct explanation of A.",
+   "(C) A is true but R is false.",
+   "(D) Both A and R are false."
+  ]
+ },
+ "hook": {
+  "title": "Class 12 · Electric Charges and Fields · 1 mark",
+  "text": "Lightning hits Riya's car, and she does not feel a thing. How?"
+ },
+ "intro": [
+  {
+   "hi": "Socho, lightning car par gire, aur andar baithi ladki ko kuch na ho!",
+   "dev": "सोचो, लाइटनिंग कार पर गिरे, और अंदर बैठी लड़की को कुछ न हो!",
+   "en": "Imagine lightning striking a car, and the girl sitting inside not being hurt at all!"
+  },
+  {
+   "hi": "Chalo, Riya ki story se samajhte hain.",
+   "dev": "चलो, रिया की स्टोरी से समझते हैं।",
+   "en": "Come, let us understand it through Riya's story."
+  }
+ ],
+ "figures": {
+  "storm": "<svg viewBox=\"0 0 400 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riya in her car on a highway in a storm: lightning strikes the car and the charge runs over its metal body to the ground\"><style>svg [data-p].on>.sk-pop{transform-box:fill-box;transform-origin:50% 60%;animation:sk-pop .55s cubic-bezier(.2,1.5,.4,1) both}@keyframes sk-pop{from{opacity:0;transform:scale(.3)}}svg [data-p].on>.sk-left{animation:sk-left 1.1s cubic-bezier(.2,.8,.3,1) both}@keyframes sk-left{from{opacity:0;transform:translateX(-170px)}}svg [data-p].on>.sk-right{animation:sk-right 1.1s cubic-bezier(.2,.8,.3,1) both}@keyframes sk-right{from{opacity:0;transform:translateX(170px)}}svg [data-p].on>.sk-drop{animation:sk-drop .7s cubic-bezier(.3,1.3,.5,1) both}@keyframes sk-drop{from{opacity:0;transform:translateY(-46px)}}svg [data-p].on>.sk-rise{animation:sk-rise .7s cubic-bezier(.3,1.3,.5,1) both}@keyframes sk-rise{from{opacity:0;transform:translateY(30px)}}svg [data-p].on>.sk-flash{animation:sk-flash .9s linear both}@keyframes sk-flash{0%{opacity:0}8%{opacity:1}20%{opacity:.15}32%{opacity:1}46%{opacity:.3}60%{opacity:1}}svg .sk-glare{opacity:0;pointer-events:none}svg [data-p].on>.sk-glare{animation:sk-glare 1s ease-out}@keyframes sk-glare{10%{opacity:.75}24%{opacity:.1}36%{opacity:.6}}svg .sk-drift{animation:sk-drift 5s ease-in-out infinite alternate}@keyframes sk-drift{from{transform:translateX(-5px)}to{transform:translateX(5px)}}svg .sk-bob{animation:sk-bob 1.6s ease-in-out infinite alternate}@keyframes sk-bob{from{transform:translateY(-1.6px)}to{transform:translateY(1.6px)}}svg .sk-flicker{animation:sk-flicker 2.6s linear infinite}@keyframes sk-flicker{0%,86%,100%{opacity:1}89%{opacity:.35}92%{opacity:1}95%{opacity:.5}}svg .sk-rain{stroke-dasharray:7 13;animation:sk-rain .6s linear infinite}@keyframes sk-rain{to{stroke-dashoffset:-20}}@media (prefers-reduced-motion:reduce){svg .sk-drift,svg .sk-bob,svg .sk-flicker,svg .sk-rain,svg [data-p].on>[class^=\"sk-\"]{animation:none}}</style><g data-p=\"sky\" data-on=\"\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"273\" rx=\"14\" fill=\"#E3EAF4\"/><path d=\"M3,276V221.4Q42.4,177.7 97.56,215.9T207.9,210.5Q286.7,155.9 397,221.4V276Z\" fill=\"#D6E0E3\"/><path d=\"M3,276V248.7Q81.8,205 160.6,240.5T294.6,243.2Q357.6,221.4 397,248.7V276Z\" fill=\"#CBD8D6\"/></g><g data-p=\"sunny\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"273\" rx=\"14\" fill=\"#E3F2FD\"/><path d=\"M3,276V221.4Q42.4,177.7 97.56,215.9T207.9,210.5Q286.7,155.9 397,221.4V276Z\" fill=\"#DDEFE2\"/><path d=\"M3,276V248.7Q81.8,205 160.6,240.5T294.6,243.2Q357.6,221.4 397,248.7V276Z\" fill=\"#CFE8D8\"/><g transform=\"translate(44 44) scale(0.85 0.85)\"><path d=\"M27,0L32.5,0M21.84,15.87L26.29,19.1M8.34,25.68L10.04,30.91M-8.34,25.68L-10.04,30.91M-21.84,15.87L-26.29,19.1M-27,0L-32.5,0M-21.84,-15.87L-26.29,-19.1M-8.34,-25.68L-10.04,-30.91M8.34,-25.68L10.04,-30.91M21.84,-15.87L26.29,-19.1\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"3.53\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"20\" fill=\"#FFD54F\" stroke=\"#D97706\" stroke-width=\"2.59\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.5\" cy=\"-2.5\" r=\"1.9\" fill=\"#1B2A4E\"/><circle cx=\"6.5\" cy=\"-2.5\" r=\"1.9\" fill=\"#1B2A4E\"/><path d=\"M-5.5,5Q0,10.5 5.5,5\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(196 40) scale(0.62 0.62)\"><path d=\"M-37,17Q-50,17 -50,5Q-50,-7 -37,-8Q-36,-24 -19,-24Q-9,-24 -3,-17Q4,-25 16,-24Q31,-23 33,-9Q50,-9 50,5Q50,17 37,17Z\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"3.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-30,9H24\" fill=\"none\" stroke=\"#DCEBF8\" stroke-width=\"5.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g data-p=\"road\" data-on=\"\"><rect x=\"3\" y=\"268\" width=\"394\" height=\"14\" rx=\"3\" fill=\"#C9D0DB\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><path d=\"M13,275H389\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-dasharray=\"14 11\" stroke-linecap=\"round\"/></g><g data-p=\"rain\"><g fill=\"none\" stroke=\"#5B9BD5\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".85\"><path d=\"M70.04,72L16,265\" class=\"sk-rain\" style=\"animation-delay:-0s\" stroke-dashoffset=\"0\"/><path d=\"M105.7,72L51.65,265\" class=\"sk-rain\" style=\"animation-delay:-0.44s\" stroke-dashoffset=\"7\"/><path d=\"M130.5,72L76.45,265\" class=\"sk-rain\" style=\"animation-delay:-0.25s\" stroke-dashoffset=\"14\"/><path d=\"M166.1,72L112.1,265\" class=\"sk-rain\" style=\"animation-delay:-0.06s\" stroke-dashoffset=\"1\"/><path d=\"M190.9,72L136.9,265\" class=\"sk-rain\" style=\"animation-delay:-0.5s\" stroke-dashoffset=\"8\"/><path d=\"M226.6,72L172.6,265\" class=\"sk-rain\" style=\"animation-delay:-0.31s\" stroke-dashoffset=\"15\"/><path d=\"M251.4,72L197.4,265\" class=\"sk-rain\" style=\"animation-delay:-0.12s\" stroke-dashoffset=\"2\"/><path d=\"M287,72L233,265\" class=\"sk-rain\" style=\"animation-delay:-0.56s\" stroke-dashoffset=\"9\"/><path d=\"M311.8,72L257.8,265\" class=\"sk-rain\" style=\"animation-delay:-0.38s\" stroke-dashoffset=\"16\"/><path d=\"M347.5,72L293.4,265\" class=\"sk-rain\" style=\"animation-delay:-0.19s\" stroke-dashoffset=\"3\"/><path d=\"M372.3,72L318.2,265\" class=\"sk-rain\" style=\"animation-delay:-0s\" stroke-dashoffset=\"10\"/></g></g><g data-p=\"cloud\"><g class=\"sk-drop\"><g class=\"sk-drift\"><g transform=\"translate(140 42) scale(1.5 1.5)\"><path d=\"M-37,17Q-50,17 -50,5Q-50,-7 -37,-8Q-36,-24 -19,-24Q-9,-24 -3,-17Q4,-25 16,-24Q31,-23 33,-9Q50,-9 50,5Q50,17 37,17Z\" fill=\"#A9B6CC\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-30,9H24\" fill=\"none\" stroke=\"#8C9BB5\" stroke-width=\"2.13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g></g><g data-p=\"car\"><g class=\"sk-left\"><g transform=\"translate(134 268) scale(2.32 2.32)\"><path d=\"M-41,-9H-44Q-49.5,-9 -49.5,-14.5V-25Q-49.5,-32 -42.5,-33L-32,-34.5L-24.5,-57.5Q-22.5,-63 -16.5,-63H12.5Q18.5,-63 21.5,-58L33.5,-37L44,-32.5Q50,-30.5 50,-24V-14.5Q50,-9 44.5,-9H39A11.5,11.5 0 0 0 16,-9H-15A11.5,11.5 0 0 0 -38,-9Z\" fill=\"#7DABD2\" stroke=\"#1B2A4E\" stroke-width=\"1.03\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-27,-36L-20.5,-55.5Q-19.5,-58.5 -16.5,-58.5H-5V-36Z\" fill=\"#DCEFFA\" stroke=\"#1B2A4E\" stroke-width=\"0.82\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-.5,-58.5H12Q15,-58.5 16.8,-55.8L28.5,-36H-.5Z\" fill=\"#DCEFFA\" stroke=\"#1B2A4E\" stroke-width=\"0.82\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2.8,-36V-12.5M-30,-36L-32.5,-28\" fill=\"none\" stroke=\"#6084AA\" stroke-width=\"0.73\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M2.5,-29.5H8\" fill=\"none\" stroke=\"#6084AA\" stroke-width=\"0.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50,-27.5Q45.5,-27.5 45.5,-24T50,-20.5Z\" fill=\"#FFD54F\" stroke=\"#1B2A4E\" stroke-width=\"0.73\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-49.5,-28.5Q-45.5,-28.5 -45.5,-25T-49.5,-21.5Z\" fill=\"#C8384E\" stroke=\"#1B2A4E\" stroke-width=\"0.73\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-49.5,-16H-41M41.5,-16H50\" fill=\"none\" stroke=\"#6084AA\" stroke-width=\"0.73\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-26.5\" cy=\"-9.5\" r=\"9.2\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"0.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-26.5\" cy=\"-9.5\" r=\"3.9\" fill=\"#EEF1F5\" stroke=\"#1B2A4E\" stroke-width=\"0.69\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"27.5\" cy=\"-9.5\" r=\"9.2\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"0.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"27.5\" cy=\"-9.5\" r=\"3.9\" fill=\"#EEF1F5\" stroke=\"#1B2A4E\" stroke-width=\"0.69\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><g data-p=\"e0\"><path d=\"M71.36,184.5L86.44,136.9L95.72,132.3L161.8,132.3L173,138.5L200.1,184.5Z\" fill=\"#BDEBCF\" opacity=\".75\"/></g><g data-p=\"riya_s\"><g class=\"sk-left\"><g transform=\"translate(158.4 184.5) scale(1.23 1.23)\"><path d=\"M-11,-34C-22,-37 -27,-25 -22,-10C-19.5,-16 -17,-21 -13,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"1.79\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.79\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-18.6Q2.2,-15 6,-18.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.39\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><g data-p=\"riya_w\"><g transform=\"translate(158.4 184.5) scale(1.23 1.23)\"><path d=\"M-11,-34C-22,-37 -27,-25 -22,-10C-19.5,-16 -17,-21 -13,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"1.79\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.79\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-23.2\" r=\"1.9\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-23.2\" r=\"1.9\" fill=\"#1B2A4E\"/><path d=\"M-5.4,-27L-0.6,-29.2M5,-29.2L9.8,-27\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-1.2,-16Q2.2,-19 5.6,-16\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.39\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-17.5,-38q3.1,4.6 0,6.8q-3.1,-2.2 0,-6.8Z\" fill=\"#9AD0F2\" stroke=\"#1F6FB2\" stroke-width=\"1.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g data-p=\"riya_h\"><g class=\"sk-pop\"><g transform=\"translate(158.4 184.5) scale(1.23 1.23)\"><path d=\"M-11,-34C-22,-37 -27,-25 -22,-10C-19.5,-16 -17,-21 -13,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"1.79\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.79\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><path d=\"M-4.7,-22.6Q-2.6,-26 -0.5,-22.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.39\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4.9,-22.6Q7,-26 9.1,-22.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.39\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2.4,-18.8Q2.2,-12.4 6.8,-18.8Z\" fill=\"#8E3044\" stroke=\"#1B2A4E\" stroke-width=\"1.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><g data-p=\"bolt\"><g class=\"sk-flash\"><g class=\"sk-flicker\"><path d=\"M163.7,68.15L144.3,64.26L146.6,87.53L136.3,83.19L142,120.8L150.6,94.03L160.1,99.37Z\" fill=\"#FFD54F\" stroke=\"#D97706\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></g></g><g data-p=\"bolt\"><g class=\"sk-glare\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"273\" rx=\"14\" fill=\"#FFF4B8\" pointer-events=\"none\"/></g></g><g data-p=\"tag\"><g class=\"sk-pop\"><path d=\"M241,139L172.4,144.5L255,139\" fill=\"#F8DFEF\" stroke=\"#C2459A\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><rect x=\"234\" y=\"109\" width=\"48\" height=\"30\" rx=\"9\" fill=\"#F8DFEF\" stroke=\"#C2459A\" stroke-width=\"2.2\"/><path d=\"M242.4,139H253.6\" stroke=\"#F8DFEF\" stroke-width=\"3.4\" fill=\"none\"/><text class=\"lb sm t8\" x=\"258\" y=\"127.7\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#C2459A\">Riya</text></g></g><g data-p=\"think\"><g class=\"sk-pop\"><circle cx=\"221.1\" cy=\"136.6\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"1.9\"/><circle cx=\"198.8\" cy=\"138.4\" r=\"3.3\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"1.9\"/><circle cx=\"179.3\" cy=\"139.9\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"1.9\"/><rect x=\"226\" y=\"105\" width=\"84\" height=\"30\" rx=\"15\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><text class=\"lb sm\" x=\"268\" y=\"123.7\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#1B2A4E\">Am I safe?</text></g></g><g data-p=\"pathA\" data-pick=\"body\"><path d=\"M91.7,113.8Q77.81,117.9 74.49,122.9Q71.17,127.9 61.01,157.3Q50.85,186.7 38.64,188.8Q26.42,190.8 20.03,194Q13.64,197.1 11.92,204Q10.21,210.9 10.45,227.1Q10.7,243.2 10.7,254.6L10.7,266\" fill=\"none\" stroke=\"#0E8C8C\" stroke-width=\"2.6\" stroke-dasharray=\"3 7\" stroke-linecap=\"round\"/><path d=\"M77.81,117.9Q71.17,127.9 61.01,157.3Q50.85,186.7 38.64,188.8Q26.42,190.8 20.03,194Q13.64,197.1 11.92,204Q10.21,210.9 10.45,227.1Q10.7,243.2 10.7,254.6L10.7,266\" fill=\"none\" stroke=\"transparent\" stroke-width=\"26\"/><path transform=\"translate(10.7 267) rotate(90)\" d=\"M0,0L-8,-4.4V4.4Z\" fill=\"#0E8C8C\" stroke=\"#0E8C8C\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M166.2,113.4Q181.5,117.6 185.4,121.9Q189.4,126.3 204.9,153.3Q220.5,180.3 232.8,186.2Q245.1,192.1 250.9,195.9Q256.7,199.7 257.8,206.5Q258.9,213.4 258.7,228.3Q258.5,243.2 258.5,254.6L258.5,266\" fill=\"none\" stroke=\"#0E8C8C\" stroke-width=\"2.6\" stroke-dasharray=\"3 7\" stroke-linecap=\"round\"/><path d=\"M181.5,117.6Q189.4,126.3 204.9,153.3Q220.5,180.3 232.8,186.2Q245.1,192.1 250.9,195.9Q256.7,199.7 257.8,206.5Q258.9,213.4 258.7,228.3Q258.5,243.2 258.5,254.6L258.5,266\" fill=\"none\" stroke=\"transparent\" stroke-width=\"26\"/><path transform=\"translate(258.5 267) rotate(90)\" d=\"M0,0L-8,-4.4V4.4Z\" fill=\"#0E8C8C\" stroke=\"#0E8C8C\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><text class=\"lb sm t6\" x=\"64\" y=\"300\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#0E8C8C\">over the body?</text><rect x=\"14\" y=\"284\" width=\"100\" height=\"22\" fill=\"transparent\"/></g><g data-p=\"pathB\" data-pick=\"cabin\"><path d=\"M143,126.8L147,259\" fill=\"none\" stroke=\"#7A4FB0\" stroke-width=\"2.6\" stroke-dasharray=\"3 7\" stroke-linecap=\"round\"/><path transform=\"translate(147.3 267) rotate(90)\" d=\"M0,0L-8,-4.4V4.4Z\" fill=\"#7A4FB0\" stroke=\"#7A4FB0\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"126\" y=\"133.8\" width=\"40\" height=\"134.2\" fill=\"transparent\"/><text class=\"lb sm t5\" x=\"192\" y=\"300\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#7A4FB0\">through the cabin?</text><rect x=\"132\" y=\"284\" width=\"122\" height=\"22\" fill=\"transparent\"/></g><g data-p=\"flow\"><path class=\"flow2\" d=\"M142,116.3Q93.26,116.9 86.54,118.9Q79.81,120.8 76.66,125.7Q73.5,130.5 63.91,158.8Q54.31,187.2 42.11,189.1Q29.91,191.1 23.53,194.1Q17.14,197.2 15.41,203.9Q13.69,210.6 13.84,226.3Q13.99,242 13.99,254L13.99,266\"/><path transform=\"translate(13.99 267.5) rotate(90)\" d=\"M0,0L-9,-4.95V4.95Z\" fill=\"#D97706\" stroke=\"#D97706\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path class=\"flow2\" d=\"M142,116.3Q164.9,116.7 172.3,118.6Q179.7,120.6 183.5,124.8Q187.2,129.1 202.2,155.1Q217.1,181 229.3,186.7Q241.6,192.3 247.4,196Q253.2,199.6 254.3,206.3Q255.5,213 255.3,227.5Q255.2,242 255.2,254L255.2,266\"/><path transform=\"translate(255.2 267.5) rotate(90)\" d=\"M0,0L-9,-4.95V4.95Z\" fill=\"#D97706\" stroke=\"#D97706\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></g><g data-p=\"lab_charge\"><text class=\"lb t2\" x=\"265\" y=\"186\" text-anchor=\"start\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"19\" fill=\"#D97706\">charge</text></g><g data-p=\"lab_charge\"><text class=\"lb sm t2\" x=\"306\" y=\"300\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#D97706\">to the ground</text></g><g data-p=\"e0\"><g class=\"sk-pop\"><text class=\"lb t3\" x=\"98.36\" y=\"169.5\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"19\" fill=\"#1E8C5A\">E = 0</text></g></g><g data-p=\"tiffin\" class=\"dep\"><g class=\"sk-pop\"><rect x=\"244\" y=\"8\" width=\"149\" height=\"150\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#B8860B\" stroke-width=\"2.2\"/><text class=\"lb t7\" x=\"318.5\" y=\"31\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"19\" fill=\"#B8860B\">a steel tiffin</text><g transform=\"translate(318.5 129) scale(1.12 1.12)\"><path d=\"M-17,-62Q-17,-76 0,-76T17,-62\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"5.54\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-17,-62Q-17,-76 0,-76T17,-62\" fill=\"none\" stroke=\"#C8D0DC\" stroke-width=\"2.32\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-48\" y=\"-64\" width=\"96\" height=\"64\" rx=\"13\" fill=\"#C8D0DC\" stroke=\"#1B2A4E\" stroke-width=\"2.14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-40.5\" y=\"-56.5\" width=\"81\" height=\"49\" rx=\"8\" fill=\"#FFFDF6\" stroke=\"#9AA6B8\" stroke-width=\"1.61\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-17\" cy=\"-16.5\" rx=\"19\" ry=\"6\" fill=\"#E9C88F\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-17\" cy=\"-21.5\" rx=\"19\" ry=\"6\" fill=\"#F2D7A6\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-17\" cy=\"-26.5\" rx=\"19\" ry=\"6\" fill=\"#F6DFB4\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-26,-27.5l3,1.2M-14,-28.6l3,-.8M-10,-25.4l2.4,.4\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5,-12Q2.5,-28 15,-29.5Q18.5,-38 26,-31Q37,-30 35,-12Z\" fill=\"#E4A051\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"13\" cy=\"-19.5\" r=\"2.4\" fill=\"#1E8C5A\"/><circle cx=\"22.5\" cy=\"-23.5\" r=\"2.4\" fill=\"#C8384E\"/><circle cx=\"27.5\" cy=\"-17\" r=\"2.2\" fill=\"#1E8C5A\"/><circle cx=\"19\" cy=\"-15.5\" r=\"2\" fill=\"#FFD54F\"/><path d=\"M-33,-49H-14\" fill=\"none\" stroke=\"#EEF1F5\" stroke-width=\"2.32\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text class=\"lb sm t3\" x=\"318.5\" y=\"149\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#1E8C5A\">food stays safe</text></g></g></svg>",
+  "recap": "<svg viewBox=\"0 0 400 168\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A closed metal car beside a closed steel tiffin box: both keep what is inside safe\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"129\" rx=\"14\" fill=\"#E3F2FD\"/><path d=\"M3,132V106.2Q42.4,85.56 97.56,103.6T207.9,101Q286.7,75.24 397,106.2V132Z\" fill=\"#DDEFE2\"/><path d=\"M3,132V119.1Q81.8,98.46 160.6,115.2T294.6,116.5Q357.6,106.2 397,119.1V132Z\" fill=\"#CFE8D8\"/><g transform=\"translate(366 30) scale(0.6 0.6)\"><path d=\"M27,0L32.5,0M21.84,15.87L26.29,19.1M8.34,25.68L10.04,30.91M-8.34,25.68L-10.04,30.91M-21.84,15.87L-26.29,19.1M-27,0L-32.5,0M-21.84,-15.87L-26.29,-19.1M-8.34,-25.68L-10.04,-30.91M8.34,-25.68L10.04,-30.91M21.84,-15.87L26.29,-19.1\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"20\" fill=\"#FFD54F\" stroke=\"#D97706\" stroke-width=\"3.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"3\" y=\"124\" width=\"394\" height=\"12\" rx=\"3\" fill=\"#C9D0DB\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><path d=\"M13,130H389\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-dasharray=\"14 11\" stroke-linecap=\"round\"/><g transform=\"translate(104 124) scale(1.56 1.56)\"><path d=\"M-41,-9H-44Q-49.5,-9 -49.5,-14.5V-25Q-49.5,-32 -42.5,-33L-32,-34.5L-24.5,-57.5Q-22.5,-63 -16.5,-63H12.5Q18.5,-63 21.5,-58L33.5,-37L44,-32.5Q50,-30.5 50,-24V-14.5Q50,-9 44.5,-9H39A11.5,11.5 0 0 0 16,-9H-15A11.5,11.5 0 0 0 -38,-9Z\" fill=\"#7DABD2\" stroke=\"#1B2A4E\" stroke-width=\"1.54\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-27,-36L-20.5,-55.5Q-19.5,-58.5 -16.5,-58.5H-5V-36Z\" fill=\"#DCEFFA\" stroke=\"#1B2A4E\" stroke-width=\"1.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-.5,-58.5H12Q15,-58.5 16.8,-55.8L28.5,-36H-.5Z\" fill=\"#DCEFFA\" stroke=\"#1B2A4E\" stroke-width=\"1.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2.8,-36V-12.5M-30,-36L-32.5,-28\" fill=\"none\" stroke=\"#6084AA\" stroke-width=\"1.09\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M2.5,-29.5H8\" fill=\"none\" stroke=\"#6084AA\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50,-27.5Q45.5,-27.5 45.5,-24T50,-20.5Z\" fill=\"#FFD54F\" stroke=\"#1B2A4E\" stroke-width=\"1.09\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-49.5,-28.5Q-45.5,-28.5 -45.5,-25T-49.5,-21.5Z\" fill=\"#C8384E\" stroke=\"#1B2A4E\" stroke-width=\"1.09\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-49.5,-16H-41M41.5,-16H50\" fill=\"none\" stroke=\"#6084AA\" stroke-width=\"1.09\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-26.5\" cy=\"-9.5\" r=\"9.2\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-26.5\" cy=\"-9.5\" r=\"3.9\" fill=\"#EEF1F5\" stroke=\"#1B2A4E\" stroke-width=\"1.03\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"27.5\" cy=\"-9.5\" r=\"9.2\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"1.41\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"27.5\" cy=\"-9.5\" r=\"3.9\" fill=\"#EEF1F5\" stroke=\"#1B2A4E\" stroke-width=\"1.03\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M61.88,67.84L72.02,35.86L78.26,32.74L122.7,32.74L130.2,36.95L148.5,67.84Z\" fill=\"#BDEBCF\" opacity=\".75\"/><g transform=\"translate(120.4 67.84) scale(0.82 0.82)\"><path d=\"M-11,-34C-22,-37 -27,-25 -22,-10C-19.5,-16 -17,-21 -13,-24Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-13.5\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-15.5,0Q-15.5,-10.5 -7,-10.5H7Q15.5,-10.5 15.5,0Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"2.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-25\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-22C-17.5,-35 -9,-42.4 1,-42C10,-41.8 17.5,-35 14.8,-22C13.5,-28 10,-33 5,-35.4C1,-31.5 -7,-30.5 -11,-28.5C-12.5,-26.5 -13.6,-23.5 -14.8,-22Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-19\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><path d=\"M-4.7,-22.6Q-2.6,-26 -0.5,-22.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4.9,-22.6Q7,-26 9.1,-22.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.06\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-2.4,-18.8Q2.2,-12.4 6.8,-18.8Z\" fill=\"#8E3044\" stroke=\"#1B2A4E\" stroke-width=\"1.82\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text class=\"lb sm t3\" x=\"80.88\" y=\"57.84\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#1E8C5A\">E = 0</text><text class=\"lb\" x=\"215\" y=\"90\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"23\" fill=\"#1B2A4E\" style=\"font-size:23px\">=</text><g class=\"dep\"><g transform=\"translate(304 124) scale(1.12 1.12)\"><path d=\"M-17,-62Q-17,-76 0,-76T17,-62\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"5.54\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-17,-62Q-17,-76 0,-76T17,-62\" fill=\"none\" stroke=\"#C8D0DC\" stroke-width=\"2.32\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-48\" y=\"-64\" width=\"96\" height=\"64\" rx=\"13\" fill=\"#C8D0DC\" stroke=\"#1B2A4E\" stroke-width=\"2.14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-40.5\" y=\"-56.5\" width=\"81\" height=\"49\" rx=\"8\" fill=\"#FFFDF6\" stroke=\"#9AA6B8\" stroke-width=\"1.61\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-17\" cy=\"-16.5\" rx=\"19\" ry=\"6\" fill=\"#E9C88F\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-17\" cy=\"-21.5\" rx=\"19\" ry=\"6\" fill=\"#F2D7A6\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-17\" cy=\"-26.5\" rx=\"19\" ry=\"6\" fill=\"#F6DFB4\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-26,-27.5l3,1.2M-14,-28.6l3,-.8M-10,-25.4l2.4,.4\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5,-12Q2.5,-28 15,-29.5Q18.5,-38 26,-31Q37,-30 35,-12Z\" fill=\"#E4A051\" stroke=\"#1B2A4E\" stroke-width=\"1.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"13\" cy=\"-19.5\" r=\"2.4\" fill=\"#1E8C5A\"/><circle cx=\"22.5\" cy=\"-23.5\" r=\"2.4\" fill=\"#C8384E\"/><circle cx=\"27.5\" cy=\"-17\" r=\"2.2\" fill=\"#1E8C5A\"/><circle cx=\"19\" cy=\"-15.5\" r=\"2\" fill=\"#FFD54F\"/><path d=\"M-33,-49H-14\" fill=\"none\" stroke=\"#EEF1F5\" stroke-width=\"2.32\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><text class=\"lb sm t1\" x=\"104\" y=\"156\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#1F6FB2\">closed metal body</text><text class=\"lb sm t7\" x=\"304\" y=\"156\" text-anchor=\"middle\" font-family=\"Caveat,'Comic Sans MS',cursive\" font-size=\"15\" fill=\"#B8860B\">closed steel box</text></svg>"
+ },
+ "sections": [
+  {
+   "id": "story",
+   "title": "Riya in the storm",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Riya on the highway",
+     "say": [
+      {
+       "hi": "Aaj ka question lightning aur ek car ke baare me hai, pehle ek story dekho.",
+       "dev": "आज का क्वेश्चन लाइटनिंग और एक कार के बारे में है, पहले एक स्टोरी देखो।",
+       "en": "Today's question is about lightning and a car; first, watch a story."
+      },
+      {
+       "hi": "Ye Riya hai, highway par car chala rahi hai.",
+       "dev": "ये रिया है, हाइवे पर कार चला रही है।",
+       "en": "This is Riya, driving her car on the highway."
+      },
+      {
+       "hi": "Achanak storm aa jaata hai, heavy rain ke saath.",
+       "dev": "अचानक स्टॉर्म आ जाता है, heavy rain के साथ।",
+       "en": "Suddenly a storm arrives, with heavy rain."
+      },
+      {
+       "hi": "Tabhi lightning directly uski car par girti hai!",
+       "dev": "तभी लाइटनिंग डायरेक्टली उसकी कार पर गिरती है!",
+       "en": "Just then, lightning strikes her car directly!"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "storm",
+       "size": "l"
+      },
+      {
+       "at": 1,
+       "type": "show",
+       "ids": [
+        "car",
+        "riya_s"
+       ]
+      },
+      {
+       "at": 1.5,
+       "type": "show",
+       "ids": [
+        "tag"
+       ]
+      },
+      {
+       "at": 2.15,
+       "type": "show",
+       "ids": [
+        "cloud"
+       ]
+      },
+      {
+       "at": 2.5,
+       "type": "show",
+       "ids": [
+        "rain"
+       ]
+      },
+      {
+       "at": 2.75,
+       "type": "swap",
+       "hide": [
+        "riya_s",
+        "tag"
+       ],
+       "show": [
+        "riya_w"
+       ]
+      },
+      {
+       "at": 3.4,
+       "type": "show",
+       "ids": [
+        "bolt"
+       ]
+      },
+      {
+       "at": 3.55,
+       "type": "pulse",
+       "ids": [
+        "car"
+       ]
+      },
+      {
+       "at": 3.75,
+       "type": "status",
+       "text": "Lightning strikes the car!",
+       "tone": "amber"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Guess first",
+     "say": [
+      {
+       "hi": "Tumhe kya lagta hai, Riya ko kya safe rakhega?",
+       "dev": "तुम्हें क्या लगता है, रिया को क्या सेफ़ रखेगा?",
+       "en": "What do you think: what will keep Riya safe?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.25,
+       "type": "show",
+       "ids": [
+        "think"
+       ]
+      },
+      {
+       "at": 0.6,
+       "type": "pulse",
+       "ids": [
+        "riya_w"
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "status",
+       "text": "The metal body. But how?",
+       "tone": "blue"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "predict-then-see",
+      "prompt": "Lightning has hit the car. What keeps Riya safe?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "tyres",
+        "t": "The rubber tyres",
+        "say": [
+         {
+          "hi": "Bahut log yahi sochte hain, par lightning kilometres ki air paar karke aayi hai.",
+          "dev": "बहुत लोग यही सोचते हैं, पर लाइटनिंग किलोमीटर्स की एयर पार करके आई है।",
+          "en": "Many people think so, but the lightning has just crossed kilometres of air."
+         },
+         {
+          "hi": "Kuch centimetre ka rubber use kaise rokega, phir socho.",
+          "dev": "कुछ सेंटीमीटर का रबर उसे कैसे रोकेगा, फिर सोचो।",
+          "en": "How could a few centimetres of rubber stop it; think again."
+         }
+        ]
+       },
+       {
+        "v": "metal",
+        "t": "The metal body",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi socha!",
+          "dev": "सही सोचा!",
+          "en": "Good thinking!"
+         },
+         {
+          "hi": "Par metal body bachati kaise hai, ye abhi dekhte hain.",
+          "dev": "पर मेटल बॉडी बचाती कैसे है, ये अभी देखते हैं।",
+          "en": "But how the metal body protects her, we will see right now."
+         }
+        ]
+       },
+       {
+        "v": "danger",
+        "t": "She is not safe",
+        "say": [
+         {
+          "hi": "Darr lagna natural hai, par aise storm me bhi log car ke andar bach jaate hain.",
+          "dev": "डर लगना नैचुरल है, पर ऐसे स्टॉर्म में भी लोग कार के अंदर बच जाते हैं।",
+          "en": "Being scared is natural, but in storms like this people inside a car do stay safe."
+         },
+         {
+          "hi": "To unhe bachata kaun hai, phir socho.",
+          "dev": "तो उन्हें बचाता कौन है, फिर सोचो।",
+          "en": "So what is protecting them; think again."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "Where does the charge go?",
+     "say": [
+      {
+       "hi": "Lightning ka charge ground tak jaayega.",
+       "dev": "लाइटनिंग का चार्ज ग्राउंड तक जाएगा।",
+       "en": "The charge of the lightning will go to the ground."
+      },
+      {
+       "hi": "Par kis path se, body ke upar se ya cabin ke andar se?",
+       "dev": "पर किस पाथ से, बॉडी के ऊपर से या केबिन के अंदर से?",
+       "en": "But along which path: over the body, or through the cabin?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "hide",
+       "ids": [
+        "think"
+       ]
+      },
+      {
+       "at": 0.3,
+       "type": "pulse",
+       "ids": [
+        "bolt"
+       ]
+      },
+      {
+       "at": 0.7,
+       "type": "status",
+       "text": "Roof → ? → ground",
+       "tone": "amber"
+      },
+      {
+       "at": 1.3,
+       "type": "show",
+       "ids": [
+        "pathA"
+       ]
+      },
+      {
+       "at": 1.65,
+       "type": "show",
+       "ids": [
+        "pathB"
+       ]
+      },
+      {
+       "at": "ans",
+       "type": "swap",
+       "hide": [
+        "pathA",
+        "pathB"
+       ],
+       "show": [
+        "flow"
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "show",
+       "ids": [
+        "lab_charge"
+       ]
+      },
+      {
+       "at": "ok:1.5",
+       "type": "status",
+       "text": "Charge runs over the outer surface",
+       "tone": "amber"
+      },
+      {
+       "at": "ok:2.3",
+       "type": "show",
+       "ids": [
+        "e0"
+       ]
+      },
+      {
+       "at": "ok:2.5",
+       "type": "swap",
+       "hide": [
+        "riya_w"
+       ],
+       "show": [
+        "riya_h"
+       ]
+      },
+      {
+       "at": "ok:2.7",
+       "type": "status",
+       "text": "E = 0 inside the cabin",
+       "tone": "green"
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "device": "where-on-figure",
+      "prompt": "Which path does the charge take to the ground?",
+      "xp": 15,
+      "options": [
+       {
+        "v": "cabin",
+        "t": "Through the cabin",
+        "say": [
+         {
+          "hi": "Cabin me air hai, aur air charge ke liye bahut difficult path hai.",
+          "dev": "केबिन में air है, और air चार्ज के लिए बहुत डिफ़िकल्ट पाथ है।",
+          "en": "The cabin is full of air, and air is a very difficult path for charge."
+         },
+         {
+          "hi": "Charge easy path dhundhta hai, phir socho.",
+          "dev": "चार्ज ईज़ी पाथ ढूँढता है, फिर सोचो।",
+          "en": "Charge looks for the easy path; think again."
+         }
+        ]
+       },
+       {
+        "v": "body",
+        "t": "Over the metal body",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
+         },
+         {
+          "hi": "Metal body conductor hai, charge uski outer surface se ground me chala jaata hai.",
+          "dev": "मेटल बॉडी कंडक्टर है, चार्ज उसकी आउटर सर्फ़ेस से ग्राउंड में चला जाता है।",
+          "en": "The metal body is a conductor, so the charge flows over its outer surface into the ground."
+         },
+         {
+          "hi": "Andar kuch nahi aata, cabin me field zero hai.",
+          "dev": "अंदर कुछ नहीं आता, केबिन में फ़ील्ड ज़ीरो है।",
+          "en": "Nothing comes inside, so the field in the cabin is zero."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Socho, charge metal me easily chalta hai ya air me?",
+        "dev": "सोचो, चार्ज मेटल में ईज़िली चलता है या air में?",
+        "en": "Think: does charge move easily through metal, or through air?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "Like a steel tiffin",
+     "say": [
+      {
+       "hi": "Ye tumhare steel tiffin jaisa hai.",
+       "dev": "ये तुम्हारे स्टील टिफ़िन जैसा है।",
+       "en": "This is just like your steel tiffin box."
+      },
+      {
+       "hi": "Bahar kuch bhi ho, andar khana safe rehta hai.",
+       "dev": "बाहर कुछ भी हो, अंदर खाना सेफ़ रहता है।",
+       "en": "Whatever happens outside, the food inside stays safe."
+      },
+      {
+       "hi": "Isi ko electrostatic shielding kehte hain.",
+       "dev": "इसी को इलेक्ट्रोस्टैटिक शील्डिंग कहते हैं।",
+       "en": "This is what we call electrostatic shielding."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.35,
+       "type": "show",
+       "ids": [
+        "tiffin"
+       ]
+      },
+      {
+       "at": 1.15,
+       "type": "pulse",
+       "ids": [
+        "flow"
+       ]
+      },
+      {
+       "at": 1.55,
+       "type": "pulse",
+       "ids": [
+        "riya_h"
+       ]
+      },
+      {
+       "at": 1.7,
+       "type": "status",
+       "text": "Metal shell around, safe inside",
+       "tone": "green"
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "text": "Electrostatic shielding: E = 0 inside",
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "title": "The same story in the exam",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "Read the card",
+     "say": [
+      {
+       "hi": "Ab exam ka question dekho, yahi story hai.",
+       "dev": "अब एग्ज़ाम का क्वेश्चन देखो, यही स्टोरी है।",
+       "en": "Now look at the exam question: it is this same story."
+      },
+      {
+       "hi": "Closed car hi closed conducting shell hai, aur safe yaani andar field zero.",
+       "dev": "क्लोज़्ड कार ही क्लोज़्ड कंडक्टिंग शेल है, और सेफ़ यानी अंदर फ़ील्ड ज़ीरो।",
+       "en": "The closed car is the closed conducting shell, and safe means the field inside is zero."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "storm",
+       "size": "s"
+      },
+      {
+       "at": 0.15,
+       "type": "question",
+       "label": "Practice question",
+       "sub": "1 mark"
+      },
+      {
+       "at": 0.7,
+       "type": "mark",
+       "target": "strike",
+       "style": "highlight"
+      },
+      {
+       "at": 1.08,
+       "type": "mark",
+       "target": "car",
+       "style": "underline"
+      },
+      {
+       "at": 1.15,
+       "type": "pulse",
+       "ids": [
+        "car"
+       ]
+      },
+      {
+       "at": 1.3,
+       "type": "mark",
+       "target": "shell",
+       "style": "underline"
+      },
+      {
+       "at": 1.62,
+       "type": "mark",
+       "target": "safe",
+       "style": "highlight"
+      },
+      {
+       "at": 1.7,
+       "type": "pulse",
+       "ids": [
+        "riya_h"
+       ]
+      },
+      {
+       "at": 1.85,
+       "type": "mark",
+       "target": "zero",
+       "style": "highlight"
+      },
+      {
+       "at": 1.92,
+       "type": "pulse",
+       "ids": [
+        "e0"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "title": "Check A, check R",
+     "say": [
+      {
+       "hi": "Charge outer surface se ground me gaya, to A true.",
+       "dev": "चार्ज आउटर सर्फ़ेस से ग्राउंड में गया, तो ए ट्रू।",
+       "en": "The charge went over the outer surface to the ground, so A is true."
+      },
+      {
+       "hi": "Andar field zero hai, yahi shielding hai, to R bhi true.",
+       "dev": "अंदर फ़ील्ड ज़ीरो है, यही शील्डिंग है, तो आर भी ट्रू।",
+       "en": "The field inside is zero, this is shielding, so R is true as well."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.1,
+       "type": "heading",
+       "text": "Write what you found"
+      },
+      {
+       "at": 0.3,
+       "type": "pulse",
+       "ids": [
+        "flow"
+       ]
+      },
+      {
+       "at": 0.45,
+       "type": "point",
+       "head": "Check A:",
+       "text": "The metal body of the car is a **closed conducting shell**. The charge of the lightning flows over its **outer surface** to the ground and does not enter the inside. So A is true."
+      },
+      {
+       "at": 1.15,
+       "type": "pulse",
+       "ids": [
+        "e0"
+       ]
+      },
+      {
+       "at": 1.4,
+       "type": "point",
+       "head": "Check R:",
+       "text": "For a closed conducting shell with **no charge inside**, the field everywhere inside is **zero** (**electrostatic shielding**). So R is true."
+      }
+     ]
+    },
+    {
+     "id": "s07",
+     "title": "Does R explain A?",
+     "say": [
+      {
+       "hi": "Ab batao, kya R hi A ka sahi reason hai?",
+       "dev": "अब बताओ, क्या आर ही ए का सही रीज़न है?",
+       "en": "Now tell me: is R the correct reason for A?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.35,
+       "type": "pulse",
+       "ids": [
+        "riya_h"
+       ]
+      },
+      {
+       "at": "ok:1.15",
+       "type": "point",
+       "head": "Link:",
+       "text": "The person is safe exactly because the field inside the shell is zero. So R correctly explains A."
+      },
+      {
+       "at": "ok:1.7",
+       "type": "write",
+       "wrap": true,
+       "color": "green",
+       "text": "Answer: (A) Both A and R are true and R is the correct explanation of A.",
+       "mark": "1"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "why",
+      "prompt": "Both are true. Does R explain A?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "A",
+        "t": "(A) R explains A",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Shabash!",
+          "dev": "शाबाश!",
+          "en": "Well done!"
+         },
+         {
+          "hi": "Riya isi zero field ki wajah se safe hai, to answer option A.",
+          "dev": "रिया इसी ज़ीरो फ़ील्ड की वजह से सेफ़ है, तो आंसर ऑप्शन ए।",
+          "en": "Riya is safe because of this very zero field, so the answer is option A."
+         }
+        ]
+       },
+       {
+        "v": "B",
+        "t": "(B) It does not",
+        "say": [
+         {
+          "hi": "Tum shayad rubber tyres ko reason maan rahe ho.",
+          "dev": "तुम शायद रबर टायर्स को रीज़न मान रहे हो।",
+          "en": "Perhaps you are taking the rubber tyres as the reason."
+         },
+         {
+          "hi": "Par jo lightning poora aasmaan paar kar aayi, use small tyres nahi rok sakte, phir socho.",
+          "dev": "पर जो लाइटनिंग पूरा आसमान पार कर आई, उसे स्मॉल टायर्स नहीं रोक सकते, फिर सोचो।",
+          "en": "But lightning that has crossed the whole sky cannot be stopped by small tyres; think again."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "title": "The storm passes",
+     "say": [
+      {
+       "hi": "Yaad rakho, car ek bada steel tiffin hai, Riya andar safe hai.",
+       "dev": "याद रखो, कार एक बड़ा स्टील टिफ़िन है, रिया अंदर सेफ़ है।",
+       "en": "Remember: the car is one big steel tiffin, and Riya is safe inside."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.12,
+       "type": "swap",
+       "hide": [
+        "cloud",
+        "rain",
+        "bolt",
+        "flow",
+        "lab_charge"
+       ],
+       "show": [
+        "sunny"
+       ]
+      },
+      {
+       "at": 0.45,
+       "type": "pulse",
+       "ids": [
+        "tiffin"
+       ]
+      },
+      {
+       "at": 0.55,
+       "type": "write",
+       "text": "Metal car = steel tiffin: safe inside",
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "A closed metal car is a conducting shell",
+  "Charge outside, E = 0 inside: shielding",
+  "In the exam: (A) and its full sentence"
+ ],
+ "words": [
+  [
+   "conducting shell",
+   "a hollow body of metal, closed on all sides",
+   "the car's metal body around Riya"
+  ],
+  [
+   "electrostatic shielding",
+   "a closed metal shell keeps outside charges from making a field inside it",
+   "why the cabin has no field"
+  ],
+  [
+   "outer surface",
+   "the outside face of a conductor, where its extra charge sits",
+   "the path the lightning takes to the ground"
+  ]
+ ],
+ "end": {
+  "title": "Car = steel tiffin: option (A)",
+  "figure": "recap",
+  "card": "Write (A) with its full sentence.",
+  "say": [
+   {
+    "hi": "Closed metal body yaani closed conducting shell, charge bahar, andar field zero.",
+    "dev": "क्लोज़्ड मेटल बॉडी यानी क्लोज़्ड कंडक्टिंग शेल, चार्ज बाहर, अंदर फ़ील्ड ज़ीरो।",
+    "en": "A closed metal body is a closed conducting shell: charge outside, zero field inside."
+   },
+   {
+    "hi": "Copy me option A ke saath poora sentence likhna.",
+    "dev": "कॉपी में ऑप्शन ए के साथ पूरा सेंटेंस लिखना।",
+    "en": "In the copy, write option A along with its full sentence."
+   }
+  ],
+  "remember_at": [
+   0.3,
+   0.7,
+   1.5
+  ]
+ }
+}

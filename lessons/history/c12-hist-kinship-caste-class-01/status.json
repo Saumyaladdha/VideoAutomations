@@ -1,0 +1,42 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-16T17:28:00",
+  "note": "history.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-18T15:07:22",
+  "note": "0 errors, 0 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-18T14:21:33",
+  "note": "2 peers, 0 errors, 5 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-18T19:37:55",
+  "note": "41 clips, 69 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-18T14:23:47",
+  "note": "41 of 41 clips, 607 s; speed far off: s03_w2"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-16T18:21:55",
+  "note": "0 wrong, 0 unchecked"
+ },
+ "video": {
+  "state": "done",
+  "at": "2026-12-18T13:31:09",
+  "note": "7:11.84 · 24.3 MB · 27 voice clips · 10 answers · 1 warnings (see c12-hist-kinship-caste-class-01.record.json)"
+ },
+ "videocheck": {
+  "state": "done",
+  "at": "2026-12-18T13:52:34",
+  "note": "0 errors, 2 warnings"
+ }
+}

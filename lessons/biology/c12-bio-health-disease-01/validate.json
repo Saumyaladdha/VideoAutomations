@@ -1,0 +1,26 @@
+{
+ "lesson": "c12-bio-health-disease-01",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "estimate"
+  ],
+  [
+   "s04",
+   "pick"
+  ],
+  [
+   "s05",
+   "lightning"
+  ],
+  [
+   "s07",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:estimate T A:pick A:lightning T A:mcq",
+ "speech_minutes": 3.8,
+ "clips": 21
+}

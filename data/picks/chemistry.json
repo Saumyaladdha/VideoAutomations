@@ -1,0 +1,252 @@
+{
+ "subject": "Chemistry",
+ "slug": "chemistry",
+ "class": 12,
+ "source": "data/sme-cbq/raw/chemistry.md (checked line by line against the page images data/sme-cbq/pages/chemistry/p001.png to p054.png)",
+ "source_label": "Competency-based question · teachers' bank",
+ "bank_chapters": [
+  "Solutions",
+  "Electrochemistry",
+  "Chemical Kinetics",
+  "The d- and f-Block Elements",
+  "Coordination Compounds",
+  "Haloalkanes and Haloarenes",
+  "Alcohols, Phenols and Ethers",
+  "Aldehydes, Ketones and Carboxylic Acids",
+  "Amines",
+  "Biomolecules"
+ ],
+ "picks": [
+  {
+   "lesson_id": "c12-chem-d-block-01",
+   "chapter_n": 4,
+   "chapter": "The d- and f-Block Elements",
+   "qno": "Q1",
+   "marks": 1,
+   "type": "MCQ (1 mark), set in a lab story",
+   "pattern": "situation-application",
+   "format": "mcq",
+   "why_picked": "Inorganic, 1 mark, a story: a student must see that a yellow-to-orange change means chromate became dichromate, so the unknown liquid is an acid.",
+   "challenge": "The clue and the answer are colours (yellow, orange), but board ink is only navy, blue, red and green, so the change needs a small test-tube figure with two states. The whole lesson must fit 40 to 100 s with one ask, yet the ionic equation with its charges (CrO_4^{2−}, Cr_2O_7^{2−}, H^{+}) has to be written. 'Methyl orange' is a tempting option only because of its name.",
+   "pages": [
+    18
+   ],
+   "question": {
+    "text": "While doing qualitative analysis in the chemistry lab, Abhishek added yellow coloured potassium chromate solution into a test tube. He was surprised to see the colour of the solution changing immediately to orange. He realised that the test tube was not clean and contained a few drops of some liquid. Which of the following substances is most likely to be present in the test tube before adding potassium chromate solution ?",
+    "options": [
+     "(A) Sodium hydrogen carbonate solution",
+     "(B) Methyl orange solution",
+     "(C) Sodium hydroxide solution",
+     "(D) HCl solution"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "Answer : (D) HCl solution"
+    },
+    {
+     "line": "Solution :"
+    },
+    {
+     "line": "The yellow chromate ion changes to the orange dichromate ion when the solution is acidified :"
+    },
+    {
+     "line": "2CrO_4^{2−} + 2H^{+} → Cr_2O_7^{2−} + H_2O"
+    },
+    {
+     "line": "∴ The liquid present must supply H^{+} ions, i.e. it is HCl solution."
+    }
+   ],
+   "marks_note": "The bank prints no step marks for a 1-mark MCQ: the one mark belongs to the answer line (option letter with its full text). In the lesson the answer line comes last, after the deciding lines.",
+   "figure_needs": [
+    "One small test tube in two states, drawn as an SVG computed in Python (figure-guide.md): state 1 yellow solution labelled CrO_4^{2−}, state 2 orange solution labelled Cr_2O_7^{2−}, changed with a swap when Sir adds the chromate. The orange state must not show before the ask. Not from NCERT (its Fig. 4.5 shows colours of aquated ions, not this test)."
+   ],
+   "verified": "Chemistry checked: chromate (yellow) changes to dichromate (orange) only in acid; NaHCO_3 and NaOH are basic and keep it yellow; methyl orange is an indicator and supplies no H^{+}. Equation 2CrO_4^{2−} + 2H^{+} → Cr_2O_7^{2−} + H_2O balanced in Python: Cr 2 = 2, O 8 = 8, H 2 = 2, charge −2 = −2. Answer (D) is correct."
+  },
+  {
+   "lesson_id": "c12-chem-carbonyl-01",
+   "chapter_n": 8,
+   "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+   "qno": "Q4",
+   "marks": 3,
+   "type": "Identify the compounds and write the reactions (3 marks)",
+   "pattern": "identify-from-case",
+   "format": "reaction",
+   "why_picked": "Organic, 3 marks, and the only answer in the bank that the teachers drew: three reactions as ring structures, with the reagent on the arrow.",
+   "challenge": "Hard to show on purpose. The three reactions are drawn structures: benzene rings, a C=N–NH link, two –NO_2 branches on a second ring, 'KMnO_4' above and 'drastic oxidation' below an arrow, '+' between drawn reactants and by-products after them. The board has one pinned figure per section and a figure cannot carry a mark, while each drawn reaction earns ½. The first reaction has three large structures in one row, which is too wide for a phone.",
+   "pages": [
+    41,
+    42
+   ],
+   "question": {
+    "text": "An organic compound ‘A’ (molecular formula C_8H_8O) gives the 2,4-DNP test. It does not give Tollens' test, but gives a yellow precipitate ‘B’ with NaOH and I_2. On drastic oxidation, it gives a carboxylic acid ‘C’ with formula C_7H_6O_2. Identify ‘A’, ‘B’ and ‘C’ and write the reactions involved."
+   },
+   "model_answer": [
+    {
+     "line": "A = C_6H_5–CO–CH_3 (Acetophenone)",
+     "mark": "½"
+    },
+    {
+     "line": "B = CHI_3 (Iodoform)",
+     "mark": "½"
+    },
+    {
+     "line": "C = C_6H_5–COOH (Benzoic acid)",
+     "mark": "½"
+    },
+    {
+     "line": "Reactions :"
+    },
+    {
+     "line": "Acetophenone + 2,4-Dinitrophenylhydrazine \\to{H^{+}}{} Acetophenone 2,4-dinitrophenylhydrazone + H_2O",
+     "mark": "½",
+     "drawn": true,
+     "note": "In the bank this line is a drawing: each compound is a ring structure with its name under it; H^{+} is written above the arrow; '+ H_2O' is typed after the product.",
+     "structures": [
+      {
+       "name": "Acetophenone",
+       "smiles": "CC(=O)c1ccccc1",
+       "formula": "C_8H_8O"
+      },
+      {
+       "name": "2,4-Dinitrophenylhydrazine",
+       "smiles": "NNc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-]",
+       "formula": "C_6H_6N_4O_4"
+      },
+      {
+       "name": "Acetophenone 2,4-dinitrophenylhydrazone",
+       "smiles": "CC(=NNc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-])c1ccccc1",
+       "formula": "C_14H_12N_4O_4"
+      }
+     ]
+    },
+    {
+     "line": "Acetophenone + 3I_2 + 4NaOH → Sodium benzoate + CHI_3 (Iodoform) + 3NaI + 3H_2O",
+     "mark": "½",
+     "drawn": true,
+     "note": "In the bank: acetophenone and sodium benzoate are drawn (the salt as a ring with –C(=O)–ONa); '3I_2', '4NaOH', 'CHI_3', '3NaI' and '3H_2O' are typed; the names Acetophenone, Sodium benzoate and Iodoform sit under their compounds; the arrow carries nothing.",
+     "structures": [
+      {
+       "name": "Acetophenone",
+       "smiles": "CC(=O)c1ccccc1",
+       "formula": "C_8H_8O"
+      },
+      {
+       "name": "Sodium benzoate",
+       "smiles": "O=C(O[Na])c1ccccc1",
+       "formula": "C_7H_5NaO_2"
+      }
+     ]
+    },
+    {
+     "line": "Acetophenone \\to{KMnO_4}{drastic oxidation} Benzoic acid",
+     "mark": "½",
+     "drawn": true,
+     "note": "In the bank: both compounds are drawn with their names under them; KMnO_4 is above the arrow and 'drastic oxidation' below it; no by-products are shown.",
+     "structures": [
+      {
+       "name": "Acetophenone",
+       "smiles": "CC(=O)c1ccccc1",
+       "formula": "C_8H_8O"
+      },
+      {
+       "name": "Benzoic acid",
+       "smiles": "OC(=O)c1ccccc1",
+       "formula": "C_7H_6O_2"
+      }
+     ]
+    }
+   ],
+   "figure_needs": [
+    "Reaction 1 (2,4-DNP): three ring structures. Made from the SMILES in model_answer with pipeline/.venv/bin/python subjects/chemistry/tools/smiles.py. Three structures in one row come out about 830 units wide (unreadable on a phone), and the tool joins every structure with an arrow, so 'A + reagent → product' cannot be one row: show acetophenone → hydrazone with '2,4-DNP, H^{+}' on the arrow, and type the by-product on a write line.",
+    "Reaction 2 (iodoform): acetophenone → sodium benzoate, two structures in one row, with '3I_2 + 4NaOH' on the arrow (long: check that it does not run into the structures) and 'CHI_3 + 3NaI + 3H_2O' on a write line that carries the ½.",
+    "Reaction 3 (drastic oxidation): acetophenone → benzoic acid with --over \"KMnO4\" --under \"drastic oxidation\": the tool draws this row well.",
+    "Each figure is the pinned figure of its own section; the ½ of each reaction sits on the write line under it. Verify every SMILES with --check against the formula given here."
+   ],
+   "verified": "A: C_8H_8O has 5 degrees of unsaturation; positive 2,4-DNP and negative Tollens' give a ketone; the iodoform test needs CH_3CO–; oxidation to C_7H_6O_2 (benzoic acid) fixes the ring: acetophenone is the only fit. Formulas checked with RDKit (smiles.py --check): acetophenone C8H8O, 2,4-dinitrophenylhydrazine C6H6N4O4, the hydrazone C14H12N4O4, sodium benzoate C7H5NaO2, benzoic acid C7H6O2, iodoform CHI3. Balanced in Python: C8H8O + C6H6N4O4 = C14H12N4O4 + H2O; C8H8O + 3I2 + 4NaOH = C7H5NaO2 + CHI3 + 3NaI + 3H2O. Reaction 3 is a scheme (no by-products), as the bank draws it. Marks: 6 × ½ = 3."
+  },
+  {
+   "lesson_id": "c12-chem-solutions-01",
+   "chapter_n": 1,
+   "chapter": "Solutions",
+   "qno": "Q5",
+   "marks": 5,
+   "type": "Long answer in three parts: one reason and two numericals (5 marks)",
+   "pattern": "multi-step-numerical",
+   "format": "numerical",
+   "why_picked": "Physical, 5 marks, the usual long question of this subject: three unrelated parts (1 + 2 + 2), two full numericals with step marks and one reason.",
+   "challenge": "Three parts in one lesson of 5 to 7 minutes: a reason point inside a numerical format, and two separate Given blocks. Units in index form (L atm K^{−1} mol^{−1}, K kg mol^{−1}), powers of ten (2.32 × 10^{−2}), the ion equation that gives i = 3, the °C to K step, and formula lines far longer than 44 characters that must be stacked as fractions. Part (iii) does not end at 256 g mol^{−1}: the answer is S_8.",
+   "pages": [
+    4,
+    5
+   ],
+   "question": {
+    "text": "Answer the following :",
+    "parts": [
+     "(i) The value of van't Hoff factor for ethanoic acid in benzene is found to be close to 0.5. Explain. (1)",
+     "(ii) Determine the osmotic pressure of a solution prepared by dissolving 2.32 × 10^{−2} g of K_2SO_4 in 2 L of solution at 25 °C, assuming that K_2SO_4 is completely dissociated. (R = 0.082 L atm K^{−1} mol^{−1}, Molar mass of K_2SO_4 = 174 g mol^{−1}) (2)",
+     "(iii) When 25.6 g of sulphur was dissolved in 1000 g of benzene, the freezing point was lowered by 0.512 K. Calculate the molecular formula of sulphur (S_x). (Kf for benzene = 5.12 K kg mol^{−1}, Atomic mass of sulphur = 32 g mol^{−1}) (2)"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "(i)"
+    },
+    {
+     "line": "Ethanoic acid molecules associate in benzene to form dimers through hydrogen bonding, so the number of solute particles is reduced to nearly half. Hence, the van't Hoff factor is close to 0.5.",
+     "mark": "1"
+    },
+    {
+     "line": "(ii)"
+    },
+    {
+     "line": "Given : w = 2.32 × 10^{−2} g ; M = 174 g mol^{−1} ; V = 2 L ; T = 25 °C = 298 K ; R = 0.082 L atm K^{−1} mol^{−1}"
+    },
+    {
+     "line": "K_2SO_4 → 2K^{+} + SO_4^{2−} , so i = 3"
+    },
+    {
+     "line": "Formula : π = i (w / M) (1 / V) R T",
+     "mark": "½"
+    },
+    {
+     "line": "n = 2.32 × 10^{−2} / 174 = 1.333 × 10^{−4} mol ; C = 1.333 × 10^{−4} / 2 = 6.67 × 10^{−5} mol L^{−1}",
+     "mark": "½"
+    },
+    {
+     "line": "π = 3 × 6.67 × 10^{−5} × 0.082 × 298 = 4.89 × 10^{−3} atm"
+    },
+    {
+     "line": "∴ Osmotic pressure of the solution = 4.89 × 10^{−3} atm",
+     "mark": "1"
+    },
+    {
+     "line": "(iii)"
+    },
+    {
+     "line": "Given : w_2 = 25.6 g ; w_1 = 1000 g ; ΔTf = 0.512 K ; Kf = 5.12 K kg mol^{−1}"
+    },
+    {
+     "line": "Formula : M_2 = (Kf × w_2 × 1000) / (ΔTf × w_1)",
+     "mark": "½"
+    },
+    {
+     "line": "M_2 = (5.12 × 25.6 × 1000) / (0.512 × 1000) = 256 g mol^{−1}",
+     "mark": "½"
+    },
+    {
+     "line": "For S_x : 32 × x = 256 , so x = 256 / 32 = 8"
+    },
+    {
+     "line": "∴ Molecular formula of sulphur = S_8",
+     "mark": "1"
+    }
+   ],
+   "figure_needs": [
+    "None needed. Optional for part (i): two ethanoic acid molecules joined by two hydrogen bonds (a dimer). smiles.py cannot draw hydrogen bonds; it would be a hand-computed SVG, and the 1-mark part does not ask for it."
+   ],
+   "verified": "Recomputed in Python. (ii) n = 2.32 × 10^{−2} / 174 = 1.3333 × 10^{−4} mol; C = 6.667 × 10^{−5} mol L^{−1}; π = 3 × 6.67 × 10^{−5} × 0.082 × 298 = 4.8896 × 10^{−3} atm (4.887 × 10^{−3} with unrounded C): 4.89 × 10^{−3} atm is right; i = 3 for K_2SO_4 → 2K^{+} + SO_4^{2−}; 25 °C = 298 K. (iii) M_2 = (5.12 × 25.6 × 1000) / (0.512 × 1000) = 256.0 g mol^{−1}; x = 256 / 32 = 8, so S_8. (i) i ≈ 0.5 means two molecules count as one particle: dimerisation of ethanoic acid in benzene. Marks: 1 + (½ + ½ + 1) + (½ + ½ + 1) = 5."
+  }
+ ],
+ "notes": "All 60 questions of the bank were read on the page images. Marks follow the bank. Points to know: (1) Ch 8 Q4 has its three reactions as DRAWINGS on p042; the text export (text.txt, chemistry.md) lost them and yesterday's playbook wrongly says the answer stops at 'Reactions :'. In the pick, the drawn lines are transcribed with the names printed under the structures, and the structures are given as SMILES; the third drawn reaction is a scheme without by-products. (2) The bank types several symbols flat: Kf, Kb, KH, ΔTf, Tb°, Ecell, E°cell, Λm, ΔrG°, SN1, t½ (the picks keep 'Kf' and 'ΔTf' as printed; on the board they are K_f and ΔT_f). (3) MCQ and Assertion–Reason answers carry no step marks. (4) Errors outside the picks: Ch 3 Q5(i) writes k = 0.0298 min^{−1}, but (2.303 / 60) × 0.778 = 0.02986, which rounds to 0.0299; Ch 3 Q6(i) writes 52729 J mol^{−1} for 52729.9 (52.73 kJ mol^{−1} is right); Ch 10 Q4 has the label typo '(iii'; Ch 4 Q5(ii) asks for 'alkaline' and answers 'neutral or faintly alkaline'; Ch 9 Q3 accepts only propan-1-amine though propan-2-amine also fits; Ch 1 Q6(iii) uses T_b° = 373.15 K, which the question does not give; Ch 2 Q2 writes the Daniell cell without state symbols. (5) The bank has no 4-mark passage question, no f-block question, and no graph."
+}

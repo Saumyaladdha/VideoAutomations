@@ -1,0 +1,34 @@
+{
+ "lesson": "c12-acc-partnership-basics-02",
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "mcq"
+  ],
+  [
+   "s04",
+   "pick"
+  ],
+  [
+   "s05",
+   "mcq"
+  ],
+  [
+   "s07",
+   "tiles"
+  ],
+  [
+   "s09",
+   "mcq"
+  ],
+  [
+   "s10",
+   "lightning"
+  ]
+ ],
+ "pattern": "T A:mcq T A:pick A:mcq T A:tiles T A:mcq A:lightning",
+ "speech_minutes": 6.3,
+ "clips": 33
+}

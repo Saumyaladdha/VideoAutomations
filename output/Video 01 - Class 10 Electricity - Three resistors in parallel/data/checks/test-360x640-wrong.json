@@ -1,0 +1,72 @@
+{
+ "lesson": "c10-electricity-parallel-01",
+ "size": "360x640",
+ "wrongFirst": true,
+ "finished": true,
+ "errors": [],
+ "overflow": [],
+ "hidden": [],
+ "sizeChanges": [],
+ "asks": [
+  {
+   "scene": "s04",
+   "kind": "pick",
+   "tapped": "b2",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s04",
+   "kind": "pick",
+   "tapped": "b1",
+   "wrong": false,
+   "found": true
+  },
+  {
+   "scene": "s06",
+   "kind": "tiles",
+   "tapped": "num",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s06",
+   "kind": "tiles",
+   "tapped": "half",
+   "wrong": false,
+   "found": true
+  },
+  {
+   "scene": "s07",
+   "kind": "mcq",
+   "tapped": "yes",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s07",
+   "kind": "mcq",
+   "tapped": "flip",
+   "wrong": false,
+   "found": true
+  },
+  {
+   "scene": "s08",
+   "kind": "mcq",
+   "tapped": "mul",
+   "wrong": true,
+   "found": true
+  },
+  {
+   "scene": "s08",
+   "kind": "mcq",
+   "tapped": "ok",
+   "wrong": false,
+   "found": true
+  }
+ ],
+ "seconds": 87,
+ "xp": 20,
+ "screens": 41,
+ "sheets": 4
+}

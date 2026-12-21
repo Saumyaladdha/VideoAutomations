@@ -1,0 +1,345 @@
+{
+ "id": "c12-acc-partnership-basics-03",
+ "class": 12,
+ "subject": "Accountancy",
+ "chapter": "Accounting for Partnership: Basic Concepts",
+ "chapter_n": 1,
+ "marks": 6,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/accountancy.md (page images: data/sme-cbq/pages/accountancy/p001.png to p006.png)",
+ "qno": "Q6",
+ "pages": [
+  4,
+  5,
+  6
+ ],
+ "type": "Long answer",
+ "pattern": "procedure-or-format",
+ "format": "table",
+ "why_picked": "The full 6-mark format question, the most common kind in the past-year papers: four working notes, then two accounts that carry 5 of the 6 marks, with every chapter-1 trap in one question.",
+ "challenge": "Two accounts on a phone. The Partners' Capital Accounts have 8 columns in the bank and a board table holds 5: no block shows them yet. The Appropriation Account needs an inner column for partner-wise figures and has 10 debit rows against 4 credit rows. Eleven working lines plus 14 account rows must fit 330 to 520 s, and two of the four working notes carry no marks.",
+ "question": {
+  "text": "Aarav, Kabir and Zoya started 'GreenLeaf Organics' on 1st April, 2024 with capitals of ₹ 6,00,000, ₹ 4,00,000 and ₹ 2,00,000 respectively. Their capitals are fluctuating. The partnership deed provides that :\n(i) Interest on capital will be allowed @ 8% p.a.\n(ii) Interest on drawings will be charged @ 6% p.a.\n(iii) Zoya will get a salary of ₹ 3,000 per month.\n(iv) Kabir will get a commission of 5% of the net profit as shown by the Profit and Loss Account.\n(v) Profits will be shared in the ratio 2 : 2 : 1.\nOn 1st October, 2024 Aarav gave a loan of ₹ 1,00,000 to the firm. The deed is silent about interest on partners' loans. Aarav withdrew ₹ 10,000 at the end of every month and Kabir withdrew ₹ 40,000 on 1st October, 2024. Zoya made no drawings.\nThe net profit for the year ended 31st March, 2025, **before** interest on Aarav's loan, was ₹ 3,23,000.\nPrepare the Profit and Loss Appropriation Account and the Partners' Capital Accounts for the year ended 31st March, 2025."
+ },
+ "text": "Aarav, Kabir and Zoya started 'GreenLeaf Organics' on 1st April, 2024 with capitals of ₹ 6,00,000, ₹ 4,00,000 and ₹ 2,00,000 respectively. Their capitals are fluctuating. The partnership deed provides that :\n(i) Interest on capital will be allowed @ 8% p.a.\n(ii) Interest on drawings will be charged @ 6% p.a.\n(iii) Zoya will get a salary of ₹ 3,000 per month.\n(iv) Kabir will get a commission of 5% of the net profit as shown by the Profit and Loss Account.\n(v) Profits will be shared in the ratio 2 : 2 : 1.\nOn 1st October, 2024 Aarav gave a loan of ₹ 1,00,000 to the firm. The deed is silent about interest on partners' loans. Aarav withdrew ₹ 10,000 at the end of every month and Kabir withdrew ₹ 40,000 on 1st October, 2024. Zoya made no drawings.\nThe net profit for the year ended 31st March, 2025, **before** interest on Aarav's loan, was ₹ 3,23,000.\nPrepare the Profit and Loss Appropriation Account and the Partners' Capital Accounts for the year ended 31st March, 2025.",
+ "model_answer": [
+  {
+   "line": "**Working Note 1: Interest on Aarav's loan (a charge, not an appropriation)**"
+  },
+  {
+   "line": "The deed is silent, so interest is allowed @ 6% p.a. (Section 13(d), Indian Partnership Act, 1932). It is a charge against profit, so it is deducted before the Appropriation Account and credited to Aarav's **Loan** A/c (not his Capital A/c)."
+  },
+  {
+   "line": "Interest = ₹ 1,00,000 × {6/100} × {6/12} = ₹ 3,000"
+  },
+  {
+   "line": "Net profit for appropriation = ₹ 3,23,000 – ₹ 3,000 = **₹ 3,20,000**",
+   "mark": "½"
+  },
+  {
+   "line": "**Working Note 2: Interest on capital @ 8%**"
+  },
+  {
+   "line": "Aarav ₹ 6,00,000 × 8% = ₹ 48,000; Kabir ₹ 4,00,000 × 8% = ₹ 32,000; Zoya ₹ 2,00,000 × 8% = ₹ 16,000. Total ₹ 96,000"
+  },
+  {
+   "line": "**Working Note 3: Interest on drawings @ 6%**"
+  },
+  {
+   "line": "Aarav: ₹ 10,000 at the end of every month = ₹ 1,20,000; average period = 5½ months."
+  },
+  {
+   "line": "Interest = ₹ 1,20,000 × {6/100} × {5.5/12} = ₹ 3,300"
+  },
+  {
+   "line": "Kabir: ₹ 40,000 for 6 months (1st October to 31st March)."
+  },
+  {
+   "line": "Interest = ₹ 40,000 × {6/100} × {6/12} = ₹ 1,200",
+   "mark": "½"
+  },
+  {
+   "line": "**Working Note 4: Salary, commission and divisible profit**"
+  },
+  {
+   "line": "Zoya's salary = ₹ 3,000 × 12 = ₹ 36,000. Kabir's commission = 5% of ₹ 3,20,000 = ₹ 16,000."
+  },
+  {
+   "line": "Divisible profit = 3,20,000 + 4,500 – 96,000 – 36,000 – 16,000 = ₹ 1,76,500"
+  },
+  {
+   "line": "Shared 2 : 2 : 1: Aarav ₹ 70,600; Kabir ₹ 70,600; Zoya ₹ 35,300"
+  },
+  {
+   "line": "**Profit and Loss Appropriation Account** for the year ended 31st March, 2025 (Dr. · Cr.): answer_tables[0]",
+   "table": 0,
+   "mark": "3"
+  },
+  {
+   "line": "**Partners' Capital Accounts** (Dr. · Cr.): answer_tables[1]",
+   "table": 1,
+   "mark": "2"
+  },
+  {
+   "line": "**Checks:** Appropriation A/c totals agree (₹ 3,24,500). Capital totals agree for each partner. Aarav's loan interest of ₹ 3,000 goes to his Loan A/c, so it does not appear in the Capital Account."
+  }
+ ],
+ "answer_tables": [
+  {
+   "kind": "account",
+   "title": "Profit and Loss Appropriation Account",
+   "period": "for the year ended 31st March, 2025",
+   "mark": "3",
+   "dr": [
+    [
+     "To Interest on Capital :",
+     ""
+    ],
+    [
+     "› Aarav 48,000",
+     ""
+    ],
+    [
+     "› Kabir 32,000",
+     ""
+    ],
+    [
+     "› Zoya 16,000",
+     "96,000"
+    ],
+    [
+     "To Zoya's Salary",
+     "36,000"
+    ],
+    [
+     "To Kabir's Commission",
+     "16,000"
+    ],
+    [
+     "To Profit transferred to :",
+     ""
+    ],
+    [
+     "› Aarav's Capital A/c 70,600",
+     ""
+    ],
+    [
+     "› Kabir's Capital A/c 70,600",
+     ""
+    ],
+    [
+     "› Zoya's Capital A/c 35,300",
+     "1,76,500"
+    ]
+   ],
+   "cr": [
+    [
+     "By Profit and Loss A/c (Net Profit)",
+     "3,20,000"
+    ],
+    [
+     "By Interest on Drawings :",
+     ""
+    ],
+    [
+     "› Aarav 3,300",
+     ""
+    ],
+    [
+     "› Kabir 1,200",
+     "4,500"
+    ]
+   ],
+   "total": [
+    "3,24,500",
+    "3,24,500"
+   ],
+   "note": "The bank has an inner column for the partner-wise figures. The account block has none, so each inner figure is typed in its sub-line and the outer figure sits on the last sub-line."
+  },
+  {
+   "kind": "table",
+   "title": "Partners' Capital Accounts",
+   "corner": [
+    "Dr.",
+    "Cr."
+   ],
+   "mark": "2",
+   "too_wide": true,
+   "cols": [
+    "Particulars",
+    "Aarav (₹)",
+    "Kabir (₹)",
+    "Zoya (₹)",
+    "Particulars",
+    "Aarav (₹)",
+    "Kabir (₹)",
+    "Zoya (₹)"
+   ],
+   "rows": [
+    [
+     "To Drawings",
+     "1,20,000",
+     "40,000",
+     "–",
+     "By Balance b/d",
+     "6,00,000",
+     "4,00,000",
+     "2,00,000"
+    ],
+    [
+     "To Interest on Drawings",
+     "3,300",
+     "1,200",
+     "–",
+     "By Interest on Capital",
+     "48,000",
+     "32,000",
+     "16,000"
+    ],
+    [
+     "To Balance c/d",
+     "5,95,300",
+     "4,77,400",
+     "2,87,300",
+     "By Salary",
+     "–",
+     "–",
+     "36,000"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "By Commission",
+     "–",
+     "16,000",
+     "–"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "By P&L Appropriation A/c",
+     "70,600",
+     "70,600",
+     "35,300"
+    ],
+    {
+     "total": true,
+     "cells": [
+      "",
+      "7,18,600",
+      "5,18,600",
+      "2,87,300",
+      "",
+      "7,18,600",
+      "5,18,600",
+      "2,87,300"
+     ]
+    }
+   ],
+   "note": "Exactly as the bank draws it: ONE table of 8 columns, Dr. on the left and Cr. on the right. A board table holds 5 columns, so this cannot go on the board as it is (see missing_blocks). Until a columnar account block exists, use the two tables in fits_today.",
+   "fits_today": [
+    {
+     "kind": "table",
+     "title": "Partners' Capital Accounts",
+     "sub": "Dr. side",
+     "size": "sm",
+     "cols": [
+      "Particulars",
+      "Aarav (₹)",
+      "Kabir (₹)",
+      "Zoya (₹)"
+     ],
+     "rows": [
+      [
+       "To Drawings",
+       "1,20,000",
+       "40,000",
+       "–"
+      ],
+      [
+       "To Interest on Drawings",
+       "3,300",
+       "1,200",
+       "–"
+      ],
+      [
+       "To Balance c/d",
+       "5,95,300",
+       "4,77,400",
+       "2,87,300"
+      ],
+      {
+       "total": true,
+       "cells": [
+        "",
+        "7,18,600",
+        "5,18,600",
+        "2,87,300"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "sub": "Cr. side",
+     "size": "sm",
+     "cols": [
+      "Particulars",
+      "Aarav (₹)",
+      "Kabir (₹)",
+      "Zoya (₹)"
+     ],
+     "rows": [
+      [
+       "By Balance b/d",
+       "6,00,000",
+       "4,00,000",
+       "2,00,000"
+      ],
+      [
+       "By Interest on Capital",
+       "48,000",
+       "32,000",
+       "16,000"
+      ],
+      [
+       "By Salary",
+       "–",
+       "–",
+       "36,000"
+      ],
+      [
+       "By Commission",
+       "–",
+       "16,000",
+       "–"
+      ],
+      [
+       "By P&L Appropriation A/c",
+       "70,600",
+       "70,600",
+       "35,300"
+      ],
+      {
+       "total": true,
+       "cells": [
+        "",
+        "7,18,600",
+        "5,18,600",
+        "2,87,300"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "figure_needs": [
+  "Optional, not in the bank: a 12-month drawings timeline for Working Note 3 (Aarav ₹ 10,000 at the end of every month stays out 11, 10, … 0 months, average 5½; Kabir ₹ 40,000 from 1st October, 6 months), computed in Python. The answer itself needs no figure."
+ ],
+ "input_file": "data/picks/accountancy.json"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "c12-bst-nature-of-mgmt-02",
+ "class": 12,
+ "subject": "Business Studies",
+ "chapter": "Nature and Significance of Management",
+ "chapter_n": 1,
+ "marks": 3,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/raw/business-studies.md (page images: data/sme-cbq/pages/business-studies/p001.png to p004.png)",
+ "qno": "Q3",
+ "pages": [
+  2
+ ],
+ "type": "Short answer (3 marks)",
+ "pattern": "identify-from-case",
+ "format": "case",
+ "why_picked": "The signature Business Studies question: a long story, 'quoting lines, identify and state'; identify-from-case is 31.5% of the past-year questions.",
+ "challenge": "Hard to show on purpose: a 159-word case as the question card on a phone, and three quotes of 13 to 22 words that the student must find in it and that must then sit inside the points; two quotes are cut with '...' and one joins two separate sentences, so it cannot be one tappable piece; the card scrolls away while the points are written.",
+ "question": {
+  "source": {
+   "text": "Two ambitious friends, Sana and Mihir, having passion for creating innovative software applications, established a tech startup named 'Quick Solutions'. Their software was developed in such a way that it caters to the needs of all sections. Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs. They faced countless challenges from competing with large and well-established companies. But they learned from their mistakes and continuously improved their product. Slowly, their software gained recognition for its quality and uniqueness and the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise. Within two years, the customer base increased manifold. Now, Sana and Mihir decided to make additional capital investment and hired more employees. They invested in research and development and expanded their product line to meet emerging market demands. 'Quick Solutions' ultimately became the industry leader because of the tireless efforts of Sana and Mihir."
+  },
+  "text": "Quoting lines, identify and state the objectives of management discussed in the above case which 'Quick Solutions' seeks to achieve."
+ },
+ "text": "Quoting lines, identify and state the objectives of management discussed in the above case which 'Quick Solutions' seeks to achieve.",
+ "model_answer": [
+  {
+   "line": "The case shows the three **organisational objectives** of management: survival, profit and growth."
+  },
+  {
+   "line": "**1) Survival:** \"Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs.\"\nManagement must earn enough revenue to cover costs so that the business continues to exist.",
+   "n": "1)",
+   "head": "Survival",
+   "quote": "Since its inception, 'Quick Solutions' was earning enough revenue to cover the costs.",
+   "text": "Management must earn enough revenue to cover costs so that the business continues to exist.",
+   "mark": "1"
+  },
+  {
+   "line": "**2) Profit:** \"... the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise.\"\nProfit covers costs and risks and gives an incentive to carry on the business.",
+   "n": "2)",
+   "head": "Profit",
+   "quote": "... the company started making profits. It was a big incentive for Sana and Mihir for the continued successful operation of the enterprise.",
+   "text": "Profit covers costs and risks and gives an incentive to carry on the business.",
+   "mark": "1"
+  },
+  {
+   "line": "**3) Growth:** \"... decided to make additional capital investment and hired more employees ... expanded their product line ...\"\nGrowth (more capital, employees, products, customers) shows the long-term success of the business.",
+   "n": "3)",
+   "head": "Growth",
+   "quote": "... decided to make additional capital investment and hired more employees ... expanded their product line ...",
+   "text": "Growth (more capital, employees, products, customers) shows the long-term success of the business.",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [],
+ "input_file": "data/picks/business-studies.json"
+}

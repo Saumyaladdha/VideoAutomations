@@ -1,0 +1,212 @@
+{
+ "name": "History",
+ "code": "hist",
+ "class": 12,
+ "teacher": {
+  "role": "History teacher who treats every source as a witness: he asks who made it, for whom and what it leaves out, then dictates the answer point by point in NCERT's words",
+  "terms": "NCERT names and terms said the way Indian history teachers say them: Harappa, Mohenjodaro, Asoka, prashasti, stridhana, gotra, Al-Biruni, Ibn Battuta, Bernier, Vijayanagara, zamindar, ryot, taluqdar, Gandhiji, Constituent Assembly; years said in full (attharah sau sattavan), centuries in English (sixth century BCE), money as the source says it (chaar rupaye mahina)",
+  "scene": "underlining a phrase in a boxed source on the board and writing a numbered point under it"
+ },
+ "screen": {
+  "auto_fractions": false
+ },
+ "formats": {
+  "mcq": {
+   "given": "never"
+  },
+  "case": {
+   "given": "never"
+  }
+ },
+ "length": {
+  "1": [
+   45,
+   110,
+   1,
+   2
+  ]
+ },
+ "asks": {
+  "fit": [
+   "catch",
+   "sort",
+   "order",
+   "examine",
+   "two",
+   "mcq",
+   "lightning"
+  ],
+  "avoid": [
+   "circuit",
+   "aim",
+   "slider",
+   "tiles"
+  ]
+ },
+ "never_on_screen": [
+  [
+   "\\b(?:BC|AD)\\b|\\bB\\.C\\.|\\bA\\.D\\.",
+   "write BCE or CE after the number, as NCERT does: c. 600 BCE, c. first century CE"
+  ],
+  [
+   "\\b(?:BCE|CE)\\s?\\d",
+   "the era comes after the number: 600 BCE, not BCE 600"
+  ],
+  [
+   "\\bcirca\\b|\\bca\\.\\s?\\d|\\bc\\.\\d",
+   "an approximate date takes a small c., a full stop and a space: c. sixth century BCE, c. 600 BCE"
+  ],
+  [
+   "\\b\\d{1,2}(?:st|nd|rd|th)\\b",
+   "centuries in words (nineteenth century) and dates as day month year with no 'th': 12 March 1930"
+  ],
+  [
+   "\\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\\s+\\d{1,2},?\\s+\\d{4}",
+   "write the day first, with no comma, as the bank does: 14 June 1857"
+  ],
+  [
+   "\\d\\s?%|\\bpercent\\b",
+   "write 'per cent' in two words: 30 to 70 per cent, 82 per cent"
+  ],
+  [
+   "₹|\\bRs\\.|\\bRs\\d|\\bINR\\b",
+   "write money as the bank does: Rs 48 (a space, no dot, no ₹ sign); keep a source's own words (Rupees four a month)"
+  ],
+  [
+   "\\bAshokan?\\b|\\bHiuen Tsang\\b|\\bHsuan Tsang\\b|\\bXuanzang\\b|\\bIbn Batuta\\b|\\bAl[- ]?Beruni\\b|\\bAlberuni\\b|\\bAl Biruni\\b|\\bGandhi[- ]ji\\b|\\bKrishnadevaraya\\b|\\bAbul Fazl\\b|\\bAbu'l Fazal\\b|\\bHarisena\\b",
+   "spell names as NCERT does: Asoka, Xuan Zang, Ibn Battuta, Al-Biruni, Gandhiji, Krishnadeva Raya, Abu'l Fazl, Harishena"
+  ],
+  [
+   "\\bMohenjo[- ][Dd]aro\\b|\\bVijaya?nagar\\b|\\bAin-i-Akbari\\b|\\bAin i Akbari\\b|\\bMoghuls?\\b|\\bMoguls?\\b|\\bDharmashastra texts\\b|\\bDharma[- ]s[hu]",
+   "spell as NCERT does: Mohenjodaro, Vijayanagara, Ain-i Akbari, Mughal, Dharmasutras, Dharmashastras"
+  ],
+  [
+   "\\b(?:civiliz|organiz|coloniz|Sanskritiz|Persianiz|recogniz|standardiz|criticiz|symboliz|demoniz)\\w*",
+   "British spelling, as NCERT: civilisation, organised, colonised, Sanskritised, recognised"
+  ],
+  [
+   "\\bBritishers?\\b",
+   "write 'the British'"
+  ],
+  [
+   "\\b(?:Sepoy|Indian) Mutiny\\b",
+   "write 'the Revolt of 1857', as NCERT and the bank do"
+  ],
+  [
+   "\\b(?:Hindu|Muslim) period\\b",
+   "do not name a period after the religion of its rulers: give the century or the dynasty"
+  ],
+  [
+   "\"",
+   "use curly quotes “ ” for a claim under test, a title and words lifted from a source"
+  ],
+  [
+   "\\b(?:b/w|w\\.r\\.t\\.?|bcoz|govt\\.?|Govt\\.?)(?!\\w)|\\s&\\s",
+   "no shorthand on the copy: write between, because, government, and"
+  ]
+ ],
+ "patterns": {
+  "direct-fact": {
+   "format": "mcq",
+   "note": "45.9%: mostly 1-mark MCQs (order of events, match, identify, fill in). The deciding fact or dates in one or two lines, why the tempting option fails, then 'Ans. B. III, II, I, IV'. At 3 and 8 marks it is recall written as points: use format points."
+  },
+  "definition-or-statement": {
+   "format": "points",
+   "note": "16.4%: 'explain', 'describe', 'state any three' at 3 and 8 marks. One sentence per point, numbered (I), (II)…, each with a named place, person, text or date; 8 marks adds a two-sentence opening and a closing that starts 'Thus,'."
+  },
+  "conceptual-reasoning": {
+   "format": "points",
+   "note": "10.8%: 'why', 'how did', 'give reasons'. The first point states the reason; the others are evidence, each one sentence. At 1 mark it is an MCQ: format mcq."
+  },
+  "source-analysis": {
+   "format": "case",
+   "note": "8.5%, always 4 marks (1 + 1 + 2): a boxed passage with three parts. Parts 1 and 2 are answered in the source's own words; part 3 takes two numbered points, one from the passage and one from the chapter."
+  },
+  "misconception-check": {
+   "format": "assertion-reason",
+   "note": "8.0%, 101 of 102 at 1 mark: Assertion–Reason and 'which statement is correct' lists. Check A, check R, then the link; the word that claims too much (proves, every, only, first) decides it. A list of statements I to IV: format mcq."
+  },
+  "identify-from-case": {
+   "format": "mcq",
+   "note": "4.2%, nearly all 1 mark: 'identify the ruler / the traveller / the picture' from clues. Name it, then the one clue that fixes it. Picture-based ones wait until the printed picture is supplied."
+  },
+  "compare-or-differentiate": {
+   "format": "points",
+   "note": "3.3%: at 1 mark an order or match MCQ (format mcq). At 3 and 8 marks the teachers write paired points by basis (background, methods, participation, end), not a two-column table."
+  },
+  "opinion-or-evaluation": {
+   "format": "points",
+   "note": "1.0% of past papers but 8 of the 14 long answers of the teachers' bank: 'do you agree', 'examine both views', 'how far'. The stand first, points for one side, the turn (However,), points for the other, 'Thus,' with the student's own conclusion."
+  },
+  "situation-application": {
+   "format": "points",
+   "note": "0.9%: 'imagine you are an officer / a planner / a museum guide'. Each point is advice tied to a named fact of the past ('as was done at Mohenjodaro'). At 1 mark: format mcq."
+  },
+  "what-if-prediction": {
+   "format": "points",
+   "note": "Not a separate question in past papers; in the bank it is a 1-mark part of a source question ('Suppose a courier forgets the rod with bells'). The effect first, then the reason from the passage."
+  },
+  "standard-diagram": {
+   "format": "mcq",
+   "note": "0.5%: a printed picture with a part marked 'A' (the Sanchi stupa) or the map question. Needs the printed picture or the map block; do not pick until they exist."
+  },
+  "procedure-or-format": {
+   "format": "mcq",
+   "note": "0.2%: 'arrange in chronological order'. Write the four dates beside the items, then the option; the trap is two events a few years apart."
+  },
+  "graph-or-data-interpretation": {
+   "format": "case",
+   "note": "0.1%: one flow chart in the bank of past papers. Read what is printed, name the system, give the reason; quote the words read."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Bricks, Beads and Bones"
+  },
+  {
+   "n": 2,
+   "name": "Kings, Farmers and Towns"
+  },
+  {
+   "n": 3,
+   "name": "Kinship, Caste and Class"
+  },
+  {
+   "n": 4,
+   "name": "Thinkers, Beliefs and Buildings"
+  },
+  {
+   "n": 5,
+   "name": "Through the Eyes of Travellers"
+  },
+  {
+   "n": 6,
+   "name": "Bhakti-Sufi Traditions"
+  },
+  {
+   "n": 7,
+   "name": "An Imperial Capital: Vijayanagara"
+  },
+  {
+   "n": 8,
+   "name": "Peasants, Zamindars and the State"
+  },
+  {
+   "n": 9,
+   "name": "Colonialism and the Countryside"
+  },
+  {
+   "n": 10,
+   "name": "Rebels and the Raj"
+  },
+  {
+   "n": 11,
+   "name": "Mahatma Gandhi and the Nationalist Movement"
+  },
+  {
+   "n": 12,
+   "name": "Framing the Constitution"
+  }
+ ]
+}
