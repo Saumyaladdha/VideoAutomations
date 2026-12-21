@@ -22,3 +22,5 @@ Rules for every figure:
 Check it by eye: `node pipeline/tools/render_svg.js fig.svg fig.png` (all parts shown) and with `--hide` (as it starts); open both PNGs with the Read tool. Fix overlaps, cut-off labels and anything unclear.
 
 Deliver the script or command you used, `fig_<name>.svg` in the lesson folder, the list of part names in order, and what to hide until which ask.
+
+- **Nothing covers anything** (`pipeline/rules/figure-guide.md`, last section; check C13 in `test.js`): reserve free space from the start for every stamp, badge, tick and result label; a part shown later finds its space empty; 6 px between labels at 360 wide; no clip-art people, no decorative icons, no empty box: every shape carries information from the question.

@@ -28,3 +28,5 @@ End with `Screen verdict: PASS` or `Screen verdict: FIX` and numbered fixes. The
 ## Rules version 2 (teachers' review, 21 December 2026)
 
 Also check against `pipeline/rules/teacher-review.md`: R4 (it is obvious what to tap; tap spots are large and marked; marking a copy has a tick and a cross on every line), R12 (the figure, the lines being written, one card; the answer card is not half empty; nothing childish in the pictures). Play the wrong-answer screenshots too: a wrong answer must never show "Correct!" (R1).
+
+- **C13 figure: nothing covered** (`pipeline/rules/figure-guide.md`, last section; `test.js` fails it as `figure=N`): in every figure, on every screen, no stamp, badge, tick or label sits on another label, number or shape; no two labels overlap; no label leaves the figure. Also judge what the test cannot: a stamp over a shape without text, clip-art people or decorative icons, an empty box, anything that looks odd for Class 12.
