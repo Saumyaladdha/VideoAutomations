@@ -115,6 +115,7 @@ Read `pipeline/rules/lesson-rules.md` and `pipeline/rules/teacher-review.md` bef
 
 - Never print, log, commit or put into any page the Gemini API key. It lives in `~/.config/physics-pipeline/gemini.key` (or env `GEMINI_API_KEY`).
 - Never invent an exam year or source. Use what the input says, or "Practice".
+- Never make a lesson from a question you wrote yourself. Lessons come from the teachers' bank (`data/sme-cbq/chapters/`, guide in its `README.md`) or from a question the user gives. What a question must carry before it can become a lesson: `data/DATA-REQUIREMENTS.md`.
 - Never let the agent that wrote a lesson review it.
 - Never package a lesson whose `review.md` is not both `Verdict: PASS` and `Video verdict: PASS` (only `--force` for a demo draft, which is marked draft).
 - Never overwrite another lesson's folder, and never edit `pipeline/player/` or a `subjects/` folder for one lesson: they are shared.
@@ -128,7 +129,9 @@ Read `pipeline/rules/lesson-rules.md` and `pipeline/rules/teacher-review.md` bef
 ```
 physics/                     (the project root; all subjects)
   CLAUDE.md  README.md
-  docs/                      the teachers' review (what they said, causes, fixes, checks), the review form, how to make a chapter
+  PLAY.html                  one page that opens every built lesson and the reference videos (made by pipeline/tools/build_index.py; rebuild it after lessons are rebuilt)
+  reference-videos/          a few lessons recorded as mp4 with sound
+  docs/                      the teachers' review (what they said, causes, fixes, checks), the review form, how to make a chapter, how the code is structured, the change log
   data/                      everything that comes in
     sme-cbq/chapters/        THE QUESTION BANK (final data, 21 Dec 2026): 8,273 teachers' CBQs, 129 chapters, 10 subjects; per subject: source/, chNN-*.md, chNN-*.json, images/. Start at its README.md and INDEX.md
     sme-cbq/raw, pages/      the earlier bank the first 30 lessons were made from (source files, page images, text)
@@ -144,7 +147,7 @@ physics/                     (the project root; all subjects)
     player/                  the lesson player: engine, runtime, asks, blocks (points, tables), styles
     rules/                   lesson-rules, teacher-review (rules version 2), exam-first, formats, schema, subjects, figure-guide, variety, review-checklist
     tools/                   ncert.py (NCERT text and figures, also from a chapter PDF), map.py (accurate maps with pins), scene.py (scenes for
-                             the opening), render_svg.js, check_subject.py, build_hub.py (the review page), build_playbooks.py
+                             the opening), render_svg.js, check_subject.py, build_hub.py (the review page), build_index.py (PLAY.html), import_cbq.py (the chapter-wise bank), build_playbooks.py
     tests/                   silent lessons that exercise every ask (all-asks) and every board block (all-blocks)
     research/                CBSE papers, marking schemes, what a competency-based question is
     KNOWN-ISSUES.md          small open issues found in reviews (add new ones here)

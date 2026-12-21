@@ -15,10 +15,10 @@
    "marks_text": "4",
    "type": "Classified CBQ (CBSE assessment framework)",
    "paper": "CBSE Board PYQ 2024 (Main), Set 56/4/1, Q.30, PDF p.19 / Also asked in: 56/4/2 Q29; 56/4/3 Q29",
-   "pattern": "",
-   "format": "",
-   "why_picked": "",
-   "challenge": "",
+   "pattern": "source-analysis",
+   "format": "case",
+   "why_picked": "Physical chemistry, the 4-mark passage question of Section D (Board 2024): a passage on the Zn–Cu galvanic cell, then parts of 1 + 1 + 2 with an OR. The answer of record is four short lines, so it is the right model for 'concise, clear and point-wise': one reason, one condition, one calculated line (E°cell = 1.10 V) with its conclusion.",
+   "challenge": "The passage is nine lines long and the answer is five: the lesson must not read the passage aloud. Part (c) turns on one sign: E°cell = E°cathode − E°anode with a negative anode value, so 0.34 − (−0.76), not 0.34 − 0.76; a slip gives −0.42 V and the opposite conclusion. Part (a) is lost by writing 'electrons' for 'ions'. Part (b) needs 'greater than', not 'equal to'. The teachers' file types formulas flat (ZnSO4, Cu2+, E° cell): on screen they need subscripts and charges. The OR alternative (Faraday counting, 5 F and 2 F) is a second 2-mark answer that must not be added to the 4 marks.",
    "question_is_summary": false,
    "question": {
     "text": "Q16. In a galvanic cell, chemical energy of a redox reaction is converted into electrical energy, whereas in an electrolytic cell the redox reaction occurs on passing electricity. The simplest galvanic cell is in which Zn rod is placed in a solution of ZnSO4 and Cu rod is placed in a solution of CuSO4. The two rods are connected by a metallic wire through a voltmeter. The two solutions are joined by a salt bridge. The difference between the two electrode potentials of the two electrodes is known as electromotive force. In the process of electrolysis, the decomposition of a substance takes place by passing an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu2+. This was first formulated by Faraday in the form of laws of electrolysis.\nAnswer the following questions :\n(a) What is the function of a salt bridge in a galvanic cell ?\n(b) When does galvanic cell behave like an electrolytic cell ?\n(c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the value of E° cell.\n(E° Cu2+ / Cu = 0.34 V) (E° Zn2+ / Zn = – 0.76 V)\nOR\n(c) How much charge in terms of Faraday is required for the following :\n(i) 1 mol of MnO4− to Mn2+\n(ii) 1 mol of H2O to O2",
@@ -34,18 +34,30 @@
    },
    "model_answer": [
     {
-     "line": "(a) Allows flow of ions/maintains electrical neutrality. (b) When Eext > Ecell. (c) E°cell = 1.10 V is positive, so the reaction is spontaneous and CuSO4 cannot be stored in a zinc pot. OR (c) (i) 5F (ii) 2F."
+     "line": "(a) Allows flow of ions/maintains electrical neutrality.",
+     "mark": "1"
+    },
+    {
+     "line": "(b) When Eext > Ecell.",
+     "mark": "1"
+    },
+    {
+     "line": "(c) E°cell = 1.10 V is positive, so the reaction is spontaneous and CuSO4 cannot be stored in a zinc pot.",
+     "mark": "2"
+    },
+    {
+     "line": "OR (c) (i) 5F (ii) 2F.",
+     "mark": "2"
     }
    ],
    "images": [],
-   "figure_needs": [],
-   "todo": [
-    "pattern",
-    "format (pipeline/rules/formats.md)",
-    "why_picked",
-    "challenge",
-    "marks beside the model answer lines"
-   ]
+   "figure_needs": [
+    "The cell the passage describes (NCERT Fig. 2.1, Daniell cell), drawn as an SVG computed in Python: a Zn rod in ZnSO4 solution (left beaker), a Cu rod in blue CuSO4 solution (right beaker), a wire joining the rods through a voltmeter, a salt bridge (inverted U-tube) joining the two solutions. The data of part (c) beside the rods: E° = −0.76 V (Zn2+/Zn), E° = +0.34 V (Cu2+/Cu). Hidden until the first ask is answered: the direction of electron flow in the wire (Zn to Cu) and the labels anode (−) and cathode (+).",
+    "For part (b): the same cell with an external source Eext in place of the voltmeter, opposing the cell (NCERT Fig. 2.2); the reversed electron flow stays hidden until the ask is answered.",
+    "For part (c): a zinc pot holding blue copper sulphate solution; after the answer, Zn2+ leaving the wall and copper deposited on it."
+   ],
+   "marks_note": "The teachers' answer key is one line; it is split here by part, words unchanged. Marks per part are the paper's own: (a) 1, (b) 1, (c) 2, OR (c) 2 (printed beside the parts in the 2024 paper, Set 56/4/1 Q.30: see data/pyq-bank/out/chemistry.json, chemistry-ch02-q128, 'Answer: 1 + 1 + 2'). The OR (c) replaces (c): the total stays 4. Inside OR (c) the two sub-parts carry 1 mark each.",
+   "verified": "Checked against NCERT Class 12 Chemistry, Unit 2 Electrochemistry (sections 2.1 and 2.2, Fig. 2.1 and 2.2, Intext Question 2.2) and recomputed in Python: E°cell = 0.34 − (−0.76) = 1.10 V; Mn +7 → +2 needs 5 electrons (5 F per mol MnO4−); 2H2O → O2 + 4H+ + 4e− gives 2 F per mol H2O. The answer key is correct."
   }
  ]
 }

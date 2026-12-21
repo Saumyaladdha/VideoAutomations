@@ -37,6 +37,17 @@ def load(path, default=None):
     if not os.path.exists(path): return default
     with open(path, encoding='utf8') as f: return json.load(f)
 
+def picks(slug):
+    """The questions picked for lessons of one subject: data/picks/<slug>.json (the earlier bank) followed by
+    data/picks/chapters/<slug>.json (the chapter-wise bank, written by pick.py --draft). None when the subject has neither."""
+    P = load(os.path.join(DATA, 'picks', slug + '.json')); C = load(os.path.join(DATA, 'picks', 'chapters', slug + '.json'))
+    if not P and not C: return None
+    P = dict(P or C); seen = set(); out = []
+    for q in ((P.get('picks') or []) if C is None or P is not C else []) + ((C or {}).get('picks') or []):
+        if q.get('lesson_id') and q['lesson_id'] not in seen: seen.add(q['lesson_id']); out.append(q)
+    P['picks'] = out
+    return P
+
 def save(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf8') as f: json.dump(obj, f, ensure_ascii=False, indent=1)

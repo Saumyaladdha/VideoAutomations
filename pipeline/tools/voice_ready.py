@@ -7,7 +7,7 @@ usage: python3 pipeline/tools/voice_ready.py [--tested] [--batch 5] [--cap 90] [
 Reads data/picks/*.json for the lessons, in subject order. Prints one line per lesson."""
 import glob, json, os, subprocess, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'shared'))   # pipeline/shared: common.py, subjects.py
-from common import ROOT, DATA, LESSONS, load, verdict, clips
+from common import ROOT, DATA, LESSONS, load, verdict, clips, picks
 
 ORDER = ['physics', 'chemistry', 'maths', 'biology', 'accountancy', 'business-studies', 'economics', 'history', 'geography', 'political-science']
 STEP = lambda *p: os.path.join(ROOT, 'pipeline', 'steps', *p)
@@ -22,7 +22,7 @@ def main():
     only = [x for x in (a[a.index('--only') + 1:] if '--only' in a else []) if not x.startswith('--')] or None
     for s in ORDER:
         if only and s not in only: continue
-        P = load(os.path.join(DATA, 'picks', s + '.json'))
+        P = picks(s)
         if not P: continue
         for q in P['picks']:
             lid = q['lesson_id']; d = os.path.join(LESSONS, s, lid); L = load(os.path.join(d, 'lesson.json'))

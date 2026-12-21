@@ -239,6 +239,45 @@ A subject's own blocks live in `subjects/<slug>/blocks.js` and work only in that
 | Accountancy | `account` with `partners` | `partners`: ["Riya", "Sana", "Tara"], `title`, `period`?, `dr`: [[particulars, amount, amount, amount]], `cr`: the same, `total`: [[dr totals], [cr totals]], `hold`?, `mark`?, `id`?: the Partners' Capital (or Current) Accounts, a column per partner. On a phone the debit side is written above the credit side | `"dr0"`, …, `"cr0"`, …, `"total"` |
 | Chemistry | a figure made from SMILES | `python3 subjects/chemistry/tools/smiles.py "CCO" --label Ethanol` prints the `<svg>` for `figures` | figure parts, as for any figure |
 
+## Rules version 2: `rules`, `paper`, `end.answer`
+
+The teachers' review (`rules/teacher-review.md`) added three fields. `validate.py` reads them (`steps/step05_validate/rules2.py`).
+
+```json
+"rules": 2,                                        // top level: this lesson is written to rules version 2
+"ask": {"kind": "mcq", "paper": true, "options": [ … ]},   // this card is the paper's own MCQ
+"end": {"title": "…", "answer": true, "say": [ … ]}        // the end board shows the model answer
+```
+
+**`"rules": 2`** (top level; 1 or absent = the first rules).
+- With it, every check of rules version 2 is an **error**: the length and ask count for the marks (C6), the engagement limits (C11), option letters (C3), spoken steps (C7), the exam answer (C8).
+- Without it, the same checks are printed as **warnings** that start `rules 2:`, so an older lesson still passes and shows what a rewrite must change.
+- A rules-2 lesson is recorded with the Class 12 teacher voice (voice 2) and accepts no recording made with the first voice (`steps/step06_voice/README.md`).
+- Every new lesson declares it. Add it to an older lesson only when rewriting that lesson.
+
+**`"paper": true`** on an `mcq` ask: this card is the MCQ printed in the paper.
+- Its `options` are the paper's own options: all of them, the same words, the paper's order. The player letters options A, B, C, D by position and never shuffles an mcq, so the letters on the card are the paper's letters.
+- The paper's options are read from `question.options` (a whole-question MCQ) or from a sub-part's `options` (`question.subs[i].options`, or a `question.parts[i]` that is an object with `options`). A sub-part belongs to the lesson part with the same label, or the same position.
+- Where a part is an MCQ in the paper **and** the lesson answers it on an option card, one of those cards must carry `"paper": true`. A part answered another way (tiles, pick, examine) needs no such card.
+- When Sir says "option C" (or "ऑप्शन सी" in `dev`), the letter must exist on the paper card, be the same in `hi`, `en` and `dev`, and come with the option's own words: "option C, no electrons are emitted". A scene with its own lettered card that is not the paper's must not use a letter of the paper.
+- A paper card is not counted in "at most one ask in three is choose-one" (R7): there the exam itself asks the student to choose.
+- An older `mcq` with distractors of the writer's own stays as it is; it only may not be called by the paper's letters.
+
+**`end.answer: true`**: the end board shows the complete model answer (R10), so the student leaves with what to write.
+- The answer is not typed again: it is the copy lines the lesson already wrote, that is, every board item with a `"mark"` (`rules/exam-first.md`), in order, grouped by part, each with its marks.
+- So each part must end with its exam answer on the board: at least one marked line, the marks of a part adding up to the part's marks, and no ask after the last marked line of the part. A lesson with a separate exam sheet (`sheet` + `sheetrow`, or `slots` filled by an `order` ask) meets this with the sheet.
+- `end.say` stays at most 10 s: the one trap to remember. Sir does not read the answer out.
+
+### Proposed for the player
+
+`end.answer` is not drawn yet: `endHTML` in `pipeline/player/runtime.js` shows the title, the figure and the remember points only. Until the player reads the field, `validate.py` reports a missing `end.answer` as advice, not as an error; it becomes an error for rules-2 lessons by itself once `runtime.js` reads `end.answer` (it looks for that name in the file). What the player needs:
+
+1. On the end board, between the title and the remember points: a block headed "Model answer". Under it, every board item that has a `mark`, in lesson order, as it was written on the copy (text, table rows, journal entries), with the marks chip beside it and the part heading above each part's lines. For an OR part, show only the part the student did.
+2. With a `sheet`, show the filled sheet instead of the marked lines.
+3. A total line: "Marks: 4 of 4".
+4. At 360×640 the block scrolls with the board; it must not push the end card off the screen. `remember_at` keeps timing the remember points; the answer block is on the board before Sir starts `end.say`.
+5. For a `"paper": true` card: keep the letters A to D by position and never shuffle (true today; it must stay true if shuffling is ever added).
+
 ## Files around `lesson.json` (all in `lessons/<subject>/<id>/`)
 
 | File | Written by | What |

@@ -1,0 +1,86 @@
+# Change log
+
+What changed in this repository, newest first. Each entry says what changed, why, and where to look. Add an entry at the top when you change the pipeline (not for each new lesson).
+
+## 21 December 2026: the teachers' review, rules version 2
+
+**Why.** Teachers of eight subjects reviewed 24 of the first 30 lessons. Their words are in `docs/teacher-review/teachers-notes-2026-12-21.txt`; the causes and fixes are in `docs/teacher-review-2026-12.md`. In short: lessons were too long for their marks, the student waited too long before doing anything, feedback after every answer was a speech, and there were faults (a wrong guess shown as "Correct!", an option letter that did not match the paper, voice clips cut at the wrong sentence, tap spots that could not be found, steps spoken but not written).
+
+### Rules
+
+| Change | Where |
+|---|---|
+| Rules version 2 (R1 to R12): length and number of asks follow the marks, first ask within 20 s, no talk over 45 s, short feedback, every spoken step written, exam answer in points for each part, the paper's own option letters, the book's terms, Class 12 register | `pipeline/rules/teacher-review.md` |
+| The old "3 to 7 asks in every lesson" rule is gone | `pipeline/rules/lesson-rules.md` |
+| Each subject's guide ends with what its own teacher said | `subjects/<slug>/guide.md` |
+| Every agent that writes or reviews a lesson reads rules version 2 | `.claude/agents/*.md`, `.claude/commands/make-lessons.md` |
+| A lesson declares `"rules": 2`; new fields `"paper": true` on an MCQ card that is the paper's own, and `"end": {"answer": true}` | `pipeline/rules/schema.md` |
+
+### Checks (so the same fault cannot come back)
+
+| Check | What it stops | Where |
+|---|---|---|
+| C1 wrong-answer label | a wrong or far-off answer shown as "Correct!" | `pipeline/steps/step08_test/test.js` (the `--wrong` run) |
+| C2 clip boundary | a voice clip that starts or ends with another clip's words | `pipeline/steps/step06_voice/clipcheck.py`, `check_speech.py` |
+| C3 option letters | Sir says "option C" and the card shows something else | `pipeline/steps/step05_validate/rules2.py` |
+| C4 tap spots | a tap spot smaller than 48 px or with no marker | `test.js` |
+| C5 silence and pace | a silence of 1.5 s or more inside a clip; speech outside 1.8 to 3.6 words a second | `clipcheck.py` |
+| C6 length budget | voice and asks over the limit for the marks; first ask later than 20 s | `rules2.py` |
+| C7 spoken steps | a number Sir calculates aloud that is not written on the board | `rules2.py` |
+| C8 exam answer | a part that does not end with marked answer lines adding up to its marks | `rules2.py` |
+| C9 controls | previous step, hear again or part jump missing or broken | `test.js` on `pipeline/tests/all-asks` |
+| C10 slow phone | page weight; a delay before each line on a slow connection | `test.js --slow` |
+| C11 engagement | talk over 45 s, praise over 15 words, a nudge over 18 words, sentences over 16 words, more than one ask in three choose-one | `rules2.py` |
+| C12 teacher sign-off | wrong terms, confusing explanations: one teacher of the subject reviews one lesson before the rest are made | `docs/teacher-review/review-form.md` (a person, not a script) |
+
+`validate.py` reports these as errors for a lesson with `"rules": 2` and as warnings starting `rules 2:` for an older lesson. `lessons/RULES2-GAPS.md` lists, lesson by lesson, what the first lessons were over by.
+
+### Voice
+
+| Change | Where |
+|---|---|
+| A direction for each kind of line (hook, teaching, question, praise, nudge, hint, exam tip); the teacher persona is a Class 12 teacher, no longer "talking to a younger sibling" | `pipeline/steps/step06_voice/voice.py` |
+| `voice.py --verify`: each new clip is checked against its words and re-recorded alone when it fails (at most 2 more tries) | same |
+| `voice.py --new-voice`: move an older lesson to the new voice | same |
+| `check_speech.py` fails (exit 1) on a wrong cut, a silence or a wrong pace, and prints the command that fixes it | `pipeline/steps/step06_voice/check_speech.py` |
+
+### Player
+
+See the entry "Player changes" below; it is filled in from the player's own test runs.
+
+### Data
+
+| Change | Where |
+|---|---|
+| The chapter-wise question bank from the teachers: 8,273 questions, 129 chapters, 10 subjects, one folder per subject | `data/sme-cbq/chapters/` (start at its `README.md` and `INDEX.md`) |
+| The script that imports a subject's files into that layout | `pipeline/tools/import_cbq.py` |
+| Picking a question from the bank and turning it into a lesson folder | `pipeline/steps/step01_intake/pick.py --bank / --show / --draft / --make` |
+| What a question must carry before it can become a lesson, and how ready each subject's data is | `data/DATA-REQUIREMENTS.md` |
+| The review page and the voice list also read lessons picked from the chapter-wise bank | `pipeline/shared/common.py` (`picks`), `pipeline/tools/build_hub.py`, `voice_ready.py` |
+
+### Lessons
+
+- The first 30 lessons (3 for each of 10 subjects) reshaped to rules version 2. The brief used: `docs/teacher-review/REWRITE-BRIEF.md`.
+- Two model lessons made from the chapter-wise bank: `lessons/biology/c12-bio-biotech-principles-01` (bank id `bio-ch09-q019`, 2 marks) and `lessons/chemistry/c12-chem-electrochemistry-01` (`chem-ch02-q016`, 4 marks).
+
+### For a person opening the repository
+
+| Change | Where |
+|---|---|
+| One page that plays every lesson; built lesson pages are now kept in the repository | `PLAY.html`, `pipeline/tools/build_index.py` |
+| Reference videos, with sound | `reference-videos/` |
+| How to make the lessons of a chapter, with the prompts to type | `docs/HOW-TO-MAKE-A-CHAPTER.md` |
+| How the code is organised | `docs/CODE-STRUCTURE.md` |
+
+## 16 to 18 December 2026: all subjects
+
+- One shared core (`pipeline/`) and one folder per subject (`subjects/<slug>/`: profile, guide, playbook, checks, blocks).
+- Steps renamed to `pipeline/steps/stepNN_name/`; data moved under `data/`.
+- 30 lessons from the teachers' earlier competency-based bank (`data/sme-cbq/raw`), three for each subject, of different chapters and marks.
+- New board blocks (points, tables, journal, map, molecule), accurate maps (`pipeline/tools/map.py`), NCERT text and figures (`pipeline/tools/ncert.py`, read-only).
+- Voice recorded five clips to a request to fit the daily quota. This is what later caused clips cut at the wrong sentence; see the entry above.
+- Decision of 18 December: lessons are delivered as playable pages; a video recording is optional.
+
+## Before 16 December 2026: Physics only
+
+- The first lessons (Class 10 Electricity, Class 12 Ray Optics), the continuous board, the player, and the first two finished videos in `output/`.

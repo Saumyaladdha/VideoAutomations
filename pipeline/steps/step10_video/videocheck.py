@@ -188,11 +188,12 @@ def transcribe(batch, key):
     if len(items) == len(batch): out = {k: (v if v is not None else items[i].get('text', '')) for i, (k, v) in enumerate(out.items())}   # same count: match by position
     return out
 
-def speech_check(d, L, redo):
+def speech_check(d, L, redo, skip=()):
+    # skip: clips to leave out (check_speech.py leaves out a recording of an older script, so no request is spent on it)
     C = clips(L); p = os.path.join(d, 'video', 'check', 'speech.json'); old = {} if redo else (load(p, {}) or {}); res, todo = {}, []
     for k, sents in C.items():
         f = os.path.join(d, 'audio', k + '.mp4')
-        if not os.path.exists(f): continue
+        if not os.path.exists(f) or k in skip: continue
         h = hashlib.sha1(open(f, 'rb').read()).hexdigest()[:16]; exp = ' '.join(s.get('hi', '') for s in sents)
         if old.get(k, {}).get('hash') == h and old[k].get('heard') is not None: res[k] = old[k]
         else: res[k] = {'hash': h, 'expected': exp, 'heard': None}; todo.append((k, f))

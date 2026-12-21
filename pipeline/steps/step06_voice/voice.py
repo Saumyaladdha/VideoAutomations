@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Step 6 · voice. Records Sir's voice for every clip of a lesson with Gemini TTS, then trims, levels and converts each take.
 
-usage: python3 pipeline/steps/step06_voice/voice.py <lesson id or folder> [--only clip1,clip2] [--force] [--retake-odd] [--cap N] [--batch N] [--model NAME]
+usage: python3 pipeline/steps/step06_voice/voice.py <lesson id or folder> [--only clip1,clip2] [--force] [--retake-odd] [--verify] [--new-voice] [--cap N] [--batch N] [--model NAME]
+  --verify       after recording, check every new clip (clipcheck.py: cut at the wrong place, a silence inside it, pace) and record
+                 the failing ones again, one clip per request, at most 2 more tries each, within --cap. Needs transcription requests
+  --new-voice    use the rules-2 voice (a Class 12 teacher, a direction for each kind of line) for a lesson that does not declare
+                 "rules": 2. With --force the whole lesson is voiced again in it. A lesson with "rules": 2 always uses it
   --batch N      record up to N clips in one request (default 5; 1 = one request per clip). The take is cut at the long pauses between
                  the clips; a take whose pauses do not match the clips is not used, and its clips are recorded again in smaller groups
   --model NAME   another voice model (each model has its own daily count)
@@ -23,7 +27,12 @@ API key: environment variable GEMINI_API_KEY, else the file ~/.config/physics-pi
 The key is never printed and never written anywhere. Requests are counted per day and per model in
 ~/.config/physics-pipeline/tts-count.json (the day is the Pacific-time date, because that is when Google resets the quota).
 Only clips that are missing, or whose text / prompt / model / voice changed, are recorded; audio of clips that no longer
-exist in the lesson is removed. No numpy: the clean-up maths uses the standard library only. AAC conversion uses macOS
+exist in the lesson is removed.
+
+Two voices. Voice 1 is the one the first lessons were recorded with; a lesson without "rules": 2 keeps it, so its recordings
+stay valid. Voice 2 (teacher-review.md, R8) speaks to a Class 12 student a few weeks before the board exam and gives every
+kind of line its own direction: the hook, teaching, a question, praise, a nudge, a hint, the exam tip. In voice 2 a request
+holds clips of one kind only, so each clip is spoken with its own direction. No numpy: the clean-up maths uses the standard library only. AAC conversion uses macOS
 `afconvert` (or the pipeline's ffmpeg-static binary if afconvert is not there)."""
 import array, base64, datetime, hashlib, io, json, math, os, re, shutil, statistics, subprocess, sys, tempfile, threading, time, wave
 import concurrent.futures as cf, urllib.error, urllib.request
@@ -52,6 +61,77 @@ Pacing: slow and patient. He speaks noticeably slower than everyday conversation
 #### TRANSCRIPT
 """
 
+# ---- voice 2 (rules version 2): a Class 12 teacher, and a direction for each kind of line
+NOTES2 = """# AUDIO PROFILE: Rohit Sir
+An Indian {role} in his thirties who prepares {who} students for the board exam.
+
+## THE SCENE
+A classroom a few weeks before the board exam. He is taking one student through a board exam question, {scene}.
+
+### DIRECTOR'S NOTES
+Style: warm, brisk and clear: a senior teacher speaking to a seventeen-year-old who will write this answer in the exam. Respectful, never childish, never sing-song. Natural Hinglish with a North Indian accent; {terms}. Not a news reader, not an advertisement.
+Pacing: a natural classroom pace, about 150 words per minute. A short clear pause at each full stop, a tiny one at commas; the key word of each sentence is stressed; a question ends with a real asking tone.
+This line: {direction}
+Say the transcript exactly once.
+
+#### TRANSCRIPT
+"""
+DIRECTION = {
+    'hook':   'the opening of the lesson. Curious and a little quick, as if he has just noticed what makes this question interesting.',
+    'teach':  'teaching. Steady and clear; each step is said as it is written on the board.',
+    'ask':    'teaching, then a question to the student. Slow down for the last sentence, ask it as a real question, and stop.',
+    'praise': 'praise after a right answer. Bright and short, a smile in the voice, then the reason said plainly.',
+    'nudge':  'a nudge after a wrong answer. Calm and kind, no disappointment; he points the student back to the board.',
+    'hint':   'a hint. Quiet and helpful, as if leaning in.',
+    'tip':    'the closing exam tip. Firm and unhurried: the one thing to remember in the exam.',
+    'part':   'one line that recalls an earlier part. Brisk and matter-of-fact.',
+}
+KINDS = list(DIRECTION)
+
+def kind_of(L, k):
+    """What kind of line a clip is, from its id (and whether its scene ends in an ask)."""
+    if k == 'intro': return 'hook'
+    if k == 'end': return 'tip'
+    if k.startswith('p_'): return 'part'
+    if k.endswith('_ok'): return 'praise'
+    if re.search(r'_(w\d+|far|sure)$', k): return 'nudge'
+    if k.endswith('_hint'): return 'hint'
+    for sec in L.get('sections', []):
+        for sc in sec.get('scenes', []):
+            if sc.get('id') == k: return 'ask' if sc.get('ask') else 'teach'
+    return 'teach'
+
+def version(L):
+    """The voice a lesson is recorded with: 2 for a lesson that declares "rules": 2, else 1."""
+    try: return 2 if int(L.get('rules') or 1) >= 2 else 1
+    except (TypeError, ValueError): return 1
+
+def notes_for(L, ver, kind='teach'):
+    """The director's notes that go before a clip's words."""
+    who = f"Class {L['class']}" if L.get('class') else 'school'
+    if ver < 2: return NOTES.format(who=who, **persona(L))
+    t = subjects.profile(L.get('subject')).get('teacher') or {}
+    return NOTES2.format(who=who, role=t.get('role') or 'teacher', scene=t.get('scene') or 'pointing at a board', terms=t.get('terms') or 'English subject terms said the way Indian teachers say them',
+                         direction=DIRECTION.get(kind, DIRECTION['teach']))
+
+def clip_hash(L, k, say, ver):
+    return hashlib.sha1('\n'.join([MODEL, VOICE, notes_for(L, ver, kind_of(L, k)) + join(say, 'dev')]).encode()).hexdigest()[:12]
+
+def valid_hashes(L):
+    """clip -> the hashes a recording may carry and still be the lesson's words now. A rules-2 lesson accepts voice 2 only;
+    an older lesson accepts both (it keeps voice 1, and may have been voiced again with --new-voice)."""
+    C = clips(L); vs = (2,) if version(L) == 2 else (1, 2)
+    return {k: {clip_hash(L, k, v, ver) for ver in vs} for k, v in C.items()}
+
+def _folder(L):
+    """The folder of a lesson, from its id (lessons/<subject>/<id>, a test lesson, or the shared lines), or None."""
+    lid = str(L.get('id') or '')
+    from common import LESSONS, COMMON_DIR
+    cands = [os.path.join(LESSONS, sub, lid) for sub in (sorted(os.listdir(LESSONS)) if os.path.isdir(LESSONS) else [])] + [os.path.join(PIPE, 'tests', lid), COMMON_DIR]
+    for c in cands:
+        if lid and os.path.isfile(os.path.join(c, 'lesson.json')) and (load(os.path.join(c, 'lesson.json')) or {}).get('id') == lid: return c
+    return None
+
 ONCE = 'Say the transcript exactly once.'
 MANY = ('The transcript holds several separate takes, one per paragraph. Say each take exactly once, in order. After each take stop completely and stay silent '
         'for three full seconds before the next take, as if the recording were paused.')
@@ -63,11 +143,13 @@ def persona(L):
     t = subjects.profile(L.get('subject')).get('teacher') or {}
     return {'role': t.get('role') or 'teacher', 'scene': t.get('scene') or 'pointing at a board', 'terms': t.get('terms') or 'English subject terms said the way Indian teachers say them'}
 
-def current_hashes(L):
+def current_hashes(L, d=None):
     """clip -> the hash its recording must carry to match the lesson's words now (the same recipe as main()). build.py uses it to
     leave out a recording whose words have changed since it was made, so an old voice never plays under new words."""
-    C = clips(L); notes = NOTES.format(who=f"Class {L['class']}" if L.get('class') else 'school', **persona(L))
-    return {k: hashlib.sha1('\n'.join([MODEL, VOICE, notes + join(v, 'dev')]).encode()).hexdigest()[:12] for k, v in C.items()}
+    C = clips(L); ok = valid_hashes(L); own = version(L)
+    d = d or _folder(L); meta = (load(os.path.join(d, 'voice-meta.json'), {}) or {}) if d else {}
+    # the hash the recording carries, when that is one of the valid ones (an older lesson voiced again with --new-voice); else the lesson's own voice
+    return {k: (meta.get(k) or {}).get('hash') if (meta.get(k) or {}).get('hash') in ok[k] else clip_hash(L, k, v, own) for k, v in C.items()}
 
 # ---------- several clips in one take: find the long pauses between them ----------
 def split_take(x, sr, nwords):
@@ -203,7 +285,7 @@ def to_mp4(samples, sr, out):
 # ---------- main ----------
 def main():
     global MODEL
-    args = sys.argv[1:]; pos = []; only = None; cap = 90; force = retake = main_only = False; batch = 5; i = 0
+    args = sys.argv[1:]; pos = []; only = None; cap = 90; force = retake = main_only = verify = new_voice = False; batch = 5; i = 0
     while i < len(args):
         a = args[i]
         if a == '--only': i += 1; only = [k for k in args[i].split(',') if k]
@@ -212,6 +294,8 @@ def main():
         elif a == '--main': main_only = True
         elif a == '--model': i += 1; MODEL = args[i]
         elif a == '--force': force = True
+        elif a == '--verify': verify = True
+        elif a == '--new-voice': new_voice = True
         elif a == '--retake-odd': retake = True
         elif a.startswith('--'): sys.exit(f'unknown option {a}\n' + __doc__.split('\n\n')[1])
         else: pos.append(a)
@@ -225,13 +309,15 @@ def main():
     empty = [k for k in C if not text[k]]
     if empty: sys.exit('these clips have no `dev` text to speak: ' + ', '.join(empty))
     if only and [k for k in only if k not in C]: sys.exit('no such clip in this lesson: ' + ', '.join(k for k in only if k not in C))
-    notes = NOTES.format(who=f"Class {L['class']}" if L.get('class') else 'school', **persona(L))
-    prompt = lambda k: notes + text[k]
+    ver = 2 if new_voice else version(L)                                     # the voice this run records with
+    notes_k = lambda k: notes_for(L, ver, kind_of(L, k))
+    prompt = lambda k: notes_k(k) + text[k]
     hsh = lambda k: hashlib.sha1('\n'.join([MODEL, VOICE, prompt(k)]).encode()).hexdigest()[:12]
+    accepted = valid_hashes(L)                                               # a rules-2 lesson: voice 2 only; an older lesson: either voice
     words = lambda k: len(text[k].split())
     rawp, mp4p = (lambda k: os.path.join(RAW, k + '.wav')), (lambda k: os.path.join(AUD, k + '.mp4'))
     # a clip is good when its words are unchanged (hash) and its take exists: the raw .wav, or at least the finished .mp4
-    valid = lambda k: META.get(k, {}).get('hash') == hsh(k) and (os.path.exists(rawp(k)) or os.path.exists(mp4p(k)))
+    valid = lambda k: META.get(k, {}).get('hash') in accepted[k] and (os.path.exists(rawp(k)) or os.path.exists(mp4p(k)))
 
     # audio of clips that are no longer in the lesson
     gone = sorted({os.path.splitext(f)[0] for f in os.listdir(AUD) if f.endswith('.mp4')} | {os.path.splitext(f)[0] for f in os.listdir(RAW) if f.endswith('.wav')} | set(META))
@@ -258,8 +344,8 @@ def main():
     else: todo = [k for k in scope if not valid(k)]
 
     # ----- record -----
-    cnt = Counter(cap); notes_of = {}; stop = []
-    print(f'{L.get("id", os.path.basename(d))}: {len(C)} clips, {len(todo)} to record · {MODEL} / {VOICE} · requests used today {cnt.used()} of {cap}', flush=True)
+    cnt = Counter(cap); notes_of = {}; stop = []; fresh = []; still_wrong = []
+    print(f'{L.get("id", os.path.basename(d))}: {len(C)} clips, {len(todo)} to record · {MODEL} / {VOICE} · voice {ver} · requests used today {cnt.used()} of {cap}', flush=True)
     if todo:
         key = api_key(); safe = lambda s: str(s).replace(key, '[key]')
         def call(prompt_text):
@@ -303,7 +389,7 @@ def main():
                     try: x, sr = read_wav(io.BytesIO(raw)); return [(k, keep(k, hs[k], x, sr, 'single'), note)]
                     except Exception as e: note = 'bad take: ' + str(e)[:50]
                 return [(k, None, note)]
-            raw, note = call(notes.replace(ONCE, MANY) + '\n\n\n'.join(text[k] for k in ks))
+            raw, note = call(notes_k(ks[0]).replace(ONCE, MANY) + '\n\n\n'.join(text[k] for k in ks))      # voice 2: every clip of a request is of one kind, so the direction is theirs
             if raw is None and note.startswith('no audio'):                     # refused as a group: try smaller groups, the refusal usually sits in one clip
                 h = len(ks) // 2; return [(k, sec, (n2 + ' (regrouped after a refusal)').strip()) for k, sec, n2 in job(ks[:h]) + job(ks[h:])]
             if raw is None: return [(k, None, note) for k in ks]
@@ -318,14 +404,30 @@ def main():
             h = len(ks) // 2                                                    # the pauses did not match the clips: smaller groups
             return [(k, sec, (n2 + ' (regrouped)').strip()) for k, sec, n2 in job(ks[:h]) + job(ks[h:])]
         groups, g, w = [], [], 0
-        for k in todo:                                                          # consecutive clips, at most `batch` of them and about 230 words per request
-            if g and (len(g) >= batch or w + words(k) > 230): groups.append(g); g, w = [], 0
+        queue = todo if ver < 2 else sorted(todo, key=lambda k: KINDS.index(kind_of(L, k)))   # voice 2: clips of one kind together (the sort keeps their order)
+        for k in queue:                                                         # at most `batch` clips and about 230 words per request
+            if g and (len(g) >= batch or w + words(k) > 230 or (ver >= 2 and kind_of(L, k) != kind_of(L, g[0]))): groups.append(g); g, w = [], 0
             g.append(k); w += words(k)
         if g: groups.append(g)
         with cf.ThreadPoolExecutor(WORKERS) as ex:
             for res in ex.map(job, groups):
                 for k, sec, note in res:
                     notes_of[k] = note; print(f'  {k:<12}', 'not recorded' if sec is None else f'{sec:5.1f} s', note, flush=True)
+                    if sec is not None: fresh.append(k)
+        # ----- --verify: does every new clip say its own words, without a silence inside it, at a normal pace? -----
+        if verify and fresh:
+            import clipcheck
+            for attempt in (1, 2, 3):
+                A, vnote = clipcheck.audit(d, L, only=fresh)
+                wrong = {k: A[k]['errors'] for k in fresh if A.get(k, {}).get('errors')}
+                unchecked = [k for k in fresh if not A.get(k, {}).get('checked')]
+                if vnote: print(f'  verify: {vnote}', flush=True)
+                for k, e in wrong.items(): print(f'  verify {k:<12} ' + '; '.join(e), flush=True)
+                if not wrong: print(f'  verify: {len(fresh) - len(unchecked)} new clips say their own words' + (f' · not transcribed: {", ".join(unchecked)}' if unchecked else ''), flush=True); break
+                if attempt == 3 or stop: still_wrong.extend(sorted(wrong)); break
+                print(f'  verify: recording {len(wrong)} clips again, one per request (try {attempt} of 2)', flush=True)
+                for k in sorted(wrong):
+                    for k2, sec, note in job([k]): notes_of[k2] = note; print(f'  {k2:<12}', 'not recorded' if sec is None else f'{sec:5.1f} s', note, flush=True)
 
     # ----- takes that exist but have no .mp4 yet (or an older one): clean up again, no request needed -----
     for k in C:
@@ -348,10 +450,12 @@ def main():
     w = [META[k]['wps'] for k in dur]
     print(f'\n{len(dur)} of {len(C)} clips have audio · {sum(dur.values()):.0f} s in all' + (f' · median {statistics.median(w):.2f} words/s' if w else '') + f' · requests used today {cnt.used()} of {cap}')
     if flags: print('check these by ear (speed far off): ' + ', '.join(flags) + f'\n  to record them again: python3 pipeline/steps/step06_voice/voice.py {L.get("id", d)} --retake-odd')
+    if still_wrong: print('STILL WRONG after two more takes (cut at the wrong place, a silence or the pace): ' + ', '.join(still_wrong) + '\n  listen to them, then: python3 pipeline/steps/step06_voice/voice.py ' + str(L.get('id', d)) + ' --only ' + ','.join(still_wrong) + ' --force --batch 1 --verify')
     if missing: print('NO AUDIO for: ' + ', '.join(missing) + (f'\n  reason: {stop[0]}' if stop else ''))
     note = f'{len(dur)} of {len(C)} clips, {sum(dur.values()):.0f} s' + (f'; speed far off: {", ".join(flags)}' if flags else '') + (f'; no audio: {", ".join(missing)}' + (f' ({stop[0]})' if stop else '') if missing else '')
-    mark(d, 'voice', 'failed' if missing else 'done', note)
+    if still_wrong: note += '; wrong after --verify: ' + ', '.join(still_wrong)
+    mark(d, 'voice', 'failed' if missing or still_wrong else 'done', note)
     print('next: python3 pipeline/steps/step07_build/build.py ' + str(L.get('id', d)))
-    sys.exit(1 if missing else 0)
+    sys.exit(1 if missing or still_wrong else 0)
 
 if __name__ == '__main__': main()

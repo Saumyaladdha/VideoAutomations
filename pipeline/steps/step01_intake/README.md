@@ -5,7 +5,22 @@
 
 There are two ways in.
 
-## A. Questions picked from the teachers' bank (the usual way)
+## A. Questions picked from the teachers' chapter-wise bank (the usual way)
+
+The bank is `data/sme-cbq/chapters/`: 8,273 competency-based questions, 129 chapters, 10 subjects, one folder per subject. Read its `README.md` first (what each subject's data holds and lacks) and `INDEX.md` (every chapter with its counts). What a question must carry before it can become a lesson: `data/DATA-REQUIREMENTS.md`.
+
+1. List: `python3 pipeline/steps/step01_intake/pick.py --bank biology --chapter 9 --marks 2 --answered` (also `--type case`, `--no-pictures`, `--n 10`). Each line starts with the question's id, such as `bio-ch09-q019`.
+2. Read one in full: `pick.py --show bio-ch09-q019` (text, options, the teachers' answer, pictures).
+3. Copy it into a pick: `pick.py --draft bio-ch09-q019 [--lesson-id c12-bio-biotech-principles-01]`. This writes the question word for word into `data/picks/chapters/<subject>.json`. The entry has a `todo` list (pattern, format, marks for each answer line…); the subject's analyst fills it.
+4. Create the lesson folder: `pick.py --make data/picks/chapters/<subject>.json`.
+
+Things to know:
+- Physics and Maths questions have no teachers' answer yet; the analyst works the answer and a teacher must confirm it before the lesson goes out.
+- Accountancy, Business Studies and Economics entries are summaries with a paper reference (`question_is_summary: true`); the full question must be supplied before a lesson is made from one.
+- 13 questions carry `"parse": "check"` (options printed as a table or with unusual letters): read the question in the subject's `source/` file before picking one.
+- Never change a question's or an answer's wording. An error found is reported with its correction.
+
+## A2. The earlier bank (what the first 30 lessons came from)
 
 The teachers' competency-based questions with model answers are in `data/sme-cbq/` (one document per subject: page images in `pages/<subject>/`, text in `raw/`).
 

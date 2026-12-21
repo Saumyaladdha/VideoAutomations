@@ -2,7 +2,11 @@
 """Step 5 · validate. Checks lessons/<subject>/<id>/lesson.json against the schema and the lesson rules before any voice is recorded.
 usage: python3 pipeline/steps/step05_validate/validate.py <lesson id or folder> [--strict]
 Errors block the pipeline (exit 1). Warnings are printed and must be fixed or justified in review.md. --strict treats warnings as errors.
-Writes lessons/<subject>/<id>/validate.json."""
+Writes lessons/<subject>/<id>/validate.json.
+
+Rules version 2 (pipeline/rules/teacher-review.md, from the teachers' review): the checks C3, C6, C7, C8 and C11 live in rules2.py.
+A lesson that declares "rules": 2 gets them as errors; any other lesson gets the same findings as warnings that start "rules 2:".
+The list of every lesson's gaps: python3 pipeline/steps/step05_validate/rules2.py --gaps  (writes lessons/RULES2-GAPS.md)."""
 import os, re, sys, json
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'shared'))   # pipeline/shared: common.py, subjects.py
 from common import LESSONS, lesson_dir, load, save, clips, join, mark, all_lessons
@@ -58,6 +62,8 @@ def main():
             if m: warn(where, f'"{m.group(0)}" on screen: {what}')
 
     # ---- top level
+    R2 = L.get('rules') == 2                                             # written to rules version 2 (teacher-review.md): its checks are errors, and they replace the older length limits
+    if 'rules' in L and L['rules'] not in (1, 2): err('lesson', '"rules" is 1 or 2 (2 = written to pipeline/rules/teacher-review.md)')
     for k in ('id', 'class', 'subject', 'chapter', 'title', 'marks', 'question', 'sections', 'intro', 'end', 'remember'):
         if k not in L: err('lesson', f'missing "{k}"')
     if L.get('id') != os.path.basename(d): err('lesson', f'id "{L.get("id")}" must equal the folder name "{os.path.basename(d)}"')
@@ -389,7 +395,7 @@ def main():
 
     # ---- whole-lesson rules
     kinds = [k for _, k in asks]
-    if (L.get('style') or {}).get('skeleton') != 'exam-copy' and not 3 <= len(asks) <= 7: warn('lesson', f'{len(asks)} asks (3 to 7 expected; ask only where marks are won or lost)')
+    if (L.get('style') or {}).get('skeleton') != 'exam-copy' and not R2 and not 3 <= len(asks) <= 7: warn('lesson', f'{len(asks)} asks (3 to 7 expected; ask only where marks are won or lost)')
     for i in range(1, len(kinds)):
         if kinds[i] == kinds[i - 1] and kinds[i] != 'mcq': warn('lesson', f'two "{kinds[i]}" asks in a row ({asks[i - 1][0]}, {asks[i][0]}); vary the way the student answers')
     if len(kinds) >= 3 and len(set(kinds)) == 1: err('lesson', 'every ask is the same kind; use at least two different ways to answer')
@@ -421,9 +427,10 @@ def main():
             except ValueError: return sum(MARKS.get(x.strip(), 0) for x in m.split('+'))
         got = sum(mval(it['mark']) for it in lines); marks = float(L.get('marks') or 0)
         lo, hi, amin, amax = (P.get('length') or {}).get(str(int(marks)), (150, 540, 3, 7)); main_s = main / 2.3
-        if main_s > hi * 1.12: err('lesson', f'the main path is about {round(main_s / 60, 1)} min of speech for {marks:g} marks; the limit is {round(hi / 60, 1)} min. Cut what the question does not ask for')
+        if R2: pass                                                      # rules 2: the table of teacher-review.md R6 decides (rules2.py, C6)
+        elif main_s > hi * 1.12: err('lesson', f'the main path is about {round(main_s / 60, 1)} min of speech for {marks:g} marks; the limit is {round(hi / 60, 1)} min. Cut what the question does not ask for')
         elif not lo <= main_s <= hi: warn('lesson', f'the main path is about {round(main_s / 60, 1)} min of speech for {marks:g} marks (target {round(lo / 60, 1)} to {round(hi / 60, 1)} min)')
-        if not amin <= len(asks) <= amax: warn('lesson', f'{len(asks)} asks for {marks:g} marks (expected {amin} to {amax})')
+        if not R2 and not amin <= len(asks) <= amax: warn('lesson', f'{len(asks)} asks for {marks:g} marks (expected {amin} to {amax})')
         if F.get('given') == 'required':
             if given_at is None: err('lesson', f'a "{fmt}" answer starts its copy with a "given" item (Given and To find)')
             elif first_mark_at and given_at > first_mark_at: err('lesson', 'Given and To find must come before the first line of working')
@@ -432,7 +439,7 @@ def main():
             if not (set(need.split('|')) & used): err('lesson', f'a "{fmt}" answer needs a {" or ".join(need.split("|"))} block on the board')
         if not lines: err('lesson', 'nothing on the copy carries marks: give the mark-earning lines, points or table rows a "mark" ("½", "1", …)')
         elif abs(got - marks) > 1e-9: err('lesson', f'the marks on the copy add up to {got:g}, but the question carries {marks:g}')
-    elif not 150 <= secs_est <= 540: warn('lesson', f'about {round(secs_est / 60, 1)} minutes of speech (3 to 8 minutes expected)')
+    elif not R2 and not 150 <= secs_est <= 540: warn('lesson', f'about {round(secs_est / 60, 1)} minutes of speech (3 to 8 minutes expected)')
     if not exam_first and not any(it.get('type') in ('sheet', 'slots') for sec in secs for sc in sec.get('scenes', []) for it in sc.get('board', [])): warn('lesson', 'no exam-writing sheet ("type": "sheet", or "slots" with an order ask) near the end')
     if not 2 <= len(L.get('remember') or []) <= 3: warn('lesson', '"remember" should hold 2 or 3 short points')
     if flat and flat[0] != 'T': warn('lesson', 'the lesson should open with Sir talking, not with an ask')
@@ -513,7 +520,17 @@ def main():
         if fn: fn(L, lambda where, msg: E.append(f'{where}: {msg}'), lambda where, msg: W.append(f'{where}: {msg}'))
     except Exception as e: W.append(f'subject checks: checks.py failed ({e!r}); fix subjects/{P.get("slug")}/checks.py')
 
-    out = {'lesson': L.get('id'), 'errors': E, 'warnings': W, 'asks': asks, 'pattern': sig, 'speech_minutes': round(secs_est / 60, 1), 'clips': len(clips(L))}
+    # ---- rules version 2: what the teachers' review asks for (teacher-review.md; the checks themselves are in rules2.py)
+    N2 = {}
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import rules2
+        F2, N2 = rules2.check(L, d)
+        for c, where, msg, gate in F2:
+            if R2 and gate: E.append(f'{where}: {c} {msg}')
+            else: W.append(f'rules 2: {where}: {c} {msg}')
+    except Exception as e: (E if R2 else W).append(f'rules 2: the checks could not run ({e!r}); fix pipeline/steps/step05_validate/rules2.py')
+
+    out = {'lesson': L.get('id'), 'rules': 2 if R2 else 1, 'rules2': N2, 'errors': E, 'warnings': W, 'asks': asks, 'pattern': sig, 'speech_minutes': round(secs_est / 60, 1), 'clips': len(clips(L))}
     save(os.path.join(d, 'validate.json'), out)
     for e in E: print('ERROR  ', e)
     for w in W: print('warning', w)

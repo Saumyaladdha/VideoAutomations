@@ -11,13 +11,11 @@ __pycache__/
 .env
 .env.*
 
-# made again by the pipeline
+# made again by the pipeline (the built pages lessons/*/*/index.html ARE kept: a person opens PLAY.html and plays them)
 lessons/*/*/test/
 lessons/*/*/video/
-lessons/*/*/index.html
 pipeline/tests/*/test/
 pipeline/tests/*/video/
-pipeline/tests/*/index.html
 output/all-subjects-trial/
 output/all-subjects-trial-videos/
 output/all-subjects-videos/

@@ -16,6 +16,7 @@ Read these four, in this order. Half an hour, and you will know what to do.
 | 2 | `pipeline/rules/teacher-review.md` | The rules that came out of it ("rules version 2") and the checks that enforce them |
 | 3 | `data/sme-cbq/chapters/README.md` and `data/DATA-REQUIREMENTS.md` | The teachers' question bank lessons are made from, and what data the pipeline needs |
 | 4 | `docs/HOW-TO-MAKE-A-CHAPTER.md` | Step by step, with the prompts to type into Claude Code, to make the lessons of a chapter |
+| 5 | `docs/CODE-STRUCTURE.md`, `docs/CHANGELOG.md` | How the code is organised, file by file, and what changed when (read when you need to change the pipeline itself) |
 
 Using Claude Code? Open this folder in it. `CLAUDE.md` gives Claude the working instructions, `.claude/agents/` the small
 specialised agents (analyst, planner, writer, examiner, reviewers) and `.claude/commands/` the slash commands.
@@ -53,6 +54,21 @@ The full analysis, comment by comment and subject by subject, is `docs/teacher-r
 
 Two rules make sure a new problem is caught early: **one lesson of a subject goes to its teacher before the rest are
 made** (`docs/teacher-review/review-form.md`), and **a teacher's fault report becomes a check in the same week.**
+
+## See and play what exists
+
+Nothing needs to be installed to look at the work.
+
+| You want to | Open |
+|---|---|
+| Play a lesson (voice, board, the asks) | `PLAY.html` in Google Chrome: one page that lists every lesson; click one and press Start |
+| Play one lesson directly | `lessons/<subject>/<lesson id>/index.html` (its voice is in the `audio/` folder beside it) |
+| Watch a lesson as a video | `reference-videos/` (mp4 with sound; its `README.md` says what each one shows) |
+| Read a lesson as text | `lessons/<subject>/<lesson id>/lesson.json` (what Sir says, what the board writes, every ask), and `script.md` beside it where it exists |
+| Read the question a lesson came from | `lessons/<subject>/<lesson id>/question.json`, and the bank: `data/sme-cbq/chapters/INDEX.md` |
+| See every screen of a lesson without playing it | run step 8 (below); it writes `lessons/<subject>/<id>/test/<size>/sheet*.png` |
+
+After lessons are rebuilt, run `python3 pipeline/tools/build_index.py` so `PLAY.html` lists what is on disk.
 
 ## The map
 

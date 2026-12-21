@@ -9,7 +9,7 @@ Writes  index.html                       the hub: subjects, and under each its l
 A lesson that is not built yet is listed as "not ready" and left out of the files."""
 import glob, html, json, os, shutil, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'shared'))   # pipeline/shared: common.py, subjects.py
-from common import ROOT, DATA, LESSONS, load, verdict
+from common import ROOT, DATA, LESSONS, load, verdict, picks
 import subjects
 
 ORDER = ['physics', 'chemistry', 'maths', 'biology', 'accountancy', 'business-studies', 'economics', 'history', 'geography', 'political-science']
@@ -36,7 +36,7 @@ def main():
     os.makedirs(out); S = []
     for slug in ORDER:
         if only and slug not in only: continue
-        P = load(os.path.join(DATA, 'picks', slug + '.json'))
+        P = picks(slug)
         if not P: continue
         items = []
         for q in P['picks']:
