@@ -246,5 +246,6 @@ For every subject:
 - **A clean screen:** the figure, the lines being written, one card.
 
 What the Economics teacher said, and what it means here:
+- "Q3: fine (tap on figure: confusion)." A tap on the question's words or on a figure needs a prompt that names exactly what to tap; drop it if it earns no mark.
 - Q1 and Q3 were judged fine: keep the way a formula is written before the numbers and each line of the working carries its mark.
 - "Q2: lag while playing." Keep pages light (few, simple figures) and check every clip for a wrong cut; the slow-phone check runs before sharing.

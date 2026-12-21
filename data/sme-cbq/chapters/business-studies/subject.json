@@ -1,0 +1,353 @@
+{
+ "subject": "Business Studies",
+ "slug": "business-studies",
+ "code": "bst",
+ "chapters": 12,
+ "questions": 359,
+ "with_answer": 359,
+ "with_picture": 0,
+ "to_check": 0,
+ "figure_missing": 0,
+ "question_is_summary": true,
+ "source_files": 12,
+ "other_files": [],
+ "problems": [],
+ "chapter_list": [
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 1,
+   "chapter": "Nature and Significance of Management",
+   "file": "ch01-nature-and-significance-of-management.md",
+   "data": "ch01-nature-and-significance-of-management.json",
+   "source_file": "source/Ch 01 - Nature and Significance of Management - CBQ.docx",
+   "layout": "table",
+   "questions": 38,
+   "question_is_summary": true,
+   "with_answer": 38,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 22,
+    "3": 9,
+    "4": 5,
+    "6": 2
+   },
+   "by_type": {
+    "Applied": 29,
+    "Case-based": 8,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 2,
+   "chapter": "Principles of Management",
+   "file": "ch02-principles-of-management.md",
+   "data": "ch02-principles-of-management.json",
+   "source_file": "source/Ch 02 - Principles of Management - CBQ.docx",
+   "layout": "table",
+   "questions": 17,
+   "question_is_summary": true,
+   "with_answer": 17,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 6,
+    "3": 3,
+    "4": 5,
+    "6": 3
+   },
+   "by_type": {
+    "Applied": 13,
+    "Case-based": 4
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 3,
+   "chapter": "Business Environment",
+   "file": "ch03-business-environment.md",
+   "data": "ch03-business-environment.json",
+   "source_file": "source/Ch 03 - Business Environment - CBQ.docx",
+   "layout": "table",
+   "questions": 35,
+   "question_is_summary": true,
+   "with_answer": 35,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 28,
+    "3": 3,
+    "4": 4
+   },
+   "by_type": {
+    "Applied": 31,
+    "Case-based": 3,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 4,
+   "chapter": "Planning",
+   "file": "ch04-planning.md",
+   "data": "ch04-planning.json",
+   "source_file": "source/Ch 04 - Planning - CBQ.docx",
+   "layout": "table",
+   "questions": 20,
+   "question_is_summary": true,
+   "with_answer": 20,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 10,
+    "3": 1,
+    "4": 4,
+    "6": 5
+   },
+   "by_type": {
+    "Applied": 15,
+    "Case-based": 4,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 5,
+   "chapter": "Organising",
+   "file": "ch05-organising.md",
+   "data": "ch05-organising.json",
+   "source_file": "source/Ch 05 - Organising - CBQ.docx",
+   "layout": "table",
+   "questions": 28,
+   "question_is_summary": true,
+   "with_answer": 28,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 11,
+    "3": 2,
+    "4": 6,
+    "6": 9
+   },
+   "by_type": {
+    "Case-based": 16,
+    "Applied": 11,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 6,
+   "chapter": "Staffing",
+   "file": "ch06-staffing.md",
+   "data": "ch06-staffing.json",
+   "source_file": "source/Ch 06 - Staffing - CBQ.docx",
+   "layout": "table",
+   "questions": 26,
+   "question_is_summary": true,
+   "with_answer": 26,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 7,
+    "3": 8,
+    "4": 6,
+    "5": 4,
+    "6": 1
+   },
+   "by_type": {
+    "Applied": 15,
+    "Case-based": 10,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 7,
+   "chapter": "Directing",
+   "file": "ch07-directing.md",
+   "data": "ch07-directing.json",
+   "source_file": "source/Ch 07 - Directing - CBQ.docx",
+   "layout": "table",
+   "questions": 35,
+   "question_is_summary": true,
+   "with_answer": 35,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 14,
+    "3": 6,
+    "4": 11,
+    "6": 4
+   },
+   "by_type": {
+    "Applied": 24,
+    "Case-based": 9,
+    "A-R": 2
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 8,
+   "chapter": "Controlling",
+   "file": "ch08-controlling.md",
+   "data": "ch08-controlling.json",
+   "source_file": "source/Ch 08 - Controlling - CBQ.docx",
+   "layout": "table",
+   "questions": 23,
+   "question_is_summary": true,
+   "with_answer": 23,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 12,
+    "3": 6,
+    "4": 2,
+    "6": 3
+   },
+   "by_type": {
+    "Applied": 11,
+    "Case-based": 10,
+    "A-R": 2
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 9,
+   "chapter": "Financial Management",
+   "file": "ch09-financial-management.md",
+   "data": "ch09-financial-management.json",
+   "source_file": "source/Ch 09 - Financial Management - CBQ.docx",
+   "layout": "table",
+   "questions": 46,
+   "question_is_summary": true,
+   "with_answer": 46,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 21,
+    "3": 4,
+    "4": 11,
+    "5": 5,
+    "6": 5
+   },
+   "by_type": {
+    "Applied": 28,
+    "Case-based": 15,
+    "A-R": 3
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 10,
+   "chapter": "Financial Markets",
+   "file": "ch10-financial-markets.md",
+   "data": "ch10-financial-markets.json",
+   "source_file": "source/Ch 10 - Financial Markets - CBQ.docx",
+   "layout": "table",
+   "questions": 16,
+   "question_is_summary": true,
+   "with_answer": 16,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 6,
+    "2": 3,
+    "3": 1,
+    "4": 4,
+    "6": 2
+   },
+   "by_type": {
+    "Applied": 9,
+    "Case-based": 5,
+    "A-R": 2
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 11,
+   "chapter": "Marketing",
+   "file": "ch11-marketing.md",
+   "data": "ch11-marketing.json",
+   "source_file": "source/Ch 11 - Marketing - CBQ.docx",
+   "layout": "table",
+   "questions": 44,
+   "question_is_summary": true,
+   "with_answer": 44,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 19,
+    "3": 4,
+    "4": 11,
+    "6": 10
+   },
+   "by_type": {
+    "Applied": 29,
+    "Case-based": 15
+   }
+  },
+  {
+   "subject": "Business Studies",
+   "slug": "business-studies",
+   "class": 12,
+   "chapter_n": 12,
+   "chapter": "Consumer Protection",
+   "file": "ch12-consumer-protection.md",
+   "data": "ch12-consumer-protection.json",
+   "source_file": "source/Ch 12 - Consumer Protection - CBQ.docx",
+   "layout": "table",
+   "questions": 31,
+   "question_is_summary": true,
+   "with_answer": 31,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 17,
+    "3": 1,
+    "4": 11,
+    "6": 2
+   },
+   "by_type": {
+    "Applied": 21,
+    "Case-based": 8,
+    "A-R": 2
+   }
+  }
+ ]
+}

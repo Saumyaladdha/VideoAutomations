@@ -1,0 +1,399 @@
+{
+ "subject": "Maths",
+ "slug": "maths",
+ "code": "math",
+ "chapters": 13,
+ "questions": 297,
+ "with_answer": 0,
+ "with_picture": 117,
+ "to_check": 0,
+ "figure_missing": 0,
+ "question_is_summary": false,
+ "source_files": 13,
+ "other_files": [
+  {
+   "file": "source/Math_Grade12_CBQ_Book.pdf",
+   "bytes": 44551272,
+   "what": "reference file from the teachers (not split into questions)"
+  }
+ ],
+ "problems": [],
+ "chapter_list": [
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 1,
+   "chapter": "Relations and Functions",
+   "file": "ch01-relations-and-functions.md",
+   "data": "ch01-relations-and-functions.json",
+   "source_file": "source/Ch 01 Relations and Functions - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 22,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 6,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 12,
+    "4": 9,
+    "5": 1
+   },
+   "by_type": {
+    "Assertion-Reason": 10,
+    "Case Study": 9,
+    "Real-Life Application": 2,
+    "Competency-Based Mcq": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "file": "ch02-inverse-trigonometric-functions.md",
+   "data": "ch02-inverse-trigonometric-functions.json",
+   "source_file": "source/Ch 02 Inverse Trigonometric Functions - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 19,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 12,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 18,
+    "4": 1
+   },
+   "by_type": {
+    "Graph/Diagram-Based": 11,
+    "Assertion-Reason": 6,
+    "Competency-Based Mcq": 1,
+    "Case Study": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 3,
+   "chapter": "Matrices",
+   "file": "ch03-matrices.md",
+   "data": "ch03-matrices.json",
+   "source_file": "source/Ch 03 Matrices - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 18,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 17,
+    "2": 1
+   },
+   "by_type": {
+    "Competency-Based Mcq": 11,
+    "Assertion-Reason": 5,
+    "Error/Response Analysis": 1,
+    "Logical Reasoning": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 4,
+   "chapter": "Determinants",
+   "file": "ch04-determinants.md",
+   "data": "ch04-determinants.json",
+   "source_file": "source/Ch 04 Determinants - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 21,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 6,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 5,
+    "4": 5,
+    "5": 11
+   },
+   "by_type": {
+    "Real-Life Application": 11,
+    "Case Study": 5,
+    "Competency-Based Mcq": 3,
+    "Assertion-Reason": 1,
+    "Graph/Diagram-Based": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 5,
+   "chapter": "Continuity and Differentiability",
+   "file": "ch05-continuity-and-differentiability.md",
+   "data": "ch05-continuity-and-differentiability.json",
+   "source_file": "source/Ch 05 Continuity and Differentiability - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 14,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 4,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 9,
+    "3": 1,
+    "4": 4
+   },
+   "by_type": {
+    "Competency-Based Mcq": 6,
+    "Case Study": 4,
+    "Assertion-Reason": 3,
+    "Logical Reasoning": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 6,
+   "chapter": "Application of Derivatives",
+   "file": "ch06-application-of-derivatives.md",
+   "data": "ch06-application-of-derivatives.json",
+   "source_file": "source/Ch 06 Application of Derivatives - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 45,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 21,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 4,
+    "2": 11,
+    "3": 6,
+    "4": 24
+   },
+   "by_type": {
+    "Case Study": 24,
+    "Real-Life Application": 18,
+    "Logical Reasoning": 1,
+    "Competency-Based Mcq": 1,
+    "Assertion-Reason": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 7,
+   "chapter": "Integrals",
+   "file": "ch07-integrals.md",
+   "data": "ch07-integrals.json",
+   "source_file": "source/Ch 07 Integrals - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 3,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 2,
+    "3": 1
+   },
+   "by_type": {
+    "Assertion-Reason": 2,
+    "Logical Reasoning": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 8,
+   "chapter": "Application of Integrals",
+   "file": "ch08-application-of-integrals.md",
+   "data": "ch08-application-of-integrals.json",
+   "source_file": "source/Ch 08 Application of Integrals - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 14,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 10,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 7,
+    "3": 1,
+    "4": 4,
+    "5": 2
+   },
+   "by_type": {
+    "Graph/Diagram-Based": 6,
+    "Real-Life Application": 3,
+    "Case Study": 3,
+    "Competency-Based Mcq": 1,
+    "Logical Reasoning": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 9,
+   "chapter": "Differential Equations",
+   "file": "ch09-differential-equations.md",
+   "data": "ch09-differential-equations.json",
+   "source_file": "source/Ch 09 Differential Equations - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 9,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 3,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 3,
+    "2": 1,
+    "3": 2,
+    "4": 3
+   },
+   "by_type": {
+    "Case Study": 3,
+    "Assertion-Reason": 2,
+    "Logical Reasoning": 1,
+    "Real-Life Application": 1,
+    "Graph/Diagram-Based": 1,
+    "Competency-Based Mcq": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 10,
+   "chapter": "Vector Algebra",
+   "file": "ch10-vector-algebra.md",
+   "data": "ch10-vector-algebra.json",
+   "source_file": "source/Ch 10 Vector Algebra - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 28,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 5,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 16,
+    "2": 8,
+    "3": 2,
+    "4": 2
+   },
+   "by_type": {
+    "Real-Life Application": 10,
+    "Assertion-Reason": 9,
+    "Competency-Based Mcq": 4,
+    "Graph/Diagram-Based": 3,
+    "Case Study": 2
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 11,
+   "chapter": "Three Dimensional Geometry",
+   "file": "ch11-three-dimensional-geometry.md",
+   "data": "ch11-three-dimensional-geometry.json",
+   "source_file": "source/Ch 11 Three Dimensional Geometry - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 17,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 6,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 11,
+    "3": 1,
+    "4": 4,
+    "5": 1
+   },
+   "by_type": {
+    "Assertion-Reason": 8,
+    "Case Study": 4,
+    "Real-Life Application": 2,
+    "Competency-Based Mcq": 2,
+    "Graph/Diagram-Based": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "file": "ch12-linear-programming.md",
+   "data": "ch12-linear-programming.json",
+   "source_file": "source/Ch 12 Linear Programming - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 31,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 23,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 24,
+    "2": 3,
+    "3": 3,
+    "4": 1
+   },
+   "by_type": {
+    "Graph/Diagram-Based": 18,
+    "Assertion-Reason": 5,
+    "Competency-Based Mcq": 4,
+    "Real-Life Application": 3,
+    "Case Study": 1
+   }
+  },
+  {
+   "subject": "Maths",
+   "slug": "maths",
+   "class": 12,
+   "chapter_n": 13,
+   "chapter": "Probability",
+   "file": "ch13-probability.md",
+   "data": "ch13-probability.json",
+   "source_file": "source/Ch 13 Probability - CBQ Bank.docx",
+   "layout": "maths",
+   "questions": 56,
+   "question_is_summary": false,
+   "with_answer": 0,
+   "with_picture": 21,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 10,
+    "2": 5,
+    "3": 13,
+    "4": 27,
+    "5": 1
+   },
+   "by_type": {
+    "Case Study": 27,
+    "Real-Life Application": 23,
+    "Assertion-Reason": 3,
+    "Data/Table Interpretation": 2,
+    "Competency-Based Mcq": 1
+   }
+  }
+ ]
+}

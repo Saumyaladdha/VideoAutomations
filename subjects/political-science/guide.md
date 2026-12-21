@@ -233,4 +233,5 @@ For every subject:
 - **Class 12 register.** The student is 17, a few weeks from the board exam. No childish stories; the book's term first, in the book's words.
 - **A clean screen:** the figure, the lines being written, one card.
 
-No teacher has reviewed this subject yet. One lesson goes to a subject teacher before more are made (check C12).
+What the Political Science teacher said, and what it means here:
+- "Glitch in the 3rd question. The Dashboard is not working properly." The third lesson (India and Russia, 6 marks) had 8 asks, four of them panels: mark each line of a copy, tap the figure, tap words in the question, sort cards. **A lesson keeps at most one panel-style ask**, and only where it earns a mark; its prompt names exactly what to tap. Marking a copy shows a tick and a cross on every line. A long answer is mostly points written in the examiner's format, with asks on the heading and the fact of each point.

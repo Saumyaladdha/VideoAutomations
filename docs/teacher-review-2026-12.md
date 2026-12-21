@@ -6,7 +6,7 @@ The teachers' own notes, as they wrote them: `docs/teacher-review/teachers-notes
 
 ## Summary
 
-The teachers’ comments on seven subjects come down to eight causes. Five are faults that can be fixed in days. Three are design choices (length, engagement, what is written) that need the lessons reshaped.
+The teachers’ comments on eight subjects come down to eight causes. Five are faults that can be fixed in days. Three are design choices (length, engagement, what is written) that need the lessons reshaped.
 
 The answers themselves were judged correct: Biology says so for two questions, and the Maths note says all solutions were right. No teacher reported a wrong final answer.
 
@@ -35,8 +35,8 @@ Every comment in the [teachers’ review notes](https://docs.google.com/document
 
 Two things about the notes themselves:
 
-- **Question numbers** follow the order on the review page. Biology Q2 is Health and Disease, Chemistry Q3 is Solutions, Physics Q2 is Dual Nature, Maths Q3 is Vectors.
-- **One block has no subject name.** Its content (steps to be written, all solutions correct) fits Maths, and it is treated as Maths here.
+- **Question numbers** follow the order on the review page. Biology Q2 is Health and Disease, Chemistry Q3 is Solutions, Physics Q2 is Dual Nature, Maths Q3 is Vectors, Political Science Q3 is India and Russia.
+- **One tab per subject.** The notes have eight tabs: Biology, Chemistry, Physics, Maths, Political Science, Accountancy, Business Studies and Economics. Each comment here is taken from its own tab.
 
 The teachers most likely used the open review link, which holds the pages from before the rework of 18 December. That rework removed 16 asks from 12 lessons and changed Sir’s wording. So “too many questions” is partly reduced already. Causes 1, 3, 4 and 5 are still present in the current files. All numbers in this document come from the current files.
 
@@ -77,12 +77,19 @@ Q1 Electric Charges (1 mark), Q2 Dual Nature (4 marks), Q3 Moving Charges (5 mar
 
 ### Maths
 
-Q1 Integrals (1 mark), Q2 Determinants (4 marks), Q3 Vectors (2 marks). This block has no subject name in the notes.
+Q1 Integrals (1 mark), Q2 Determinants (4 marks), Q3 Vectors (2 marks).
 
 | Comment | What we found and why | What we will do | Check |
 | --- | --- | --- | --- |
-| Solutions are all correct, but many things were only spoken; every step should be written | Confirmed. In Vectors, Sir adds the three columns aloud (8 + 1, -2 + 2, 10 - 1) and only the result is written. The rule “internal division, so plus” is spoken and not written. The lessons were written to keep the board light. | Every calculation Sir speaks becomes a written line or a side working. Every reason becomes a short margin note. | C7 |
-| Glitch in Q3; the dashboard is not working properly | Most likely the “Mark each line of Aman’s answer” panel in Vectors. Its instruction reads “Tap each line: tick, then cross”. The boxes are empty and nothing shows that a second tap turns a tick into a cross. One tap on each line, then “Done marking”, gives “One line is marked wrong: find it”. Its hint is spoken too fast (4.9 words a second) and loses two words. To be confirmed with the teacher. | Each line gets two visible buttons, tick and cross. Re-record the hint. | C4, C2 |
+| Solutions are all correct, but many things were only spoken; every step should be written. Otherwise quite good | Confirmed. In Vectors, Sir adds the three columns aloud (8 + 1, -2 + 2, 10 - 1) and only the result is written. The rule “internal division, so plus” is spoken and not written. The lessons were written to keep the board light. | Every calculation Sir speaks becomes a written line or a side working. Every reason becomes a short margin note. | C7 |
+
+### Political Science
+
+Q1 (1 mark), Q2 (2 marks), Q3 India and Russia (6 marks), all from The End of Bipolarity.
+
+| Comment | What we found and why | What we will do | Check |
+| --- | --- | --- | --- |
+| Glitch in the 3rd question; the dashboard is not working properly | Q3 has 8 asks, and four of them are panels, not plain choices: mark each line of a copy, tap the figure, tap words in the question, sort cards into boxes. The most likely one is “Mark each line of Zoya’s vision”. Its instruction reads “Tap each line: tick, then cross”; the boxes are empty and nothing shows that a second tap turns a tick into a cross. One tap on each line, then “Done marking”, gives “One line is marked wrong: find it”. To be confirmed with the teacher. | Each line gets two visible buttons, tick and cross. Q3 keeps at most one panel ask, with a prompt that names exactly what to tap. Asks cut from 8 to 4 or 5. | C4, C6 |
 
 ### Accountancy
 
@@ -115,7 +122,7 @@ Q1 (1 mark), Q2 (4 marks), Q3 (6 marks), all from National Income.
 
 | Comment | What we found and why | What we will do | Check |
 | --- | --- | --- | --- |
-| Q1 and Q3: fine | Nothing to fix. | None |  |
+| Q1 and Q3: fine. For Q3 the tab adds: tap on figure, confusion | Q3 has an ask where the student taps words in the question, and the card only says “Tap the words in the question on the board”. | The prompt names exactly what to tap, or the ask goes if it earns no mark. | C4 |
 | Q2: playback lag | Not reproduced on a laptop. Two things can cause it. All the voice is stored inside the page (4.6 MB), so a slow phone must load everything before the first line plays. And one clip starts with the tail of the previous line and loses its own last sentence. | Load voice as separate files, one line ahead. Re-record the clip. Test on a low-cost Android phone. | C10, C2 |
 
 ## Why the lessons lack engagement
@@ -141,7 +148,7 @@ Averages per lesson. Voice time is Sir’s speech on the main path only; the stu
 5. **Many asks earn no mark.** Every 1-mark lesson has 3 asks. At most one of them is the step the examiner rewards. The others are warm-ups, and teachers read them as padding.
 6. **The voice has one tone.** All clips are recorded with one style note, so a hook, a question, praise and a correction sound alike. Sentences average 14 words, and 113 of 728 run over 18 words, which is long for speech.
 7. **The ending repeats the lesson.** The opening and the ending take 16% of the voice. The ending alone runs up to 48 seconds after the answer is already written.
-8. **Faults break trust.** A “Correct!” on a wrong answer, a sentence cut in the middle, or a tap that does nothing makes a viewer stop trusting the lesson. Teachers met at least one of these in five of the seven subjects.
+8. **Faults break trust.** A “Correct!” on a wrong answer, a sentence cut in the middle, or a tap that does nothing makes a viewer stop trusting the lesson. Teachers met at least one of these in seven of the eight subjects.
 
 One more reason is a reading of the scripts, not a measurement. Every lesson follows the same beat: explain, ask, praise, bridge. By the third ask the student can predict the rhythm.
 
@@ -259,10 +266,9 @@ Step 4 does not start until the teachers approve the two model lessons. That is 
 
 ## Questions for the teachers
 
-Seven answers would settle what could not be confirmed.
+Six answers would settle what could not be confirmed.
 
-- [ ] Maths Q3: what is the “dashboard” that did not work? A screenshot would settle it.
-- [ ] Is the block with no subject name the Maths review?
+- [ ] Political Science Q3: what is the “dashboard” that did not work? A screenshot would settle it.
 - [ ] Business Studies Q1: at which moment did the lesson jump ahead, and what was tapped just before?
 - [ ] Economics Q2: which phone and connection, and was the lag at the start or between lines?
 - [ ] Accountancy Q1: which sentence caused the confusion?

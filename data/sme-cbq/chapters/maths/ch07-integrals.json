@@ -1,0 +1,103 @@
+{
+ "subject": "Maths",
+ "slug": "maths",
+ "class": 12,
+ "chapter_n": 7,
+ "chapter": "Integrals",
+ "file": "ch07-integrals.md",
+ "data": "ch07-integrals.json",
+ "source_file": "source/Ch 07 Integrals - CBQ Bank.docx",
+ "layout": "maths",
+ "question_count": 3,
+ "question_is_summary": false,
+ "with_answer": 0,
+ "with_picture": 0,
+ "figure_missing": 0,
+ "to_check": 0,
+ "by_marks": {
+  "1": 2,
+  "3": 1
+ },
+ "by_type": {
+  "Assertion-Reason": 2,
+  "Logical Reasoning": 1
+ },
+ "notes": [
+  "CBSE CLASS 12 MATHEMATICS — COMPETENCY-BASED QUESTIONS"
+ ],
+ "questions": [
+  {
+   "id": "math-ch07-q001",
+   "subject": "Maths",
+   "chapter_n": 7,
+   "chapter": "Integrals",
+   "number": 1,
+   "number_in_file": "001",
+   "label": "CBQ-001 [LOGICAL REASONING / JUSTIFICATION]",
+   "topic": "Indefinite Integrals (Methods of Integration)",
+   "type": "Logical Reasoning / Justification",
+   "marks": 3,
+   "marks_text": "3 Marks",
+   "source": "Practice Paper 2023 | Q. 27 (Section C)",
+   "text": "The anti-derivative of a function of the form (3x - 1) $f\\left( x \\right),\\left( x≠\\frac{1}{3} \\right)$, is given by $3x^{4}−\\frac{13}{3}x^{3}+\\frac{3}{2}x^{2}+C$, where $C$ is the constant of integration.\nFind the value of f(6). Show your steps.",
+   "options": [],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch07-q002",
+   "subject": "Maths",
+   "chapter_n": 7,
+   "chapter": "Integrals",
+   "number": 2,
+   "number_in_file": "002",
+   "label": "CBQ-002 [ASSERTION-REASON]",
+   "topic": "Definite Integrals and Properties",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2023 | Set 65/5/1, Set 65/5/2, Set 65/5/3",
+   "text": "Assertion (A) : $\\int_2^{8} \\frac{\\sqrt{10−x}}{\\sqrt{x}+\\sqrt{10−x}} dx=3$\nReason (R) : $\\int_a^{b} f\\left( x \\right) dx=\\int_a^{b} f\\left( a+b−x \\right) dx$\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n(C) (A) is true and (R) is false.\n(D) (A) is false, but (R) is true.",
+   "options": [
+    "(A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(C) (A) is true and (R) is false.",
+    "(D) (A) is false, but (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch07-q003",
+   "subject": "Maths",
+   "chapter_n": 7,
+   "chapter": "Integrals",
+   "number": 3,
+   "number_in_file": "003",
+   "label": "CBQ-003 [ASSERTION-REASON]",
+   "topic": "Definite Integrals and Properties",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2027 | Q. 19 (Section A)",
+   "text": "Assertion-Reason Based Questions\nDirections: Two statements are given, one labelled Assertion (A) and the other labelled Reason (R).\nSelect the correct answer from the options (A), (B), (C) and (D) as given below:\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).\n(C) Assertion (A) is true but Reason (R) is false.\n(D) Assertion (A) is false but Reason (R) is true.\nAssertion: The value of the integral $\\int_{−1}^{1} \\left| x−2 \\right|dx$ is 4\nReason: If $f\\left( −x \\right)=f\\left( x \\right)$ then $\\int_{−a}^{a} f\\left( x \\right)dx=2\\int_0^{a} f\\left( x \\right)dx$",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+    "(C) Assertion (A) is true but Reason (R) is false.",
+    "(D) Assertion (A) is false but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  }
+ ]
+}

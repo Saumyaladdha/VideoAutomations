@@ -1,0 +1,50 @@
+{
+ "subject": "Biology",
+ "slug": "biology",
+ "class": 12,
+ "source": "data/sme-cbq/chapters/biology/ (the teachers' chapter-wise CBQ bank)",
+ "source_label": "Competency-based question · teachers' bank",
+ "picks": [
+  {
+   "lesson_id": "c12-bio-biotech-principles-01",
+   "bank_id": "bio-ch09-q019",
+   "chapter_n": 9,
+   "chapter": "Biotechnology: Principles and Processes",
+   "qno": "19",
+   "marks": 2,
+   "marks_text": "2 (1+1)",
+   "type": "Applied",
+   "paper": "Board 2026, 57/1/1 Q19",
+   "pattern": "",
+   "format": "",
+   "why_picked": "",
+   "challenge": "",
+   "question_is_summary": false,
+   "question": {
+    "text": "Q19. Study the sequence of bases in a DNA molecule that is shown below and answer the questions.\n5′ – GAATTC – 3′\n3′ – CTTAAG – 5′\n(a) What are such sequences called? Name the enzyme used that recognises such nucleotide sequences.\n(b) How do these enzymes function?",
+    "options": [],
+    "parts": [
+     "(a) What are such sequences called? Name the enzyme used that recognises such nucleotide sequences.",
+     "(b) How do these enzymes function?"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "(a) Palindromic sequences; restriction endonuclease (EcoRI)"
+    },
+    {
+     "line": "(b) The enzyme inspects the length of a DNA sequence and binds to its recognition sequence. It cuts each of the two strands at specific points in their sugar-phosphate backbones and leaves sticky ends."
+    }
+   ],
+   "images": [],
+   "figure_needs": [],
+   "todo": [
+    "pattern",
+    "format (pipeline/rules/formats.md)",
+    "why_picked",
+    "challenge",
+    "marks beside the model answer lines"
+   ]
+  }
+ ]
+}

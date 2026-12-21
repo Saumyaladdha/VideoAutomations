@@ -1,0 +1,51 @@
+{
+ "subject": "Chemistry",
+ "slug": "chemistry",
+ "class": 12,
+ "source": "data/sme-cbq/chapters/chemistry/ (the teachers' chapter-wise CBQ bank)",
+ "source_label": "Competency-based question · teachers' bank",
+ "picks": [
+  {
+   "lesson_id": "c12-chem-electrochemistry-01",
+   "bank_id": "chem-ch02-q016",
+   "chapter_n": 2,
+   "chapter": "Electrochemistry",
+   "qno": "16",
+   "marks": 4,
+   "marks_text": "4",
+   "type": "Classified CBQ (CBSE assessment framework)",
+   "paper": "CBSE Board PYQ 2024 (Main), Set 56/4/1, Q.30, PDF p.19 / Also asked in: 56/4/2 Q29; 56/4/3 Q29",
+   "pattern": "",
+   "format": "",
+   "why_picked": "",
+   "challenge": "",
+   "question_is_summary": false,
+   "question": {
+    "text": "Q16. In a galvanic cell, chemical energy of a redox reaction is converted into electrical energy, whereas in an electrolytic cell the redox reaction occurs on passing electricity. The simplest galvanic cell is in which Zn rod is placed in a solution of ZnSO4 and Cu rod is placed in a solution of CuSO4. The two rods are connected by a metallic wire through a voltmeter. The two solutions are joined by a salt bridge. The difference between the two electrode potentials of the two electrodes is known as electromotive force. In the process of electrolysis, the decomposition of a substance takes place by passing an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu2+. This was first formulated by Faraday in the form of laws of electrolysis.\nAnswer the following questions :\n(a) What is the function of a salt bridge in a galvanic cell ?\n(b) When does galvanic cell behave like an electrolytic cell ?\n(c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the value of E° cell.\n(E° Cu2+ / Cu = 0.34 V) (E° Zn2+ / Zn = – 0.76 V)\nOR\n(c) How much charge in terms of Faraday is required for the following :\n(i) 1 mol of MnO4− to Mn2+\n(ii) 1 mol of H2O to O2",
+    "options": [],
+    "parts": [
+     "(a) What is the function of a salt bridge in a galvanic cell ?",
+     "(b) When does galvanic cell behave like an electrolytic cell ?",
+     "(c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the value of E° cell.",
+     "(c) How much charge in terms of Faraday is required for the following :",
+     "(i) 1 mol of MnO4− to Mn2+",
+     "(ii) 1 mol of H2O to O2"
+    ]
+   },
+   "model_answer": [
+    {
+     "line": "(a) Allows flow of ions/maintains electrical neutrality. (b) When Eext > Ecell. (c) E°cell = 1.10 V is positive, so the reaction is spontaneous and CuSO4 cannot be stored in a zinc pot. OR (c) (i) 5F (ii) 2F."
+    }
+   ],
+   "images": [],
+   "figure_needs": [],
+   "todo": [
+    "pattern",
+    "format (pipeline/rules/formats.md)",
+    "why_picked",
+    "challenge",
+    "marks beside the model answer lines"
+   ]
+  }
+ ]
+}

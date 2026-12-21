@@ -1,7 +1,7 @@
 # Rules from the teachers' review (rules version 2)
 
-Subject teachers reviewed the first 21 lessons on 21 December 2026 (Biology, Chemistry, Physics, Maths, Accountancy,
-Business Studies, Economics). This file holds what they said, why it happened, and the rules and checks that came out of it.
+Subject teachers reviewed the first 24 lessons on 21 December 2026 (Biology, Chemistry, Physics, Maths, Political Science,
+Accountancy, Business Studies, Economics). This file holds what they said, why it happened, and the rules and checks that came out of it.
 Where this file and an older rules file disagree, this file wins. A lesson written to these rules declares `"rules": 2`
 in `lesson.json`; `validate.py` then treats every rule below as an error. A lesson without it gets the same findings as warnings.
 
@@ -14,7 +14,7 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 | A far-off guess was labelled "Correct!" | "wrong answer but shows correct" (Biology, Chemistry) | R1 | C1 |
 | Voice clips cut at the wrong sentence | voice glitch, audio cut, jumped ahead, word fumble | R2 | C2, C5 |
 | Sir named a different option letter than the card | "teacher said C, the correct one is A" (Physics) | R3 | C3 |
-| Tap spots small and unmarked; marking a copy unclear | "tap not working", "tap on figure confusing", "dashboard not working" | R4 | C4 |
+| Tap spots small and unmarked; marking a copy unclear | "tap not working", "tap on figure confusing", "dashboard not working" (Political Science) | R4 | C4 |
 | No way to go back; lag | "not going back", "lag" | R5 | C9, C10 |
 | Too long for the marks, too many asks | "lengthy", "too many questions in between" | R6 | C6 |
 | Low engagement, flat tone | "boring", "tone not engaging", "lack of student engagement" | R7, R8 | C11 |
@@ -43,6 +43,7 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 - Every tappable spot on a figure is at least 48 px on a 360 px wide screen and carries a visible marker.
 - The card names the choices ("Tap Morning, Afternoon or Evening on the picture").
 - Marking a copy shows two buttons on every line, a tick and a cross. No hidden second tap.
+- A lesson has at most one panel-style ask (examine, sort, order, cell) for every 3 marks, so the student is not learning a new control at every step.
 
 ### R5. The student controls the pace
 - The player has: hear this line again, previous step, pause, and part headings that jump to a part.

@@ -1,50 +1,31 @@
+Teachers' review notes, 21 December 2026, copied tab by tab from the teachers' document, in their own words.
+
+===== Biology =====
 1. Its a bit lengthy and lacks engagement, it can be concise.
 2. Some glitch in voice while tapping on some options.
 3. Explanation in Q 1 and 3 is correct.
 4. There is error in explanation of Q 2. (jab antibody ki number of chains guess karne ka pucha h tab wrong answer par correct bol ra h but explanation correct dera h).
+
+===== Chemistry =====
 * Lack of student engagement.
 * Answers and explanations should be concise, clear, and presented in a point-wise format to help students understand the concepts and questions effectively and frame appropriate answers in examinations.
 * Marked answer is wrong but still showing correct in question 3 part (ii)
+[picture: chemistry-q3-wrong-guess-shows-correct.png]
 
-
-  
-
+===== Physics =====
 1. The solution  is lengthy and little boring. (common)
-
-
-  
-
 2. Here option A is correct but in the audio teacher said option C is correct, here the option is misunderstood.
            He should say option A.) No electron comes out is correct.
-
-
-
-
 3. Tone is not so engaging
+[picture: physics-q2-option-letter.png]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+===== Maths =====
 Questions ke solutions saare theek the but but kaafi baate jo muh se boli gayi wo likha nhi to solutions ke sabhi step likhne chahiye baki overall kafi accha tha.
+
+===== Political Science =====
 Glitch in the 3rd question. The Dashboard is not working properly.
+
+===== Accountancy =====
 Accounts (A/c) — Review Notes:
 Question 1:
 The video length is not appropriate and is too lengthy.
@@ -57,7 +38,7 @@ Question 3:
 There is a word fumble.
 It is not going back (rewind/back navigation is not working).
 
-
+===== Business Studies =====
 Business Studies (BSt) — Review Notes:
 Question 1:
  * The video skipped/jumped ahead.
@@ -68,7 +49,7 @@ Question 2:
 Question 3:
  * Overall fine, but the "Tap on figure" part is slightly confusing.
 
-
+===== Economics =====
 Q. 3 - Thik (Tap on fig / confusion)
 ECO -
  * 1 - Thik (Okay / Fine)

@@ -1,0 +1,861 @@
+{
+ "subject": "Maths",
+ "slug": "maths",
+ "class": 12,
+ "chapter_n": 12,
+ "chapter": "Linear Programming",
+ "file": "ch12-linear-programming.md",
+ "data": "ch12-linear-programming.json",
+ "source_file": "source/Ch 12 Linear Programming - CBQ Bank.docx",
+ "layout": "maths",
+ "question_count": 31,
+ "question_is_summary": false,
+ "with_answer": 0,
+ "with_picture": 23,
+ "figure_missing": 0,
+ "to_check": 0,
+ "by_marks": {
+  "1": 24,
+  "2": 3,
+  "3": 3,
+  "4": 1
+ },
+ "by_type": {
+  "Graph/Diagram-Based": 18,
+  "Assertion-Reason": 5,
+  "Competency-Based Mcq": 4,
+  "Real-Life Application": 3,
+  "Case Study": 1
+ },
+ "notes": [
+  "CBSE CLASS 12 MATHEMATICS — COMPETENCY-BASED QUESTIONS"
+ ],
+ "questions": [
+  {
+   "id": "math-ch12-q001",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 1,
+   "number_in_file": "001",
+   "label": "CBQ-001 [CASE STUDY]",
+   "topic": "Formulation of Linear Programming Problems",
+   "type": "Case Study",
+   "marks": 4,
+   "marks_text": "4 Marks",
+   "source": "PYQ 2024 | Set 65/2/1, Set 65/2/2, Set 65/2/3",
+   "text": "The month of September is celebrated as the Rashtriya Poshan Maah across the country. Following a healthy and well-balanced diet is crucial in order to supply the body with the proper nutrients it needs. A balanced diet also keeps us mentally fit and promotes improved level of energy.\n![figure](images/ch12-linear-programming/image1.png)\nA dietician wishes to minimize the cost of a diet involving two types of foods, food $X$ ($x$ kg) and food $Y$ ($y$ kg) which are available at the rate of ₹ 16/kg and ₹ 20/kg respectively. The feasible region satisfying the constraints is shown in Figure-2.\nOn the basis of the above information, answer the following questions :\n(i) Identify and write all the constraints which determine the given feasible region in Figure-2. 2\n(ii) If the objective is to minimize cost $Z=16x+20y$, find the values of $x$ and $y$ at which cost is minimum. Also, find minimum cost assuming that minimum cost is possible for the given unbounded region. 2",
+   "options": [],
+   "parts": [
+    "(i) Identify and write all the constraints which determine the given feasible region in Figure-2. 2",
+    "(ii) If the objective is to minimize cost $Z=16x+20y$, find the values of $x$ and $y$ at which cost is minimum. Also, find minimum cost assuming that minimum cost is possible for the given unbounded region. 2"
+   ],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image1.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q002",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 2,
+   "number_in_file": "002",
+   "label": "CBQ-002 [REAL-LIFE APPLICATION]",
+   "topic": "Formulation of Linear Programming Problems",
+   "type": "Real-Life Application",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/2/1, Set 65/2/2, Set 65/2/3",
+   "text": "A factory produces two products $X$ and $Y$. The profit earned by selling $X$ and $Y$ is represented by the objective function $Z=5x+7y$, where $x$ and $y$ are the number of units of $X$ and $Y$ respectively sold. Which of the following statement is correct ?\n(A) The objective function maximizes the difference of the profit earned from products $X$ and $Y$.\n(B) The objective function measures the total production of products $X$ and $Y$.\n(C) The objective function maximizes the combined profit earned from selling $X$ and $Y$.\n(D) The objective function ensures the company produces more of product $X$ than product $Y$.",
+   "options": [
+    "(A) The objective function maximizes the difference of the profit earned from products $X$ and $Y$.",
+    "(B) The objective function measures the total production of products $X$ and $Y$.",
+    "(C) The objective function maximizes the combined profit earned from selling $X$ and $Y$.",
+    "(D) The objective function ensures the company produces more of product $X$ than product $Y$."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q003",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 3,
+   "number_in_file": "003",
+   "label": "CBQ-003 [REAL-LIFE APPLICATION]",
+   "topic": "Formulation of Linear Programming Problems",
+   "type": "Real-Life Application",
+   "marks": 3,
+   "marks_text": "3 Marks",
+   "source": "Practice Paper 2023 | Q. 30 (Section C)",
+   "text": "Frame the below optimisation problem as a linear programming problem and determine its feasible region graphically.\nBhavani Singh, a farmer, decides to raise hens and cows to make some extra money apart from his agricultural income. He wants to raise no more than 16 animals including no more than 10 hens. On an average it will cost him Rs 25 and Rs 75 per day to raise one hen and one cow respectively. He will make an average profit of Rs 12 from each hen and Rs 40 from each cow every day. He has a budget of Rs 900 per day to raise the animals. How many of each type of animals should he raise to maximise his profit?",
+   "options": [],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q004",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 4,
+   "number_in_file": "004",
+   "label": "CBQ-004 [REAL-LIFE APPLICATION]",
+   "topic": "Formulation of Linear Programming Problems",
+   "type": "Real-Life Application",
+   "marks": 3,
+   "marks_text": "3 Marks",
+   "source": "Practice Paper 2024 | Q. 30 (Section C)",
+   "text": "30 Each unit of Product A that a company produces, is sold for Rs 100 with a production cost of Rs 60 and each unit of Product B is sold for Rs 150 with production cost of Rs 90. On a given day, the company has a budget of Rs 8000 to spend on production. The production process makes it such that they can only produce a maximum of 100 units each day. Also, the number of product B produced cannot be more than twice as many of Product A.\nFrame a linear programming problem to determine how many units of Product A and B should the company produce in a day in order to maximize their profit?\n(Note: No need to find the feasible region and optimal solution.)\nOR\nShown below is the feasible region of a maximisation problem whose objective function is given by $Z=5x+3y$.\n![figure](images/ch12-linear-programming/image2.jpg)\ni) List all the constraints the problem is subjected to.\nii) Find the optimal solution of the problem.\nShow your work.",
+   "options": [],
+   "parts": [
+    "i) List all the constraints the problem is subjected to.",
+    "ii) Find the optimal solution of the problem."
+   ],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image2.jpg"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q005",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 5,
+   "number_in_file": "005",
+   "label": "CBQ-005 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2023 | Set 65/3/1, Set 65/3/2, Set 65/3/3",
+   "text": "The feasible region of a linear programming problem is shown in the figure below :\n![figure](images/ch12-linear-programming/image3.png)\nWhich of the following are the possible constraints ?\n(A) $x+2y≥4, x+y≤3, x≥0, y≥0$\n(B) $x+2y≤4, x+y≤3, x≥0, y≥0$\n(C) $x+2y≥4, x+y≥3, x≥0, y≥0$\n(D) $x+2y≥4, x+y≥3, x≤0, y≤0$",
+   "options": [
+    "(A) $x+2y≥4, x+y≤3, x≥0, y≥0$",
+    "(B) $x+2y≤4, x+y≤3, x≥0, y≥0$",
+    "(C) $x+2y≥4, x+y≥3, x≥0, y≥0$",
+    "(D) $x+2y≥4, x+y≥3, x≤0, y≤0$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image3.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q006",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 6,
+   "number_in_file": "006",
+   "label": "CBQ-006 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2024 | Set 65/3/1, Set 65/3/2, Set 65/3/3",
+   "text": "Of the following, which group of constraints represents the feasible region given below ?\n![figure](images/ch12-linear-programming/image4.png)\n(A) $x+2y≤76, 2x+y≥104, x, y≥0$\n(B) $x+2y≤76, 2x+y≤104, x, y≥0$\n(C) $x+2y≥76, 2x+y≤104, x, y≥0$\n(D) $x+2y≥76, 2x+y≥104, x, y≥0$",
+   "options": [
+    "(A) $x+2y≤76, 2x+y≥104, x, y≥0$",
+    "(B) $x+2y≤76, 2x+y≤104, x, y≥0$",
+    "(C) $x+2y≥76, 2x+y≤104, x, y≥0$",
+    "(D) $x+2y≥76, 2x+y≥104, x, y≥0$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image4.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q007",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 7,
+   "number_in_file": "007",
+   "label": "CBQ-007 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2024 | Set 65/4/1, Set 65/4/2, Set 65/4/3",
+   "text": "The maximum value of $Z=4x+y$ for a L.P.P. whose feasible region is given below is :\n![figure](images/ch12-linear-programming/image5.png)\n(A) 50\n(B) 110\n(C) 120\n(D) 170",
+   "options": [
+    "(A) 50",
+    "(B) 110",
+    "(C) 120",
+    "(D) 170"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image5.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q008",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 8,
+   "number_in_file": "008",
+   "label": "CBQ-008 [ASSERTION-REASON]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2024 | Set 65/4/1, Set 65/4/2, Set 65/4/3",
+   "text": "Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :\nAssertion (A) : The corner points of the bounded feasible region of a L.P.P. are shown below. The maximum value of $Z=x+2y$ occurs at infinite points.\n![figure](images/ch12-linear-programming/image6.png)\nReason (R) : The optimal solution of a LPP having bounded feasible region must occur at corner points.\n(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true, but Reason (R) is false.\n(D) Assertion (A) is false, but Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true, but Reason (R) is false.",
+    "(D) Assertion (A) is false, but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image6.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q009",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 9,
+   "number_in_file": "009",
+   "label": "CBQ-009 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 3,
+   "marks_text": "3 Marks",
+   "source": "PYQ 2024 | Set 65/4/3",
+   "text": "The corner points of the feasible region determined by the system of linear constraints are as shown in the following figure :\n![figure](images/ch12-linear-programming/image7.png)\n(i) If $Z=3x-4y$ be the objective function, then find the maximum value of $Z$.\n(ii) If $Z=px+qy$ where $p, q>0$ be the objective function. Find the condition on $p$ and $q$ so that maximum value of $Z$ occurs at $B\\left( 4, 10 \\right)$ and $C\\left( 6, 8 \\right)$.",
+   "options": [],
+   "parts": [
+    "(i) If $Z=3x-4y$ be the objective function, then find the maximum value of $Z$.",
+    "(ii) If $Z=px+qy$ where $p, q>0$ be the objective function. Find the condition on $p$ and $q$ so that maximum value of $Z$ occurs at $B\\left( 4, 10 \\right)$ and $C\\left( 6, 8 \\right)$."
+   ],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image7.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q010",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 10,
+   "number_in_file": "010",
+   "label": "CBQ-010 [COMPETENCY-BASED MCQ]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Competency-Based Mcq",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/1/1, Set 65/1/2, Set 65/1/3",
+   "text": "If the feasible region of a linear programming problem with objective function $Z=ax+by$, is bounded, then which of the following is correct ?\n(A) It will only have a maximum value.\n(B) It will only have a minimum value.\n(C) It will have both maximum and minimum values.\n(D) It will have neither maximum nor minimum value.",
+   "options": [
+    "(A) It will only have a maximum value.",
+    "(B) It will only have a minimum value.",
+    "(C) It will have both maximum and minimum values.",
+    "(D) It will have neither maximum nor minimum value."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q011",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 11,
+   "number_in_file": "011",
+   "label": "CBQ-011 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/5/1, Set 65/5/2, Set 65/5/3",
+   "text": "For a Linear Programming Problem (LPP), the given objective function $Z=3x+2y$ is subject to constraints :\n$x+2y≤10$\n$3x+y≤15$\n$x,y≥0$\n![figure](images/ch12-linear-programming/image8.png)\nThe correct feasible region is :\n(A) $ABC$\n(B) $AOEC$\n(C) $CED$\n(D) Open unbounded region $BCD$",
+   "options": [
+    "(A) $ABC$",
+    "(B) $AOEC$",
+    "(C) $CED$",
+    "(D) Open unbounded region $BCD$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image8.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q012",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 12,
+   "number_in_file": "012",
+   "label": "CBQ-012 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/6/1, Set 65/6/2, Set 65/6/3",
+   "text": "For a Linear Programming Problem (LPP), the given objective function is $Z=x+2y$. The feasible region $PQRS$ determined by the set of constraints is shown as a shaded region in the graph.\n![figure](images/ch12-linear-programming/image9.png)\n(Note : The figure is not to scale)\n$P≡\\left( \\frac{3}{13},\\frac{24}{13} \\right),Q≡\\left( \\frac{3}{2},\\frac{15}{4} \\right),R≡\\left( \\frac{7}{2},\\frac{3}{4} \\right),S≡\\left( \\frac{18}{7},\\frac{2}{7} \\right)$\nWhich of the following statements is correct ?\n(A) $Z$ is minimum at $S\\left( \\frac{18}{7},\\frac{2}{7} \\right)$\n(B) $Z$ is maximum at $R\\left( \\frac{7}{2},\\frac{3}{4} \\right)$\n(C) $\\left( Value of Z at P \\right)>\\left( Value of Z at Q \\right)$\n(D) $\\left( Value of Z at Q \\right)<\\left( Value of Z at R \\right)$",
+   "options": [
+    "(A) $Z$ is minimum at $S\\left( \\frac{18}{7},\\frac{2}{7} \\right)$",
+    "(B) $Z$ is maximum at $R\\left( \\frac{7}{2},\\frac{3}{4} \\right)$",
+    "(C) $\\left( Value of Z at P \\right)>\\left( Value of Z at Q \\right)$",
+    "(D) $\\left( Value of Z at Q \\right)<\\left( Value of Z at R \\right)$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image9.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q013",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 13,
+   "number_in_file": "013",
+   "label": "CBQ-013 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/6/1, Set 65/6/2, Set 65/6/3",
+   "text": "In a Linear Programming Problem (LPP), the objective function $Z=2x+5y$ is to be maximised under the following constraints :\n$x+y≤4, 3x+3y≥18, x,y≥0$\nStudy the graph and select the correct option.\n![figure](images/ch12-linear-programming/image10.png)\n(Note : The figure is not to scale)\nThe solution of the given LPP :\n(A) lies in the shaded unbounded region.\n(B) lies in $Δ AOB$.\n(C) does not exist.\n(D) lies in the combined region of $Δ AOB$ and unbounded shaded region.",
+   "options": [
+    "(A) lies in the shaded unbounded region.",
+    "(B) lies in $Δ AOB$.",
+    "(C) does not exist.",
+    "(D) lies in the combined region of $Δ AOB$ and unbounded shaded region."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image10.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q014",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 14,
+   "number_in_file": "014",
+   "label": "CBQ-014 [ASSERTION-REASON]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/2/1, Set 65/2/2, Set 65/2/3",
+   "text": "Assertion (A) : Every point of the feasible region of a Linear Programming Problem is an optimal solution.\nReason (R) : The optimal solution for a Linear Programming Problem exists only at one or more corner point(s) of the feasible region.\n(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true but Reason (R) is false.\n(D) Assertion (A) is false but Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true but Reason (R) is false.",
+    "(D) Assertion (A) is false but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q015",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 15,
+   "number_in_file": "015",
+   "label": "CBQ-015 [ASSERTION-REASON]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/4/1, Set 65/4/2, Set 65/4/3",
+   "text": "Assertion (A) : In a Linear Programming Problem, if the feasible region is empty, then the Linear Programming Problem has no solution.\nReason (R) : A feasible region is defined as the region that satisfies all the constraints.\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true, but Reason (R) is false.\n(D) Assertion (A) is false, but Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true, but Reason (R) is false.",
+    "(D) Assertion (A) is false, but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q016",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 16,
+   "number_in_file": "016",
+   "label": "CBQ-016 [ASSERTION-REASON]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/5/1, Set 65/5/2, Set 65/5/3",
+   "text": "Assertion (A) : The shaded portion of the graph represents the feasible region for the given Linear Programming Problem (LPP).\n![figure](images/ch12-linear-programming/image11.png)\nMin $Z=50x+70y$\nsubject to constraints\n$2x+y≥8$, $x+2y≥10$, $x,y≥0$\n$Z=50x+70y$ has a minimum value $=380$ at $B\\left( 2,4 \\right)$.\nReason (R) : The region representing $50x+70y<380$ does not have any point common with the feasible region.\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true, but Reason (R) is false.\n(D) Assertion (A) is false, but Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true, but Reason (R) is false.",
+    "(D) Assertion (A) is false, but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image11.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q017",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 17,
+   "number_in_file": "017",
+   "label": "CBQ-017 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 2,
+   "marks_text": "2 Marks",
+   "source": "PYQ 2025 | Set 65/2/2",
+   "text": "![figure](images/ch12-linear-programming/image12.png)\nThe feasible region along with corner points for a linear programming problem are shown in the graph. Write all the constraints for the given linear programing problem.",
+   "options": [],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image12.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q018",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 18,
+   "number_in_file": "018",
+   "label": "CBQ-018 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 2,
+   "marks_text": "2 Marks",
+   "source": "PYQ 2025 | Set 65/4/3",
+   "text": "![figure](images/ch12-linear-programming/image13.png)\nFor the given graph of a Linear Programming Problem, write all the constraints satisfying the given feasible region.",
+   "options": [],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image13.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q019",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 19,
+   "number_in_file": "019",
+   "label": "CBQ-019 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/1/1, Set 65/1/2, Set 65/1/3",
+   "text": "The feasible region of a linear programming problem with objective function $Z=5x+7y$ is shown below :\n![figure](images/ch12-linear-programming/image14.png)\nThe maximum value of $Z$ – minimum value of $Z$ is\n(A) $8$\n(B) $29$\n(C) $35$\n(D) $43$",
+   "options": [
+    "(A) $8$",
+    "(B) $29$",
+    "(C) $35$",
+    "(D) $43$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image14.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q020",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 20,
+   "number_in_file": "020",
+   "label": "CBQ-020 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/2/1, Set 65/2/2, Set 65/2/3",
+   "text": "For the feasible region shown below, the non-trivial constraints of the linear programming problem are\n![figure](images/ch12-linear-programming/image15.png)\n(A) $x+y≤5$, $x+3y≤9$\n(B) $x+y≤5$, $x+3y≥9$\n(C) $x+y≥5$, $x+3y≤9$\n(D) $x+y≥5$, $3x+y≤9$",
+   "options": [
+    "(A) $x+y≤5$, $x+3y≤9$",
+    "(B) $x+y≤5$, $x+3y≥9$",
+    "(C) $x+y≥5$, $x+3y≤9$",
+    "(D) $x+y≥5$, $3x+y≤9$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image15.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q021",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 21,
+   "number_in_file": "021",
+   "label": "CBQ-021 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/4/1, Set 65/4/2, Set 65/4/3",
+   "text": "In the graph, the feasible region representing the Linear Programming Problem for maximising objective function $Z=px+qy$, $p,q>0$ is shaded. If all points on segment $AB$ give max $\\left( Z \\right)$, then which of the following is true ?\n![figure](images/ch12-linear-programming/image16.png)\n(A) $p=2q$\n(B) $p=3q$\n(C) $q=3p$\n(D) $q=2p$",
+   "options": [
+    "(A) $p=2q$",
+    "(B) $p=3q$",
+    "(C) $q=3p$",
+    "(D) $q=2p$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image16.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q022",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 22,
+   "number_in_file": "022",
+   "label": "CBQ-022 [ASSERTION-REASON]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/5/1, Set 65/5/2, Set 65/5/3",
+   "text": "Assertion (A) : Consider a Linear Programming Problem with minimise $Z=x+2y$ subject to constraints $2x+y≥3$, $x+2y≥6$, $x,y≥0$ which gives minimum $Z$ at infinitely many points. The corner points of feasible region are $\\left( 0,3 \\right)$ and $\\left( 6,0 \\right)$.\nReason (R) : If two corner points produce the same minimum value of the objective function, then every point on the line segment joining the points will give the same minimum value.\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true, but Reason (R) is false.\n(D) Assertion (A) is false, but Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true, but Reason (R) is false.",
+    "(D) Assertion (A) is false, but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q023",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 23,
+   "number_in_file": "023",
+   "label": "CBQ-023 [COMPETENCY-BASED MCQ]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Competency-Based Mcq",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Practice Paper 2023 | Q. 16 (Section A)",
+   "text": "A linear programming problem (LPP) along with its constraints is given below.\nMinimize: $Z=3x+2y$\nSubject to:\n$\\begin{matrix} & x≤4 \\\\ & x≥0,y≥0 \\end{matrix}$\nWhich of the following is true about the above LPP?\nA. It has no solution.\nB. It has a unique solution.\nC. It has two distinct solutions.\nD. It has infinitely many solutions.",
+   "options": [
+    "A. It has no solution.",
+    "B. It has a unique solution.",
+    "C. It has two distinct solutions.",
+    "D. It has infinitely many solutions."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q024",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 24,
+   "number_in_file": "024",
+   "label": "CBQ-024 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Practice Paper 2023 | Q. 18 (Section A)",
+   "text": "The constraints of a linear programming problem along with their graphs is shown below:\n $\\begin{matrix} & x+2y≥3 \\\\ & x≥10 \\\\ & y≥0 \\end{matrix}$\n![figure](images/ch12-linear-programming/image_cbq024_ch12.png)\nWhich of the following objective functions has an optimal solution with respect to the above set of constraints?\nA. Minimise $Z=x+y$\nB. Minimise $Z=0.5x+y$\nC. Maximise $Z=x+y$\nD. Maximise $Z=2x+y$",
+   "options": [
+    "A. Minimise $Z=x+y$",
+    "B. Minimise $Z=0.5x+y$",
+    "C. Maximise $Z=x+y$",
+    "D. Maximise $Z=2x+y$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image_cbq024_ch12.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q025",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 25,
+   "number_in_file": "025",
+   "label": "CBQ-025 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Practice Paper 2024 | Q. 16 (Section A)",
+   "text": "16 A linear programming problem (LPP) along with the graph of its constraints is shown below. The corresponding objective function is Minimize: $Z=3x+2y$. The minimum value of the objective function is obtained at the corner point (2, $0)$.\n![figure](images/ch12-linear-programming/image17.jpg)\nThe optimal solution of the above linear programming problem ____.\n(a) does not exist as the feasible region is unbounded.\n(b) does not exist as the inequality $3x+2y<6$ does not have any point in common with the feasible region.\n(c) exists as the inequality $3x+2y>6$ has infinitely many points in common with the feasible region.\n(d) exists as the inequality $3x+2y<6$ does not have any point in common with the feasible region.",
+   "options": [
+    "(a) does not exist as the feasible region is unbounded.",
+    "(b) does not exist as the inequality $3x+2y<6$ does not have any point in common with the feasible region.",
+    "(c) exists as the inequality $3x+2y>6$ has infinitely many points in common with the feasible region.",
+    "(d) exists as the inequality $3x+2y<6$ does not have any point in common with the feasible region."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image17.jpg"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q026",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 26,
+   "number_in_file": "026",
+   "label": "CBQ-026 [COMPETENCY-BASED MCQ]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Competency-Based Mcq",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Practice Paper 2024 | Q. 17 (Section A)",
+   "text": "17 The feasible region of a linear programming problem is bounded. The corresponding objective function is $Z=6x-7y$.\nThe objective function attains ____ in the feasible region.\n(a) only minimum\n(b) only maximum\n(c) both maximum and minimum\n(d) either maximum or minimum but not both",
+   "options": [
+    "(a) only minimum",
+    "(b) only maximum",
+    "(c) both maximum and minimum",
+    "(d) either maximum or minimum but not both"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q027",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 27,
+   "number_in_file": "027",
+   "label": "CBQ-027 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2025 | Q. 11 (Section A)",
+   "text": "For the linear programming problem (LPP), the objective function is $Z=4x+3y$ and the feasible region determined by a set of constraints is shown in the graph:\n![figure](images/ch12-linear-programming/image18.jpg)\nWhich of the following statements is true?\n(A) Maximum value of $Z$ is at $R\\left( 40,0 \\right)$.\n(B) Maximum value of $Z$ is at $Q\\left( 30,20 \\right)$.\n(C) Value of $Z$ at $R\\left( 40,0 \\right)$ is less than the value at $P\\left( 0,40 \\right)$.\n(D) The value of $Z$ at $Q\\left( 30,20 \\right)$ is less than the value at $R\\left( 40,0 \\right)$.",
+   "options": [
+    "(A) Maximum value of $Z$ is at $R\\left( 40,0 \\right)$.",
+    "(B) Maximum value of $Z$ is at $Q\\left( 30,20 \\right)$.",
+    "(C) Value of $Z$ at $R\\left( 40,0 \\right)$ is less than the value at $P\\left( 0,40 \\right)$.",
+    "(D) The value of $Z$ at $Q\\left( 30,20 \\right)$ is less than the value at $R\\left( 40,0 \\right)$."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image18.jpg"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q028",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 28,
+   "number_in_file": "028",
+   "label": "CBQ-028 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2025 | Q. 16 (Section A)",
+   "text": "A linear programming problem (LPP) along with the graph of its constraints is shown below.\nThe corresponding objective function is: $Z=18x+10y$, which has to be minimized. The smallest value of the objective function Z is 134 and is obtained at the corner point (3,8),\n![figure](images/ch12-linear-programming/image19.jpg)\n(Note: The figure is not to scale.)\nThe optimal solution of the above linear programming problem ____.\n(A) does not exist as the feasible region is unbounded.\n(B) does not exist as the inequality $18x+10y<134$ does not have any point in common with the feasible region.\n(C) exists as the inequality $18x+10y>134$ has infinitely many points in common with the feasible region.\n(D) exists as the inequality $18x+10y<134$ does not have any point in common with the feasible region.",
+   "options": [
+    "(A) does not exist as the feasible region is unbounded.",
+    "(B) does not exist as the inequality $18x+10y<134$ does not have any point in common with the feasible region.",
+    "(C) exists as the inequality $18x+10y>134$ has infinitely many points in common with the feasible region.",
+    "(D) exists as the inequality $18x+10y<134$ does not have any point in common with the feasible region."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image19.jpg"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q029",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 29,
+   "number_in_file": "029",
+   "label": "CBQ-029 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2026 | Q. 16 (Section A)",
+   "text": "A student of class XII studying Mathematics comes across an incomplete question in a book.\nMaximise $Z=3x+2y+1$\nSubject to the constraints $x≥0,y≥0,3x+4y≤12$,\nHe/ She notices the below shown graph for the said LPP problem, and finds that a constraint is missing in it:\n![figure](images/ch12-linear-programming/image_cbq029_ch12.png)\nHelp him/her choose the required constraint from the graph.\nThe missing constraint is\n(A) $x+2y≤2$\n(B) $2x+y≥2$\n(C) $2x+y≤2$\n(D) $x+2y≥2$\nFor Visually Impaired:\nIf $Z=ax+by+c$, where $a,b,c>0$, attains its maximum value at two of its corner points $\\left( 4,0 \\right)$ and $\\left( 0,3 \\right)$ of the feasible region determined by the system of linear inequalities, then\n(A) $4a=3b$\n(B) $3a=4b$\n(C) $4a+c=3b$\n(D) $3a+c=4b$",
+   "options": [
+    "(A) $x+2y≤2$",
+    "(B) $2x+y≥2$",
+    "(C) $2x+y≤2$",
+    "(D) $x+2y≥2$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image_cbq029_ch12.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q030",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 30,
+   "number_in_file": "030",
+   "label": "CBQ-030 [COMPETENCY-BASED MCQ]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Competency-Based Mcq",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2026 | Q. 17 (Section A)",
+   "text": "The feasible region of a linear programming problem is bounded but the objective function attains its minimum value at more than one point. One of the points is (5,0).\n![figure](images/ch12-linear-programming/image_cbq030_ch12.png)\nThen one of the other possible points at which the objective function attains its minimum value is\n(A) $\\left( 2,9 \\right)$\n(B) $\\left( 6,6 \\right)$\n(C) $\\left( 4,7 \\right)$\n(D) $\\left( 0,0 \\right)$\nFor Visually Impaired:\nThe graph of the inequality $3x+5y<10$ is the\n(A) Entire $XY-$ plane\n(B) Open Half plane that doesn't contain origin\n(C) Open Half plane that contains origin, but not the points of the line $3x+$ $5y=10$\n(D) Half plane that contains origin and the points of the line $3x+5y=10$",
+   "options": [
+    "(A) $\\left( 2,9 \\right)$",
+    "(B) $\\left( 6,6 \\right)$",
+    "(C) $\\left( 4,7 \\right)$",
+    "(D) $\\left( 0,0 \\right)$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image_cbq030_ch12.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch12-q031",
+   "subject": "Maths",
+   "chapter_n": 12,
+   "chapter": "Linear Programming",
+   "number": 31,
+   "number_in_file": "031",
+   "label": "CBQ-031 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Feasible Region and Constraints (Graphical)",
+   "type": "Graph/Diagram-Based",
+   "marks": 2,
+   "marks_text": "2 Marks",
+   "source": "Sample Paper 2027 | Q. 25 (Section B)",
+   "text": "The feasible region of a linear programming problem is shown in the given figure:\n![figure](images/ch12-linear-programming/image_cbq031_ch12.png)\nWrite all the constraints on the decision variables involved\nFor Visually Impaired:\nFor a linear programming problem, the maximum value of an objective function $Z=3x+4y$ exists at the points $\\left( p,q \\right)$ and $\\left( 2p,\\frac{q}{2} \\right)$. Find the relation between $p$ and $q$.",
+   "options": [],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch12-linear-programming/image_cbq031_ch12.png"
+   ],
+   "parse": "ok"
+  }
+ ]
+}

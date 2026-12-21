@@ -227,4 +227,4 @@ For every subject:
 
 What the Maths teacher said, and what it means here:
 - "Solutions are all correct, but many things spoken were not written; every step of the solution should be written." **Every line of working is on the board**: each multiplication, each addition, each sign change, and the reason beside it ("internal division, so +"). Sir never does arithmetic only aloud.
-- "Glitch in the third question; the dashboard is not working properly." Most likely the "mark each line" ask in Vectors: it now shows a tick and a cross on every line. Use it only when the copy has 3 or 4 short lines.
+- "Otherwise quite good": the solutions and the way they are set out were judged correct. Keep them; add the missing lines.

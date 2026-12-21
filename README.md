@@ -1,53 +1,117 @@
-# Guided lesson videos from board questions (all subjects)
+# Guided lessons from board questions (CBSE Class 12, all subjects)
 
-Give it a board question with the teachers' model answer; it makes a guided lesson: "Sir" explains in Hinglish, a white board fills in with the student's exam copy, and the student answers small questions on the way. The lesson is data (`lesson.json`) played by one shared player; a recording of it is the video.
+Give this pipeline a board question with the teachers' model answer. It makes a **guided lesson**: "Sir" explains in
+Hinglish, a white board fills in with the student's exam copy, and the student answers a few small questions on the way.
+A lesson is data (`lesson.json`) played by one shared player; a video is a recording of it.
 
-Subjects: Physics, Chemistry, Maths, Biology, Accountancy, Business Studies, Economics, History, Geography, Political Science (CBSE Class 12). The folder is named `physics/` because it started there.
+Subjects: Physics, Chemistry, Maths, Biology, Accountancy, Business Studies, Economics, History, Geography, Political Science.
+
+## If you have just been given this repository
+
+Read these four, in this order. Half an hour, and you will know what to do.
+
+| # | File | What it tells you |
+|---|---|---|
+| 1 | `docs/teacher-review-2026-12.md` | What the subject teachers said about the first lessons (lengthy, boring, faults), **why** each thing happened, and what was changed |
+| 2 | `pipeline/rules/teacher-review.md` | The rules that came out of it ("rules version 2") and the checks that enforce them |
+| 3 | `data/sme-cbq/chapters/README.md` and `data/DATA-REQUIREMENTS.md` | The teachers' question bank lessons are made from, and what data the pipeline needs |
+| 4 | `docs/HOW-TO-MAKE-A-CHAPTER.md` | Step by step, with the prompts to type into Claude Code, to make the lessons of a chapter |
+
+Using Claude Code? Open this folder in it. `CLAUDE.md` gives Claude the working instructions, `.claude/agents/` the small
+specialised agents (analyst, planner, writer, examiner, reviewers) and `.claude/commands/` the slash commands.
+Then type: *"Read docs/HOW-TO-MAKE-A-CHAPTER.md and make the lessons for <subject> chapter <N>."*
+
+## Where things stand (21 December 2026)
+
+- **30 lessons** exist, 3 per subject, of different marks and formats.
+- **Subject teachers reviewed 24 of them** (8 subjects). Their verdict: the answers are correct, but the lessons were
+  too long for the marks, had too many questions in between, a flat tone, and several faults (a wrong guess labelled
+  "Correct!", Sir naming a different option letter than the screen, voice cut at the wrong place, tap spots that did
+  not work, steps spoken but not written, answers not point-wise, no way to go back).
+- **Everything they said is now a rule and a check.** All 30 lessons were reshaped to the new rules.
+- **The teachers' chapter-wise question bank** (8,273 questions, 129 chapters) is in `data/sme-cbq/chapters/`. Future
+  lessons are picked from it.
+
+History of the work is in the commits: the first commit is the state before the teachers' review.
+
+## Why the teachers found the lessons lengthy and boring, in one table
+
+The full analysis, comment by comment and subject by subject, is `docs/teacher-review-2026-12.md`.
+
+| What they said | Why it happened | What changed | Check that stops it coming back |
+|---|---|---|---|
+| Lengthy; too many questions in between | The old rule asked for 3 to 7 asks in every lesson. A 1-mark question got 3 asks and 2 minutes of voice | Length and asks follow the marks: 75 s and 1 or 2 asks for 1 mark, 300 s and 4 or 5 asks for 6 marks | `validate.py`: length budget (C6) |
+| Boring; lack of engagement | The student waited 32 to 96 s before doing anything; Sir talked up to 120 s at a stretch; every right answer was followed by a 14 s speech; half the asks were plain choices | First ask within 20 s; no talk over 45 s; praise in 6 s; every ask is a step that earns a mark; at most one ask in three is choose-one | `validate.py`: engagement gate (C11) |
+| Tone not engaging | One voice instruction for every line; long sentences | A direction for each kind of line (hook, question, praise, nudge, exam tip); sentences of 16 words at most; a Class 12 teacher's register | `validate.py` (C11), voice step |
+| Wrong answer but it shows "Correct!" | The player gave every closing line a green heading; a far-off guess was never told apart | Only a right answer gets "Correct!"; the student always makes the final tap | `test.js --wrong` (C1) |
+| Sir said option C, the screen showed A | The answer card re-worded and re-lettered the paper's options | A part that is an MCQ shows the paper's own options and letters | `validate.py`: option letters (C3) |
+| Voice glitch, audio cut, jumped ahead, word fumble | Clips were recorded five at a time and cut at the pauses; some cuts landed a sentence late. The check only warned | A sentence in the wrong clip, or a silence over 1.5 s, is an error; that clip is recorded again alone | `check_speech.py` (C2, C5) |
+| Tap not working; tap on figure confusing; "dashboard" not working | Tap spots were small and invisible; marking a copy needed a hidden second tap | Tap spots of 48 px with a marker; a tick and a cross on every line; the prompt names what to tap | `test.js` (C4) |
+| Steps spoken but not written; answers not point-wise | Lessons kept the board light | Every calculation Sir speaks is a written line; each part ends with its exam answer in points | `validate.py` (C7, C8) |
+| Over-simplifying caused confusion | Everyday wording replaced the book's terms | The book's term first, in the book's words | teacher sign-off (C12) |
+| It does not go back | The player could only repeat the current line | A previous-step control; part headings jump | `test.js` controls (C9) |
+
+Two rules make sure a new problem is caught early: **one lesson of a subject goes to its teacher before the rest are
+made** (`docs/teacher-review/review-form.md`), and **a teacher's fault report becomes a check in the same week.**
 
 ## The map
 
 ```
-data/        what comes in: the teachers' question bank (sme-cbq), the 19,468 past-year questions (pyq-bank), the picks
-subjects/    one folder per subject: how THAT subject's answers are written (settings, guide, checks, its own board blocks)
-pipeline/    what every subject shares: the 11 steps, the lesson player, the rules, the tools
-lessons/     one working folder per lesson: lessons/<subject>/<lesson id>/
-output/      finished videos and the pages published for review
+README.md  CLAUDE.md          start here; the instructions Claude Code reads
+docs/                         the teachers' review and analysis, the review form, how to make a chapter
+data/                         what comes in (start at data/README.md and data/DATA-REQUIREMENTS.md)
+  sme-cbq/chapters/           THE QUESTION BANK: 8,273 teachers' questions, 129 chapters, 10 subjects
+  sme-cbq/raw, pages/         the earlier bank the first 30 lessons came from
+  picks/                      the questions chosen for lessons, copied exactly from the bank
+  pyq-bank/                   19,468 past-year questions, parsed and marked by pattern
+  maps/                       country outlines, rivers, India's official boundary
+subjects/<subject>/           how THAT subject's answers are written: settings, guide (with its teacher's comments), checks, board blocks
+pipeline/                     what every subject shares
+  steps/stepNN_name/          the 11 steps; each folder has a README and its script
+  player/                     the lesson player: board, voice, asks
+  rules/                      the rules; teacher-review.md is the newest and wins
+  tools/                      importer of the question bank, NCERT look-up, maps, the review page
+  tests/                      silent lessons that exercise every ask and every board block
+lessons/<subject>/<id>/       one working folder per lesson: question, analysis, plan, lesson.json, voice, reviews
+reference-videos/             recordings of lessons, to see what a lesson is
+output/                       packaged lessons and the catalogue
 ```
-
-Open any of these and read its README first: `data/README.md`, `pipeline/rules/subjects.md`, `pipeline/steps/stepNN_name/README.md`.
 
 ## The 11 steps
 
 | Step | Folder in `pipeline/steps/` | What happens | By |
 |---|---|---|---|
-| 1 | `step01_intake` | questions are picked from the teachers' bank and get a lesson folder | script |
-| 2 | `step02_analyse` | the pattern, the full-marks answer line by line, the trap, the real mistakes | agent |
+| 1 | `step01_intake` | a question is picked from the teachers' bank and gets a lesson folder | script |
+| 2 | `step02_analyse` | the full-marks answer line by line, the trap, the real mistakes | agent |
 | 3 | `step03_plan` | scene by scene: what Sir says, what the board writes, where the student answers | agent |
 | 4 | `step04_write` | the lesson itself (`lesson.json`), figures included | agent |
-| 5 | `step05_validate` | rule checks: the shared ones and the subject's own | script |
-| 6 | `step06_voice` | Sir's voice for every line | script (Gemini TTS) |
+| 5 | `step05_validate` | rule checks, including the teachers' rules (length, option letters, written steps) | script |
+| 6 | `step06_voice` | Sir's voice for every line, and the check that every clip says exactly its words | script (Gemini TTS) |
 | 7 | `step07_build` | the playable page | script |
-| 8 | `step08_test` | the page plays itself at three screen sizes; every screen is photographed | script |
+| 8 | `step08_test` | the page plays itself at three screen sizes, right answers and wrong answers; every screen is photographed | script |
 | 9 | `step09_review` | an examiner, a content reviewer and a screen reviewer, none of whom wrote it | agents |
-| 10 | `step10_video` | the recording, measured and reviewed | script + agent |
+| 10 | `step10_video` | an optional recording, measured and reviewed | script + agent |
 | 11 | `step11_package` | the numbered output folder | script |
 
-Run the code steps for a lesson: `python3 pipeline/run.py <lesson id> --to test`.
-
-## What is shared and what is per subject
-
-| Shared (`pipeline/`) | Per subject (`subjects/<slug>/`) |
-|---|---|
-| the steps and their scripts | `profile.json`: the teacher persona for the voice, answer formats, length by marks, what never to write on screen |
-| the player: board, voice, asks, points, tables, maths markup (fractions, roots, integrals, matrices, vectors, reaction arrows) | `guide.md`: the nuances, pattern by pattern and chapter by chapter; every agent reads it |
-| the rules: exam-first copy, formats, variety, the lesson format | `checks.py`: rules only this subject has (an account must tally; a formula needs its subscripts) |
-| tools: NCERT text and figures, figure rendering | `blocks.js`: board blocks only this subject has (Accountancy: journal, account); `tools/` (Chemistry: structures from SMILES) |
+Run the code steps for a lesson: `python3 pipeline/run.py <lesson id> --to test`. Review comes before voice, so no voice
+is spent on words that will change.
 
 ## Set-up
 
-- python3, node (`npm install` in `pipeline/` once), Google Chrome, macOS.
-- Figure and PDF tools: `python3 -m venv pipeline/.venv && pipeline/.venv/bin/pip install rdkit pymupdf`.
-- Voice: a Gemini API key in `~/.config/physics-pipeline/gemini.key` (never in this folder).
-- NCERT look-up: the aws CLI, signed in (read only).
+- python3, node, Google Chrome, macOS. Then, once:
+  ```
+  cd pipeline && npm install && cd ..
+  python3 -m venv pipeline/.venv && pipeline/.venv/bin/pip install rdkit pymupdf
+  ```
+- Voice: your own Gemini API key in `~/.config/physics-pipeline/gemini.key` (a file on your computer, **never** in this repository).
+- NCERT look-up: the aws CLI, signed in to the company account (read only). Optional.
+- Not in the repository, made again by the pipeline: `node_modules`, the Python environment, test screenshots, recordings, built pages (`.gitignore`).
 
-`CLAUDE.md` holds the full working instructions for Claude.
+## Rules for working here
+
+- No key or token in any file, commit or chat. No personal details in files sent to outside services.
+- Never change a teacher's question or model answer silently. Never invent an exam year or source.
+- The agent that wrote a lesson never reviews it.
+- `pipeline/player/` and `subjects/` are shared: never changed to fix one lesson.
+- On screen everything is English; Sir speaks Hinglish with everyday English words. No timers; the player never answers for the student.
+- The question bank and the lessons belong to the company. This repository is private.

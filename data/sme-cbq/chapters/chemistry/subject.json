@@ -1,0 +1,313 @@
+{
+ "subject": "Chemistry",
+ "slug": "chemistry",
+ "code": "chem",
+ "chapters": 10,
+ "questions": 1408,
+ "with_answer": 1333,
+ "with_picture": 13,
+ "to_check": 0,
+ "figure_missing": 170,
+ "question_is_summary": false,
+ "source_files": 1,
+ "other_files": [
+  {
+   "file": "source/Chemistry_G12_Vol1_2023.pdf",
+   "bytes": 3595320,
+   "what": "reference file from the teachers (not split into questions)"
+  }
+ ],
+ "problems": [],
+ "chapter_list": [
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 1,
+   "chapter": "Solutions",
+   "file": "ch01-solutions.md",
+   "data": "ch01-solutions.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 147,
+   "question_is_summary": false,
+   "with_answer": 139,
+   "with_picture": 2,
+   "figure_missing": 5,
+   "to_check": 0,
+   "by_marks": {
+    "1": 66,
+    "2": 27,
+    "3": 30,
+    "4": 10,
+    "5": 14
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 111,
+    "CBSE-labelled competency-focused": 28,
+    "(no type)": 8
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 2,
+   "chapter": "Electrochemistry",
+   "file": "ch02-electrochemistry.md",
+   "data": "ch02-electrochemistry.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 148,
+   "question_is_summary": false,
+   "with_answer": 137,
+   "with_picture": 2,
+   "figure_missing": 14,
+   "to_check": 0,
+   "by_marks": {
+    "1": 49,
+    "2": 30,
+    "3": 31,
+    "4": 7,
+    "5": 31
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 104,
+    "CBSE-labelled competency-focused": 33,
+    "(no type)": 11
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 3,
+   "chapter": "Chemical Kinetics",
+   "file": "ch03-chemical-kinetics.md",
+   "data": "ch03-chemical-kinetics.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 189,
+   "question_is_summary": false,
+   "with_answer": 179,
+   "with_picture": 1,
+   "figure_missing": 30,
+   "to_check": 0,
+   "by_marks": {
+    "1": 78,
+    "2": 48,
+    "3": 47,
+    "4": 6,
+    "5": 10
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 149,
+    "CBSE-labelled competency-focused": 30,
+    "(no type)": 10
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 4,
+   "chapter": "The d- and f-Block Elements",
+   "file": "ch04-the-d-and-f-block-elements.md",
+   "data": "ch04-the-d-and-f-block-elements.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 119,
+   "question_is_summary": false,
+   "with_answer": 112,
+   "with_picture": 1,
+   "figure_missing": 11,
+   "to_check": 0,
+   "by_marks": {
+    "1": 58,
+    "2": 13,
+    "3": 15,
+    "4": 5,
+    "5": 28
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 83,
+    "CBSE-labelled competency-focused": 29,
+    "(no type)": 7
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 5,
+   "chapter": "Coordination Compounds",
+   "file": "ch05-coordination-compounds.md",
+   "data": "ch05-coordination-compounds.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 140,
+   "question_is_summary": false,
+   "with_answer": 134,
+   "with_picture": 0,
+   "figure_missing": 1,
+   "to_check": 0,
+   "by_marks": {
+    "1": 59,
+    "2": 19,
+    "3": 41,
+    "4": 15,
+    "5": 6
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 112,
+    "CBSE-labelled competency-focused": 22,
+    "(no type)": 6
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 6,
+   "chapter": "Haloalkanes and Haloarenes",
+   "file": "ch06-haloalkanes-and-haloarenes.md",
+   "data": "ch06-haloalkanes-and-haloarenes.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 129,
+   "question_is_summary": false,
+   "with_answer": 121,
+   "with_picture": 3,
+   "figure_missing": 38,
+   "to_check": 0,
+   "by_marks": {
+    "1": 61,
+    "2": 28,
+    "3": 34,
+    "4": 5,
+    "5": 1
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 94,
+    "CBSE-labelled competency-focused": 27,
+    "(no type)": 8
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 7,
+   "chapter": "Alcohols, Phenols and Ethers",
+   "file": "ch07-alcohols-phenols-and-ethers.md",
+   "data": "ch07-alcohols-phenols-and-ethers.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 126,
+   "question_is_summary": false,
+   "with_answer": 126,
+   "with_picture": 0,
+   "figure_missing": 1,
+   "to_check": 0,
+   "by_marks": {
+    "1": 87,
+    "2": 7,
+    "3": 13,
+    "4": 13,
+    "5": 6
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 93,
+    "CBSE-labelled competency-focused": 26,
+    "CBSE Sample Paper (competency-focused)": 7
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 8,
+   "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+   "file": "ch08-aldehydes-ketones-and-carboxylic-acids.md",
+   "data": "ch08-aldehydes-ketones-and-carboxylic-acids.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 139,
+   "question_is_summary": false,
+   "with_answer": 130,
+   "with_picture": 1,
+   "figure_missing": 23,
+   "to_check": 0,
+   "by_marks": {
+    "1": 50,
+    "2": 18,
+    "3": 25,
+    "4": 6,
+    "5": 40
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 106,
+    "CBSE-labelled competency-focused": 24,
+    "(no type)": 9
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 9,
+   "chapter": "Amines",
+   "file": "ch09-amines.md",
+   "data": "ch09-amines.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 176,
+   "question_is_summary": false,
+   "with_answer": 167,
+   "with_picture": 1,
+   "figure_missing": 28,
+   "to_check": 0,
+   "by_marks": {
+    "1": 107,
+    "2": 13,
+    "3": 31,
+    "4": 10,
+    "5": 15
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 127,
+    "CBSE-labelled competency-focused": 40,
+    "(no type)": 9
+   }
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "class": 12,
+   "chapter_n": 10,
+   "chapter": "Biomolecules",
+   "file": "ch10-biomolecules.md",
+   "data": "ch10-biomolecules.json",
+   "source_file": "source/CBQ Questions Chemistry.docx",
+   "layout": "table",
+   "questions": 95,
+   "question_is_summary": false,
+   "with_answer": 88,
+   "with_picture": 2,
+   "figure_missing": 19,
+   "to_check": 0,
+   "by_marks": {
+    "1": 49,
+    "2": 12,
+    "3": 7,
+    "4": 25,
+    "5": 2
+   },
+   "by_type": {
+    "Classified CBQ (CBSE assessment framework)": 64,
+    "CBSE-labelled competency-focused": 24,
+    "(no type)": 7
+   }
+  }
+ ]
+}

@@ -33,7 +33,7 @@ Each step has a folder `pipeline/steps/stepNN_name/` with its guide (`README.md`
 
 ## Running a batch
 
-1. **Pick and intake.** Questions come from the teachers' bank `data/sme-cbq/` (competency-based questions with model answers). A picks file `data/picks/<subject>.json` copies them exactly; `python3 pipeline/steps/step01_intake/pick.py --make data/picks/<subject>.json` creates the lesson folders. To choose by pattern or marks, `pick.py --patterns <subject>` and `pick.py --subject … --pattern … --marks …` show what the 19,468 past-year questions in `data/pyq-bank/` contain. (A pasted batch still works: save it in `data/input/` and run `intake.py`.)
+1. **Pick and intake.** Questions come from the teachers' bank: the chapter-wise bank `data/sme-cbq/chapters/` (8,273 questions; read its `README.md` for what each subject's data holds: `pick.py --bank <subject> --chapter N`, `--show <id>`, `--draft <id>`, then `--make data/picks/chapters/<subject>.json`) and the earlier bank `data/sme-cbq/` (competency-based questions with model answers). A picks file `data/picks/<subject>.json` copies them exactly; `python3 pipeline/steps/step01_intake/pick.py --make data/picks/<subject>.json` creates the lesson folders. To choose by pattern or marks, `pick.py --patterns <subject>` and `pick.py --subject … --pattern … --marks …` show what the 19,468 past-year questions in `data/pyq-bank/` contain. (A pasted batch still works: save it in `data/input/` and run `intake.py`.)
 2. **Analyse.** One `pyq-analyst` per question, all in parallel. The teachers' model answer is the answer of record; the analyst re-verifies it. Stop any question the analyst flags as wrong or ambiguous, and tell the user.
 3. **Plan.** `lesson-planner` for each lesson.
    - First run `python3 pipeline/steps/step03_plan/variety.py` to refresh the ledger `lessons/VARIETY.md`; every planner reads it.
@@ -130,7 +130,8 @@ physics/                     (the project root; all subjects)
   CLAUDE.md  README.md
   docs/                      the teachers' review (what they said, causes, fixes, checks), the review form, how to make a chapter
   data/                      everything that comes in
-    sme-cbq/<subject>/       the teachers' competency-based questions with model answers (source files, page images, text)
+    sme-cbq/chapters/        THE QUESTION BANK (final data, 21 Dec 2026): 8,273 teachers' CBQs, 129 chapters, 10 subjects; per subject: source/, chNN-*.md, chNN-*.json, images/. Start at its README.md and INDEX.md
+    sme-cbq/raw, pages/      the earlier bank the first 30 lessons were made from (source files, page images, text)
     pyq-bank/                19,468 past-year questions, parsed and marked by pattern (patterns.json, out/<subject>.json)
     picks/<subject>.json     the questions chosen for lessons, copied exactly from the teachers' bank
     input/                   pasted question batches (format: data/input/README.md)

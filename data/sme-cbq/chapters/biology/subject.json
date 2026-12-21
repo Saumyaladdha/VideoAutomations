@@ -1,0 +1,394 @@
+{
+ "subject": "Biology",
+ "slug": "biology",
+ "code": "bio",
+ "chapters": 13,
+ "questions": 1247,
+ "with_answer": 1247,
+ "with_picture": 276,
+ "to_check": 10,
+ "figure_missing": 0,
+ "question_is_summary": false,
+ "source_files": 13,
+ "other_files": [],
+ "problems": [],
+ "chapter_list": [
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 1,
+   "chapter": "Sexual Reproduction in Flowering Plants",
+   "file": "ch01-sexual-reproduction-in-flowering-plants.md",
+   "data": "ch01-sexual-reproduction-in-flowering-plants.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch01_Sexual_Reproduction_in_Flowering_Plants.docx",
+   "layout": "table",
+   "questions": 106,
+   "question_is_summary": false,
+   "with_answer": 106,
+   "with_picture": 22,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 60,
+    "2": 18,
+    "3": 17,
+    "4": 2,
+    "5": 9
+   },
+   "by_type": {
+    "Applied": 88,
+    "A-R": 15,
+    "Case-based": 3
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 2,
+   "chapter": "Human Reproduction",
+   "file": "ch02-human-reproduction.md",
+   "data": "ch02-human-reproduction.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch02_Human_Reproduction.docx",
+   "layout": "table",
+   "questions": 99,
+   "question_is_summary": false,
+   "with_answer": 99,
+   "with_picture": 30,
+   "figure_missing": 0,
+   "to_check": 2,
+   "by_marks": {
+    "1": 44,
+    "2": 21,
+    "3": 17,
+    "4": 4,
+    "5": 13
+   },
+   "by_type": {
+    "Applied": 90,
+    "A-R": 5,
+    "Case-based": 4
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 3,
+   "chapter": "Reproductive Health",
+   "file": "ch03-reproductive-health.md",
+   "data": "ch03-reproductive-health.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch03_Reproductive_Health.docx",
+   "layout": "table",
+   "questions": 46,
+   "question_is_summary": false,
+   "with_answer": 46,
+   "with_picture": 7,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 21,
+    "2": 10,
+    "3": 8,
+    "4": 1,
+    "5": 6
+   },
+   "by_type": {
+    "Applied": 39,
+    "A-R": 6,
+    "Case-based": 1
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 4,
+   "chapter": "Principles of Inheritance and Variation",
+   "file": "ch04-principles-of-inheritance-and-variation.md",
+   "data": "ch04-principles-of-inheritance-and-variation.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch04_Principles_of_Inheritance_and_Variation.docx",
+   "layout": "table",
+   "questions": 166,
+   "question_is_summary": false,
+   "with_answer": 166,
+   "with_picture": 39,
+   "figure_missing": 0,
+   "to_check": 3,
+   "by_marks": {
+    "1": 87,
+    "2": 27,
+    "3": 28,
+    "4": 5,
+    "5": 19
+   },
+   "by_type": {
+    "Applied": 144,
+    "A-R": 17,
+    "Case-based": 5
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 5,
+   "chapter": "Molecular Basis of Inheritance",
+   "file": "ch05-molecular-basis-of-inheritance.md",
+   "data": "ch05-molecular-basis-of-inheritance.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch05_Molecular_Basis_of_Inheritance.docx",
+   "layout": "table",
+   "questions": 155,
+   "question_is_summary": false,
+   "with_answer": 155,
+   "with_picture": 44,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 86,
+    "2": 19,
+    "3": 21,
+    "4": 7,
+    "5": 22
+   },
+   "by_type": {
+    "Applied": 132,
+    "A-R": 17,
+    "Case-based": 6
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 6,
+   "chapter": "Evolution",
+   "file": "ch06-evolution.md",
+   "data": "ch06-evolution.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch06_Evolution.docx",
+   "layout": "table",
+   "questions": 91,
+   "question_is_summary": false,
+   "with_answer": 91,
+   "with_picture": 16,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 43,
+    "2": 17,
+    "3": 19,
+    "4": 3,
+    "5": 9
+   },
+   "by_type": {
+    "Applied": 78,
+    "A-R": 10,
+    "Case-based": 3
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 7,
+   "chapter": "Human Health and Disease",
+   "file": "ch07-human-health-and-disease.md",
+   "data": "ch07-human-health-and-disease.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch07_Human_Health_and_Disease.docx",
+   "layout": "table",
+   "questions": 128,
+   "question_is_summary": false,
+   "with_answer": 128,
+   "with_picture": 15,
+   "figure_missing": 0,
+   "to_check": 1,
+   "by_marks": {
+    "1": 50,
+    "2": 33,
+    "3": 24,
+    "4": 12,
+    "5": 9
+   },
+   "by_type": {
+    "Applied": 100,
+    "A-R": 16,
+    "Case-based": 12
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 8,
+   "chapter": "Microbes in Human Welfare",
+   "file": "ch08-microbes-in-human-welfare.md",
+   "data": "ch08-microbes-in-human-welfare.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch08_Microbes_in_Human_Welfare.docx",
+   "layout": "table",
+   "questions": 85,
+   "question_is_summary": false,
+   "with_answer": 85,
+   "with_picture": 9,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 33,
+    "2": 24,
+    "3": 20,
+    "4": 2,
+    "5": 6
+   },
+   "by_type": {
+    "Applied": 72,
+    "A-R": 12,
+    "Case-based": 1
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 9,
+   "chapter": "Biotechnology: Principles and Processes",
+   "file": "ch09-biotechnology-principles-and-processes.md",
+   "data": "ch09-biotechnology-principles-and-processes.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch09_Biotechnology_Principles_and_Processes.docx",
+   "layout": "table",
+   "questions": 108,
+   "question_is_summary": false,
+   "with_answer": 108,
+   "with_picture": 29,
+   "figure_missing": 0,
+   "to_check": 1,
+   "by_marks": {
+    "1": 50,
+    "2": 25,
+    "3": 16,
+    "4": 5,
+    "5": 12
+   },
+   "by_type": {
+    "Applied": 82,
+    "A-R": 18,
+    "Case-based": 8
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 10,
+   "chapter": "Biotechnology and Its Applications",
+   "file": "ch10-biotechnology-and-its-applications.md",
+   "data": "ch10-biotechnology-and-its-applications.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch10_Biotechnology_and_its_Applications.docx",
+   "layout": "table",
+   "questions": 74,
+   "question_is_summary": false,
+   "with_answer": 74,
+   "with_picture": 13,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 33,
+    "2": 15,
+    "3": 11,
+    "4": 1,
+    "5": 14
+   },
+   "by_type": {
+    "Applied": 53,
+    "A-R": 15,
+    "Case-based": 6
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 11,
+   "chapter": "Organisms and Populations",
+   "file": "ch11-organisms-and-populations.md",
+   "data": "ch11-organisms-and-populations.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch11_Organisms_and_Populations.docx",
+   "layout": "table",
+   "questions": 73,
+   "question_is_summary": false,
+   "with_answer": 73,
+   "with_picture": 25,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 23,
+    "2": 29,
+    "3": 12,
+    "4": 6,
+    "5": 3
+   },
+   "by_type": {
+    "Applied": 57,
+    "A-R": 10,
+    "Case-based": 6
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 12,
+   "chapter": "Ecosystem",
+   "file": "ch12-ecosystem.md",
+   "data": "ch12-ecosystem.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch12_Ecosystem.docx",
+   "layout": "table",
+   "questions": 55,
+   "question_is_summary": false,
+   "with_answer": 55,
+   "with_picture": 12,
+   "figure_missing": 0,
+   "to_check": 3,
+   "by_marks": {
+    "1": 29,
+    "2": 19,
+    "3": 5,
+    "4": 1,
+    "5": 1
+   },
+   "by_type": {
+    "Applied": 45,
+    "A-R": 9,
+    "Case-based": 1
+   }
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "class": 12,
+   "chapter_n": 13,
+   "chapter": "Biodiversity and Conservation",
+   "file": "ch13-biodiversity-and-conservation.md",
+   "data": "ch13-biodiversity-and-conservation.json",
+   "source_file": "source/CBSE_12_Biology_CBQ_Ch13_Biodiversity_and_Conservation.docx",
+   "layout": "table",
+   "questions": 61,
+   "question_is_summary": false,
+   "with_answer": 61,
+   "with_picture": 15,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 18,
+    "2": 16,
+    "3": 21,
+    "4": 3,
+    "5": 3
+   },
+   "by_type": {
+    "Applied": 51,
+    "A-R": 7,
+    "Case-based": 3
+   }
+  }
+ ]
+}

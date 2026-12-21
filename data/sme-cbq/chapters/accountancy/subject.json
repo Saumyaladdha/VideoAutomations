@@ -1,0 +1,268 @@
+{
+ "subject": "Accountancy",
+ "slug": "accountancy",
+ "code": "acc",
+ "chapters": 10,
+ "questions": 506,
+ "with_answer": 506,
+ "with_picture": 0,
+ "to_check": 0,
+ "figure_missing": 0,
+ "question_is_summary": true,
+ "source_files": 10,
+ "other_files": [],
+ "problems": [],
+ "chapter_list": [
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 1,
+   "chapter": "Accounting for Partnership: Basic Concepts",
+   "file": "ch01-accounting-for-partnership-basic-concepts.md",
+   "data": "ch01-accounting-for-partnership-basic-concepts.json",
+   "source_file": "source/Ch 01 - Accounting for Partnership- Basic Concepts - CBQ.docx",
+   "layout": "table",
+   "questions": 112,
+   "question_is_summary": true,
+   "with_answer": 112,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 89,
+    "3": 20,
+    "4": 3
+   },
+   "by_type": {
+    "Applied": 91,
+    "Case-based": 18,
+    "A-R": 3
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 2,
+   "chapter": "Change in Profit Sharing Ratio and Goodwill",
+   "file": "ch02-change-in-profit-sharing-ratio-and-goodwill.md",
+   "data": "ch02-change-in-profit-sharing-ratio-and-goodwill.json",
+   "source_file": "source/Ch 02 - Change in Profit Sharing Ratio and Goodwill - CBQ.docx",
+   "layout": "table",
+   "questions": 61,
+   "question_is_summary": true,
+   "with_answer": 61,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 41,
+    "3": 20
+   },
+   "by_type": {
+    "Applied": 61
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 3,
+   "chapter": "Admission of a Partner",
+   "file": "ch03-admission-of-a-partner.md",
+   "data": "ch03-admission-of-a-partner.json",
+   "source_file": "source/Ch 03 - Admission of a Partner - CBQ.docx",
+   "layout": "table",
+   "questions": 67,
+   "question_is_summary": true,
+   "with_answer": 67,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 60,
+    "3": 7
+   },
+   "by_type": {
+    "Applied": 67
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 4,
+   "chapter": "Retirement and Death of a Partner",
+   "file": "ch04-retirement-and-death-of-a-partner.md",
+   "data": "ch04-retirement-and-death-of-a-partner.json",
+   "source_file": "source/Ch 04 - Retirement and Death of a Partner - CBQ.docx",
+   "layout": "table",
+   "questions": 53,
+   "question_is_summary": true,
+   "with_answer": 53,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 39,
+    "2": 1,
+    "3": 11,
+    "4": 2
+   },
+   "by_type": {
+    "Applied": 52,
+    "Case-based": 1
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 5,
+   "chapter": "Dissolution of Partnership Firm",
+   "file": "ch05-dissolution-of-partnership-firm.md",
+   "data": "ch05-dissolution-of-partnership-firm.json",
+   "source_file": "source/Ch 05 - Dissolution of Partnership Firm - CBQ.docx",
+   "layout": "table",
+   "questions": 27,
+   "question_is_summary": true,
+   "with_answer": 27,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 25,
+    "3": 2
+   },
+   "by_type": {
+    "Applied": 27
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 6,
+   "chapter": "Accounting for Share Capital",
+   "file": "ch06-accounting-for-share-capital.md",
+   "data": "ch06-accounting-for-share-capital.json",
+   "source_file": "source/Ch 06 - Accounting for Share Capital - CBQ.docx",
+   "layout": "table",
+   "questions": 70,
+   "question_is_summary": true,
+   "with_answer": 70,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 50,
+    "4": 1,
+    "6": 19
+   },
+   "by_type": {
+    "Applied": 51,
+    "Case-based": 18,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 7,
+   "chapter": "Issue of Debentures",
+   "file": "ch07-issue-of-debentures.md",
+   "data": "ch07-issue-of-debentures.json",
+   "source_file": "source/Ch 07 - Issue of Debentures - CBQ.docx",
+   "layout": "table",
+   "questions": 50,
+   "question_is_summary": true,
+   "with_answer": 50,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 50
+   },
+   "by_type": {
+    "Applied": 47,
+    "Case-based": 3
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 8,
+   "chapter": "Financial Statements of a Company and their Analysis",
+   "file": "ch08-financial-statements-of-a-company-and-their-analysis.md",
+   "data": "ch08-financial-statements-of-a-company-and-their-analysis.json",
+   "source_file": "source/Ch 08 - Financial Statements of a Company and their Analysis - CBQ.docx",
+   "layout": "table",
+   "questions": 4,
+   "question_is_summary": true,
+   "with_answer": 4,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 2,
+    "3": 2
+   },
+   "by_type": {
+    "Applied": 4
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 9,
+   "chapter": "Accounting Ratios",
+   "file": "ch09-accounting-ratios.md",
+   "data": "ch09-accounting-ratios.json",
+   "source_file": "source/Ch 09 - Accounting Ratios - CBQ.docx",
+   "layout": "table",
+   "questions": 41,
+   "question_is_summary": true,
+   "with_answer": 41,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 27,
+    "3": 1,
+    "4": 13
+   },
+   "by_type": {
+    "Applied": 40,
+    "A-R": 1
+   }
+  },
+  {
+   "subject": "Accountancy",
+   "slug": "accountancy",
+   "class": 12,
+   "chapter_n": 10,
+   "chapter": "Cash Flow Statement",
+   "file": "ch10-cash-flow-statement.md",
+   "data": "ch10-cash-flow-statement.json",
+   "source_file": "source/Ch 10 - Cash Flow Statement - CBQ.docx",
+   "layout": "table",
+   "questions": 21,
+   "question_is_summary": true,
+   "with_answer": 21,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 21
+   },
+   "by_type": {
+    "Applied": 13,
+    "Statement I/II": 8
+   }
+  }
+ ]
+}

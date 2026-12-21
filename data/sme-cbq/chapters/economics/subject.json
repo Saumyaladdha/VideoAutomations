@@ -1,0 +1,395 @@
+{
+ "subject": "Economics",
+ "slug": "economics",
+ "code": "eco",
+ "chapters": 13,
+ "questions": 537,
+ "with_answer": 537,
+ "with_picture": 0,
+ "to_check": 0,
+ "figure_missing": 0,
+ "question_is_summary": true,
+ "source_files": 13,
+ "other_files": [],
+ "problems": [],
+ "chapter_list": [
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 1,
+   "chapter": "National Income and Related Aggregates",
+   "file": "ch01-national-income-and-related-aggregates.md",
+   "data": "ch01-national-income-and-related-aggregates.json",
+   "source_file": "source/Ch 01 - National Income and Related Aggregates - CBQ.docx",
+   "layout": "table",
+   "questions": 83,
+   "question_is_summary": true,
+   "with_answer": 83,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 17,
+    "3": 34,
+    "4": 6,
+    "5": 9,
+    "6": 17
+   },
+   "by_type": {
+    "Applied": 75,
+    "Case-based": 4,
+    "Statement I/II": 2,
+    "A-R": 2
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 2,
+   "chapter": "Money and Banking",
+   "file": "ch02-money-and-banking.md",
+   "data": "ch02-money-and-banking.json",
+   "source_file": "source/Ch 02 - Money and Banking - CBQ.docx",
+   "layout": "table",
+   "questions": 48,
+   "question_is_summary": true,
+   "with_answer": 48,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 23,
+    "3": 5,
+    "4": 17,
+    "6": 3
+   },
+   "by_type": {
+    "Applied": 35,
+    "Case-based": 8,
+    "Statement I/II": 3,
+    "A-R": 2
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 3,
+   "chapter": "Determination of Income and Employment",
+   "file": "ch03-determination-of-income-and-employment.md",
+   "data": "ch03-determination-of-income-and-employment.json",
+   "source_file": "source/Ch 03 - Determination of Income and Employment - CBQ.docx",
+   "layout": "table",
+   "questions": 100,
+   "question_is_summary": true,
+   "with_answer": 100,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 45,
+    "2": 6,
+    "3": 4,
+    "4": 34,
+    "5": 1,
+    "6": 10
+   },
+   "by_type": {
+    "Applied": 81,
+    "A-R": 9,
+    "Statement I/II": 7,
+    "Case-based": 3
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 4,
+   "chapter": "Government Budget and the Economy",
+   "file": "ch04-government-budget-and-the-economy.md",
+   "data": "ch04-government-budget-and-the-economy.json",
+   "source_file": "source/Ch 04 - Government Budget and the Economy - CBQ.docx",
+   "layout": "table",
+   "questions": 39,
+   "question_is_summary": true,
+   "with_answer": 39,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 16,
+    "3": 7,
+    "4": 5,
+    "6": 11
+   },
+   "by_type": {
+    "Applied": 29,
+    "Case-based": 4,
+    "A-R": 4,
+    "Statement I/II": 2
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 5,
+   "chapter": "Balance of Payments and Foreign Exchange",
+   "file": "ch05-balance-of-payments-and-foreign-exchange.md",
+   "data": "ch05-balance-of-payments-and-foreign-exchange.json",
+   "source_file": "source/Ch 05 - Balance of Payments and Foreign Exchange - CBQ.docx",
+   "layout": "table",
+   "questions": 55,
+   "question_is_summary": true,
+   "with_answer": 55,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 38,
+    "3": 13,
+    "4": 3,
+    "6": 1
+   },
+   "by_type": {
+    "Applied": 39,
+    "A-R": 9,
+    "Statement I/II": 6,
+    "Case-based": 1
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 6,
+   "chapter": "Indian Economy on the Eve of Independence",
+   "file": "ch06-indian-economy-on-the-eve-of-independence.md",
+   "data": "ch06-indian-economy-on-the-eve-of-independence.json",
+   "source_file": "source/Ch 06 - Indian Economy on the Eve of Independence - CBQ.docx",
+   "layout": "table",
+   "questions": 19,
+   "question_is_summary": true,
+   "with_answer": 19,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 6,
+    "3": 7,
+    "4": 3,
+    "6": 3
+   },
+   "by_type": {
+    "Applied": 13,
+    "A-R": 4,
+    "Statement I/II": 2
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 7,
+   "chapter": "Indian Economy 1950-1990",
+   "file": "ch07-indian-economy-1950-1990.md",
+   "data": "ch07-indian-economy-1950-1990.json",
+   "source_file": "source/Ch 07 - Indian Economy 1950-1990 - CBQ.docx",
+   "layout": "table",
+   "questions": 24,
+   "question_is_summary": true,
+   "with_answer": 24,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 6,
+    "3": 6,
+    "4": 2,
+    "6": 10
+   },
+   "by_type": {
+    "Applied": 16,
+    "A-R": 5,
+    "Case-based": 3
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 8,
+   "chapter": "Liberalisation, Privatisation and Globalisation",
+   "file": "ch08-liberalisation-privatisation-and-globalisation.md",
+   "data": "ch08-liberalisation-privatisation-and-globalisation.json",
+   "source_file": "source/Ch 08 - Liberalisation, Privatisation and Globalisation - CBQ.docx",
+   "layout": "table",
+   "questions": 22,
+   "question_is_summary": true,
+   "with_answer": 22,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 6,
+    "3": 5,
+    "4": 2,
+    "6": 9
+   },
+   "by_type": {
+    "Applied": 16,
+    "Case-based": 4,
+    "A-R": 2
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 9,
+   "chapter": "Human Capital Formation",
+   "file": "ch09-human-capital-formation.md",
+   "data": "ch09-human-capital-formation.json",
+   "source_file": "source/Ch 09 - Human Capital Formation - CBQ.docx",
+   "layout": "table",
+   "questions": 21,
+   "question_is_summary": true,
+   "with_answer": 21,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 8,
+    "2": 1,
+    "3": 4,
+    "4": 6,
+    "6": 2
+   },
+   "by_type": {
+    "Applied": 12,
+    "A-R": 7,
+    "Case-based": 2
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 10,
+   "chapter": "Rural Development",
+   "file": "ch10-rural-development.md",
+   "data": "ch10-rural-development.json",
+   "source_file": "source/Ch 10 - Rural Development - CBQ.docx",
+   "layout": "table",
+   "questions": 28,
+   "question_is_summary": true,
+   "with_answer": 28,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 7,
+    "3": 7,
+    "4": 9,
+    "6": 5
+   },
+   "by_type": {
+    "Applied": 18,
+    "Case-based": 5,
+    "A-R": 4,
+    "Statement I/II": 1
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 11,
+   "chapter": "Employment",
+   "file": "ch11-employment.md",
+   "data": "ch11-employment.json",
+   "source_file": "source/Ch 11 - Employment - CBQ.docx",
+   "layout": "table",
+   "questions": 37,
+   "question_is_summary": true,
+   "with_answer": 37,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 13,
+    "2": 2,
+    "3": 9,
+    "4": 10,
+    "6": 3
+   },
+   "by_type": {
+    "Applied": 29,
+    "A-R": 4,
+    "Case-based": 3,
+    "Statement I/II": 1
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 12,
+   "chapter": "Environment and Sustainable Development",
+   "file": "ch12-environment-and-sustainable-development.md",
+   "data": "ch12-environment-and-sustainable-development.json",
+   "source_file": "source/Ch 12 - Environment and Sustainable Development - CBQ.docx",
+   "layout": "table",
+   "questions": 25,
+   "question_is_summary": true,
+   "with_answer": 25,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 2,
+    "2": 1,
+    "3": 6,
+    "4": 5,
+    "5": 2,
+    "6": 9
+   },
+   "by_type": {
+    "Applied": 14,
+    "Case-based": 11
+   }
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "class": 12,
+   "chapter_n": 13,
+   "chapter": "Comparative Development Experiences of India and its Neighbours",
+   "file": "ch13-comparative-development-experiences-of-india-and-its-nei.md",
+   "data": "ch13-comparative-development-experiences-of-india-and-its-nei.json",
+   "source_file": "source/Ch 13 - Comparative Development Experiences of India and its Neighbours - CBQ.docx",
+   "layout": "table",
+   "questions": 36,
+   "question_is_summary": true,
+   "with_answer": 36,
+   "with_picture": 0,
+   "figure_missing": 0,
+   "to_check": 0,
+   "by_marks": {
+    "1": 12,
+    "2": 1,
+    "3": 7,
+    "4": 16
+   },
+   "by_type": {
+    "Applied": 25,
+    "A-R": 7,
+    "Statement I/II": 3,
+    "Case-based": 1
+   }
+  }
+ ]
+}

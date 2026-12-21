@@ -1,0 +1,554 @@
+{
+ "subject": "Maths",
+ "slug": "maths",
+ "class": 12,
+ "chapter_n": 2,
+ "chapter": "Inverse Trigonometric Functions",
+ "file": "ch02-inverse-trigonometric-functions.md",
+ "data": "ch02-inverse-trigonometric-functions.json",
+ "source_file": "source/Ch 02 Inverse Trigonometric Functions - CBQ Bank.docx",
+ "layout": "maths",
+ "question_count": 19,
+ "question_is_summary": false,
+ "with_answer": 0,
+ "with_picture": 12,
+ "figure_missing": 0,
+ "to_check": 0,
+ "by_marks": {
+  "1": 18,
+  "4": 1
+ },
+ "by_type": {
+  "Graph/Diagram-Based": 11,
+  "Assertion-Reason": 6,
+  "Competency-Based Mcq": 1,
+  "Case Study": 1
+ },
+ "notes": [
+  "CBSE CLASS 12 MATHEMATICS — COMPETENCY-BASED QUESTIONS"
+ ],
+ "questions": [
+  {
+   "id": "math-ch02-q001",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 1,
+   "number_in_file": "001",
+   "label": "CBQ-001 [ASSERTION-REASON]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2023 | Set 65/1/1, Set 65/1/3",
+   "text": "Assertion (A) : The range of the function $f\\left( x \\right)=2{sin}^{-1}x+\\frac{3π}{2}$, where $x∈[-1,1]$, is $\\left[ \\frac{π}{2},\\frac{5π}{2} \\right]$.\nReason (R) : The range of the principal value branch of ${sin}^{-1}\\left( x \\right)$ is $[0,π]$.\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true and Reason (R) is false.\n(D) Assertion (A) is false and Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true and Reason (R) is false.",
+    "(D) Assertion (A) is false and Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q002",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 2,
+   "number_in_file": "002",
+   "label": "CBQ-002 [ASSERTION-REASON]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2023 | Set 65/2/1, Set 65/2/2, Set 65/2/3",
+   "text": "Assertion (A) : Maximum value of ${\\left( {cos}^{-1}x \\right)}^{2}$ is ${π}^{2}$.\nReason (R) : Range of the principal value branch of ${cos}^{-1}x$ is $\\left[ \\frac{-π}{2},\\frac{π}{2} \\right]$.\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n(C) (A) is true, but (R) is false.\n(D) (A) is false, but (R) is true.",
+   "options": [
+    "(A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(C) (A) is true, but (R) is false.",
+    "(D) (A) is false, but (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q003",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 3,
+   "number_in_file": "003",
+   "label": "CBQ-003 [ASSERTION-REASON]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2023 | Set 65/3/1, Set 65/3/2, Set 65/3/3",
+   "text": "Assertion (A) : Range of $\\left[ {sin}^{-1}x+2{cos}^{-1}x \\right]$ is $[0,π]$.\nReason (R) : Principal value branch of ${sin}^{-1}x$ has range $\\left[ -\\frac{π}{2},\\frac{π}{2} \\right]$.\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true and Reason (R) is false.\n(D) Assertion (A) is false and Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true and Reason (R) is false.",
+    "(D) Assertion (A) is false and Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q004",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 4,
+   "number_in_file": "004",
+   "label": "CBQ-004 [ASSERTION-REASON]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2023 | Set 65/4/1, Set 65/4/2, Set 65/4/3",
+   "text": "Assertion (A) : All trigonometric functions have their inverses over their respective domains.\nReason (R) : The inverse of ${tan}^{-1}x$ exists for some $x∈R$.\n(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true and Reason (R) is false.\n(D) Assertion (A) is false and Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true and Reason (R) is false.",
+    "(D) Assertion (A) is false and Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q005",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 5,
+   "number_in_file": "005",
+   "label": "CBQ-005 [ASSERTION-REASON]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2024 | Set 65/5/1, Set 65/5/2, Set 65/5/3",
+   "text": "Given below are two statements, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below :\nAssertion (A) : Domain of $y={cos}^{-1}\\left( x \\right)$ is $[-1, 1]$.\nReason (R) : The range of the principal value branch of $y={cos}^{-1}\\left( x \\right)$ is $[0, π]-\\left\\{ \\frac{π}{2} \\right\\}$.\n(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).\n(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).\n(C) Assertion (A) is true, but Reason (R) is false.\n(D) Assertion (A) is false, but Reason (R) is true.",
+   "options": [
+    "(A) Both Assertion (A) and Reason (R) are true and the Reason (R) is the correct explanation of the Assertion (A).",
+    "(B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A).",
+    "(C) Assertion (A) is true, but Reason (R) is false.",
+    "(D) Assertion (A) is false, but Reason (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q006",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 6,
+   "number_in_file": "006",
+   "label": "CBQ-006 [COMPETENCY-BASED MCQ]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Competency-Based Mcq",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/5/1, Set 65/5/2, Set 65/5/3",
+   "text": "For the inverse trigonometric functions, which of the following Principal Value Branch is not correctly defined ?\n(A) ${tan}^{-1} :R→\\left( -\\frac{π}{2},\\frac{π}{2} \\right)$\n(B) ${sec}^{-1} :R-\\left( -1,1 \\right)→[0,π]-\\left\\{ \\frac{π}{2} \\right\\}$\n(C) ${cot}^{-1} :R→\\left( 0,π \\right)$\n(D) ${cosec}^{-1} :R-\\left( -1,1 \\right)→\\left[ -\\frac{π}{2},\\frac{π}{2} \\right]$",
+   "options": [
+    "(A) ${tan}^{-1} :R→\\left( -\\frac{π}{2},\\frac{π}{2} \\right)$",
+    "(B) ${sec}^{-1} :R-\\left( -1,1 \\right)→[0,π]-\\left\\{ \\frac{π}{2} \\right\\}$",
+    "(C) ${cot}^{-1} :R→\\left( 0,π \\right)$",
+    "(D) ${cosec}^{-1} :R-\\left( -1,1 \\right)→\\left[ -\\frac{π}{2},\\frac{π}{2} \\right]$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q007",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 7,
+   "number_in_file": "007",
+   "label": "CBQ-007 [ASSERTION-REASON]",
+   "topic": "Domain, Range and Principal Value Branches",
+   "type": "Assertion-Reason",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2026 | Q. 19 (Section A)",
+   "text": "ASSERTION-REASON BASED QUESTIONS\n(Two statements are given, one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the options (A), (B), (C) and (D) as given below.)\nAssertion (A): Value of the expression ${sin}^{-1}\\left( \\frac{\\sqrt{3}}{2} \\right)+{tan}^{-1}1-{sec}^{-1}\\left( \\sqrt{2} \\right)$ is $\\frac{π}{4}$.\nReason (R): Principal value branch of ${sin}^{-1}x$ is $\\left[ -\\frac{π}{2},\\frac{π}{2} \\right]$ and that of ${sec}^{-1}x$ $is [0,π]-\\left\\{ \\frac{π}{2} \\right\\}.$\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n(B) Both (A) and (R) are true but (R) is not the correct explanation of (A).\n(C) (A) is true but (R) is false.\n(D) (A) is false but (R) is true.",
+   "options": [
+    "(A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "(B) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "(C) (A) is true but (R) is false.",
+    "(D) (A) is false but (R) is true."
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q008",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 8,
+   "number_in_file": "008",
+   "label": "CBQ-008 [CASE STUDY]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Case Study",
+   "marks": 4,
+   "marks_text": "4 Marks",
+   "source": "PYQ 2024 | Set 65/1/1, Set 65/1/2, Set 65/1/3",
+   "text": "If a function $f:X→Y$ defined as $f\\left( x \\right)=y$ is one-one and onto, then we can define a unique function $g:Y→X$ such that $g\\left( y \\right)=x$, where $x∈X$ and $y=f\\left( x \\right), y∈Y$. Function $g$ is called the inverse of function $f$.\nThe domain of sine function is $R$ and function sine $:R→R$ is neither one-one nor onto. The following graph shows the sine function.\n![figure](images/ch02-inverse-trigonometric-functions/image1.png)\nLet sine function be defined from set $A$ to $[-1, 1]$ such that inverse of sine function exists, i.e., ${sin}^{-1} x$ is defined from $[-1, 1]$ to $A$.\nOn the basis of the above information, answer the following questions :\n(i) If $A$ is the interval other than principal value branch, give an example of one such interval. 1\n(ii) If ${sin}^{-1}\\left( x \\right)$ is defined from $[-1, 1]$ to its principal value branch, find the value of ${sin}^{-1}\\left( -\\frac{1}{2} \\right)-{sin}^{-1}\\left( 1 \\right)$. 1\n(iii) (a) Draw the graph of ${sin}^{-1} x$ from $[-1, 1]$ to its principal value branch. 2\nOR\n(iii) (b) Find the domain and range of $f\\left( x \\right)=2{sin}^{-1}\\left( 1-x \\right)$. 2",
+   "options": [],
+   "parts": [
+    "(i) If $A$ is the interval other than principal value branch, give an example of one such interval. 1",
+    "(ii) If ${sin}^{-1}\\left( x \\right)$ is defined from $[-1, 1]$ to its principal value branch, find the value of ${sin}^{-1}\\left( -\\frac{1}{2} \\right)-{sin}^{-1}\\left( 1 \\right)$. 1",
+    "(iii) (a) Draw the graph of ${sin}^{-1} x$ from $[-1, 1]$ to its principal value branch. 2",
+    "(iii) (b) Find the domain and range of $f\\left( x \\right)=2{sin}^{-1}\\left( 1-x \\right)$. 2"
+   ],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image1.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q009",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 9,
+   "number_in_file": "009",
+   "label": "CBQ-009 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/1/1, Set 65/1/2, Set 65/1/3",
+   "text": "The graph of a trigonometric function is as shown. Which of the following will represent graph of its inverse ?\n![figure](images/ch02-inverse-trigonometric-functions/image2.png)\n(A) ![figure](images/ch02-inverse-trigonometric-functions/image3.png)\n(B) ![figure](images/ch02-inverse-trigonometric-functions/image4.png)\n(C) ![figure](images/ch02-inverse-trigonometric-functions/image5.png)\n(D) ![figure](images/ch02-inverse-trigonometric-functions/image6.png)",
+   "options": [
+    "(A) ![figure](images/ch02-inverse-trigonometric-functions/image3.png)",
+    "(B) ![figure](images/ch02-inverse-trigonometric-functions/image4.png)",
+    "(C) ![figure](images/ch02-inverse-trigonometric-functions/image5.png)",
+    "(D) ![figure](images/ch02-inverse-trigonometric-functions/image6.png)"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image2.png",
+    "images/ch02-inverse-trigonometric-functions/image3.png",
+    "images/ch02-inverse-trigonometric-functions/image4.png",
+    "images/ch02-inverse-trigonometric-functions/image5.png",
+    "images/ch02-inverse-trigonometric-functions/image6.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q010",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 10,
+   "number_in_file": "010",
+   "label": "CBQ-010 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/6/1",
+   "text": "The following graph is a combination of :\n![figure](images/ch02-inverse-trigonometric-functions/image7.png)\n(A) $y={sin}^{-1} x$ and $y={cos}^{-1} x$\n(B) $y={cos}^{-1} x$ and $y=cos x$\n(C) $y={sin}^{-1} x$ and $y=sin x$\n(D) $y={cos}^{-1} x$ and $y=sin x$",
+   "options": [
+    "(A) $y={sin}^{-1} x$ and $y={cos}^{-1} x$",
+    "(B) $y={cos}^{-1} x$ and $y=cos x$",
+    "(C) $y={sin}^{-1} x$ and $y=sin x$",
+    "(D) $y={cos}^{-1} x$ and $y=sin x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image7.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q011",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 11,
+   "number_in_file": "011",
+   "label": "CBQ-011 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/6/2",
+   "text": "The graph shown below depicts :\n![figure](images/ch02-inverse-trigonometric-functions/image8.png)\n(A) $y=cot x$\n(B) $y={cot}^{-1} x$\n(C) $y=tan x$\n(D) $y={tan}^{-1} x$",
+   "options": [
+    "(A) $y=cot x$",
+    "(B) $y={cot}^{-1} x$",
+    "(C) $y=tan x$",
+    "(D) $y={tan}^{-1} x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image8.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q012",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 12,
+   "number_in_file": "012",
+   "label": "CBQ-012 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2025 | Set 65/6/3",
+   "text": "The graph shown below depicts :\n![figure](images/ch02-inverse-trigonometric-functions/image9.png)\n(A) $y={sec}^{-1} x$\n(B) $y=sec x$\n(C) $y={cosec}^{-1} x$\n(D) $y=cosec x$",
+   "options": [
+    "(A) $y={sec}^{-1} x$",
+    "(B) $y=sec x$",
+    "(C) $y={cosec}^{-1} x$",
+    "(D) $y=cosec x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image9.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q013",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 13,
+   "number_in_file": "013",
+   "label": "CBQ-013 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/4/1",
+   "text": "The following graph represents :\n![figure](images/ch02-inverse-trigonometric-functions/image10.png)\n(A) $y={cos}^{-1} x$\n(B) $y={sec}^{-1} x$\n(C) $y={tan}^{-1} x$\n(D) $y={cosec}^{-1} x$",
+   "options": [
+    "(A) $y={cos}^{-1} x$",
+    "(B) $y={sec}^{-1} x$",
+    "(C) $y={tan}^{-1} x$",
+    "(D) $y={cosec}^{-1} x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image10.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q014",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 14,
+   "number_in_file": "014",
+   "label": "CBQ-014 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/4/2",
+   "text": "The following graph represents :\n![figure](images/ch02-inverse-trigonometric-functions/image11.png)\n(A) $y={sec}^{-1} x$\n(B) $y={cot}^{-1} x$\n(C) $y={tan}^{-1} x$\n(D) $y={cosec}^{-1} x$",
+   "options": [
+    "(A) $y={sec}^{-1} x$",
+    "(B) $y={cot}^{-1} x$",
+    "(C) $y={tan}^{-1} x$",
+    "(D) $y={cosec}^{-1} x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image11.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q015",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 15,
+   "number_in_file": "015",
+   "label": "CBQ-015 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "PYQ 2026 | Set 65/4/3",
+   "text": "The following graph represents :\n![figure](images/ch02-inverse-trigonometric-functions/image12.png)\n(A) $y={cos}^{-1} x$\n(B) $y={sec}^{-1} x$\n(C) $y={sin}^{-1} x$\n(D) $y={tan}^{-1} x$",
+   "options": [
+    "(A) $y={cos}^{-1} x$",
+    "(B) $y={sec}^{-1} x$",
+    "(C) $y={sin}^{-1} x$",
+    "(D) $y={tan}^{-1} x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image12.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q016",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 16,
+   "number_in_file": "016",
+   "label": "CBQ-016 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Practice Paper 2023 | Q. 1 (Section A)",
+   "text": "Shown below is the graph of a function $f\\left( x \\right)$ whose domain is $R-\\left( -1,1 \\right)$. Some portion of the graph is hidden behind the star.![figure](images/ch02-inverse-trigonometric-functions/image13.jpg)\nWhich of the following is $f\\left( x \\right)$ ?\nA. ${tan}^{-1}x$\nB. ${cot}^{-1}x$\nC. ${sec}^{-1}x$\nD. ${cosec}^{-1}x$",
+   "options": [
+    "A. ${tan}^{-1}x$",
+    "B. ${cot}^{-1}x$",
+    "C. ${sec}^{-1}x$",
+    "D. ${cosec}^{-1}x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image13.jpg"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q017",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 17,
+   "number_in_file": "017",
+   "label": "CBQ-017 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2025 | Q. 15 (Section A)",
+   "text": "The graph drawn below depicts\n![figure](images/ch02-inverse-trigonometric-functions/image14.jpg)\n(A) $y={sin}^{-1}x$\n(B) $y={cos}^{-1}x$\n(C) $y=cosec^{-1}x$\n(D) $y={cot}^{-1}x$",
+   "options": [
+    "(A) $y={sin}^{-1}x$",
+    "(B) $y={cos}^{-1}x$",
+    "(C) $y=cosec^{-1}x$",
+    "(D) $y={cot}^{-1}x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image14.jpg"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q018",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 18,
+   "number_in_file": "018",
+   "label": "CBQ-018 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2026 | Q. 1 (Section A)",
+   "text": "Identify the function shown in the graph\n![figure](images/ch02-inverse-trigonometric-functions/image_cbq018.png)\n(A) ${sin}^{-1}x$\n(B) ${sin}^{-1}\\left( 2x \\right)$\n(C) ${sin}^{-1}\\left( \\frac{x}{2} \\right)$\n(D) $2{sin}^{-1}x$\nFor Visually Impaired:\nInverse Trigonometric Function, whose domain is $\\left[ -\\frac{1}{3},\\frac{1}{3} \\right]$, is ...\n(A) ${cos}^{-1}x$\n(B) ${cos}^{-1}\\left( \\frac{x}{3} \\right)$\n(C) ${cos}^{-1}\\left( 3x \\right)$\n(D) $3{cos}^{-1}x$",
+   "options": [
+    "(A) ${sin}^{-1}x$",
+    "(B) ${sin}^{-1}\\left( 2x \\right)$",
+    "(C) ${sin}^{-1}\\left( \\frac{x}{2} \\right)$",
+    "(D) $2{sin}^{-1}x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image_cbq018.png"
+   ],
+   "parse": "ok"
+  },
+  {
+   "id": "math-ch02-q019",
+   "subject": "Maths",
+   "chapter_n": 2,
+   "chapter": "Inverse Trigonometric Functions",
+   "number": 19,
+   "number_in_file": "019",
+   "label": "CBQ-019 [GRAPH/DIAGRAM-BASED]",
+   "topic": "Graphs of Inverse Trigonometric Functions",
+   "type": "Graph/Diagram-Based",
+   "marks": 1,
+   "marks_text": "1 Mark",
+   "source": "Sample Paper 2027 | Q. 1 (Section A)",
+   "text": "Identify the function whose graph is given below:\n![figure](images/ch02-inverse-trigonometric-functions/image_cbq019.png)\n(A) ${cos}^{-1}\\left( \\frac{x}{2} \\right)$\n(B) ${cos}^{-1}\\left( 2x \\right)$\n(C) $π-{cos}^{-1}x$\n(D) $π+{cos}^{-1}x$\nFor Visually Impaired:\nFind the range of $\\frac{π}{2}+{sec}^{-1}\\left( \\frac{x}{2} \\right)$\n(A) $[0,π]$\n(B) $[0,π]-\\left\\{ \\frac{π}{2} \\right\\}$\n(C) $\\left[ \\frac{π}{2},\\frac{3π}{2} \\right]$\n(D) $\\left[ \\frac{π}{2},\\frac{3π}{2} \\right]-{π}$",
+   "options": [
+    "(A) ${cos}^{-1}\\left( \\frac{x}{2} \\right)$",
+    "(B) ${cos}^{-1}\\left( 2x \\right)$",
+    "(C) $π-{cos}^{-1}x$",
+    "(D) $π+{cos}^{-1}x$"
+   ],
+   "parts": [],
+   "answer": "",
+   "has_answer": false,
+   "images": [
+    "images/ch02-inverse-trigonometric-functions/image_cbq019.png"
+   ],
+   "parse": "ok"
+  }
+ ]
+}
