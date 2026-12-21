@@ -32,6 +32,20 @@ What changed in this repository, newest first. Each entry says what changed, why
 | C10 slow phone | page weight; a delay before each line on a slow connection | `test.js --slow` |
 | C11 engagement | talk over 45 s, praise over 15 words, a nudge over 18 words, sentences over 16 words, more than one ask in three choose-one | `rules2.py` |
 | C12 teacher sign-off | wrong terms, confusing explanations: one teacher of the subject reviews one lesson before the rest are made | `docs/teacher-review/review-form.md` (a person, not a script) |
+| C13 figure | a label covered by another part of its figure (a stamp over numbers), two labels on top of each other, a label outside its figure | `test.js` (`figure=N` in the result line, `rep.figure`); rules in `pipeline/rules/figure-guide.md`, "Nothing covers anything" |
+| Outsider arithmetic | an ask that only finishes arithmetic Sir has set up ("Divide by 3. What is…") | `rules2.py` (reported under C11) |
+
+Third round, same day, after the user opened the first reshaped lessons ("little dumb for class 12th student", "looks weird on screens"):
+
+| Change | Where |
+|---|---|
+| The outsider test: a person who never studied the chapter must not be able to answer an ask from the screen | `pipeline/rules/teacher-review.md` (R7), `CLAUDE.md`, the writer, planner, examiner and content-reviewer agents |
+| Ask before the answer is on the screen: no ask after Sir has written the set-up or the rule; the hook, intro and prompt must not name the answer; wrong options are not words read off the board | `pipeline/rules/teacher-review.md` (R7) |
+| An independent final check before a lesson is shown to anyone: a reviewer who did not write the lesson checks every ask and looks at every screen at 360x640 and 1280x720, and writes `review/final-check.md` ending `Verdict: PASS` or `Verdict: FIX` | `pipeline/tools/build_hub.py` (`finished`) |
+| The review page refuses a lesson page that would play any clip without sound | `pipeline/tools/build_hub.py` (`silent`) |
+| Chemistry: no confidence step ("Sure / Think so / Guessing") and no guessing asks | `subjects/chemistry/guide.md` |
+
+What the first independent review of all 32 lessons found is kept beside each lesson: `lessons/<subject>/<id>/review/ask-review-1.md`. The most common fault: Sir put the answer on the board, or in his own question, just before asking.
 
 `validate.py` reports these as errors for a lesson with `"rules": 2` and as warnings starting `rules 2:` for an older lesson. `lessons/RULES2-GAPS.md` lists, lesson by lesson, what the first lessons were over by.
 
