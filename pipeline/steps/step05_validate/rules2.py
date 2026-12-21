@@ -179,7 +179,8 @@ def check(L, d):
         cut = max(total['est'] - max_s, total['now'] - max_s if total['rec'] else 0)
         add('C6', 'lesson', f'the main path is {sec_s(total)} of voice for {marks:g} mark{'' if marks == 1 else 's'}; the limit is {max_s} s (R6). Cut about {math.ceil(cut)} s{orn}')
     if not a_lo <= len(asks) <= a_hi:
-        add('C6', 'lesson', f'{len(asks)} asks for {marks:g} mark{'' if marks == 1 else 's'}; the table allows {a_lo if a_lo == a_hi else f"{a_lo} or {a_hi}"} (R6){orn}: ' + ', '.join(f'{s} {k}' for s, k in asks))
+        # too many asks is the teachers' complaint, so it stops the lesson; fewer than the table is allowed when the missing asks would fail the outsider test (R7), so it is only reported
+        add('C6', 'lesson', f'{len(asks)} asks for {marks:g} mark{'' if marks == 1 else 's'}; the table allows {a_lo if a_lo == a_hi else f"{a_lo} or {a_hi}"} (R6){orn}: ' + ', '.join(f'{s} {k}' for s, k in asks) + ('' if len(asks) > a_hi else '. Fewer is allowed only when any further ask would fail the outsider test (R7)'), len(asks) > a_hi or not asks)
     if first is None: add('C6', 'lesson', 'the lesson has no ask')
     elif over(first, FIRST_ASK): add('C6', f'scene {asks[0][0]}', f'the first ask comes after {sec_s(first)} of Sir talking; the limit is {FIRST_ASK} s (R7). Shorten the intro and the scenes before it, or move an ask forward')
     longest = max(stretches, key=lambda x: x[0]['now'])
