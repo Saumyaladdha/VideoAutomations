@@ -14,7 +14,7 @@ def main():
             d = os.path.join(sd, lid)
             if not os.path.exists(os.path.join(d, 'question.json')): continue
             has = lambda f: os.path.exists(os.path.join(d, f)); V = load(os.path.join(d, 'validate.json'), {}) or {}; L = load(os.path.join(d, 'lesson.json'), {}) or {}
-            tests = [os.path.basename(os.path.dirname(p)) + ('✓' if (load(p, {}) or {}).get('finished') and not any((load(p, {}) or {}).get(k) for k in ('errors', 'overflow', 'hidden', 'sizeChanges')) else '✗') for p in sorted(glob.glob(os.path.join(d, 'test', '*', 'report.json')))]
+            tests = [os.path.basename(os.path.dirname(p)) + ('✓' if (load(p, {}) or {}).get('finished') and not any((load(p, {}) or {}).get(k) for k in ('errors', 'overflow', 'hidden', 'sizeChanges', 'figure')) else '✗') for p in sorted(glob.glob(os.path.join(d, 'test', '*', 'report.json')))]
             rev = sorted(os.path.basename(p)[6:-3] for p in glob.glob(os.path.join(d, 'review', 'round-*.md'))); aud = len(glob.glob(os.path.join(d, 'audio', '*.mp4')))
             steps = ''.join(c if has(f) else '·' for c, f in (('A', 'analysis.md'), ('P', 'plan.md'), ('L', 'lesson.json'), ('B', 'index.html')))
             print(f'{sub:<18} {lid:<38} {steps}  ' + (f'validate {len(V.get("errors", []))}E {len(V.get("warnings", []))}W · {V.get("clips", "?")} clips  ' if V else ' ' * 30)

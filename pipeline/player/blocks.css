@@ -263,3 +263,42 @@ i.it{font-style:italic}
 .ansb .cln .hw{white-space:normal;width:auto}
 .ansb .sheetp{border:0;box-shadow:none;padding:0;background:none}
 .ansb .ansf .drws svg{display:block;max-width:100%;max-height:200px;margin:0 auto}
+
+/* R4: a catch ask (tap words of the question). While it is open every phrase that can be tapped looks like a button, the rest
+   of the question is dimmed, and the card shows the same highlight as a legend (and the phrases as chips when they are close
+   together or cannot all be on screen). runtime.js: catchPlan, catchView, catchNear. Nothing here changes the layout of the text. */
+.qcd.qct p{line-height:1.8}                                       /* room between the lines from the start: the buttons do not touch, and nothing moves when the ask opens */
+.qcd.qct .qsrc p{line-height:1.75}
+.qcd p,.qcd .qop{transition:color .3s ease}
+.qcd.ctch p,.qcd.ctch .qop,.qcd.ctch .qsrc b,.qcd.ctch .qtt,.qcd.ctch table.qtb{color:#8D97A6}
+.qcd.ctch .qs:not(.seg).sq.on{text-decoration-color:transparent}  /* Sir's own marks rest while the ask is open: only what can be tapped stands out */
+.qcd.ctch .qs:not(.seg).hl.on{background-size:0% 80%}
+.qcd.ctch .qs:not(.seg).rc.on path{visibility:hidden}
+.qcd .qs.seg,.ctk{background:#DDF4F8;color:#0B3442;border:1.5px solid #17A9BC;border-radius:6px;padding:0 3px;margin:0 -4.5px;text-decoration:none}
+.qcd .qs.seg{cursor:pointer;transition:background .2s,border-color .2s,color .2s;animation:ctp 1s ease .25s 1 both;-webkit-tap-highlight-color:transparent}
+.qcd .qs.seg.rc{display:inline;white-space:normal}.qcd .qs.seg.rc svg{display:none}
+@keyframes ctp{0%{box-shadow:0 0 0 0 rgba(23,169,188,.55)}70%{box-shadow:0 0 0 7px rgba(23,169,188,0)}100%{box-shadow:0 0 0 0 rgba(23,169,188,0)}}
+.qcd .qs.seg[data-act]:hover{background:#C9EDF3}
+.qcd .qs.seg:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.qcd .qs.seg.no{background:#FDECEA;border-color:#D7332F;color:#8E1B16;text-decoration:none;cursor:default;animation:shake .35s ease}
+.qcd .qs.seg.ok{background:#DDF3E6;border-color:#2E9B57;color:#14532D;cursor:default;animation:none}
+.qcd .qs.seg.last{border-color:#17A9BC;animation:ctl 1.2s ease-in-out infinite}
+@keyframes ctl{50%{box-shadow:0 0 0 5px rgba(23,169,188,.3)}}
+.qcd .qs.cok{background:#E4F5EA;border-radius:4px;transition:background .4s}   /* what the student found stays softly marked; it is not a button any more */
+.cnote.ctn{margin-top:0;font-size:14.5px;line-height:1.75;color:var(--ink)}
+.ctk{margin:0 1px;font-family:var(--serif);font-size:14px;white-space:nowrap}
+.ctc{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:6px}
+.ctc.one{grid-template-columns:1fr}
+.ctb{min-height:46px;min-width:0;padding:5px 9px;border:1.5px solid #17A9BC;border-radius:10px;background:#DDF4F8;color:#0B3442;font:500 13.5px/1.25 var(--serif);text-align:left;overflow-wrap:anywhere;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ctb:active{background:#C9EDF3}
+.ctb.no{background:#FDECEA;border-color:#D7332F;color:#8E1B16;cursor:default}
+.ctb.ok{background:#DDF3E6;border-color:#2E9B57;color:#14532D;cursor:default}
+.ctb.last{animation:ctl 1.2s ease-in-out infinite}
+.ctb:disabled{opacity:1}
+@media (prefers-reduced-motion:reduce){.qcd .qs.seg,.qcd .qs.seg.last,.ctb.last{animation:none}}
+
+/* R4: the card's instruction shows the same mark the student must touch on the board (the ring of a pick spot, the ring at the start of the ray) */
+.lgr{display:inline-block;width:13px;height:13px;box-sizing:border-box;border:2px solid #17A9BC;border-radius:50%;vertical-align:-2px;margin:0 1px;position:relative}
+.lgr::after{content:"";position:absolute;left:50%;top:50%;width:3px;height:3px;margin:-1.5px;border-radius:50%;background:#17A9BC}
+.prz.live .przh{stroke:#17A9BC;animation:pkp 1.6s ease-in-out 3}
+@media (prefers-reduced-motion:reduce){ .prz.live .przh{animation:none} }

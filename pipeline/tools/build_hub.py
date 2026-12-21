@@ -36,7 +36,7 @@ def finished(d, L):
     ac = os.path.join(d, 'review', 'final-check.md')
     if mt(ac) < lj or not open(ac, encoding='utf8').read().rstrip().splitlines()[-1].strip().startswith('Verdict: PASS'): return False
     reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json')) if mt(f) >= pg]
-    return len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges')) for r in reps)
+    return len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges', 'figure')) for r in reps)
 
 def silent(page, L):
     """The clips of the lesson that this built page would play without sound (they are missing from the page's DUR table)."""
@@ -80,7 +80,7 @@ def main():
             n_clips = sum(1 for _ in glob.glob(os.path.join(d, 'audio', '*.mp4')))
             V = load(os.path.join(d, 'validate.json'), {}) or {}
             reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json'))]
-            tested = len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges')) for r in reps)
+            tested = len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges', 'figure')) for r in reps)
             if ready and (V.get('errors') or not os.path.exists(os.path.join(d, 'validate.json'))): ready = False      # a lesson with rule errors is not shown
             if ready and '--reworked' in a_args:                                              # only lessons that passed the visual rework are offered; the rest are listed as being improved
                 rv = open(os.path.join(d, 'review.md'), encoding='utf8').read() if os.path.exists(os.path.join(d, 'review.md')) else ''

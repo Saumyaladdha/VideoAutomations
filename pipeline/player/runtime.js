@@ -37,7 +37,7 @@ function sectionHTML(L, sec){
   let html = "";
   for (const sc of sec.scenes) for (const it of (sc.board || [])) { const k = it._k;
     switch (it.type) {
-      case "question": html += `<div class="qcd hc" data-w="${k}" data-qcard>${QHEAD(esc(it.label || srcChip(L)), esc(it.sub || srcSub(L)))}${qHTML(L, it.only)}</div>`; break;
+      case "question": html += `<div class="qcd hc${hasCatch(L) ? " qct" : ""}" data-w="${k}" data-qcard>${QHEAD(esc(it.label || srcChip(L)), esc(it.sub || srcSub(L)))}${qHTML(L, it.only)}</div>`; break;
       case "given": html += `<div class="gv hc" data-w="${k}"><div class="gvc"><b>Given</b>${(it.given || []).map(t => `<span>${MX(t)}</span>`).join("")}</div><div class="gvc ask"><b>To find</b>${(it.asked || []).map(t => `<span>${MX(t)}</span>`).join("")}</div></div>`; break;
       case "fig": html += `<div class="figw hc" data-w="${k}">` + figBox(L, it.fig, it.size === "s" ? "sm" : it.size === "l" ? "lg" : "",
           stamps.map(s => `<span class="stamp ${s.tone === "red" ? "" : "g"} h" data-w="${s._k}">${esc(s.text)}</span>`).join("") + `<div class="stt hc" data-id="stt"></div>`) + (it.mark ? `<div class="fmk"><span class="mkr h" data-w="${k}-mk">✓ ${esc(String(it.mark))}</span></div>` : "") + `</div>`; break;
@@ -72,6 +72,8 @@ function figOp(op, ids){
 }
 function setStatus(text, tone){ const el = elBin && elBin.querySelector('[data-id="stt"]'); if (!el) return;
   el.className = "stt on " + ({blue:"b", green:"g", red:"r", amber:"a"}[tone] || "b"); el.innerHTML = MX(text || ""); ensure(el); }
+/* a lesson with a catch ask: its question cards are set with roomier lines from the start, so the phrases have room to become buttons and nothing moves when the ask opens */
+const hasCatch = L => L._hc != null ? L._hc : (L._hc = (L.sections || []).some(sec => (sec.scenes || []).some(sc => sc.ask && sc.ask.kind === "catch")));
 const lastCard = () => { const c = elBin ? elBin.querySelectorAll("[data-qcard]") : []; return c.length ? c[c.length - 1] : null; };
 /* A long question card would fill the whole board with text. It shows as a window of a few lines instead: Sir's marks glide the
    window to each phrase he mentions, and the student can open the full card (a catch ask opens it by itself). */
@@ -156,6 +158,41 @@ function pickAids(box){
 /* the card of a pick ask names what can be tapped, when there are two to four choices */
 const pickNote = opts => { const t = opts.map(o => plain(MX(o.t))).filter(Boolean);
   return t.length >= 2 && t.length <= 4 && t.join("").length <= 110 ? t.slice(0, -1).map(x => `<b>${esc(x)}</b>`).join(", ") + " or " + `<b>${esc(t[t.length - 1])}</b>` : ""; };
+/* ---- a catch ask: the student taps words of the question itself (rules v2, R4: what to tap is obvious) ----
+   While the ask is open every phrase that can be tapped looks like a button and the rest of the question is dimmed. The card
+   says how many there are. Phrases that sit on neighbouring lines (a finger cannot tell them apart), or that cannot all be on
+   screen above the card, are also listed on the card as chips: a chip is the same tap as its phrase. */
+const CSLOP = 13;                                                   // a tap this close to a phrase counts as a tap on it
+function boardHWith(sz){                                            // how tall the board will be once an answer card of this size is open
+  if (!elFrame || !elLow || !elBoard) return 0;
+  const was = elFrame.classList.contains("asking"), fold = elFrame.classList.contains("fold"), wsz = elFrame.dataset.sz || "", tr = elLow.style.transition;
+  elLow.style.transition = "none"; elFrame.classList.add("asking"); elFrame.classList.remove("fold"); elFrame.dataset.sz = sz; const h = elBoard.clientHeight;
+  elFrame.classList.toggle("asking", was); elFrame.classList.toggle("fold", fold); elFrame.dataset.sz = wsz; void elLow.offsetHeight; elLow.style.transition = tr; return h; }
+function catchSpan(els){                                            // where the phrases are on the board, and how much of the view the pinned figure covers
+  const br = elBoard.getBoundingClientRect(), top = r => r.top - br.top + elBoard.scrollTop - binTop(); let y0 = 1e9, y1 = -1e9;
+  els.forEach(el => { for (const r of el.getClientRects()) { if (!r.height) continue; y0 = Math.min(y0, top(r)); y1 = Math.max(y1, top(r) + r.height); } });
+  const fig = elBin.querySelector(":scope > .figw, :scope > .tank"), cover = fig && !fig.contains(els[0]) ? fig.offsetHeight : 0;
+  return { y0, y1, cover, ok:y1 >= y0 }; }
+function catchPlan(els){                                            // true = list the phrases on the card as chips too
+  if (!els.length || !elBoard || !LIVE) return false;
+  const R = els.map(el => [...el.getClientRects()].filter(r => r.width && r.height));
+  const tight = R.some((rs, i) => { if (!rs.length) return true; const t = Math.min(...rs.map(r => r.top)), b = Math.max(...rs.map(r => r.bottom)); let up = CSLOP, dn = CSLOP;
+    R.forEach((os, j) => { if (j !== i) os.forEach(o => rs.forEach(r => { if (o.right < r.left - CSLOP || o.left > r.right + CSLOP) return;
+      if (o.bottom <= r.top + 2) up = Math.min(up, Math.max(0, (r.top - o.bottom) / 2)); else if (o.top >= r.bottom - 2) dn = Math.min(dn, Math.max(0, (o.top - r.bottom) / 2)); else up = dn = 0; })); });
+    return b - t + up + dn < 44; });
+  const s = catchSpan(els), H = boardHWith("s");
+  return tight || !s.ok || s.y1 - s.y0 + 26 > H - s.cover || s.y0 - s.cover - 8 < LIVEMIN - 1; }
+function catchView(els){                                            // glide the board so the phrases sit between the pinned figure and the card
+  if (!els.length || !elBoard || !elBin || !LIVE || !elBin.contains(els[0])) return;
+  const s = catchSpan(els), H = elBoard.clientHeight; if (!s.ok) return;
+  const hi = s.y0 - s.cover - 8, lo = s.y1 + 18 - H, y = lo > hi ? hi : Math.max(lo, Math.min(LIVEY, hi));   // they do not all fit: start at the first one (the chips cover the rest)
+  LIVEY = Math.max(LIVEMIN, Math.min(Math.max(0, y), maxY())); follow(); }
+/* a tap that just misses a phrase (the lines of a paragraph are closer than a finger is wide) goes to the nearest phrase */
+function catchNear(e){
+  const card = elBin && elBin.querySelector(".qcd.ctch"); if (!card || !e || e.clientX == null || (elCard && elCard.contains(e.target)) || !elBoard.contains(e.target)) return null;
+  let best = null, bd = CSLOP + .01;
+  card.querySelectorAll(".seg[data-act]").forEach(el => { for (const r of el.getClientRects()) { const dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right), dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom), d = Math.hypot(dx, dy); if (d < bd) { bd = d; best = el; } } });
+  return best; }
 async function runAsk(L, sec, sc){
   const A = sc.ask, board = sc.board || [];
   const opts = (A.options || []).map((o, i) => ({ v:o.v || "o" + i, t:o.t, sub:o.sub || "", ok:!!o.ok, clip:o.ok ? null : (CAP[sc.id + "_w" + i] ? sc.id + "_w" + i : null) }));
@@ -198,19 +235,31 @@ async function runAsk(L, sec, sc){
   } else {
     if (A.kind === "pick") { const box = elBin.querySelector("[data-figname]"); if (box) { box.querySelectorAll("[data-pick]").forEach(el => { el.setAttribute("data-act", "a"); el.setAttribute("data-v", el.getAttribute("data-pick")); el.classList.add("pick"); tagged.push(el); });
       pickAids(box); later(500, () => { if (window.ASKINFO && window.ASKINFO.scene === sc.id) pickAids(box); }); } }       // again once the board has settled (the figure may still be gliding to its size)
-    if (A.kind === "catch") { const card = lastCard(); openCard(card, true); if (card) opts.forEach(o => { const el = card.querySelector(`[data-seg="${o.v}"]`); if (el) { el.setAttribute("data-act", "a"); el.setAttribute("data-v", o.v); el.setAttribute("role", "button"); el.setAttribute("tabindex", "0"); el.classList.add("seg"); tagged.push(el); } }); }
+    let chips = false, ccard = null;
+    if (A.kind === "catch") { const card = ccard = lastCard(); openCard(card, true); if (card) { opts.forEach(o => { const el = card.querySelector(`[data-seg="${o.v}"]`); if (el) { el.setAttribute("data-act", "a"); el.setAttribute("data-v", o.v); el.setAttribute("role", "button"); el.setAttribute("tabindex", "0"); el.classList.remove("ok", "no", "last", "cok"); el.classList.add("seg"); tagged.push(el); } });
+        card.classList.add("ctch"); chips = catchPlan(tagged) || tagged.length < opts.length;      // a phrase missing from the card can still be answered on a chip
+        const els = tagged.slice(), view = () => { if (window.ASKINFO && window.ASKINFO.scene === sc.id && card.classList.contains("ctch")) catchView(els); };
+        setTimeout(view, 60); setTimeout(view, 480); setTimeout(view, 1000); }                 // now, once the card is up (its rise takes 0.38 s of real time, whatever the playing speed), and once more when the board has settled
+      else chips = true;
+      window.ASKINFO.catch = { n:opts.length, chips }; }
+    const cOne = opts.some(o => plain(MX(o.t)).length > 60), cRows = cOne ? opts.length : Math.ceil(opts.length / 2);     // chips sit two to a row unless a phrase is a whole sentence
+    const cAll = ccard ? [...ccard.querySelectorAll("[data-seg]")] : [], cPos = o => { const k = cAll.findIndex(e => e.getAttribute("data-seg") === String(o.v)); return k < 0 ? 1e6 : k; }, cOpts = opts.slice().sort((a, b) => cPos(a) - cPos(b));   // the buttons in the card come in the order the phrases have in the question
+    const chipsHTML = st => `<div class="ctc${cOne ? " one" : ""}">` + cOpts.map(o => `<button class="ctb${st.no[o.v] ? " no" : ""}${st.ok === o.v ? " ok" : ""}${st.last === o.v && !st.ok ? " last" : ""}" data-chip${st.no[o.v] || st.ok ? " disabled" : ` data-act="a" data-v="${esc(o.v)}"`}>${MX(o.t)}</button>`).join("") + `</div>`;
     /* how tall the card must be: options that are full sentences (MCQs outside Physics) need more room than short values.
        Count the text lines (about 30 characters fit one line of an option), add the prompt's second line and the "how sure" row of a bet. */
     const lines = opts.reduce((n, o) => n + Math.max(1, Math.ceil(plain(MX(o.t)).length / 30)), 0) + (plain(prompt).length > 40 ? 1 : 0) + (A.bet ? 2 : 0);
     const listed = !short && A.kind !== "tiles" && A.kind !== "catch" && A.kind !== "pick", tall = listed && lines >= 7 ? "xl" : listed && (lines >= 5 || opts.length >= 4) ? "l" : "";
-    const body = st => A.kind === "tiles" ? tilesBody(opts, st) : A.kind === "catch" ? `<p class="cnote">Tap the words in the question on the board.</p>`
+    const body = st => A.kind === "tiles" ? tilesBody(opts, st) : A.kind === "catch" ? `<p class="cnote ctn">Tap one of the <b>${opts.length}</b> <span class="ctk">highlighted phrases</span> ${chips ? "in the question, or here:" : "in the question on the board."}</p>` + (chips ? chipsHTML(st) : "")
       : A.kind === "pick" && elBin && elBin.querySelector("[data-pick]") ? `<p class="cnote">${pickNote(opts) || "Tap it on the figure on the board."}</p>` : optsHTML(list, st, short ? "h qk" : tall ? "dn" : "");
-    const lab = A.kind === "pick" ? (pickNote(opts) ? "The marked spots on the figure: tap one" : "Tap it on the figure") : A.kind === "catch" ? "Find it in the question" : A.kind === "tiles" ? "Tap a tile" : null;
+    const nPk = A.kind === "pick" && elBin ? elBin.querySelectorAll(".pkm").length : 0;
+    const lab = A.kind === "pick" ? (nPk ? `Tap one of the <b>${nPk}</b> <i class="lgr"></i> marked spots on the figure` : "Tap it on the figure") : A.kind === "catch" ? "" : A.kind === "tiles" ? "Tap a tile" : null;
     const MO = { ok:okO ? okO.v : null, all:opts.map(o => o.v), xp:A.xp || 10, wrong, wrongAny, hint:hintClip, onOk:onAns };
-    await mcq(st => { mark(st); const o = { q:prompt, body:body(st), opts:list }; if (lab) o.label = lab; if (short || A.kind === "tiles" || A.kind === "catch" || A.kind === "pick") o.sz = "s"; else if (tall) o.sz = tall; return o; },
+    await mcq(st => { mark(st); const o = { q:prompt, body:body(st), opts:list }; if (lab) o.label = lab; else if (A.kind === "catch") o.label = ""; if (A.kind === "catch" && chips) o.sz = cRows > 2 ? "xl" : "l"; else if (short || A.kind === "tiles" || A.kind === "catch" || A.kind === "pick") o.sz = "s"; else if (tall) o.sz = tall; return o; },
       MO);
     if (MO.revealed) finTone = "say";
-    if (A.kind === "catch") tagged.forEach(el => el.classList.remove("no"));   // the question's own words must not stay struck through
+    if (A.kind === "catch") { const els = tagged.slice(), card = ccard;         // the right phrase is green while Sir answers; then the buttons and the dimming go, and nothing in the question looks tappable any more
+      const clear = () => { els.forEach(el => { if (el.classList.contains("ok")) el.classList.add("cok"); el.classList.remove("seg", "no", "last", "ok"); }); if (card) card.classList.remove("ctch"); };
+      clear(); }                                // at once (Sir's praise has already been heard with the phrase green): a timer here could fire after the board is filed under Earlier boards, and the copy there would keep the buttons
     untag(); if (elBin) elBin.querySelectorAll(".pkm").forEach(g => g.remove());
   }
   if (A.kind === "slider") onAns();

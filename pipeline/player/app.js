@@ -258,7 +258,8 @@ function closeWords(){ WQ++; elWm.hidden = true; elWm.innerHTML = ""; if (RUNNIN
 /* ---------- events ---------- */
 APP.addEventListener("click", e => {
   if (elWm && e.target === elWm) { closeWords(); return; }
-  const el = e.target.closest("[data-act]"); if (!el || !APP.contains(el) || el.disabled || el.getAttribute("aria-disabled") === "true") return;
+  const el = e.target.closest("[data-act]") || (typeof catchNear === "function" ? catchNear(e) : null);   // a catch ask: a tap that just misses a phrase goes to the nearest one
+  if (!el || !APP.contains(el) || el.disabled || el.getAttribute("aria-disabled") === "true") return;
   if (el.closest(".card[hidden]")) return;   // a card that is sliding away takes no answers
   const act = el.dataset.act, v = el.dataset.v;
   switch (act) {

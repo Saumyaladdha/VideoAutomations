@@ -845,10 +845,7 @@ svg.drag2:active{cursor:grabbing}
 .fa.strk::after{content:"";position:absolute;left:8px;right:8px;top:52%;height:3px;border-radius:2px;background:var(--pr);transform-origin:0 50%;animation:strk .5s ease both}
 @keyframes strk{from{transform:scaleX(0)}}
 .fa .stamp{top:-15px;right:-12px}
-.seg{border-bottom:2px dashed #8FA3C0;cursor:pointer;border-radius:3px;transition:background .25s}
-.seg[data-act]:hover{background:#EAF2FB}
-.seg.ok{background:#DDF3E6;border-bottom-color:var(--pg)}
-.seg.no{color:#9AA4B2;text-decoration:line-through;text-decoration-color:var(--pr);border-bottom-color:transparent;cursor:default;animation:shake .35s ease}
+/* .seg (a phrase of the question that can be tapped in a catch ask): its button look is in blocks.css, with the rest of the rules-2 styles */
 .figw.ans{align-self:stretch}
 .figw.ans .stamp{right:4px;top:0}
 /* Question 3: lens figure */
@@ -941,7 +938,6 @@ svg.drag2:active{cursor:grabbing}
 [data-pick].pick.no{opacity:.35}
 [data-pick].pick.ok{filter:drop-shadow(0 0 3px #2E9B57)}
 .qs.sq,.qs.hl,.qs.rc{transition:all .3s}
-.qcd .qs.seg{border-bottom:2px dashed #8FA3C0;cursor:pointer;border-radius:3px}
 .figw > .stamp{right:6px;top:4px}
 /* default drawing styles for lesson figures (see rules/figure-guide.md) */
 .tank svg .ln{fill:none;stroke:var(--navy);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}

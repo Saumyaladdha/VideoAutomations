@@ -127,3 +127,13 @@ Simple one-line reactions need no figure: write them on a board line with `\to{r
 Look at every figure before it goes into a lesson: `node pipeline/tools/render_svg.js fig.svg fig.png` (all parts shown; `--hide` shows it as it starts), then open the PNG.
 
 Other classes and subjects are not in the NCERT table: use the official textbook PDFs from ncert.nic.in as the reference and compute the figure.
+
+## Nothing covers anything (21 December 2026)
+
+From the user, on the Business Studies lesson: an "EFFECTIVE ✓" stamp was drawn over the month boxes 1, 2 and 3 and hid their numbers; it "looks weird on screens". The screen test now fails a figure for this (check C13, `test.js`, `rep.figure`).
+
+- A stamp, badge, tick or result label gets its own free space, reserved in the layout from the start. It never sits on another label, number or shape.
+- A part that appears later must find its space empty before it appears. If it replaces something, hide the old part (`hide`) in the same step; do not paint over it.
+- At least 6 px between any two labels at 360 wide. No label runs outside the figure.
+- Class 12: no clip-art people or decorative icons. Every shape carries information from the question: a timeline, an amount, an account, a graph, an apparatus. An empty box is not allowed.
+- What the test catches: a label covered by another part of the figure, two labels on top of each other, a label outside the figure. What it cannot judge, and you must look at: a stamp over a shape that has no text, a figure that looks childish, a shape that says nothing.

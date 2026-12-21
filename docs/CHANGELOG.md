@@ -59,6 +59,14 @@ All in `pipeline/player/`; tested on `pipeline/tests/all-asks` and `all-blocks` 
 | The end board shows the model answer: every marked line by part with its marks and a total (`"end": {"answer": true}`) | `runtime.js` (`answerHTML`) |
 | The screen test measures tap sizes (C4), checks the label after a wrong answer (C1) and presses every control (C9) | `pipeline/steps/step08_test/test.js` |
 
+Second round, same day, after the user opened the first reshaped lessons ("its confusing i dont what to click and what not to"):
+
+| Change | Where |
+|---|---|
+| Tap-the-words ask (catch): each phrase is a filled button, the rest of the text dims, the card says "Tap one of the N highlighted phrases" and repeats the phrases as buttons when they are crowded or off screen; nothing stays tappable after the ask | `runtime.js`, `asks.js`, `blocks.css` |
+| Clearer instructions for pick ("Tap one of the N marked spots"), aim and cell asks | `asks.js`, `app.js` |
+| The screen test checks that every tappable phrase or spot is in view, uncovered and large enough | `pipeline/steps/step08_test/test.js` |
+
 Open points are in `pipeline/KNOWN-ISSUES.md` (previous goes back by step, not by line; the fade has not yet been listened to on a phone).
 
 ### Data

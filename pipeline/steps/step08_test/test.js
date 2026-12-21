@@ -1,12 +1,16 @@
 #!/usr/bin/env node
 /* Step 8 · test. Plays a built lesson by itself in headless Chrome, answers every ask, and reports problems.
-   usage: node pipeline/steps/step08_test/test.js <lesson id or folder> [--size 390x844] [--wrong] [--rate 3] [--from N] [--controls]
+   usage: node pipeline/steps/step08_test/test.js <lesson id or folder> [--size 390x844] [--wrong] [--rate 3] [--from N] [--controls] [--out DIR]
    --wrong     answer each ask wrongly once before the right answer (this exercises every wrong-answer line)
+   --out DIR   write the screenshots and report.json to DIR, not to the lesson's own test/<size> folder (a second look that leaves the lesson's results alone)
    --controls  also press the player's controls part-way (pause, hear again, skip, previous step, the list of steps); always on for tests/all-asks
    Checks from the teachers' review (pipeline/rules/teacher-review.md):
      C1  after a wrong answer the bubble is never the green "Correct!", and nothing is marked right before the student taps it
      C4  every spot a pick ask lets the student tap is marked and at least 44 px (48 wanted) on a phone; the tick and cross of "mark a copy" too
      C9  the controls work, and the lesson still reaches its end after going back a step
+     C13 figure: nothing covered. In every figure on the board, on every screen: a label covered by another part of the figure (a stamp
+         drawn over numbers), two labels on top of each other, a label running outside the figure. Any of them fails the run (rep.figure).
+         A label painted over completely by a solid shape cannot be seen, so it is only noted (rep.figureNotes)
    Output: lessons/<subject>/<id>/test/<tag>/NN_*.png, sheet*.png (contact sheets) and report.json. Exit code 0 = finished with no errors. */
 const path = require('path'), fs = require('fs');
 const puppeteer = require(path.join(__dirname, '..', '..', 'node_modules', 'puppeteer-core'));
@@ -34,36 +38,55 @@ const freeSlot = () => { if (SLOT) { try { fs.rmSync(SLOT, { recursive: true, fo
 process.on('exit', freeSlot); for (const sg of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(sg, () => { freeSlot(); process.exit(130); });
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 (async () => {
-  const arg = args.find(a => !a.startsWith('--') && a !== opt('size') && a !== opt('rate') && a !== opt('from'));
+  const arg = args.find(a => !a.startsWith('--') && a !== opt('size') && a !== opt('rate') && a !== opt('from') && a !== opt('out'));
   const dir = fs.existsSync(arg) ? path.resolve(arg) : (a => { const R = path.join(__dirname, '..', '..', '..', 'lessons'); for (const s of fs.readdirSync(R)) { const d = path.join(R, s, a); if (fs.existsSync(path.join(d, 'lesson.json'))) return d; } return path.join(R, a); })(arg);   // lessons/<subject>/<id>
   const L = JSON.parse(fs.readFileSync(path.join(dir, 'lesson.json'), 'utf8'));
   const [W, H] = opt('size', '390x844').split('x').map(Number), RATE = +opt('rate', 3), WRONG = flag('wrong'), FROM = opt('from', '0');
-  const tag = `${W}x${H}${WRONG ? '-wrong' : ''}`, out = path.join(dir, 'test', tag); fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
+  const tag = `${W}x${H}${WRONG ? '-wrong' : ''}`, out = opt('out') ? path.resolve(opt('out')) : path.join(dir, 'test', tag); fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
   await takeSlot();
   const b = await puppeteer.launch({ executablePath: CHROME, headless: 'new', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
   const p = await b.newPage(); await p.setViewport({ width: W, height: H, deviceScaleFactor: 2 });
   const CONTROLS = flag('controls') || (L.id === 'test-all-asks' && !WRONG && FROM === '0');
-  const rep = { lesson: L.id, size: `${W}x${H}`, wrongFirst: WRONG, finished: false, errors: [], overflow: [], hidden: [], sizeChanges: [], asks: [], seconds: 0, taps: [], tapWarnings: [], controls: null };
+  const rep = { lesson: L.id, size: `${W}x${H}`, wrongFirst: WRONG, finished: false, errors: [], overflow: [], hidden: [], sizeChanges: [], figure: [], figureNotes: [], asks: [], seconds: 0, taps: [], tapWarnings: [], controls: null };
   const fail = m => { if (!rep.errors.includes(m)) rep.errors.push(m); };
   /* C1: a wrong answer is waiting to be put right in this scene (wrongAt = when it was given); final = the kinds whose whole result is then "not right" (a far guess, a round with a miss) */
   let wrongIn = '', wrongAt = 0, wrongFinal = {};
   /* C4: the size of what the student has to tap, measured once for each ask as it opens */
   const measured = {};
   const measure = async a => { if (measured[a.scene]) return; measured[a.scene] = 1;
-    const m = await p.evaluate(() => { const box = el => { const r = el.getBoundingClientRect(); return { w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 }; }, out = { pick: [], nomark: [], cpb: [], seg: [] };
+    const m = await p.evaluate(async () => { const box = el => { const r = el.getBoundingClientRect(); return { w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 }; }, out = { pick: [], nomark: [], cpb: [], seg: [] };
+      if (document.querySelector('.bin [data-pick].pick[data-act]')) await new Promise(r => setTimeout(r, 700));   // the card rises first: a spot behind it must be seen as covered
       for (const el of document.querySelectorAll('.bin [data-pick].pick[data-act]')) { const v = el.getAttribute('data-pick'), g = [...document.querySelectorAll('.bin .pkm')].find(x => x.getAttribute('data-pk') === v), h = g && g.querySelector('.pkh');
-        if (!g || !h || !g.querySelector('.pkr')) out.nomark.push(v); else out.pick.push(Object.assign({ v }, box(h))); }
+        if (!g || !h || !g.querySelector('.pkr')) out.nomark.push(v);
+        else { const r = h.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, top = cx >= 0 && cy >= 0 && cx <= innerWidth && cy <= innerHeight ? document.elementFromPoint(cx, cy) : null;
+          out.pick.push(Object.assign({ v, seen: !!top && !top.closest('.card') && !!top.closest('.bin') }, box(h))); } }
       for (const el of document.querySelectorAll('.bin .cpy.live .cpb')) out.cpb.push(box(el));
-      for (const el of document.querySelectorAll('.bin .seg[data-act]')) out.seg.push(box(el));
+      /* a catch ask (tap words of the question): each phrase must be in view, not covered, and comfortable to tap (44 px with the near-miss margin), or be on the card as a chip */
+      const segs = [...document.querySelectorAll('.bin .seg[data-act]')];
+      if (segs.length) { await new Promise(r => setTimeout(r, 1100));                       // the card rises and the board glides the phrases into view
+        const SL = 13, bd = document.querySelector('.board').getBoundingClientRect(), cd = document.querySelector('.card:not([hidden])'), cr = cd ? cd.getBoundingClientRect() : null, bot = Math.min(bd.bottom, cr ? cr.top : 1e9);
+        const R = segs.map(el => [...el.getClientRects()].filter(r => r.width && r.height));
+        segs.forEach((el, i) => { const rs = R[i], v = el.getAttribute('data-v'), t = Math.min(...rs.map(r => r.top)), b = Math.max(...rs.map(r => r.bottom)); let up = SL, dn = SL;
+          R.forEach((os, j) => { if (j !== i) os.forEach(o => rs.forEach(r => { if (o.right < r.left - SL || o.left > r.right + SL) return; if (o.bottom <= r.top + 2) up = Math.min(up, Math.max(0, (r.top - o.bottom) / 2)); else if (o.top >= r.bottom - 2) dn = Math.min(dn, Math.max(0, (o.top - r.bottom) / 2)); else up = dn = 0; })); });
+          const seen = rs.length > 0 && rs.every(r => r.top >= bd.top - 1 && r.bottom <= bot + 1), top = rs.length ? document.elementFromPoint(rs[0].left + Math.min(rs[0].width / 2, 12), rs[0].top + rs[0].height / 2) : null;
+          const chip = cd && [...cd.querySelectorAll('[data-chip]')].find(x => x.getAttribute('data-v') === v), ch = chip ? chip.getBoundingClientRect() : null, cs = getComputedStyle(el);
+          out.seg.push({ v, w: Math.round(rs.reduce((n, r) => n + r.width, 0)), h: Math.round((b - t) * 10) / 10, hit: Math.round(b - t + up + dn), seen, free: !!top && (top === el || el.contains(top)), chip: ch ? Math.round(ch.height) : 0, chipSeen: !!ch && (d => ch.top >= d.top - 1 && ch.bottom <= d.bottom + 1)((chip.closest('.db') || cd).getBoundingClientRect()),
+            button: cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && parseFloat(cs.borderTopWidth) >= 1 && cs.borderTopStyle === 'solid' }); });
+        out.note = cd ? (cd.querySelector('.ctn') || {}).textContent || '' : ''; out.legend = !!(cd && cd.querySelector('.ctn .ctk')); }
       return out; }).catch(() => null);
     if (!m) return; const phone = W <= 430;
     for (const v of m.nomark) fail(`ask ${a.scene} (pick): the spot "${v}" has no marker on the figure, so a student cannot see where to tap`);
     for (const t of m.pick) { rep.taps.push({ scene: a.scene, kind: 'pick', v: t.v, w: t.w, h: t.h }); const d = Math.min(t.w, t.h);
+      if (!t.seen) fail(`ask ${a.scene} (pick): the spot "${t.v}" is off the screen or behind the card while the ask is open, so it cannot be tapped`);
       if (phone && d < 44) fail(`ask ${a.scene} (pick): the tap area of "${t.v}" is ${t.w}×${t.h} px, under 44 px (its neighbour is too close: move the spots apart in the figure)`);
       else if (phone && d < 48) rep.tapWarnings.push(`ask ${a.scene} (pick): the tap area of "${t.v}" is ${t.w}×${t.h} px, under the 48 px wanted`); }
     for (const t of m.cpb) { rep.taps.push({ scene: a.scene, kind: 'examine', w: t.w, h: t.h }); if (Math.min(t.w, t.h) < 44) fail(`ask ${a.scene} (examine): a tick or cross button is ${t.w}×${t.h} px, under 44 px`); }
     if (a.kind === 'examine' && !m.cpb.length) fail(`ask ${a.scene} (examine): the copy shows no tick and cross buttons`);
-    for (const t of m.seg) { rep.taps.push({ scene: a.scene, kind: 'catch', w: t.w, h: t.h }); if (phone && t.h < 20) rep.tapWarnings.push(`ask ${a.scene} (catch): a phrase to tap is only ${t.h} px tall`); }
+    for (const t of m.seg) { rep.taps.push({ scene: a.scene, kind: 'catch', v: t.v, w: t.w, h: t.h, hit: t.hit, chip: t.chip });
+      if (!t.button) fail(`ask ${a.scene} (catch): the phrase "${t.v}" does not look like a button (no fill or border), so a student cannot see that it can be tapped`);
+      if (!(t.seen && t.free) && !(t.chip && t.chipSeen)) fail(`ask ${a.scene} (catch): the phrase "${t.v}" is ${t.seen ? 'covered by something' : 'not on screen above the card'} and the card has no chip for it`);
+      if (t.hit < 44 && !(t.chip >= 44 && t.chipSeen)) fail(`ask ${a.scene} (catch): the phrase "${t.v}" has a tap area only ${t.hit} px tall (another phrase is on the next line) and no chip of 44 px on the card`); }
+    if (m.seg.length && (!m.legend || !new RegExp('\\b' + m.seg.length + '\\b').test(m.note))) fail(`ask ${a.scene} (catch): the card does not say what to tap and how many phrases there are ("${(m.note || '').slice(0, 60)}")`);
   };
   /* C9: the controls, pressed once while Sir is speaking in the third step (so there is a step to go back to) */
   let ctlDone = !CONTROLS;
@@ -101,6 +124,81 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
     }
     return true;
   };
+  /* C13 figure: nothing covered (rules/figure-guide.md). Runs in the page on every sample. For each figure on the board it looks at every
+     visible <text>: (a) covered: at 2 of 3 points on its letters the topmost painted thing is another part of the same figure (not the
+     text itself, not a see-through tap area, not the player's own card or bars: a point under those is left out); (b) two labels whose boxes
+     overlap by more than a quarter of the smaller one; (c) a label running more than 2 px outside the figure. Returns [{key, fig, text, why}]. */
+  const figCheck = () => p.evaluate(() => { const out = [], seen = new Set();
+    try {
+      const st = document.createElement('style'); st.textContent = '.bin [data-figname] svg *{pointer-events:visiblePainted!important}'; document.head.appendChild(st);   // a part drawn with pointer-events:none still covers what is under it
+      try {
+        const num = v => { const m = /rgba?\(([^)]+)\)/.exec(v || ''); if (!m) return v && v !== 'none' ? 1 : 0; const q = m[1].split(/[,\s/]+/).filter(Boolean); return q.length > 3 ? parseFloat(q[3]) : 1; };
+        const eff = (el, root) => { let o = 1; for (let e = el; e && e !== root.parentNode; e = e.parentNode) { if (e.nodeType !== 1) break; o *= parseFloat(getComputedStyle(e).opacity || 1); } return o; };
+        const label = el => { const g = el.closest('[data-p]'), t = el.closest('text'); return (t ? 'the label "' + (t.textContent || '').trim().slice(0, 24) + '"' : 'a ' + el.tagName.toLowerCase()) + (g ? ' of the part "' + g.getAttribute('data-p') + '"' : ''); };
+        const ACCENT = /^[\^ˆ→⃗¯‾~˙·′″°\-–−_|]+$/;
+        for (const svg of document.querySelectorAll('.bin [data-figname] svg')) {
+          if (svg.parentNode.closest && svg.parentNode.closest('svg')) continue;                      // an inner <svg>: its outer one is checked
+          const box = svg.closest('[data-figname]'), fig = box.dataset.figname, sr = svg.getBoundingClientRect(); if (sr.width < 20 || sr.height < 20 || sr.bottom < 0 || sr.top > innerHeight) continue;
+          if (svg.getAnimations && svg.getAnimations().length) continue;                              // gliding to its new size
+          const rich = !!svg.querySelector('image, foreignObject'), T = [];
+          for (const t of svg.querySelectorAll('text')) { const txt = (t.textContent || '').trim(); if (!txt || t.closest('defs, symbol, clipPath, mask, pattern')) continue;
+            const cs = getComputedStyle(t); if (cs.visibility !== 'visible' || cs.display === 'none') continue; const r = t.getBoundingClientRect(); if (r.width < 1 || r.height < 1) continue;
+            if (eff(t, svg) <= 0.2 || num(cs.fill) * parseFloat(cs.fillOpacity || 1) <= 0.2) continue;
+            const m = t.getScreenCTM(), rot = m ? Math.abs(m.b) > 0.05 * Math.abs(m.a) : false;
+            /* points on its letters: three letters along it, at three heights (so one thin line across it never counts as cover) */
+            const pts = []; let tight = null;
+            try { const n = t.getNumberOfChars(), idx = []; for (let i = 0; i < n; i++) if (/\S/.test(t.textContent[i] || 'x')) idx.push(i);
+              const pick = idx.length >= 3 ? [idx[Math.floor(idx.length * 0.15)], idx[Math.floor(idx.length * 0.5)], idx[Math.min(idx.length - 1, Math.floor(idx.length * 0.85))]] : idx.length === 2 ? [idx[0], idx[1], idx[0]] : [idx[0] || 0, idx[0] || 0, idx[0] || 0];
+              const fx = idx.length >= 3 ? [0.5, 0.5, 0.5] : idx.length === 2 ? [0.5, 0.5, 0.25] : [0.3, 0.5, 0.7], fy = [0.42, 0.56, 0.68];
+              pick.forEach((ci, k) => { const e = t.getExtentOfChar(ci), q = new DOMPoint(e.x + e.width * fx[k], e.y + e.height * fy[k]).matrixTransform(m); pts.push([q.x, q.y]); });
+              let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const ci of [idx[0] || 0, idx[idx.length - 1] || 0]) { const e = t.getExtentOfChar(ci); for (const [cx, cy] of [[e.x, e.y + e.height * 0.2], [e.x + e.width, e.y + e.height * 0.2], [e.x, e.y + e.height * 0.85], [e.x + e.width, e.y + e.height * 0.85]]) { const q = new DOMPoint(cx, cy).matrixTransform(m); x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); } }
+              if (!t.querySelector('tspan[x], tspan[y], tspan[dy]')) tight = { left: x0, top: y0, right: x1, bottom: y1 };
+            } catch (e) { pts.length = 0; }
+            if (!pts.length) pts.push([r.left + r.width * 0.25, r.top + r.height * 0.45], [r.left + r.width * 0.5, r.top + r.height * 0.55], [r.left + r.width * 0.75, r.top + r.height * 0.6]);
+            T.push({ t, txt, r, rot, pts, tight: tight || r });
+          }
+          const add = (it, why) => { const key = fig + '|' + it.txt; if (seen.has(key)) return; seen.add(key); out.push({ key, fig, text: it.txt.slice(0, 40), why }); };
+          const coverOf = it => { let cov = 0, solid = 0, known = 0, by2 = null;
+              for (const [x, y] of it.pts) { if (x < 1 || y < 1 || x > innerWidth - 1 || y > innerHeight - 1 || x < sr.left || x > sr.right || y < sr.top || y > sr.bottom) continue;
+                let first = null, opq = false, found = false;                                           // what lies above the label at this point, top first
+                for (const el of document.elementsFromPoint(x, y)) {
+                  if (it.t.contains(el)) { found = true; break; }
+                  if (el === svg || !svg.contains(el)) break;                                           // under the card, a bar, or nothing hit: this point says nothing
+                  if (el.closest('.pkm')) continue;                                                     // the player's tap ring
+                  const o = eff(el, svg); if (o < 0.35) continue;
+                  const cs = getComputedStyle(el), ot = el.closest('text');
+                  if (ot) { if (num(cs.fill) * parseFloat(cs.fillOpacity || 1) * o < 0.35 || (ot.textContent || '').trim() === it.txt) continue;   // the same words drawn twice are an outline, not a cover
+                    first = first || el; continue; }
+                  const fa = /^(image|use)$/i.test(el.tagName) ? o : num(cs.fill) * parseFloat(cs.fillOpacity || 1) * o, sa = (parseFloat(cs.strokeWidth) || 0) > 0 ? num(cs.stroke) * parseFloat(cs.strokeOpacity || 1) * o : 0;
+                  if (fa >= 0.35) { first = first || el; if (fa >= 0.95) opq = true; continue; }
+                  if (sa >= 0.35 && el.isPointInStroke) { let inS = false; try { inS = el.isPointInStroke(new DOMPoint(x, y).matrixTransform(el.getScreenCTM().inverse())); } catch (e) {} if (inS) first = first || el; }
+                }
+                if (!found) continue; known++; if (first) { cov++; by2 = by2 || first; if (opq) solid++; }
+              }
+              /* painted over completely by a solid shape: the label cannot be seen at all, which looks clean; it is a note, not a failure */
+              if (known >= 2 && solid === known) return { note: true, why: 'is painted over by ' + label(by2) + ' (it cannot be seen; better to hide its part)' };
+              if (cov >= 2 && cov >= known * 0.6) return { why: (solid ? 'is partly covered by ' : 'is covered by ') + label(by2) };
+              return null; };
+          for (const it of T) it.a = rich ? null : coverOf(it);
+          for (const it of T) {
+            /* (c) outside the figure */
+            const b = it.tight, by = Math.max(sr.left - b.left, b.right - sr.right, sr.top - b.top, b.bottom - sr.bottom);
+            if (by > 2 && !it.rot && !(it.a && it.a.note)) { add(it, 'runs ' + Math.round(by) + ' px outside the figure'); continue; }
+            /* (a) covered */
+            if (it.a) { if (it.a.note) { const key = fig + '|' + it.txt; if (!seen.has(key)) { seen.add(key); out.push({ key, fig, text: it.txt.slice(0, 40), why: it.a.why, note: true }); } } else add(it, it.a.why); continue; }
+            /* (b) on top of another label */
+            if (it.rot || ACCENT.test(it.txt)) continue;
+            for (const ot of T) { if (ot === it || ot.rot || (ot.a && ot.a.note) || ACCENT.test(ot.txt) || ot.t.contains(it.t) || it.t.contains(ot.t)) continue; const a = it.tight, c = ot.tight;
+              const w = Math.min(a.right, c.right) - Math.max(a.left, c.left), h = Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top); if (w <= 0 || h <= 0) continue;
+              const A = (a.right - a.left) * (a.bottom - a.top), C = (c.right - c.left) * (c.bottom - c.top), sm = Math.min(A, C); if (sm <= 0) continue;
+              if (ot.txt === it.txt && w * h > 0.8 * Math.max(A, C)) continue;                           // the same words drawn twice
+              if (w * h > 0.25 * sm) { add(A <= C ? it : ot, 'overlaps the label "' + (A <= C ? ot : it).txt.slice(0, 24) + '"'); break; } }
+          }
+        }
+      } finally { st.remove(); }
+    } catch (e) {}
+    return out; }).catch(() => []);
+  let figPrev = new Set();
   while (Date.now() - t0 < 480000) {
     const s = await p.evaluate(() => {
       const board = document.querySelector('.board'), bw = board ? board.clientWidth : 0;
@@ -134,6 +232,13 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
     // a newly written line still covered on three samples in a row (about 1 s) counts as hidden; two were not enough on a busy machine, where the board's glide lags
     if (s.hid && s.hid === prevHid && s.hid === prevHid2 && !rep.hidden.includes(s.hid)) { rep.hidden.push(s.hid); await shot('hidden'); }
     prevHid2 = prevHid; prevHid = s.hid;
+    // C13: a finding that is there on two samples in a row (so not a part still fading or sliding in)
+    { const fc = await figCheck(), now = new Set(fc.map(x => x.key));
+      let fresh = '';
+      for (const x of fc) { const to = x.note ? rep.figureNotes : rep.figure; if (figPrev.has(x.key) && !rep.figure.some(y => y.key === x.key) && !to.some(y => y.key === x.key)) { to.push({ key: x.key, fig: x.fig, text: x.text, why: x.why, at: `${s.stage}-${s.step}-${s.line || 'ask'}` }); if (!x.note) fresh = x.fig; } }
+      rep.figureNotes = rep.figureNotes.filter(y => !rep.figure.some(z => z.key === y.key));    // a label first painted over and later only half covered is a failure
+      if (fresh) await shot('figure-' + fresh);                                                  // one picture for everything found on this screen
+      figPrev = now; }
     if (s.fig && s.fig !== '0x0' && s.figName) { const k = s.figName; if (figs[k] && figs[k] !== s.fig && !rep.sizeChanges.some(x => x.startsWith(k + ':'))) rep.sizeChanges.push(k + ': ' + figs[k] + ' → ' + s.fig); figs[k] = figs[k] || s.fig; }
     if (key !== lastKey) { lastKey = key; if (Date.now() - lastShot > 900) await shot(`${s.stage}-${s.step}-${s.line || 'ask'}`); }
     else if (Date.now() - lastShot > 3200) await shot(`${s.stage}-${s.step}-${s.line || 'ask'}`);
@@ -181,8 +286,8 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
     box.remove(); return out; }, L.figures).catch(() => []);
   rep.screens = files.length; rep.sheets = Math.ceil(files.length / 12);
   fs.writeFileSync(path.join(out, 'report.json'), JSON.stringify(rep, null, 1));
-  const good = rep.finished && !rep.errors.length && !rep.overflow.length && !rep.hidden.length && !rep.sizeChanges.length;
-  console.log(`${good ? 'PASS' : 'FAIL'} ${L.id} ${tag}: finished=${rep.finished} asks=${rep.asks.length} errors=${rep.errors.length} overflow=${rep.overflow.length} hidden=${rep.hidden.length} sizeChanges=${rep.sizeChanges.length} screens=${rep.screens} (${rep.seconds}s) → ${path.join(out, 'report.json')}`);
-  for (const e of rep.errors.slice(0, 6)) console.log('  error:', e.slice(0, 300)); for (const o of rep.overflow.slice(0, 6)) console.log('  too wide:', o); for (const o of rep.hidden) console.log('  cut off at the bottom / under the subtitles:', o); for (const o of rep.sizeChanges) console.log('  figure changed size:', o); for (const o of rep.figcut || []) console.log('  figure may be cut off (look at it):', o); for (const o of rep.tapWarnings) console.log('  small tap area:', o); if (rep.controls) console.log('  controls:', JSON.stringify(rep.controls));
+  const good = rep.finished && !rep.errors.length && !rep.overflow.length && !rep.hidden.length && !rep.sizeChanges.length && !rep.figure.length;
+  console.log(`${good ? 'PASS' : 'FAIL'} ${L.id} ${tag}: finished=${rep.finished} asks=${rep.asks.length} errors=${rep.errors.length} overflow=${rep.overflow.length} hidden=${rep.hidden.length} sizeChanges=${rep.sizeChanges.length} figure=${rep.figure.length} screens=${rep.screens} (${rep.seconds}s) → ${path.join(out, 'report.json')}`);
+  for (const e of rep.errors.slice(0, 6)) console.log('  error:', e.slice(0, 300)); for (const o of rep.overflow.slice(0, 6)) console.log('  too wide:', o); for (const o of rep.hidden) console.log('  cut off at the bottom / under the subtitles:', o); for (const o of rep.sizeChanges) console.log('  figure changed size:', o); for (const o of rep.figure) console.log(`  figure ${o.fig}: "${o.text}" ${o.why} (seen at ${o.at})`); for (const o of rep.figureNotes) console.log(`  figure ${o.fig}, look at it: "${o.text}" ${o.why} (seen at ${o.at})`); for (const o of rep.figcut || []) console.log('  figure may be cut off (look at it):', o); for (const o of rep.tapWarnings) console.log('  small tap area:', o); if (rep.controls) console.log('  controls:', JSON.stringify(rep.controls));
   await b.close(); process.exit(good ? 0 : 1);
 })().catch(e => { console.error('test failed to run:', e.message); process.exit(2); });

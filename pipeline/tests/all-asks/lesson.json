@@ -16,7 +16,15 @@
   "ending": "exam-tip"
  },
  "question": {
-  "text": "A ray passes through an [[eq|equilateral prism]] so that [[ie|i = e]] and each is ¾ of A. Find the [[dev|angle of deviation]]."
+  "text": "A ray passes through an [[eq|equilateral prism]] so that [[ie|i = e]] and each is ¾ of A. Find the [[dev|angle of deviation]].",
+  "subs": [
+   {
+    "text": "A ray passes through an [[eq|equilateral prism]] so that [[ie|i = e]] and each is ¾ of A. Find the [[dev|angle of deviation]]."
+   },
+   {
+    "text": "‘Kiran Traders’ planned to open a second shop within [[t6|six months]] with a [[bud|budget of ₹ 8,00,000]]. The shop opened [[ont|one month early]], because the owner hired a second team of carpenters. Sales in the first week were good and the staff were trained in time. The second team led to an [[cost|additional expense of ₹ 1,50,000]], which the owner had not planned for. State, with a reason, whether the work was done efficiently."
+   }
+  ]
  },
  "hook": {
   "title": "Test · all new asks",
@@ -425,7 +433,8 @@
      "board": [
       {
        "type": "question",
-       "at": 0.2
+       "at": 0.2,
+       "only": 0
       }
      ],
      "ask": {
@@ -826,6 +835,101 @@
           "en": "Bilkul! Profit me se hi diya jaata hai."
          }
         ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "catchsec",
+   "title": "Tap the words",
+   "scenes": [
+    {
+     "id": "s40",
+     "title": "Catch",
+     "say": [
+      {
+       "hi": "Ye case padho.",
+       "dev": "Ye case padho.",
+       "en": "Read this case."
+      },
+      {
+       "hi": "Cost ke baare me kaun se words batate hain?",
+       "dev": "Cost ke baare me kaun se words batate hain?",
+       "en": "Which words tell us about the cost?"
+      }
+     ],
+     "board": [
+      {
+       "type": "fig",
+       "fig": "bars",
+       "at": 0
+      },
+      {
+       "type": "question",
+       "only": 1,
+       "label": "The case",
+       "at": 0.2
+      }
+     ],
+     "ask": {
+      "kind": "catch",
+      "device": "trap-word",
+      "prompt": "Which words show what happened to the cost?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "t6",
+        "t": "six months",
+        "say": [
+         {
+          "hi": "Ye deadline hai, cost nahi. Phir socho.",
+          "dev": "Ye deadline hai, cost nahi. Phir socho.",
+          "en": "Ye deadline hai, cost nahi. Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "bud",
+        "t": "budget of ₹ 8,00,000",
+        "say": [
+         {
+          "hi": "Ye sirf plan tha. Phir socho.",
+          "dev": "Ye sirf plan tha. Phir socho.",
+          "en": "Ye sirf plan tha. Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "ont",
+        "t": "one month early",
+        "say": [
+         {
+          "hi": "Ye time ki baat hai. Phir socho.",
+          "dev": "Ye time ki baat hai. Phir socho.",
+          "en": "Ye time ki baat hai. Phir socho."
+         }
+        ]
+       },
+       {
+        "v": "cost",
+        "t": "additional expense of ₹ 1,50,000",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi! Cost plan se upar gayi.",
+          "dev": "Sahi! Cost plan se upar gayi.",
+          "en": "Sahi! Cost plan se upar gayi."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Kaam ke baad paisa kahan gaya, wo dhundho.",
+        "dev": "Kaam ke baad paisa kahan gaya, wo dhundho.",
+        "en": "Kaam ke baad paisa kahan gaya, wo dhundho."
        }
       ]
      }

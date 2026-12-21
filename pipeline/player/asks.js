@@ -183,7 +183,7 @@ ASKX.aim = async (A, sc, c) => {
     const set = (id, t) => { const e = $a(`[data-id="${id}"]`); if (e) e.textContent = t; };
     set("pi", Math.round(i) + "°"); set("pe", r.e == null ? "–" : r.e.toFixed(1) + "°"); set("pd", r.dev == null ? "–" : r.dev.toFixed(1) + "°"); };
   const finish = () => { if (reached) return; reached = true; i = goal.i; draw(); answer({ act:"goal" }); };
-  setSheet({ q:c.prompt, label:"Drag the ray’s tail both ways", sz:"s", body:`<div class="przr"><span>i <b data-id="pi"></b></span><span>e <b data-id="pe"></b></span><span>δ <b data-id="pd"></b></span></div>` });
+  setSheet({ q:c.prompt, label:`Drag the <i class="lgr"></i> ring at the start of the ray, both ways`, sz:"s", body:`<div class="przr"><span>i <b data-id="pi"></b></span><span>e <b data-id="pe"></b></span><span>δ <b data-id="pd"></b></span></div>` });
   draw(); box.classList.add("live"); ensure(box);
   const fromPt = (x, y) => { const r = sv.getBoundingClientRect(), p = [(x - r.left) / r.width * 340, (y - r.top) / r.height * 236], G = przGeo(D.A), din = V2.nor(V2.sub(G.P, p));
     const ang = Math.acos(Math.max(-1, Math.min(1, V2.dot(din, G.nIn)))) * 180 / Math.PI; return Math.max(lo, Math.min(hi, Math.round(ang))); };
@@ -260,7 +260,7 @@ ASKX.cell = async (A, sc, c) => {
   const grid = () => `<div class="celw">${A.name ? `<span class="celn">${MX(A.name)}</span>` : ""}<div class="cel ${A.bracket || "mat"}"><div class="celg" style="grid-template-columns:${A.rowh ? "auto " : ""}repeat(${K},minmax(38px,1fr))">`
     + (A.colh ? (A.rowh ? `<i></i>` : "") + A.colh.map(h => `<i class="ch">${MX(h)}</i>`).join("") : "")
     + Array.from({ length:R }, (_, r) => (A.rowh ? `<i class="rh">${MX(A.rowh[r] || "")}</i>` : "") + Array.from({ length:K }, (_, k) => cellHTML(r + 1, k + 1)).join("")).join("") + `</div></div></div>`;
-  const sheet = () => setSheet({ q:c.prompt, sz:R > 2 ? "l" : "", label:done ? "" : "Tap the cell", body:grid() });
+  const sheet = () => setSheet({ q:c.prompt, sz:R > 2 ? "l" : "", label:done ? "" : "Tap the empty cell where it goes", body:grid() });
   sheet();
   window.ASKPLAN = which => { const w = W.map(x => x.cell.join(",")).find(k => !no[k]) || Array.from({ length:R * K }, (_, i) => `${Math.floor(i / K) + 1},${i % K + 1}`).find(k => k !== ok && fill[k] == null && !no[k]);
     return [{ tap:`.card [data-act="cell"][data-v="${which === "wrong" && w ? w : ok}"]` }]; };

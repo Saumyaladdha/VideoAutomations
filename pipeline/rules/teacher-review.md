@@ -43,6 +43,8 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 - Every tappable spot on a figure is at least 48 px on a 360 px wide screen and carries a visible marker.
 - The card names the choices ("Tap Morning, Afternoon or Evening on the picture").
 - Marking a copy shows two buttons on every line, a tick and a cross. No hidden second tap.
+- What to tap is obvious: everything tappable looks like a button while the ask is open, nothing else does, and the card says what to tap and how many choices there are ("Tap one of the 4 highlighted phrases").
+- A phrase to tap in the question (catch) is a filled, bordered button; when it is on a crowded line or hidden behind the card, the same phrases are also buttons in the card. After the ask nothing in the question looks tappable.
 - A lesson has at most one panel-style ask (examine, sort, order, cell) for every 3 marks, so the student is not learning a new control at every step.
 
 ### R5. The student controls the pace
@@ -106,7 +108,7 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 | C1 wrong-answer label | "Correct!" after a wrong or far answer; an answer filled in for the student | `test.js --wrong` |
 | C2 clip boundary | a sentence missing from a clip or spoken in the next one | `check_speech.py` (error) |
 | C3 option letters | a spoken letter that is not that option on the card; an MCQ part without the paper's options | `validate.py` |
-| C4 tap spots | tap spots under 48 px at 360 wide, or without a marker | `test.js` |
+| C4 tap spots | tap spots under 48 px at 360 wide, or without a marker; a phrase to tap that does not look like a button, is off screen or under 44 px with no button for it in the card; a card without the count of choices | `test.js` |
 | C5 silence and pace | pauses over 1.5 s inside a clip; pace outside 1.8 to 3.6 words a second | `check_speech.py` (error) |
 | C6 length budget | voice time and ask count against the table in R6 | `validate.py` |
 | C7 spoken steps | a number Sir says in a calculation that is not on the board in that scene | `validate.py` |
@@ -115,6 +117,7 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 | C10 slow phone | page weight; delay before each line on a throttled connection | `test.js --slow` |
 | C11 engagement gate | first ask after 20 s; talk over 45 s; praise over 6 s; sentences over 16 words; too many choose-one asks | `validate.py` |
 | C12 teacher sign-off | wrong terms, confusing explanations | one teacher per subject reviews one lesson before the rest are made |
+| C13 figure: nothing covered | text or a label covered by another element of the figure, labels overlapping, a label outside its figure | `test.js` |
 
 ## Three standing rules
 1. A teacher's fault report becomes a check in the same week. The fix is not finished until a check would have caught it.

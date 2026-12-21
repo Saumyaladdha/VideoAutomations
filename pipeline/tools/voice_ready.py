@@ -15,7 +15,7 @@ STEP = lambda *p: os.path.join(ROOT, 'pipeline', 'steps', *p)
 def tested(d):
     V = load(os.path.join(d, 'validate.json'), {}) or {}
     reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json'))]
-    return not V.get('errors') and len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges')) for r in reps)
+    return not V.get('errors') and len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges', 'figure')) for r in reps)
 
 def main():
     a = sys.argv[1:]; batch = a[a.index('--batch') + 1] if '--batch' in a else '5'; cap = a[a.index('--cap') + 1] if '--cap' in a else '90'

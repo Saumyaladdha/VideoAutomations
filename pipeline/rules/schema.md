@@ -127,7 +127,7 @@ Items that change what is already there:
 | `mcq` | taps one of 2 to 4 options in the card | options; short options (≤ 16 characters) sit side by side |
 | `tiles` | taps a big value tile | 2 to 4 options with short values (`"1/2"`, `"6/36"`) |
 | `pick` | taps a part of the figure (the card shows no list: the figure is the answer) | options whose `v` matches `data-pick="v"` in the section's figure |
-| `catch` | taps the missed words in the question card | options whose `v` matches `[[v|…]]` in the question; a `question` item in the same section |
+| `catch` | taps the missed words in the question card: each phrase becomes a button there, and the card repeats them as buttons when a phrase is on a crowded line or out of view | options whose `v` matches `[[v|…]]` in the question and whose `t` is the phrase itself (it is the text of the card's button); two to four phrases of about five words or fewer; a `question` item in the same section |
 | `slider` | drags through figure states to a goal | `states`: [{`parts`: [..], `label`, `status`, `tone`?, `goal`?}], `start`, `ok_say`; exactly one goal |
 
 - **Every option has its own `say`.** The right option's line is the praise and the reason. Each wrong option's line names that mistake and ends "phir socho." without giving the answer.
