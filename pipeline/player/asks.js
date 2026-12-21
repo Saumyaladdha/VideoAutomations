@@ -207,7 +207,7 @@ ASKX.aim = async (A, sc, c) => {
 ASKX.lightning = async (A, sc, c) => {
   /* a quick true / false round at the student's own pace: no timer, and nothing is ever answered for them.
      Each tap gets its verdict at once; after 15 s with no tap Sir nudges once (the ask's hint, else the line every lesson shares). */
-  const C = A.cards || [], YES = ["Sahi!", "Bilkul!", "Haan!", "Wah!", "Ekdum sahi!"]; let k = 0, score = 0;
+  const C = A.cards || [], YES = ["Right!", "Exactly!", "Correct!", "Well done!", "Spot on!"]   /* English on screen, always */; let k = 0, score = 0;
   const body = () => `<div class="lgt"><div class="lgtc">${k < C.length ? MX(C[k].t) : `${score} / ${C.length}`}</div></div>`
     + (k < C.length ? `<div class="lgtb"><button class="opt" data-act="tf" data-v="0">✗ False</button><button class="opt" data-act="tf" data-v="1">✓ True</button></div>` : "");
   const sheet = () => setSheet({ q:c.prompt, label:k < C.length ? `True or false · ${k + 1} of ${C.length}` : "", body:body() });
@@ -218,7 +218,7 @@ ASKX.lightning = async (A, sc, c) => {
       if (a.act === "idle") { if (!nudged && c.idleClip) { nudged = true; await say(c.idleClip, { soft:true, tone:"hint" }); } continue; }
       if (a.act !== "tf" || k >= C.length) continue;
       const ok = (a.v === "1") === !!C[k].true; if (ok) score++; const tr = !!C[k].true; k++; sheet();
-      bubTone(ok ? "ok" : "no", ok ? YES[(k - 1) % YES.length] : (tr ? "Nahi, ye sach hai." : "Nahi, ye galat hai."), ok ? "+" + (A.xp_each || 5) + " XP" : "It was " + (tr ? "true" : "false")); if (k >= C.length) break; } }
+      bubTone(ok ? "ok" : "no", ok ? YES[(k - 1) % YES.length] : "Not quite.", ok ? "+" + (A.xp_each || 5) + " XP" : "It was " + (tr ? "true" : "false")); if (k >= C.length) break; } }
   finally { IDLE = null; }
   setSheet({ q:c.prompt, label:"", body:body(), done:`<span class="${score === C.length ? "" : "nt"}">${score} of ${C.length} right</span>` }); addXP(score * (A.xp_each || 5)); c.onAns();
   return score === C.length ? {} : { tone:"say" };                                           // a round with a miss does not end on "Correct!"
