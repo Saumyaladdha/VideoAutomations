@@ -76,3 +76,5 @@ These were found by reviewers during the first two lessons (2026-12-14). None of
 - **The view jumps to the top of a section at a scene start** when a scene re-pins a figure (several lessons). Cosmetic.
 - **`tests/all-asks` fails `validate.py`** (52 errors, mostly rules v2 budgets on a test lesson that is not a real lesson). Give the test lesson `"test": true` and skip the budget checks for it.
 - **Map note in test.js**: "figure may be cut off" on a full-width map is a false alarm (geography lessons); the screens are whole.
+- **Pick card list loses subscripts** [player]: `pickNote` in runtime.js builds the list of choices with `plain()`, which drops `<sub>`/`<sup>`, so "dB_x" shows as "dB x" (c12-phy-moving-charges-01; the writer used Unicode "dBₓ" instead). Keep sub and sup in that list.
+- **Card cuts the last line of a long board point at 360×640** [player]: when an ask opens right after a long point, the card can slice its last line (c12-phy-moving-charges-01 `13_ask-s04`). `ensure()` should keep the newest block's bottom above the card's top.
