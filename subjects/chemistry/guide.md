@@ -247,3 +247,8 @@ What the Chemistry teacher said, and what it means here:
 - "Answers and explanations should be concise, clear and point-wise, so students can frame answers in the exam." Every part ends with numbered points sized to the marks; a numerical ends with the answer line and its unit. The end card shows the whole answer.
 - "Lack of student engagement." The first ask within 20 s; no stretch of talk over 45 s (the Carbonyl lesson waited 82 s).
 - "Marked answer is wrong but still showing correct" (Solutions, part ii, the guess of the osmotic pressure). The player fault is fixed. A guess ask is used only where the student can reason to an estimate, and its feedback says how far the guess was.
+
+### From the user, 21 December 2026 (after seeing the reshaped d-block lesson)
+
+- No confidence step in Chemistry: do not use `"bet": true` (the "Sure / Think so / Guessing" buttons after an answer). The student answers and Sir responds; nothing in between.
+- No guessing asks in Chemistry: no `estimate` ask and no "what do you guess" line. Every ask is a step of the answer (a species, a product, a number, the paper's own option).

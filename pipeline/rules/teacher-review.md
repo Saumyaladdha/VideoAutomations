@@ -70,6 +70,7 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 - An ask stays only if it is a step the marking scheme rewards, or the trap of the question. No warm-up asks.
 - At most one ask in three is choose-one (mcq, two, lightning). The others make the student build, order, mark, tap or fill.
 - No guessing ask on a plain fact (a fact cannot be reasoned out). Use the figure or the question's words instead.
+- **The outsider test (added 21 December 2026, from the user, on the Maths vectors lesson: the board showed (9i+0j+9k)/3 and the ask was "Divide by 3").** A person who has never studied the chapter must not be able to answer an ask from what is on the screen. Not allowed: finishing arithmetic Sir has already set up (divide, add, multiply two numbers), reading a value off the board, picking the option that repeats the last line. The student does the step that needs the chapter: which formula or principle, where each term goes, the sign, the unit, the reason, the next line of the method. When the mark is for a calculation, Sir writes the set-up and the student produces the result; every wrong option is the result a real mistake gives (the ratio swapped, external for internal division, a dropped sign), each one computed. An ask that fails this test is removed or replaced, even if the lesson then has fewer asks than the table allows.
 - Sir talks at most 45 s at a stretch; after every three sentences something appears on the board or is asked.
 
 ### R8. Short feedback, a voice with direction, Class 12 register

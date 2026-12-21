@@ -63,3 +63,4 @@ Report each failure as: scene id · what the student sees or hears · the fix.
 ## Teachers' review (rules version 2)
 
 Every review also goes through `rules/teacher-review.md`, R1 to R12. A lesson that a subject teacher would call lengthy, padded with asks, looser than the textbook, or unclear to tap gets `Verdict: FIX`, even when every script check passes.
+- [ ] The outsider test (R7): no ask can be answered from the screen by someone who never studied the chapter (plain arithmetic, reading the board, the option that repeats the last line).

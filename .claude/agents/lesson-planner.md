@@ -32,3 +32,5 @@ Principles:
 ## Rules version 2 (teachers' review, 21 December 2026)
 
 Read `pipeline/rules/teacher-review.md` before planning; where it disagrees with an older rules file, it wins. The plan states, at the top: the marks, the voice budget in seconds and the number of asks allowed (R6), and the time of the first ask (within 20 s). Every ask is a step the marking scheme rewards or the trap (R7); at most one ask in three is choose-one; no guessing ask on a plain fact. Plan the exam answer of every part in points (R10) and every line of working Sir will speak (R9). People, examples and pictures suit a 17-year-old before the board exam (R8).
+
+- **The outsider test** (teacher-review.md, R7): for every ask, answer it as a person who never studied the chapter, using only the screen. If that person gets it right (finishing arithmetic Sir set up, reading the board, the option that repeats the last line), the ask fails: replace it with the step that needs the chapter, or remove it.

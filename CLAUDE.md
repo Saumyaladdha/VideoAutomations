@@ -72,6 +72,7 @@ Read `pipeline/rules/lesson-rules.md` and `pipeline/rules/teacher-review.md` bef
 
 - **Length follows the marks** (rules v2, R6). 1 mark: at most 75 s of voice and 1 or 2 asks. 2 marks: 120 s, 2 asks. 3 marks: 150 s, 2 or 3. 4 marks: 210 s, 3 or 4. 5 marks: 240 s, 4. 6 marks: 300 s, 4 or 5. 8 marks: 360 s, 5. The first ask comes within 20 s. Sir never talks more than 45 s at a stretch.
 - **Every ask earns a mark** or is the trap. No warm-up asks, no guessing a plain fact, at most one ask in three is choose-one.
+- **The outsider test.** Someone who has not studied the chapter must not be able to answer an ask from the screen: no finishing arithmetic Sir has set up ("divide by 3"), no reading off the board. The student does the step that needs the chapter (the formula, where each term goes, the sign, the reason); wrong options are what real mistakes give.
 - **Short feedback.** After a right answer: one word and the reason, 15 words at most. After a wrong answer: one nudge of 18 words at most. The end is 10 s at most.
 - **Everything Sir works out is written**, and each part ends with its exam answer in points with the marks.
 - **The paper's own options and letters** when a part is an MCQ; Sir names an option by its words and its letter.

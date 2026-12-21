@@ -18,7 +18,8 @@ ORDER = ['physics', 'chemistry', 'maths', 'biology', 'accountancy', 'business-st
 
 def finished(d, L):
     """--finished: is this lesson ready to show a teacher? It declares rules 2, validate.json is newer than lesson.json and has no
-    errors, every clip of the lesson has a recording of its present words, the page is newer than the lesson and the last
+    errors, every clip of the lesson has a recording of its present words, review/ask-check.md (written after the last edit by a reviewer
+    who did not write the lesson) ends "Verdict: PASS", the page is newer than the lesson and the last
     recording, and the three test runs made after that page all finished clean."""
     mt = lambda p: os.path.getmtime(p) if os.path.exists(p) else 0
     lj, pg = mt(os.path.join(d, 'lesson.json')), mt(os.path.join(d, 'index.html'))
@@ -30,6 +31,9 @@ def finished(d, L):
     for k in clips(L):
         if (meta.get(k) or {}).get('hash') != now.get(k) or not os.path.exists(os.path.join(d, 'audio', k + '.mp4')): return False
     if pg < mt(os.path.join(d, 'dur.json')): return False
+    # the asks were checked by a reviewer who did not write the lesson, after its last edit (the outsider test, teacher-review.md R7)
+    ac = os.path.join(d, 'review', 'ask-check.md')
+    if mt(ac) < lj or not open(ac, encoding='utf8').read().rstrip().splitlines()[-1].strip().startswith('Verdict: PASS'): return False
     reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json')) if mt(f) >= pg]
     return len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges')) for r in reps)
 
@@ -91,7 +95,7 @@ def main():
             ('heart-demo', 'Human heart, drawn part by part', 'Biology · Class 11 · Body Fluids and Circulation', 'Drawn as a student draws it in the exam: chambers, valves and vessels as Sir names them, blue and red blood flow, tap the chambers; it ends with the NCERT textbook figure'),
             ('map-demo', 'Harappan sites on the map', 'History · Class 12 · Bricks, Beads and Bones', 'An accurate map (India with its official boundary): the sites appear one by one and the student taps the right pin')]
     items = []
-    for lid, t, ch, note in SHOW:
+    for lid, t, ch, note in ([] if '--finished' in a_args else SHOW):                      # the samples predate rules version 2: not on the finished page
         d = os.path.join(ROOT, 'pipeline', 'tests', lid); L = load(os.path.join(d, 'lesson.json')) or {}
         if not os.path.exists(os.path.join(d, 'index.html')): continue
         os.makedirs(os.path.join(out, 'showcase', lid)); t_ = os.path.join(out, 'showcase', lid); clips = glob.glob(os.path.join(d, 'audio', '*.mp4'))

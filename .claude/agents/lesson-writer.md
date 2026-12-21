@@ -55,3 +55,5 @@ Read `pipeline/rules/teacher-review.md` before writing; where it disagrees with 
 - A part that is an MCQ shows the paper's own options, letters and order; Sir names an option by words and letter (R3).
 - The book's term first, in the book's words (R11).
 - Tap spots on a figure at least 48 px at 360 wide, visibly part of the figure (R4).
+
+- **The outsider test** (teacher-review.md, R7): for every ask, answer it as a person who never studied the chapter, using only the screen. If that person gets it right (finishing arithmetic Sir set up, reading the board, the option that repeats the last line), the ask fails: replace it with the step that needs the chapter, or remove it.

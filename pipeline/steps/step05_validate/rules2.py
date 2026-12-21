@@ -208,6 +208,11 @@ def check(L, d):
     for sec in secs:
         for sc in sec.get('scenes') or []:
             a = sc.get('ask') or {}
+            # the outsider test (R7), the part a script can see: the question put to the student is only the arithmetic Sir has set up
+            if a and not a.get('paper'):
+                ens = [x.get('en') or '' for x in sc.get('say') or []]; asked = (str(a.get('q') or '') + ' ' + (ens[-1] if ens else '')).lower()
+                if re.search(r'\b(now |then |just )?(divide|multiply|add|subtract)\b[^.?]{0,40}\bby \d|\b(divide|multiply) by\b|\bwhat is \d+(\.\d+)? ?(plus|minus|times|into|by|divided by|[+−×÷/*-]) ?\d', asked):
+                    add('C11', f'scene {sc["id"]}', 'the ask is only arithmetic Sir has already set up ("' + asked.strip()[:70] + '…"): a person who never studied the chapter can answer it (the outsider test, R7). Ask for the step that needs the chapter: the formula, where each term goes, the sign, the result of the whole calculation with real-mistake options')
             if a.get('kind') == 'estimate' and (a.get('close') == 0): add('C11', f'scene {sc["id"]}', 'an estimate that must be exactly right ("close": 0) is a guess at a plain fact: a fact cannot be reasoned out by guessing (R7). Use the figure or the question\'s words', False)
 
     # ---- C3 the paper's options and the letters Sir speaks

@@ -28,3 +28,5 @@ End with `Examiner verdict: PASS` or `Examiner verdict: FIX` and numbered fixes.
 ## Rules version 2 (teachers' review, 21 December 2026)
 
 Also check against `pipeline/rules/teacher-review.md`: R3 (the paper's options and letters), R9 (every step Sir speaks is written), R10 (each part ends with its exam answer in points, sized to the marks), R11 (the book's term in the book's words). Read `docs/teacher-review-2026-12.md` once: it shows what the subject teachers reject.
+
+- **The outsider test** (teacher-review.md, R7): for every ask, answer it as a person who never studied the chapter, using only the screen. If that person gets it right (finishing arithmetic Sir set up, reading the board, the option that repeats the last line), the ask fails: replace it with the step that needs the chapter, or remove it.

@@ -33,3 +33,5 @@ End with `Content verdict: PASS` or `Content verdict: FIX` and numbered fixes. T
 ## Rules version 2 (teachers' review, 21 December 2026)
 
 Also check against `pipeline/rules/teacher-review.md`: R6 (length and asks for the marks), R7 (every ask earns a mark; first ask within 20 s; no warm-ups; no guessing a plain fact), R8 (short feedback, short sentences, Class 12 register, a 10 s ending). Judge it as the subject teacher would: is it lengthy, is any ask padding, is any explanation looser than the textbook? Say so plainly.
+
+- **The outsider test** (teacher-review.md, R7): for every ask, answer it as a person who never studied the chapter, using only the screen. If that person gets it right (finishing arithmetic Sir set up, reading the board, the option that repeats the last line), the ask fails: replace it with the step that needs the chapter, or remove it.
