@@ -12,27 +12,28 @@ p.lead { color:var(--soft); margin:0 0 22px; max-width:62ch; }
 h2 { font-size:17px; margin:26px 0 8px; }
 h2 i { font-style:normal; font-weight:400; color:var(--soft); margin-left:6px; }
 h3 { font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); margin:38px 0 0; }
-a.row { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) 74px 84px; gap:12px; align-items:center; padding:12px 14px; background:var(--card);
+a.row { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) 74px 150px; gap:12px; align-items:center; padding:12px 14px; background:var(--card);
   border:1px solid var(--line); border-radius:10px; margin:6px 0; color:inherit; text-decoration:none; }
 a.row:hover, a.row:focus-visible { border-color:var(--go); outline:none; }
 .t { font-weight:600; } .c { color:var(--soft); font-size:14px; } .m { font-variant-numeric:tabular-nums; font-size:14px; }
 .v { color:var(--go); font-size:14px; text-align:right; }
+.ok { font-weight:600; color:#13804a; font-size:12px; border:1px solid #13804a; border-radius:4px; padding:0 4px; }
 @media (max-width:600px) { a.row { grid-template-columns:1fr auto; } .c { grid-column:1 / -1; order:3; } .v { display:none; } }
 code { background:var(--card); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:14px; }
 </style></head><body><main>
 <h1>Guided lessons</h1>
-<p class="lead">35 lessons from CBSE board questions. Open one and press Start: Sir speaks, the board fills in with the exam answer, and you answer the small questions on the way. Use Google Chrome. Each lesson is a page in <code>lessons/&lt;subject&gt;/&lt;id&gt;/index.html</code> with its voice in the <code>audio</code> folder beside it.</p>
+<p class="lead">37 lessons from CBSE board questions. Open one and press Start: Sir speaks, the board fills in with the exam answer, and you answer the small questions on the way. Use Google Chrome. Each lesson is a page in <code>lessons/&lt;subject&gt;/&lt;id&gt;/index.html</code> with its voice in the <code>audio</code> folder beside it. <b class="ok">checked</b> marks the 23 lessons an independent final reviewer passed (<code>review/final-check.md</code> ends <code>Verdict: PASS</code>).</p>
 <section><h2>Physics <i>8</i></h2>
 <a class="row" href="lessons/physics/c12-phy-dual-nature-01/index.html">
   <span class="t">Street-light photocell</span>
   <span class="c">Dual Nature of Radiation and Matter</span>
   <span class="m">4 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/physics/c12-phy-electric-charges-01/index.html">
   <span class="t">Lightning and a closed car</span>
   <span class="c">Electric Charges and Fields</span>
   <span class="m">1 mark</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/physics/c10-electricity-parallel-01/index.html">
   <span class="t">Three resistors in parallel</span>
   <span class="c">Electricity</span>
@@ -42,7 +43,7 @@ code { background:var(--card); border:1px solid var(--line); border-radius:5px; 
   <span class="t">Field on the axis of a loop</span>
   <span class="c">Moving Charges and Magnetism</span>
   <span class="m">5 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/physics/c12-prism-min-deviation-01/index.html">
   <span class="t">Equilateral prism, i = e</span>
   <span class="c">Ray Optics</span>
@@ -64,22 +65,27 @@ code { background:var(--card); border:1px solid var(--line); border-radius:5px; 
   <span class="m">3 marks</span>
   <span class="v">silent</span></a>
 </section>
-<section><h2>Chemistry <i>3</i></h2>
+<section><h2>Chemistry <i>4</i></h2>
 <a class="row" href="lessons/chemistry/c12-chem-carbonyl-01/index.html">
   <span class="t">Four clues name A, B and C</span>
   <span class="c">Aldehydes, Ketones and Carboxylic Acids</span>
   <span class="m">3 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
+<a class="row" href="lessons/chemistry/c12-chem-electrochemistry-01/index.html">
+  <span class="t">Zn–Cu cell: will it run?</span>
+  <span class="c">Electrochemistry</span>
+  <span class="m">4 marks</span>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/chemistry/c12-chem-solutions-01/index.html">
   <span class="t">Count the particles first</span>
   <span class="c">Solutions</span>
   <span class="m">5 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/chemistry/c12-chem-d-block-01/index.html">
   <span class="t">Yellow turned orange</span>
   <span class="c">The d- and f-Block Elements</span>
   <span class="m">1 mark</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
 <section><h2>Mathematics <i>3</i></h2>
 <a class="row" href="lessons/maths/c12-math-determinants-01/index.html">
@@ -96,24 +102,29 @@ code { background:var(--card); border:1px solid var(--line); border-radius:5px; 
   <span class="t">Section formula: R at 2:1</span>
   <span class="c">Vector Algebra</span>
   <span class="m">2 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
-<section><h2>Biology <i>3</i></h2>
+<section><h2>Biology <i>4</i></h2>
+<a class="row" href="lessons/biology/c12-bio-biotech-principles-01/index.html">
+  <span class="t">Two strands: name them, find the cuts</span>
+  <span class="c">Biotechnology: Principles and Processes</span>
+  <span class="m">2 marks</span>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/biology/c12-bio-health-disease-01/index.html">
   <span class="t">Antibody: name P, Q and R</span>
   <span class="c">Human Health and Disease</span>
   <span class="m">2 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/biology/c12-bio-molecular-basis-01/index.html">
   <span class="t">Replicating fork: A and R</span>
   <span class="c">Molecular Basis of Inheritance</span>
   <span class="m">1 mark</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/biology/c12-bio-inheritance-01/index.html">
   <span class="t">Reading a thalassemia pedigree</span>
   <span class="c">Principles of Inheritance and Variation</span>
   <span class="m">4 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
 <section><h2>Accountancy <i>3</i></h2>
 <a class="row" href="lessons/accountancy/c12-acc-partnership-basics-01/index.html">
@@ -142,12 +153,12 @@ code { background:var(--card); border:1px solid var(--line); border-radius:5px; 
   <span class="t">Objectives in a startup case</span>
   <span class="c">Nature and Significance of Management</span>
   <span class="m">3 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/business-studies/c12-bst-nature-of-mgmt-03/index.html">
   <span class="t">Explain three characteristics</span>
   <span class="c">Nature and Significance of Management</span>
   <span class="m">6 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
 <section><h2>Economics <i>3</i></h2>
 <a class="row" href="lessons/economics/c12-eco-national-income-01/index.html">
@@ -171,51 +182,51 @@ code { background:var(--card); border:1px solid var(--line); border-radius:5px; 
   <span class="t">A deed of hire, 1873</span>
   <span class="c">Colonialism and the Countryside</span>
   <span class="m">4 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/history/c12-hist-kinship-caste-class-01/index.html">
   <span class="t">Two views on the Dharmashastras</span>
   <span class="c">Kinship, Caste and Class</span>
   <span class="m">8 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/history/c12-hist-peasants-zamindars-01/index.html">
   <span class="t">Peasants who left the village</span>
   <span class="c">Peasants, Zamindars and the State</span>
   <span class="m">1 mark</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
 <section><h2>Geography <i>3</i></h2>
 <a class="row" href="lessons/geography/c12-geo-human-settlements-01/index.html">
-  <span class="t">Towns fell, people rose</span>
+  <span class="t">Twelve fewer towns in 1911</span>
   <span class="c">Human Settlements</span>
   <span class="m">3 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/geography/c12-geo-primary-activities-01/index.html">
   <span class="t">Tenzin&#x27;s sheep, Peter&#x27;s ranch</span>
   <span class="c">Primary Activities</span>
   <span class="m">5 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/geography/c12-geo-world-population-01/index.html">
   <span class="t">Country Z on the curve</span>
   <span class="c">The World Population: Distribution, Density and Growth</span>
   <span class="m">1 mark</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
 <section><h2>Political Science <i>3</i></h2>
 <a class="row" href="lessons/political-science/c12-pol-bipolarity-01/index.html">
   <span class="t">Four events, oldest first</span>
   <span class="c">The End of Bipolarity</span>
   <span class="m">1 mark</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/political-science/c12-pol-bipolarity-02/index.html">
   <span class="t">Shock Therapy: the best way?</span>
   <span class="c">The End of Bipolarity</span>
   <span class="m">2 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 <a class="row" href="lessons/political-science/c12-pol-bipolarity-03/index.html">
   <span class="t">India and Russia: three reasons</span>
   <span class="c">The End of Bipolarity</span>
   <span class="m">6 marks</span>
-  <span class="v">with voice</span></a>
+  <span class="v"><b class="ok">checked</b> with voice</span></a>
 </section>
 <h3>Reference videos</h3>
 <section><h2>Before teacher review <i>5</i></h2>

@@ -17,7 +17,7 @@ E_ = html.escape
 def main():
     subs = [s for s in ORDER if os.path.isdir(os.path.join(LESSONS, s))] + sorted(
         s for s in os.listdir(LESSONS) if os.path.isdir(os.path.join(LESSONS, s)) and s not in ORDER)
-    blocks, n = [], 0
+    blocks, n, n_ok = [], 0, 0
     for s in subs:
         rows = []
         for d in sorted(glob.glob(os.path.join(LESSONS, s, '*'))):
@@ -25,11 +25,16 @@ def main():
             if not L or not os.path.exists(os.path.join(d, 'index.html')): continue
             clips = len(glob.glob(os.path.join(d, 'audio', '*.mp4')))
             m = L.get('marks')
+            fc = os.path.join(d, 'review', 'final-check.md'); ok = False
+            if os.path.exists(fc) and os.path.getmtime(fc) >= os.path.getmtime(os.path.join(d, 'lesson.json')):
+                v = [l.strip() for l in open(fc, encoding='utf8') if l.startswith('Verdict:')]
+                ok = bool(v) and v[-1] == 'Verdict: PASS'
+            n_ok += ok
             rows.append((L.get('chapter', ''), m or 0, f'''<a class="row" href="lessons/{s}/{os.path.basename(d)}/index.html">
   <span class="t">{E_(L.get('title', L.get('id', '')))}</span>
   <span class="c">{E_(L.get('chapter', ''))}</span>
   <span class="m">{m} mark{'s' if m != 1 else ''}</span>
-  <span class="v">{'with voice' if clips else 'silent'}</span></a>'''))
+  <span class="v">{'<b class="ok">checked</b> ' if ok else ''}{'with voice' if clips else 'silent'}</span></a>'''))
         if rows:
             rows.sort(key=lambda r: (r[0], r[1])); n += len(rows)
             blocks.append(f'<section><h2>{E_(NAMES.get(s, s.title()))} <i>{len(rows)}</i></h2>\n' + '\n'.join(r[2] for r in rows) + '\n</section>')
@@ -55,16 +60,17 @@ p.lead {{ color:var(--soft); margin:0 0 22px; max-width:62ch; }}
 h2 {{ font-size:17px; margin:26px 0 8px; }}
 h2 i {{ font-style:normal; font-weight:400; color:var(--soft); margin-left:6px; }}
 h3 {{ font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); margin:38px 0 0; }}
-a.row {{ display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) 74px 84px; gap:12px; align-items:center; padding:12px 14px; background:var(--card);
+a.row {{ display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) 74px 150px; gap:12px; align-items:center; padding:12px 14px; background:var(--card);
   border:1px solid var(--line); border-radius:10px; margin:6px 0; color:inherit; text-decoration:none; }}
 a.row:hover, a.row:focus-visible {{ border-color:var(--go); outline:none; }}
 .t {{ font-weight:600; }} .c {{ color:var(--soft); font-size:14px; }} .m {{ font-variant-numeric:tabular-nums; font-size:14px; }}
 .v {{ color:var(--go); font-size:14px; text-align:right; }}
+.ok {{ font-weight:600; color:#13804a; font-size:12px; border:1px solid #13804a; border-radius:4px; padding:0 4px; }}
 @media (max-width:600px) {{ a.row {{ grid-template-columns:1fr auto; }} .c {{ grid-column:1 / -1; order:3; }} .v {{ display:none; }} }}
 code {{ background:var(--card); border:1px solid var(--line); border-radius:5px; padding:1px 5px; font-size:14px; }}
 </style></head><body><main>
 <h1>Guided lessons</h1>
-<p class="lead">{n} lessons from CBSE board questions. Open one and press Start: Sir speaks, the board fills in with the exam answer, and you answer the small questions on the way. Use Google Chrome. Each lesson is a page in <code>lessons/&lt;subject&gt;/&lt;id&gt;/index.html</code> with its voice in the <code>audio</code> folder beside it.</p>
+<p class="lead">{n} lessons from CBSE board questions. Open one and press Start: Sir speaks, the board fills in with the exam answer, and you answer the small questions on the way. Use Google Chrome. Each lesson is a page in <code>lessons/&lt;subject&gt;/&lt;id&gt;/index.html</code> with its voice in the <code>audio</code> folder beside it. <b class="ok">checked</b> marks the {n_ok} lessons an independent final reviewer passed (<code>review/final-check.md</code> ends <code>Verdict: PASS</code>).</p>
 {chr(10).join(blocks)}
 {'<h3>Reference videos</h3>' + chr(10) + chr(10).join(vids) if vids else ''}
 </main></body></html>
