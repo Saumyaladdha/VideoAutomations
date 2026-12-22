@@ -243,7 +243,8 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
     if (s.fig && s.fig !== '0x0' && s.figName) { const k = s.figName; if (figs[k] && figs[k] !== s.fig && !rep.sizeChanges.some(x => x.startsWith(k + ':'))) rep.sizeChanges.push(k + ': ' + figs[k] + ' → ' + s.fig); figs[k] = figs[k] || s.fig; }
     if (key !== lastKey) { lastKey = key; if (Date.now() - lastShot > 900) await shot(`${s.stage}-${s.step}-${s.line || 'ask'}`); }
     else if (Date.now() - lastShot > 3200) await shot(`${s.stage}-${s.step}-${s.line || 'ask'}`);
-    if (s.mode === 'end') { await sleep(3500); await shot('end'); rep.finished = true; rep.xp = s.xp; break; }
+    if (s.mode === 'end') { await sleep(3500); await shot('end'); await sleep(5000); await shot('end-answer');   /* the second shot is after Sir's last word: the board has glided back to the top of the model answer */
+      rep.finished = true; rep.xp = s.xp; break; }
     /* C1: after a wrong answer, never the green bubble, and nothing ticked until the student (the test) taps the right one */
     if (wrongIn && (!s.ask || s.ask.scene !== wrongIn)) wrongIn = '';
     if (wrongIn) { if (s.bubOk && Date.now() - wrongAt < 2500) fail(`ask ${wrongIn}: the bubble says "Correct!" right after a wrong answer`);
