@@ -12,6 +12,10 @@ Read these four, in this order. Half an hour, and you will know what to do.
 
 | # | File | What it tells you |
 |---|---|---|
+| 0 | **`docs/FULL-PROCESS.md`** | **Start here.** The whole process in one place: what we made so far, where the data is, every step with its commands and prompts, a worked example (Chemistry chapter 1), figures and NCERT pictures |
+| | `docs/SUBJECTS.md` | Each of the 10 subjects: what is special, what its teachers said and why, what changed, which lessons to copy |
+| | `lessons/CATALOGUE.md` | Every lesson made so far: chapter, marks, pattern, asks, length, final-check verdict (`pipeline/tools/build_catalogue.py`) |
+| | `docs/PRODUCTION-PLAN.md` | How to make this production-grade and streamlined: cloud runs, CI, storage, voice, data gaps, phases, roles |
 | 1 | `docs/teacher-review-2026-12.md` | What the subject teachers said about the first lessons (lengthy, boring, faults), **why** each thing happened, and what was changed |
 | 2 | `pipeline/rules/teacher-review.md` | The rules that came out of it ("rules version 2") and the checks that enforce them |
 | 3 | `data/sme-cbq/chapters/README.md` and `data/DATA-REQUIREMENTS.md` | The teachers' question bank lessons are made from, and what data the pipeline needs |

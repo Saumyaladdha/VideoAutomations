@@ -124,3 +124,78 @@ One shared-player point, not this lesson: in `390x844/07_1-0-end.png` the "Earli
      - The figure's stamps are still clear.
 
 Verdict: FIX
+
+## Second re-check
+
+Re-checked by a fresh reviewer (did not write or review this lesson before). `lesson.json` of 21 Dec 2026, 21:19; `script.md` 22:44; build and the three screen runs 22 Dec 2026, 11:16 to 11:17, so the screenshots match this `lesson.json`. Recordings: `s01`, `s01_w1` and `s02` are new (19:47). All 9 clip hashes in `voice-meta.json` equal the hashes of the lesson's words now (`voice.current_hashes`), and the speech check ran after the recording (0 wrong). The writer's notes say "22:15" and name a screenshot `14_end.png`; the files show 19:47 for the voice and 21:19 for `lesson.json`, and the current run has `11_end.png`. This does not change the verdict.
+
+**The fix was applied as written.**
+- **s01 `say`:** the two lines of the fix, word for word.
+- **s01 `board`:** only the question card (`at` 0.05, "1 mark"). No definition is written and none is said before the ask.
+- **The ask:** prompt, options (A) to (D), praise, the (A) and (D) nudges and the hint are unchanged.
+- **The new (B) nudge:** the fix's words in two sentences, 8 + 10 = 18 words, ending "phir socho".
+- **s02 `say`:** the five lines of the fix.
+- **s02 `board`:** fig, then the Effectiveness definition (0.39), `flag`, "…so it was effective", `stE`, the Efficiency definition (2.1), `bud`, `out` and `extra`, "…so it was not efficient", `stN`, and the green answer line with mark 1 (4.2). The definitions and proof lines are the teachers' words in `question.json`.
+
+### The ask, judged fresh
+
+| Scene | Kind | On the board and said before it | Verdict | Why |
+|---|---|---|---|---|
+| s01 | mcq, the paper's 4 options | Hook "A one-mark case: a deadline, a budget and four options. Two NCERT terms decide the option."; intro "Ek mark ka case, aur do book terms."; "Case padho: ek deadline, ek budget." / "Effective aur efficient alag terms hain; paper ka kaunsa option sahi hai?" Board: the question card only. | pass | Nothing on screen or in Sir's words says which term is about time and which about cost. That link is the step the mark tests and the swap students make, and the student now makes it cold, as in the exam. |
+
+- **Outsider test.** The case gives one good fact ("on time") and one bad fact ("additional expense"). An outsider can narrow it to (B) or (C) but cannot choose between them without the chapter's meaning of the two terms. (C) is not "the only sensible option": (B), the swap, is the real mistake, and (A) and (D) are the "read only half the case" mistakes.
+- **`"focus": "time"` does not give the answer away.** On every screen (`360x640-wrong/01`, `02`, `03`–`06`, `1280x720/01`, `390x844/01`–`04`) the case window only scrolls to "…completed its project on time by outsourcing a part of the project, leading to an additional expense of ₹ 2,00,000". It shows the case's own words, plainly, with no highlight, colour or mark on "on time". These are words the paper itself prints beside the options. Neither term's meaning is on screen. The window is better with it: without the focus, at 360x640, those facts would sit under the four-option card. The first sentence ("within six months") is one tap away: "Full question" at 1280 and 390, and the header's "See the full question" button at every size.
+- **Give-aways.** None.
+  - The hook, the intro, the section title "Two terms", the scene title and the prompt "The software development team is:" name no option and no meaning.
+  - The (A) nudge ("Task complete hua, sahi." / "Case me 'additional expense' padho: cost minimum rahi kya, phir socho.") and the (D) nudge point to the case and leave the term link to the student.
+  - The new (B) nudge ("Kaam on time hua, par cost zyada lagi." / "Kaunsa term time ka hai, kaunsa cost ka, phir socho.") does not say "swap" and does not give either term's meaning. It asks for exactly the recall the student got wrong.
+  - The hint ("Dono terms alag check karo: pehle task, phir cost.") names the two things to check, not which term goes with which.
+- **One right answer.** Letters, order and wording equal the paper. The key (C) equals the teachers' answer. It agrees with NCERT: effectiveness is completing the task, the goal, on time; efficiency is doing it at minimum cost.
+- **Wording and length.**
+  - Praise: "Sahi!" + "On time, par cost zyada: option C, Effective but not efficient." That is 12 words, with the option's letter and words.
+  - Nudges: (A) 15, (B) 18 and (D) 16 words. No sentence is over 16 words.
+  - Recorded lengths: (A) 6.4 s, (B) 7.1 s and (D) 6.2 s of speech; praise 6.2 s. These are at the limits, and `validate.py` accepts them.
+- **Earns the mark.** It is the paper's own 1-mark question. `ask-review-1.md` fixes 1 to 3 were applied earlier. Fix 1 (definitions before the MCQ) was overturned by the re-check for the reason recorded there, and I agree with that.
+
+### The numbers
+
+- `validate.py`: PASS. 0 errors and the same 1 warning ("open with Sir talking": the intro and two s01 lines are spoken before the ask opens).
+  - Voice: 48 s of 75 s.
+  - Asks: 1 (1 or 2 allowed).
+  - First ask at 11 s (20 s allowed).
+  - Longest talk: 37 s (45 s allowed).
+- **The figure:** the extra box is 28 ÷ 168 = 0.1667 of the budget bar, and 2 ÷ 12 = 0.1667 (Python).
+- **`test/*/report.json` (360x640-wrong, 390x844, 1280x720):** finished. errors, overflow, hidden, sizeChanges, figure and figcut are all empty.
+
+### The screens
+
+**360x640-wrong.** Every screen, looked at one by one (00 to 11).
+- **`00_0-0-s01`:** the first frame of s01. The question card comes in at 0.05 of the first line, and the card is in place when the ask opens (`01`).
+- **`01`–`06` (the ask, the wrong (A), the nudge, the retry, the praise):** all four options are fully visible. The case window shows the facts above the card. No highlight.
+- **`08`, `09` (s02):** the figure is clean, and both stamps sit in their own column.
+  - The definitions come before each proof line.
+  - In `08` the EFFECTIVE stamp and in `09` the NOT EFFICIENT stamp are still fading in (the test runs at 3x).
+  - Nothing is under Sir's subtitle bar.
+- **`10_1-0-end`:** the end card covers the last proof line and the answer line. This is a frame of the glide to the end board. `scEnd` calls `setBoard(endBoard)` before the end card opens, and `setBoard` pages down to the new board (`engine.js` `pageDown`). The "Earlier boards · 2" tab in this frame shows the end board is already set. The same frame is at 390 and 1280 (`07_1-0-end`). It is the shared player, not this lesson's layout.
+- **`11_end`:** "Two terms, checked separately".
+  - The model answer reads "Answer: (C) Effective but not efficient ✓ 1, Marks: 1 of 1", followed by the three remember lines and "5 XP".
+  - Nothing is cut at the right edge, and nothing is under the end card.
+  - The tab "Earlier boards · 2" is clear of the board.
+
+**1280x720.**
+- `01` (the ask): four options fully visible, "Full question" in view.
+- `08_end`: the model answer wraps onto two lines inside its block, with the mark and "Marks: 1 of 1". Nothing is cut. The three remember lines are visible.
+
+**390x844** (sheet and `07_1-0-end`): clean. At 390 the green answer line is in view on the s02 board.
+
+No Devanagari and no draft tag on any screen.
+
+**Shared-player points, not this lesson** (no fix asked here):
+- After the right answer, the answer card docks lower and the last option, (D), is half under the control bar (`360x640-wrong/07_0-0-ask.png`, `390x844/04_0-0-ask.png`). The card also still says "Tap to answer"; that label is already in `KNOWN-ISSUES.md`. The ask is over by then, so it misleads no one.
+- The end-glide frame described above.
+
+### Optional polish (does not mislead a student)
+
+- The figure label "Done in 6 months: on time" could read "Done within 6 months: on time". The case says "on time", that is within six months, not exactly six. The proof line already says "within six months".
+
+Verdict: PASS

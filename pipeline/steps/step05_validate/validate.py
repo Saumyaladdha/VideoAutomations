@@ -228,6 +228,7 @@ def main():
     total_words = check_say('intro', L.get('intro')) + check_say('end', (L.get('end') or {}).get('say'))
     ids, refs, scene_ids = set(), set(), set()
     asks, flat, okpos, timed, mid = [], [], [], 0, 0
+    paper_asks = set()   # scenes whose ask is the paper's own MCQ ("paper": true)
     # everything visible before an ask, across the whole lesson (board lines, slider labels/statuses, word cards)
     seen_all = [(plain(' '.join(map(str, w[1:]))).lower(), 'word card "' + str(w[0]) + '"') for w in (L.get('words') or []) if isinstance(w, (list, tuple)) and w]
     for sec in secs:
@@ -327,6 +328,7 @@ def main():
                 if t == 'sheet' and not it.get('rows'): err(iw, 'sheet needs rows [[text, marks], …]')
             if a:
                 aw = f'{w} ask'; kind = a.get('kind'); asks.append((sc['id'], kind)); flat.append('A:' + str(kind))
+                if a.get('paper'): paper_asks.add(sc['id'])
                 if kind not in KINDS: err(aw, f'unknown kind "{kind}"')
                 if kind in ((P.get('asks') or {}).get('avoid') or []): err(aw, f'a "{kind}" ask does not fit {P.get("name")} (subjects/{P.get("slug")}/profile.json → asks.avoid)')
                 for txt in strings({k: v for k, v in a.items() if k in ('prompt', 'bins', 'unit')}) : screen(aw, txt)
@@ -398,7 +400,10 @@ def main():
     if (L.get('style') or {}).get('skeleton') != 'exam-copy' and not R2 and not 3 <= len(asks) <= 7: warn('lesson', f'{len(asks)} asks (3 to 7 expected; ask only where marks are won or lost)')
     for i in range(1, len(kinds)):
         if kinds[i] == kinds[i - 1] and kinds[i] != 'mcq': warn('lesson', f'two "{kinds[i]}" asks in a row ({asks[i - 1][0]}, {asks[i][0]}); vary the way the student answers')
-    if len(kinds) >= 3 and len(set(kinds)) == 1: err('lesson', 'every ask is the same kind; use at least two different ways to answer')
+    # the paper's own MCQs ("paper": true) are left out, as in the choose-one limit (rules2.py): the exam itself asks them that way,
+    # and R3 keeps their card; an extra ask must never be added just to vary the kinds (R7 removes an ask that does not earn a mark)
+    own = [k for s, k in asks if s not in paper_asks]
+    if len(own) >= 3 and len(set(own)) == 1: err('lesson', 'every ask is the same kind; use at least two different ways to answer (the paper\'s own MCQs, "paper": true, are not counted)')
     if len(okpos) >= 3 and len(set(okpos)) == 1: err('lesson', f'the right option is always in position {okpos[0] + 1}; vary it')
     if timed and mid / timed < 0.4: warn('lesson', f'only {round(100 * mid / timed)}% of board items land mid-sentence; write things on the word Sir says them (e.g. "at": 1.6), not only at sentence starts')
     secs_est = total_words / 2.3

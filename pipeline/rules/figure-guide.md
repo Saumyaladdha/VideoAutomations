@@ -126,7 +126,35 @@ Simple one-line reactions need no figure: write them on a board line with `\to{r
 
 Look at every figure before it goes into a lesson: `node pipeline/tools/render_svg.js fig.svg fig.png` (all parts shown; `--hide` shows it as it starts), then open the PNG.
 
-Other classes and subjects are not in the NCERT table: use the official textbook PDFs from ncert.nic.in as the reference and compute the figure.
+### NCERT's own figures, in every subject (decided 22 December 2026)
+
+The owner decided: **official NCERT pictures may be used in lessons, in every subject** (the heart, a cell, a circuit, a field
+pattern, an apparatus, a map, a source, a photograph), taken from NCERT's own textbook files, with the page's own
+"© NCERT" mark left in the picture. NCERT is also **the reference for how a figure is drawn**: the student has seen the
+book's drawing and will draw it the same way in the exam.
+
+| Case | What to do |
+|---|---|
+| A complex figure the student must recognise or label (Physics: the moving-coil galvanometer, a cyclotron, an AC generator, the Young's double-slit set-up, a p-n junction; Biology: the heart, the nephron, a flower, a DNA replication fork; Chemistry: the Daniell cell, a crystal lattice, an apparatus) | Use NCERT's own picture. Class 12 Physics, Chemistry, Biology: `python3 pipeline/tools/ncert.py figures PHY12L 4` lists the chapter's figures, `… svg PHY12L 4 4.13 > fig.svg` gives the `<svg>` (this reads the company's NCERT table and needs AWS read access). Every other book, and anyone without that access: the official chapter PDF (below). Add your own `data-p` parts on top: a highlight and a pointer for each part Sir names; cover a label the student must find until the ask. |
+| A figure whose numbers or geometry the lesson works with (a ray diagram with these distances, a graph of this data, this circuit) | Draw it with a Python script (the first row of the table above), and draw it **the way NCERT draws it**: the same symbols, arrow style, labels and orientation as the book's figure. Open the NCERT figure next to yours before you finish, and name it in the script's first comment (`# after NCERT Physics Part 1, Fig. 9.12`). |
+| A map in History, Geography or Political Science | The map itself always comes from `map.py` (accurate, India's official boundary, see "Maps" above), never a traced or scanned map. Use the NCERT map of that chapter (for example Class 12 History, Themes in Indian History, the maps of Harappan sites, the Mughal empire, or the Vijayanagara region) as the reference for which places, rivers and regions to show and what to call them. A printed source the question quotes (an inscription, a painting, a photograph in the History book) may be shown as NCERT prints it, through the chapter PDF. |
+| A picture the question itself prints | `qimage.py` (the row above "Maps"): the paper's own picture, as it is. |
+
+**The official chapter PDF (every class and subject).**
+1. On https://ncert.nic.in/textbook.php choose the class, the subject and the book; each chapter has its own PDF. The file
+   name says what it is: `l` = Class 12 (`k` = 11, `j` = 10), `e` = English medium, then the book's code, the part and the
+   chapter (`kebo115.pdf` = Class 11 Biology, chapter 15). Save it outside the repository or in the lesson folder; do not
+   commit whole textbooks.
+2. `pipeline/.venv/bin/python pipeline/tools/ncert.py pdf <chapter.pdf> <page> page.png` saves the page as a picture: find
+   the figure and read its box (in PDF points, x0,y0,x1,y1; the page is about 595 × 842).
+3. `pipeline/.venv/bin/python pipeline/tools/ncert.py pdf <chapter.pdf> <page> "x0,y0,x1,y1" --max 640 --label "Figure 15.2 …" > fig.svg`
+   gives the `<svg>` that holds just that box.
+4. Render it (`node pipeline/tools/render_svg.js fig.svg fig.png`) and look: the picture sharp at 360 wide, the "© NCERT"
+   mark still there, nothing else of the page in the box.
+
+Never remove or cover the "© NCERT" mark, never redraw NCERT's picture and pass it off as ours, and never change what it
+shows (a highlight or a pointer on top is fine). Note the figure's number and the book in `analysis.md` and in the
+figure's label, so a teacher can find it in the book.
 
 ## Nothing covers anything (21 December 2026)
 
