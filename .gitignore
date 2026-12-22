@@ -20,6 +20,8 @@ output/all-subjects-trial/
 output/all-subjects-trial-videos/
 output/all-subjects-videos/
 output/*.uploaded.json
+# the one-file pages for the review artifact (python3 pipeline/tools/build_hub.py --finished --embed --no-videos --out output/lessons-rules2)
+output/lessons-rules2/
 
 # the past-year bank: the parsed result is kept (out/, patterns.json); the downloads and working passes are not
 data/pyq-bank/raw/
