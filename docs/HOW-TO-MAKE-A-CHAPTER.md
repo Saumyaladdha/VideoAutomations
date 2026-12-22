@@ -57,8 +57,9 @@ Claude writes `data/picks/<subject>.json` and creates `lessons/<subject>/<lesson
 
 ### Step B: the first lesson (about 40 minutes, mostly Claude working)
 > Make the lesson for <lesson id> under rules version 2, up to the screen tests. Follow CLAUDE.md "Running a batch":
-> analyse, plan, write, validate, review with fresh reviewers, then voice, build and test. Stop and tell me if the
-> analyst finds the model answer wrong or unclear.
+> analyse, plan, write, validate, review with fresh reviewers, then voice, build and test, then the final check by a
+> fresh agent (pipeline/steps/step09_review/final-check.md); on FIX, a writer fixes and a new agent checks again.
+> Stop and tell me if the analyst finds the model answer wrong or unclear.
 
 What you get back: a table (marks, asks, voice length against the budget, review rounds, test results) and the page
 `lessons/<subject>/<lesson id>/index.html`. Open it in Chrome and play it yourself, on a phone-sized window.

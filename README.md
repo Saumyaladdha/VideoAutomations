@@ -22,16 +22,24 @@ Using Claude Code? Open this folder in it. `CLAUDE.md` gives Claude the working 
 specialised agents (analyst, planner, writer, examiner, reviewers) and `.claude/commands/` the slash commands.
 Then type: *"Read docs/HOW-TO-MAKE-A-CHAPTER.md and make the lessons for <subject> chapter <N>."*
 
-## Where things stand (21 December 2026)
+## Where things stand (22 December 2026)
 
-- **30 lessons** exist, 3 per subject, of different marks and formats.
-- **Subject teachers reviewed 24 of them** (8 subjects). Their verdict: the answers are correct, but the lessons were
+- **32 lessons**: 3 per subject from the teachers' earlier bank, plus 2 model lessons from the chapter-wise bank
+  (`c12-bio-biotech-principles-01`, `c12-chem-electrochemistry-01`).
+- **Subject teachers reviewed 24 of the first lessons** (8 subjects). Their verdict: the answers are correct, but the lessons were
   too long for the marks, had too many questions in between, a flat tone, and several faults (a wrong guess labelled
   "Correct!", Sir naming a different option letter than the screen, voice cut at the wrong place, tap spots that did
   not work, steps spoken but not written, answers not point-wise, no way to go back).
-- **Everything they said is now a rule and a check.** All 30 lessons were reshaped to the new rules.
+- **Everything they said is now a rule and a check** (`pipeline/rules/teacher-review.md`), and all lessons were reshaped to it.
+- **Then the owner's own test, "the outsider test"**: no ask that someone who never studied the chapter could answer from the
+  screen ("divide by 3", "4 × 12", the only sensible option), and no ask whose answer is already on the board, in a hint or in
+  a nudge. Every ask was reviewed against it by an agent that did not write the lesson.
+- **Every lesson then had an independent final check** (`pipeline/steps/step09_review/final-check.md`): asks, every screen
+  at three sizes, every number. Fixes went back to a writer and a new reviewer checked again. `PLAY.html` marks the lessons
+  that passed as **checked**; their `review/final-check.md` ends `Verdict: PASS`.
 - **The teachers' chapter-wise question bank** (8,273 questions, 129 chapters) is in `data/sme-cbq/chapters/`. Future
   lessons are picked from it.
+- Open shared-player items (none blocks a lesson) are in `pipeline/KNOWN-ISSUES.md`.
 
 History of the work is in the commits: the first commit is the state before the teachers' review.
 
@@ -105,7 +113,7 @@ output/                       packaged lessons and the catalogue
 | 6 | `step06_voice` | Sir's voice for every line, and the check that every clip says exactly its words | script (Gemini TTS) |
 | 7 | `step07_build` | the playable page | script |
 | 8 | `step08_test` | the page plays itself at three screen sizes, right answers and wrong answers; every screen is photographed | script |
-| 9 | `step09_review` | an examiner, a content reviewer and a screen reviewer, none of whom wrote it | agents |
+| 9 | `step09_review` | an examiner, a content reviewer and a screen reviewer, none of whom wrote it; after voice and tests, the **final check** by one more fresh agent (`final-check.md`) | agents |
 | 10 | `step10_video` | an optional recording, measured and reviewed | script + agent |
 | 11 | `step11_package` | the numbered output folder | script |
 
