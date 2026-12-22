@@ -142,4 +142,4 @@ is spent on words that will change.
 - The agent that wrote a lesson never reviews it.
 - `pipeline/player/` and `subjects/` are shared: never changed to fix one lesson.
 - On screen everything is English; Sir speaks Hinglish with everyday English words. No timers; the player never answers for the student.
-- The question bank and the lessons belong to the company. This repository is private.
+- The question bank and the lessons belong to the company. The owner made this repository public on 22 December 2026 so it can be shared; never add personal details (emails, phone numbers) or keys.

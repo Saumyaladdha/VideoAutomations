@@ -33,6 +33,7 @@ LATIN = re.compile(r'[A-Za-z]')
 SWAP = {'chhota': 'small', 'chhoti': 'small', 'chhote': 'small', 'seedha': 'straight / directly / easy', 'seedhi': 'straight / upright', 'ulta': 'inverted / flip / opposite', 'ulti': 'inverted', 'ulte': 'opposite',
         'gehra': 'deep', 'gehri': 'deep', 'aakhri': 'last', 'aakhir': 'last', 'khiskao': 'slide', 'mazedaar': 'interesting', 'jagah': 'position / place', 'guna': 'double / times', 'badhao': 'increase',
         'ghatao': 'decrease', 'badhta': 'increases', 'ghatta': 'decreases', 'mushkil': 'difficult', 'aasaan': 'easy', 'barabar': 'equal', 'satah': 'surface', 'parat': 'layer', 'sabit': 'prove', 'raasta': 'path', 'rasta': 'path'}
+YEAR_HI = re.compile(r'(उन्नीस|अट्ठारह|अठारह|सत्रह|सोलह|पंद्रह|चौदह|तेरह|बारह|ग्यारह) सौ')   # a year in Hindi number words ("उन्नीस सौ इक्यानवे" for 1991)
 DEV_SWAP = {'बराबर': 'इक्वल टू (equal to)', 'छोटा': 'स्मॉल', 'छोटी': 'स्मॉल', 'छोटे': 'स्मॉल', 'उल्टा': 'इनवर्टेड', 'रास्ता': 'पाथ', 'गहरा': 'डीप'}   # the voice reads dev: Hindi stand-ins there are spoken
 BANNED = ['tap karo', 'tick karo', 'aaj hum padhenge', 'atak jaata', 'givens ho gaye', 'marks bachati']
 
@@ -222,6 +223,9 @@ def main():
                 if word in SWAP: warn(w, f'"{word}" → say "{SWAP[word]}" (use the everyday English word in Sir\'s speech)')
             for word, eng in DEV_SWAP.items():
                 if word in dv: err(w, f'dev says "{word}": the voice reads dev, so Sir would say the Hindi word. Write "{eng}"')
+            # a year is said in English, as a Hinglish teacher says it (owner, 22 Dec 2026: "1991 you called in hindi is weird")
+            if YEAR_HI.search(dv) or (re.search(r'\b20[0-9]{2}\b', hi) and 'दो हज़ार' in dv):
+                err(w, 'dev says a year in Hindi number words: the voice reads dev. Say the year in English, e.g. 1991 → नाइनटीन नाइनटी वन, 2001 → टू थाउज़ंड वन')
             words += len(hi.split())
         return words
 

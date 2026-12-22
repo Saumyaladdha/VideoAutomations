@@ -10,7 +10,7 @@ These are the rules every lesson must follow. They come from many rounds of feed
 |---|---|---|
 | Sir's voice | Hinglish (Hindi grammar, English physics words) | Students learn in Hinglish. |
 | `hi` (Roman Hinglish) | The exact words Sir says, in Roman script | It times the board and is the default subtitle. Subtitles must match the voice: English subtitles over Hinglish speech were rejected as mismatched. |
-| `dev` | The same words in Devanagari, for the voice engine | Write English words the way they are spoken (रेज़िस्टेंस), spell numbers out (सिक्स वोल्ट), add commas where Sir should pause. |
+| `dev` | The same words in Devanagari, for the voice engine | Write English words the way they are spoken (रेज़िस्टेंस), spell numbers out (सिक्स वोल्ट), add commas where Sir should pause. **A year is always said in English**, as a Hinglish teacher says it: 1991 → नाइनटीन नाइनटी वन, 1873 → एटीन सेवेंटी थ्री, 2001 → टू थाउज़ंड वन, 2026 → ट्वेंटी ट्वेंटी सिक्स; never उन्नीस सौ इक्यानवे (owner, 22 Dec 2026: "1991 you called in hindi is weird"; `validate.py` fails it). |
 | `en` | The English meaning, one sentence per sentence | It is an optional subtitle (one tap on CC). |
 | Everything written on screen | English only | Board, buttons, options, cards, word cards, question. Never Devanagari on screen. |
 

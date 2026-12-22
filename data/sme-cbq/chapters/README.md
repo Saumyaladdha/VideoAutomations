@@ -77,7 +77,7 @@ The earlier, smaller bank (one file per subject, used for the first 30 lessons) 
 - **Nothing here is edited by hand.** A new or corrected file from the teachers goes into the source folder and the
   importer is run again: `python3 pipeline/tools/import_cbq.py "<folder with the teachers' files>"`.
 - **Never invent an exam year or source.** Use the `source` the question carries, or "Practice".
-- This data belongs to the company. The repository is private; do not copy the bank into a public place.
+- This data belongs to the company. The owner made the repository public on 22 December 2026 so it can be shared; the bank stays exactly as the teachers gave it.
 
 ## Where the pipeline will use it next
 

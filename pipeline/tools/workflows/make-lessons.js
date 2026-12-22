@@ -4,7 +4,7 @@ export const meta = {
   phases: [{ title: 'Analyse' }, { title: 'Plan' }, { title: 'Figures' }, { title: 'Write' }, { title: 'Review' }, { title: 'Fix' }, { title: 'Final check' }],
 }
 // args: { slug, name, lessons: [{ id, marks, variety }] }
-const ROOT = '/Users/saumyaladdha/newFlow/physics'
+const ROOT = (args && args.root) || '.'   // the repository root: pass {root: '/absolute/path/to/your/clone'} as the workflow's args, or run Claude Code from the clone
 const S = args.slug, AG = n => `${ROOT}/.claude/agents/${n}.md`
 const dir = id => `${ROOT}/lessons/${S}/${id}`
 const base = (id, role) => `You are the **${role}** agent of a lesson-video pipeline, working on ONE lesson: \`${id}\` (${args.name}, CBSE Class 12). Project root: ${ROOT} (run every command from there; use Bash for file work). The lesson folder is ${dir(id)}. The question comes from the subject teachers' own bank of competency-based questions, with their model answer, in ${dir(id)}/question.json.

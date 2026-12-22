@@ -81,6 +81,7 @@ Read `pipeline/rules/lesson-rules.md` and `pipeline/rules/teacher-review.md` bef
 
 - **Voice Hinglish, screen English.**
   - Sir speaks Hinglish with everyday English words ("small", "double", "inverted", "equal", "position"), not their Hindi translations.
+  - Years are said in English: 1991 is "nineteen ninety-one" (नाइनटीन नाइनटी वन in `dev`), never "unnees sau ikyaanve". `validate.py` fails a Hindi year.
   - Everything written on screen is English. No Devanagari on screen, ever.
   - Subtitles and Sir's speech bubble are English by default (each sentence's `en`); the student can switch them to Sir's own Hinglish words.
 - **One continuous board** (`rules/physics-coach-model.md`):

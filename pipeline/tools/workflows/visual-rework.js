@@ -4,7 +4,7 @@ export const meta = {
   phases: [{ title: 'Rework' }, { title: 'Review' }, { title: 'Fix' }, { title: 'Final' }],
 }
 // args: { lessons: [{ id, subject, hint }] }
-const ROOT = '/Users/saumyaladdha/newFlow/physics'
+const ROOT = (args && args.root) || '.'   // the repository root: pass {root: '/absolute/path/to/your/clone'} as the workflow's args, or run Claude Code from the clone
 const dir = L => `${ROOT}/lessons/${L.subject}/${L.id}`
 const R = { type: 'object', properties: { done: { type: 'boolean' }, figures_added: { type: 'number' }, asks: { type: 'number' }, main_path_seconds: { type: 'number' }, checks_pass: { type: 'boolean' }, summary: { type: 'string' } }, required: ['done', 'checks_pass', 'summary'] }
 const V = { type: 'object', properties: { verdict: { type: 'string', enum: ['PASS', 'FIX'] }, fixes: { type: 'number' }, top: { type: 'string' } }, required: ['verdict', 'fixes', 'top'] }
