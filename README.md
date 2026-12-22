@@ -40,7 +40,9 @@ Then type: *"Read docs/HOW-TO-MAKE-A-CHAPTER.md and make the lessons for <subjec
   a nudge. Every ask was reviewed against it by an agent that did not write the lesson.
 - **Every lesson then had an independent final check** (`pipeline/steps/step09_review/final-check.md`): asks, every screen
   at three sizes, every number. Fixes went back to a writer and a new reviewer checked again. `PLAY.html` marks the lessons
-  that passed as **checked**; their `review/final-check.md` ends `Verdict: PASS`.
+  that passed as **checked**; their `review/final-check.md` ends `Verdict: PASS`. **All 32 passed (22 December 2026)**; the list,
+  with each lesson's asks, length and verdict, is `lessons/CATALOGUE.md`. Online: https://claude.ai/artifact/D73wX3Fuh7Wv67VZX9kQjt.
+- **Years are said in English** ("nineteen ninety-one"), never in Hindi number words: `validate.py` fails a Hindi year.
 - **The teachers' chapter-wise question bank** (8,273 questions, 129 chapters) is in `data/sme-cbq/chapters/`. Future
   lessons are picked from it.
 - Open shared-player items (none blocks a lesson) are in `pipeline/KNOWN-ISSUES.md`.

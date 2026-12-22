@@ -102,3 +102,18 @@ Seen, but these belong to the shared player, not this lesson (for `KNOWN-ISSUES.
 3. To clear the two near-limits, cut about 1 s before the ask (for example, s01 sentence 1 becomes "1873 ki deed: peasant debt me dooba hai.") and about 2 s after it.
 
 Verdict: PASS
+
+## Re-check after the year fix (22 December)
+
+Checked on 22 December 2026 by a fresh reviewer who did not write, review or fix this lesson. The change: the voice reads the years in English (owner's request). Nothing was edited except this file.
+
+- **What changed in `lesson.json`** (structural diff against the last commit): one field, `sections[0].scenes[0].say[0].dev` (clip s01). "नवंबर अट्ठारह सौ तिहत्तर की डीड" became "नवंबर एटीन सेवेंटी थ्री की डीड". `hi` ("November 1873 ki deed: peasant debt me dooba hai.") and `en` are unchanged. Nothing changed in the board, the asks or the timings. The reading matches the digits: 1873 is "eighteen seventy-three".
+- **Other files.** `dur.json` changed only for s01 (9.80 to 10.33 s). `index.html` was rebuilt, and its only changes are the new `dev` and `DUR`.
+- **No Hindi year is left.** This is the only `dev` whose `hi` holds a year, and no `dev` contains सौ or हज़ार. `validate.py`: PASS, 0 errors, 1 warning (the same C6 note as before: 1 ask for 4 marks, allowed by R7). Voice 68 s of 210 s.
+- **Voice.** s01 matches the current words (its `voice-meta.json` hash is one of `voice.valid_hashes`). It was recorded at 11:36:46, after the change to `lesson.json` (11:35:37). No clip of the lesson has an old hash. The stored speech check is for this exact audio: score 1.0, no silence of 1.5 s or more, pace 2.51 words a second. One extra transcription request, asking for numbers in words as pronounced, heard "November eighteen seventy-three ki deed …": the year is said in English.
+- **Screens.** All three `test/*/report.json` (11:38:41 to 11:39:52) are newer than `index.html` (11:38:08): finished true; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings are all empty. In `test/360x640-wrong/`, `00_0-0-s01.png` and `01_0-0-s01.png` (the s01 scene) show the bubble "A deed of November 1873: the peasant is deep in debt.", then the deed with "the very same two carriages and four bullocks" marked. Nothing is cut off.
+- **A near-limit got slightly nearer.** The English year makes s01 0.53 s longer, so the first ask now comes after about 20.8 s of recorded speech (`validate.json` rounds it to 21 s; it was 20.3 s). The limit is 20 s, and 22 s with the 10% slack for recorded clips. It still passes the check of record, with about 1 s of room. The earlier note (fix 3 above: shorten s01's first sentence) still applies and now matters a little more. It is optional.
+
+No new fault. No fix needed.
+
+Verdict: PASS

@@ -5,8 +5,8 @@
   "marks": 6.0,
   "row": 6,
   "max_s": 300,
-  "voice_s": 193,
-  "voice_est_s": 210,
+  "voice_s": 178,
+  "voice_est_s": 192,
   "recorded": 40,
   "clips": 40,
   "asks": 5,
@@ -15,7 +15,7 @@
    5
   ],
   "first_ask_s": 15,
-  "longest_talk_s": 42,
+  "longest_talk_s": 40,
   "choose_one": 2,
   "alt_parts": []
  },
@@ -39,15 +39,15 @@
    "tiles"
   ],
   [
-   "s09",
+   "s08",
    "sort"
   ],
   [
-   "s12",
+   "s11",
    "mcq"
   ]
  ],
- "pattern": "T A:mcq T T A:tiles T A:tiles T A:sort T T A:mcq T",
- "speech_minutes": 5.9,
+ "pattern": "T A:mcq T T A:tiles T A:tiles A:sort T T T A:mcq T",
+ "speech_minutes": 5.6,
  "clips": 40
 }

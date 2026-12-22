@@ -929,16 +929,10 @@
      "s06",
      "mcq",
      "what-if"
-    ],
-    [
-     "s08",
-     "tiles",
-     "what-if"
     ]
    ],
    "kinds": [
-    "mcq",
-    "tiles"
+    "mcq"
    ],
    "first_ask": 2,
    "scenes": 8,
@@ -960,10 +954,6 @@
     [
      "s06",
      "Wah!"
-    ],
-    [
-     "s08",
-     "Ekdum theek!"
     ]
    ],
    "bare_prompts": [],
@@ -1000,12 +990,12 @@
      "compute"
     ],
     [
-     "s09",
+     "s08",
      "sort",
      "given-or-asked"
     ],
     [
-     "s12",
+     "s11",
      "mcq",
      "compute"
     ]
@@ -1038,11 +1028,11 @@
      "Sahi base!"
     ],
     [
-     "s09",
+     "s08",
      "Shabaash!"
     ],
     [
-     "s12",
+     "s11",
      "Sahi balance!"
     ]
    ],
@@ -2224,14 +2214,14 @@
    "next-topic-link": 1
   },
   "devices": {
-   "compare-answers": 6,
-   "build-it": 1,
+   "compute": 17,
    "order-the-copy": 3,
    "where-on-figure": 6,
-   "compute": 17,
-   "choose-formula": 6,
-   "explore-by-moving": 2,
+   "compare-answers": 6,
+   "build-it": 1,
    "given-or-asked": 5,
+   "explore-by-moving": 2,
+   "choose-formula": 6,
    "estimate-first": 1,
    "units-or-sign": 3,
    "why": 13,
@@ -2248,7 +2238,7 @@
    "mcq": 29,
    "order": 3,
    "pick": 8,
-   "tiles": 23,
+   "tiles": 22,
    "two": 5,
    "aim": 1,
    "bet": 2,
@@ -2288,7 +2278,6 @@
    "Badhiya!": 5,
    "Zabardast!": 4,
    "Wah!": 2,
-   "Ekdum theek!": 1,
    "Hisaab pakka!": 1,
    "Sahi base!": 1,
    "Sahi balance!": 1,

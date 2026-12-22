@@ -2,7 +2,7 @@
 
 Made by `python3 pipeline/tools/build_catalogue.py` (run it again after a batch; do not edit by hand).
 
-**32 lessons under rules version 2, 30 with an independent final check of PASS.** Each lesson folder holds the question (`question.json`), the analysis, the plan, the lesson (`lesson.json`), the voice (`audio/`), the page (`index.html`: open it in Chrome, or open `PLAY.html` at the top of the repository) and every review (`review/`). How they were made: `docs/FULL-PROCESS.md`. What is special to each subject: `docs/SUBJECTS.md`.
+**32 lessons under rules version 2, 32 with an independent final check of PASS.** Each lesson folder holds the question (`question.json`), the analysis, the plan, the lesson (`lesson.json`), the voice (`audio/`), the page (`index.html`: open it in Chrome, or open `PLAY.html` at the top of the repository) and every review (`review/`). How they were made: `docs/FULL-PROCESS.md`. What is special to each subject: `docs/SUBJECTS.md`.
 
 Columns: **voice** is the recorded voice on the all-right path against the budget for the marks (rules v2, R6); **1st ask** is when the first ask opens (seconds); **asks** are kind/device in order; **check** is the last verdict of `review/final-check.md`.
 
@@ -71,8 +71,8 @@ Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 | Lesson | Title | Chapter | Marks | Pattern | Question | Asks | Voice | 1st ask | Check |
 |---|---|---|---|---|---|---|---|---|---|
 | [c12-acc-partnership-basics-01](accountancy/c12-acc-partnership-basics-01/) | Partners' salary: which account? | 1. Accounting for Partnership: Basic Concepts | 1 | misconception-check | earlier bank Q2 | sort/choose-formula, mcq/why | 0:59 of 1:15 | 17 | PASS |
-| [c12-acc-partnership-basics-02](accountancy/c12-acc-partnership-basics-02/) | Interest on capital vs profit | 1. Accounting for Partnership: Basic Concepts | 4 | situation-application | earlier bank Q5 | mcq/compute, mcq/next-step, mcq/what-if | 1:41 of 3:30 | 17 | FIX (lesson changed since) |
-| [c12-acc-partnership-basics-03](accountancy/c12-acc-partnership-basics-03/) | Two accounts, one hidden charge | 1. Accounting for Partnership: Basic Concepts | 6 | procedure-or-format | earlier bank Q6 | mcq/compute, tiles/compute, tiles/compute, sort/given-or-asked, mcq/compute | 3:13 of 5:00 | 15 | FIX |
+| [c12-acc-partnership-basics-02](accountancy/c12-acc-partnership-basics-02/) | Interest on capital vs profit | 1. Accounting for Partnership: Basic Concepts | 4 | situation-application | earlier bank Q5 | mcq/compute, mcq/next-step, mcq/what-if | 1:39 of 3:30 | 17 | PASS |
+| [c12-acc-partnership-basics-03](accountancy/c12-acc-partnership-basics-03/) | Two accounts, one hidden charge | 1. Accounting for Partnership: Basic Concepts | 6 | procedure-or-format | earlier bank Q6 | mcq/compute, tiles/compute, tiles/compute, sort/given-or-asked, mcq/compute | 2:58 of 5:00 | 15 | PASS |
 
 Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
@@ -112,7 +112,7 @@ Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
 | Lesson | Title | Chapter | Marks | Pattern | Question | Asks | Voice | 1st ask | Check |
 |---|---|---|---|---|---|---|---|---|---|
-| [c12-hist-colonialism-countryside-01](history/c12-hist-colonialism-countryside-01/) | A deed of hire, 1873 | 9. Colonialism and the Countryside | 4 | source-analysis | earlier bank Q5 | mcq/why | 1:07 of 3:30 | 20 | PASS |
+| [c12-hist-colonialism-countryside-01](history/c12-hist-colonialism-countryside-01/) | A deed of hire, 1873 | 9. Colonialism and the Countryside | 4 | source-analysis | earlier bank Q5 | mcq/why | 1:08 of 3:30 | 21 | PASS |
 | [c12-hist-kinship-caste-class-01](history/c12-hist-kinship-caste-class-01/) | Two views on the Dharmashastras | 3. Kinship, Caste and Class | 8 | opinion-or-evaluation | earlier bank Q6 | sort/predict-then-see, mcq/why, pick/compare-answers, pick/where-on-figure, examine/be-the-examiner | 2:39 of 6:00 | 19 | PASS |
 | [c12-hist-peasants-zamindars-01](history/c12-hist-peasants-zamindars-01/) | Peasants who left the village | 8. Peasants, Zamindars and the State | 1 | misconception-check | earlier bank Q1 | sort/given-or-asked | 0:45 of 1:15 | 17 | PASS |
 
@@ -126,7 +126,7 @@ Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
 | Lesson | Title | Chapter | Marks | Pattern | Question | Asks | Voice | 1st ask | Check |
 |---|---|---|---|---|---|---|---|---|---|
-| [c12-geo-human-settlements-01](geography/c12-geo-human-settlements-01/) | Twelve fewer towns in 1911 | 10. Human Settlements | 3 | graph-or-data-interpretation | earlier bank Q4 | tiles/compute, mcq/why | 1:16 of 2:30 | 11 | PASS |
+| [c12-geo-human-settlements-01](geography/c12-geo-human-settlements-01/) | Twelve fewer towns in 1911 | 10. Human Settlements | 3 | graph-or-data-interpretation | earlier bank Q4 | tiles/compute, mcq/why | 1:16 of 2:30 | 10 | PASS |
 | [c12-geo-primary-activities-01](geography/c12-geo-primary-activities-01/) | Tenzin's sheep, Peter's ranch | 4. Primary Activities | 5 | compare-or-differentiate | earlier bank Q4 | mcq/choose-formula, tiles/next-step, two/compare-answers, pick/where-on-figure | 1:45 of 4:00 | 16 | PASS |
 | [c12-geo-world-population-01](geography/c12-geo-world-population-01/) | Country Z on the curve | 2. The World Population: Distribution, Density and Growth | 1 | identify-from-case | earlier bank Q1 | mcq/next-step | 0:57 of 1:15 | 16 | PASS |
 
@@ -140,9 +140,9 @@ Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
 | Lesson | Title | Chapter | Marks | Pattern | Question | Asks | Voice | 1st ask | Check |
 |---|---|---|---|---|---|---|---|---|---|
-| [c12-pol-bipolarity-01](political-science/c12-pol-bipolarity-01/) | Four events, oldest first | 1. The End of Bipolarity | 1 | direct-fact | earlier bank Q1 | order/order-the-copy | 0:50 of 1:15 | 19 | PASS |
-| [c12-pol-bipolarity-02](political-science/c12-pol-bipolarity-02/) | Shock Therapy: the best way? | 1. The End of Bipolarity | 2 | opinion-or-evaluation | earlier bank Q3 | mcq/next-step, examine/be-the-examiner | 1:21 of 2:00 | 18 | PASS |
-| [c12-pol-bipolarity-03](political-science/c12-pol-bipolarity-03/) | India and Russia: three reasons | 1. The End of Bipolarity | 6 | conceptual-reasoning | earlier bank Q6 | mcq/predict-then-see, tiles/choose-formula, sort/given-or-asked | 1:59 of 5:00 | 17 | PASS |
+| [c12-pol-bipolarity-01](political-science/c12-pol-bipolarity-01/) | Four events, oldest first | 1. The End of Bipolarity | 1 | direct-fact | earlier bank Q1 | order/order-the-copy | 0:52 of 1:15 | 19 | PASS |
+| [c12-pol-bipolarity-02](political-science/c12-pol-bipolarity-02/) | Shock Therapy: the best way? | 1. The End of Bipolarity | 2 | opinion-or-evaluation | earlier bank Q3 | mcq/next-step, examine/be-the-examiner | 1:21 of 2:00 | 17 | PASS |
+| [c12-pol-bipolarity-03](political-science/c12-pol-bipolarity-03/) | India and Russia: three reasons | 1. The End of Bipolarity | 6 | conceptual-reasoning | earlier bank Q6 | mcq/predict-then-see, tiles/choose-formula, sort/given-or-asked | 2:02 of 5:00 | 17 | PASS |
 
 Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 

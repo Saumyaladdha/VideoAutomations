@@ -122,3 +122,29 @@ Read `360x640-wrong/sheet0.png`, `sheet1.png`, `sheet2.png` (32 screens, readabl
 - B. Still open from the first check, optional: the s09 hint "which country had the need?" can be read the wrong way for "A market for arms"; `voice.py` flagged `s02_hint` (1.86 words a second) for a listen.
 
 Verdict: PASS
+
+## Re-check after the year fix (22 December)
+
+Checked on 22 December 2026 by a fresh reviewer who did not write, review or fix this lesson. The change: the voice reads the years in English (owner's request). Nothing was edited except this file.
+
+- **What changed in `lesson.json`** (structural diff against the last commit): three fields, all `dev`.
+  - `sections[0].scenes[2].say[1].dev` (clip s03): "दिसंबर उन्नीस सौ इक्यानवे" became "दिसंबर नाइनटीन नाइनटी वन". `hi`: "Yaani December 1991 ke baad …".
+  - `sections[3].scenes[0].say[1].dev` (clip s08): "दो हज़ार एक" became "टू थाउज़ंड वन". `hi`: "… 2001 ke Strategic Agreement ke part."
+  - `end.say[0].dev` (clip end): "दिसंबर उन्नीस सौ इक्यानवे" became "दिसंबर नाइनटीन नाइनटी वन". `hi`: "Yaad rakho: sirf December 1991 ke baad ke facts."
+
+  `hi` and `en` are unchanged. Nothing changed in the board, the asks or the timings. Every reading matches the digits: 1991 is nineteen ninety-one, 2001 is two thousand one. "एटी" (80 agreements) is not a year and was rightly left alone.
+- **Other files.** `dur.json` changed only for s03 (9.92 to 10.41 s), s08 (17.54 to 19.61 s) and end (7.85 to 8.09 s). `index.html` was rebuilt, and its only changes are the new `dev` and `DUR`.
+- **No Hindi year is left.** These are the only `dev` lines whose `hi` holds a year, and no `dev` contains सौ or हज़ार. `validate.py`: PASS, 0 errors, 3 warnings (the same as before: two long tile texts in s05, and C6, 3 asks for 6 marks, allowed by R7). Voice 122 s of 300 s, first ask at 17 s. Longest talk is 44 s (was 42 s), still within the 45 s limit.
+- **Voice.** s03, s08 and end match the current words (their `voice-meta.json` hashes are among `voice.valid_hashes`). They were recorded at 11:37:38 to 11:38:01, after the change to `lesson.json` (11:35:37). No clip of the lesson has an old hash. The stored speech check is for this exact audio: score 1.0 for all three, no silence of 1.5 s or more. One extra transcription request, asking for numbers in words as pronounced, heard "December nineteen ninety-one" (s03 and end) and "two thousand one ke strategic agreement" (s08): every year is said in English.
+- **One new pace flag, not a fault.** The voice step now reads "speed far off: s02_hint, s08". s02_hint is old (recorded 21 December; noted above). s08 is one of the changed clips: 36 words in 18.86 s of speech, 1.91 words a second (the old take was 2.14). That is inside the pace limit that applies, C5 in `check_speech.py` (1.8 to 3.6), and inside `voice.py`'s absolute range (1.44 to 4.18). Only `voice.py`'s relative test flags it, by 0.01: the floor is 0.72 × the lesson median of 2.67, which is 1.92. Its longest pauses are 0.72 s and 0.73 s, at the two sentence ends. Optional: listen once; if it drags, `voice.py c12-pol-bipolarity-03 --only s08 --force --batch 1 --verify`.
+- **Screens.** All three `test/*/report.json` (11:44:17 to 11:46:19) are newer than `index.html` (11:43:21): finished true; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings are all empty. In `test/360x640-wrong/`:
+  - `09_0-2-s03.png` (s03): the timeline with the December 1991 break, "After December 1991: Ru…" being written, and the bubble "and the name is Russia, not the USSR."
+  - `21_3-0-s08.png` (s08): the India–Russia figure with "Strategic Agreement, 2001", and point 2 written whole.
+  - `30_4-1-end.png` (end): the end card says "Remember: only facts from after December 1991."
+  - `31_end.png`: the model answer behind the end card.
+
+  Nothing is cut off or overlapping.
+
+No new fault. No fix needed.
+
+Verdict: PASS

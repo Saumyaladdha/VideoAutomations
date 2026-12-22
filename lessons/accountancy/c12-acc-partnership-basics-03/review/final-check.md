@@ -99,3 +99,58 @@ Polish (not blocking on its own):
 - The end sheet half-covers the XP pill (shared player).
 
 Verdict: FIX
+
+## Re-check after the fixes
+
+Re-checked 22 Dec 2026 by a fresh agent that did not write, review or fix this lesson. `lesson.json` is from 11:39; the build is 11:46 and the screenshots 11:48 to 11:51, so the screens show the fixed lesson. This run has `50_end-answer.png` (360) and `35_end-answer.png` (1280). I verified the writer's account ("Final-check fixes, 22 December") against `lesson.json`, `script.md` and the screens; it is accurate.
+
+### C. Numbers
+
+- `validate.py`: PASS, **0 errors**, the same 3 warnings as before (16,000 also Zoya's interest in s04; two tiles in a row s05, s07; C8 47 copy lines). Voice 178 s of 300. 5 asks (4 or 5 allowed). First ask at 15 s. Longest talk 40 s (limit 45). Choose-one 2 of 5 (ceil(5/3) = 2 allowed).
+- Recorded talk from the sort's praise to the s11 ask: s08_ok 6.15 + s08b 15.72 + s09 5.45 + s10 7.72 + s11 9.02 = 44.1 s, so under 45 s even counting the praise.
+- `report.json` at 360x640-wrong (51 screens), 390x844 (36) and 1280x720 (36): finished true; errors, overflow, hidden, sizeChanges, figure, figcut, taps, tapWarnings all empty.
+- Python, against `question.json`: loan interest 3,000; net profit 3,20,000; interest on capital 48,000 / 32,000 / 16,000 = 96,000; interest on drawings 3,300 + 1,200 = 4,500; salary 36,000; commission 16,000; divisible profit 1,76,500 shared 70,600 / 70,600 / 35,300; Appropriation A/c 3,24,500 = 3,24,500; capital credit totals 7,18,600 / 5,18,600 / 2,87,300; Balances c/d 5,95,300 / 4,77,400 / 2,87,300. All right.
+- New s11 options: 6,00,000 + 48,000 + 70,600 − 1,20,000 − 3,300 = **5,95,300** (B, right). (A) 6,01,900 = interest on drawings credited instead of debited. (C) 5,98,300 = the ₹ 3,000 loan interest credited to his Capital A/c. (D) 5,98,600 = interest on drawings left out. Each is a real mistake and each value is computed. Nudges are keyed to the value, not the letter.
+- Letter order: s11 is not the paper's MCQ (`question.json` is a 6-mark long answer; the ask has no "paper": true), so there are no paper letters to keep. The fix listed the four options without fixing their letters; the order (A) 6,01,900, (B) 5,95,300, (C) 5,98,300, (D) 5,98,600 does not matter. No praise or nudge names a letter.
+
+### Fixes from the first final check
+
+1. **Sort before the divisible-profit working: applied.** s08 is now the commission sentence ("= ₹ 16,000"), the lead-in "Pehle decide karo: Appropriation Account me har item kis side jaayega?", then the sort. s08b holds the old s08 word for word. At the sort (`29_ask-s08.png`, `32_ask-s08.png`) the ladder shows only "₹ 3,23,000 given", "− ₹ 3,000 loan interest (a charge)", "₹ 3,20,000 after loan interest, as per P&L A/c"; `iod`, `sIoc`, `sSal`, `sCom`, `sDiv` and the "Divisible profit = … + 4,500 − 96,000 …" line appear only in s08b (`34`, `35_2-2-s08b.png`). s09 has no ask; s10 drops its first two sentences and reveals the rows on "Bacha ek lakh chhihattar hazaar paanch sau…".
+2. **Balance c/d ask with the loan trap open: applied.** s03 sentence 2 and the WN1 line no longer say "credited to Aarav's Loan A/c" (`09_0-2-s03.png`). Every "Loan A/c / Loan Account" string in `lesson.json` is in the s11 praise, the s13 Checks line, the Remember line or the end, all after the ask. The ask opens over the empty Capital Accounts frame (`40_ask-s11.png`: headers only, no row, no total). Praise, nudges and hint are as the fix wrote them. The old s12 scene is gone; s13 carries the credit-side sentences and the Balance c/d proof lines; its last spoken sentence is dropped and the written Checks line kept.
+3. **Checks rerun: done** (validate 0 errors, options recomputed, the changed clips voiced again, build, three screen tests).
+
+Writer's extra changes:
+- s03 figure box "Interest on loan ₹ 3,000" (`10_1-0-s04.png`): correct wording for a charge (NCERT: interest on a partner's loan is a charge against profit), clean, and it no longer names the Loan A/c, so it gives nothing away for s11. Needed: the old label was the s11 answer on the board.
+- Sort praise without "isliye": "Shabaash! Loan interest charge tha, pehle hi nikal gaya: is account me nahi." 13 words, a word and the reason. Fine.
+- s06 "ek hazaar do sau" for ₹ 1,200: correct and natural; the screen shows "= ₹ 1,200". (The writer reports that `validate.py`'s Hindi-year pattern matched "बारह सौ", an amount, not a year: a false positive in the shared check for the coordinator, not a fault of this lesson.)
+
+### A. The asks (judged fresh)
+
+| Scene | Kind | On the board and said before it opens | Verdict | Why |
+|---|---|---|---|---|
+| s02 | mcq: Nil / ₹ 6,000 / ₹ 3,000 / ₹ 4,000 | Firm figure "Loan · 1st Oct ₹ 1,00,000"; "is silent" highlighted; heading WN1 | pass | Unchanged. The 6% comes from the Act, not the screen; wrong options are nil, a full year, the deed's 8%. |
+| s05 | tiles: 6½ / 5½ / 6 / 12 | Timeline with first and last dots only; "₹ 10,000 at the end of every month = ₹ 1,20,000" | pass | Unchanged. 11 and 0 appear only after the answer; the lay guess is 6. |
+| s07 | tiles: 16,150 / 16,000 / 9,625 | Ladder r1, r2, chg; salary line | pass | Unchanged. The trap of the question: which profit "as shown by the P&L A/c" is. |
+| s08 | sort: Salary, Loan interest, Interest on capital, Interest on drawings → Dr. / Cr. / Not in this A/c | WN1–WN3, salary, "= ₹ 16,000"; ladder without any of the appropriation or interest-on-drawings rows; Sir has said nothing about sides | pass | No sign, side or "income" word is on the board or in the talk before it. Placing interest on drawings on Cr. and the appropriations on Dr. needs the chapter. The loan-interest card applies the WN1 rule taught in s03, which is the point of the lesson. The working in s08b is now the proof. |
+| s11 | mcq: (A) ₹ 6,01,900 / (B) ₹ 5,95,300 / (C) ₹ 5,98,300 / (D) ₹ 5,98,600 | Appropriation A/c complete (48,000 and 70,600 for Aarav), WN3 (1,20,000, 3,300); WN1 no longer says where the loan interest goes; empty Capital Accounts frame | pass | The student must know which items enter a fluctuating capital account, their signs, and that loan interest goes to the Loan A/c. Common sense ("interest owed to Aarav adds to his balance") leads to 5,98,300, so an outsider is caught by the trap. Nothing on screen, in the prompt or the hint ("which amounts belong in Aarav's capital?") gives the answer. |
+
+Wording: praises are 15 words or fewer (s08 13, s11 12); every nudge is 18 words or fewer and ends "phir socho"; screen English, voice Hinglish; no confidence step.
+
+### B. Screens
+
+I looked at the five 360x640-wrong sheets, singly `09_0-2-s03`, `10_1-0-s04`, `29_ask-s08`, `40_ask-s11`, `48_4-1-end`, `49_end`; the 1280x720 sheets 1 and 2, `34_end.png` and `35_end-answer.png`; and `50_end-answer.png` on the 360 sheet.
+
+- No fault in the lesson's own content. Every card shows all its options once open (`13`, `16`, `22`, `25`, `29`, `32`, `40`, `43`); `39_4-0-ask.png` cuts option D only while the card slides up. The sort boxes and four cards fit at 360. The question is one tap away (document icon) at every ask.
+- End (`49_end.png`, 1280 `34_end.png`): Capital Accounts with ✓ 2, "Marks: 6 of 6", the three Remember points and "Loan interest never enters the Capital A/c"; nothing cut at the right edge. `50_end-answer.png` / `35_end-answer.png` show the model answer block (the marked lines and the Appropriation A/c) after Sir's last word.
+- Figures clean (firm, charge, timeline, ladder, split); no draft tag, no Devanagari.
+
+Shared-player items (already in `pipeline/KNOWN-ISSUES.md`, not this lesson's to fix): the "Earlier boards · N" pill sits for a moment over the top line of the board (`10_1-0-s04.png` over the "GreenLeaf Organics" box; `48_4-1-end.png` over the "To Balance c/d" figures, which `49_end.png` shows clear); the end sheet half-covers the "XP in this question" pill.
+
+### Polish (not blocking)
+
+- s08_ok (6.15 s), s05_ok (6.28 s) clips run just over 6 s with their padding; the validator, which measures speech, passes them.
+- 9,625 in s07 cannot be derived from the screen (from the first check).
+
+No fixes.
+
+Verdict: PASS

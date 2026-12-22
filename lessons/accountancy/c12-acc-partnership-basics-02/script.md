@@ -200,8 +200,8 @@ Read the following hypothetical situation and answer the questions that follow.
 - ✅ **₹ 30,000**
   > **Wah!**  
   > _Lovely!_
-  > **Ab poora interest allowed hai; remaining nabbe hazaar me Babita ka one-third.**  
-  > _Now the full interest is allowed; of the remaining ₹ 90,000, Babita gets one-third._
+  > **Poora interest allowed; remaining nabbe hazaar me Babita ka one-third.**  
+  > _Full interest is allowed; of the remaining ₹ 90,000, Babita gets one-third._
 
 - ❌ **₹ 60,000**
   > **Remaining nabbe hazaar sahi; 2 is to 1 me Babita ka share kaunsa, phir socho.**  
@@ -241,8 +241,8 @@ Read the following hypothetical situation and answer the questions that follow.
 > _The last part: suppose the firm made a loss of ₹ 30,000._
 > **Deed ab bhi 10% interest on capital deti hai.**  
 > _The deed still provides interest on capital at 10%._
-> **To is saal Abha ko kitna interest on capital allowed hoga?**  
-> _So how much interest on capital is allowed to Abha this year?_
+> **Trap yahi hai: deed ka 10% dekh kar interest mat likh dena.**  
+> _The trap: do not write interest just because the deed gives 10%._
 
 **Board**
 
@@ -250,31 +250,6 @@ Read the following hypothetical situation and answer the questions that follow.
 - *sentence 0.15* — question card
 - *sentence 0.6* — underline "p4" in the question
 - *sentence 1.35* — writes "Deed: interest on capital @ 10% p.a."
-
-**Ask (tiles):** (iv) Tap one tile: Abha's interest on capital
-
-- ❌ **₹ 50,000**
-  > **Ye deed ka poora 10% hai; ye interest kis me se milta hai, phir socho.**  
-  > _That is the deed's full 10%; think again about what this interest is paid out of._
-
-- ❌ **₹ 10,000**
-  > **Ye loss ko part (i) ki tarah baant diya; is saal profit kitna hai, phir socho.**  
-  > _You divided the loss as in part (i); look at this year's profit and think again._
-
-- ✅ **Nil**
-  > **Ekdum theek!**  
-  > _Spot on!_
-  > **Interest on capital sirf profit me se; loss me kuch nahi.**  
-  > _Interest on capital comes only out of profit; in a loss, none._
-
-- ❌ **₹ 16,667**
-  > **Ye due ka one-third hai; loss me interest kis me se doge, phir socho.**  
-  > _That is one-third of the due; think again about what it would come out of in a loss._
-
-- **Hint (if idle):**
-  > **Socho: interest on capital kis me se diya jaata hai?**  
-  > _Think: out of what is interest on capital paid?_
-
 
 ### s09 · No profit, no interest  (10 s)
 
@@ -309,4 +284,4 @@ Read the following hypothetical situation and answer the questions that follow.
 - **Profit sharing ratio** — The ratio in which the partners share profit and loss. _Here it is 2 : 1, with Abha first._
 - **Respectively** — In the same order as the names. _The capitals are listed in the same order as the partners' names._
 
-_Total voice: 3.5 minutes in 32 clips._
+_Total voice: 3.1 minutes in 27 clips._

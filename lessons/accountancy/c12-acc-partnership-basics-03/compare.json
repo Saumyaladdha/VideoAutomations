@@ -5,7 +5,7 @@
   "c12-acc-partnership-basics-01",
   "c12-acc-partnership-basics-02"
  ],
- "pattern": "T A:mcq T T A:tiles T A:tiles T A:sort T T A:mcq T",
+ "pattern": "T A:mcq T T A:tiles T A:tiles A:sort T T T A:mcq T",
  "errors": [],
  "warnings": [
   "variety: the same signature interactions (sort) as the recent lesson c12-acc-partnership-basics-01: give this question its own",

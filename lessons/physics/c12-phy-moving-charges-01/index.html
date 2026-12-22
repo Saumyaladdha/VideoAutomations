@@ -718,6 +718,9 @@ html,body{overflow:hidden}
   .frame.asking[data-sz="xl"] .opts,.frame.asking[data-sz="l"] .opts{gap:6px}
   .frame.asking[data-sz="xl"] .opt{font-size:14px;line-height:1.25;padding:5px 10px;gap:8px}
   .frame.asking[data-sz="xl"] .opt .go{display:none}
+  /* after a tap the ✓ / ✗ circle would take 32 px of a row and push long options to four lines (option D then fell off the card):
+     here the row's colour, its letter badge (green or red) and Sir's bubble say right or wrong */
+  .frame.asking[data-sz="xl"] .opt .mk{display:none}
   .frame{border-width:4px}
   .bin{padding:26px 10px 4px}
   .spk{min-height:62px;gap:9px}
@@ -2760,9 +2763,9 @@ function endProg(L, clip){
   let back = 0;
   return f => { let last = null; for (const x of list) if (x.el.classList.contains("wait") && f >= x.t - 0.004) { x.el.classList.remove("wait"); x.el.classList.add("on"); last = x.el; }
     if (last) ensure(last);                                             // under a long model answer the points are further down: the board follows them
-    if (last && !back && !list.some(x => x.el.classList.contains("wait"))) back = setTimeout(ansTop, 1400); };
+    if (f >= 2 && !back) back = setTimeout(ansTop, 900); };          // only after Sir's last word (f = 2: the line has finished)
 }
-/* when the last point is written, the board glides back up so the model answer starts at the top of the view (under a pinned
+/* when Sir has finished the end line (every point is written by then), the board glides back up so the model answer starts at the top of the view (under a pinned
    figure, if there is one): the verdict and the opening lines are what a teacher reads first; the points stay one swipe below */
 function ansTop(){
   if (!elBoard || !elBin || !LIVE) return;

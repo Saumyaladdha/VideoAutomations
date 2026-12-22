@@ -5,7 +5,7 @@
   "marks": 1.0,
   "row": 1,
   "max_s": 75,
-  "voice_s": 50,
+  "voice_s": 52,
   "voice_est_s": 45,
   "recorded": 10,
   "clips": 10,
@@ -15,7 +15,7 @@
    2
   ],
   "first_ask_s": 19,
-  "longest_talk_s": 31,
+  "longest_talk_s": 33,
   "choose_one": 0,
   "alt_parts": []
  },

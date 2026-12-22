@@ -6,7 +6,8 @@ fig_story.py and redraw the fourth row of its `ladder` (timeline and split are k
   firm    the firm GreenLeaf Organics (profits shared 2 : 2 : 1) and its three partners, each a box with the capital
           brought in (parts firm, pA, pK, pZ); then Aarav's loan of ₹ 1,00,000 on 1st October (part loan)
   charge  a `draw` in the copy after Working Note 1 (its styles are inline): the profit given, ₹ 3,23,000, splits into
-          ₹ 3,000 loan interest (a charge, Aarav's Loan A/c) and ₹ 3,20,000 (the Appropriation A/c)
+          ₹ 3,000 interest on loan (a charge, taken off first) and ₹ 3,20,000 (the Appropriation A/c). It does not name
+          the Loan A/c: where the loan interest goes is the s11 ask (final check, 22 Dec)
 
   ladder  the profit ladder of Working Note 4, redrawn: see fig_ladder() below
 
@@ -71,10 +72,10 @@ def line_i(d, n, bold=False): return f'<path class="ln s{n}" style="{LN};stroke:
 def text_i(x, y, s, n): return f'<text class="lb sm t{n}" style="font:400 19px var(--chalkf);fill:#1B2A4E;font-size:15px;fill:{C[n]}" x="{x}" y="{y}" text-anchor="middle">{s}</text>'
 
 def fig_charge():
-    o = ['<svg viewBox="0 0 400 126" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The profit given, Rs 3,23,000, splits: Rs 3,000 loan interest to Aarav\'s Loan A/c, Rs 3,20,000 to the Appropriation A/c">']
+    o = ['<svg viewBox="0 0 400 126" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The profit given, Rs 3,23,000, splits: Rs 3,000 interest on loan, a charge taken off first, and Rs 3,20,000 to the Appropriation A/c">']
     o.append(box_i(8, 41, 104, 44, 3) + text_i(60, 59, 'Profit given', 3) + text_i(60, 78, f'₹ {inr(NP_BEFORE)}', 3))
     o.append(line_i('M116 54C140 42 160 34 204 34', 7) + line_i('M198 28L204 34L198 40', 7) + text_i(160, 22, 'charge', 7))
-    o.append(box_i(212, 12, 180, 44, 7) + text_i(302, 30, "Aarav's Loan A/c", 7) + text_i(302, 49, f'₹ {inr(LOAN_INT)}', 7))
+    o.append(box_i(212, 12, 180, 44, 7) + text_i(302, 30, 'Interest on loan', 7) + text_i(302, 49, f'₹ {inr(LOAN_INT)}', 7))
     o.append(line_i('M116 72C140 84 160 92 204 92', 3, bold=True) + line_i('M198 86L204 92L198 98', 3))
     o.append(box_i(212, 70, 180, 44, 3) + text_i(302, 88, 'Appropriation A/c', 3) + text_i(302, 107, f'₹ {inr(NP)}', 3))
     o.append('</svg>')

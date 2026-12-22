@@ -224,7 +224,7 @@ def main():
             for word, eng in DEV_SWAP.items():
                 if word in dv: err(w, f'dev says "{word}": the voice reads dev, so Sir would say the Hindi word. Write "{eng}"')
             # a year is said in English, as a Hinglish teacher says it (owner, 22 Dec 2026: "1991 you called in hindi is weird")
-            if YEAR_HI.search(dv) or (re.search(r'\b20[0-9]{2}\b', hi) and 'दो हज़ार' in dv):
+            if (YEAR_HI.search(dv) and re.search(r'\b1[1-9][0-9]{2}\b', hi)) or (re.search(r'\b20[0-9]{2}\b', hi) and 'दो हज़ार' in dv):   # only when hi has a year: 'बारह सौ' can be ₹ 1,200
                 err(w, 'dev says a year in Hindi number words: the voice reads dev. Say the year in English, e.g. 1991 → नाइनटीन नाइनटी वन, 2001 → टू थाउज़ंड वन')
             words += len(hi.split())
         return words

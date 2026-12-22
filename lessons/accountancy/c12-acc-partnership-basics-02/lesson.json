@@ -664,9 +664,9 @@
           "en": "Lovely!"
          },
          {
-          "hi": "Ab poora interest allowed hai; remaining nabbe hazaar me Babita ka one-third.",
-          "dev": "अब पूरा इंटरेस्ट अलाउड है, रिमेनिंग नब्बे हज़ार में बबीता का वन थर्ड।",
-          "en": "Now the full interest is allowed; of the remaining ₹ 90,000, Babita gets one-third."
+          "hi": "Poora interest allowed; remaining nabbe hazaar me Babita ka one-third.",
+          "dev": "पूरा इंटरेस्ट अलाउड, रिमेनिंग नब्बे हज़ार में बबीता का वन थर्ड।",
+          "en": "Full interest is allowed; of the remaining ₹ 90,000, Babita gets one-third."
          }
         ]
        },
@@ -780,9 +780,9 @@
        "en": "The deed still provides interest on capital at 10%."
       },
       {
-       "hi": "To is saal Abha ko kitna interest on capital allowed hoga?",
-       "dev": "तो इस साल आभा को कितना इंटरेस्ट ऑन कैपिटल अलाउड होगा?",
-       "en": "So how much interest on capital is allowed to Abha this year?"
+       "hi": "Trap yahi hai: deed ka 10% dekh kar interest mat likh dena.",
+       "dev": "ट्रैप यही है, डीड का टेन परसेंट देख कर इंटरेस्ट मत लिख देना।",
+       "en": "The trap: do not write interest just because the deed gives 10%."
       }
      ],
      "board": [
@@ -810,72 +810,7 @@
        "text": "Deed: interest on capital @ 10% p.a.",
        "at": 1.35
       }
-     ],
-     "ask": {
-      "kind": "tiles",
-      "device": "what-if",
-      "xp": 10,
-      "prompt": "(iv) Tap one tile: Abha's interest on capital",
-      "options": [
-       {
-        "v": "full",
-        "t": "₹ 50,000",
-        "say": [
-         {
-          "hi": "Ye deed ka poora 10% hai; ye interest kis me se milta hai, phir socho.",
-          "dev": "ये डीड का पूरा टेन परसेंट है, ये इंटरेस्ट किस में से मिलता है, फिर सोचो।",
-          "en": "That is the deed's full 10%; think again about what this interest is paid out of."
-         }
-        ]
-       },
-       {
-        "v": "split",
-        "t": "₹ 10,000",
-        "say": [
-         {
-          "hi": "Ye loss ko part (i) ki tarah baant diya; is saal profit kitna hai, phir socho.",
-          "dev": "ये लॉस को पार्ट वन की तरह बाँट दिया, इस साल प्रॉफ़िट कितना है, फिर सोचो।",
-          "en": "You divided the loss as in part (i); look at this year's profit and think again."
-         }
-        ]
-       },
-       {
-        "v": "nil",
-        "t": "Nil",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Ekdum theek!",
-          "dev": "एकदम ठीक!",
-          "en": "Spot on!"
-         },
-         {
-          "hi": "Interest on capital sirf profit me se; loss me kuch nahi.",
-          "dev": "इंटरेस्ट ऑन कैपिटल सिर्फ़ प्रॉफ़िट में से, लॉस में कुछ नहीं।",
-          "en": "Interest on capital comes only out of profit; in a loss, none."
-         }
-        ]
-       },
-       {
-        "v": "third",
-        "t": "₹ 16,667",
-        "say": [
-         {
-          "hi": "Ye due ka one-third hai; loss me interest kis me se doge, phir socho.",
-          "dev": "ये ड्यू का वन थर्ड है, लॉस में इंटरेस्ट किस में से दोगे, फिर सोचो।",
-          "en": "That is one-third of the due; think again about what it would come out of in a loss."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Socho: interest on capital kis me se diya jaata hai?",
-        "dev": "सोचो, इंटरेस्ट ऑन कैपिटल किस में से दिया जाता है?",
-        "en": "Think: out of what is interest on capital paid?"
-       }
-      ]
-     }
+     ]
     },
     {
      "id": "s09",

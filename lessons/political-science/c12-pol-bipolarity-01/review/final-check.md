@@ -56,3 +56,26 @@ Things I saw that come from the shared player, not from this lesson (not counted
 4. **First ask at 21.1 s when the intro is counted.** Fix 1 keeps s01 at the same length; if the 20 s is to hold with the intro, drop s01's second half ("East Berlin …") and keep the Berlin sentence only in the nudge.
 
 Verdict: PASS
+
+## Re-check after the year fix (22 December)
+
+Checked on 22 December 2026 by a fresh reviewer who did not write, review or fix this lesson. The change: the voice reads the years in English (owner's request). Nothing was edited except this file. This lesson was rebuilt and retested again at 11:52 to 11:54, while this check was running: a test had touched the date of `lesson.json` without changing it. The check below is of that last build and test.
+
+- **What changed in `lesson.json`** (structural diff against the last commit, run again after the 11:52 rebuild): two fields, both in clip s03.
+  - `sections[2].scenes[0].say[0].dev`: "उन्नीस सौ सत्रह, उन्नीस सौ पचासी" became "नाइनटीन सेवेंटीन, नाइनटीन एटी फ़ाइव". `hi`: "Ab har event ke saath uska year likho: 1917, 1985."
+  - `sections[2].scenes[0].say[1].dev`: "नवंबर उन्नीस सौ नवासी, और दिसंबर उन्नीस सौ इक्यानवे" became "नवंबर नाइनटीन एटी नाइन, और दिसंबर नाइनटीन नाइनटी वन". `hi`: "Phir November 1989, aur December 1991."
+
+  `hi` and `en` are unchanged. Nothing changed in the board, the asks or the timings. Every reading matches the digits: 1917 is nineteen seventeen, 1985 is nineteen eighty-five, 1989 is nineteen eighty-nine, 1991 is nineteen ninety-one.
+- **Other files.** `dur.json` changed only for s03 (18.22 to 20.23 s). `index.html` (11:52:35) holds the new `dev` and `DUR`. Besides those, it picked up the player changes already committed in `pipeline/player` (9b90315, 14acafa), which are not part of this change.
+- **No Hindi year is left.** These are the only `dev` lines whose `hi` holds a year, and no `dev` contains सौ or हज़ार. `validate.py`: PASS, 0 errors, 1 warning (the same C8 note as before: 11 lines on the copy for 1 mark). Voice 52 s of 75 s. Longest talk 33 s (was 31 s).
+- **Voice.** s03 matches the current words (its `voice-meta.json` hash is one of `voice.valid_hashes`), and no clip of the lesson has an old hash. The audio was recorded at 11:37:02, after the dev change. `lesson.json`'s own date (11:52:10) is later only because of the touch described above; the content is the same. The stored speech check is for this exact audio: score 0.995 (the one difference: "hain" heard as "hai"), no silence of 1.5 s or more. Pace is 2.41 words a second, inside C5's 1.8 to 3.6, and `voice.py` flagged nothing. One extra transcription request, asking for numbers in words as pronounced, heard "… nineteen seventeen nineteen eighty-five fir November nineteen eighty-nine aur December nineteen ninety-one …": every year is said in English.
+- **Screens.** All three `test/*/report.json` (11:53:01 to 11:53:58) are newer than `index.html` (11:52:35): finished true; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings are all empty. In `test/360x640-wrong/`:
+  - `08_2-0-s03.png` (start of s03): caught while the dock fades back in after the order card. The bubble "Now write each event with its year: 1917, 1985." is half-faded, and the same frame appears in `390x844/05_2-0-s03.png`. It is a passing frame, not a fault.
+  - `09_2-0-s03.png`: the four events written with their years, "(1917)", "(1985)", "(November 1989)" and "(December 1991)", whole, with the bubble "Two options have the same first and last number,".
+
+  Nothing is cut off or overlapping.
+- **Bookkeeping only, not the lesson.** `status.json`'s `voice` line again reads the 21 December record ("10 of 10 clips, 80 s"). The earlier 11:37 run had written "82 s", and the touch put the old line back. `dur.json` and `voice-meta.json` are right: s03 is 20.23 s. Correct the line if the status page is to show the 82 s; the lesson does not need it.
+
+No new fault. No fix needed.
+
+Verdict: PASS

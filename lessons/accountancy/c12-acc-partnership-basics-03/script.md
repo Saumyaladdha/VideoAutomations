@@ -78,12 +78,12 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
   > _Put three things together: ₹ 1,00,000, the Act's rate, and the months._
 
 
-### s03 · A charge comes off first  (20 s)
+### s03 · A charge comes off first  (19 s)
 
 > **Ye charge against profit hai: profit ho ya na ho, dena hi hai.**  
 > _This is a charge against profit: it must be paid whether there is profit or not._
-> **Isliye Appropriation Account se pehle deduct hoga, aur Loan Account me credit.**  
-> _So it is deducted before the Appropriation Account, and credited to Aarav's Loan Account._
+> **Isliye profit baantne se pehle hi deduct hoga.**  
+> _So it is deducted before the profit is shared._
 > **Ek lakh par 6%, chhe mahine ka: teen hazaar.**  
 > _6% on ₹ 1,00,000 for 6 months: ₹ 3,000._
 > **Diya hua profit is interest se before ka hai.**  
@@ -93,7 +93,7 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
 
 **Board**
 
-- *sentence 1.45* — writes "It is a charge: credited to Aarav's Loan A/c." (wraps)
+- *sentence 1.45* — writes "It is a charge against profit: deducted before the profit is shared." (wraps)
 - *sentence 2.25* — writes "Interest = ₹ 1,00,000 × {6/100} × {6/12}"
 - *sentence 2.8* — writes "= ₹ 3,000" (indent 1)
 - *sentence 3.5* — highlight "bef" in the question
@@ -163,13 +163,13 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
   > _How many months was the first drawing out, and the last: take the average._
 
 
-### s06 · Interest on drawings  (16 s)
+### s06 · Interest on drawings  (17 s)
 
 > **To ek lakh bees hazaar par 6%, saadhe paanch mahine ka: teen hazaar teen sau.**  
 > _So 6% on ₹ 1,20,000 for 5½ months: ₹ 3,300._
 > **Kabir ki ek hi drawing hai, ek October ko: chaalis hazaar, chhe mahine.**  
 > _Kabir has only one drawing, on 1st October: ₹ 40,000, for 6 months._
-> **Us par 6%, chhe mahine ka: barah sau.**  
+> **Us par 6%, chhe mahine ka: ek hazaar do sau.**  
 > _6% on it for 6 months: ₹ 1,200._
 > **Dono ka total saadhe chaar hazaar; Zoya ne kuch nahi nikaala.**  
 > _Together that is ₹ 4,500; Zoya drew nothing._
@@ -228,63 +228,16 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
   > _Read the deed's words: the profit shown in which account?_
 
 
-### s08 · Divisible profit, 2 : 2 : 1  (19 s)
+### s08 · Which side of the account?  (10 s)
 
 > **To commission, teen lakh bees hazaar ka 5%: solah hazaar.**  
 > _So the commission is 5% of ₹ 3,20,000: ₹ 16,000._
-> **Divisible profit me interest on drawings add hoga: firm ki income hai.**  
-> _For the divisible profit, interest on drawings is added: it is the firm's income._
-> **Interest on capital, salary, commission minus karo: bacha ek lakh chhihattar hazaar paanch sau.**  
-> _Take off interest on capital, salary and commission: ₹ 1,76,500 is left._
-> **2 is to 2 is to 1 me Aarav, Kabir ko sattar hazaar chhe sau.**  
-> _In 2 : 2 : 1, Aarav and Kabir get ₹ 70,600 each._
-> **Zoya ko paintees hazaar teen sau.**  
-> _Zoya gets ₹ 35,300._
+> **Pehle decide karo: Appropriation Account me har item kis side jaayega?**  
+> _First decide: which side of the Appropriation Account does each item go on?_
 
 **Board**
 
 - *sentence 0.75* — writes "= ₹ 16,000" (indent 1)
-- *sentence 1.15* — figure shows base4
-- *sentence 1.5* — figure shows iod
-- *sentence 2.1* — figure shows sIoc
-- *sentence 2.25* — figure shows sSal
-- *sentence 2.4* — figure shows sCom
-- *sentence 2.55* — writes "Divisible profit = 3,20,000 + 4,500 − 96,000 − 36,000 − 16,000 = ₹ 1,76,500" (wraps)
-- *sentence 2.8* — figure shows sDiv
-- *sentence 3.3* — writes "{2/5} of ₹ 1,76,500 = ₹ 70,600; {1/5} = ₹ 35,300"
-- *sentence 3.6* — draw {"fig": "split"}
-- *sentence 4.3* — writes "Shared 2 : 2 : 1: Aarav ₹ 70,600; Kabir ₹ 70,600; Zoya ₹ 35,300" (wraps)
-
-## 4. Appropriation Account
-
-### s09 · Which side of the account?  (10 s)
-
-> **Ab 3 marks wala Appropriation Account.**  
-> _Now the Appropriation Account, worth 3 marks._
-> **Net profit isme aata hai: credit side.**  
-> _The net profit comes into this account: the credit side._
-> **Ye chaar items kis side jaayenge, aur kaunsa yahan aata hi nahi?**  
-> _Which side do these four items go on, and which one does not come here at all?_
-
-**Board**
-
-- *sentence 0.5* — account "a1": Profit and Loss Appropriation Account for the year ended 31st March, 2025 (pieces wait for reveal)
-    dr0: To Interest on Capital : … 
-    dr1: › Aarav 48,000 … 
-    dr2: › Kabir 32,000 … 
-    dr3: › Zoya 16,000 … 96,000
-    dr4: To Zoya's Salary … 36,000
-    dr5: To Kabir's Commission … 16,000
-    dr6: To Profit transferred to : … 
-    dr7: › Aarav's Capital A/c 70,600 … 
-    dr8: › Kabir's Capital A/c 70,600 … 
-    dr9: › Zoya's Capital A/c 35,300 … 1,76,500
-    cr0: By Profit and Loss A/c (Net Profit) … 3,20,000
-    cr1: By Interest on Drawings : … 
-    cr2: › Aarav 3,300 … 
-    cr3: › Kabir 1,200 … 4,500
-    total: ['3,24,500', '3,24,500']
-- *sentence 1.5* — writes into "a1": cr0
 
 **Ask (sort):** Put each item on its side of the Appropriation A/c
 
@@ -307,20 +260,69 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
 - **When done:**
   > **Shabaash!**  
   > _Well done!_
-  > **Loan interest charge tha, pehle hi nikal gaya, isliye is account me nahi.**  
-  > _The loan interest was a charge, already taken off, so it is not in this account._
+  > **Loan interest charge tha, pehle hi nikal gaya: is account me nahi.**  
+  > _The loan interest was a charge, already taken off: it is not in this account._
 
 - **Hint (if idle):**
   > **Poocho: partners ko milta hai, firm ko, ya pehle hi nikal gaya?**  
   > _Ask: does it go to the partners, come to the firm, or was it taken off earlier?_
 
 
-### s10 · Profit transferred, totals  (19 s)
+### s08b · Divisible profit, 2 : 2 : 1  (16 s)
 
-> **Jo partners ko profit me se milta hai, wo debit: interest on capital, salary, commission.**  
-> _What the partners get out of profit is a debit: interest on capital, salary, commission._
-> **Interest on drawings firm ki income hai: credit side.**  
-> _Interest on drawings is the firm's income: the credit side._
+> **Divisible profit me interest on drawings add hoga: firm ki income hai.**  
+> _For the divisible profit, interest on drawings is added: it is the firm's income._
+> **Interest on capital, salary, commission minus karo: bacha ek lakh chhihattar hazaar paanch sau.**  
+> _Take off interest on capital, salary and commission: ₹ 1,76,500 is left._
+> **2 is to 2 is to 1 me Aarav, Kabir ko sattar hazaar chhe sau.**  
+> _In 2 : 2 : 1, Aarav and Kabir get ₹ 70,600 each._
+> **Zoya ko paintees hazaar teen sau.**  
+> _Zoya gets ₹ 35,300._
+
+**Board**
+
+- *sentence 0.15* — figure shows base4
+- *sentence 0.5* — figure shows iod
+- *sentence 1.1* — figure shows sIoc
+- *sentence 1.25* — figure shows sSal
+- *sentence 1.4* — figure shows sCom
+- *sentence 1.55* — writes "Divisible profit = 3,20,000 + 4,500 − 96,000 − 36,000 − 16,000 = ₹ 1,76,500" (wraps)
+- *sentence 1.8* — figure shows sDiv
+- *sentence 2.3* — writes "{2/5} of ₹ 1,76,500 = ₹ 70,600; {1/5} = ₹ 35,300"
+- *sentence 2.6* — draw {"fig": "split"}
+- *sentence 3.3* — writes "Shared 2 : 2 : 1: Aarav ₹ 70,600; Kabir ₹ 70,600; Zoya ₹ 35,300" (wraps)
+
+## 4. Appropriation Account
+
+### s09 · The Appropriation Account  (5 s)
+
+> **Ab 3 marks wala Appropriation Account.**  
+> _Now the Appropriation Account, worth 3 marks._
+> **Net profit isme aata hai: credit side.**  
+> _The net profit comes into this account: the credit side._
+
+**Board**
+
+- *sentence 0.5* — account "a1": Profit and Loss Appropriation Account for the year ended 31st March, 2025 (pieces wait for reveal)
+    dr0: To Interest on Capital : … 
+    dr1: › Aarav 48,000 … 
+    dr2: › Kabir 32,000 … 
+    dr3: › Zoya 16,000 … 96,000
+    dr4: To Zoya's Salary … 36,000
+    dr5: To Kabir's Commission … 16,000
+    dr6: To Profit transferred to : … 
+    dr7: › Aarav's Capital A/c 70,600 … 
+    dr8: › Kabir's Capital A/c 70,600 … 
+    dr9: › Zoya's Capital A/c 35,300 … 1,76,500
+    cr0: By Profit and Loss A/c (Net Profit) … 3,20,000
+    cr1: By Interest on Drawings : … 
+    cr2: › Aarav 3,300 … 
+    cr3: › Kabir 1,200 … 4,500
+    total: ['3,24,500', '3,24,500']
+- *sentence 1.5* — writes into "a1": cr0
+
+### s10 · Profit transferred, totals  (8 s)
+
 > **Bacha ek lakh chhihattar hazaar paanch sau Capital Accounts me transfer.**  
 > _The ₹ 1,76,500 left is transferred to the Capital Accounts._
 > **Dono sides ka total equal: account tally, 3 marks.**  
@@ -328,26 +330,22 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
 
 **Board**
 
-- *sentence 0.55* — writes into "a1": dr0, dr1, dr2, dr3
-- *sentence 0.75* — writes into "a1": dr4
-- *sentence 0.9* — writes into "a1": dr5
-- *sentence 1.4* — writes into "a1": cr1, cr2, cr3
-- *sentence 2.3* — writes into "a1": dr6
-- *sentence 2.6* — writes into "a1": dr7, dr8, dr9
-- *sentence 3.45* — writes into "a1": total  **[3]**
+- *sentence 0.05* — writes into "a1": dr0, dr1, dr2, dr3
+- *sentence 0.1* — writes into "a1": dr4
+- *sentence 0.15* — writes into "a1": dr5
+- *sentence 0.2* — writes into "a1": cr1, cr2, cr3
+- *sentence 0.3* — writes into "a1": dr6
+- *sentence 0.6* — writes into "a1": dr7, dr8, dr9
+- *sentence 1.45* — writes into "a1": total  **[3]**
 
 ## 5. Partners' Capital Accounts
 
-### s11 · The credit side  (14 s)
+### s11 · Aarav's Balance c/d  (9 s)
 
-> **Ab 2 marks wale Capital Accounts: fluctuating hain, to sab kuch inhi me.**  
-> _Now the Capital Accounts, worth 2 marks: they are fluctuating, so everything goes into them._
-> **Credit side par opening capital, phir interest on capital.**  
-> _On the credit side, the opening capital, then interest on capital._
-> **Zoya ki salary, Kabir ka commission: apne apne column me.**  
-> _Zoya's salary and Kabir's commission, each in its own column._
-> **Phir profit ka share.**  
-> _Then the share of profit._
+> **Ab 2 marks wale Capital Accounts: fluctuating hain, to partner ke saare adjustments isi account me.**  
+> _Now the Capital Accounts, worth 2 marks: they are fluctuating, so all of a partner's adjustments go here._
+> **To Aarav ka Balance c d kitna hoga?**  
+> _So what is Aarav's Balance c/d?_
 
 **Board**
 
@@ -361,26 +359,8 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
     cr3: By Commission … –
     cr4: By P&L Appropriation A/c … 70,600
     total: [['7,18,600', '5,18,600', '2,87,300'], ['7,18,600', '5,18,600', '2,87,300']]
-- *sentence 1.3* — writes into "c1": cr0
-- *sentence 1.7* — writes into "c1": cr1
-- *sentence 2.3* — writes into "c1": cr2
-- *sentence 2.7* — writes into "c1": cr3
-- *sentence 3.5* — writes into "c1": cr4
 
-### s12 · Aarav's Balance c/d  (7 s)
-
-> **Aarav ka credit total: saat lakh athaarah hazaar chhe sau.**  
-> _Aarav's credit total is ₹ 7,18,600._
-> **To uska Balance c d kitna hoga?**  
-> _So what is his Balance c/d?_
-
-**Board**
-
-- *sentence 0.4* — writes into "c1": crtotal
-- *during the praise 1.1* — writes into "c1": dr0
-- *during the praise 1.35* — writes into "c1": dr1
-
-**Ask (mcq):** Aarav's credit total is ₹ 7,18,600: choose his Balance c/d
+**Ask (mcq):** Choose Aarav's Balance c/d in his Capital A/c
 
 - ❌ **₹ 6,01,900**
   > **Yahan interest on drawings add ho gaya; usse capital increase hota hai ya decrease, phir socho.**  
@@ -389,40 +369,52 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
 - ✅ **₹ 5,95,300**
   > **Sahi balance!**  
   > _Right balance!_
-  > **Drawings aur interest on drawings debit: dono se capital kam hota hai.**  
-  > _Drawings and interest on drawings are debited: both bring the capital down._
+  > **Loan ka interest Loan Account me jaata hai, capital me nahi.**  
+  > _Loan interest goes to the Loan Account, not to capital._
 
 - ❌ **₹ 5,98,300**
-  > **Isme loan ka teen hazaar jud gaya; wo kis account me credit hua tha, phir socho.**  
-  > _The ₹ 3,000 on the loan got added here, so think again: which account was it credited to?_
+  > **Isme loan ka teen hazaar jud gaya; loan capital nahi, ek liability hai, phir socho.**  
+  > _The ₹ 3,000 on the loan got added; a loan is not capital but a liability, so think again._
 
-- ❌ **₹ 7,15,300**
-  > **Yahan drawings chhoot gayi; Working Note 3 me Aarav ki drawings dekho, phir socho.**  
-  > _The drawings are left out here; see Aarav's drawings in Working Note 3 and think again._
+- ❌ **₹ 5,98,600**
+  > **Yahan interest on drawings chhoot gaya; Working Note 3 dekho, phir socho.**  
+  > _Interest on drawings is left out here; see Working Note 3 and think again._
 
 - **Hint (if idle):**
-  > **Drawings aur interest on drawings: capital increase karte hain ya decrease?**  
-  > _Drawings and interest on drawings: do they increase or decrease the capital?_
+  > **Har working note dekho: kaunsi amount Aarav ke capital ki hai?**  
+  > _Look through the working notes: which amounts belong in Aarav's capital?_
 
 
-### s13 · Balances and the check  (22 s)
+### s13 · Credit side, balances and the check  (27 s)
 
+> **Credit side par opening capital, phir interest on capital.**  
+> _On the credit side, the opening capital, then interest on capital._
+> **Zoya ki salary, Kabir ka commission: apne apne column me.**  
+> _Zoya's salary and Kabir's commission, each in its own column._
+> **Phir profit ka share.**  
+> _Then the share of profit._
 > **Saat lakh athaarah hazaar chhe sau minus drawings minus interest: paanch lakh pachaanve hazaar teen sau.**  
 > _₹ 7,18,600 minus the drawings minus the interest: ₹ 5,95,300._
 > **Kabir ka chaar lakh sattattar hazaar chaar sau, Zoya ka do lakh sattaasi hazaar teen sau.**  
 > _Kabir's is ₹ 4,77,400 and Zoya's ₹ 2,87,300._
 > **Exam copy me dono sides side by side; totals equal, 2 marks.**  
 > _In the exam copy the two sides sit side by side; the totals are equal, 2 marks._
-> **Check: loan ka teen hazaar Loan Account me hai, Capital me nahi.**  
-> _Check: the ₹ 3,000 on the loan is in the Loan Account, not in the Capital Account._
 
 **Board**
 
-- *sentence 0.5* — writes into "c1": dr2
-- *sentence 1.75* — writes into "c1": drtotal  **[2]**
-- *sentence 2.2* — writes "Aarav's Balance c/d = 7,18,600 − 1,20,000 − 3,300 = 5,95,300" (wraps)
-- *sentence 2.55* — writes "Kabir's Balance c/d = 5,18,600 − 40,000 − 1,200 = 4,77,400" (wraps)
-- *sentence 3.4* — writes "Checks: both accounts tally. Loan interest ₹ 3,000 goes to Aarav's Loan A/c, not his Capital A/c." (wraps)
+- *sentence 0.3* — writes into "c1": cr0
+- *sentence 0.7* — writes into "c1": cr1
+- *sentence 1.3* — writes into "c1": cr2
+- *sentence 1.7* — writes into "c1": cr3
+- *sentence 2.5* — writes into "c1": cr4
+- *sentence 3.05* — writes into "c1": crtotal
+- *sentence 3.35* — writes into "c1": dr0
+- *sentence 3.5* — writes into "c1": dr1
+- *sentence 3.8* — writes into "c1": dr2
+- *sentence 4.75* — writes into "c1": drtotal  **[2]**
+- *sentence 5.2* — writes "Aarav's Balance c/d = 7,18,600 − 1,20,000 − 3,300 = 5,95,300" (wraps)
+- *sentence 5.55* — writes "Kabir's Balance c/d = 5,18,600 − 40,000 − 1,200 = 4,77,400" (wraps)
+- *sentence 5.85* — writes "Checks: both accounts tally. Loan interest ₹ 3,000 goes to Aarav's Loan A/c, not his Capital A/c." (wraps)
 
 ## End
 
@@ -445,4 +437,4 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
 - **Balance c/d** — Balance carried down: the closing figure that makes both sides equal. _Each partner's closing capital on 31st March, 2025._
 - **p.a.** — Per annum: for one full year. _8% p.a. on capital means 8% of the capital for the whole year._
 
-_Total voice: 5.3 minutes in 40 clips._
+_Total voice: 5.1 minutes in 40 clips._

@@ -120,15 +120,15 @@
   "how": "take of 2"
  },
  "s08": {
-  "hash": "381b73b49ef6",
-  "seconds": 11.6,
-  "speech": 10.85,
-  "words": 32,
-  "wps": 2.95,
+  "hash": "af3efc279acf",
+  "seconds": 11.67,
+  "speech": 10.92,
+  "words": 34,
+  "wps": 3.11,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T19:31:11",
-  "takes": 3,
+  "when": "2026-12-22T11:31:28",
+  "takes": 4,
   "how": "single"
  },
  "p_ii": {
@@ -180,16 +180,16 @@
   "how": "take of 2"
  },
  "s06_ok": {
-  "hash": "eedf5f0b3bcc",
-  "seconds": 5.89,
-  "speech": 5.14,
-  "words": 14,
-  "wps": 2.72,
+  "hash": "f7628866ea03",
+  "seconds": 5.77,
+  "speech": 5.02,
+  "words": 12,
+  "wps": 2.39,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T17:17:47",
-  "takes": 1,
-  "how": "take of 4"
+  "when": "2026-12-22T11:32:07",
+  "takes": 2,
+  "how": "single"
  },
  "s03_w0": {
   "hash": "e7bf30f19d43",
@@ -322,65 +322,5 @@
   "when": "2026-12-21T19:31:00",
   "takes": 1,
   "how": "take of 2"
- },
- "s08_ok": {
-  "hash": "5b89d3968a7e",
-  "seconds": 5.34,
-  "speech": 4.59,
-  "words": 13,
-  "wps": 2.83,
-  "model": "gemini-3.1-flash-tts-preview",
-  "voice": "Achird",
-  "when": "2026-12-21T19:31:07",
-  "takes": 1,
-  "how": "take of 2"
- },
- "s08_hint": {
-  "hash": "c4219189c862",
-  "seconds": 4.03,
-  "speech": 3.28,
-  "words": 10,
-  "wps": 3.05,
-  "model": "gemini-3.1-flash-tts-preview",
-  "voice": "Achird",
-  "when": "2026-12-21T19:31:15",
-  "takes": 1,
-  "how": "single"
- },
- "s08_w0": {
-  "hash": "6fc5a8450fcf",
-  "seconds": 5.92,
-  "speech": 5.17,
-  "words": 16,
-  "wps": 3.09,
-  "model": "gemini-3.1-flash-tts-preview",
-  "voice": "Achird",
-  "when": "2026-12-21T19:31:16",
-  "takes": 1,
-  "how": "take of 4"
- },
- "s08_w1": {
-  "hash": "839277bcc956",
-  "seconds": 5.82,
-  "speech": 5.07,
-  "words": 16,
-  "wps": 3.16,
-  "model": "gemini-3.1-flash-tts-preview",
-  "voice": "Achird",
-  "when": "2026-12-21T19:31:22",
-  "takes": 2,
-  "how": "single"
- },
- "s08_w3": {
-  "hash": "080daa47970c",
-  "seconds": 4.94,
-  "speech": 4.19,
-  "words": 15,
-  "wps": 3.58,
-  "model": "gemini-3.1-flash-tts-preview",
-  "voice": "Achird",
-  "when": "2026-12-21T19:31:17",
-  "takes": 1,
-  "how": "take of 4"
  }
 }

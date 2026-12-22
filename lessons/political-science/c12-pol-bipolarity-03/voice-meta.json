@@ -24,16 +24,16 @@
   "how": "single"
  },
  "s03": {
-  "hash": "a87e555b5bdf",
-  "seconds": 9.92,
-  "speech": 9.17,
+  "hash": "710e0463daa1",
+  "seconds": 10.41,
+  "speech": 9.66,
   "words": 25,
-  "wps": 2.73,
+  "wps": 2.59,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T17:16:32",
-  "takes": 3,
-  "how": "take of 5"
+  "when": "2026-12-22T11:37:51",
+  "takes": 4,
+  "how": "single"
  },
  "s01": {
   "hash": "301efbc7c391",
@@ -144,16 +144,16 @@
   "how": "take of 2"
  },
  "s08": {
-  "hash": "8846a16252a1",
-  "seconds": 17.54,
-  "speech": 16.79,
+  "hash": "b2ef6f92ccf8",
+  "seconds": 19.61,
+  "speech": 18.86,
   "words": 36,
-  "wps": 2.14,
+  "wps": 1.91,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T17:53:14",
-  "takes": 4,
-  "how": "take of 2"
+  "when": "2026-12-22T11:38:01",
+  "takes": 5,
+  "how": "single"
  },
  "s09": {
   "hash": "5b25db6d1e6f",
@@ -240,15 +240,15 @@
   "how": "single"
  },
  "end": {
-  "hash": "3a76f694930d",
-  "seconds": 7.85,
-  "speech": 7.1,
+  "hash": "9691a77830ca",
+  "seconds": 8.09,
+  "speech": 7.34,
   "words": 20,
-  "wps": 2.82,
+  "wps": 2.72,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T17:17:03",
-  "takes": 2,
+  "when": "2026-12-22T11:37:38",
+  "takes": 3,
   "how": "single"
  },
  "s02_hint": {

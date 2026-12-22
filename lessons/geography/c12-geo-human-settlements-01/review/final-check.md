@@ -162,3 +162,18 @@ Looked at `360x640-wrong/sheet0.png`, `sheet1.png` and `1280x720/sheet0.png`, `s
 No new fault. No fix needed.
 
 Verdict: PASS
+
+## Re-check after the year fix (22 December)
+
+Checked on 22 December 2026 by a fresh reviewer who did not write, review or fix this lesson. The change: the voice reads the years in English (owner's request). Nothing was edited except this file.
+
+- **What changed in `lesson.json`** (structural diff against the last commit): one field, `sections[0].scenes[0].say[0].dev` (clip s01). "उन्नीस सौ एक से उन्नीस सौ इक्यावन" became "नाइनटीन ओ वन से नाइनटीन फ़िफ़्टी वन". `hi` ("… 1901 se 1951 tak.") and `en` are unchanged. Nothing changed in the board, the asks or the timings. Both readings match the digits: 1901 is "nineteen oh one" and 1951 is "nineteen fifty-one".
+- **Other files.** `dur.json` changed only for s01 (7.42 to 6.90 s). `index.html` was rebuilt. Besides the new `dev` and `DUR`, it picked up two player changes that are already committed (`pipeline/player`, commits 9b90315 and 14acafa: the end board glides back only after Sir's last word; on small phones the four-long-options card drops the tick/cross circle). These are not part of this change and are not new to the lesson library.
+- **No Hindi year is left.** Every `dev` whose `hi` holds a year was listed: there is only this one, and no `dev` contains सौ or हज़ार. `validate.py`: PASS, 0 errors, 0 warnings. Voice 76 s of 150 s, first ask at 10 s, longest talk 40 s.
+- **Voice.** s01 matches the current words (its `voice-meta.json` hash is one of `voice.valid_hashes`). It was recorded at 11:36:34 (`audio/s01.mp4`, `audio/raw/s01.wav`), after the change to `lesson.json` (11:35:37). No clip of the lesson has an old hash. The stored speech check (`video/check/speech.json`) is for this exact audio (its hash equals the mp4's): score 0.97, no silence of 1.5 s or more. I also sent one extra transcription request, asking for numbers in words as pronounced. It heard "… nineteen zero one se nineteen fifty-one tak", so both years are said in English. ("zero" may be the transcriber's spelling of "oh"; either way the year is English. Listen once if in doubt.)
+- **Screens.** All three `test/*/report.json` (11:38:32 to 11:39:54) are newer than `index.html` (11:37:54): finished true; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings are all empty. `test/360x640-wrong/00_0-0-s01.png` (the s01 scene) shows the question card with the "India - Trends of Urbanisation 1901-1951" table and the bubble "4.1 asks for the rise in the level of urbanisation,". Nothing is cut off or overlapping.
+- **"Check these by ear (speed far off): s02_ok."** s02_ok is not one of the changed clips. It was recorded 21 December 17:34:52, its hash is unchanged, and its words ("Perfect! Level, total population me urban population ka percentage hai.") hold no year. The passed version already carried the same note. Its pace is 1.94 words a second (10 words in 5.15 s of speech). That is inside the pace limit that applies, C5 in `check_speech.py`/`clipcheck.py` (1.8 to 3.6), and inside `voice.py`'s absolute range (1.44 to 4.18). `voice.py` flags it only by its relative test: 1.94 is just under 0.72 × the lesson median of 2.73 (1.96). It has no pause of 0.6 s or more inside. `validate.py`/`rules2.py` set no words-a-second limit: they use the recorded speech time only for the time budgets, and those pass. It is not a fault.
+
+No new fault. No fix needed.
+
+Verdict: PASS

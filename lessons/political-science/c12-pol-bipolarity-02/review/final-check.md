@@ -105,3 +105,25 @@ Read `360x640-wrong/sheet0.png`, `sheet1.png` (21 screens, readable) and `1280x7
 - C. Still open from the first check, optional: s05 first sentence says "valuable industries" where the board says "The large state-controlled industries".
 
 Verdict: PASS
+
+## Re-check after the year fix (22 December)
+
+Checked on 22 December 2026 by a fresh reviewer who did not write, review or fix this lesson. The change: the voice reads the years in English (owner's request). Nothing was edited except this file.
+
+- **What changed in `lesson.json`** (structural diff against the last commit): two fields, both `dev`.
+  - `sections[0].scenes[0].say[0].dev` (clip s01): "उन्नीस सौ इक्यानवे के बाद" became "नाइनटीन नाइनटी वन के बाद". `hi`: "1991 ke baad Russia, …".
+  - `sections[2].scenes[2].say[3].dev` (clip s05): "उन्नीस सौ निन्यानवे का रियल जी डी पी, उन्नीस सौ नवासी से नीचे रहा" became "नाइनटीन नाइनटी नाइन का रियल जी डी पी, नाइनटीन एटी नाइन से नीचे रहा". `hi`: "1999 ka real GDP 1989 se neeche raha."
+
+  `hi` and `en` are unchanged. Nothing changed in the board, the asks or the timings. Every reading matches the digits: 1991 is nineteen ninety-one, 1999 is nineteen ninety-nine, 1989 is nineteen eighty-nine.
+- **Other files.** `dur.json` changed only for s01 (8.37 to 8.20 s) and s05 (27.55 to 27.95 s). `index.html` was rebuilt, and its only changes are the new `dev` and `DUR`.
+- **No Hindi year is left.** These are the only `dev` lines whose `hi` holds a year, and no `dev` contains सौ or हज़ार. `validate.py`: PASS, 0 errors, 0 warnings. Voice 81 s of 120 s, first ask at 17 s, longest talk 41 s.
+- **Voice.** s01 and s05 match the current words (their `voice-meta.json` hashes are among `voice.valid_hashes`). Both were recorded at 11:37:23, after the change to `lesson.json` (11:36:08). No clip of the lesson has an old hash. The stored speech check is for this exact audio: score 1.0 for both, no silence of 1.5 s or more. Pace is 2.15 and 2.32 words a second, inside C5's 1.8 to 3.6, and `voice.py` flagged nothing. One extra transcription request, asking for numbers in words as pronounced, heard "nineteen ninety-one ke baad …" and "… nineteen ninety-nine ka real GDP nineteen eighty-nine se neeche raha": every year is said in English.
+- **Screens.** All three `test/*/report.json` (11:41:56 to 11:43:21) are newer than `index.html` (11:41:17): finished true; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings are all empty. In `test/360x640-wrong/`:
+  - `00_0-0-s01.png` (s01): the heading "After December 1991", the map and the bubble "After 1991, the model of transition in Russia,".
+  - `17_2-2-s05.png` (s05): Meera's answer marked, and point 1 written whole ("… Russia's real GDP in 1999 was below what it was in 1989.").
+
+  Nothing is cut off or overlapping.
+
+No new fault. No fix needed.
+
+Verdict: PASS
