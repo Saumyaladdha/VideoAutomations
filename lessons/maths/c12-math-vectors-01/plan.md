@@ -1,7 +1,7 @@
 # Plan · c12-math-vectors-01
 
-Mathematics, Class 12 · Chapter 10 Vector Algebra · teachers' bank, Chapter 10 · Case Based Q3, part (iii) (a) · 2 marks
-Pattern `formula-numerical` · format `numerical` · topic: "Section formula" · answer of record: **3\hat{i}+3\hat{k}**
+Mathematics, Class 12 · Chapter 10 Vector Algebra · teachers' bank, Chapter 10 · Case Based Q3, the whole case · 4 marks (until 22 December 2026: part (iii) (a) alone, 2 marks; the sections below describe that first shape, and the last section the whole case)
+Pattern `situation-application` · format `case` (first shape: `formula-numerical`, `numerical`) · answers of record: PQ = **3\hat{i}−3\hat{j}+6\hat{k}**, M = **5/2\hat{i}+1/2\hat{j}+2\hat{k}**, R = **3\hat{i}+3\hat{k}**, S = **7\hat{i}−4\hat{j}+11\hat{k}**
 
 **In one line:** the student is the examiner of Aman's answer and finds the one slip that costs this question its marks (the 2 put on `\vec{p}`), then adds and divides to get the final vector. Sir writes the teachers' seven lines around those two decisions.
 
@@ -195,3 +195,22 @@ After the final check (`review/final-check.md`): the idle hint of the examine as
 The figure `route` (redrawn for the figure rule): only what the question needs: P, Q, the segment, the two cut marks, R, "2 parts" and "1 part" brackets, O with the arrows p and q, and after the answer the dashed arrow r with "r = 3î + 3k̂" in a place kept free for it. The drone, the station and the scenery of the old drawing are gone. `fig_route.py` checks that labels are at least 8 units apart (6 px on a 360 px screen), that no line crosses a label, and that the answer's place is empty before it appears. The drawing keeps an empty band of 14 units at its top, so the player's "Earlier boards" chip never sits on the "2 parts" label.
 
 Style: hook `common-mistake`, opening `read-and-mark`, ending `what-if-challenge`; asks `mcq` (predict-then-see) and `examine` (be-the-examiner). `validate.py` 0 errors, `compare.py` passes, the three screen tests pass.
+
+
+## The whole 4-mark case (22 December 2026, teachers' second review)
+
+The Maths teacher: "Question incomplete hai, CBSE me case based 4 marks me hi aata hai. Iske (i) or (ii) part question me given hi nahi hai." and, on the copy check, "Bas first or last step likhne ke full marks kar rakhe hai, jabki overall calculation par marks distributed hone chahie." So the lesson is now the bank's whole Case Based Q3 (`question.json`, `data/picks/maths.json`): (i) the vector PQ, 1 · (ii) the mid-point M, 1 · (iii) (a) R internal 2:1, 2 · OR (iii) (b) S external 2:1, 2. This section replaces the shape above; the (iii) (a) teaching (s02 to s06) is kept as it passed the final check.
+
+| Section (part) | Scenes | Ask | Marked lines (½ each) |
+|---|---|---|---|
+| The drone's route (always) | s01 read the case, the "Let" line | | |
+| (i) | s01a ask, s01b the copy | **tiles · compute**: find PQ on paper. Wrong tiles: p − q, p + q (three tiles: a fourth, the sign of −1 lost in k, broke inside its tile at 360 px) | PQ = q − p · = 3î−3ĵ+6k̂ |
+| (ii) | s01c the copy | none: the average of two vectors is not a chapter step (outsider test); Sir names the trap (q − p)/2 | Position vector of M = (p+q)/2 · = 5/2 î+1/2 ĵ+2k̂ |
+| (iii) (a) | s02 ask, s03 ask, s04 to s06 the copy | **mcq · predict-then-see** (find R; the mid-point option became "two-thirds of PQ", since M is now part (ii)'s answer) · **examine · be-the-examiner** (Aman's 2 on p) | (2q+1·p)/(2+1) · ((8î−2ĵ+10k̂)+(î+2ĵ−k̂))/3 · (9î+0ĵ+9k̂)/3 · = 3î+3k̂ |
+| (iii) (b), `"alt": "iiia"` | s07 ask, s08 the copy | **cell · where-in-grid**: S's formula as a grid, numerator by row (2q+1·p, 2q−1·p, 2p−1·q), denominator by column (÷(2+1), ÷(2−1)) | (2q−1·p)/(2−1) · (8î−2ĵ+10k̂)−(î+2ĵ−k̂) · (8−1)î+(−2−2)ĵ+(10+1)k̂ (added) · = 7î−4ĵ+11k̂ |
+
+- Main run ((i), (ii), (iii) (a)): 3 asks (tiles, mcq, examine; one choose-one), first ask at 17 s, 108 s of recorded voice (limit 210 s). (iii) (b) adds about 44 s and one ask.
+- Every part's board starts with its heading and a side note of the data, "(given : p = …, q = …)", so a part played alone has its numbers in view.
+- Figures (fig_route.py): `route` gains `pq` (the head of the route and the name PQ, part (i)) and `M` (part (ii)); each part pins it with its own parts, and the overlap checks look only at parts shown together. A second figure `ext` for (iii) (b): PQ produced beyond Q to S, QS = 1 part above, PS = 2 parts below.
+- No line carries more than ½ (T3); the "Hence" lines of (iii) (a) and (iii) (b) carry no mark (`answer: true`). The end card shows the model answer of the parts the student did, with the OR part the student chose.
+- End: title "Drone route: PQ, M, then R or S", three remember points (PQ = q − p; R nearer Q takes the bigger number; internal and external formulas); the spoken end and the ratio 1:2 challenge are unchanged.

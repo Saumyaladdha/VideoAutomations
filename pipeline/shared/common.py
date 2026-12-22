@@ -81,6 +81,19 @@ def clips(L):
 
 COMMON_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'voice-common')
 
+def or_runs(L):
+    """Every OR alternative of a lesson as its own run (rules/teacher-review.md R13, T4): [(alt key, the parts it plays)], the parts of
+    the main run with the alternative in place of its partner. The test step plays each one too (test.js --from part=…), so an OR
+    part's asks, figures and end are seen on a screen like the main run's."""
+    parts = L.get('parts') or []
+    main = [str(p['key']) for p in parts if p.get('alt') is None]
+    return [(str(p['key']), ','.join(str(p['key']) if k == str(p['alt']) else k for k in main)) for p in parts if p.get('alt') is not None]
+
+OR_SIZES = [('360x640', True), ('1280x720', False)]      # the OR runs: the small screen with wrong answers first, and the wide screen
+def or_dirs(d, L):
+    """The test folders of the OR runs: test/<size>-or-<key>."""
+    return [os.path.join(d, 'test', f'{size}-or-{k}') for k, _ in or_runs(L) for size, _w in OR_SIZES]
+
 def common_clips():
     """The lines every lesson shares (the answer check, the fallback nudges): clip id -> sentences. Recorded once in pipeline/voice-common."""
     L = load(os.path.join(COMMON_DIR, 'lesson.json'), {}) or {}

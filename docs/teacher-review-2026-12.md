@@ -4,6 +4,52 @@
 
 The teachers' own notes, as they wrote them: `docs/teacher-review/teachers-notes-2026-12-21.txt`. The rules and checks that came out of this review: `pipeline/rules/teacher-review.md`.
 
+## Second review (22 December 2026)
+
+The teachers used the reworked lessons, including **"I solved it → Check your copy"**, where the student marks each marked line of the
+exam copy as written or not. Their new notes, in their own words: `docs/teacher-review/teachers-notes-2026-12-22.txt`; screenshots in
+`docs/teacher-review/2026-12-22/`. Biology wrote "Everything is good now just one thing". Every new note was about that marking screen,
+or about the Maths questions behind it. The rule that came out of it is **R13** in `pipeline/rules/teacher-review.md`, with checks
+**C14** (`validate.py`) and **C15** (`copycheck.js`, a new test that plays the copy check; before this, no test ever played it).
+
+| # | Subject | What they said | Why it happened (found in the code and the lessons) | Fix | Check that stops it again |
+|---|---|---|---|---|---|
+| 1 | Biology | Half marks for an MCQ or assertion–reason answer when "Half / wrong" is chosen; it must be right or wrong | Every 1-mark line got three choices: "Yes, I wrote it", "Half / wrong", "Not written". "Half / wrong" gave ½, even for a wrong answer | An MCQ or A–R answer line is recognised (`Answer: (X) …`, `Correct option: (X) …`, or `"check": "mcq"`): only "Yes, I chose (X)" and "No, or left blank", with "1 mark · all or nothing" | C14: an MCQ answer worth anything but 1, or with a half, fails `validate.py`. C15: `copycheck.js` fails if an MCQ line offers more than two choices |
+| 2 | Chemistry | CBQ MCQs are 1 mark: 1 or 0, never 0.5 | Same as 1 | Same as 1 | C14, C15 |
+| 3 | Physics | MCQ: full mark or 0; writing only "Option C" is correct and gets the full mark, even if "half written" is chosen | Same as 1; the check showed the whole option text, so a student who wrote only the letter felt "half written" | Same as 1, plus the note "The letter alone gets the full mark" (also spoken by Sir) | C15 |
+| 4 | Maths | MCQ gives half marks | Same as 1 | Same as 1 | C14, C15 |
+| 5 | Maths | Solved the OR part of Q3; the check never asked about it and cut marks | The check covered the main run only; an OR alternative was never in it | The check first asks "(iii) had an OR. Which one did you solve?" and checks that one, out of the same total | C15 plays the check once for each OR choice; the score must be the full marks when every line is written |
+| 6 | Maths | No option to choose 3(b) | The determinants lesson taught (iii)(a) only. Chemistry electrochemistry had the same gap (OR (c)), not reported | Both lessons now teach the OR part as its own part (`"alt"`), offered in the parts menu with "OR" | C14: a question with an OR and no `"alt"` part fails `validate.py` |
+| 7 | Maths | Question incomplete: a 4-mark case, but (i) and (ii) are not in the question | The drone lesson was made from one 2-mark sub-part, (iii)(a), of the teachers' 4-mark case | The lesson is now the whole case: (i) vector PQ, (ii) mid-point M, (iii)(a) internal division OR (iii)(b) external division, 4 marks | C14: a question that starts at a later part ("(iii) …") fails |
+| 8 | Maths | A formula written halfway must get 0, not half | "Half / wrong" again | No "half" on any line unless the line names what earns it (`"half": "…"`), never on a formula or working line. A headed theory point offers "Heading only" (half), as marking schemes give | C14: "half" on a formula or MCQ fails. C15: a half offered where the line does not name it fails |
+| 9 | Maths | Full marks only for the first and last step; marks should be spread over the calculation | The drone lesson marked the formula (1) and the final sentence (1), with four working lines unmarked. The same pattern was found in Physics moving charges (a) and (b), Chemistry solutions (ii) and Maths determinants (i) and (iii)(a) | Marks spread: formula, substitution, main step and answer each carry their share, at most 1 a line, adding up to the part's marks | C14: three unmarked working lines before a marked answer fail in Maths, Physics and Chemistry (a warning in Accountancy and Economics, which mark amounts and entries); a part whose marked lines do not add up fails |
+| – | (found by us) | The check's list showed "...... = ..." and "= 2…+1…/2+1" | The code stripped all maths from the short labels | Labels show the line's own maths on one line (a matrix as [a b; c d]) | C15: a label with raw markup or only dots fails |
+| – | (found by us) | On a small phone a long theory line pushed the choices under the card's edge | The line was shown whole | The line scrolls inside a short box; the choices are always in sight | C15: a choice that is cut off or hidden at 360×640 fails |
+| – | (found by our final checks) | A line the teachers' model answer does not have carried a mark (drone (iii)(b): an extra expanded line ½); a student who wrote the teachers' answer would lose ½ | We added a working line to spread the marks | Lines that are not in the teachers' answer carry no mark; where a check line differs in form from their answer (determinants: "Matrix of cofactors" against their nine cofactors), its check text accepts both | The final check compares every marked line with the model answer |
+| – | (found by our final checks) | An OR part's own asks, figure and end had never been seen on a screen: the screen tests played only the main run | The test step knew nothing of OR parts | The test step plays every OR alternative's run at 360×640 (wrong answers first) and 1280×720 | C16: the review page needs the OR runs clean |
+| – | (found by our final checks) | In the copy check a "= …" line after a bracketed side note "(∵ \|A\| = −22)" took the note's left side ("\|A\| = [matrix]") | The left-side rule read side notes | Side notes are skipped; lines that start a new part get a check text | C15 screenshots, read by the final check |
+
+**First-round notes (21 December), checked again on 22 December.** The tabs still hold them:
+
+| Subject | Note | Status |
+|---|---|---|
+| Biology | Lengthy, lacks engagement | Fixed: budget by marks (R6, C6), engagement gate (R7, C11) |
+| Biology | Voice glitch while tapping | Fixed: clips cut at the right sentence (R2, C2, C5); a tap while Sir speaks fades his voice out instead of chopping a word |
+| Biology | Q2: wrong answer said "correct" | Fixed: R1, C1 (the screen test fails on a green heading after a wrong or far answer) |
+| Chemistry | Lack of engagement; answers point-wise | Fixed: R7, R10, C8, C11 |
+| Chemistry | Q3 (ii): wrong but shows correct | Fixed: R1, C1 |
+| Physics | Lengthy, boring, tone | Fixed: R6, R7, R8 |
+| Physics | Option A correct but Sir said C | Fixed: the paper's own options and letters (R3, C3) |
+| Maths | Spoken steps not written | Fixed: R9, C7 |
+| Political Science | Q3: "the dashboard is not working" | Q3 was rebuilt under rules v2; the exact screen is still unknown (question below) |
+| Accountancy | Q1 lengthy, over-simplified, too many questions | Fixed: R6, R11 |
+| Accountancy | Q2 tap not working | Fixed: tap spots at least 48 px and marked (R4, C4) |
+| Accountancy | Q3 word fumble; cannot go back | Fixed: clip re-recorded (C2); "previous step" and part jumps (R5, C9) |
+| Business Studies | Q1 skipped, audio cut, lengthy | Fixed: R2, R6 |
+| Business Studies | Q3 "tap on figure" confusing | Fixed: R4, C4 |
+| Economics | Q3 "tap on figure" confusing | Fixed: R4, C4 |
+| Economics | Q2 playback lag | Not reproduced. The page carries its voice inside it: Economics Q2 is 3.2 MB, all 32 pages 89 MB. A slow-phone test (C10) is still to be built |
+
 ## Summary
 
 The teachers’ comments on eight subjects come down to eight causes. Five are faults that can be fixed in days. Three are design choices (length, engagement, what is written) that need the lessons reshaped.

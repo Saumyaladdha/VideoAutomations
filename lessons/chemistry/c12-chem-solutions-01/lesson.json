@@ -625,9 +625,9 @@
        "en": "π comes to 4.89 × 10^{−3} atm."
       },
       {
-       "hi": "Therefore wali line unit ke saath: poora 1 mark.",
-       "dev": "देयरफ़ोर वाली लाइन यूनिट के साथ, पूरा वन मार्क।",
-       "en": "The 'therefore' line with its unit: the full 1 mark."
+       "hi": "Therefore wali line unit ke saath: half mark, aur values wali line par bhi half.",
+       "dev": "देयरफ़ोर वाली लाइन यूनिट के साथ, हाफ़ मार्क, और वैल्यूज़ वाली लाइन पर भी हाफ़।",
+       "en": "The 'therefore' line with its unit: half a mark, and the values line earns half too."
       }
      ],
      "board": [
@@ -672,7 +672,8 @@
        "type": "write",
        "color": "blue",
        "text": "π = 3 × 6.67 × 10^{−5} × 0.082 × 298",
-       "answer": true
+       "answer": true,
+       "mark": "½"
       },
       {
        "at": 2.3,
@@ -687,7 +688,7 @@
        "type": "write",
        "wrap": true,
        "color": "green",
-       "mark": "1",
+       "mark": "½",
        "text": "∴ Osmotic pressure of the solution = 4.89 × 10^{−3} atm"
       }
      ]

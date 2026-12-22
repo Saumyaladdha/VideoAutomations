@@ -1066,3 +1066,12 @@ svg.drag2:active{cursor:grabbing}
 .frame.fold .card .lab,.frame.fold .card .db,.frame.fold .card .cf{visibility:hidden}
 /* marks on the question card: a thin neat ring, not a heavy loop */
 .rc path{stroke-width:1.6;stroke:#D7332F;opacity:.85}
+/* the copy check (teachers' second review, rules/teacher-review.md R13): one-line labels with their own maths, choices that wrap, the MCQ note */
+.st .sx{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.opts.h.ck .opt .tx{flex:0 1 auto;min-width:0}
+.opts.ck.v .opt .lt{display:none}
+.opts.ck.v .opt{min-height:52px}
+.msl{font:600 13px var(--ui);color:var(--ok);margin:7px 2px 9px}
+.model.ckm{max-height:min(26vh,190px);overflow-y:auto;overscroll-behavior:contain}
+@media (max-height:700px){ .model.ckm{max-height:84px;font-size:17px;line-height:1.2;padding:6px 11px} }
+.model .ph{display:block;margin-bottom:3px}

@@ -178,16 +178,19 @@ lesson = {
        "The right working: divide n by the 2 litres to get C."),
      S("Ab i, C, R aur T ki values formula me rakho.", "अब आई, सी, आर और टी की वैल्यूज़ फ़ॉर्मूले में रखो।", "Now put the values of i, C, R and T into the formula."),
      S("π aata hai 4.89 into 10 power minus 3 atm.", "पाई आता है, फ़ोर पॉइंट एट नाइन इनटू टेन पावर माइनस थ्री ए टी एम।", "π comes to 4.89 × 10^{−3} atm."),
-     S("Therefore wali line unit ke saath: poora 1 mark.", "देयरफ़ोर वाली लाइन यूनिट के साथ, पूरा वन मार्क।", "The 'therefore' line with its unit: the full 1 mark.")],
+     S("Therefore wali line unit ke saath: half mark, aur values wali line par bhi half.",
+       "देयरफ़ोर वाली लाइन यूनिट के साथ, हाफ़ मार्क, और वैल्यूज़ वाली लाइन पर भी हाफ़।",
+       "The 'therefore' line with its unit: half a mark, and the values line earns half too.")],
     "board": [
      {"at": 0, "type": "write", "color": "blue", "text": "n = {2.32 × 10^{−2}/174} = 1.333 × 10^{−4} mol", "answer": True},
      {"at": 0.6, "type": "pulse", "ids": ["vol"]},
      {"at": 0.7, "type": "write", "color": "blue", "text": "C = {1.333 × 10^{−4}/2} = 6.67 × 10^{−5} mol\u00a0L^{−1}", "mark": "½"},
      {"at": 1.15, "type": "write", "size": "sm", "color": "blue", "text": "T = 25 + 273 = 298 K", "answer": True},
      {"at": 1.3, "type": "pulse", "ids": ["tK"]},
-     {"at": 1.4, "type": "write", "color": "blue", "text": "π = 3 × 6.67 × 10^{−5} × 0.082 × 298", "answer": True},
+     # T3 (teachers, 22 Dec 2026): marks on the working. Part (ii), 2 marks: formula ½, C ½, the values in the formula ½, the answer with unit ½
+     {"at": 1.4, "type": "write", "color": "blue", "text": "π = 3 × 6.67 × 10^{−5} × 0.082 × 298", "answer": True, "mark": "½"},
      {"at": 2.3, "type": "write", "color": "blue", "indent": 1, "text": "= 4.89 × 10^{−3} atm", "answer": True},
-     {"at": 3.15, "type": "write", "wrap": True, "color": "green", "mark": "1",
+     {"at": 3.15, "type": "write", "wrap": True, "color": "green", "mark": "½",
       "text": "∴ Osmotic pressure of the solution =\u00a04.89\u00a0×\u00a010^{−3}\u00a0atm"}]}]},
   # ------------------------------------------------------------------ part (iii)
   {"id": "p3", "part": "iii", "title": "(iii) The formula of sulphur", "scenes": [

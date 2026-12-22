@@ -182,3 +182,145 @@ Polish, not needed (does not mislead): to make the end bubble safe even mid-sent
 - `report.json` at 360x640-wrong (wrong answers first), 390x844 and 1280x720: finished; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings all 0.
 
 Verdict: PASS
+
+## Final check, 22 December 2026 (after the teachers' second review)
+
+By a fresh checker who neither wrote nor reviewed the lesson. Read: `lesson.json` (19:31), `script.md` (19:44), `question.json`, `make_lesson.py` (OR part), `review/ask-review-1.md`, `review/writer-notes.md`, `pipeline/rules/teacher-review.md` R4 to R13 and the checks, the last section of `subjects/chemistry/guide.md`. Nothing edited except this section. No screen test, voice step or `voice_ready.py` was run.
+
+Test folders: the coordinator's queue re-ran them while I checked. At the end all four are from the build of 19:50:14 (`390x844` 19:51, `360x640-wrong` 19:52, `1280x720` 19:53, `copy-check` 19:54). The shared `runtime.js` changed again at 19:51:30, after that build; nothing in this lesson depends on it. The OR path is not in the three standard runs (a full run plays the zinc pot), so it was judged on the writer's own plays in `scratchpad/elec-look/` (19:36 to 19:43, the build before 19:50): `q-360x640-2.png`, `c2-360w-v2/` (sheets 3 and 4, `46_ask-s09.png`), `c2-1280/` (sheet 1, `23_end-answer.png`), `check-0-or.png`, `check-3.png`.
+
+**The new part's chemistry and exam copy are right, and the copy check does what R13 asks. One ask fails: the options of s09 give the answer away by their pattern.**
+
+### The new part, OR (c), checked first
+
+- **Chemistry (Python).** Mn in MnO₄⁻: x + 4(−2) = −1, so +7; to Mn²⁺ (+2): 5 e⁻ per ion, **5 F** per mol. O: −2 in H₂O → 0 in O₂, one O per H₂O: 2 e⁻ per molecule, **2 F** per mol. MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O balances (Mn 1, O 4, H 8, charge +2 = +2); 2H₂O → O₂ + 4H⁺ + 4e⁻ balances (H 4, O 2, charge 0 = 0). Same as the teachers' answer in `question.json` ("OR (c) (i) 5F (ii) 2F") and as the worked solution in `data/pyq-bank/out/chemistry.json` (chemistry-ch02-q128: the same two half-equations, 5 F and 2 F).
+- **Exam copy (s10).** (i) half-equation ½ · ∴ 1 mol MnO₄⁻ : 5 mol e⁻ = 5 F ½ · (ii) half-equation ½ · ∴ 1 mol H₂O : 4 ÷ 2 = 2 mol e⁻ = 2 F ½, then the red "(4 F is for 1 mol of O₂, not of H₂O)". Four lines of ½ = 2 marks; no line over 1; each spoken number is written (4 ÷ 2 is on the board). The main (c) is now formula ½, substitution ½, value ½, conclusion ½ = 2; with (a) 1 and (b) 1 each run adds to 4 (`1280x720/23_end.png`, `c2-1280/23_end-answer.png`: "Marks: 4 of 4").
+- **No confidence or guessing step.** No `bet` key, no estimate ask, no "guess" line anywhere (scanned `lesson.json`). Asks: tiles, pick, cell, mcq, mcq.
+- **Sir's Hinglish (s09, s10, the four feedback lines, the hint).** Clear, the book's terms (oxidation state, half-equation, faraday, reduction). Sentences 16 words or fewer; praise 15 words; nudges 16, 14, 16 words, each ending "phir socho". One word is a Hindi translation where the rule wants the everyday English word: "shuruaati" in the 7 F nudge (fix 2).
+- **Outsider test on s09:** fails, see the table and fix 1.
+
+### The asks
+
+| Scene | Kind | On the board and said before the ask opens | Verdict | Why |
+|---|---|---|---|---|
+| s02 | tiles: Zn (+), Cu (−), Zn (−), Cu (+) | The cell with both E° values; no anode, cathode or electron arrow. Sir: the reduction potentials are in the data; which rod is the anode, and its sign? | pass | Unchanged since the last PASS. Needs "lower E° → oxidised → anode, negative"; each wrong tile is a real slip. |
+| s03 | pick, 3 marked spots | The cell with anode (−), cathode (+), electron arrows; question (a). Sir: the bridge's ions can move; where will the anions go? | pass | Unchanged. Needs "Zn²⁺ builds up at the anode"; "opposite charges attract" sends a guesser the wrong way. |
+| s05 | cell grid 3 × 2 | The cell with the opposing source; question (b) (behind the card at 360 wide, one tap away on the page icon). | pass | Unchanged. Row = the 1-mark condition with the "=" trap, column = which rod is oxidised in reverse. |
+| s07 | mcq: −0.42 V stored / +1.10 V stored / +1.10 V cannot / +0.42 V cannot | The pot with both E° values, the red OR note, the formula (now marked ½). No substitution, value or verdict. | pass | Unchanged words. The formula line's new ½ is right (R13 T3); the value and the verdict still come only after the answer (`360x640-wrong/28_ask-s07.png`, `1280x720/19_ask-s07.png`). |
+| s09 | mcq: (i) 7 F · (ii) 2 F / **(i) 5 F · (ii) 2 F** / (i) 5 F · (ii) 4 F / (i) 1 F · (ii) 1 F | The OR (c) card with (i) and (ii) underlined; "1 F = charge on 1 mol of e⁻"; "Faradays per mol = e⁻ per ion or molecule". Sir: the passage's rule, then how many faradays for each change? Nothing about Mn or O on the board (`c2-360w-v2/46_ask-s09.png`). | **fail** | Nothing written gives it away, and A and C are real slips (the +7 taken as electrons; the 4 e⁻ of one O₂ taken for one H₂O). But the four options give it away by their pattern: (i) reads 7, 5, 5, 1 and (ii) reads 2, 2, 4, 1, so 5 F and 2 F are each the value that appears twice, and the only option with both is B. D shares no value with any other option. After the board line "Faradays per mol = e⁻ per ion or molecule", hardly anyone would choose D. A person who has never studied the chapter drops D and picks the option in the middle: B, the answer. |
+
+- `ask-review-1.md`: its four fixes are still in place (s05 grid, the answer on the end card, the OR line at s07, the third spot in s03).
+- Feedback after each wrong option of s09 is true for that option; the hint ("oxidation state of Mn on both sides, then that of oxygen") points to the method, not the answer.
+
+### Point 9: the copy check and the parts menu
+
+- **The copy check asks which (c) first.** `test/copy-check/00_or-question.png` and `scratchpad/elec-look/check-0-or.png`: "(c) had an OR. Which one did you solve?" with "(c) The zinc pot" and "(c) Charge in faradays" (Step 1/6), before any line.
+- **Every line has two choices.** Each line offers only "Yes, I wrote it" / "No, or it is wrong" (`06_line-6-line.png`; `check-3.png` for the MnO₄⁻ half-equation). No half is offered on any line (there is no MCQ or headed point). `report.json` runs: main all 4/4, none 0, half 4 (no half offered); c2 all 4/4, none 0, half 4. Score screens: `07_main-all-end.png`, `15_c2-all-end.png` (4/4, six lines, ½/½ each on the OR lines).
+- **The parts menu offers the OR.** `q-360x640-2.png`: chips (a) 1 m, (b) 1 m, (c) 2 m, and "(c) 2 m OR".
+- **The whole question is on screen.** The question card holds the whole passage, (a), (b), (c) with its data, OR and (c)(i)(ii) (`360x640-wrong/02_0-1-ask.png`, `00_or-question.png`).
+
+### Screens
+
+Looked at every sheet of `360x640-wrong` (4), `1280x720` (3) and `390x844/sheet1`, and on their own: `360x640-wrong/18_ask-s05.png`, `28_ask-s07.png`, `35_end.png`, `36_end-answer.png`, `1280x720/19_ask-s07.png`, `23_end.png`, `390x844/23_end.png`, the copy-check pictures named above, and the OR plays named above.
+
+- **No fault in this lesson's screens.** Once a card has settled nothing is covered. Every option, tile, box and tap spot is whole and looks tappable. No subscript or charge shows raw, and there is no Devanagari or draft tag. Each part ends with its points and marks. The end shows the full model answer with "Marks: 4 of 4", and no line is cut at the right edge (main and OR runs).
+- Shared player, already logged by the writer or known (no lesson change), for `pipeline/KNOWN-ISSUES.md`:
+  1. When only OR (c) is chosen, the run still plays the shared opening (s01, and the s02 anode ask), then "does your answer match?" for (a), (b) and the zinc-pot (c), and it ends with the zinc pot's end lines, remember points and card (`c2-360w-v2/53_4-1-end.png`, `54_end.png`). The s02 ask earns nothing in OR (c) alone. The lesson cannot avoid this: the opening section has no part, because (a) to (c) all need it.
+  2. The go button reads "Solve (c)" when the OR chip is chosen.
+  3. In the end's model answer at phone width, the MnO₄⁻ half-equation wraps after "Mn²⁺ +" (`c2-1280/23_end-answer.png`). It is whole, not cut.
+  4. The "Earlier boards" pill sits over the question card's text while the board glides (`c2-360w-v2/53_4-1-end.png`), as noted before.
+
+### Numbers
+
+- `python3 pipeline/steps/step05_validate/validate.py c12-chem-electrochemistry-01`: PASS, 0 errors, 0 warnings, pattern T A:tiles A:pick T A:cell T A:mcq T A:mcq T, 38 voice clips, alt_parts ["c2"], choose-one 1.
+- `report.json`: `360x640-wrong`, `390x844`, `1280x720`: finished; errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings all empty. `copy-check`: finished, errors, overflow, hidden, sizeChanges and figure empty, six runs as above. The writer's OR plays (`c2-360w-v2`, `c2-1280`, `abc2-390`): finished, all lists empty.
+- Voice (`dur.json`): s09 16.3 s, s10 19.0 s, s09_ok 6.8 s (15 words, in line with the other praises at 6.1 to 6.5 s).
+
+### Fixes
+
+1. **s09: make the four options balanced, so no option stands out by its pattern.** In `make_lesson.py`, replace the fourth option `{"v": "one", "t": f"(i) {SLIP_ONE} F · (ii) {SLIP_ONE} F", …}` with
+   `{"v": "both", "t": f"(i) {SLIP_MN} F · (ii) {SLIP_O2} F", "say": [S("Seven Mn ka starting oxidation state hai; chaar electrons ek O2 ke hain; phir socho.", "सेवन एम एन का स्टार्टिंग ऑक्सिडेशन स्टेट है; चार इलेक्ट्रॉन्स एक ओ टू के हैं; फिर सोचो।", "Seven is the starting oxidation state of Mn; four electrons belong to one O₂; think again.")]}`.
+   The options then read (i) 7 F · (ii) 2 F / (i) 5 F · (ii) 2 F / (i) 5 F · (ii) 4 F / (i) 7 F · (ii) 4 F. Each value appears exactly twice, and every wrong option is a computed real slip (the +7 taken as electrons, the O₂'s 4 e⁻ taken for one H₂O, or both). In the same file, drop `SLIP_ONE` from lines 49 to 51 (`assert len({SLIP_MN, E_MN}) == 2 and len({SLIP_O2, E_O}) == 2`) and change the comment at lines 384 and 385 ("…; both slips together (7 F, 4 F)") to match. The nudge is 15 words and one sentence under 16.
+2. **s09, 7 F nudge: everyday English word.** "Seven to Mn ka shuruaati oxidation state hai; …" becomes "Seven to Mn ka starting oxidation state hai; Mn 2 plus tak kitna badla, phir socho." (dev: "सेवन तो एम एन का स्टार्टिंग ऑक्सिडेशन स्टेट है; एम एन टू प्लस तक कितना बदला, फिर सोचो।"; `en` unchanged).
+
+After the fixes: run `make_lesson.py`, `validate.py` and `compare.py`. Voice only the clips `s09_w0` and the new fourth-option clip; the old `s09_w3` clip goes. Then build and run the three tests, the copy check and one OR (c) play at 360x640 wrong-first. Look at `ask-s09` with the new four options, and at the nudge card of the fourth option. Then a fresh check of s09 only.
+
+Verdict: FIX
+
+## Final check, 22 December 2026 (re-check after the s09 fixes)
+
+By a fresh checker who neither wrote nor reviewed the lesson. Focus: what changed (s09) and the OR (c) runs. Read: `lesson.json` (19:57), `script.md` (20:03), `question.json`, `make_lesson.py` (lines 41 to 52 and 408 to 430), `review/writer-notes.md`, and the section above. I edited nothing but this section. I ran no screen test, copy check, voice step or `voice_ready.py`. I ran `validate.py` as asked; it rewrote its own `validate.json` and its line in `status.json` (21:20).
+
+Build and tests: `index.html` was built at 20:03:32, and no player or chemistry file is newer. `390x844` 20:04, `360x640-wrong` 20:05, `1280x720` 20:06, `copy-check` 21:13, `360x640-or-c2` 21:15, `1280x720-or-c2` 21:16. All are after the build.
+
+### The two fixes
+
+1. Applied. The s09 options now read A (i) 7 F · (ii) 2 F, **B (i) 5 F · (ii) 2 F**, C (i) 5 F · (ii) 4 F, D (i) 7 F · (ii) 4 F (`lesson.json`, `script.md`, `index.html`). "(i) 1 F · (ii) 1 F" and `SLIP_ONE` are gone. D's nudge is the agreed one: 15 words, ending "phir socho".
+2. Applied. "shuruaati" is gone from `lesson.json`, `script.md` and `index.html`. A's nudge says "starting" (hi and dev).
+
+### Numbers (Python)
+
+- Mn in MnO₄⁻: x + 4(−2) = −1, so x = +7. To Mn²⁺ (+2): 5 e⁻ per ion, so 5 F per mol.
+- O: −2 in H₂O → 0 in O₂, one O per H₂O: 2 e⁻ per molecule, so 2 F per mol. One O₂ takes 4 e⁻ (the slip).
+- MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O balances: charge +2 = +2, O 4, H 8. 2H₂O → O₂ + 4H⁺ + 4e⁻ balances: charge 0 = 0, H 4, O 2. 4 ÷ 2 = 2.
+- Options: in (i), 7 appears twice and 5 twice; in (ii), 2 twice and 4 twice. Only B is (5, 2). This matches the answer of record ("OR (c) (i) 5F (ii) 2F").
+
+### The ask
+
+| Scene | Kind | On the board and said before it opens | Verdict | Why |
+|---|---|---|---|---|
+| s09 | mcq (compute) | The OR (c) card with (i) and (ii) underlined; "1 F = charge on 1 mol of e⁻"; "Faradays per mol = e⁻ per ion or molecule". Sir gives the passage's rule, then asks how many faradays each change needs. No oxidation state and no electron count is shown. | pass | The options form a balanced 2 × 2 grid, so no value or position stands out. To choose, one needs Mn's +7 and its change to +2, and oxygen's −2 → 0 per H₂O. Those are chapter steps. Someone who has not studied the chapter is left with a 1-in-4 guess. A, C and D are real slips: the +7 taken as electrons; one O₂'s 4 e⁻ taken for one H₂O; both together. |
+
+- Nudges (Hinglish words): A 16, C 14, D 15. Each ends "phir socho" and names the slip, not a value. D's nudge names both slips, so after it only B is left. That is a second try after a wrong answer, and the nudge gives no number.
+- Praise: "Bilkul! Mn plus 7 se plus 2: paanch electrons; oxygen minus 2 se zero: do." It is 15 words: a word and the reason.
+- Hint: "First find the oxidation state of Mn on both sides, then that of oxygen." It gives the method only.
+- Nothing before the ask names the answer. I scanned the hook, intro, title, part title and question. The Mn and O lines come only after the right answer ("ok:1.2", "ok:1.75").
+- There is no Devanagari outside `dev`.
+
+### Voice of the two re-recorded clips
+
+- `current_hashes` (voice.py) against `voice-meta.json`: 38 clips, 0 mismatched. s09_w0 is `196e93b1b776` and s09_w3 is `d75cb51f1f92`, both recorded at 19:57:51.
+- Speech check (`video/check/speech.json`, 19:58). s09_w0 was heard as "7 to Mn ka starting oxidation state hai. Mn2+ tak kitna badla? Phir socho." s09_w3 was heard as "7 Mn ka starting oxidation state hai. Char electrons ek O2 ke hain. Phir socho." Both score 1.0 with no diffs. `clipcheck.json` shows no errors, and neither clip is cut. They last 6.75 s and 6.84 s, like the other nudges.
+
+### The OR (c) runs
+
+- `360x640-or-c2` (wrong first; a, b, OR (c)):
+  - `28_ask-s09.png`: the four options whole, the two rule lines above the card, no answer showing.
+  - `29_after-s09.png`: A's nudge, with A struck.
+  - `32_after-s09.png`: the praise, B ticked, the Mn line starting.
+  - `34_4-1-s10.png`: the half-equations with ½.
+  - `37_end-answer.png`: the end.
+- `1280x720-or-c2`: `19_ask-s09.png`, `20_after-s09.png`, `22_4-1-s10.png`, `23_4-1-end.png` (all four ½ lines of s10), `25_end-answer.png`.
+- D's nudge card is not in the test runs, because the run taps A first. I saw it in the writer's play `scratchpad/elec-look/nudge-360x640-after.png` (20:01, same words): D struck, the nudge in the bubble, all options whole. C's nudge words have not changed since the last check.
+- Nothing is covered at the s09 ask or in s10. OR (c) has no figure. The pinned question card and the written lines stay clear of the ask card. Only the question card's source badge row is cut at the top edge as the board glides; the OR question text is whole.
+- End: the model answer shows (a) 1 and (b) 1, then "(C) CHARGE IN FARADAYS · 2 MARKS" with four lines of ½ each, then "Marks: 4 of 4". It shows OR (c), not the zinc pot. No line is cut at the right edge.
+- `report.json` for both runs: finished. errors, overflow, hidden, sizeChanges, figure, figcut and tapWarnings are all empty. The asks found are s02, s03, s05 and s09.
+
+### Copy check (`test/copy-check/`, 21:13, newer than `index.html` at 20:03)
+
+- `00_or-question.png`: "(c) had an OR. Which one did you solve?" comes first, with "(c) The zinc pot" and "(c) Charge in faradays".
+- `09_c2-line-1.png` to `14_c2-line-6.png`: (a) 1, (b) 1, then the four OR (c) lines at ½ each, adding to 2. Each line offers only "Yes, I wrote it" and "No, or it is wrong". No half is offered anywhere. Subscripts and charges are readable, and both choices are in sight.
+- `15_c2-all-end.png` shows 4/4 and `16_c2-none-end.png` shows 0/4.
+- `report.json`: finished. errors, overflow, hidden, sizeChanges and figure are empty. Six runs: main and c2, each with all, none and half, giving 4, 0 and 4 as expected (no half is offered).
+
+### Validate
+
+`python3 pipeline/steps/step05_validate/validate.py c12-chem-electrochemistry-01`: PASS, 0 errors, 0 warnings. Pattern T A:tiles A:pick T A:cell T A:mcq T A:mcq T. 38 clips. alt_parts ["c2"].
+
+### Small polish (does not mislead)
+
+- The end's model answer heads the part "(c) Charge in faradays", but the answer of record says "OR (c)". The title tells the two apart. The heading comes from the shared player (label plus title).
+
+### Shared player (not counted; for `pipeline/KNOWN-ISSUES.md`)
+
+1. In the a, b, OR (c) run, the end line, remember points and end card are still the zinc pot's ("ZnSO₄ in a Cu pot … can be stored"; `360x640-or-c2/35_4-1-end.png`, `37_end-answer.png`). The entry at line 88 names only the OR-only run. Widen it to any run with OR (c).
+2. The test plays at 3x, so the end card opens while s10's red note "(4 F is for 1 mol of O₂, not of H₂O)" is still being written. At 360x640 the card covers the last two s10 lines while Sir speaks the end lines (`35_4-1-end.png`). The note is timed at 3.8, inside the last sentence, so at normal speed it should be written while Sir says "4 F likha to mark gaya". It was not seen complete in these runs. It has no mark, so it is not in the model answer.
+3. The "Earlier boards" pill sits over the question card's "OR" line (`360x640-or-c2/35_4-1-end.png`, `1280x720-or-c2/23_4-1-end.png`). This is line 91.
+4. The MnO₄⁻ half-equation wraps after "Mn²⁺ +" in the model answer (`37_end-answer.png`, `25_end-answer.png`). This is line 89.
+5. At 0/4 the copy check says "A few steps were missed" (`16_c2-none-end.png`). This is line 97.
+
+### Fixes
+
+None.
+
+Verdict: PASS

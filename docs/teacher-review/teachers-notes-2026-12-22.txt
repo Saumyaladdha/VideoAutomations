@@ -1,0 +1,34 @@
+Teachers' second review, 22 December 2026: the "New update" notes added to the same document, tab by tab, in their own words.
+The first-round notes in the same tabs are in teachers-notes-2026-12-21.txt. Screenshots: 2026-12-22/.
+
+===== Biology =====
+New update: Everything is good now just one thing. Half marks are being allotted while checking mcqs or assertion reason type question
+if we select 'half wrong' option. for mcq and assertion- reason type questions, this option should not be given either it is right or wrong.
+[screenshots: biology-ar-half-option.png, biology-ar-half-mark.png]
+
+===== Chemistry =====
+New update: There is one specific correction required in the evaluation logic for CBQ-based MCQs. Since these are 1-mark MCQs, the
+evaluation should follow an all-or-nothing marking approach. The student should receive either 1 full mark or 0 marks. There should be
+no provision for awarding 0.5 marks.
+[screenshot: chemistry-mcq-half-mark.png]
+
+===== Physics =====
+New update: The CBQ (Case-Based Question) here is an MCQ-type question. Since it is an MCQ, the student either gets the full 1 mark or
+0 marks – there is no half-mark situation. Currently, the checking includes an option like "Has the student written only half of the
+answer?" If the student writes only "Option C" and does not write the full statement (e.g., "No electron is emitted"), it is still a
+correct answer. In that case, the student should get the full 1 mark. If the evaluator selects "half written" (because, as per our given
+answer, the student wrote only part of it), the student should still receive full marks. This situation needs to be corrected.
+
+===== Maths (Updated Comments 22/12/2026) =====
+1. MCQ me half marks de rha hai.  [maths-integrals-mcq-half-mark.png]
+2. Agar 3rd question ka "OR" wala solve kiya or shuru wala question nahi kiya hai to solution me uske bare me pucha hi nahi or marks
+   kat lie.  [maths-determinants-question-or.png, maths-determinants-check-no-or.png]
+3. 3(b) choose krne ka koi option nahi dikh rha  [maths-determinants-no-iiib-choice.png]
+4. Question incomplete hai, CBSE me case based 4 marks me hi aata hai. Iske (i) or (ii) part question me given hi nahi hai.
+   [maths-vectors-question-incomplete.png]
+5. Formula half write hone par half marks nahi milne chahie, yha zero marks hona chahie.  [maths-vectors-formula-half.png]
+6. Bas first or last step likhne ke full marks kar rakhe hai, jabki overall calculation par marks distributed hone chahie.
+   [maths-vectors-first-last-only.png]
+
+===== Political Science, Accounts, Business Studies, Economics =====
+No new notes on 22 December; the tabs still hold the first-round notes (see teachers-notes-2026-12-21.txt).

@@ -366,19 +366,42 @@ function carryHTML(L, p){
    carry marks (lines, points, tables, accounts, drawings), in the order of a full run, so the check always matches the copy Sir writes. */
 const MVAL = m => { m = String(m).trim(); const t = { "¼":.25, "½":.5, "1½":1.5, "2½":2.5, "3½":3.5 }; if (t[m] != null) return t[m];
   if (/^\d+(\.\d+)?$/.test(m)) return +m; return m.split("+").reduce((a, x) => a + (t[x.trim()] != null ? t[x.trim()] : +x.trim() || 0), 0); };
+/* How each line is marked (the teachers' second review, 22 December 2026; rules/teacher-review.md R13):
+   - an MCQ or assertion–reason answer ("Answer: (C) …", "Correct option: (C) …", "Ans. D.", or "check": "mcq") is all or nothing,
+     and the letter alone earns the mark: two choices, never a half;
+   - any other line is right or wrong: a formula written halfway earns 0, so there is no "half / wrong" choice;
+   - part marks only where they are named: a line's "half": "<what earns half>", or a headed point (the heading without its
+     explanation earns half its marks: "Heading only"). "half": false turns that off. Keep a "half" label to 2 or 3 words.
+   The short label shows the line's own maths on one line (a matrix as [a b; c d]), cut with … by the screen, never by the code. */
+const MCQA = /^\s*(?:[Aa]ns(?:wer)?\.?|[Cc]orrect [Oo]ption)\s*[:.]?\s*\(?([A-D])[).]/;     // capital letters only: "Answer: (a) …" is a part, not an option
+const shortMX = t => MX(String(t || "").replace(/\\(mat|det)\{([^{}]*)\}/g, (m, w, b) => (w === "det" ? "|" : "[") + b.split(";").map(r => r.split(",").map(c => c.trim()).join(" ")).join("; ") + (w === "det" ? "|" : "]")));
+/* the sections a copy check covers: the main run, with each OR alternative the student wrote (alts: part keys) in place of its partner */
+function checkPlan(L, alts){
+  const secs = L.sections || [], P = partsOf(L), on = new Set((alts || []).map(String)), drop = new Set(P.filter(p => p.alt && on.has(p.key)).map(p => String(p.alt)));
+  return secs.map((_, i) => i).filter(i => { const k = secs[i].part == null ? null : String(secs[i].part), p = k == null ? null : P.find(x => x.key === k);
+    return !p ? true : p.alt ? on.has(k) : !drop.has(k); });
+}
 function copySteps(L, only){
   const secs = L.sections || [], ids = {}, out = [];
   secs.forEach(s => s.scenes.forEach(sc => (sc.board || []).forEach(it => { if (it.id) ids[it.id] = it; })));
   const name = it => it.title || ({ table:"the table", journal:"the journal entry", account:"the account", draw:"the drawing", fig:"the diagram" })[it.type] || "this part";
-  for (const i of (only || planOf(L, null))) for (const sc of secs[i].scenes) for (const it of sc.board || []) {
-    if (!it.mark || it.type === "mark") continue; let full, short;
-    if (it.type === "write") { full = MX(it.text); short = it.text; }
-    else if (it.type === "point") { full = (it.n ? esc(String(it.n)) + " " : "") + (it.head ? `<b>${MX(it.head)}</b> ` : "") + MX(it.text || ""); short = it.head || it.text || ""; }
-    else if (it.type === "reveal") { const r = ids[it.ref] || {}; short = name(r) + ": " + (it.rows || []).join(", "); full = MX(name(r)) + ` <small>(${esc((it.rows || []).join(", "))})</small>`; }
-    else { short = name(it); full = MX(name(it)); }
-    short = String(short).replace(/\\(mat|det|to|eq|vec|hat|bar|lim|nuc)\{[^}]*\}/g, "…").replace(/[{}_^*]/g, ""); if (short.length > 46) short = short.slice(0, 44) + "…";
-    out.push({ m:MVAL(it.mark), short:esc(short), full });
-  }
+  /* a line that starts with "=" carries on the line above: in the check it gets that line's left side back ("|A| = −22", not "= −22").
+     The left side is taken from the last written line with "=" in the same section, when it is short and not a sentence ("Let p = …"). */
+  const lhsOf = t => { const m = /^\s*(?:[∴∵]\s*)?([^=]{1,18}?)\s*=(?!=)/.exec(String(t || "")); return m && !/^[A-Za-z]{3,}\s/.test(m[1]) && !/[,:;]$/.test(m[1].trim()) ? m[1].trim() : null; };
+  for (const i of (only || planOf(L, null))) { let lhs = null; for (const sc of secs[i].scenes) for (const it of sc.board || []) {
+    if (it.type === "write" && !/^\s*[=(]/.test(it.text || "") && /=/.test(it.text || "")) lhs = lhsOf(it.text);   // a bracketed side note "( … )" is not the line the working carries on from
+    if (!it.mark || it.type === "mark") continue; let full, short, kind = "line", letter = null, half = null;
+    if (it.type === "write") { const t = it.check_text || (/^\s*=/.test(it.text || "") && lhs ? lhs + " " + String(it.text).trim() : it.text); full = MX(t); short = shortMX(t);   // "check_text": what the check shows when the mark stands for more than this one line ("The three equations: …")
+      const a = MCQA.exec(it.text || ""); if (it.check === "mcq" || (a && it.check !== "line")) { kind = "mcq"; letter = a ? a[1].toUpperCase() : null; } }
+    else if (it.type === "point") { full = (it.head ? `<b class="ph">${it.n ? esc(String(it.n)) + " " : ""}${MX(it.head)}</b>` : (it.n ? esc(String(it.n)) + " " : "")) + MX(it.text || ""); short = shortMX(it.head || it.text || ""); }   // the heading on its own line, then its explanation
+    else if (it.type === "reveal") { const r = ids[it.ref] || {}; short = esc(name(r) + ": " + (it.rows || []).join(", ")); full = MX(name(r)) + ` <small>(${esc((it.rows || []).join(", "))})</small>`; }
+    else { short = esc(name(it)); full = MX(name(it)); }
+    const m = MVAL(it.mark), hv = m / 2;
+    if (kind !== "mcq" && it.half !== false && hv >= .5 && Math.abs(hv * 2 - Math.round(hv * 2)) < 1e-9) {
+      if (typeof it.half === "string" && it.half.trim()) half = { t:esc(it.half.trim()), v:hv };
+      else if (it.type === "point" && it.head && it.text) half = { t:"Heading only", v:hv }; }
+    out.push({ m, short, full, kind, letter, half });
+  } }
   return out;
 }
 function makeLesson(L){
@@ -388,7 +411,11 @@ function makeLesson(L){
   T("mm_intro", "Apni copy se milao: har line ke liye batao, tumne likhi thi ya nahi.", "Match your copy: for each line, say whether you wrote it.");
   T("m_done", "Ho gaya. Ye rahe tumhare marks.", "Done. Here are your marks.");
   T("mx", "Is line par mark hai: exam me ise zaroor likhna.", "This line carries marks: always write it in the exam.");
-  MS.forEach((s, i) => T("ms_" + i, `Line ${i + 1}: kya tumhari copy me ye hai?`, `Line ${i + 1}: is this in your copy?`));
+  T("mm_mcq", "Sahi option chuna tha? Sirf letter likha ho, tab bhi poora mark milta hai.", "Did you choose the right option? The letter alone earns the full mark.");
+  T("mm_or", "Is part me OR tha. Tumne kaunsa solve kiya?", "This part had an OR. Which one did you solve?");
+  const orPairs = P.filter(p => p.alt).map(b => [P.find(x => x.key === String(b.alt)), b]).filter(([a]) => a);
+  const nMax = Math.max(MS.length, ...orPairs.map(([, b]) => copySteps(L, checkPlan(L, [b.key])).length));
+  for (let i = 0; i < nMax; i++) T("ms_" + i, `Line ${i + 1}: kya tumhari copy me ye hai?`, `Line ${i + 1}: is this in your copy?`);
   const carry = key => async () => { const p = P.find(x => x.key === String(key)); if (!p || !p.carry.length) return;
     setStage(Math.max(0, p.first)); flush(); setSheet(null); ++SCN; setBoard(carryHTML(L, p));
     show("carry"); if (CAP["p_" + p.key]) await say("p_" + p.key); else await wait(1800); };
@@ -409,7 +436,9 @@ function makeLesson(L){
   });
   return { id:L.id, title:L.title || "Question", src:srcLine(L), marks:L.marks || "", qtxt:qPlain(L), paper:() => paperHTML(L), intro:CAP.intro ? "intro" : null,
     hookT:(L.hook && L.hook.title) || srcLine(L), hook:(L.hook && L.hook.text) || "Let's solve this one together, step by step.", blurb:"",
-    STAGES:secs.map(s => s.title || ""), STEPS:secs.map(s => s.scenes.map(sc => sc.title || "")), WORDS:L.words || [], scenes, MS, noCheck:!MS.length, msLine:i => "ms_" + i, mxLine:i => "mx",
+    STAGES:secs.map(s => s.title || ""), STEPS:secs.map(s => s.scenes.map(sc => sc.title || "")), WORDS:L.words || [], scenes, MS, noCheck:!MS.length, mxLine:i => "mx",
+    msLine(i){ const s = this.MS[i]; return s && s.kind === "mcq" && CAP.mm_mcq ? "mm_mcq" : "ms_" + i; },
+    orPairs, msFor:alts => copySteps(L, checkPlan(L, alts)),
     parts:P, plan:part => planOf(L, part), carry, checkPart, partOf:i => secs[i] && secs[i].part != null ? String(secs[i].part) : null,
     remember:(L.remember || []).map(MX), endLine:CAP.end ? "end" : null, endProg:clip => endProg(L, clip), endCard:(L.end && L.end.card) ? MX(L.end.card) : null, endBoard:(p, part) => endHTML(L, p, part) };
 }

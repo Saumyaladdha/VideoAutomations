@@ -48,6 +48,20 @@
   "score": 1.0,
   "diffs": []
  },
+ "mm_or": {
+  "hash": "c34c5d7a7a0b90f9",
+  "expected": "Is part me OR tha. Tumne kaunsa solve kiya?",
+  "heard": "Is part mein or tha. Tumne kaun sa solve kiya?",
+  "score": 1.0,
+  "diffs": []
+ },
+ "mm_mcq": {
+  "hash": "494b8fc941b6d7a9",
+  "expected": "Sahi option chuna tha? Sirf letter likha ho, tab bhi poora mark milta hai.",
+  "heard": "Sahi option chuna tha? Sirf letter likha ho tab bhi poora mark milta hai.",
+  "score": 1.0,
+  "diffs": []
+ },
  "g_wrong": {
   "hash": "cdceb1249e24e26c",
   "expected": "Ye sahi nahi hai. Board ko ek baar dhyan se dekho, phir socho.",

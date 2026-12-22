@@ -20,6 +20,7 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 | Low engagement, flat tone | "boring", "tone not engaging", "lack of student engagement" | R7, R8 | C11 |
 | Spoken steps not written; answer not point-wise | "write every step", "point-wise format" | R9, R10 | C7, C8 |
 | Loose everyday wording for a book term | "over-simplifying caused confusion" (Accountancy) | R11 | C12 |
+| The copy check gave half marks to an MCQ, half to a half-written formula, marks only to the first and last line; an OR part could not be chosen or checked; one sub-part shown as the question (second review, 22 Dec) | "MCQ me half marks", "1 mark or 0", "letter alone is full marks", "formula half write → zero", "marks on the whole calculation", "3(b) choose karne ka option nahi", "question incomplete" (Biology, Chemistry, Physics, Maths) | R13 | C14, C15 |
 
 ## The rules
 
@@ -102,6 +103,22 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 - At any moment: the figure, the lines being written, one card. Nothing overlaps or is cut off at 360x640, 390x844, 1280x720.
 - The answer card is no taller than its content needs.
 
+### R13. The copy check marks like an examiner (the teachers' second review, 22 December 2026)
+The teachers used "I solved it → Check your copy", where the student marks each marked line of the exam copy as written or not.
+- **T1 MCQ and assertion–reason: all or nothing.** 1 mark or 0, never ½. The letter alone ("(C)") earns the full mark. The answer line
+  reads `Answer: (X) <the option's words>` (or `Correct option: …`, or carries `"check": "mcq"`); the player then offers only
+  "Yes, I chose (X)" and "No, or left blank", with the note "The letter alone gets the full mark".
+- **T2 A line is right or wrong.** A formula written halfway earns 0. There is no "Half / wrong" choice. Part marks exist only where a
+  line names what earns them: `"half": "<2 or 3 words>"`, or a headed point (the heading without its explanation earns half its marks:
+  "Heading only"; `"half": false` turns that off). Never on a formula, a working line or an MCQ answer.
+- **T3 Marks follow the working.** In a calculation the formula, the substitution, each main step and the answer carry their share
+  (usually ½); no written line carries more than 1 mark; the marked lines of a part add up to its marks. Three unmarked working lines
+  before a marked answer are an error in Maths, Physics and Chemistry (Accountancy and Economics mark amounts and entries: a warning).
+- **T4 Every OR alternative is taught.** "(iii) (a) … OR (iii) (b) …" gives two parts, the second with `"alt": "<key of the first>"`,
+  its own sections, exam copy, marks and at least one ask. The parts menu offers it ("OR"); the copy check first asks which one the
+  student wrote and checks that one. A full run plays the first alternative; the budget by marks counts the main run only.
+- **T5 The whole question.** A case is shown with every part the bank gives, never one sub-part on its own.
+
 ## The checks
 
 | Check | Catches | Where |
@@ -119,6 +136,9 @@ The full analysis, comment by comment: `docs/teacher-review-2026-12.md`.
 | C11 engagement gate | first ask after 20 s; talk over 45 s; praise over 6 s; sentences over 16 words; too many choose-one asks | `validate.py` |
 | C12 teacher sign-off | wrong terms, confusing explanations | one teacher per subject reviews one lesson before the rest are made |
 | C13 figure: nothing covered | text or a label covered by another element of the figure, labels overlapping, a label outside its figure | `test.js` |
+| C14 marking rules | an MCQ answer not worth 1, "half" on an MCQ or a formula, a line over 1 mark, unmarked working before an answer, part marks that do not add up, an OR without an "alt" part, a question that starts at a later part | `validate.py` (R13) |
+| C15 copy check played | the copy check played three ways (every line yes, none, half where offered) for the main run and each OR choice: MCQ lines with exactly two choices, no "Half / wrong", a half only where named, the score right, the step marks adding up to the question's, every choice in sight at 360x640, labels readable | `copycheck.js` (in the test step and the review page's gate) |
+| C16 OR runs played | every OR alternative played on a screen like the main run: its run (the main parts with the alternative in place of its partner) at 360x640 with wrong answers first and at 1280x720; its asks, figures (nothing covered) and end, whose model answer shows the alternative | `run.py` test step → `test/<size>-or-<key>/`; the review page's gate |
 
 ## Three standing rules
 1. A teacher's fault report becomes a check in the same week. The fix is not finished until a check would have caught it.

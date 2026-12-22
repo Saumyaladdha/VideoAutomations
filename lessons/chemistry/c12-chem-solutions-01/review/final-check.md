@@ -143,3 +143,58 @@ Polish, not needed (does not mislead):
 - The s04 nudges and hint still say "Given me … dekho" while the Given is scrolled off; the figure shows the same "2 litres" and "25 °C" (writer chose not to re-record four clips).
 
 Verdict: PASS
+
+## Final check, 22 December 2026 (after the teachers' second review)
+
+By a fresh checker who did not write or earlier review this lesson. Judged: `lesson.json` (saved 19:41:21), `index.html` (built 19:43:46), the copy check `test/copy-check/` (19:43:50 to 19:44:30, made with that build), and the three screen tests (390x844 19:35, 360x640-wrong 19:37, 1280x720 19:38). The screen tests are 3 to 6 minutes older than `lesson.json` and the build, but they already show the new marks (see B). The shared player's `app.js` and `runtime.js` changed again at 19:50 to 19:51, after every picture here; when I looked (19:57) the coordinator's queue had not yet re-run the three screen tests, so I judged what is there. `writer-notes.md` was checked, not trusted. Nothing was edited except this section; no test or voice step was run.
+
+**Since the last PASS only the marks of part (ii) and Sir's s05 sentence changed. Both are right. The asks pass again, the copy check marks like an examiner, and there is no lesson fault on screen.**
+
+### The change: marks on the whole calculation (R13, T3)
+
+| Part | Marked lines now (board and copy check) | Sum | Judgement |
+|---|---|---|---|
+| (i) 1 mark | point 1 "Ethanoic acid molecules associate … nearly half." ½ · point 2 "Hence, the van't Hoff factor is close to 0.5." ½ | 1 | Unchanged, the teachers' split. The points have no heading, so no half is offered: right or wrong. |
+| (ii) 2 marks | Formula π = i × w/M × 1/V × RT ½ · C = 1.333 × 10^−4 / 2 = 6.67 × 10^−5 mol L^−1 ½ · **π = 3 × 6.67 × 10^−5 × 0.082 × 298 ½ (new)** · ∴ Osmotic pressure of the solution = 4.89 × 10^−3 atm **½ (was 1)** | 2 | Fair and CBSE-like: formula, concentration, substitution, answer at ½ each. Only ½ moved, from the answer to the substitution. The unmarked lines are inside marked ones: i = 3 and T = 298 K sit in the marked substitution (a student with i = 1 or T = 25 loses that ½ and the answer ½, as an examiner would cut), n sits in the marked C line, "= 4.89 × 10^−3 atm" is repeated in the ∴ line. |
+| (iii) 2 marks | Formula M_2 = K_f × w_2 × 1000 / ΔT_f × w_1 ½ · M_2 = … = 256 g mol^−1 ½ · ∴ Molecular formula of sulphur = S_8 1 | 2 | Unchanged, the teachers' split. Formula, substitution and answer each carry marks; one unmarked line (x = 8) before the 1-mark line; no line over 1. Passes T3. |
+
+Total 5. No MCQ or assertion–reason line in this question; no OR.
+
+**Sir's sentence matches the board.** s05 now says "Therefore wali line unit ke saath: half mark, aur values wali line par bhi half." (en: "The 'therefore' line with its unit: half a mark, and the values line earns half too."). On the board both lines carry ✓ ½, and the values line is already written when he says it (`1280x720/19_1-2-ask.png` shows the subtitle with both ✓ ½ on screen; `360x640-wrong/27_1-2-s05.png`, `28_2-0-s06.png`). Every other spoken mark still matches: s02 "dono points, 1 mark" (½ + ½), s07 "S_8, 1 mark". Clip `s05.mp4` recorded 19:34:27 (54 words, 18.45 s, 3.05 words a second); `status.json` speech: 0 wrong, 0 cut; `validate.py` counts 29 of 29 clips recorded for the current words.
+
+### A. The asks (unchanged; judged fresh)
+
+| Scene | Kind | On the board and said before the ask opens | Verdict | Why |
+|---|---|---|---|---|
+| s01 | mcq: ionise / dimers through hydrogen bonds / dimers through covalent bonds | One ethanoic acid molecule; question (i); note "i = particles after / particles before". Sir: i is less than 1; what do the molecules do in benzene? | pass | "Association", "dimer" and "hydrogen bond" appear only after the answer. Hydrogen against covalent bond is the chapter's point; "ionise" is the real slip from water. |
+| s03 | tiles 2 / 3 / 7 | Beaker "2 litres", K_2SO_4 crystal, "25 °C"; question (ii); Given. Sir: completely dissociated; how many particles from one K_2SO_4? | pass | Needs K_2SO_4 → 2K^+ + SO_4^2−, written only after the answer. 2 (kinds of ion) and 7 (atoms) are real slips; the hint asks, it does not count. |
+| s04 | examine, 3 lines, ✓ / ✗ each | The ion line; Formula π = i × w/M × 1/V × RT ½. No "C = n/V", no kelvin on the board. | pass | ✓ ✗ ✗ is the only right marking; the two wrong lines are the marks this part loses (C not per litre, T in °C). |
+| s06 | sort, 5 terms to Top / Bottom | Beaker "↓ 0.512 K"; question (iii); Given; ΔT_f = K_f × m (m : molality). Sir: M_2 sits inside the molality. | pass | Needs m = (w_2/M_2) × 1000/w_1, not on the board. One right arrangement; the formula line is written after the ask. |
+
+No confidence step. Praise 11 to 15 Hinglish words, a word and the reason; every nudge 13 to 15 words and ends "phir socho". Everything on screen is English. `ask-review-1.md` fixes 1, 2, 3, 5 applied (checked in the earlier sections; nothing about them changed).
+
+### B. Screens
+
+Looked at the four sheets of `360x640-wrong/`, the three of `1280x720/`, sheet 2 of `390x844/`, and singly `360x640-wrong/39_end.png`, `40_end-answer.png`, `1280x720/19_1-2-ask.png`, `27_end.png`, and every copy-check picture.
+
+- The new marks are on the board where Sir writes them and in the model answer: part (ii) reads the ion line, Formula ✓½, n, C ✓½, T = 298 K, the substitution ✓½, = 4.89 × 10^−3 atm, ∴ … ✓½; part (iii) Formula ✓½, M_2 ✓½, x = 8, ∴ S_8 ✓1; "Marks: 5 of 5" (`39_end.png`, `1280x720/27_end.png`, `390x844/27_end.png`). The end view now starts at "MODEL ANSWER" (`40_end-answer.png`). No end line is cut at the right edge.
+- Every option, tile, ✓/✗ button and sort card is whole at 360x640 and 1280x720; the question is on screen or one tap away at each ask; no Devanagari, no draft tag; nothing covers anything once a card has settled.
+
+**The copy check (point 9), `test/copy-check/`:** 9 steps, in lesson order, each "Did you write this in your copy?" with exactly "Yes, I wrote it" and "No, or it is wrong"; no half anywhere (no headed point, no `"half"`), no "Half / wrong" (`00` to `08_line-*.png`). The steps carry ½ ½ | ½ ½ ½ ½ | ½ ½ 1 and the list shows each line's own maths. Runs: all 5 of 5, none 0 of 5, half 5 (nothing to halve); `report.json` errors, overflow, hidden, sizeChanges, figure all empty. The whole question is the lesson's question ("Answer the following :" with (i), (ii), (iii)).
+
+Shared player, not this lesson (for the owner):
+- At 360x640 the copy-check box is capped at 84 px (`player.css` line 1076) and scrolls; step 1's long point shows three lines and the fourth ("reduced to nearly half.") is sliced by the box edge, with no sign that the box scrolls (`copy-check/00_line-1-line.png`). Readable here, and nothing hangs on it; the same cap hides a mark-carrying sentence in Physics moving charges.
+- "YOU SCORED 0 / 5 · A few steps were missed" when every step was missed (`copy-check/10_main-none-end.png`).
+- The "XP in this question" chip is half under the end card (`39_end.png`, `1280x720/27_end.png`).
+
+### C. The numbers
+
+- Recomputed in Python: n = 2.32 × 10^−2 ÷ 174 = 1.3333 × 10^−4 mol · C = n ÷ 2 = 6.667 × 10^−5 mol L^−1 · π = 3 × 6.67 × 10^−5 × 0.082 × 298 = 4.890 × 10^−3 atm (4.887 × 10^−3 unrounded) · M_2 = 5.12 × 25.6 × 1000 ÷ (0.512 × 1000) = 256 g mol^−1 · x = 256 ÷ 32 = 8, S_8 · marks (i) ½ + ½ = 1, (ii) 4 × ½ = 2, (iii) ½ + ½ + 1 = 2, total 5. All as on the board and in `question.json`.
+- `validate.py c12-chem-solutions-01`: PASS, 0 errors, 2 warnings (the teachers' own S_x line with three "="; "the lesson should open with Sir talking, not with an ask", the same as at the last PASS), 4 asks for 5 marks, 1 choose-one, first ask about 19 s, voice 155 s of 240.
+- `report.json` at 360x640-wrong, 390x844, 1280x720 and copy-check: finished; errors, overflow, hidden, sizeChanges, figure (and figcut, tapWarnings) all empty; every ask found.
+
+Polish, not needed for a pass (does not mislead):
+- At 1280x720 the end block still breaks the M_2 line after "=" (`1280x720/27_end.png`).
+- The s04 nudges and hint say "Given me … dekho" while the Given is scrolled off; the figure shows the same values.
+
+Verdict: PASS

@@ -20,7 +20,8 @@ def finished(d, L):
     """--finished: is this lesson ready to show a teacher? It declares rules 2, validate.json is newer than lesson.json and has no
     errors, every clip of the lesson has a recording of its present words, review/final-check.md (written after the last edit by a reviewer
     who did not write the lesson) ends "Verdict: PASS", the page is newer than the lesson and the last
-    recording, and the three test runs made after that page all finished clean."""
+    recording, and the three test runs, every OR alternative's two runs (test/<size>-or-<key>) and the copy check (copycheck.js)
+    made after that page all finished clean."""
     mt = lambda p: os.path.getmtime(p) if os.path.exists(p) else 0
     lj, pg = mt(os.path.join(d, 'lesson.json')), mt(os.path.join(d, 'index.html'))
     V = load(os.path.join(d, 'validate.json'), None)
@@ -36,7 +37,12 @@ def finished(d, L):
     ac = os.path.join(d, 'review', 'final-check.md')
     if mt(ac) < lj or not open(ac, encoding='utf8').read().rstrip().splitlines()[-1].strip().startswith('Verdict: PASS'): return False
     reps = [load(f, {}) or {} for f in glob.glob(os.path.join(d, 'test', '*', 'report.json')) if mt(f) >= pg]
-    return len(reps) >= 3 and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges', 'figure')) for r in reps)
+    # the copy check ("I solved it"), played and marked after this page was built (copycheck.js; the teachers' second review, R13)
+    if not any(r.get('kind') == 'copy-check' for r in reps): return False
+    # every OR alternative was played on a screen after this page was built (run.py's test step: test/<size>-or-<key>)
+    from common import or_dirs
+    if any(mt(os.path.join(o, 'report.json')) < pg for o in or_dirs(d, L)): return False
+    return len(reps) >= 4 + len(or_dirs(d, L)) and all(r.get('finished') and not any(r.get(x) for x in ('errors', 'overflow', 'hidden', 'sizeChanges', 'figure')) for r in reps)
 
 def silent(page, L):
     """The clips of the lesson that this built page would play without sound (they are missing from the page's DUR table)."""

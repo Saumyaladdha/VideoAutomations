@@ -9,8 +9,8 @@ Rules version 2 (`pipeline/rules/teacher-review.md`). Built by `make_lesson.py` 
 |---|---|---|---|
 | (a) | 1 | Allows flow of ions / maintains electrical neutrality. | point (a) ✓1 |
 | (b) | 1 | When Eext > Ecell. | point (b) ✓1 |
-| (c) | 2 | E°cell = 1.10 V is positive, so the reaction is spontaneous and CuSO4 cannot be stored in a zinc pot. | value line ✓1, conclusion ✓1 |
-| OR (c) | 2 | (i) 5 F (ii) 2 F | not in this lesson: see "The OR alternative" |
+| (c) | 2 | E°cell = 1.10 V is positive, so the reaction is spontaneous and CuSO4 cannot be stored in a zinc pot. | formula ✓½, substitution ✓½, value ✓½, conclusion ✓½ (teachers' second review, T3) |
+| OR (c) | 2 | (i) 5 F (ii) 2 F | part "c2" ("alt": "c"): (i) half-equation ✓½, 5 F ✓½; (ii) half-equation ✓½, 2 F ✓½ |
 
 Checked against NCERT Class 12 Chemistry, Unit 2 (salt bridge, the opposing potential and 1.1 V, Intext Question 2.2 on the zinc pot): no error in the question or the answer. Nothing in their wording is changed; the board only typesets it (subscripts, charges, the real minus sign).
 
@@ -83,3 +83,5 @@ Devices: units-or-sign (ask 1), predict-then-see (ask 2), where-in-grid (ask 3),
 ## The OR alternative
 
 Part (c) has an OR in the paper: "How much charge in terms of Faraday is required for (i) 1 mol of MnO₄⁻ to Mn²⁺ (ii) 1 mol of H₂O to O₂" (answer: 5 F, 2 F). The question card shows it, word for word, and at s07 Sir says and writes which alternative is answered ("OR in (c) : write only one. Here : zinc pot"). The lesson does not solve the other one: `validate.py` adds the marks of every section, so a second 2-mark alternative makes 6 marks against the question's 4 and fails, although `rules2.py` and the player accept an alternative part (`alt`). `test.js` also plays the main path only. When the validator counts an OR pair once, the alternative can be added as its own section (`"part": "c2"`, `"alt": "c"`).
+
+**22 December 2026 (teachers' second review, T4):** the OR alternative is now taught as its own part, `"part": "c2"`, `"alt": "c"`, section `pc2` (s09 ask, s10 copy). The student picks it under "Or choose only the parts you need"; a full run still plays the zinc pot only, so the budget counts the main run. The paragraph above is kept as the history of why it was left out at first.

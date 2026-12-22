@@ -144,16 +144,16 @@
   "how": "take of 4"
  },
  "s08": {
-  "hash": "24c64e81d6ed",
-  "seconds": 7.55,
-  "speech": 6.8,
-  "words": 13,
-  "wps": 1.91,
+  "hash": "fd0414f1fa61",
+  "seconds": 12.08,
+  "speech": 11.33,
+  "words": 23,
+  "wps": 2.03,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T17:54:43",
-  "takes": 2,
-  "how": "take of 3"
+  "when": "2026-12-22T19:34:40",
+  "takes": 3,
+  "how": "take of 2"
  },
  "s07_ok": {
   "hash": "b01a18e50fcb",
@@ -368,6 +368,102 @@
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
   "when": "2026-12-21T17:55:44",
+  "takes": 1,
+  "how": "single"
+ },
+ "s11": {
+  "hash": "f917050183e3",
+  "seconds": 14.13,
+  "speech": 13.38,
+  "words": 35,
+  "wps": 2.62,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:37",
+  "takes": 1,
+  "how": "single"
+ },
+ "s12": {
+  "hash": "fcaa9f13c1cf",
+  "seconds": 16.46,
+  "speech": 15.71,
+  "words": 46,
+  "wps": 2.93,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:41",
+  "takes": 1,
+  "how": "take of 2"
+ },
+ "s11_ok": {
+  "hash": "ef90c8ddf9fe",
+  "seconds": 6.79,
+  "speech": 6.04,
+  "words": 15,
+  "wps": 2.48,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:43",
+  "takes": 1,
+  "how": "single"
+ },
+ "s11_hint": {
+  "hash": "971b04eb3d3b",
+  "seconds": 5.11,
+  "speech": 4.36,
+  "words": 14,
+  "wps": 3.21,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:47",
+  "takes": 1,
+  "how": "single"
+ },
+ "s11_w0": {
+  "hash": "7b23fd638e18",
+  "seconds": 6.4,
+  "speech": 5.65,
+  "words": 16,
+  "wps": 2.83,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:51",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "s11_w2": {
+  "hash": "c0c805717546",
+  "seconds": 6.06,
+  "speech": 5.31,
+  "words": 16,
+  "wps": 3.01,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:52",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "s11_w3": {
+  "hash": "e3b86c4456a0",
+  "seconds": 6.18,
+  "speech": 5.43,
+  "words": 15,
+  "wps": 2.76,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:52",
+  "takes": 1,
+  "how": "take of 3"
+ },
+ "p_iiib": {
+  "hash": "19836ad14ade",
+  "seconds": 4.41,
+  "speech": 3.66,
+  "words": 12,
+  "wps": 3.28,
+  "model": "gemini-3.1-flash-tts-preview",
+  "voice": "Achird",
+  "when": "2026-12-22T19:34:52",
   "takes": 1,
   "how": "single"
  }

@@ -96,9 +96,9 @@ OR
 - *sentence 1.2* — pulses vik
 - *sentence 1.3* — writes "2x+y+3z = 190"
 - *sentence 1.5* — pulses ank
-- *sentence 1.6* — writes "x+2y+4z = 250"
+- *sentence 1.6* — writes "x+2y+4z = 250"  **[½]**
 - *sentence 2.1* — writes "In matrix form,"
-- *sentence 2.45* — writes "\mat{5,3,1;2,1,3;1,2,4}\mat{x;y;z} = \mat{160;190;250}"  **[1]**
+- *sentence 2.45* — writes "\mat{5,3,1;2,1,3;1,2,4}\mat{x;y;z} = \mat{160;190;250}"  **[½]**
 - *sentence 3.15* — writes "that is, AX = B,"
 - *sentence 3.5* — writes "where A = \mat{5,3,1;2,1,3;1,2,4},"
 - *sentence 3.8* — writes "X = \mat{x;y;z}, B = \mat{160;190;250}"
@@ -182,15 +182,15 @@ OR
 
 - *sentence 0* — figure "minor"
 - *sentence 0.05* — heading "(iii) (a)"
-- *sentence 0.45* — writes "Since |A| = −22 ≠ 0, A^{−1} exists."
+- *sentence 0.45* — writes "Since |A| = −22 ≠ 0, A^{−1} exists."  **[½]**
 - *sentence 1.05* — writes "Cofactors of the elements of A:"
 - *sentence 1.5* — writes "(A_{ij} = (−1)^{i+j} M_{ij}, M_{ij} : minor of a_{ij})"
 - *sentence 2.1* — figure shows sr1, h11, x11
-- *sentence 2.15* — writes "A_{11} = +(1×4−3×2) = +(4−6) = −2"
+- *sentence 2.15* — writes "(A_{11} = +(1×4−3×2) = +(4−6) = −2)"
 - *sentence 2.5* — figure swaps ['h11', 'x11'] → ['h12', 'x12']
-- *sentence 2.55* — writes "A_{12} = −(2×4−3×1) = −(8−3) = −5"
+- *sentence 2.55* — writes "(A_{12} = −(2×4−3×1) = −(8−3) = −5)"
 - *sentence 2.8* — figure swaps ['h12', 'x12'] → ['h13', 'x13']
-- *sentence 2.85* — writes "A_{13} = +(2×2−1×1) = +(4−1) = 3"
+- *sentence 2.85* — writes "(A_{13} = +(2×2−1×1) = +(4−1) = 3)"
 
 ### s07 · Row 2 of cofactors  (12 s)
 
@@ -204,12 +204,12 @@ OR
 **Board**
 
 - *sentence 0.2* — figure swaps ['h13', 'x13'] → ['h21', 'x21']
-- *sentence 0.25* — writes "A_{21} = −(3×4−1×2) = −(12−2) = −10"
+- *sentence 0.25* — writes "(A_{21} = −(3×4−1×2) = −(12−2) = −10)"
 - *sentence 1.2* — figure swaps ['h21', 'x21'] → ['h22', 'x22']
-- *sentence 1.25* — writes "A_{22} = +(5×4−1×1) = +(20−1) = 19"
+- *sentence 1.25* — writes "(A_{22} = +(5×4−1×1) = +(20−1) = 19)"
 - *sentence 2.1* — figure hides h22, x22
 - *on the right answer* — figure shows sr2, h23, x23
-- *on the right answer* — writes "A_{23} = −(5×2−3×1) = −(10−3) = −7"
+- *on the right answer* — writes "(A_{23} = −(5×2−3×1) = −(10−3) = −7)"
 
 **Ask (tiles):** Work out the cofactor A_{23} on paper. Tap its value (one of 3)
 
@@ -232,22 +232,25 @@ OR
   > _Delete row 2 and column 3; then put the sign._
 
 
-### s08 · Row 3 of cofactors  (8 s)
+### s08 · Row 3 of cofactors  (12 s)
 
 > **Row 3 ke signs: plus, minus, plus.**  
 > _The signs of row 3: plus, minus, plus._
 > **Cofactors: 8, minus 13, minus 1.**  
 > _The cofactors: 8, minus 13, minus 1._
+> **Ab nau cofactors unki position par ek matrix me likho.**  
+> _Now write the nine cofactors in their places, as one matrix._
 
 **Board**
 
 - *sentence 0.3* — figure shows sr3
 - *sentence 1.1* — figure swaps ['h23', 'x23'] → ['h31', 'x31']
-- *sentence 1.15* — writes "A_{31} = +(3×3−1×1) = +(9−1) = 8"
+- *sentence 1.15* — writes "(A_{31} = +(3×3−1×1) = +(9−1) = 8)"
 - *sentence 1.4* — figure swaps ['h31', 'x31'] → ['h32', 'x32']
-- *sentence 1.45* — writes "A_{32} = −(5×3−1×2) = −(15−2) = −13"
+- *sentence 1.45* — writes "(A_{32} = −(5×3−1×2) = −(15−2) = −13)"
 - *sentence 1.7* — figure swaps ['h32', 'x32'] → ['h33', 'x33']
-- *sentence 1.75* — writes "A_{33} = +(5×1−3×2) = +(5−6) = −1"
+- *sentence 1.75* — writes "(A_{33} = +(5×1−3×2) = +(5−6) = −1)"
+- *sentence 2.5* — writes "Matrix of cofactors = \mat{−2,−5,3;−10,19,−7;8,−13,−1}"  **[½]**
 
 ## 5. Cofactors to adj A
 
@@ -302,12 +305,79 @@ OR
 
 **Board**
 
-- *sentence 0.3* — writes "adj A = \mat{−2,−10,8;−5,19,−13;3,−7,−1}"  **[1]**
-- *sentence 1.3* — writes "∴ A^{−1} = {1/|A|} adj A"  **[½]**
+- *sentence 0.3* — writes "adj A = \mat{−2,−10,8;−5,19,−13;3,−7,−1}"  **[½]**
+- *sentence 1.3* — writes "∴ A^{−1} = {1/|A|} adj A"
 - *sentence 2.2* — writes "(∵ |A| = −22)"
 - *sentence 2.5* — writes "= −{1/22} \mat{−2,−10,8;−5,19,−13;3,−7,−1}" (indent 1)
 - *sentence 3.25* — writes "(−1 into every entry : each sign changes)"
 - *sentence 3.6* — writes "= {1/22} \mat{2,10,−8;5,−19,13;−3,7,1}" (indent 1)  **[½]**
+
+## 7. P = A² − 5A
+
+### s11 · One entry of A²  (14 s)
+
+> **OR wala part: P equal to A square minus 5 A.**  
+> _The OR part: P = A^2 − 5A._
+> **A square yaani A into A: do matrices ka product.**  
+> _A^2 means A times A: the product of two matrices._
+> **Copy me nikalo: A square ki row 1, column 1 wali entry kitni hai?**  
+> _Work it out in your copy: what is the entry in row 1, column 1 of A^2?_
+
+**Board**
+
+- *sentence 0* — figure "sq"
+- *sentence 0.05* — heading "(iii) (b)"
+- *sentence 0.5* — writes "(to find : P = A^2 − 5A)"
+- *sentence 1.45* — writes "A^2 = \mat{5,3,1;2,1,3;1,2,4}\mat{5,3,1;2,1,3;1,2,4}"
+- *on the right answer* — figure shows rw1, cl1
+- *on the right answer* — writes "(R_1 × C_1 : 5×5+3×2+1×1 = 25+6+1 = 32)"
+
+**Ask (tiles):** Work out A^2, row 1, column 1, on paper. Tap its value (one of 4)
+
+- ❌ **25**
+  > **Ye sirf 5 ka square hai; matrix ka square entry by entry nahi hota, phir socho.**  
+  > _This is just 5 squared; a matrix is not squared entry by entry; think again._
+
+- ✅ **32**
+  > **Sahi!**  
+  > _Right!_
+  > **Row 1 into column 1: 25 plus 6 plus 1, yaani 32.**  
+  > _Row 1 into column 1: 25 + 6 + 1, that is 32._
+
+- ❌ **35**
+  > **Ye row 1 into row 1 ho gaya; doosre A se row nahi lete, phir socho.**  
+  > _That is row 1 times row 1; from the second A you do not take a row; think again._
+
+- ❌ **30**
+  > **Ye column 1 into column 1 hai; pehle A se column nahi lete, phir socho.**  
+  > _That is column 1 times column 1; from the first A you do not take a column; think again._
+
+- **Hint (if idle):**
+  > **A into A: pehle A se kya lete ho, aur doosre A se kya?**  
+  > _A times A: what do you take from the first A, and what from the second?_
+
+
+### s12 · A², 5A and P  (16 s)
+
+> **Baaki entries bhi isi tarah: har row into har column.**  
+> _The other entries the same way: each row into each column._
+> **Inko jodo: ye raha A square.**  
+> _Add them up: here is A^2._
+> **5 A me A ki har entry 5 se multiply hoti hai.**  
+> _In 5A, every entry of A is multiplied by 5._
+> **Ab A square se 5 A ki corresponding entries subtract karo.**  
+> _Now subtract the corresponding entries of 5A from A^2._
+> **Ye raha P, aur yahi answer hai.**  
+> _Here is P, and this is the answer._
+
+**Board**
+
+- *sentence 0.45* — writes "= \mat{25+6+1,15+3+2,5+9+4;10+2+3,6+1+6,2+3+12;5+4+4,3+2+8,1+6+16}" (indent 1)  **[½]**
+- *sentence 1.45* — writes "= \mat{32,20,18;15,13,17;13,13,23}" (indent 1)  **[½]**
+- *sentence 2.4* — writes "5A = \mat{25,15,5;10,5,15;5,10,20}"  **[½]**
+- *sentence 3.1* — writes "∴ P = A^2−5A"
+- *sentence 3.55* — writes "= \mat{32−25,20−15,18−5;15−10,13−5,17−15;13−5,13−10,23−20}" (indent 1)
+- *sentence 4.4* — writes "= \mat{7,5,13;5,8,2;8,3,3}" (indent 1)  **[½]**
 
 ## End
 
@@ -328,4 +398,4 @@ OR
 - **adjoint (adj A)** — The transpose of the matrix of cofactors: its rows are written as columns. _It is the grid that 1 by |A| multiplies to give the inverse._
 - **non-singular** — A square matrix whose determinant is not zero. _Only such a matrix has an inverse; that is why the “Since …” line is written._
 
-_Total voice: 3.8 minutes in 31 clips._
+_Total voice: 5.0 minutes in 39 clips._

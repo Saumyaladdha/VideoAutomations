@@ -5,7 +5,10 @@
   "c12-math-determinants-01",
   "c12-math-integrals-01"
  ],
- "pattern": "T A:mcq A:examine T T T",
+ "pattern": "T A:tiles T T A:mcq A:examine T T T A:cell T",
  "errors": [],
- "warnings": []
+ "warnings": [
+  "variety: cell asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
+  "variety: device \"where-in-grid\" is in 2 of 3 lessons: choose another way to make this point"
+ ]
 }

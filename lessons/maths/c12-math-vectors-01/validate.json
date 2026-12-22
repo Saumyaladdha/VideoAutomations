@@ -2,29 +2,37 @@
  "lesson": "c12-math-vectors-01",
  "rules": 2,
  "rules2": {
-  "marks": 2.0,
-  "row": 2,
-  "max_s": 120,
-  "voice_s": 68,
-  "voice_est_s": 67,
-  "recorded": 18,
-  "clips": 18,
-  "asks": 2,
+  "marks": 4.0,
+  "row": 4,
+  "max_s": 210,
+  "voice_s": 108,
+  "voice_est_s": 109,
+  "recorded": 34,
+  "clips": 34,
+  "asks": 3,
   "asks_allowed": [
-   2,
-   2
+   3,
+   4
   ],
-  "first_ask_s": 16,
+  "first_ask_s": 17,
   "longest_talk_s": 43,
   "choose_one": 1,
-  "alt_parts": []
+  "alt_parts": [
+   "iiib"
+  ]
  },
  "errors": [],
  "warnings": [
+  "scene s01c board[8]: \"(p+q : 1+4 = 5, 2−1 = 1, −1+5 \": three or more \"=\" on one line: one operation per line",
   "scene s05 board[5]: \"(i : 8+1 = 9, j : −2+2 = 0, k \": three or more \"=\" on one line: one operation per line",
-  "rules 2: the lesson: C8 16 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)"
+  "rules 2: part (iii) (a): C8 16 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)",
+  "rules 2: part (iii) (b): C8 11 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
+  [
+   "s01a",
+   "tiles"
+  ],
   [
    "s02",
    "mcq"
@@ -32,9 +40,13 @@
   [
    "s03",
    "examine"
+  ],
+  [
+   "s07",
+   "cell"
   ]
  ],
- "pattern": "T A:mcq A:examine T T T",
- "speech_minutes": 2.1,
- "clips": 18
+ "pattern": "T A:tiles T T A:mcq A:examine T T T A:cell T",
+ "speech_minutes": 4.5,
+ "clips": 34
 }

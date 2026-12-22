@@ -30,6 +30,7 @@ Open every screenshot in `test/360x640-wrong/` and `test/1280x720/` (the `NN_*.p
 6. Does the board show the exam copy: each part ends with its answer in points with marks, and the end shows the model answer?
 7. The END screen (the last screenshots of each run): is any end line cut off at the right edge, and does the model answer block give a complete answer a student could copy (for a compare or case question: which case is which)?
 8. Is there any tag like "draft", "being fixed", or any Devanagari on screen?
+9. The COPY CHECK (`test/copy-check/*.png`, the "I solved it" path; rules/teacher-review.md R13): an MCQ or assertion–reason line offers only "Yes, I chose (X)" and "No, or left blank" (never a half); a formula or working line has no half; the marks sit on the working, not only on the first and last line; if the question has an OR, the "Which one did you solve?" card comes first and both alternatives can be chosen in the parts menu; the question on screen is the whole case. For each OR alternative, look at its own runs too (`test/360x640-or-<key>/`, `test/1280x720-or-<key>/`): its asks (outsider test), its figure, and its end, whose model answer shows the alternative, not its partner.
 
 ## C. The numbers
 

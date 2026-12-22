@@ -23,6 +23,8 @@
  "warnings": [
   "scene s07 ask: the right answer \"16,000\" may already be visible before this ask (board line in scene s04); make sure it does not give the answer away",
   "lesson: two \"tiles\" asks in a row (s05, s07); vary the way the student answers",
+  "lesson: 3 working lines before \"= ₹ 3,20,000\" carry no marks: give the formula, the substitution and the main step their share (R13, T3: \"marks on the whole calculation, not only the first and last step\")",
+  "lesson: 8 working lines before \"= ₹ 1,200\" carry no marks: give the formula, the substitution and the main step their share (R13, T3: \"marks on the whole calculation, not only the first and last step\")",
   "rules 2: the lesson: C8 47 lines on the copy for 6 marks: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [

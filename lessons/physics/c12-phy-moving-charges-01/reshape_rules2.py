@@ -122,7 +122,7 @@ L['sections'] = [
    ],
    'board': [
     {'type': 'fig', 'fig': 'loop-axis', 'at': 0},
-    {'type': 'point', 'head': 'Resolve dB', 'text': 'dB has a component dB_x = dB cos θ along the axis and dB_{⊥} = dB sin θ perpendicular to it. For diametrically opposite elements the perpendicular components are **equal and opposite**, so they **cancel**.', 'mark': '1', 'at': 0.3},
+    {'type': 'point', 'head': 'Resolve dB', 'text': 'dB has a component dB_x = dB cos θ along the axis and dB_{⊥} = dB sin θ perpendicular to it. For diametrically opposite elements the perpendicular components are **equal and opposite**, so they **cancel**.', 'mark': '1', 'half': 'Components, no cancelling', 'at': 0.3},
     {'type': 'pulse', 'ids': ['cancel'], 'at': 0.6},
     {'type': 'write', 'text': 'Add the axial components: from the figure,', 'color': 'blue', 'size': 'sm', 'at': 1.4},
     {'type': 'pulse', 'ids': ['sum'], 'at': 1.6},
@@ -156,9 +156,10 @@ L['sections'] = [
    'board': [
     {'type': 'pulse', 'ids': ['loop'], 'at': 0.3},
     {'type': 'write', 'text': 'B = ∮dB cos θ', 'color': 'blue', 'eq': True, 'at': 0.55, 'answer': True},
-    {'type': 'write', 'text': '= {μ_{0}I/4π(x^2 + R^2)} · {R/(x^2 + R^2)^{1/2}} ∮dl', 'color': 'blue', 'eq': True, 'indent': 1, 'at': 1.5},
+    # T3 (teachers, 22 Dec 2026): marks on the working. (a), 3 marks: dB ½, the cancelling 1, dB and cos θ put into the sum ½, ∮dl = 2πR used ½, the result ½
+    {'type': 'write', 'text': '= {μ_{0}I/4π(x^2 + R^2)} · {R/(x^2 + R^2)^{1/2}} ∮dl', 'color': 'blue', 'eq': True, 'indent': 1, 'mark': '½', 'at': 1.5},
     {'type': 'write', 'text': 'Use ∮dl = 2πR:', 'color': 'blue', 'size': 'sm', 'at': 2.35},
-    {'type': 'write', 'text': 'B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR', 'color': 'blue', 'eq': True, 'mark': '1', 'at': 2.75},
+    {'type': 'write', 'text': 'B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR', 'color': 'blue', 'eq': True, 'mark': '½', 'at': 2.75},
     {'type': 'write', 'text': 'B = {μ_{0}IR^{2}/2(x^2 + R^2)^{3/2}}', 'color': 'green', 'eq': True, 'mark': '½', 'at': 3.5},
     {'type': 'swap', 'hide': ['dB', 'dBx', 'dB2', 'cancel', 'sum', 'proj', 'th', 'ra_P'], 'show': ['Bax'], 'at': 4.3},
     {'type': 'write', 'text': 'The field is along the axis, in the direction given by the right-hand thumb rule.', 'color': 'green', 'wrap': True, 'at': 4.6, 'answer': True},
@@ -207,12 +208,13 @@ L['sections'] = [
     {'type': 'write', 'text': 'Field at the centre (x = 0), N turns:', 'color': 'blue', 'size': 'sm', 'at': 0.3},
     {'type': 'show', 'ids': ['b0'], 'at': 0.45},
     {'type': 'write', 'text': 'B_0 = {μ_{0}NI/2R}', 'color': 'blue', 'eq': True, 'at': 0.65, 'answer': True},
-    {'type': 'write', 'text': '= {4π × 10^{−7} × 100 × 2/2 × 0.1}', 'color': 'blue', 'eq': True, 'indent': 1, 'at': 1.2, 'answer': True},
+    # T3: (b), 2 marks as the teachers split them (B_0 1, x 1), each spread: the formula with the values ½, B_0 with unit ½; x^2 + R^2 = 4R^2 ½, x with unit ½
+    {'type': 'write', 'text': '= {4π × 10^{−7} × 100 × 2/2 × 0.1}', 'color': 'blue', 'eq': True, 'indent': 1, 'at': 1.2, 'answer': True, 'mark': '½'},
     {'type': 'write', 'text': '= 4π × 10^{−7} × 1000', 'color': 'blue', 'eq': True, 'indent': 1, 'at': 1.85},
     {'type': 'write', 'text': '= 4π × 10^{−4} T', 'color': 'blue', 'eq': True, 'indent': 1, 'at': 2.4},
     {'type': 'pulse', 'ids': ['b0'], 'at': 2.7},
     {'type': 'status', 'text': '4π ≈ 12.56', 'tone': 'blue', 'at': 3.25},
-    {'type': 'write', 'text': 'B_0 ≈ 1.26 × 10^{−3} T', 'color': 'green', 'eq': True, 'mark': '1', 'at': 3.6},
+    {'type': 'write', 'text': 'B_0 ≈ 1.26 × 10^{−3} T', 'color': 'green', 'eq': True, 'mark': '½', 'at': 3.6},
     {'type': 'show', 'ids': ['eighth'], 'at': 4.45},
    ]},
  ]},
@@ -226,7 +228,8 @@ L['sections'] = [
    'board': [
     {'type': 'fig', 'fig': 'loop-axis', 'at': 0},
     {'type': 'swap', 'hide': HIDE_FOR_B, 'show': SHOW_FOR_B, 'at': 0.05},
-    {'type': 'write', 'text': 'Point where B = {B_0/8}:', 'color': 'blue', 'size': 'sm', 'at': 0.2},
+    # a heading, in the question's words ("falls to one-eighth"); with "=" validate.py read it as a working line (T3)
+    {'type': 'write', 'text': 'Point where B falls to {B_0/8}:', 'color': 'blue', 'size': 'sm', 'at': 0.2},
     {'type': 'write', 'text': '{B/B_0} = {R^3/(x^2 + R^2)^{3/2}} = {1/8}', 'color': 'blue', 'eq': True, 'at': 0.6, 'answer': True},
     {'type': 'pulse', 'ids': ['xdim'], 'at': 1.5},
    ],
@@ -256,11 +259,11 @@ L['sections'] = [
     {'type': 'write', 'text': '(x^2 + R^2)^{1/2} = 2R', 'color': 'blue', 'eq': True, 'at': 1.5, 'answer': True},
     {'type': 'show', 'ids': ['lab_r'], 'at': 2.2},
     {'type': 'write', 'text': '2R is r (dl to P), not x', 'color': 'red', 'size': 'sm', 'at': 2.3},
-    {'type': 'write', 'text': 'x^2 + R^2 = 4R^2', 'color': 'blue', 'eq': True, 'at': 2.75},
+    {'type': 'write', 'text': 'x^2 + R^2 = 4R^2', 'color': 'blue', 'eq': True, 'mark': '½', 'at': 2.75},
     {'type': 'write', 'text': 'x^2 = 3R^2 ⇒ x = √{3} R', 'color': 'blue', 'eq': True, 'at': 3.3, 'answer': True},
     {'type': 'write', 'text': '= 1.732 × 10 cm', 'color': 'blue', 'eq': True, 'indent': 1, 'at': 4.3},
     {'type': 'show', 'ids': ['lab_x'], 'at': 4.6},
-    {'type': 'write', 'text': 'x ≈ 17.3 cm', 'color': 'green', 'eq': True, 'mark': '1', 'at': 4.7},
+    {'type': 'write', 'text': 'x ≈ 17.3 cm', 'color': 'green', 'eq': True, 'mark': '½', 'at': 4.7},
    ]},
  ]},
 ]

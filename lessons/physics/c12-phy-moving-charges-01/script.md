@@ -171,9 +171,9 @@ Subject: Physics · pattern: standard-derivation-or-proof · format: derivation
 
 - *sentence 0.3* — pulses loop
 - *sentence 0.55* — writes "B = ∮dB cos θ"
-- *sentence 1.5* — writes "= {μ_{0}I/4π(x^2 + R^2)} · {R/(x^2 + R^2)^{1/2}} ∮dl" (indent 1)
+- *sentence 1.5* — writes "= {μ_{0}I/4π(x^2 + R^2)} · {R/(x^2 + R^2)^{1/2}} ∮dl" (indent 1)  **[½]**
 - *sentence 2.35* — writes "Use ∮dl = 2πR:"
-- *sentence 2.75* — writes "B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR"  **[1]**
+- *sentence 2.75* — writes "B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR"  **[½]**
 - *sentence 3.5* — writes "B = {μ_{0}IR^{2}/2(x^2 + R^2)^{3/2}}"  **[½]**
 - *sentence 4.3* — figure swaps ['dB', 'dBx', 'dB2', 'cancel', 'sum', 'proj', 'th', 'ra_P'] → ['Bax']
 - *sentence 4.6* — writes "The field is along the axis, in the direction given by the right-hand thumb rule." (wraps)
@@ -243,12 +243,12 @@ Subject: Physics · pattern: standard-derivation-or-proof · format: derivation
 - *sentence 0.3* — writes "Field at the centre (x = 0), N turns:"
 - *sentence 0.45* — figure shows b0
 - *sentence 0.65* — writes "B_0 = {μ_{0}NI/2R}"
-- *sentence 1.2* — writes "= {4π × 10^{−7} × 100 × 2/2 × 0.1}" (indent 1)
+- *sentence 1.2* — writes "= {4π × 10^{−7} × 100 × 2/2 × 0.1}" (indent 1)  **[½]**
 - *sentence 1.85* — writes "= 4π × 10^{−7} × 1000" (indent 1)
 - *sentence 2.4* — writes "= 4π × 10^{−4} T" (indent 1)
 - *sentence 2.7* — pulses b0
 - *sentence 3.25* — status line "4π ≈ 12.56"
-- *sentence 3.6* — writes "B_0 ≈ 1.26 × 10^{−3} T"  **[1]**
+- *sentence 3.6* — writes "B_0 ≈ 1.26 × 10^{−3} T"  **[½]**
 - *sentence 4.45* — figure shows eighth
 
 ## 5. (b) Where B is one-eighth
@@ -264,7 +264,7 @@ Subject: Physics · pattern: standard-derivation-or-proof · format: derivation
 
 - *sentence 0* — figure "loop-axis"
 - *sentence 0.05* — figure swaps ['Bax', 'th2', 'dl2', 'r2', 'dB', 'dBx', 'dBp', 'dB2', 'dB2p', 'cancel', 'sum', 'proj', 'th', 'ra_P'] → ['loop', 'I', 'axis', 'P', 'dl', 'r', 'O', 'R', 'xdim', 'ra_O', 'tri']
-- *sentence 0.2* — writes "Point where B = {B_0/8}:"
+- *sentence 0.2* — writes "Point where B falls to {B_0/8}:"
 - *sentence 0.6* — writes "{B/B_0} = {R^3/(x^2 + R^2)^{3/2}} = {1/8}"
 - *sentence 1.5* — pulses xdim
 
@@ -310,11 +310,11 @@ Subject: Physics · pattern: standard-derivation-or-proof · format: derivation
 - *sentence 1.5* — writes "(x^2 + R^2)^{1/2} = 2R"
 - *sentence 2.2* — figure shows lab_r
 - *sentence 2.3* — writes "2R is r (dl to P), not x"
-- *sentence 2.75* — writes "x^2 + R^2 = 4R^2"
+- *sentence 2.75* — writes "x^2 + R^2 = 4R^2"  **[½]**
 - *sentence 3.3* — writes "x^2 = 3R^2 ⇒ x = √{3} R"
 - *sentence 4.3* — writes "= 1.732 × 10 cm" (indent 1)
 - *sentence 4.6* — figure shows lab_x
-- *sentence 4.7* — writes "x ≈ 17.3 cm"  **[1]**
+- *sentence 4.7* — writes "x ≈ 17.3 cm"  **[½]**
 
 ## End
 

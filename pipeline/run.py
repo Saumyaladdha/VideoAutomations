@@ -8,7 +8,7 @@ The video review gate: package only runs when review.md also says "Video verdict
 Prints, for every lesson, where it stopped and the next thing to do."""
 import os, re, subprocess, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'shared'))   # pipeline/shared: common.py, subjects.py
-from common import ROOT, lesson_dir, mark, verdict, video_verdict
+from common import ROOT, lesson_dir, mark, verdict, video_verdict, load, or_runs, OR_SIZES
 HERE = os.path.dirname(os.path.abspath(__file__))
 # test runs under caffeinate (macOS): a test stalls if the Mac sleeps
 ORDER = ['validate', 'compare', 'voice', 'build', 'test', 'review', 'video', 'videocheck', 'videoreview', 'package']
@@ -33,7 +33,14 @@ def run(step, d):
         for extra in ([], ['--wrong', '--size', '360x640'], ['--size', '1280x720']):
             r = subprocess.run(CMD['test'] + [d] + extra, cwd=HERE)
             if r.returncode != 0: mark(d, 'test', 'failed', ' '.join(extra) or 'default'); return False
-        mark(d, 'test', 'done', '3 sizes, wrong answers once'); return True
+        L = load(os.path.join(d, 'lesson.json'), {}) or {}
+        for key, plan in or_runs(L):                       # every OR alternative played on a screen too (R13, T4): its asks, figures and end
+            for size, wrong in OR_SIZES:
+                r = subprocess.run(CMD['test'] + [d, '--from', 'part=' + plan, '--size', size] + (['--wrong'] if wrong else []) + ['--out', os.path.join(d, 'test', f'{size}-or-{key}')], cwd=HERE)
+                if r.returncode != 0: mark(d, 'test', 'failed', f'OR run {key} {size}'); return False
+        r = subprocess.run(['node', S('step08_test', 'copycheck.js'), d], cwd=HERE)        # "I solved it → Check your copy": how it marks (rules/teacher-review.md R13)
+        if r.returncode != 0: mark(d, 'test', 'failed', 'copy check'); return False
+        n = len(or_runs(L)); mark(d, 'test', 'done', '3 sizes, wrong answers once, ' + (f'{n} OR run(s) at 2 sizes, ' if n else '') + 'copy check'); return True
     return subprocess.run(CMD[step] + [d], cwd=HERE).returncode == 0
 
 def main():

@@ -392,6 +392,7 @@
        "head": "Resolve dB",
        "text": "dB has a component dB_x = dB cos θ along the axis and dB_{⊥} = dB sin θ perpendicular to it. For diametrically opposite elements the perpendicular components are **equal and opposite**, so they **cancel**.",
        "mark": "1",
+       "half": "Components, no cancelling",
        "at": 0.3
       },
       {
@@ -569,6 +570,7 @@
        "color": "blue",
        "eq": true,
        "indent": 1,
+       "mark": "½",
        "at": 1.5
       },
       {
@@ -583,7 +585,7 @@
        "text": "B = {μ_{0}IR/4π(x^2 + R^2)^{3/2}} × 2πR",
        "color": "blue",
        "eq": true,
-       "mark": "1",
+       "mark": "½",
        "at": 2.75
       },
       {
@@ -819,7 +821,8 @@
        "eq": true,
        "indent": 1,
        "at": 1.2,
-       "answer": true
+       "answer": true,
+       "mark": "½"
       },
       {
        "type": "write",
@@ -855,7 +858,7 @@
        "text": "B_0 ≈ 1.26 × 10^{−3} T",
        "color": "green",
        "eq": true,
-       "mark": "1",
+       "mark": "½",
        "at": 3.6
       },
       {
@@ -930,7 +933,7 @@
       },
       {
        "type": "write",
-       "text": "Point where B = {B_0/8}:",
+       "text": "Point where B falls to {B_0/8}:",
        "color": "blue",
        "size": "sm",
        "at": 0.2
@@ -1076,6 +1079,7 @@
        "text": "x^2 + R^2 = 4R^2",
        "color": "blue",
        "eq": true,
+       "mark": "½",
        "at": 2.75
       },
       {
@@ -1106,7 +1110,7 @@
        "text": "x ≈ 17.3 cm",
        "color": "green",
        "eq": true,
-       "mark": "1",
+       "mark": "½",
        "at": 4.7
       }
      ]

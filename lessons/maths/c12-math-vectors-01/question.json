@@ -4,26 +4,56 @@
  "subject": "Mathematics",
  "chapter": "Vector Algebra",
  "chapter_n": 10,
- "marks": 2,
+ "marks": 4,
  "source_text": "Competency-based question · teachers' bank",
  "bank": "data/sme-cbq/raw/maths.recovered.txt (formulas recovered as text from data/sme-cbq/raw/maths.docx)",
- "qno": "Chapter 10 · Case Based Q3, part (iii) (a)",
+ "qno": "Chapter 10 · Case Based Q3",
  "pages": [],
- "type": "Competency Based – Case Based Question (2-mark sub-part)",
- "pattern": "formula-numerical",
- "format": "numerical",
- "why_picked": "The 2-mark part of a case study that stands on its own (P and Q are given in the story): one formula, the section formula, then substitution and the answer. It is the bank's shortest full vector working.",
- "challenge": "Every vector needs its arrow or cap, also inside the numerator of a stacked fraction; the longest fraction line (two bracketed vectors over 3) is wider than one board line; the term 0\\hat{j} appears and then drops out of the answer; 2\\vec{q} sits on \\vec{q}, not on \\vec{p}, and the board must make that visible.",
+ "type": "Competency Based – Case Based Question",
+ "pattern": "situation-application",
+ "format": "case",
+ "why_picked": "The bank's section-formula case study, whole: a drone's route PQ, then the vector PQ, the mid-point M, and the point R that divides PQ internally in 2:1 (or S, externally). Four short vector workings on one story: the CBSE 4-mark case (1 + 1 + 2).",
+ "challenge": "Every vector needs its arrow or cap, also inside the numerator of a stacked fraction; PQ = q − p (not p − q); the mid-point (p + q)/2 against half of PQ; the term 0\\hat{j} appears in (iii) (a) and then drops out of the answer; 2\\vec{q} sits on \\vec{q}, not on \\vec{p}; in (iii) (b) both signs change (2q − p over 2 − 1) and S lies beyond Q.",
  "question": {
   "text": "A drone starts from a point P and flies in a straight line to a point Q. With respect to its control station at the origin, the position vectors of P and Q are \\hat{i}+2\\hat{j}−\\hat{k} and 4\\hat{i}−\\hat{j}+5\\hat{k} respectively. Checkpoints are to be marked on the line PQ using the section formula.\nBased on the above information, answer the following questions :",
   "parts": [
-   "(iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1."
+   "(i) Find the vector \\vec{PQ}.",
+   "(ii) Find the position vector of the mid-point M of PQ.",
+   "(iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1.",
+   "OR",
+   "(iii) (b) Find the position vector of the point S which divides PQ externally in the ratio 2:1."
   ]
  },
  "text": "A drone starts from a point P and flies in a straight line to a point Q. With respect to its control station at the origin, the position vectors of P and Q are \\hat{i}+2\\hat{j}−\\hat{k} and 4\\hat{i}−\\hat{j}+5\\hat{k} respectively. Checkpoints are to be marked on the line PQ using the section formula.\nBased on the above information, answer the following questions :",
  "model_answer": [
   {
    "line": "Let \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k} and \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k}."
+  },
+  {
+   "line": "(i)"
+  },
+  {
+   "line": "\\vec{PQ} = \\vec{q}−\\vec{p}"
+  },
+  {
+   "line": "= (4−1)\\hat{i}+(−1−2)\\hat{j}+(5+1)\\hat{k}"
+  },
+  {
+   "line": "= 3\\hat{i}−3\\hat{j}+6\\hat{k}",
+   "mark": "1"
+  },
+  {
+   "line": "(ii)"
+  },
+  {
+   "line": "Position vector of M = {\\vec{p}+\\vec{q}/2}"
+  },
+  {
+   "line": "= {5\\hat{i}+\\hat{j}+4\\hat{k}/2}"
+  },
+  {
+   "line": "= {5/2}\\hat{i}+{1/2}\\hat{j}+2\\hat{k}",
+   "mark": "1"
   },
   {
    "line": "(iii) (a)"
@@ -43,11 +73,31 @@
   {
    "line": "= 3\\hat{i}+3\\hat{k}",
    "mark": "2"
+  },
+  {
+   "line": "OR"
+  },
+  {
+   "line": "(iii) (b)"
+  },
+  {
+   "line": "Position vector of S, dividing PQ externally in the ratio 2:1,"
+  },
+  {
+   "line": "= {2\\vec{q}−1⋅\\vec{p}/2−1}"
+  },
+  {
+   "line": "= (8\\hat{i}−2\\hat{j}+10\\hat{k})−(\\hat{i}+2\\hat{j}−\\hat{k})"
+  },
+  {
+   "line": "= 7\\hat{i}−4\\hat{j}+11\\hat{k}",
+   "mark": "2"
   }
  ],
  "answer_tables": [],
  "figure_needs": [
-  "Optional, not in the bank: the segment PQ with R marked two parts from P and one part from Q (PR : RQ = 2 : 1), computed in Python as a flat line picture; the bank prints no figure for this question."
+  "Optional, not in the bank: the segment PQ with R marked two parts from P and one part from Q (PR : RQ = 2 : 1), the mid-point M, and for (iii) (b) the line PQ produced beyond Q to S (PS : QS = 2 : 1), computed in Python as flat line pictures; the bank prints no figure for this question."
  ],
- "input_file": "data/picks/maths.json"
+ "input_file": "data/picks/maths.json",
+ "marks_note": "The bank prints no marks. The marks on the last line of each part are the CBSE case split, 1 + 1 + 2 (OR 2). The lesson spreads them over the working (teachers' second review, 22 Dec 2026, T3): ½ a line in (i), (ii) and (iii) (a); in (iii) (b) the formula ½, the substitution ½ and the answer 1. In (iii) (b) the lesson also writes one line the bank does not print, \"= (8−1)\\hat{i}+(−2−2)\\hat{j}+(10+1)\\hat{k}\"; it carries no mark, so the bank's own answer scores 2 of 2."
 }

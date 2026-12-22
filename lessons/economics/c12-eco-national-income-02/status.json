@@ -6,8 +6,8 @@
  },
  "validate": {
   "state": "done",
-  "at": "2026-12-22T11:17:54",
-  "note": "0 errors, 1 warnings"
+  "at": "2026-12-22T21:16:30",
+  "note": "0 errors, 3 warnings"
  },
  "compare": {
   "state": "done",
@@ -16,8 +16,8 @@
  },
  "build": {
   "state": "done",
-  "at": "2026-12-22T11:17:55",
-  "note": "29 clips, 57 with audio"
+  "at": "2026-12-22T21:16:30",
+  "note": "29 clips, 59 with audio"
  },
  "voice": {
   "state": "done",

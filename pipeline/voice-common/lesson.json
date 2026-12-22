@@ -78,6 +78,26 @@
      ]
     },
     {
+     "id": "mm_or",
+     "say": [
+      {
+       "hi": "Is part me OR tha. Tumne kaunsa solve kiya?",
+       "dev": "इस पार्ट में OR था। तुमने कौन सा सॉल्व किया?",
+       "en": "This part had an OR. Which one did you solve?"
+      }
+     ]
+    },
+    {
+     "id": "mm_mcq",
+     "say": [
+      {
+       "hi": "Sahi option chuna tha? Sirf letter likha ho, tab bhi poora mark milta hai.",
+       "dev": "सही ऑप्शन चुना था? सिर्फ़ लेटर लिखा हो, तब भी पूरा मार्क मिलता है।",
+       "en": "Did you choose the right option? The letter alone earns the full mark."
+      }
+     ]
+    },
+    {
      "id": "g_wrong",
      "say": [
       {

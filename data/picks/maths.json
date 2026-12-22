@@ -238,23 +238,53 @@
    "lesson_id": "c12-math-vectors-01",
    "chapter_n": 10,
    "chapter": "Vector Algebra",
-   "qno": "Chapter 10 · Case Based Q3, part (iii) (a)",
-   "marks": 2,
-   "type": "Competency Based – Case Based Question (2-mark sub-part)",
-   "pattern": "formula-numerical",
-   "format": "numerical",
-   "why_picked": "The 2-mark part of a case study that stands on its own (P and Q are given in the story): one formula, the section formula, then substitution and the answer. It is the bank's shortest full vector working.",
-   "challenge": "Every vector needs its arrow or cap, also inside the numerator of a stacked fraction; the longest fraction line (two bracketed vectors over 3) is wider than one board line; the term 0\\hat{j} appears and then drops out of the answer; 2\\vec{q} sits on \\vec{q}, not on \\vec{p}, and the board must make that visible.",
+   "qno": "Chapter 10 · Case Based Q3",
+   "marks": 4,
+   "type": "Competency Based – Case Based Question",
+   "pattern": "situation-application",
+   "format": "case",
+   "why_picked": "The bank's section-formula case study, whole: a drone's route PQ, then the vector PQ, the mid-point M, and the point R that divides PQ internally in 2:1 (or S, externally). Four short vector workings on one story: the CBSE 4-mark case (1 + 1 + 2).",
+   "challenge": "Every vector needs its arrow or cap, also inside the numerator of a stacked fraction; PQ = q − p (not p − q); the mid-point (p + q)/2 against half of PQ; the term 0\\hat{j} appears in (iii) (a) and then drops out of the answer; 2\\vec{q} sits on \\vec{q}, not on \\vec{p}; in (iii) (b) both signs change (2q − p over 2 − 1) and S lies beyond Q.",
    "pages": [],
    "question": {
     "text": "A drone starts from a point P and flies in a straight line to a point Q. With respect to its control station at the origin, the position vectors of P and Q are \\hat{i}+2\\hat{j}−\\hat{k} and 4\\hat{i}−\\hat{j}+5\\hat{k} respectively. Checkpoints are to be marked on the line PQ using the section formula.\nBased on the above information, answer the following questions :",
     "parts": [
-     "(iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1."
+     "(i) Find the vector \\vec{PQ}.",
+     "(ii) Find the position vector of the mid-point M of PQ.",
+     "(iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1.",
+     "OR",
+     "(iii) (b) Find the position vector of the point S which divides PQ externally in the ratio 2:1."
     ]
    },
    "model_answer": [
     {
      "line": "Let \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k} and \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k}."
+    },
+    {
+     "line": "(i)"
+    },
+    {
+     "line": "\\vec{PQ} = \\vec{q}−\\vec{p}"
+    },
+    {
+     "line": "= (4−1)\\hat{i}+(−1−2)\\hat{j}+(5+1)\\hat{k}"
+    },
+    {
+     "line": "= 3\\hat{i}−3\\hat{j}+6\\hat{k}",
+     "mark": "1"
+    },
+    {
+     "line": "(ii)"
+    },
+    {
+     "line": "Position vector of M = {\\vec{p}+\\vec{q}/2}"
+    },
+    {
+     "line": "= {5\\hat{i}+\\hat{j}+4\\hat{k}/2}"
+    },
+    {
+     "line": "= {5/2}\\hat{i}+{1/2}\\hat{j}+2\\hat{k}",
+     "mark": "1"
     },
     {
      "line": "(iii) (a)"
@@ -274,12 +304,31 @@
     {
      "line": "= 3\\hat{i}+3\\hat{k}",
      "mark": "2"
+    },
+    {
+     "line": "OR"
+    },
+    {
+     "line": "(iii) (b)"
+    },
+    {
+     "line": "Position vector of S, dividing PQ externally in the ratio 2:1,"
+    },
+    {
+     "line": "= {2\\vec{q}−1⋅\\vec{p}/2−1}"
+    },
+    {
+     "line": "= (8\\hat{i}−2\\hat{j}+10\\hat{k})−(\\hat{i}+2\\hat{j}−\\hat{k})"
+    },
+    {
+     "line": "= 7\\hat{i}−4\\hat{j}+11\\hat{k}",
+     "mark": "2"
     }
    ],
    "figure_needs": [
-    "Optional, not in the bank: the segment PQ with R marked two parts from P and one part from Q (PR : RQ = 2 : 1), computed in Python as a flat line picture; the bank prints no figure for this question."
+    "Optional, not in the bank: the segment PQ with R marked two parts from P and one part from Q (PR : RQ = 2 : 1), the mid-point M, and for (iii) (b) the line PQ produced beyond Q to S (PS : QS = 2 : 1), computed in Python as flat line pictures; the bank prints no figure for this question."
    ],
-   "verified": "Recomputed in Python with exact fractions. 2q = (8, −2, 10); 2q + p = (9, 0, 9); divided by 3, R = (3, 0, 3), that is 3i + 3k. Cross-check: PR = (2, −2, 4) and RQ = (1, −1, 2), so PR = 2 RQ and R lies on PQ at 2:1 from P. The 2 marks are the CBSE split for part (iii) of a case study; the bank prints none."
+   "verified": "Recomputed in Python with exact fractions. (i) PQ = q − p = (4−1, −1−2, 5+1) = (3, −3, 6). (ii) p + q = (5, 1, 4); M = (5/2, 1/2, 2). (iii) (a) 2q = (8, −2, 10); 2q + p = (9, 0, 9); divided by 3, R = (3, 0, 3), that is 3i + 3k; PR = (2, −2, 4) = 2 RQ. (iii) (b) 2q − p = (8−1, −2−2, 10+1) = (7, −4, 11); 2 − 1 = 1, so S = 7i − 4j + 11k; PS = (6, −6, 12) = 2 QS, and Q is the mid-point of PS, so S lies beyond Q. Marks: the bank prints none; 1 + 1 + 2 (OR 2) is the CBSE case split, put on the last line of each part here. The lesson spreads them over the working, ½ a line (teachers' second review, 22 Dec 2026), and adds one working line to (iii) (b), \"= (8−1)\\hat{i}+(−2−2)\\hat{j}+(10+1)\\hat{k}\"."
   }
  ],
  "notes": "Marks. The bank holds only two question types: 39 assertion-reason questions (heading '1 Marker') and 39 case-based questions with no marks printed (CBSE gives a case study 4 marks: 1 + 1 + 2, or 2 + 2 when it has two parts). It has no 2-, 3-, 5- or 6-mark question, so three different marks cannot come from whole questions. The 2-mark pick is therefore part (iii) (a) of Chapter 10 Case Q3, taken alone with its story; its parts (i), (ii) and (iii) (b) are left out. The story, the part and the answer lines are the bank's own; the 'Let p, q' line is the bank's opening line for the whole solution. No pick is longer than 4 marks. Marks in model_answer sit on the last line of each part and are the CBSE split, not the bank's; the bank gives no step marks. In the Determinants pick the two OR parts carry 2 marks each and a student answers one, so the marks listed add up to 6. Text. Formulas are re-typed in the board markup ({a/b}, √{ }, ∫_{ }^{ }, \\mat{ }, \\vec{ }, \\hat{ }); spaces around = are added; nothing else is changed. The labels (i), (ii), (A) to (D) come from the Word file's automatic numbering. The bank is a Word file, so there are no page numbers (pages is empty). Doubts in these three answers: none of the numbers is wrong. In Determinants (ii) the bank expands |A| without first writing the determinant grid or 'Expanding along R_1' (it does so in Case Q3); the question never asks for x, y, z, so the story is not closed with prices. Elsewhere in the bank (not picked): Ch 1 AR Q3 has an empty bracket in the Reason, x = (y−2())^{1/3}; Ch 8 Case Q1 (iii) (a) gives 64π and then 60π 'excluding the pond'; Ch 13 Case Q1 stops at 0.08+0.18 without a line '= 0.26'; rupee amounts are written both with and without commas (₹ 1800, ₹ 1,70,000)."

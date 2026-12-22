@@ -593,6 +593,11 @@
      "s09",
      "mcq",
      "next-step"
+    ],
+    [
+     "s11",
+     "tiles",
+     "compute"
     ]
    ],
    "kinds": [
@@ -601,14 +606,15 @@
     "tiles"
    ],
    "first_ask": 2,
-   "scenes": 10,
+   "scenes": 12,
    "parts": [
     "The three bills",
     "Bills to AX = B",
     "The value of |A|",
     "Nine cofactors",
     "Cofactors to adj A",
-    "The inverse"
+    "The inverse",
+    "P = A² − 5A"
    ],
    "praise": [
     [
@@ -626,59 +632,14 @@
     [
      "s09",
      "Sahi row!"
+    ],
+    [
+     "s11",
+     "Sahi!"
     ]
    ],
    "bare_prompts": [],
    "made": 1797421291.7539394,
-   "subject": "maths"
-  },
-  {
-   "id": "c12-math-vectors-01",
-   "class": 12,
-   "chapter": "Vector Algebra",
-   "topic": "section formula",
-   "title": "Section formula: R at 2:1",
-   "style": {
-    "hook": "common-mistake",
-    "opening": "read-and-mark",
-    "skeleton": "exam-copy",
-    "exam": "copy-on-board",
-    "ending": "what-if-challenge"
-   },
-   "asks": [
-    [
-     "s02",
-     "mcq",
-     "predict-then-see"
-    ],
-    [
-     "s03",
-     "examine",
-     "be-the-examiner"
-    ]
-   ],
-   "kinds": [
-    "examine",
-    "mcq"
-   ],
-   "first_ask": 2,
-   "scenes": 6,
-   "parts": [
-    "Find R, then Aman’s copy",
-    "Checkpoint R"
-   ],
-   "praise": [
-    [
-     "s02",
-     "Perfect!"
-    ],
-    [
-     "s03",
-     "Sharp examiner!"
-    ]
-   ],
-   "bare_prompts": [],
-   "made": 1797421291.7544062,
    "subject": "maths"
   },
   {
@@ -2137,6 +2098,11 @@
      "s07",
      "mcq",
      "compute"
+    ],
+    [
+     "s09",
+     "mcq",
+     "compute"
     ]
    ],
    "kinds": [
@@ -2146,12 +2112,13 @@
     "tiles"
    ],
    "first_ask": 2,
-   "scenes": 8,
+   "scenes": 10,
    "parts": [
     "The cell in the passage",
     "(a) The salt bridge",
     "(b) Galvanic to electrolytic",
-    "(c) The zinc pot"
+    "(c) The zinc pot",
+    "OR (c) Charge in faradays"
    ],
    "praise": [
     [
@@ -2169,11 +2136,88 @@
     [
      "s07",
      "Ekdum sahi!"
+    ],
+    [
+     "s09",
+     "Bilkul!"
     ]
    ],
    "bare_prompts": [],
    "made": 1797850533.114417,
    "subject": "chemistry"
+  },
+  {
+   "id": "c12-math-vectors-01",
+   "class": 12,
+   "chapter": "Vector Algebra",
+   "topic": "section formula",
+   "title": "Drone route: PQ, M, R, S",
+   "style": {
+    "hook": "common-mistake",
+    "opening": "read-and-mark",
+    "skeleton": "exam-copy",
+    "exam": "copy-on-board",
+    "ending": "what-if-challenge"
+   },
+   "asks": [
+    [
+     "s01a",
+     "tiles",
+     "compute"
+    ],
+    [
+     "s02",
+     "mcq",
+     "predict-then-see"
+    ],
+    [
+     "s03",
+     "examine",
+     "be-the-examiner"
+    ],
+    [
+     "s07",
+     "cell",
+     "where-in-grid"
+    ]
+   ],
+   "kinds": [
+    "cell",
+    "examine",
+    "mcq",
+    "tiles"
+   ],
+   "first_ask": 2,
+   "scenes": 11,
+   "parts": [
+    "The drone's route",
+    "(i) The vector PQ",
+    "(ii) The mid-point M",
+    "(iii) (a) Find R, then Aman’s copy",
+    "(iii) (a) Checkpoint R",
+    "(iii) (b) Checkpoint S"
+   ],
+   "praise": [
+    [
+     "s01a",
+     "Sahi direction!"
+    ],
+    [
+     "s02",
+     "Perfect!"
+    ],
+    [
+     "s03",
+     "Sharp examiner!"
+    ],
+    [
+     "s07",
+     "Formula pakka!"
+    ]
+   ],
+   "bare_prompts": [],
+   "made": 1797948597.517175,
+   "subject": "maths"
   }
  ],
  "counts": {
@@ -2214,44 +2258,44 @@
    "next-topic-link": 1
   },
   "devices": {
-   "compute": 17,
+   "build-it": 1,
+   "compute": 18,
+   "compare-answers": 6,
    "order-the-copy": 3,
    "where-on-figure": 6,
-   "compare-answers": 6,
-   "build-it": 1,
-   "given-or-asked": 5,
    "explore-by-moving": 2,
    "choose-formula": 6,
-   "estimate-first": 1,
+   "given-or-asked": 5,
    "units-or-sign": 3,
+   "estimate-first": 1,
    "why": 13,
    "next-step": 16,
    "spot-the-slip": 2,
-   "where-in-grid": 2,
+   "where-in-grid": 3,
    "be-the-examiner": 6,
-   "predict-then-see": 7,
    "what-if": 3,
-   "quick-recall": 1
+   "quick-recall": 1,
+   "predict-then-see": 7
   },
   "kinds": {
    "circuit": 1,
    "mcq": 29,
    "order": 3,
    "pick": 8,
-   "tiles": 22,
+   "tiles": 23,
    "two": 5,
    "aim": 1,
    "bet": 2,
    "sort": 11,
    "slider": 1,
    "estimate": 1,
-   "cell": 2,
+   "cell": 3,
    "examine": 6,
    "lightning": 1
   },
   "praise": {
    "Sahi pakda!": 6,
-   "Bilkul!": 11,
+   "Bilkul!": 12,
    "Shabaash, dono": 1,
    "Bahut badhiya!": 3,
    "Wah, ammeter": 1,
@@ -2266,14 +2310,13 @@
    "Yahi to chahiye tha!": 1,
    "Wah, dono": 1,
    "Ye hui na baat!": 1,
-   "Sahi!": 8,
+   "Sahi!": 9,
    "Sahi socha!": 2,
    "Bahut khoob!": 2,
    "Bilkul sahi!": 3,
    "Sahi, sign bhi pakda!": 1,
    "Sahi row!": 1,
    "Perfect!": 5,
-   "Sharp examiner!": 1,
    "Sahi pehchana!": 1,
    "Badhiya!": 5,
    "Zabardast!": 4,
@@ -2297,7 +2340,10 @@
    "Sahi.": 1,
    "Bilkul sahi.": 1,
    "Exactly.": 1,
-   "Sharp!": 1
+   "Sharp!": 1,
+   "Sahi direction!": 1,
+   "Sharp examiner!": 1,
+   "Formula pakka!": 1
   }
  }
 }

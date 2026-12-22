@@ -16,8 +16,18 @@ the board; the wrong options are a sign slip on the middle term, on the last ter
 Ask 3 (tiles): the cofactor A23 worked out on paper, with no sign row and no shaded row or column shown for it; the
 wrong tiles are the minor without its sign and A32. Ask 4 (mcq): row 1 of adj A, before the transpose is said, written
 or shown; the wrong options are row 1 of the cofactors copied and the minors with the signs dropped.
-Figures: fig_scene.py (three, expand, minor) and fig_adj.py (adj) write fig_<name>.svg; this script reads them. They are
-plain diagrams: no shop scene, and a deleted row and column are a band behind the numbers, never a line through them.
+Figures: fig_scene.py (three, expand, minor), fig_adj.py (adj) and fig_sq.py (sq) write fig_<name>.svg; this script reads them.
+They are plain diagrams: no shop scene, and a deleted row and column are a band behind the numbers, never a line through them.
+
+The teachers' second review (22 December 2026). The Maths teacher: "Agar 3rd question ka 'OR' wala solve kiya … solution me
+uske bare me pucha hi nahi or marks kat lie" and "3(b) choose krne ka koi option nahi dikh rha". So:
+- T4: (iii) (b) "Determine P = A^2 − 5A" is a part of its own ("alt": "iiia"), section `sq`, with a carry of A, its own exam
+  copy (the bank's lines after "OR", each checked below against question.json) and one ask: the entry in row 1, column 1 of
+  A^2, worked on paper before any row or column is named (32; wrong: 25 = 5 squared, 35 = row 1 with row 1, 30 = column 1
+  with column 1). A full run plays (iii) (a); the student picks (iii) (b) in "Or choose only the parts you need".
+- T3: marks on the working, ½ a line, no line over 1. (i): the three equations ½ (on the last of them), the matrix form ½.
+  (ii): the expansion ½, the value ½. (iii) (a): |A| ≠ 0 so A^{−1} exists ½, the matrix of cofactors ½ (the nine cofactor
+  workings are side notes in brackets above it), adj A ½, A^{−1} ½. (iii) (b): the row-by-column sums ½, A^2 ½, 5A ½, P ½.
 usage: python3 lessons/maths/c12-math-determinants-01/make_lesson.py"""
 import json, os
 from fractions import Fraction as F
@@ -52,22 +62,52 @@ X = [sum(F(INV22[i][k] * B[k], 22) for k in range(3)) for i in range(3)]
 assert X == [10, 20, 50]                                                   # the end card: pen ₹ 10, bag ₹ 20, box ₹ 50
 assert [sum(A[i][k] * X[k] for k in range(3)) for i in range(3)] == B
 
+# ---- (iii) (b), the OR alternative: P = A^2 − 5A, row by column
+TERMS = [[[A[i][k] * A[k][j] for k in range(3)] for j in range(3)] for i in range(3)]   # the three products inside each entry
+A2 = [[sum(t) for t in row] for row in TERMS]
+assert A2 == [[32, 20, 18], [15, 13, 17], [13, 13, 23]]
+FIVEA = [[5 * x for x in row] for row in A]
+assert FIVEA == [[25, 15, 5], [10, 5, 15], [5, 10, 20]]
+PM = [[A2[i][j] - FIVEA[i][j] for j in range(3)] for i in range(3)]
+assert PM == [[7, 5, 13], [5, 8, 2], [8, 3, 3]]
+assert all(sum(A[i][k] * A[k][j] for k in range(3)) - 5 * A[i][j] == PM[i][j] for i in range(3) for j in range(3))
+# the ask: the entry in row 1, column 1 of A^2; every wrong tile is what a real mistake gives
+assert TERMS[0][0] == [25, 6, 1] and A2[0][0] == 32
+assert A[0][0] ** 2 == 25                                                  # each entry squared
+assert sum(A[0][k] * A[0][k] for k in range(3)) == 35                      # row 1 with row 1
+assert sum(A[k][0] * A[k][0] for k in range(3)) == 30                      # column 1 with column 1
+assert len({32, 25, 35, 30}) == 4
+
 
 def S(hi, dev, en): return {"hi": hi, "dev": dev, "en": en}
 def n(v): return str(v).replace("-", "−")
 def mat(M): return "\\mat{" + ";".join(",".join(n(x) for x in row) for row in M) + "}"
 def cof_line(i, j):
-    """one cofactor with the products inside its minor: A_{21} = −(3×4−1×2) = −(12−2) = −10"""
+    """one cofactor with the products inside its minor, a side working in brackets: (A_{21} = −(3×4−1×2) = −(12−2) = −10).
+    The marked copy line under the nine is the matrix of cofactors (T3: no run of unmarked working lines before a mark)."""
     m = [[A[r][c] for c in range(3) if c != j] for r in range(3) if r != i]
     a, b = PROD[i][j]; sg = "+" if (i + j) % 2 == 0 else "−"
     assert (m[0][0] * m[1][1], m[0][1] * m[1][0]) == (a, b)
-    return f"A_{{{i + 1}{j + 1}}} = {sg}({m[0][0]}×{m[1][1]}−{m[0][1]}×{m[1][0]}) = {sg}({a}−{b}) = {n(COF[i][j])}"
+    return f"(A_{{{i + 1}{j + 1}}} = {sg}({m[0][0]}×{m[1][1]}−{m[0][1]}×{m[1][0]}) = {sg}({a}−{b}) = {n(COF[i][j])})"
 def row(v): return ", ".join(n(x) for x in v)
 
 
 MA = mat(A)
 MX = "\\mat{x;y;z}"
 MB = "\\mat{160;190;250}"
+MCOF = "Matrix of cofactors = " + mat(COF)
+# (iii) (b): the bank's lines after "OR" (question.json model_answer), each built from the numbers above and checked against it
+SQ_SET = "A^2 = " + MA + MA
+SQ_SUMS = "= \\mat{" + ";".join(",".join("+".join(str(t) for t in TERMS[i][j]) for j in range(3)) for i in range(3)) + "}"
+SQ_VAL = "= " + mat(A2)
+SQ_5A = "5A = " + mat(FIVEA)
+SQ_P = "∴ P = A^2−5A"
+SQ_DIFF = "= \\mat{" + ";".join(",".join(f"{A2[i][j]}−{FIVEA[i][j]}" for j in range(3)) for i in range(3)) + "}"
+SQ_ANS = "= " + mat(PM)
+_bank = [x["line"] for x in json.load(open(os.path.join(HERE, "question.json"), encoding="utf-8"))["model_answer"]]
+_or = _bank[_bank.index("OR") + 2:]
+assert _bank[_bank.index("OR") + 1] == "(iii) (b)"
+assert _or == [SQ_SET, SQ_SUMS, SQ_VAL, SQ_5A, SQ_P, SQ_DIFF, SQ_ANS], (_or, [SQ_SET, SQ_SUMS, SQ_VAL, SQ_5A, SQ_P, SQ_DIFF, SQ_ANS])
 
 question = {
     "text": "Gautam buys [[g|5 pens, 3 bags and 1 instrument box and pays a sum of ₹ 160]]. From the same shop, Vikram buys "
@@ -77,7 +117,7 @@ question = {
               "(ii) [[p2|Find |A|]].",
               "(iii) (a) [[p3|Find A^{−1}]].",
               "OR",
-              "(iii) (b) Determine P = A^2 − 5A."],
+              "(iii) (b) [[p4|Determine P = A^2 − 5A]]."],
 }
 
 parts = [
@@ -92,6 +132,12 @@ parts = [
      "say": [S("Part two se determinant A mila: minus 22.",
                "पार्ट टू से डिटर्मिनेंट ए मिला: माइनस ट्वेंटी टू।",
                "Part (ii) gave |A|: minus 22.")]},
+    # T4 (teachers' second review): the OR alternative is a part of its own; a full run plays (iii) (a)
+    {"key": "iiib", "label": "(iii) (b)", "title": "P = A² − 5A", "marks": 2, "alt": "iiia",
+     "carry": ["From (i): A = " + MA],
+     "say": [S("Part one se A mila tha; ab isi A ka square chahiye.",
+               "पार्ट वन से ए मिला था; अब इसी ए का स्क्वेयर चाहिए।",
+               "Part (i) gave us A; now we need the square of this A.")]},
 ]
 
 intro = [
@@ -200,9 +246,9 @@ s03 = {
         {"at": 1.2, "type": "pulse", "ids": ["vik"]},
         {"at": 1.3, "type": "write", "color": "blue", "text": "2x+y+3z = 190"},
         {"at": 1.5, "type": "pulse", "ids": ["ank"]},
-        {"at": 1.6, "type": "write", "color": "blue", "text": "x+2y+4z = 250"},
+        {"at": 1.6, "type": "write", "color": "blue", "mark": "½", "text": "x+2y+4z = 250", "check_text": "The three equations: 5x+3y+z = 160, 2x+y+3z = 190, x+2y+4z = 250"},      # the three equations: ½
         {"at": 2.1, "type": "write", "color": "blue", "text": "In matrix form,"},
-        {"at": 2.45, "type": "write", "color": "blue", "mark": "1", "text": MA + MX + " = " + MB},
+        {"at": 2.45, "type": "write", "color": "blue", "mark": "½", "text": MA + MX + " = " + MB},   # the matrix form: ½
         {"at": 3.15, "type": "write", "color": "blue", "text": "that is, AX = B,"},
         {"at": 3.5, "type": "write", "color": "blue", "text": "where A = " + MA + ","},
         {"at": 3.8, "type": "write", "color": "blue", "text": "X = " + MX + ", B = " + MB},
@@ -302,7 +348,7 @@ s06 = {
     "board": [
         {"at": 0, "type": "fig", "fig": "minor"},
         {"at": 0.05, "type": "heading", "text": "(iii) (a)"},
-        {"at": 0.45, "type": "write", "color": "blue", "text": "Since |A| = −22 ≠ 0, A^{−1} exists."},
+        {"at": 0.45, "type": "write", "color": "blue", "mark": "½", "text": "Since |A| = −22 ≠ 0, A^{−1} exists."},
         {"at": 1.05, "type": "write", "color": "blue", "text": "Cofactors of the elements of A:"},
         {"at": 1.5, "type": "write", "color": "blue", "size": "sm", "text": "(A_{ij} = (−1)^{i+j} M_{ij}, M_{ij} : minor of a_{ij})"},
         {"at": 2.1, "type": "show", "ids": ["sr1", "h11", "x11"]},
@@ -369,6 +415,9 @@ s08 = {
         S("Cofactors: 8, minus 13, minus 1.",
           "कोफ़ैक्टर्स: एट, माइनस थर्टीन, माइनस वन।",
           "The cofactors: 8, minus 13, minus 1."),
+        S("Ab nau cofactors unki position par ek matrix me likho.",
+          "अब नौ कोफ़ैक्टर्स उनकी पोज़िशन पर एक मैट्रिक्स में लिखो।",
+          "Now write the nine cofactors in their places, as one matrix."),
     ],
     "board": [
         {"at": 0.3, "type": "show", "ids": ["sr3"]},
@@ -378,6 +427,7 @@ s08 = {
         {"at": 1.45, "type": "write", "color": "blue", "size": "sm", "text": cof_line(2, 1)},
         {"at": 1.7, "type": "swap", "hide": ["h32", "x32"], "show": ["h33", "x33"]},
         {"at": 1.75, "type": "write", "color": "blue", "size": "sm", "text": cof_line(2, 2)},
+        {"at": 2.5, "type": "write", "color": "blue", "mark": "½", "text": MCOF, "check_text": "The nine cofactors (as a list or as one matrix): A_{11} = −2, A_{12} = −5, A_{13} = 3, A_{21} = −10, A_{22} = 19, A_{23} = −7, A_{31} = 8, A_{32} = −13, A_{33} = −1"},
     ],
 }
 
@@ -445,12 +495,94 @@ s10 = {
           "Take the minus inside: every entry changes its sign, and this is the answer."),
     ],
     "board": [
-        {"at": 0.3, "type": "write", "color": "blue", "mark": "1", "text": "adj A = " + mat(ADJ)},
-        {"at": 1.3, "type": "write", "color": "blue", "mark": "½", "text": "∴ A^{−1} = {1/|A|} adj A"},
+        {"at": 0.3, "type": "write", "color": "blue", "mark": "½", "text": "adj A = " + mat(ADJ)},
+        {"at": 1.3, "type": "write", "color": "blue", "text": "∴ A^{−1} = {1/|A|} adj A"},
         {"at": 2.2, "type": "write", "color": "blue", "size": "sm", "text": "(∵ |A| = −22)"},
         {"at": 2.5, "type": "write", "color": "blue", "indent": 1, "text": "= −{1/22} " + mat(ADJ)},
         {"at": 3.25, "type": "write", "color": "blue", "size": "sm", "text": "(−1 into every entry : each sign changes)"},
         {"at": 3.6, "type": "write", "color": "green", "indent": 1, "mark": "½", "text": "= {1/22} " + mat(INV22)},
+    ],
+}
+
+# ---------------------------------------------------------------- (iii) (b) OR: P = A^2 − 5A (T4, the teachers' second review)
+# The ask comes before any row or column is named, written or lit on the figure: the student works the entry in row 1,
+# column 1 of A^2 on paper. An outsider squares the 5 (25); the other wrong tiles are row 1 with row 1 (35) and column 1
+# with column 1 (30). The working on the answer (the lit row and column, the side note) is the proof.
+s11 = {
+    "id": "s11", "title": "One entry of A²",
+    "say": [
+        S("OR wala part: P equal to A square minus 5 A.",
+          "ऑर वाला पार्ट: पी इक्वल टू, ए स्क्वेयर माइनस फ़ाइव ए।",
+          "The OR part: P = A^2 − 5A."),
+        S("A square yaani A into A: do matrices ka product.",
+          "ए स्क्वेयर यानी ए इनटू ए: दो मैट्रिसेज़ का प्रोडक्ट।",
+          "A^2 means A times A: the product of two matrices."),
+        S("Copy me nikalo: A square ki row 1, column 1 wali entry kitni hai?",
+          "कॉपी में निकालो: ए स्क्वेयर की रो वन, कॉलम वन वाली एंट्री कितनी है?",
+          "Work it out in your copy: what is the entry in row 1, column 1 of A^2?"),
+    ],
+    "board": [
+        {"at": 0, "type": "fig", "fig": "sq"},
+        {"at": 0.05, "type": "heading", "text": "(iii) (b)"},
+        {"at": 0.5, "type": "write", "color": "blue", "size": "sm", "text": "(to find : P = A^2 − 5A)"},
+        {"at": 1.45, "type": "write", "color": "blue", "text": SQ_SET},
+        {"at": "ans", "type": "show", "ids": ["rw1", "cl1"]},
+        {"at": "ans", "type": "write", "color": "blue", "size": "sm", "text": "(R_1 × C_1 : 5×5+3×2+1×1 = 25+6+1 = 32)"},
+    ],
+    "ask": {
+        "kind": "tiles", "device": "compute", "prompt": "Work out A^2, row 1, column 1, on paper. Tap its value (one of 4)", "xp": 10,
+        "options": [
+            {"v": "sq", "t": "25", "say": [
+                S("Ye sirf 5 ka square hai; matrix ka square entry by entry nahi hota, phir socho.",
+                  "ये सिर्फ़ फ़ाइव का स्क्वेयर है; मैट्रिक्स का स्क्वेयर एंट्री बाय एंट्री नहीं होता, फिर सोचो।",
+                  "This is just 5 squared; a matrix is not squared entry by entry; think again.")]},
+            {"v": "ok", "t": n(A2[0][0]), "ok": True, "say": [
+                S("Sahi!", "सही!", "Right!"),
+                S("Row 1 into column 1: 25 plus 6 plus 1, yaani 32.",
+                  "रो वन इनटू कॉलम वन: ट्वेंटी फ़ाइव प्लस सिक्स प्लस वन, यानी थर्टी टू।",
+                  "Row 1 into column 1: 25 + 6 + 1, that is 32.")]},
+            {"v": "rr", "t": "35", "say": [
+                S("Ye row 1 into row 1 ho gaya; doosre A se row nahi lete, phir socho.",
+                  "ये रो वन इनटू रो वन हो गया; दूसरे ए से रो नहीं लेते, फिर सोचो।",
+                  "That is row 1 times row 1; from the second A you do not take a row; think again.")]},
+            {"v": "cc", "t": "30", "say": [
+                S("Ye column 1 into column 1 hai; pehle A se column nahi lete, phir socho.",
+                  "ये कॉलम वन इनटू कॉलम वन है; पहले ए से कॉलम नहीं लेते, फिर सोचो।",
+                  "That is column 1 times column 1; from the first A you do not take a column; think again.")]},
+        ],
+        "hint": [
+            S("A into A: pehle A se kya lete ho, aur doosre A se kya?",
+              "ए इनटू ए: पहले ए से क्या लेते हो, और दूसरे ए से क्या?",
+              "A times A: what do you take from the first A, and what from the second?")],
+    },
+}
+
+s12 = {
+    "id": "s12", "title": "A², 5A and P",
+    "say": [
+        S("Baaki entries bhi isi tarah: har row into har column.",
+          "बाक़ी एंट्रीज़ भी इसी तरह: हर रो इनटू हर कॉलम।",
+          "The other entries the same way: each row into each column."),
+        S("Inko jodo: ye raha A square.",
+          "इनको जोड़ो: ये रहा ए स्क्वेयर।",
+          "Add them up: here is A^2."),
+        S("5 A me A ki har entry 5 se multiply hoti hai.",
+          "फ़ाइव ए में ए की हर एंट्री फ़ाइव से मल्टिप्लाई होती है।",
+          "In 5A, every entry of A is multiplied by 5."),
+        S("Ab A square se 5 A ki corresponding entries subtract karo.",
+          "अब ए स्क्वेयर से फ़ाइव ए की कॉरेस्पॉन्डिंग एंट्रीज़ सबट्रैक्ट करो।",
+          "Now subtract the corresponding entries of 5A from A^2."),
+        S("Ye raha P, aur yahi answer hai.",
+          "ये रहा पी, और यही आंसर है।",
+          "Here is P, and this is the answer."),
+    ],
+    "board": [
+        {"at": 0.45, "type": "write", "color": "blue", "indent": 1, "mark": "½", "text": SQ_SUMS},
+        {"at": 1.45, "type": "write", "color": "blue", "indent": 1, "mark": "½", "text": SQ_VAL},
+        {"at": 2.4, "type": "write", "color": "blue", "mark": "½", "text": SQ_5A},
+        {"at": 3.1, "type": "write", "color": "blue", "text": SQ_P},
+        {"at": 3.55, "type": "write", "color": "blue", "indent": 1, "text": SQ_DIFF},
+        {"at": 4.4, "type": "write", "color": "green", "indent": 1, "mark": "½", "text": SQ_ANS},
     ],
 }
 
@@ -479,7 +611,7 @@ words = [
     ["non-singular", "A square matrix whose determinant is not zero.", "Only such a matrix has an inverse; that is why the “Since …” line is written."],
 ]
 
-figures = {k: open(os.path.join(HERE, f"fig_{k}.svg"), encoding="utf-8").read().strip() for k in ("three", "expand", "minor", "adj")}
+figures = {k: open(os.path.join(HERE, f"fig_{k}.svg"), encoding="utf-8").read().strip() for k in ("three", "expand", "minor", "adj", "sq")}
 
 lesson = {
     "id": "c12-math-determinants-01",
@@ -507,6 +639,7 @@ lesson = {
         {"id": "cof", "title": "Nine cofactors", "part": "iiia", "scenes": [s06, s07, s08]},
         {"id": "adj", "title": "Cofactors to adj A", "part": "iiia", "scenes": [s09]},
         {"id": "inv", "title": "The inverse", "part": "iiia", "scenes": [s10]},
+        {"id": "sq", "title": "P = A² − 5A", "part": "iiib", "scenes": [s11, s12]},
     ],
     "remember": ["adj A: columns of cofactors become rows",
                  "{1/|A|}: the sign of |A| reaches every entry"],
@@ -517,10 +650,11 @@ lesson = {
 # the end card's Model answer is the teachers' whole answer, in order (as in the vectors lesson's final check): the marked
 # lines are there already; these unmarked lines of the copy are flagged "answer" so no step is missing from it
 ANSWER_LINES = ["Let the cost of one pen, one bag and one instrument box be ₹ x, ₹ y and ₹ z respectively.",
-                "According to the given information,", "5x+3y+z = 160", "2x+y+3z = 190", "x+2y+4z = 250",
+                "According to the given information,", "5x+3y+z = 160", "2x+y+3z = 190",
                 "In matrix form,", "that is, AX = B,", "where A = " + MA + ",", "X = " + MX + ", B = " + MB,
-                "= −10−15+3", "Since |A| = −22 ≠ 0, A^{−1} exists.", "Cofactors of the elements of A:"] + \
-               [cof_line(i, j) for i in range(3) for j in range(3)] + ["= −{1/22} " + mat(ADJ)]
+                "= −10−15+3", "Cofactors of the elements of A:"] + \
+               [cof_line(i, j) for i in range(3) for j in range(3)] + ["∴ A^{−1} = {1/|A|} adj A", "= −{1/22} " + mat(ADJ),
+                SQ_SET, SQ_P, SQ_DIFF]
 _found = set()
 for sec in lesson["sections"]:
     for sc in sec["scenes"]:
@@ -529,9 +663,23 @@ for sec in lesson["sections"]:
                 it["answer"] = True; _found.add(it["text"])
 assert _found == set(ANSWER_LINES), set(ANSWER_LINES) - _found
 
+MV = {"½": F(1, 2), "1": F(1)}
+_pm = {}
+for sec in lesson["sections"]:
+    for sc in sec["scenes"]:
+        for it in sc["board"]:
+            if it.get("mark"):
+                assert it["mark"] in MV, it; _pm[sec.get("part")] = _pm.get(sec.get("part"), 0) + MV[it["mark"]]
+assert _pm == {p["key"]: F(p["marks"]) for p in parts}, _pm
+assert sum(F(p["marks"]) for p in parts if not p.get("alt")) == lesson["marks"]
+print("marks by part:", {k: str(v) for k, v in _pm.items()})
+
 with open(os.path.join(HERE, "lesson.json"), "w", encoding="utf-8") as f:
     json.dump(lesson, f, ensure_ascii=False, indent=1)
 okl = lambda a: a.get("ok_say") or next((o["say"] for o in a.get("options", []) if o.get("ok")), [])
 main = sum(len(s["hi"].split()) for s in intro + end["say"]) + sum(
-    len(s["hi"].split()) for sec in lesson["sections"] for sc in sec["scenes"] for s in sc["say"] + okl(sc.get("ask") or {}))
+    len(s["hi"].split()) for sec in lesson["sections"] if sec.get("part") != "iiib" for sc in sec["scenes"] for s in sc["say"] + okl(sc.get("ask") or {}))
+alt = sum(len(s["hi"].split()) for s in parts[-1]["say"]) + sum(
+    len(s["hi"].split()) for sec in lesson["sections"] if sec.get("part") == "iiib" for sc in sec["scenes"] for s in sc["say"] + okl(sc.get("ask") or {}))
+print(f"(iii) (b) alone: {alt} words, about {alt / 2.6:.0f} s (limit 120 s for 2 marks)")
 print(f"wrote lesson.json · main path {main} words, about {main / 2.6:.0f} s at 2.6 words a second (limit 210 s)")

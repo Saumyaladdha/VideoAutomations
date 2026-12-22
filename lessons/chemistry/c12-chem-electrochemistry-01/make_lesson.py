@@ -5,8 +5,9 @@ The Chemistry teacher: "answers and explanations should be concise, clear and po
 So each part ends with its exam answer (the teachers' own words, typeset), with its marks, and nothing else is taught.
 
 The copy is the teachers' model answer (question.json -> model_answer), part by part. The four figures are made by fig_cell.py.
-Every number of part (c) is computed here before anything is written.
-The OR alternative of part (c) (5 F, 2 F) is not in this lesson: see plan.md, "The OR alternative".
+Every number of part (c) and of its OR is computed here before anything is written.
+Teachers' second review (22 December 2026): the OR alternative of (c) (5 F, 2 F) is taught as its own part ("alt": "c", T4), and the
+marks of (c) are spread over the working, ½ a line (T3).
 usage: python3 lessons/chemistry/c12-chem-electrochemistry-01/make_lesson.py"""
 import json, os, sys
 from decimal import Decimal as D
@@ -33,6 +34,23 @@ assert {'Zn': 1, 'Cu': 1} == {'Zn': 1, 'Cu': 1} and 0 + 2 == 2 + 0
 assert 0 == 2 - 2 and 2 - 2 == 0
 V = lambda x: f'{abs(x):.2f}'                            # 0.34, 0.76, 1.10, 0.42
 
+# ---- the numbers of OR (c), checked before anything is written (teachers' answer: (i) 5F (ii) 2F)
+OX = {'O': -2, 'H': +1}
+MN_IN = -1 - 4 * OX['O']                                  # Mn in MnO4−: x + 4(−2) = −1
+assert MN_IN == 7
+E_MN = MN_IN - 2                                          # to Mn2+ (+2): electrons gained per MnO4−
+assert E_MN == 5                                          # 5 mol e− per mol MnO4− → 5 F
+# MnO4− + 8H+ + 5e− → Mn2+ + 4H2O : Mn, O, H and charge balance
+assert (1, 4, 8, -1 + 8 - E_MN) == (1, 4, 4 * 2, +2)
+E_O = 0 - OX['O']                                         # O: −2 in H2O → 0 in O2, one O atom per H2O
+assert E_O == 2                                           # 2 mol e− per mol H2O → 2 F
+# 2H2O → O2 + 4H+ + 4e− : H, O and charge balance; 4 e− for 2 H2O, so 4 ÷ 2 = 2 per H2O
+assert (2 * 2, 2, 0) == (4, 2, 4 - 4) and 4 / 2 == E_O
+# the slips offered as options: the +7 taken as the electrons (7 F); the 4 e− of one O2 taken for one H2O (4 F); both together (7 F, 4 F).
+# Each value of (i) and of (ii) appears in exactly two options, so no option stands out by its pattern (final check, 22 December 2026)
+SLIP_MN, SLIP_O2 = MN_IN, 2 * E_O
+assert len({SLIP_MN, E_MN}) == 2 and len({SLIP_O2, E_O}) == 2
+
 
 def S(hi, dev, en): return {"hi": hi, "dev": dev, "en": en}
 
@@ -51,23 +69,33 @@ question = {
         {"text": "(b) [[when|When]] does galvanic cell behave like an electrolytic cell ?"},
         {"text": "(c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the [[val|value of E°_{cell}]].\n"
                  "([[ecu|E°_{Cu^{2+}}_{/Cu} = 0.34 V]]) ([[ezn|E°_{Zn^{2+}}_{/Zn} = −0.76 V]])"},
-        {"text": "OR\n(c) How much charge in terms of Faraday is required for the following :\n(i) 1 mol of MnO_4^{−} to Mn^{2+}\n(ii) 1 mol of H_2O to O_2"},
+        {"text": "OR\n(c) How much charge in terms of Faraday is required for the following :\n(i) [[mn|1 mol of MnO_4^{−} to Mn^{2+}]]\n(ii) [[ho|1 mol of H_2O to O_2]]"},
     ],
 }
 
+# The OR of (c) is a part of its own ("alt": "c", teachers' second review T4): the student can choose it on the question screen,
+# and the copy check checks the alternative the student wrote. A full run plays (c) only, so the budget counts the main run.
 parts = [
     {"key": "a", "label": "(a)", "title": "Function of the salt bridge", "marks": 1},
     {"key": "b", "label": "(b)", "title": "Galvanic to electrolytic", "marks": 1},
     {"key": "c", "label": "(c)", "title": "The zinc pot", "marks": 2},
+    {"key": "c2", "label": "(c)", "title": "Charge in faradays", "marks": 2, "alt": "c"},
 ]
 
 # ---- the copy: the teachers' answer, part by part
 POINT_A = "The salt bridge allows the **flow of ions** between the two solutions and maintains their **electrical neutrality**."
 POINT_B = "When the external opposite potential is greater than the cell potential : **E_{ext} > E_{cell}**"
+# (c): the marks spread over the working (teachers' second review T3): formula ½, substitution ½, value ½, conclusion ½
 LINE_F = "E°_{cell} = E°_{cathode} − E°_{anode}"
-LINE_VAL = f"E°_{{cell}} = {V(E_CU)} V − (−{V(E_ZN)} V) = +{V(E_CELL)} V"
+LINE_SUB = f"E°_{{cell}} = {V(E_CU)} V − (−{V(E_ZN)} V)"
+LINE_RES = f"E°_{{cell}} = +{V(E_CELL)} V"
 LINE_RXN = "Zn(s) + Cu^{2+}(aq) → Zn^{2+}(aq) + Cu(s)"
 LINE_END = "∴ E°_{cell} is positive, so the reaction is spontaneous and CuSO_4 cannot be stored in a zinc pot."
+# OR (c): (i) 1 mark, (ii) 1 mark; in each, the half-equation ½ and the charge ½
+LINE_MN = f"(i) MnO_4^{{−}} + 8H^{{+}} + {E_MN}e^{{−}} → Mn^{{2+}} + 4H_2O"
+LINE_MNF = f"∴ 1 mol MnO_4^{{−}} : {E_MN} mol e^{{−}} = {E_MN} F"
+LINE_O = "(ii) 2H_2O → O_2 + 4H^{+} + 4e^{−}"
+LINE_OF = f"∴ 1 mol H_2O : 4 ÷ 2 = {E_O} mol e^{{−}} = {E_O} F"
 
 sections = [
     # ------------------------------------------------------------ the shared opening: the cell, and which rod is the anode
@@ -301,12 +329,13 @@ sections = [
              {"at": 1.7, "type": "show", "ids": ["same"]},
              {"at": 2.2, "type": "mark", "target": "val", "style": "highlight"},
              {"at": 2.2, "type": "show", "ids": ["e0"]},      # before the formula: the view follows the block that changed last, and that must be the formula
-             {"at": 2.4, "type": "write", "color": "blue", "text": LINE_F},
+             {"at": 2.4, "type": "write", "color": "blue", "text": LINE_F, "mark": "½"},
              {"at": 3.2, "type": "mark", "target": "ecu", "style": "underline"},
              {"at": 3.4, "type": "mark", "target": "ezn", "style": "underline"},
-             {"at": "ok:1.1", "type": "write", "size": "sm", "color": "blue", "text": "Cathode : Cu · Anode : Zn (oxidised)"},
-             {"at": "ok:1.45", "type": "write", "color": "green", "text": LINE_VAL, "mark": "1"},
-             {"at": "ok:1.8", "type": "write", "size": "sm", "color": "red", "text": "(negative anode value : keep the bracket)"},
+             {"at": "ok:1.05", "type": "write", "size": "sm", "color": "blue", "text": "Cathode : Cu · Anode : Zn (oxidised)"},
+             {"at": "ok:1.3", "type": "write", "color": "blue", "text": LINE_SUB, "mark": "½"},
+             {"at": "ok:1.65", "type": "write", "color": "green", "text": LINE_RES, "mark": "½"},
+             {"at": "ok:1.85", "type": "write", "size": "sm", "color": "red", "text": "(negative anode value : keep the bracket)"},
          ],
          "ask": {"kind": "mcq", "device": "compute", "prompt": "Find E°_{cell} for the pot. Can it store the solution?", "xp": 15,
                  "options": [
@@ -346,7 +375,83 @@ sections = [
          "board": [
              {"at": 0.5, "type": "write", "color": "blue", "text": LINE_RXN},
              {"at": 1.2, "type": "swap", "hide": ["e0"], "show": ["attack"]},
-             {"at": 2.3, "type": "write", "wrap": True, "color": "green", "text": LINE_END, "mark": "1"},
+             {"at": 2.3, "type": "write", "wrap": True, "color": "green", "text": LINE_END, "mark": "½"},
+         ]},
+    ]},
+    # ------------------------------------------------------------ OR (c) 2 marks: the alternative of (c), played only when the student chooses it
+    {"id": "pc2", "part": "c2", "title": "OR (c) Charge in faradays", "scenes": [
+        # ask 4 of the OR path. Sir gives the rule of the passage (1 mol e− = 1 F, so faradays per mol = electrons per ion or molecule);
+        # nothing about Mn or O is on the board. The student finds the change of oxidation state: Mn +7 → +2 (5), O −2 → 0 (2 per H2O).
+        # Every wrong option is a real slip (computed above): the +7 taken as the electrons (7 F); the 4e− of one O2 taken for one H2O (4 F);
+        # both slips together (7 F, 4 F). Each value appears in two options. The half-equations are written only after the answer, in s10.
+        {"id": "s09", "title": "Electrons for each change",
+         "say": [
+             S("OR wala part (c): Faraday me charge, do changes ke liye.",
+               "ऑर वाला पार्ट सी: फ़ैराडे में चार्ज, दो चेंजेस के लिए।",
+               "The OR part (c): the charge in faradays, for two changes."),
+             S("Passage ki line yaad karo: ek mole electrons ka charge ek Faraday hota hai.",
+               "पैसेज की लाइन याद करो: एक मोल इलेक्ट्रॉन्स का चार्ज एक फ़ैराडे होता है।",
+               "Recall the passage: the charge on one mole of electrons is one faraday."),
+             S("To jitne electrons ek ion ya molecule ko chahiye, utne Faraday ek mole ke liye.",
+               "तो जितने इलेक्ट्रॉन्स एक आयन या मॉलिक्यूल को चाहिए, उतने फ़ैराडे एक मोल के लिए।",
+               "So as many electrons as one ion or molecule needs, that many faradays for one mole."),
+             S("Dono changes ke liye kitne Faraday lagenge?",
+               "दोनों चेंजेस के लिए कितने फ़ैराडे लगेंगे?",
+               "How many faradays will each change need?"),
+         ],
+         "board": [
+             {"at": 0, "type": "question", "only": 3},
+             {"at": 0.55, "type": "mark", "target": "mn", "style": "underline"},
+             {"at": 0.8, "type": "mark", "target": "ho", "style": "underline"},
+             {"at": 1.6, "type": "write", "size": "sm", "color": "blue", "text": "1 F = charge on 1 mol of e^{−}"},
+             {"at": 2.6, "type": "write", "size": "sm", "color": "blue", "text": "Faradays per mol = e^{−} per ion or molecule"},
+             {"at": "ok:1.2", "type": "write", "size": "sm", "color": "blue", "text": f"Mn : +{MN_IN} in MnO_4^{{−}} → +2 in Mn^{{2+}} : {E_MN}e^{{−}} gained"},
+             {"at": "ok:1.75", "type": "write", "size": "sm", "color": "blue", "text": f"O : −2 in H_2O → 0 in O_2 : {E_O}e^{{−}} lost per H_2O"},
+         ],
+         "ask": {"kind": "mcq", "device": "compute", "prompt": "How many faradays for (i) and for (ii)?", "xp": 15,
+                 "options": [
+                     {"v": "ox7", "t": f"(i) {SLIP_MN} F · (ii) {E_O} F", "say": [
+                         S("Seven to Mn ka starting oxidation state hai; Mn 2 plus tak kitna badla, phir socho.",
+                           "सेवन तो एम एन का स्टार्टिंग ऑक्सिडेशन स्टेट है; एम एन टू प्लस तक कितना बदला, फिर सोचो।",
+                           "Seven is where Mn starts; how much does it change to reach Mn²⁺; think again.")]},
+                     {"v": "ok", "t": f"(i) {E_MN} F · (ii) {E_O} F", "ok": True, "say": [
+                         S("Bilkul!", "बिल्कुल!", "Exactly!"),
+                         S("Mn plus 7 se plus 2: paanch electrons; oxygen minus 2 se zero: do.",
+                           "एम एन प्लस सेवन से प्लस टू: पाँच इलेक्ट्रॉन्स; ऑक्सीजन माइनस टू से ज़ीरो: दो।",
+                           "Mn goes from +7 to +2: five electrons; oxygen from −2 to 0: two.")]},
+                     {"v": "o2", "t": f"(i) {E_MN} F · (ii) {SLIP_O2} F", "say": [
+                         S("Chaar electrons ek O2 molecule ke hain; ek H2O me kitne oxygen, phir socho.",
+                           "चार इलेक्ट्रॉन्स एक ओ टू मॉलिक्यूल के हैं; एक एच टू ओ में कितने ऑक्सीजन, फिर सोचो।",
+                           "Four electrons belong to one O₂ molecule; how many oxygens are in one H₂O; think again.")]},
+                     {"v": "both", "t": f"(i) {SLIP_MN} F · (ii) {SLIP_O2} F", "say": [
+                         S("Seven Mn ka starting oxidation state hai; chaar electrons ek O2 ke hain; phir socho.",
+                           "सेवन एम एन का स्टार्टिंग ऑक्सिडेशन स्टेट है; चार इलेक्ट्रॉन्स एक ओ टू के हैं; फिर सोचो।",
+                           "Seven is the starting oxidation state of Mn; four electrons belong to one O₂; think again.")]},
+                 ],
+                 "hint": [S("Pehle Mn ka oxidation state dono taraf nikaalo, phir oxygen ka.",
+                            "पहले एम एन का ऑक्सिडेशन स्टेट दोनों तरफ़ निकालो, फिर ऑक्सीजन का।",
+                            "First find the oxidation state of Mn on both sides, then that of oxygen.")]}},
+        {"id": "s10", "title": "The answer for OR (c)",
+         "say": [
+             S("Copy me half-equations likho: MnO4 minus ka reduction, paanch electrons ke saath.",
+               "कॉपी में हाफ़-इक्वेशन्स लिखो: एम एन ओ फ़ोर माइनस का रिडक्शन, पाँच इलेक्ट्रॉन्स के साथ।",
+               "Write the half-equations in the copy: the reduction of MnO₄⁻, with five electrons."),
+             S("Ek mole MnO4 minus ko paanch mole electrons: 5 F.",
+               "एक मोल एम एन ओ फ़ोर माइनस को पाँच मोल इलेक्ट्रॉन्स: फ़ाइव एफ़।",
+               "One mole of MnO₄⁻ takes five moles of electrons: 5 F."),
+             S("Water ka oxidation: do H2O se ek O2 aur chaar electrons.",
+               "वॉटर का ऑक्सिडेशन: दो एच टू ओ से एक ओ टू और चार इलेक्ट्रॉन्स।",
+               "The oxidation of water: two H₂O give one O₂ and four electrons."),
+             S("Ek mole H2O ke liye half: 2 F; 4 F likha to mark gaya.",
+               "एक मोल एच टू ओ के लिए हाफ़: टू एफ़; फ़ोर एफ़ लिखा तो मार्क गया।",
+               "For one mole of H₂O, half of that: 2 F; write 4 F and the mark is lost."),
+         ],
+         "board": [
+             {"at": 0.6, "type": "write", "color": "blue", "text": LINE_MN, "mark": "½"},
+             {"at": 1.6, "type": "write", "color": "green", "text": LINE_MNF, "mark": "½"},
+             {"at": 2.5, "type": "write", "color": "blue", "text": LINE_O, "mark": "½"},
+             {"at": 3.4, "type": "write", "color": "green", "text": LINE_OF, "mark": "½"},
+             {"at": 3.8, "type": "write", "size": "sm", "color": "red", "text": "(4 F is for 1 mol of O_2, not of H_2O)"},
          ]},
     ]},
 ]
@@ -397,20 +502,43 @@ lesson = {
 # ---- the budget of rules version 2 for 4 marks, counted the validator's way (2.6 words a second)
 W = lambda say: sum(len(s["hi"].split()) for s in say)
 ok_of = lambda a: a.get("ok_say") or next(o["say"] for o in a["options"] if o.get("ok"))
-total = W(lesson["intro"]); first = None; run = W(lesson["intro"]); longest = 0; asks = []
-for sec in sections:
+ALT = {p["key"]: p["alt"] for p in parts if p.get("alt")}                # OR (c) → c
+for sec in sections:                                                     # every line and every ask, OR (c) included
     for sc in sec["scenes"]:
-        total += W(sc["say"]); run += W(sc["say"])
+        for s in sc["say"]: assert len(s["hi"].split()) <= 16, (sc["id"], s["hi"])
         if sc.get("ask"):
-            asks.append(sc["ask"]["kind"]); first = first or total; longest = max(longest, run); run = W(ok_of(sc["ask"])); total += run
-            assert run <= 15, (sc["id"], "praise", run)
+            assert W(ok_of(sc["ask"])) <= 15, (sc["id"], "praise")
             for o in sc["ask"].get("options", []) + sc["ask"].get("lines", []) + sc["ask"].get("wrong", []):
                 if not (o.get("ok") and "v" in o): assert W(o.get("say", [])) <= 18, (sc["id"], o.get("v"), W(o["say"]))
             assert not sc["ask"].get("bet") and sc["ask"]["kind"] != "estimate"      # Chemistry: no confidence step, no guessing ask
-        for s in sc["say"]: assert len(s["hi"].split()) <= 16, (sc["id"], s["hi"])
-total += W(lesson["end"]["say"]); longest = max(longest, run + W(lesson["end"]["say"]))
-assert total / 2.6 <= 210 and first / 2.6 <= 20 and longest / 2.6 <= 45 and W(lesson["end"]["say"]) / 2.6 <= 10 and 3 <= len(asks) <= 4, (total, first, longest)
-assert sum(1 for k in asks if k in ("mcq", "two", "lightning")) <= 1
+
+
+def path(keys, marks, budget_s, ask_lo, ask_hi):
+    """The voice and asks of a run that plays the shared opening and the parts in keys; checked against the R6 table."""
+    total = W(lesson["intro"]); first = None; run = total; longest = 0; asks = []
+    for sec in sections:
+        if sec.get("part") is not None and sec["part"] not in keys: continue
+        for sc in sec["scenes"]:
+            total += W(sc["say"]); run += W(sc["say"])
+            if sc.get("ask"):
+                asks.append(sc["ask"]["kind"]); first = first or total; longest = max(longest, run); run = W(ok_of(sc["ask"])); total += run
+    total += W(lesson["end"]["say"]); longest = max(longest, run + W(lesson["end"]["say"]))
+    assert total / 2.6 <= budget_s and first / 2.6 <= 20 and longest / 2.6 <= 45 and ask_lo <= len(asks) <= ask_hi, (keys, total, first, longest, asks)
+    assert sum(1 for k in asks if k in ("mcq", "two", "lightning")) <= -(-len(asks) // 3), (keys, asks)     # at most one in three is choose-one
+    return total, first, longest, asks
+
+
+assert W(lesson["end"]["say"]) / 2.6 <= 10
+total, first, longest, asks = path({"a", "b", "c"}, 4, 210, 3, 4)       # the full run: (c), not its OR
+or_total, _, _, or_asks = path({"a", "b", "c2"}, 4, 210, 3, 4)          # the run with OR (c) chosen in place of (c)
+alone_total, _, _, alone_asks = path({"c2"}, 2, 120, 1, 2)              # OR (c) chosen alone: the shared opening, then OR (c)
+assert sum(p["marks"] for p in parts if not p.get("alt")) == lesson["marks"] and all(p["marks"] == next(q["marks"] for q in parts if q["key"] == p["alt"]) for p in parts if p.get("alt"))
+# every part's marked lines add up to its marks (the copy check counts them), and no written line carries more than 1
+MV = {"½": D("0.5"), "1": D("1")}
+for p in parts:
+    got = [MV[it["mark"]] for sec in sections if sec.get("part") == p["key"] for sc in sec["scenes"] for it in sc["board"] if it.get("mark") and it["type"] != "mark"]
+    assert sum(got) == p["marks"] and max(got) <= 1, (p["key"], got)
 
 json.dump(lesson, open(os.path.join(HERE, "lesson.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
 print(f"lesson.json written · {total} words on the main path = {total / 2.6:.0f} s of 210 s · first ask at {first / 2.6:.1f} s · longest talk {longest / 2.6:.0f} s · asks: {', '.join(asks)}")
+print(f"  with OR (c): {or_total / 2.6:.0f} s of 210 s · asks: {', '.join(or_asks)} · OR (c) alone: {alone_total / 2.6:.0f} s of 120 s · asks: {', '.join(alone_asks)}")

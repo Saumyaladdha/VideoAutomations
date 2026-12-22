@@ -5,10 +5,10 @@
   "marks": 4.0,
   "row": 4,
   "max_s": 210,
-  "voice_s": 137,
-  "voice_est_s": 130,
-  "recorded": 31,
-  "clips": 31,
+  "voice_s": 141,
+  "voice_est_s": 134,
+  "recorded": 39,
+  "clips": 39,
   "asks": 4,
   "asks_allowed": [
    3,
@@ -17,22 +17,27 @@
   "first_ask_s": 19,
   "longest_talk_s": 43,
   "choose_one": 2,
-  "alt_parts": []
+  "alt_parts": [
+   "iiib"
+  ]
  },
  "errors": [],
  "warnings": [
-  "scene s06 board[6]: \"A11 = +(1×4−3×2) = +(4−6) = −2\": three or more \"=\" on one line: one operation per line",
-  "scene s06 board[8]: \"A12 = −(2×4−3×1) = −(8−3) = −5\": three or more \"=\" on one line: one operation per line",
-  "scene s06 board[10]: \"A13 = +(2×2−1×1) = +(4−1) = 3\": three or more \"=\" on one line: one operation per line",
-  "scene s07 board[1]: \"A21 = −(3×4−1×2) = −(12−2) = −\": three or more \"=\" on one line: one operation per line",
-  "scene s07 board[3]: \"A22 = +(5×4−1×1) = +(20−1) = 1\": three or more \"=\" on one line: one operation per line",
-  "scene s07 board[6]: \"A23 = −(5×2−3×1) = −(10−3) = −\": three or more \"=\" on one line: one operation per line",
-  "scene s08 board[2]: \"A31 = +(3×3−1×1) = +(9−1) = 8\": three or more \"=\" on one line: one operation per line",
-  "scene s08 board[4]: \"A32 = −(5×3−1×2) = −(15−2) = −\": three or more \"=\" on one line: one operation per line",
-  "scene s08 board[6]: \"A33 = +(5×1−3×2) = +(5−6) = −1\": three or more \"=\" on one line: one operation per line",
+  "scene s06 board[6]: \"(A11 = +(1×4−3×2) = +(4−6) = −\": three or more \"=\" on one line: one operation per line",
+  "scene s06 board[8]: \"(A12 = −(2×4−3×1) = −(8−3) = −\": three or more \"=\" on one line: one operation per line",
+  "scene s06 board[10]: \"(A13 = +(2×2−1×1) = +(4−1) = 3\": three or more \"=\" on one line: one operation per line",
+  "scene s07 board[1]: \"(A21 = −(3×4−1×2) = −(12−2) = \": three or more \"=\" on one line: one operation per line",
+  "scene s07 board[3]: \"(A22 = +(5×4−1×1) = +(20−1) = \": three or more \"=\" on one line: one operation per line",
+  "scene s07 board[6]: \"(A23 = −(5×2−3×1) = −(10−3) = \": three or more \"=\" on one line: one operation per line",
+  "scene s08 board[2]: \"(A31 = +(3×3−1×1) = +(9−1) = 8\": three or more \"=\" on one line: one operation per line",
+  "scene s08 board[4]: \"(A32 = −(5×3−1×2) = −(15−2) = \": three or more \"=\" on one line: one operation per line",
+  "scene s08 board[6]: \"(A33 = +(5×1−3×2) = +(5−6) = −\": three or more \"=\" on one line: one operation per line",
+  "scene s11 board[2]: \"(to find : P = A2 − 5A)\": leave a space between a number and its unit (30 cm, 6 V)",
+  "scene s12 board[2]: \"5A = [25 15 5]\": leave a space between a number and its unit (30 cm, 6 V)",
+  "scene s12 board[3]: \"∴ P = A2−5A\": leave a space between a number and its unit (30 cm, 6 V)",
   "rules 2: part (i): C8 11 lines on the copy for 1 mark: an exam answer is about two lines a mark (R10)",
   "rules 2: part (ii): C8 7 lines on the copy for 1 mark: an exam answer is about two lines a mark (R10)",
-  "rules 2: part (iii) (a): C8 19 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)"
+  "rules 2: part (iii) (a): C8 20 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
   [
@@ -50,9 +55,13 @@
   [
    "s09",
    "mcq"
+  ],
+  [
+   "s11",
+   "tiles"
   ]
  ],
- "pattern": "T A:cell T A:mcq T T A:tiles T A:mcq T",
- "speech_minutes": 3.7,
- "clips": 31
+ "pattern": "T A:cell T A:mcq T T A:tiles T A:mcq T A:tiles T",
+ "speech_minutes": 4.9,
+ "clips": 39
 }

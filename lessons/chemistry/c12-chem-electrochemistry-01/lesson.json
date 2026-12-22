@@ -35,7 +35,7 @@
     "text": "(c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the [[val|value of E°_{cell}]].\n([[ecu|E°_{Cu^{2+}}_{/Cu} = 0.34 V]]) ([[ezn|E°_{Zn^{2+}}_{/Zn} = −0.76 V]])"
    },
    {
-    "text": "OR\n(c) How much charge in terms of Faraday is required for the following :\n(i) 1 mol of MnO_4^{−} to Mn^{2+}\n(ii) 1 mol of H_2O to O_2"
+    "text": "OR\n(c) How much charge in terms of Faraday is required for the following :\n(i) [[mn|1 mol of MnO_4^{−} to Mn^{2+}]]\n(ii) [[ho|1 mol of H_2O to O_2]]"
    }
   ]
  },
@@ -68,6 +68,13 @@
    "label": "(c)",
    "title": "The zinc pot",
    "marks": 2
+  },
+  {
+   "key": "c2",
+   "label": "(c)",
+   "title": "Charge in faradays",
+   "marks": 2,
+   "alt": "c"
   }
  ],
  "figures": {
@@ -778,7 +785,8 @@
        "at": 2.4,
        "type": "write",
        "color": "blue",
-       "text": "E°_{cell} = E°_{cathode} − E°_{anode}"
+       "text": "E°_{cell} = E°_{cathode} − E°_{anode}",
+       "mark": "½"
       },
       {
        "at": 3.2,
@@ -793,21 +801,28 @@
        "style": "underline"
       },
       {
-       "at": "ok:1.1",
+       "at": "ok:1.05",
        "type": "write",
        "size": "sm",
        "color": "blue",
        "text": "Cathode : Cu · Anode : Zn (oxidised)"
       },
       {
-       "at": "ok:1.45",
+       "at": "ok:1.3",
        "type": "write",
-       "color": "green",
-       "text": "E°_{cell} = 0.34 V − (−0.76 V) = +1.10 V",
-       "mark": "1"
+       "color": "blue",
+       "text": "E°_{cell} = 0.34 V − (−0.76 V)",
+       "mark": "½"
       },
       {
-       "at": "ok:1.8",
+       "at": "ok:1.65",
+       "type": "write",
+       "color": "green",
+       "text": "E°_{cell} = +1.10 V",
+       "mark": "½"
+      },
+      {
+       "at": "ok:1.85",
        "type": "write",
        "size": "sm",
        "color": "red",
@@ -923,7 +938,215 @@
        "wrap": true,
        "color": "green",
        "text": "∴ E°_{cell} is positive, so the reaction is spontaneous and CuSO_4 cannot be stored in a zinc pot.",
-       "mark": "1"
+       "mark": "½"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pc2",
+   "part": "c2",
+   "title": "OR (c) Charge in faradays",
+   "scenes": [
+    {
+     "id": "s09",
+     "title": "Electrons for each change",
+     "say": [
+      {
+       "hi": "OR wala part (c): Faraday me charge, do changes ke liye.",
+       "dev": "ऑर वाला पार्ट सी: फ़ैराडे में चार्ज, दो चेंजेस के लिए।",
+       "en": "The OR part (c): the charge in faradays, for two changes."
+      },
+      {
+       "hi": "Passage ki line yaad karo: ek mole electrons ka charge ek Faraday hota hai.",
+       "dev": "पैसेज की लाइन याद करो: एक मोल इलेक्ट्रॉन्स का चार्ज एक फ़ैराडे होता है।",
+       "en": "Recall the passage: the charge on one mole of electrons is one faraday."
+      },
+      {
+       "hi": "To jitne electrons ek ion ya molecule ko chahiye, utne Faraday ek mole ke liye.",
+       "dev": "तो जितने इलेक्ट्रॉन्स एक आयन या मॉलिक्यूल को चाहिए, उतने फ़ैराडे एक मोल के लिए।",
+       "en": "So as many electrons as one ion or molecule needs, that many faradays for one mole."
+      },
+      {
+       "hi": "Dono changes ke liye kitne Faraday lagenge?",
+       "dev": "दोनों चेंजेस के लिए कितने फ़ैराडे लगेंगे?",
+       "en": "How many faradays will each change need?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question",
+       "only": 3
+      },
+      {
+       "at": 0.55,
+       "type": "mark",
+       "target": "mn",
+       "style": "underline"
+      },
+      {
+       "at": 0.8,
+       "type": "mark",
+       "target": "ho",
+       "style": "underline"
+      },
+      {
+       "at": 1.6,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "1 F = charge on 1 mol of e^{−}"
+      },
+      {
+       "at": 2.6,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "Faradays per mol = e^{−} per ion or molecule"
+      },
+      {
+       "at": "ok:1.2",
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "Mn : +7 in MnO_4^{−} → +2 in Mn^{2+} : 5e^{−} gained"
+      },
+      {
+       "at": "ok:1.75",
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "O : −2 in H_2O → 0 in O_2 : 2e^{−} lost per H_2O"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "compute",
+      "prompt": "How many faradays for (i) and for (ii)?",
+      "xp": 15,
+      "options": [
+       {
+        "v": "ox7",
+        "t": "(i) 7 F · (ii) 2 F",
+        "say": [
+         {
+          "hi": "Seven to Mn ka starting oxidation state hai; Mn 2 plus tak kitna badla, phir socho.",
+          "dev": "सेवन तो एम एन का स्टार्टिंग ऑक्सिडेशन स्टेट है; एम एन टू प्लस तक कितना बदला, फिर सोचो।",
+          "en": "Seven is where Mn starts; how much does it change to reach Mn²⁺; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "(i) 5 F · (ii) 2 F",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
+         },
+         {
+          "hi": "Mn plus 7 se plus 2: paanch electrons; oxygen minus 2 se zero: do.",
+          "dev": "एम एन प्लस सेवन से प्लस टू: पाँच इलेक्ट्रॉन्स; ऑक्सीजन माइनस टू से ज़ीरो: दो।",
+          "en": "Mn goes from +7 to +2: five electrons; oxygen from −2 to 0: two."
+         }
+        ]
+       },
+       {
+        "v": "o2",
+        "t": "(i) 5 F · (ii) 4 F",
+        "say": [
+         {
+          "hi": "Chaar electrons ek O2 molecule ke hain; ek H2O me kitne oxygen, phir socho.",
+          "dev": "चार इलेक्ट्रॉन्स एक ओ टू मॉलिक्यूल के हैं; एक एच टू ओ में कितने ऑक्सीजन, फिर सोचो।",
+          "en": "Four electrons belong to one O₂ molecule; how many oxygens are in one H₂O; think again."
+         }
+        ]
+       },
+       {
+        "v": "both",
+        "t": "(i) 7 F · (ii) 4 F",
+        "say": [
+         {
+          "hi": "Seven Mn ka starting oxidation state hai; chaar electrons ek O2 ke hain; phir socho.",
+          "dev": "सेवन एम एन का स्टार्टिंग ऑक्सिडेशन स्टेट है; चार इलेक्ट्रॉन्स एक ओ टू के हैं; फिर सोचो।",
+          "en": "Seven is the starting oxidation state of Mn; four electrons belong to one O₂; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Pehle Mn ka oxidation state dono taraf nikaalo, phir oxygen ka.",
+        "dev": "पहले एम एन का ऑक्सिडेशन स्टेट दोनों तरफ़ निकालो, फिर ऑक्सीजन का।",
+        "en": "First find the oxidation state of Mn on both sides, then that of oxygen."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s10",
+     "title": "The answer for OR (c)",
+     "say": [
+      {
+       "hi": "Copy me half-equations likho: MnO4 minus ka reduction, paanch electrons ke saath.",
+       "dev": "कॉपी में हाफ़-इक्वेशन्स लिखो: एम एन ओ फ़ोर माइनस का रिडक्शन, पाँच इलेक्ट्रॉन्स के साथ।",
+       "en": "Write the half-equations in the copy: the reduction of MnO₄⁻, with five electrons."
+      },
+      {
+       "hi": "Ek mole MnO4 minus ko paanch mole electrons: 5 F.",
+       "dev": "एक मोल एम एन ओ फ़ोर माइनस को पाँच मोल इलेक्ट्रॉन्स: फ़ाइव एफ़।",
+       "en": "One mole of MnO₄⁻ takes five moles of electrons: 5 F."
+      },
+      {
+       "hi": "Water ka oxidation: do H2O se ek O2 aur chaar electrons.",
+       "dev": "वॉटर का ऑक्सिडेशन: दो एच टू ओ से एक ओ टू और चार इलेक्ट्रॉन्स।",
+       "en": "The oxidation of water: two H₂O give one O₂ and four electrons."
+      },
+      {
+       "hi": "Ek mole H2O ke liye half: 2 F; 4 F likha to mark gaya.",
+       "dev": "एक मोल एच टू ओ के लिए हाफ़: टू एफ़; फ़ोर एफ़ लिखा तो मार्क गया।",
+       "en": "For one mole of H₂O, half of that: 2 F; write 4 F and the mark is lost."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.6,
+       "type": "write",
+       "color": "blue",
+       "text": "(i) MnO_4^{−} + 8H^{+} + 5e^{−} → Mn^{2+} + 4H_2O",
+       "mark": "½"
+      },
+      {
+       "at": 1.6,
+       "type": "write",
+       "color": "green",
+       "text": "∴ 1 mol MnO_4^{−} : 5 mol e^{−} = 5 F",
+       "mark": "½"
+      },
+      {
+       "at": 2.5,
+       "type": "write",
+       "color": "blue",
+       "text": "(ii) 2H_2O → O_2 + 4H^{+} + 4e^{−}",
+       "mark": "½"
+      },
+      {
+       "at": 3.4,
+       "type": "write",
+       "color": "green",
+       "text": "∴ 1 mol H_2O : 4 ÷ 2 = 2 mol e^{−} = 2 F",
+       "mark": "½"
+      },
+      {
+       "at": 3.8,
+       "type": "write",
+       "size": "sm",
+       "color": "red",
+       "text": "(4 F is for 1 mol of O_2, not of H_2O)"
       }
      ]
     }

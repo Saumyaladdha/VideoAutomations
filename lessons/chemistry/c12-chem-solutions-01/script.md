@@ -177,7 +177,7 @@ Answer the following :
   > _Check each line against V and T in the Given._
 
 
-### s05 · Working and answer  (16 s)
+### s05 · Working and answer  (18 s)
 
 > **Sahi working: n ko 2 litre se divide karo, to C milta hai.**  
 > _The right working: divide n by the 2 litres to get C._
@@ -185,8 +185,8 @@ Answer the following :
 > _Now put the values of i, C, R and T into the formula._
 > **π aata hai 4.89 into 10 power minus 3 atm.**  
 > _π comes to 4.89 × 10^{−3} atm._
-> **Therefore wali line unit ke saath: poora 1 mark.**  
-> _The 'therefore' line with its unit: the full 1 mark._
+> **Therefore wali line unit ke saath: half mark, aur values wali line par bhi half.**  
+> _The 'therefore' line with its unit: half a mark, and the values line earns half too._
 
 **Board**
 
@@ -195,9 +195,9 @@ Answer the following :
 - *sentence 0.7* — writes "C = {1.333 × 10^{−4}/2} = 6.67 × 10^{−5} mol L^{−1}"  **[½]**
 - *sentence 1.15* — writes "T = 25 + 273 = 298 K"
 - *sentence 1.3* — pulses tK
-- *sentence 1.4* — writes "π = 3 × 6.67 × 10^{−5} × 0.082 × 298"
+- *sentence 1.4* — writes "π = 3 × 6.67 × 10^{−5} × 0.082 × 298"  **[½]**
 - *sentence 2.3* — writes "= 4.89 × 10^{−3} atm" (indent 1)
-- *sentence 3.15* — writes "∴ Osmotic pressure of the solution = 4.89 × 10^{−3} atm" (wraps)  **[1]**
+- *sentence 3.15* — writes "∴ Osmotic pressure of the solution = 4.89 × 10^{−3} atm" (wraps)  **[½]**
 
 ## 3. (iii) The formula of sulphur
 

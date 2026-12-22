@@ -6,7 +6,24 @@
 node pipeline/steps/step08_test/test.js <id>                        # phone 390×844, right answers
 node pipeline/steps/step08_test/test.js <id> --wrong --size 360x640 # small phone, one wrong answer per ask first (plays every wrong-answer line)
 node pipeline/steps/step08_test/test.js <id> --size 1280x720        # desktop
+node pipeline/steps/step08_test/copycheck.js <id>                   # "I solved it → Check your copy", played and marked (360×640)
+# and, for each OR alternative <k> (parts with "alt"), the run with <k> in place of its partner (run.py does this by itself):
+node pipeline/steps/step08_test/test.js <id> --from part=<main keys with k> --size 360x640 --wrong --out lessons/<subject>/<id>/test/360x640-or-<k>
+node pipeline/steps/step08_test/test.js <id> --from part=<main keys with k> --size 1280x720 --out lessons/<subject>/<id>/test/1280x720-or-<k>
 ```
+
+**OR runs** (added 22 December 2026, after the final check of the Maths drone case found its OR part's ask, figure and end had never
+been on a screen): the three runs above play only the main run. For a lesson with an OR alternative, `run.py`'s test step also plays each
+alternative's run (`common.or_runs`: the main parts with the alternative in place of its partner) at 360×640 with wrong answers first and
+at 1280×720, into `test/<size>-or-<key>/`. The review page (`build_hub.py --finished`) needs them clean and newer than the page, and the
+final check looks at them (its point 9).
+
+`copycheck.js` (added after the teachers' second review, `pipeline/rules/teacher-review.md` R13, check C15) plays the copy check for the
+main run and for each OR alternative, three ways: every line "Yes" (must score the full marks), none (0), and "half" where it is offered.
+It fails when an MCQ or assertion–reason line offers anything but right or wrong, a choice reads "Half / wrong", a half is offered on a
+line that does not name it, the score is wrong, the lines do not add up to the question's marks, the OR question is missing, a label shows
+raw markup, or a choice is cut off or hidden at 360×640. It writes `test/copy-check/` (screenshots, `question.png` of the question screen with the hook and the parts menu, and `report.json`); `run.py` runs it in
+the test step, and the review page (`build_hub.py --finished`) needs it clean and newer than the page.
 
 - Plays the whole lesson by itself at 3× speed and answers every ask.
 - Writes, in `test/<size>/`:

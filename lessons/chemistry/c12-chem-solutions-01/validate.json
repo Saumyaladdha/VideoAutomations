@@ -5,8 +5,8 @@
   "marks": 5.0,
   "row": 5,
   "max_s": 240,
-  "voice_s": 152,
-  "voice_est_s": 143,
+  "voice_s": 155,
+  "voice_est_s": 146,
   "recorded": 29,
   "clips": 29,
   "asks": 4,
@@ -43,6 +43,6 @@
   ]
  ],
  "pattern": "A:mcq T A:tiles A:examine T A:sort T",
- "speech_minutes": 4.2,
+ "speech_minutes": 4.3,
  "clips": 29
 }

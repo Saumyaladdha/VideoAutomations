@@ -281,6 +281,24 @@ The teachers' review (`rules/teacher-review.md`) added three fields. `validate.p
 
 What a writer must do: put a `mark` on every exam-answer line (or use a `sheet` with marks in its rows), so the block has something to show and the total adds up to the lesson's marks.
 
+### The copy check ("I solved it"): how each marked line is marked (rules/teacher-review.md R13)
+
+The copy check walks through the marked lines of the main run (with the OR alternative the student says they wrote) and asks for each:
+
+| The line | Choices | Data |
+|---|---|---|
+| An MCQ or assertion–reason answer | "Yes, I chose (X)" · "No, or left blank": 1 or 0; the letter alone earns it | `write` whose text starts `Answer: (X)`, `Ans. (X)`, `Correct option: (X)` (capital letter), or `"check": "mcq"`. `"check": "line"` turns the detection off |
+| A headed point (`head` and `text`) of 1 or 2 marks | "Yes, all of it" · "Heading only" (half) · "No, or it is wrong" | automatic; `"half": false` turns it off |
+| A line with a named part mark | "Yes, all of it" · *its label* (half) · "No, or it is wrong" | `"half": "<2 or 3 words: what earns half>"`; never on a formula, a working line (with "=") or an MCQ answer |
+| Any other line | "Yes, I wrote it" · "No, or it is wrong": all or nothing | — |
+| A mark that stands for more than its own line (the three equations, of which this is the last) | as above | `"check_text": "<what the check shows>"`, e.g. `"The three equations: 5x+3y+z = 160, 2x+y+3z = 190, x+2y+4z = 250"` |
+
+Parts of a long question: `"parts": [{"key", "label", "title", "marks", "carry"?, "say"?, "alt"?}]`, and each section's `"part"`.
+An OR alternative is a part with `"alt": "<key of the part it replaces>"`: a full run plays the first alternative, the parts menu offers
+both (the second marked "OR"), and the copy check asks "(iii) had an OR. Which one did you solve?" before the lines. Each part's marked
+lines add up to its marks; marks are spread over the working, at most 1 a written line (`validate.py`, C14). `copycheck.js` plays the
+check and fails on any of this (C15).
+
 ## Files around `lesson.json` (all in `lessons/<subject>/<id>/`)
 
 | File | Written by | What |

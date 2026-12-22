@@ -6,7 +6,7 @@
   "c12-chem-d-block-01",
   "c12-chem-solutions-01"
  ],
- "pattern": "T A:tiles A:pick T A:cell T A:mcq T",
+ "pattern": "T A:tiles A:pick T A:cell T A:mcq T A:mcq T",
  "errors": [],
  "warnings": []
 }

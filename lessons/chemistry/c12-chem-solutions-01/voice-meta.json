@@ -108,16 +108,16 @@
   "how": "take of 4"
  },
  "s05": {
-  "hash": "47352f4524a5",
-  "seconds": 15.94,
-  "speech": 15.19,
-  "words": 48,
-  "wps": 3.16,
+  "hash": "e7e4b6ec6d27",
+  "seconds": 18.45,
+  "speech": 17.7,
+  "words": 54,
+  "wps": 3.05,
   "model": "gemini-3.1-flash-tts-preview",
   "voice": "Achird",
-  "when": "2026-12-21T17:30:21",
-  "takes": 2,
-  "how": "take of 3"
+  "when": "2026-12-22T19:34:27",
+  "takes": 3,
+  "how": "single"
  },
  "s06": {
   "hash": "26da47731192",

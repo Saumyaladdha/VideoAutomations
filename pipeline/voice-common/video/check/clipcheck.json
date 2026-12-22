@@ -1,0 +1,162 @@
+{
+ "g_choose": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "g_choose_p": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "mm_intro": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "m_done": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "mm_full": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "mm_part": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "mx": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "mm_or": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "mm_mcq": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "g_wrong": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "g_idle": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "g_chk": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "g_markall": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "g_aim": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_0": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_1": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_2": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_3": {
+  "errors": [
+   "3.85 words a second: too fast (limit 1.8 to 3.6)"
+  ],
+  "cut": false,
+  "checked": true
+ },
+ "ms_4": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_5": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_6": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_7": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_8": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_9": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_10": {
+  "errors": [
+   "4.44 words a second: too fast (limit 1.8 to 3.6)"
+  ],
+  "cut": false,
+  "checked": true
+ },
+ "ms_11": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ },
+ "ms_12": {
+  "errors": [
+   "3.88 words a second: too fast (limit 1.8 to 3.6)"
+  ],
+  "cut": false,
+  "checked": true
+ },
+ "ms_13": {
+  "errors": [
+   "4.3 words a second: too fast (limit 1.8 to 3.6)"
+  ],
+  "cut": false,
+  "checked": true
+ },
+ "ms_14": {
+  "errors": [
+   "4.19 words a second: too fast (limit 1.8 to 3.6)"
+  ],
+  "cut": false,
+  "checked": true
+ },
+ "ms_15": {
+  "errors": [],
+  "cut": false,
+  "checked": true
+ }
+}

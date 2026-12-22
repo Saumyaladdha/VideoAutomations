@@ -216,12 +216,13 @@ OR
 - *sentence 1.7* — figure shows same
 - *sentence 2.2* — highlight "val" in the question
 - *sentence 2.2* — figure shows e0
-- *sentence 2.4* — writes "E°_{cell} = E°_{cathode} − E°_{anode}"
+- *sentence 2.4* — writes "E°_{cell} = E°_{cathode} − E°_{anode}"  **[½]**
 - *sentence 3.2* — underline "ecu" in the question
 - *sentence 3.4* — underline "ezn" in the question
-- *during the praise 1.1* — writes "Cathode : Cu · Anode : Zn (oxidised)"
-- *during the praise 1.45* — writes "E°_{cell} = 0.34 V − (−0.76 V) = +1.10 V"  **[1]**
-- *during the praise 1.8* — writes "(negative anode value : keep the bracket)"
+- *during the praise 1.05* — writes "Cathode : Cu · Anode : Zn (oxidised)"
+- *during the praise 1.3* — writes "E°_{cell} = 0.34 V − (−0.76 V)"  **[½]**
+- *during the praise 1.65* — writes "E°_{cell} = +1.10 V"  **[½]**
+- *during the praise 1.85* — writes "(negative anode value : keep the bracket)"
 
 **Ask (mcq):** Find E°_{cell} for the pot. Can it store the solution?
 
@@ -261,7 +262,74 @@ OR
 
 - *sentence 0.5* — writes "Zn(s) + Cu^{2+}(aq) → Zn^{2+}(aq) + Cu(s)"
 - *sentence 1.2* — figure swaps ['e0'] → ['attack']
-- *sentence 2.3* — writes "∴ E°_{cell} is positive, so the reaction is spontaneous and CuSO_4 cannot be stored in a zinc pot." (wraps)  **[1]**
+- *sentence 2.3* — writes "∴ E°_{cell} is positive, so the reaction is spontaneous and CuSO_4 cannot be stored in a zinc pot." (wraps)  **[½]**
+
+## 5. OR (c) Charge in faradays
+
+### s09 · Electrons for each change  (16 s)
+
+> **OR wala part (c): Faraday me charge, do changes ke liye.**  
+> _The OR part (c): the charge in faradays, for two changes._
+> **Passage ki line yaad karo: ek mole electrons ka charge ek Faraday hota hai.**  
+> _Recall the passage: the charge on one mole of electrons is one faraday._
+> **To jitne electrons ek ion ya molecule ko chahiye, utne Faraday ek mole ke liye.**  
+> _So as many electrons as one ion or molecule needs, that many faradays for one mole._
+> **Dono changes ke liye kitne Faraday lagenge?**  
+> _How many faradays will each change need?_
+
+**Board**
+
+- *sentence 0* — question card
+- *sentence 0.55* — underline "mn" in the question
+- *sentence 0.8* — underline "ho" in the question
+- *sentence 1.6* — writes "1 F = charge on 1 mol of e^{−}"
+- *sentence 2.6* — writes "Faradays per mol = e^{−} per ion or molecule"
+- *during the praise 1.2* — writes "Mn : +7 in MnO_4^{−} → +2 in Mn^{2+} : 5e^{−} gained"
+- *during the praise 1.75* — writes "O : −2 in H_2O → 0 in O_2 : 2e^{−} lost per H_2O"
+
+**Ask (mcq):** How many faradays for (i) and for (ii)?
+
+- ❌ **(i) 7 F · (ii) 2 F**
+  > **Seven to Mn ka starting oxidation state hai; Mn 2 plus tak kitna badla, phir socho.**  
+  > _Seven is where Mn starts; how much does it change to reach Mn²⁺; think again._
+
+- ✅ **(i) 5 F · (ii) 2 F**
+  > **Bilkul!**  
+  > _Exactly!_
+  > **Mn plus 7 se plus 2: paanch electrons; oxygen minus 2 se zero: do.**  
+  > _Mn goes from +7 to +2: five electrons; oxygen from −2 to 0: two._
+
+- ❌ **(i) 5 F · (ii) 4 F**
+  > **Chaar electrons ek O2 molecule ke hain; ek H2O me kitne oxygen, phir socho.**  
+  > _Four electrons belong to one O₂ molecule; how many oxygens are in one H₂O; think again._
+
+- ❌ **(i) 7 F · (ii) 4 F**
+  > **Seven Mn ka starting oxidation state hai; chaar electrons ek O2 ke hain; phir socho.**  
+  > _Seven is the starting oxidation state of Mn; four electrons belong to one O₂; think again._
+
+- **Hint (if idle):**
+  > **Pehle Mn ka oxidation state dono taraf nikaalo, phir oxygen ka.**  
+  > _First find the oxidation state of Mn on both sides, then that of oxygen._
+
+
+### s10 · The answer for OR (c)  (19 s)
+
+> **Copy me half-equations likho: MnO4 minus ka reduction, paanch electrons ke saath.**  
+> _Write the half-equations in the copy: the reduction of MnO₄⁻, with five electrons._
+> **Ek mole MnO4 minus ko paanch mole electrons: 5 F.**  
+> _One mole of MnO₄⁻ takes five moles of electrons: 5 F._
+> **Water ka oxidation: do H2O se ek O2 aur chaar electrons.**  
+> _The oxidation of water: two H₂O give one O₂ and four electrons._
+> **Ek mole H2O ke liye half: 2 F; 4 F likha to mark gaya.**  
+> _For one mole of H₂O, half of that: 2 F; write 4 F and the mark is lost._
+
+**Board**
+
+- *sentence 0.6* — writes "(i) MnO_4^{−} + 8H^{+} + 5e^{−} → Mn^{2+} + 4H_2O"  **[½]**
+- *sentence 1.6* — writes "∴ 1 mol MnO_4^{−} : 5 mol e^{−} = 5 F"  **[½]**
+- *sentence 2.5* — writes "(ii) 2H_2O → O_2 + 4H^{+} + 4e^{−}"  **[½]**
+- *sentence 3.4* — writes "∴ 1 mol H_2O : 4 ÷ 2 = 2 mol e^{−} = 2 F"  **[½]**
+- *sentence 3.8* — writes "(4 F is for 1 mol of O_2, not of H_2O)"
 
 ## End
 
@@ -280,4 +348,4 @@ OR
 - **electrode potential (E°)** — The standard reduction potential of an electrode, measured against the standard hydrogen electrode. _The question gives it for the copper electrode and for the zinc electrode._
 - **spontaneous** — Takes place by itself, with no energy supplied from outside. _Part (c) turns on whether the reaction in the pot is spontaneous._
 
-_Total voice: 3.8 minutes in 31 clips._
+_Total voice: 4.9 minutes in 38 clips._

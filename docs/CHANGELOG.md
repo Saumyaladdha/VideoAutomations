@@ -2,6 +2,22 @@
 
 What changed in this repository, newest first. Each entry says what changed, why, and where to look. Add an entry at the top when you change the pipeline (not for each new lesson).
 
+## 22 December 2026: the teachers' second review, the copy check marks like an examiner (R13)
+
+**Why.** The teachers used "I solved it → Check your copy" in the reworked lessons. Biology, Chemistry, Physics and Maths found the same fault: a 1-mark MCQ or assertion–reason answer could get ½ ("Half / wrong"), and writing only the letter felt like half. Maths also found: a formula written halfway got ½; marks sat on the first and last line only; an OR part could not be chosen or checked; one sub-part was shown as the whole question. Their words: `docs/teacher-review/teachers-notes-2026-12-22.txt`; the analysis, note by note: `docs/teacher-review-2026-12.md`, "Second review".
+
+| Change | Where |
+|---|---|
+| Rule R13 (T1 to T5) and checks C14, C15 | `pipeline/rules/teacher-review.md` |
+| Copy check: an MCQ answer offers only "Yes, I chose (X)" / "No, or left blank" with "The letter alone gets the full mark"; no "Half / wrong" anywhere; a half only where the line names it ("Heading only" for a headed point, or `"half"`); a question with an OR first asks which alternative was written; labels show the line's own maths; long lines scroll so the choices stay in sight | `pipeline/player/app.js`, `runtime.js`, `player.css` |
+| A part run of an OR alternative no longer shows its partner's answer check first | `pipeline/player/app.js` (runQ) |
+| Two lines every lesson shares: `mm_mcq` ("the letter alone earns the full mark"), `mm_or` ("which one did you solve?") | `pipeline/voice-common/` |
+| `validate.py` C14: an MCQ answer worth anything but 1, "half" on an MCQ or a formula, a written line over 1 mark, three unmarked working lines before a marked answer (Maths, Physics, Chemistry; a warning elsewhere), part marks that do not add up, an OR with no `"alt"` part, a question starting at a later part. OR alternatives are left out of the main path's marks and length | `pipeline/steps/step05_validate/validate.py` |
+| `copycheck.js` C15: plays the copy check (every line yes, none, half; each OR choice) and fails on any marking fault or a hidden choice. Part of `run.py`'s test step; the review page needs it clean | `pipeline/steps/step08_test/copycheck.js`, `run.py`, `pipeline/tools/build_hub.py` |
+| C16: the test step also plays each OR alternative's run at 360×640 (wrong answers first) and 1280×720, into `test/<size>-or-<key>/`; the review page needs them clean. Before this, an OR part's asks, figures and end were never seen on a screen | `pipeline/run.py`, `pipeline/shared/common.py` (`or_runs`), `pipeline/tools/build_hub.py`, `step08_test/README.md` |
+| Data: `"half"`, `"check": "mcq" | "line"`, parts with `"alt"` | `pipeline/rules/schema.md` |
+| Lessons: Maths vectors is the whole 4-mark case with (iii)(a) OR (iii)(b); Maths determinants teaches (iii)(b); Chemistry electrochemistry teaches the OR (c); marks spread in Maths determinants, Physics moving charges and Chemistry solutions | `lessons/` |
+
 ## 21 December 2026: the teachers' review, rules version 2
 
 **Why.** Teachers of eight subjects reviewed 24 of the first 30 lessons. Their words are in `docs/teacher-review/teachers-notes-2026-12-21.txt`; the causes and fixes are in `docs/teacher-review-2026-12.md`. In short: lessons were too long for their marks, the student waited too long before doing anything, feedback after every answer was a speech, and there were faults (a wrong guess shown as "Correct!", an option letter that did not match the paper, voice clips cut at the wrong sentence, tap spots that could not be found, steps spoken but not written).

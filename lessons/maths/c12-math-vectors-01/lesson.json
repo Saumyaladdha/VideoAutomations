@@ -5,10 +5,10 @@
  "subject": "Mathematics",
  "chapter": "Vector Algebra",
  "topic": "Section formula",
- "title": "Section formula: R at 2:1",
- "marks": 2,
- "pattern": "formula-numerical",
- "format": "numerical",
+ "title": "Drone route: PQ, M, R, S",
+ "marks": 4,
+ "pattern": "situation-application",
+ "format": "case",
  "source": {
   "label": "Competency-based question · teachers' bank"
  },
@@ -22,36 +22,68 @@
  "question": {
   "text": "A drone starts from a point P and flies in a straight line to a point Q. With respect to its control station at the origin, the position vectors of P and Q are [[p|\\hat{i}+2\\hat{j}−\\hat{k}]] and [[q|4\\hat{i}−\\hat{j}+5\\hat{k}]] respectively. Checkpoints are to be marked on the line PQ using the section formula.\nBased on the above information, answer the following questions :",
   "parts": [
-   "(iii) (a) Find the [[ask|position vector of the point R]] which divides PQ [[int|internally]] in the ratio [[ratio|2:1]]."
+   "(i) Find the vector \\vec{PQ}.",
+   "(ii) Find the position vector of the mid-point M of PQ.",
+   "(iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1.",
+   "OR",
+   "(iii) (b) Find the position vector of the point S which divides PQ externally in the ratio 2:1."
   ]
  },
  "hook": {
-  "title": "Class 12 · Vector Algebra · 2 marks",
-  "text": "Find R yourself first. Then find the line where Aman lost a mark."
+  "title": "Class 12 · Vector Algebra · 4 marks",
+  "text": "(i), (ii), then (iii) (a) or (b): one route. Find each answer yourself, then the line where Aman lost his mark."
  },
  "intro": [
   {
-   "hi": "Section formula, 2 marks: pehle R khud nikalo.",
-   "dev": "सेक्शन फ़ॉर्मूला, टू मार्क्स: पहले आर ख़ुद निकालो।",
-   "en": "The section formula, 2 marks: first find R yourself."
+   "hi": "Drone ka case, 4 marks: har point pehle khud nikalo.",
+   "dev": "ड्रोन का केस, फ़ोर मार्क्स: हर पॉइंट पहले ख़ुद निकालो।",
+   "en": "The drone case, 4 marks: find each point yourself first."
   }
  ],
  "figures": {
-  "route": "<svg viewBox=\"0 -14 400 164\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The route from P to Q, the point R that divides it in the ratio 2 : 1, and the position vectors drawn from the origin O\"><g data-p=\"P\"><circle class=\"t1\" cx=\"58\" cy=\"60\" r=\"4.6\"/><text class=\"lb t1\" x=\"46\" y=\"67\" text-anchor=\"end\">P</text></g><path data-p=\"seg\" class=\"ln dr\" pathLength=\"1\" d=\"M58 60H346\"/><g data-p=\"Q\"><circle class=\"t2\" cx=\"346\" cy=\"60\" r=\"4.6\"/><text class=\"lb t2\" x=\"358\" y=\"67\" text-anchor=\"start\">Q</text></g><g data-p=\"O\"><circle class=\"lb\" cx=\"202\" cy=\"112\" r=\"4.6\"/><text class=\"lb\" x=\"202\" y=\"136\" text-anchor=\"middle\">O</text></g><g data-p=\"cuts\"><path class=\"ln thin\" d=\"M154 53V67M250 53V67\"/></g><g data-p=\"R\"><circle class=\"t5\" cx=\"250\" cy=\"60\" r=\"4.6\"/><text class=\"lb t5\" x=\"262\" y=\"78\" text-anchor=\"start\">R</text></g><g data-p=\"two\"><path class=\"ln thin s6\" d=\"M60 46V38H248V46\"/><text class=\"lb t6\" x=\"154\" y=\"30\" text-anchor=\"middle\">2 parts</text></g><g data-p=\"one\"><path class=\"ln thin s6\" d=\"M252 46V38H344V46\"/><text class=\"lb t6\" x=\"298\" y=\"30\" text-anchor=\"middle\">1 part</text></g><g data-p=\"arrP\"><path class=\"ln s1\" d=\"M202 112L66.46 63.06\"/><path class=\"ln s1\" d=\"M76.63 61.41L66.46 63.06L73.23 70.82\"/><text class=\"lb t1\" x=\"100\" y=\"103\" text-anchor=\"middle\">p</text><path class=\"ln thin s1\" d=\"M95.4 90H104.6M102.1 87.5L104.6 90L102.1 92.5\"/></g><g data-p=\"arrQ\"><path class=\"ln s2\" d=\"M202 112L337.54 63.06\"/><path class=\"ln s2\" d=\"M330.77 70.82L337.54 63.06L327.37 61.41\"/><text class=\"lb t2\" x=\"304\" y=\"103\" text-anchor=\"middle\">q</text><path class=\"ln thin s2\" d=\"M299.4 90H308.6M306.1 87.5L308.6 90L306.1 92.5\"/></g><g data-p=\"w2\"><text class=\"lb g\" x=\"298.85\" y=\"103\" text-anchor=\"end\">2</text></g><g data-p=\"w1\"><text class=\"lb g\" x=\"89.05\" y=\"103\" text-anchor=\"end\">1</text><circle class=\"lb g\" cx=\"92.45\" cy=\"97.6\" r=\"1.5\"/></g><g data-p=\"ans\"><path class=\"ln dash s5\" d=\"M202 112L243.9 66.61\"/><path class=\"ln dash s5\" d=\"M241.46 76.62L243.9 66.61L234.12 69.84\"/><text class=\"lb t5\" x=\"205\" y=\"88\" text-anchor=\"middle\">r</text><path class=\"ln thin s5\" d=\"M200.4 75H209.6M207.1 72.5L209.6 75L207.1 77.5\"/><text class=\"lb g\" x=\"290\" y=\"134\" text-anchor=\"middle\">r</text><path class=\"ln thin good\" d=\"M285.4 121H294.6M292.1 118.5L294.6 121L292.1 123.5\"/><text class=\"lb g\" x=\"302.2\" y=\"134\" text-anchor=\"middle\">=</text><text class=\"lb g\" x=\"319.2\" y=\"134\" text-anchor=\"end\">3</text><text class=\"lb g\" x=\"321.35\" y=\"134\" text-anchor=\"middle\">ı</text><path class=\"ln thin good\" d=\"M318.25 119.6L321.35 116.3L324.45 119.6\"/><text class=\"lb g\" x=\"332.4\" y=\"134\" text-anchor=\"middle\">+</text><text class=\"lb g\" x=\"349.4\" y=\"134\" text-anchor=\"end\">3</text><text class=\"lb g\" x=\"353.35\" y=\"134\" text-anchor=\"middle\">k</text><path class=\"ln thin good\" d=\"M350.25 119.6L353.35 116.3L356.45 119.6\"/></g></svg>"
+  "route": "<svg viewBox=\"0 -14 400 164\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The route from P to Q, the point R that divides it in the ratio 2 : 1, and the position vectors drawn from the origin O\"><g data-p=\"P\"><circle class=\"t1\" cx=\"58\" cy=\"60\" r=\"4.6\"/><text class=\"lb t1\" x=\"46\" y=\"67\" text-anchor=\"end\">P</text></g><path data-p=\"seg\" class=\"ln dr\" pathLength=\"1\" d=\"M58 60H346\"/><g data-p=\"Q\"><circle class=\"t2\" cx=\"346\" cy=\"60\" r=\"4.6\"/><text class=\"lb t2\" x=\"358\" y=\"67\" text-anchor=\"start\">Q</text></g><g data-p=\"pq\"><path class=\"ln\" d=\"M329.4 55L338.4 60L329.4 65\"/><text class=\"lb\" x=\"202\" y=\"50\" text-anchor=\"middle\">PQ</text><path class=\"ln thin\" d=\"M191.95 35H212.05M209.55 32.5L212.05 35L209.55 37.5\"/></g><g data-p=\"O\"><circle class=\"lb\" cx=\"202\" cy=\"112\" r=\"4.6\"/><text class=\"lb\" x=\"202\" y=\"136\" text-anchor=\"middle\">O</text></g><g data-p=\"M\"><circle class=\"t6\" cx=\"202\" cy=\"60\" r=\"4.6\"/><text class=\"lb t6\" x=\"202\" y=\"82\" text-anchor=\"middle\">M</text></g><g data-p=\"cuts\"><path class=\"ln thin\" d=\"M154 53V67M250 53V67\"/></g><g data-p=\"R\"><circle class=\"t5\" cx=\"250\" cy=\"60\" r=\"4.6\"/><text class=\"lb t5\" x=\"262\" y=\"78\" text-anchor=\"start\">R</text></g><g data-p=\"two\"><path class=\"ln thin s6\" d=\"M60 46V38H248V46\"/><text class=\"lb t6\" x=\"154\" y=\"30\" text-anchor=\"middle\">2 parts</text></g><g data-p=\"one\"><path class=\"ln thin s6\" d=\"M252 46V38H344V46\"/><text class=\"lb t6\" x=\"298\" y=\"30\" text-anchor=\"middle\">1 part</text></g><g data-p=\"arrP\"><path class=\"ln s1\" d=\"M202 112L66.46 63.06\"/><path class=\"ln s1\" d=\"M76.63 61.41L66.46 63.06L73.23 70.82\"/><text class=\"lb t1\" x=\"100\" y=\"103\" text-anchor=\"middle\">p</text><path class=\"ln thin s1\" d=\"M95.4 90H104.6M102.1 87.5L104.6 90L102.1 92.5\"/></g><g data-p=\"arrQ\"><path class=\"ln s2\" d=\"M202 112L337.54 63.06\"/><path class=\"ln s2\" d=\"M330.77 70.82L337.54 63.06L327.37 61.41\"/><text class=\"lb t2\" x=\"304\" y=\"103\" text-anchor=\"middle\">q</text><path class=\"ln thin s2\" d=\"M299.4 90H308.6M306.1 87.5L308.6 90L306.1 92.5\"/></g><g data-p=\"w2\"><text class=\"lb g\" x=\"298.85\" y=\"103\" text-anchor=\"end\">2</text></g><g data-p=\"w1\"><text class=\"lb g\" x=\"89.05\" y=\"103\" text-anchor=\"end\">1</text><circle class=\"lb g\" cx=\"92.45\" cy=\"97.6\" r=\"1.5\"/></g><g data-p=\"ans\"><path class=\"ln dash s5\" d=\"M202 112L243.9 66.61\"/><path class=\"ln dash s5\" d=\"M241.46 76.62L243.9 66.61L234.12 69.84\"/><text class=\"lb t5\" x=\"205\" y=\"88\" text-anchor=\"middle\">r</text><path class=\"ln thin s5\" d=\"M200.4 75H209.6M207.1 72.5L209.6 75L207.1 77.5\"/><text class=\"lb g\" x=\"290\" y=\"134\" text-anchor=\"middle\">r</text><path class=\"ln thin good\" d=\"M285.4 121H294.6M292.1 118.5L294.6 121L292.1 123.5\"/><text class=\"lb g\" x=\"302.2\" y=\"134\" text-anchor=\"middle\">=</text><text class=\"lb g\" x=\"319.2\" y=\"134\" text-anchor=\"end\">3</text><text class=\"lb g\" x=\"321.35\" y=\"134\" text-anchor=\"middle\">ı</text><path class=\"ln thin good\" d=\"M318.25 119.6L321.35 116.3L324.45 119.6\"/><text class=\"lb g\" x=\"332.4\" y=\"134\" text-anchor=\"middle\">+</text><text class=\"lb g\" x=\"349.4\" y=\"134\" text-anchor=\"end\">3</text><text class=\"lb g\" x=\"353.35\" y=\"134\" text-anchor=\"middle\">k</text><path class=\"ln thin good\" d=\"M350.25 119.6L353.35 116.3L356.45 119.6\"/></g></svg>",
+  "ext": "<svg viewBox=\"0 -14 400 126\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The route from P to Q produced beyond Q to S, with QS one part and PS two parts: S divides PQ externally in the ratio 2 : 1\"><g data-p=\"P\"><circle class=\"t1\" cx=\"40\" cy=\"60\" r=\"4.6\"/><text class=\"lb t1\" x=\"28\" y=\"67\" text-anchor=\"end\">P</text></g><path data-p=\"seg\" class=\"ln dr\" pathLength=\"1\" d=\"M40 60H200\"/><g data-p=\"Q\"><circle class=\"t2\" cx=\"200\" cy=\"60\" r=\"4.6\"/><text class=\"lb t2\" x=\"191\" y=\"52\" text-anchor=\"end\">Q</text></g><path data-p=\"ext\" class=\"ln dash\" d=\"M206.6 60H353.4\"/><g data-p=\"S\"><circle class=\"t5\" cx=\"360\" cy=\"60\" r=\"4.6\"/><text class=\"lb t5\" x=\"372\" y=\"67\" text-anchor=\"start\">S</text></g><g data-p=\"qs\"><path class=\"ln thin s6\" d=\"M202 46V38H358V46\"/><text class=\"lb t6\" x=\"280\" y=\"30\" text-anchor=\"middle\">1 part</text></g><g data-p=\"ps\"><path class=\"ln thin s6\" d=\"M42 74V82H358V74\"/><text class=\"lb t6\" x=\"200\" y=\"100\" text-anchor=\"middle\">2 parts</text></g></svg>"
  },
+ "parts": [
+  {
+   "key": "i",
+   "label": "(i)",
+   "title": "The vector PQ",
+   "marks": 1
+  },
+  {
+   "key": "ii",
+   "label": "(ii)",
+   "title": "The mid-point M",
+   "marks": 1
+  },
+  {
+   "key": "iiia",
+   "label": "(iii) (a)",
+   "title": "R divides PQ internally",
+   "marks": 2
+  },
+  {
+   "key": "iiib",
+   "label": "(iii) (b)",
+   "title": "S divides PQ externally",
+   "marks": 2,
+   "alt": "iiia"
+  }
+ ],
  "sections": [
   {
-   "id": "formula",
-   "title": "Find R, then Aman’s copy",
+   "id": "read",
+   "title": "The drone's route",
    "scenes": [
     {
      "id": "s01",
      "title": "The route",
      "say": [
       {
-       "hi": "R drone ke route PQ ko internally 2:1 me divide karta hai.",
-       "dev": "आर, ड्रोन के रूट पी क्यू को इंटरनली, टू इज़ टू वन में डिवाइड करता है।",
-       "en": "R divides the drone's route PQ internally in 2:1."
+       "hi": "Drone P se Q tak straight line me udta hai; control station origin par hai.",
+       "dev": "ड्रोन, पी से क्यू तक स्ट्रेट लाइन में उड़ता है; कंट्रोल स्टेशन ओरिजिन पर है।",
+       "en": "The drone flies straight from P to Q; the control station is at the origin."
       },
       {
        "hi": "P aur Q ke position vectors: vector p aur vector q.",
@@ -88,48 +120,14 @@
        "at": 0.3,
        "type": "show",
        "ids": [
-        "Q",
+        "Q"
+       ]
+      },
+      {
+       "at": 0.75,
+       "type": "show",
+       "ids": [
         "O"
-       ]
-      },
-      {
-       "at": 0.45,
-       "type": "mark",
-       "target": "ask",
-       "style": "highlight"
-      },
-      {
-       "at": 0.6,
-       "type": "mark",
-       "target": "int",
-       "style": "underline"
-      },
-      {
-       "at": 0.72,
-       "type": "mark",
-       "target": "ratio",
-       "style": "underline"
-      },
-      {
-       "at": 0.78,
-       "type": "show",
-       "ids": [
-        "cuts",
-        "R"
-       ]
-      },
-      {
-       "at": 0.84,
-       "type": "show",
-       "ids": [
-        "two"
-       ]
-      },
-      {
-       "at": 0.92,
-       "type": "show",
-       "ids": [
-        "one"
        ]
       },
       {
@@ -166,11 +164,310 @@
        "text": "Let \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k} and \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k}."
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "pq",
+   "part": "i",
+   "title": "(i) The vector PQ",
+   "scenes": [
+    {
+     "id": "s01a",
+     "title": "Find PQ yourself",
+     "say": [
+      {
+       "hi": "Part one: vector PQ copy me nikalo; wo kya aata hai?",
+       "dev": "पार्ट वन: वेक्टर पी क्यू कॉपी में निकालो; वो क्या आता है?",
+       "en": "Part (i): find vector PQ in your copy; what does it come to?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "route"
+      },
+      {
+       "at": 0.02,
+       "type": "show",
+       "ids": [
+        "P",
+        "seg",
+        "Q",
+        "O",
+        "arrP",
+        "arrQ"
+       ]
+      },
+      {
+       "at": 0.02,
+       "type": "heading",
+       "text": "(i)"
+      },
+      {
+       "at": 0.05,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(given : \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k}, \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k})"
+      },
+      {
+       "at": 0.4,
+       "type": "show",
+       "ids": [
+        "pq"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "xp": 10,
+      "prompt": "Find \\vec{PQ} on paper, then tap it (one of 3)",
+      "options": [
+       {
+        "v": "rev",
+        "t": "−3\\hat{i}+3\\hat{j}−6\\hat{k}",
+        "say": [
+         {
+          "hi": "Ye Q se P wala vector hai, opposite direction; phir socho.",
+          "dev": "ये क्यू से पी वाला वेक्टर है, ऑपोज़िट डायरेक्शन; फिर सोचो।",
+          "en": "This is the vector from Q to P, the reverse direction; think again."
+         }
+        ]
+       },
+       {
+        "v": "sum",
+        "t": "5\\hat{i}+\\hat{j}+4\\hat{k}",
+        "say": [
+         {
+          "hi": "Do position vectors jodne se PQ nahi banta; phir socho.",
+          "dev": "दो पोज़िशन वेक्टर्स जोड़ने से पी क्यू नहीं बनता; फिर सोचो।",
+          "en": "Adding the two position vectors does not give PQ; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "3\\hat{i}−3\\hat{j}+6\\hat{k}",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi direction!",
+          "dev": "सही डायरेक्शन!",
+          "en": "Right direction!"
+         },
+         {
+          "hi": "PQ matlab Q ka vector minus P ka.",
+          "dev": "पी क्यू मतलब क्यू का वेक्टर माइनस पी का।",
+          "en": "PQ means Q's vector minus P's."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Vector p me kya add karein ki vector q mile?",
+        "dev": "वेक्टर पी में क्या ऐड करें कि वेक्टर क्यू मिले?",
+        "en": "What must be added to vector p to give vector q?"
+       },
+       {
+        "hi": "Wahi vector PQ hai.",
+        "dev": "वही वेक्टर पी क्यू है।",
+        "en": "That is vector PQ."
+       }
+      ]
+     }
     },
+    {
+     "id": "s01b",
+     "title": "PQ in the copy",
+     "say": [
+      {
+       "hi": "Triangle law se: PQ equal hai q minus p ke.",
+       "dev": "ट्रायंगल लॉ से: पी क्यू इक्वल है, क्यू माइनस पी के।",
+       "en": "By the triangle law: PQ equals q minus p."
+      },
+      {
+       "hi": "4 minus 1, minus 1 minus 2, aur 5 minus minus 1.",
+       "dev": "फ़ोर माइनस वन, माइनस वन माइनस टू, और फ़ाइव माइनस माइनस वन।",
+       "en": "4 minus 1, minus 1 minus 2, and 5 minus minus 1."
+      },
+      {
+       "hi": "To PQ: 3 i cap, minus 3 j cap, plus 6 k cap.",
+       "dev": "तो पी क्यू: थ्री आई कैप, माइनस थ्री जे कैप, प्लस सिक्स के कैप।",
+       "en": "So PQ is 3 i cap, minus 3 j cap, plus 6 k cap."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.45,
+       "type": "write",
+       "color": "blue",
+       "mark": "½",
+       "text": "\\vec{PQ} = \\vec{q}−\\vec{p}"
+      },
+      {
+       "at": 0.8,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(\\vec{p}+\\vec{PQ} = \\vec{q} : triangle law)"
+      },
+      {
+       "at": 1.15,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "answer": true,
+       "text": "= (4−1)\\hat{i}+(−1−2)\\hat{j}+(5+1)\\hat{k}"
+      },
+      {
+       "at": 1.7,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(\\hat{k} : 5−(−1) = 5+1)"
+      },
+      {
+       "at": 2.45,
+       "type": "write",
+       "indent": 1,
+       "color": "green",
+       "mark": "½",
+       "text": "= 3\\hat{i}−3\\hat{j}+6\\hat{k}",
+       "check_text": "\\vec{PQ} = 3\\hat{i}−3\\hat{j}+6\\hat{k}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mid",
+   "part": "ii",
+   "title": "(ii) The mid-point M",
+   "scenes": [
+    {
+     "id": "s01c",
+     "title": "The mid-point M",
+     "say": [
+      {
+       "hi": "Part two: mid-point M ka position vector, p plus q by 2.",
+       "dev": "पार्ट टू: मिड-पॉइंट एम का पोज़िशन वेक्टर, पी प्लस क्यू बाय टू।",
+       "en": "Part (ii): the position vector of the mid-point M is p plus q over 2."
+      },
+      {
+       "hi": "q minus p by 2 nahi: wo aadha PQ hai.",
+       "dev": "क्यू माइनस पी बाय टू नहीं: वो आधा पी क्यू है।",
+       "en": "Not q minus p over 2: that is half of PQ."
+      },
+      {
+       "hi": "p plus q: 5, 1, 4; phir har ek ko 2 se divide.",
+       "dev": "पी प्लस क्यू: फ़ाइव, वन, फ़ोर; फिर हर एक को टू से डिवाइड।",
+       "en": "p plus q is 5, 1, 4; then divide each by 2."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "route"
+      },
+      {
+       "at": 0.02,
+       "type": "show",
+       "ids": [
+        "P",
+        "seg",
+        "Q",
+        "O",
+        "arrP",
+        "arrQ"
+       ]
+      },
+      {
+       "at": 0.02,
+       "type": "hide",
+       "ids": [
+        "pq"
+       ]
+      },
+      {
+       "at": 0.02,
+       "type": "heading",
+       "text": "(ii)"
+      },
+      {
+       "at": 0.05,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(given : \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k}, \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k})"
+      },
+      {
+       "at": 0.3,
+       "type": "show",
+       "ids": [
+        "M"
+       ]
+      },
+      {
+       "at": 0.65,
+       "type": "write",
+       "color": "blue",
+       "mark": "½",
+       "text": "Position vector of M = {\\vec{p}+\\vec{q}/2}"
+      },
+      {
+       "at": 1.45,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(not {\\vec{q}−\\vec{p}/2} : that is half of \\vec{PQ})"
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(\\vec{p}+\\vec{q} : 1+4 = 5, 2−1 = 1, −1+5 = 4)"
+      },
+      {
+       "at": 2.55,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "answer": true,
+       "text": "= {5\\hat{i}+\\hat{j}+4\\hat{k}/2}"
+      },
+      {
+       "at": 2.9,
+       "type": "write",
+       "indent": 1,
+       "color": "green",
+       "mark": "½",
+       "text": "= {5/2}\\hat{i}+{1/2}\\hat{j}+2\\hat{k}",
+       "check_text": "= {5/2}\\hat{i}+{1/2}\\hat{j}+2\\hat{k}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formula",
+   "part": "iiia",
+   "title": "(iii) (a) Find R, then Aman’s copy",
+   "scenes": [
     {
      "id": "s02",
      "title": "Find R yourself",
      "say": [
+      {
+       "hi": "Part three a: R, PQ ko internally 2:1 me divide karta hai.",
+       "dev": "पार्ट थ्री ए: आर, पी क्यू को इंटरनली, टू इज़ टू वन में डिवाइड करता है।",
+       "en": "Part (iii)(a): R divides PQ internally in 2:1."
+      },
       {
        "hi": "Section formula se R copy me nikalo: uska position vector kya hai?",
        "dev": "सेक्शन फ़ॉर्मूला से आर कॉपी में निकालो: उसका पोज़िशन वेक्टर क्या है?",
@@ -178,6 +475,65 @@
       }
      ],
      "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "route"
+      },
+      {
+       "at": 0.02,
+       "type": "show",
+       "ids": [
+        "P",
+        "seg",
+        "Q",
+        "O",
+        "arrP",
+        "arrQ"
+       ]
+      },
+      {
+       "at": 0.02,
+       "type": "hide",
+       "ids": [
+        "pq",
+        "M"
+       ]
+      },
+      {
+       "at": 0.02,
+       "type": "heading",
+       "text": "(iii) (a)"
+      },
+      {
+       "at": 0.05,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(given : \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k}, \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k})"
+      },
+      {
+       "at": 0.55,
+       "type": "show",
+       "ids": [
+        "cuts",
+        "R"
+       ]
+      },
+      {
+       "at": 0.75,
+       "type": "show",
+       "ids": [
+        "two"
+       ]
+      },
+      {
+       "at": 0.9,
+       "type": "show",
+       "ids": [
+        "one"
+       ]
+      },
       {
        "at": "ans",
        "type": "show",
@@ -204,13 +560,13 @@
         ]
        },
        {
-        "v": "mid",
-        "t": "{5/2}\\hat{i}+{1/2}\\hat{j}+2\\hat{k}",
+        "v": "frac",
+        "t": "2\\hat{i}−2\\hat{j}+4\\hat{k}",
         "say": [
          {
-          "hi": "Ye PQ ka mid-point hai; 2:1 me R beech me nahi hota, phir socho.",
-          "dev": "ये पी क्यू का मिड-पॉइंट है; टू इज़ टू वन में, आर बीच में नहीं होता, फिर सोचो।",
-          "en": "This is the mid-point of PQ; in 2:1, R is not in the middle; think again."
+          "hi": "Ye sirf PQ ka two-third hai; position vector O se shuru hota hai, phir socho.",
+          "dev": "ये सिर्फ़ पी क्यू का टू-थर्ड है; पोज़िशन वेक्टर, ओ से शुरू होता है, फिर सोचो।",
+          "en": "This is only two-thirds of PQ; a position vector starts from O; think again."
          }
         ]
        },
@@ -361,7 +717,8 @@
   },
   {
    "id": "checkpoint",
-   "title": "Checkpoint R",
+   "part": "iiia",
+   "title": "(iii) (a) Checkpoint R",
    "scenes": [
     {
      "id": "s04",
@@ -421,8 +778,9 @@
        "type": "write",
        "indent": 1,
        "color": "blue",
-       "mark": "1",
-       "text": "= {2\\vec{q}+1⋅\\vec{p}/2+1}"
+       "mark": "½",
+       "text": "= {2\\vec{q}+1⋅\\vec{p}/2+1}",
+       "check_text": "Position vector of R = {2\\vec{q}+1⋅\\vec{p}/2+1}"
       },
       {
        "at": 0.9,
@@ -508,8 +866,9 @@
        "type": "write",
        "indent": 1,
        "color": "blue",
-       "answer": true,
-       "text": "= {(8\\hat{i}−2\\hat{j}+10\\hat{k})+(\\hat{i}+2\\hat{j}−\\hat{k})/3}"
+       "mark": "½",
+       "text": "= {(8\\hat{i}−2\\hat{j}+10\\hat{k})+(\\hat{i}+2\\hat{j}−\\hat{k})/3}",
+       "check_text": "= {(8\\hat{i}−2\\hat{j}+10\\hat{k})+(\\hat{i}+2\\hat{j}−\\hat{k})/3}"
       },
       {
        "at": 1.8,
@@ -530,8 +889,9 @@
        "type": "write",
        "indent": 1,
        "color": "blue",
-       "answer": true,
-       "text": "= {9\\hat{i}+0\\hat{j}+9\\hat{k}/3}"
+       "mark": "½",
+       "text": "= {9\\hat{i}+0\\hat{j}+9\\hat{k}/3}",
+       "check_text": "= {9\\hat{i}+0\\hat{j}+9\\hat{k}/3}"
       },
       {
        "at": 3.3,
@@ -545,8 +905,9 @@
        "type": "write",
        "indent": 1,
        "color": "green",
-       "answer": true,
-       "text": "= 3\\hat{i}+3\\hat{k}"
+       "mark": "½",
+       "text": "= 3\\hat{i}+3\\hat{k}",
+       "check_text": "= 3\\hat{i}+3\\hat{k}"
       }
      ]
     },
@@ -565,7 +926,7 @@
        "at": 0.3,
        "type": "write",
        "color": "green",
-       "mark": "1",
+       "answer": true,
        "text": "Hence, R's position vector is 3\\hat{i}+3\\hat{k}."
       },
       {
@@ -578,11 +939,322 @@
      ]
     }
    ]
+  },
+  {
+   "id": "external",
+   "part": "iiib",
+   "title": "(iii) (b) Checkpoint S",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "S, outside PQ",
+     "say": [
+      {
+       "hi": "Part three b: S, PQ ko externally 2:1 me divide karta hai.",
+       "dev": "पार्ट थ्री बी: एस, पी क्यू को एक्सटर्नली, टू इज़ टू वन में डिवाइड करता है।",
+       "en": "Part (iii)(b): S divides PQ externally in 2:1."
+      },
+      {
+       "hi": "S, PQ ke bahar, Q ke aage hai: PS 2 parts, QS 1 part.",
+       "dev": "एस, पी क्यू के बाहर, क्यू के आगे है: पी एस टू पार्ट्स, क्यू एस वन पार्ट।",
+       "en": "S is outside PQ, beyond Q: PS is 2 parts, QS is 1 part."
+      },
+      {
+       "hi": "S ka formula grid me dhundho: upar kya, neeche kya?",
+       "dev": "एस का फ़ॉर्मूला ग्रिड में ढूँढो: ऊपर क्या, नीचे क्या?",
+       "en": "Find S's formula in the grid: what goes above, and what below?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "ext"
+      },
+      {
+       "at": 0.02,
+       "type": "show",
+       "ids": [
+        "P",
+        "seg",
+        "Q"
+       ]
+      },
+      {
+       "at": 0.02,
+       "type": "heading",
+       "text": "(iii) (b)"
+      },
+      {
+       "at": 0.05,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(given : \\vec{p} = \\hat{i}+2\\hat{j}−\\hat{k}, \\vec{q} = 4\\hat{i}−\\hat{j}+5\\hat{k})"
+      },
+      {
+       "at": 1.1,
+       "type": "show",
+       "ids": [
+        "ext",
+        "S"
+       ]
+      },
+      {
+       "at": 1.55,
+       "type": "show",
+       "ids": [
+        "ps"
+       ]
+      },
+      {
+       "at": 1.8,
+       "type": "show",
+       "ids": [
+        "qs"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "cell",
+      "device": "where-in-grid",
+      "xp": 10,
+      "prompt": "S's formula: row = top of the fraction, column = bottom",
+      "label": "Tap one of the 6 boxes",
+      "rows": 3,
+      "cols": 2,
+      "rowh": [
+       "2\\vec{q}+1⋅\\vec{p}",
+       "2\\vec{q}−1⋅\\vec{p}",
+       "2\\vec{p}−1⋅\\vec{q}"
+      ],
+      "colh": [
+       "÷ (2+1)",
+       "÷ (2−1)"
+      ],
+      "ok": [
+       2,
+       2
+      ],
+      "value": "✓",
+      "bracket": "none",
+      "wrong": [
+       {
+        "cell": [
+         1,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Ye R ka formula hai, internal division ka; S kahan hai, phir socho.",
+          "dev": "ये आर का फ़ॉर्मूला है, इंटरनल डिवीज़न का; एस कहाँ है, फिर सोचो।",
+          "en": "This is R's formula, for internal division; where is S; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         1,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Upar plus, neeche minus: signs ka mix ho gaya; phir socho.",
+          "dev": "ऊपर प्लस, नीचे माइनस: साइन्स का मिक्स हो गया; फिर सोचो।",
+          "en": "Plus above, minus below: the signs are mixed; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         2,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Upar minus, neeche plus: ye bhi mix hai; phir socho.",
+          "dev": "ऊपर माइनस, नीचे प्लस: ये भी मिक्स है; फिर सोचो।",
+          "en": "Minus above, plus below: this is mixed too; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         3,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Yahan 2, vector p par hai, aur neeche plus; phir socho.",
+          "dev": "यहाँ टू, वेक्टर पी पर है, और नीचे प्लस; फिर सोचो।",
+          "en": "Here the 2 is on vector p, and plus below; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         3,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Yahan 2, vector p par hai; S kis end ke paas hai, phir socho.",
+          "dev": "यहाँ टू, वेक्टर पी पर है; एस किस एंड के पास है, फिर सोचो।",
+          "en": "Here the 2 is on vector p; which end is S near; think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Formula pakka!",
+        "dev": "फ़ॉर्मूला पक्का!",
+        "en": "Formula locked!"
+       },
+       {
+        "hi": "External me upar minus, neeche bhi minus.",
+        "dev": "एक्सटर्नल में ऊपर माइनस, नीचे भी माइनस।",
+        "en": "External: minus above, and minus below too."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Figure dekho: S kis end ke paas hai, aur PQ ke andar ya bahar?",
+        "dev": "फ़िगर देखो: एस किस एंड के पास है, और पी क्यू के अंदर या बाहर?",
+        "en": "Look at the figure: which end is S near, and is it inside or outside PQ?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "title": "S in the copy",
+     "say": [
+      {
+       "hi": "Copy me: 2 vector q minus 1 into vector p, by 2 minus 1.",
+       "dev": "कॉपी में: टू वेक्टर क्यू, माइनस वन इनटू वेक्टर पी, बाय टू माइनस वन।",
+       "en": "In the copy: 2 vector q minus 1 into vector p, over 2 minus 1."
+      },
+      {
+       "hi": "Neeche 2 minus 1, yaani 1: divide karne ko kuch nahi.",
+       "dev": "नीचे टू माइनस वन, यानी वन: डिवाइड करने को कुछ नहीं।",
+       "en": "Below, 2 minus 1 is 1: there is nothing to divide."
+      },
+      {
+       "hi": "2 vector q yaani 8, minus 2, 10; usme se p subtract karo.",
+       "dev": "टू वेक्टर क्यू यानी एट, माइनस टू, टेन; उसमें से पी सब्ट्रैक्ट करो।",
+       "en": "2 vector q is 8, minus 2, 10; subtract p from it."
+      },
+      {
+       "hi": "i cap: 8 minus 1; j cap: minus 2 minus 2.",
+       "dev": "आई कैप: एट माइनस वन; जे कैप: माइनस टू माइनस टू।",
+       "en": "i cap: 8 minus 1; j cap: minus 2 minus 2."
+      },
+      {
+       "hi": "k cap: 10 minus minus 1, yaani 11.",
+       "dev": "के कैप: टेन माइनस माइनस वन, यानी इलेवन।",
+       "en": "k cap: 10 minus minus 1, that is 11."
+      },
+      {
+       "hi": "To S: 7 i cap, minus 4 j cap, plus 11 k cap.",
+       "dev": "तो एस: सेवन आई कैप, माइनस फ़ोर जे कैप, प्लस इलेवन के कैप।",
+       "en": "So S is 7 i cap, minus 4 j cap, plus 11 k cap."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.1,
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "answer": true,
+       "text": "Position vector of S, dividing PQ externally in the ratio 2:1,"
+      },
+      {
+       "at": 0.45,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "mark": "½",
+       "text": "= {2\\vec{q}−1⋅\\vec{p}/2−1}",
+       "check_text": "Position vector of S = {2\\vec{q}−1⋅\\vec{p}/2−1}"
+      },
+      {
+       "at": 0.9,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(external division, so − above and below)"
+      },
+      {
+       "at": 1.5,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(below : 2−1 = 1)"
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(2\\vec{q} = 2(4\\hat{i}−\\hat{j}+5\\hat{k}) = 8\\hat{i}−2\\hat{j}+10\\hat{k})"
+      },
+      {
+       "at": 2.75,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "mark": "½",
+       "text": "= (8\\hat{i}−2\\hat{j}+10\\hat{k})−(\\hat{i}+2\\hat{j}−\\hat{k})",
+       "check_text": "= (8\\hat{i}−2\\hat{j}+10\\hat{k})−(\\hat{i}+2\\hat{j}−\\hat{k})"
+      },
+      {
+       "at": 3.5,
+       "type": "write",
+       "indent": 1,
+       "color": "blue",
+       "text": "= (8−1)\\hat{i}+(−2−2)\\hat{j}+(10+1)\\hat{k}"
+      },
+      {
+       "at": 4.4,
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "(\\hat{k} : 10−(−1) = 10+1)"
+      },
+      {
+       "at": 5.35,
+       "type": "write",
+       "indent": 1,
+       "color": "green",
+       "mark": "1",
+       "text": "= 7\\hat{i}−4\\hat{j}+11\\hat{k}",
+       "check_text": "= 7\\hat{i}−4\\hat{j}+11\\hat{k}"
+      },
+      {
+       "at": 5.85,
+       "type": "write",
+       "color": "green",
+       "answer": true,
+       "text": "Hence, S's position vector is 7\\hat{i}−4\\hat{j}+11\\hat{k}."
+      },
+      {
+       "at": 5.9,
+       "type": "pulse",
+       "ids": [
+        "S"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "remember": [
+  "\\vec{PQ} = \\vec{q}−\\vec{p}: Q's vector minus P's",
   "R nearer Q: \\vec{q} takes the bigger number",
-  "Internal m : n gives {m\\vec{q}+n\\vec{p}/m+n}"
+  "Internal {m\\vec{q}+n\\vec{p}/m+n}, external {m\\vec{q}−n\\vec{p}/m−n}"
  ],
  "words": [
   [
@@ -596,6 +1268,16 @@
    "P and Q are measured from the control station, which is the origin."
   ],
   [
+   "respectively",
+   "In the same order.",
+   "The first vector is for P and the second is for Q."
+  ],
+  [
+   "mid-point",
+   "The point that divides a segment in the ratio 1:1.",
+   "M is halfway between P and Q."
+  ],
+  [
    "divides internally",
    "The point lies on the segment, between its two ends.",
    "R lies on the path, between P and Q."
@@ -606,13 +1288,13 @@
    "PR is 2 parts and RQ is 1 part, so PQ is 3 parts in all."
   ],
   [
-   "respectively",
-   "In the same order.",
-   "The first vector is for P and the second is for Q."
+   "divides externally",
+   "The point lies on the line produced, outside the segment.",
+   "S lies beyond Q, with PS : QS = 2 : 1."
   ]
  ],
  "end": {
-  "title": "Checkpoint R: 3\\hat{i}+3\\hat{k}",
+  "title": "Drone route: PQ, M, then R or S",
   "card": "Try it: ratio 1:2. Where is R now?",
   "card_at": 1.4,
   "answer": true,
@@ -629,8 +1311,9 @@
    }
   ],
   "remember_at": [
+   0.2,
    0.5,
-   0.9
+   0.85
   ]
  }
 }

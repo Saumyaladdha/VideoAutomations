@@ -21,7 +21,9 @@
  },
  "errors": [],
  "warnings": [
-  "lesson: no picture in the opening: show the situation as a figure within the first 10 seconds (pipeline/rules/visual-first.md)"
+  "lesson: no picture in the opening: show the situation as a figure within the first 10 seconds (pipeline/rules/visual-first.md)",
+  "lesson: 3 working lines before \"GVA of Y = 700 − 150 = ₹ 550\" carry no marks: give the formula, the substitution and the main step their share (R13, T3: \"marks on the whole calculation, not only the first and last step\")",
+  "lesson: 3 working lines before \"Output of X = 550 + 200 = ₹ \" carry no marks: give the formula, the substitution and the main step their share (R13, T3: \"marks on the whole calculation, not only the first and last step\")"
  ],
  "asks": [
   [

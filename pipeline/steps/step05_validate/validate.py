@@ -417,7 +417,9 @@ def main():
         main = len(' '.join(s.get('hi', '') for s in (L.get('intro') or []) + ((L.get('end') or {}).get('say') or [])).split())
         lines, given_at, first_mark_at, n, used = [], None, None, 0, set()
         F = P['formats'].get(fmt) or P['formats']['numerical']
+        alt_keys = {str(p_.get('key')) for p_ in (L.get('parts') or []) if p_.get('alt')}   # an OR alternative is not on the main path: its marks replace its partner's
         for sec in secs:
+            if sec.get('part') is not None and str(sec.get('part')) in alt_keys: continue
             for sc in sec.get('scenes', []):
                 main += len(' '.join(s.get('hi', '') for s in sc.get('say') or []).split()); a = sc.get('ask') or {}
                 okl = a.get('ok_say') or next((o.get('say') for o in a.get('options', []) if o.get('ok')), None) or []
@@ -522,6 +524,58 @@ def main():
         Q_ = L.get('question') or {}
         nq = max(0 if Q_.get('options') else len(Q_.get('parts') or []), len(Q_.get('subs') or []))   # an MCQ's listed items (events to order, statements) are not sub-questions
         if nq >= 2: err('parts', f'the question has {nq} parts: give the lesson "parts" and each section its "part", so a student can solve only the part they need (schema.md, pipeline/rules/formats.md "Questions with parts")')
+
+    # ---- how "I solved it → Check your copy" marks the copy (the teachers' second review, 22 Dec 2026; rules/teacher-review.md R13)
+    if L.get('rules') == 2:
+        MCQA = re.compile(r'^\s*(?:[Aa]ns(?:wer)?\.?|[Cc]orrect [Oo]ption)\s*[:.]?\s*\(?([A-D])[).]')   # the same test as the player's copySteps
+        def mval(m):
+            t = {'¼': .25, '½': .5, '1½': 1.5, '2½': 2.5, '3½': 3.5}; m = str(m).strip()
+            if m in t: return t[m]
+            try: return float(m)
+            except ValueError: return sum(t.get(x.strip(), 0) or float(x.strip() or 0) for x in m.split('+'))
+        Q_ = L.get('question') or {}
+        qp = [x if isinstance(x, str) else (x.get('text') or '') for x in list(Q_.get('parts') or []) + list(Q_.get('subs') or []) if isinstance(x, (str, dict))]
+        # T4: every OR alternative is a part of its own, so the student can choose it and the check can check it
+        if any(re.match(r'^\s*OR\b', t) for t in qp) and not any(p.get('alt') for p in parts):
+            err('parts', 'the question has an OR: teach each alternative as its own part ("alt": "<key of the part it replaces>"), so the student can choose it in the parts menu and the copy check checks the one they wrote (teacher-review.md R13, T4)')
+        # T5: the whole question, never one sub-part on its own
+        if qp and re.match(r'^\s*\((ii|iii|iv|v|b|c|d|e)\)', qp[0]):
+            err('question', f'the question starts at "{qp[0][:14]}": show the whole case as the bank gives it, every part (R13, T5)')
+        by_part, sheet_parts = {}, set()
+        for sec in secs:
+            k = None if sec.get('part') is None else str(sec.get('part'))
+            for sc in sec.get('scenes', []):
+                for it in sc.get('board') or []:
+                    if it.get('type') == 'sheet' and any(len(r) > 1 and r[1] not in (None, '') for r in it.get('rows') or []): sheet_parts.add(k)
+                    if not it.get('mark') or it.get('type') == 'mark':
+                        if it.get('type') == 'write': by_part.setdefault(k, []).append((it, 0))
+                        continue
+                    w, txt, m = f'scene {sc.get("id")} board', str(it.get('text') or ''), mval(it['mark'])
+                    mcq = it.get('check') == 'mcq' or (it.get('type') == 'write' and MCQA.match(txt) and it.get('check') != 'line')
+                    if mcq and m != 1: err(w, f'an MCQ answer carries {it["mark"]} marks: an MCQ or assertion–reason answer is all or nothing, 1 mark (R13, T1)')
+                    if mcq and it.get('half'): err(w, '"half" on an MCQ answer: an MCQ is all or nothing (R13, T1)')
+                    if isinstance(it.get('half'), str) and it.get('type') == 'write' and '=' in txt: err(w, '"half" on a formula or working line: a formula written halfway earns 0 (R13, T2)')
+                    if it.get('type') == 'write' and m > 1: err(w, f'one written line carries {it["mark"]} marks: spread them over the working (formula, substitution, each step, answer), at most 1 a line (R13, T3)')
+                    by_part.setdefault(k, []).append((it, m))
+        pm = {str(p.get('key')): mval(p['marks']) for p in parts if p.get('marks') not in (None, '')}
+        for k, items in by_part.items():
+            got = sum(m for _, m in items)
+            # T3: marks on the working, not only on its first and last line. A working line is a written line with "=" that is not a
+            # bracketed side note "( … )" or a heading ending in ":". Three or more of them in a row, unmarked, leading to a marked written line (the answer) fail:
+            # the formula, the substitution and the main step must carry their share.
+            # Maths, Physics and Chemistry give step marks (an error); Accountancy and Economics mark the amounts and entries (a warning).
+            # An MCQ answer is all or nothing: the working before it carries no marks of its own.
+            step_marks = P.get('slug') in ('maths', 'physics', 'chemistry') or str(L.get('subject') or '').lower() in ('maths', 'mathematics', 'physics', 'chemistry')
+            run = 0
+            for it, m in items:
+                t = str(it.get('text') or '').strip()
+                if m:
+                    if it.get('type') == 'write' and run >= 3 and not MCQA.match(t) and it.get('check') != 'mcq':
+                        (err if step_marks else warn)(f'part {k}' if k else 'lesson', f'{run} working lines before "{plain(t)[:28]}" carry no marks: give the formula, the substitution and the main step their share (R13, T3: "marks on the whole calculation, not only the first and last step")')
+                    run = 0
+                elif it.get('type') == 'write' and '=' in t and not t.startswith('(') and not t.endswith(':'): run += 1   # a heading ("Field at the centre (x = 0):") is not working
+            if k is not None and k in pm and k not in sheet_parts and got and abs(got - pm[k]) > 1e-9:
+                err(f'part {k}', f'its marked lines add up to {got:g}, but the part has {pm[k]:g} marks (R13: the copy check counts these lines)')
 
     # ---- the subject's own rules (subjects/<slug>/checks.py)
     try:

@@ -59,6 +59,23 @@
      "en": "Part (ii) gave |A|: minus 22."
     }
    ]
+  },
+  {
+   "key": "iiib",
+   "label": "(iii) (b)",
+   "title": "P = A² − 5A",
+   "marks": 2,
+   "alt": "iiia",
+   "carry": [
+    "From (i): A = \\mat{5,3,1;2,1,3;1,2,4}"
+   ],
+   "say": [
+    {
+     "hi": "Part one se A mila tha; ab isi A ka square chahiye.",
+     "dev": "पार्ट वन से ए मिला था; अब इसी ए का स्क्वेयर चाहिए।",
+     "en": "Part (i) gave us A; now we need the square of this A."
+    }
+   ]
   }
  ],
  "question": {
@@ -68,7 +85,7 @@
    "(ii) [[p2|Find |A|]].",
    "(iii) (a) [[p3|Find A^{−1}]].",
    "OR",
-   "(iii) (b) Determine P = A^2 − 5A."
+   "(iii) (b) [[p4|Determine P = A^2 − 5A]]."
   ]
  },
  "hook": {
@@ -86,7 +103,8 @@
   "three": "<svg viewBox=\"0 -14 400 194\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The three bills side by side. Gautam: 5 pens, 3 bags, 1 box, paid 160 rupees. Vikram: 2 pens, 1 bag, 3 boxes, paid 190 rupees. Ankur: 1 pen, 2 bags, 4 boxes, paid 250 rupees. One pen costs x, one bag y, one box z\"><g data-p=\"gau\"><path class=\"ln thin\" d=\"M22 38H122Q128 38 128 44V165Q128 171 122 171H22Q16 171 16 165V44Q16 38 22 38Z\"/><text class=\"lb t6\" x=\"72\" y=\"60\" text-anchor=\"middle\">Gautam</text><text class=\"lb t1\" x=\"72\" y=\"85\" text-anchor=\"middle\">5 pens</text><text class=\"lb t2\" x=\"72\" y=\"110\" text-anchor=\"middle\">3 bags</text><text class=\"lb t5\" x=\"72\" y=\"135\" text-anchor=\"middle\">1 box</text><text class=\"lb\" x=\"72\" y=\"160\" text-anchor=\"middle\">paid ₹ 160</text></g><g data-p=\"vik\"><path class=\"ln thin\" d=\"M150 38H250Q256 38 256 44V165Q256 171 250 171H150Q144 171 144 165V44Q144 38 150 38Z\"/><text class=\"lb t7\" x=\"200\" y=\"60\" text-anchor=\"middle\">Vikram</text><text class=\"lb t1\" x=\"200\" y=\"85\" text-anchor=\"middle\">2 pens</text><text class=\"lb t2\" x=\"200\" y=\"110\" text-anchor=\"middle\">1 bag</text><text class=\"lb t5\" x=\"200\" y=\"135\" text-anchor=\"middle\">3 boxes</text><text class=\"lb\" x=\"200\" y=\"160\" text-anchor=\"middle\">paid ₹ 190</text></g><g data-p=\"ank\"><path class=\"ln thin\" d=\"M278 38H378Q384 38 384 44V165Q384 171 378 171H278Q272 171 272 165V44Q272 38 278 38Z\"/><text class=\"lb t8\" x=\"328\" y=\"60\" text-anchor=\"middle\">Ankur</text><text class=\"lb t1\" x=\"328\" y=\"85\" text-anchor=\"middle\">1 pen</text><text class=\"lb t2\" x=\"328\" y=\"110\" text-anchor=\"middle\">2 bags</text><text class=\"lb t5\" x=\"328\" y=\"135\" text-anchor=\"middle\">4 boxes</text><text class=\"lb\" x=\"328\" y=\"160\" text-anchor=\"middle\">paid ₹ 250</text></g><g data-p=\"tx\"><text class=\"lb t1\" x=\"72\" y=\"24\" text-anchor=\"middle\">1 pen = ₹ x</text></g><g data-p=\"ty\"><text class=\"lb t2\" x=\"200\" y=\"24\" text-anchor=\"middle\">1 bag = ₹ y</text></g><g data-p=\"tz\"><text class=\"lb t5\" x=\"328\" y=\"24\" text-anchor=\"middle\">1 box = ₹ z</text></g></svg>",
   "expand": "<svg viewBox=\"0 -14 400 182\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The determinant of A expanded along row 1: signs plus, minus, plus; for each element its row and column are shaded and the four numbers left make its minor, written on the right\"><g data-p=\"x11\"><rect class=\"f4\" x=\"84\" y=\"49\" width=\"138\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"91\" y=\"44\" width=\"32\" height=\"108\" rx=\"5\"/><path class=\"ln\" d=\"M278 50V114M354 50V114\"/><text class=\"lb\" x=\"298\" y=\"74\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"334\" y=\"74\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"298\" y=\"104\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"334\" y=\"104\" text-anchor=\"middle\">4</text><text class=\"lb t4\" x=\"316\" y=\"146\" text-anchor=\"middle\">= 1×4 − 3×2</text></g><g data-p=\"x12\"><rect class=\"f4\" x=\"84\" y=\"49\" width=\"138\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"137\" y=\"44\" width=\"32\" height=\"108\" rx=\"5\"/><path class=\"ln\" d=\"M278 50V114M354 50V114\"/><text class=\"lb\" x=\"298\" y=\"74\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"334\" y=\"74\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"298\" y=\"104\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"334\" y=\"104\" text-anchor=\"middle\">4</text><text class=\"lb t4\" x=\"316\" y=\"146\" text-anchor=\"middle\">= 2×4 − 3×1</text></g><g data-p=\"x13\"><rect class=\"f4\" x=\"84\" y=\"49\" width=\"138\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"183\" y=\"44\" width=\"32\" height=\"108\" rx=\"5\"/><path class=\"ln\" d=\"M278 50V114M354 50V114\"/><text class=\"lb\" x=\"298\" y=\"74\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"334\" y=\"74\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"298\" y=\"104\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"334\" y=\"104\" text-anchor=\"middle\">2</text><text class=\"lb t4\" x=\"316\" y=\"146\" text-anchor=\"middle\">= 2×2 − 1×1</text></g><g data-p=\"h11\"><rect class=\"hi\" x=\"134\" y=\"84\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"180\" y=\"84\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"134\" y=\"120\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"180\" y=\"120\" width=\"38\" height=\"28\" rx=\"5\"/></g><g data-p=\"h12\"><rect class=\"hi\" x=\"88\" y=\"84\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"180\" y=\"84\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"88\" y=\"120\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"180\" y=\"120\" width=\"38\" height=\"28\" rx=\"5\"/></g><g data-p=\"h13\"><rect class=\"hi\" x=\"88\" y=\"84\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"134\" y=\"84\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"88\" y=\"120\" width=\"38\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"134\" y=\"120\" width=\"38\" height=\"28\" rx=\"5\"/></g><g data-p=\"grid\" data-on><text class=\"lb b\" x=\"66\" y=\"104.5\" text-anchor=\"end\">|A| =</text><path class=\"ln\" d=\"M78 42V154M228 42V154\"/><text class=\"lb\" x=\"107\" y=\"68.5\" text-anchor=\"middle\">5</text><text class=\"lb\" x=\"153\" y=\"68.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"199\" y=\"68.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"107\" y=\"104.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"153\" y=\"104.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"199\" y=\"104.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"107\" y=\"140.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"153\" y=\"140.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"199\" y=\"140.5\" text-anchor=\"middle\">4</text></g><g data-p=\"sg1\"><text class=\"lb t3\" x=\"107\" y=\"32\" text-anchor=\"middle\">+</text><text class=\"lb t4\" x=\"153\" y=\"32\" text-anchor=\"middle\">−</text><text class=\"lb t3\" x=\"199\" y=\"32\" text-anchor=\"middle\">+</text></g></svg>",
   "minor": "<svg viewBox=\"0 -14 400 178\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Left: the sign pattern of the cofactors, row by row. Right: A with one row and one column shaded; the four numbers left make the minor\"><g data-p=\"sr1\"><text class=\"lb b\" x=\"106\" y=\"26\" text-anchor=\"middle\">Signs</text><path class=\"ln thin\" style=\"stroke-opacity:.25\" d=\"M40 44H172V80H40ZM84 44V80M128 44V80\"/><text class=\"lb t3\" x=\"62\" y=\"69\" text-anchor=\"middle\">+</text><text class=\"lb t4\" x=\"106\" y=\"69\" text-anchor=\"middle\">−</text><text class=\"lb t3\" x=\"150\" y=\"69\" text-anchor=\"middle\">+</text></g><g data-p=\"sr2\"><path class=\"ln thin\" style=\"stroke-opacity:.25\" d=\"M40 80H172V116H40ZM84 80V116M128 80V116\"/><text class=\"lb t4\" x=\"62\" y=\"105\" text-anchor=\"middle\">−</text><text class=\"lb t3\" x=\"106\" y=\"105\" text-anchor=\"middle\">+</text><text class=\"lb t4\" x=\"150\" y=\"105\" text-anchor=\"middle\">−</text></g><g data-p=\"sr3\"><path class=\"ln thin\" style=\"stroke-opacity:.25\" d=\"M40 116H172V152H40ZM84 116V152M128 116V152\"/><text class=\"lb t3\" x=\"62\" y=\"141\" text-anchor=\"middle\">+</text><text class=\"lb t4\" x=\"106\" y=\"141\" text-anchor=\"middle\">−</text><text class=\"lb t3\" x=\"150\" y=\"141\" text-anchor=\"middle\">+</text></g><g data-p=\"x11\"><rect class=\"f4\" x=\"236\" y=\"49\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"243\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x12\"><rect class=\"f4\" x=\"236\" y=\"49\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"287\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x13\"><rect class=\"f4\" x=\"236\" y=\"49\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"331\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x21\"><rect class=\"f4\" x=\"236\" y=\"85\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"243\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x22\"><rect class=\"f4\" x=\"236\" y=\"85\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"287\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x23\"><rect class=\"f4\" x=\"236\" y=\"85\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"331\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x31\"><rect class=\"f4\" x=\"236\" y=\"121\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"243\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x32\"><rect class=\"f4\" x=\"236\" y=\"121\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"287\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"x33\"><rect class=\"f4\" x=\"236\" y=\"121\" width=\"132\" height=\"26\" rx=\"5\"/><rect class=\"f4\" x=\"331\" y=\"44\" width=\"30\" height=\"108\" rx=\"5\"/></g><g data-p=\"h11\"><rect class=\"hi\" x=\"284\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h12\"><rect class=\"hi\" x=\"240\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"240\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h13\"><rect class=\"hi\" x=\"240\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"240\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h21\"><rect class=\"hi\" x=\"284\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h22\"><rect class=\"hi\" x=\"240\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"240\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h23\"><rect class=\"hi\" x=\"240\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"240\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"120\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h31\"><rect class=\"hi\" x=\"284\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h32\"><rect class=\"hi\" x=\"240\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"240\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"328\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"h33\"><rect class=\"hi\" x=\"240\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"48\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"240\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/><rect class=\"hi\" x=\"284\" y=\"84\" width=\"36\" height=\"28\" rx=\"5\"/></g><g data-p=\"grid\" data-on><text class=\"lb b\" x=\"302\" y=\"26\" text-anchor=\"middle\">A</text><path class=\"ln\" d=\"M230 42V154M374 42V154\"/><text class=\"lb\" x=\"258\" y=\"68.5\" text-anchor=\"middle\">5</text><text class=\"lb\" x=\"302\" y=\"68.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"346\" y=\"68.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"258\" y=\"104.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"302\" y=\"104.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"346\" y=\"104.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"258\" y=\"140.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"302\" y=\"140.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"346\" y=\"140.5\" text-anchor=\"middle\">4</text></g></svg>",
-  "adj": "<svg viewBox=\"0 0 400 178\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two three by three grids in matrix brackets: the cofactors of A on the left, adj A on the right. Column 1 of the cofactors is row 1 of adj A\"><rect data-p=\"hc1\" class=\"hi\" x=\"40\" y=\"58\" width=\"42\" height=\"108\" rx=\"6\"/><rect data-p=\"r1\" class=\"hi\" x=\"235\" y=\"59\" width=\"144\" height=\"30\" rx=\"6\"/><g data-p=\"cof\" data-on><text class=\"lb t1\" x=\"111\" y=\"22\" text-anchor=\"middle\">Cofactors</text><path class=\"ln s1\" d=\"M37 52H30V172H37\"/><path class=\"ln s1\" d=\"M185 52H192V172H185\"/><path class=\"ln thin\" style=\"stroke-opacity:.16\" d=\"M86 59V165M136 59V165M40 93H182M40 131H182\"/><text class=\"lb sm b\" x=\"61\" y=\"46\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"111\" y=\"46\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"161\" y=\"46\" text-anchor=\"middle\">3</text><text class=\"lb sm b\" x=\"18\" y=\"79\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"18\" y=\"117\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"18\" y=\"155\" text-anchor=\"middle\">3</text><text class=\"lb t1\" x=\"61\" y=\"80.5\" text-anchor=\"middle\">−2</text><text class=\"lb t1\" x=\"111\" y=\"80.5\" text-anchor=\"middle\">−5</text><text class=\"lb t1\" x=\"161\" y=\"80.5\" text-anchor=\"middle\">3</text><text class=\"lb t1\" x=\"61\" y=\"118.5\" text-anchor=\"middle\">−10</text><text class=\"lb t1\" x=\"111\" y=\"118.5\" text-anchor=\"middle\">19</text><text class=\"lb t1\" x=\"161\" y=\"118.5\" text-anchor=\"middle\">−7</text><text class=\"lb t1\" x=\"61\" y=\"156.5\" text-anchor=\"middle\">8</text><text class=\"lb t1\" x=\"111\" y=\"156.5\" text-anchor=\"middle\">−13</text><text class=\"lb t1\" x=\"161\" y=\"156.5\" text-anchor=\"middle\">−1</text></g><g data-p=\"adj\" data-on><text class=\"lb t2\" x=\"307\" y=\"22\" text-anchor=\"middle\">adj A</text><path class=\"ln s2\" d=\"M233 52H226V172H233\"/><path class=\"ln s2\" d=\"M381 52H388V172H381\"/><path class=\"ln thin\" style=\"stroke-opacity:.16\" d=\"M282 59V165M332 59V165M236 93H378M236 131H378\"/><text class=\"lb sm b\" x=\"257\" y=\"46\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"307\" y=\"46\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"357\" y=\"46\" text-anchor=\"middle\">3</text><text class=\"lb sm b\" x=\"214\" y=\"79\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"214\" y=\"117\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"214\" y=\"155\" text-anchor=\"middle\">3</text></g><g data-p=\"r1\"><text class=\"lb g\" x=\"257\" y=\"80.5\" text-anchor=\"middle\">−2</text><text class=\"lb g\" x=\"307\" y=\"80.5\" text-anchor=\"middle\">−10</text><text class=\"lb g\" x=\"357\" y=\"80.5\" text-anchor=\"middle\">8</text></g><g data-p=\"r2\"><text class=\"lb t2\" x=\"257\" y=\"118.5\" text-anchor=\"middle\">−5</text><text class=\"lb t2\" x=\"307\" y=\"118.5\" text-anchor=\"middle\">19</text><text class=\"lb t2\" x=\"357\" y=\"118.5\" text-anchor=\"middle\">−13</text></g><g data-p=\"r3\"><text class=\"lb t2\" x=\"257\" y=\"156.5\" text-anchor=\"middle\">3</text><text class=\"lb t2\" x=\"307\" y=\"156.5\" text-anchor=\"middle\">−7</text><text class=\"lb t2\" x=\"357\" y=\"156.5\" text-anchor=\"middle\">−1</text></g></svg>"
+  "adj": "<svg viewBox=\"0 0 400 178\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two three by three grids in matrix brackets: the cofactors of A on the left, adj A on the right. Column 1 of the cofactors is row 1 of adj A\"><rect data-p=\"hc1\" class=\"hi\" x=\"40\" y=\"58\" width=\"42\" height=\"108\" rx=\"6\"/><rect data-p=\"r1\" class=\"hi\" x=\"235\" y=\"59\" width=\"144\" height=\"30\" rx=\"6\"/><g data-p=\"cof\" data-on><text class=\"lb t1\" x=\"111\" y=\"22\" text-anchor=\"middle\">Cofactors</text><path class=\"ln s1\" d=\"M37 52H30V172H37\"/><path class=\"ln s1\" d=\"M185 52H192V172H185\"/><path class=\"ln thin\" style=\"stroke-opacity:.16\" d=\"M86 59V165M136 59V165M40 93H182M40 131H182\"/><text class=\"lb sm b\" x=\"61\" y=\"46\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"111\" y=\"46\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"161\" y=\"46\" text-anchor=\"middle\">3</text><text class=\"lb sm b\" x=\"18\" y=\"79\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"18\" y=\"117\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"18\" y=\"155\" text-anchor=\"middle\">3</text><text class=\"lb t1\" x=\"61\" y=\"80.5\" text-anchor=\"middle\">−2</text><text class=\"lb t1\" x=\"111\" y=\"80.5\" text-anchor=\"middle\">−5</text><text class=\"lb t1\" x=\"161\" y=\"80.5\" text-anchor=\"middle\">3</text><text class=\"lb t1\" x=\"61\" y=\"118.5\" text-anchor=\"middle\">−10</text><text class=\"lb t1\" x=\"111\" y=\"118.5\" text-anchor=\"middle\">19</text><text class=\"lb t1\" x=\"161\" y=\"118.5\" text-anchor=\"middle\">−7</text><text class=\"lb t1\" x=\"61\" y=\"156.5\" text-anchor=\"middle\">8</text><text class=\"lb t1\" x=\"111\" y=\"156.5\" text-anchor=\"middle\">−13</text><text class=\"lb t1\" x=\"161\" y=\"156.5\" text-anchor=\"middle\">−1</text></g><g data-p=\"adj\" data-on><text class=\"lb t2\" x=\"307\" y=\"22\" text-anchor=\"middle\">adj A</text><path class=\"ln s2\" d=\"M233 52H226V172H233\"/><path class=\"ln s2\" d=\"M381 52H388V172H381\"/><path class=\"ln thin\" style=\"stroke-opacity:.16\" d=\"M282 59V165M332 59V165M236 93H378M236 131H378\"/><text class=\"lb sm b\" x=\"257\" y=\"46\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"307\" y=\"46\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"357\" y=\"46\" text-anchor=\"middle\">3</text><text class=\"lb sm b\" x=\"214\" y=\"79\" text-anchor=\"middle\">1</text><text class=\"lb sm b\" x=\"214\" y=\"117\" text-anchor=\"middle\">2</text><text class=\"lb sm b\" x=\"214\" y=\"155\" text-anchor=\"middle\">3</text></g><g data-p=\"r1\"><text class=\"lb g\" x=\"257\" y=\"80.5\" text-anchor=\"middle\">−2</text><text class=\"lb g\" x=\"307\" y=\"80.5\" text-anchor=\"middle\">−10</text><text class=\"lb g\" x=\"357\" y=\"80.5\" text-anchor=\"middle\">8</text></g><g data-p=\"r2\"><text class=\"lb t2\" x=\"257\" y=\"118.5\" text-anchor=\"middle\">−5</text><text class=\"lb t2\" x=\"307\" y=\"118.5\" text-anchor=\"middle\">19</text><text class=\"lb t2\" x=\"357\" y=\"118.5\" text-anchor=\"middle\">−13</text></g><g data-p=\"r3\"><text class=\"lb t2\" x=\"257\" y=\"156.5\" text-anchor=\"middle\">3</text><text class=\"lb t2\" x=\"307\" y=\"156.5\" text-anchor=\"middle\">−7</text><text class=\"lb t2\" x=\"357\" y=\"156.5\" text-anchor=\"middle\">−1</text></g></svg>",
+  "sq": "<svg viewBox=\"0 0 400 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A squared is A times A: the matrix A twice, side by side. On the answer, row 1 of the first A and column 1 of the second A are highlighted\"><rect data-p=\"rw1\" class=\"hi\" x=\"47\" y=\"50\" width=\"114\" height=\"26\" rx=\"6\"/><rect data-p=\"cl1\" class=\"hi\" x=\"240\" y=\"49\" width=\"32\" height=\"96\" rx=\"6\"/><g data-p=\"ga\" data-on><text class=\"lb t1\" x=\"104\" y=\"24\" text-anchor=\"middle\">A</text><path class=\"ln s1\" d=\"M45 43H38V151H45\"/><path class=\"ln s1\" d=\"M163 43H170V151H163\"/><text class=\"lb\" x=\"64\" y=\"69.5\" text-anchor=\"middle\">5</text><text class=\"lb\" x=\"104\" y=\"69.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"144\" y=\"69.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"64\" y=\"103.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"104\" y=\"103.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"144\" y=\"103.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"64\" y=\"137.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"104\" y=\"137.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"144\" y=\"137.5\" text-anchor=\"middle\">4</text></g><text class=\"lb b\" x=\"200\" y=\"103.5\" text-anchor=\"middle\">×</text><g data-p=\"gb\" data-on><text class=\"lb t1\" x=\"296\" y=\"24\" text-anchor=\"middle\">A</text><path class=\"ln s1\" d=\"M237 43H230V151H237\"/><path class=\"ln s1\" d=\"M355 43H362V151H355\"/><text class=\"lb\" x=\"256\" y=\"69.5\" text-anchor=\"middle\">5</text><text class=\"lb\" x=\"296\" y=\"69.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"336\" y=\"69.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"256\" y=\"103.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"296\" y=\"103.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"336\" y=\"103.5\" text-anchor=\"middle\">3</text><text class=\"lb\" x=\"256\" y=\"137.5\" text-anchor=\"middle\">1</text><text class=\"lb\" x=\"296\" y=\"137.5\" text-anchor=\"middle\">2</text><text class=\"lb\" x=\"336\" y=\"137.5\" text-anchor=\"middle\">4</text></g></svg>"
  },
  "sections": [
   {
@@ -391,8 +409,9 @@
        "at": 1.6,
        "type": "write",
        "color": "blue",
+       "mark": "½",
        "text": "x+2y+4z = 250",
-       "answer": true
+       "check_text": "The three equations: 5x+3y+z = 160, 2x+y+3z = 190, x+2y+4z = 250"
       },
       {
        "at": 2.1,
@@ -405,7 +424,7 @@
        "at": 2.45,
        "type": "write",
        "color": "blue",
-       "mark": "1",
+       "mark": "½",
        "text": "\\mat{5,3,1;2,1,3;1,2,4}\\mat{x;y;z} = \\mat{160;190;250}"
       },
       {
@@ -693,8 +712,8 @@
        "at": 0.45,
        "type": "write",
        "color": "blue",
-       "text": "Since |A| = −22 ≠ 0, A^{−1} exists.",
-       "answer": true
+       "mark": "½",
+       "text": "Since |A| = −22 ≠ 0, A^{−1} exists."
       },
       {
        "at": 1.05,
@@ -724,7 +743,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{11} = +(1×4−3×2) = +(4−6) = −2",
+       "text": "(A_{11} = +(1×4−3×2) = +(4−6) = −2)",
        "answer": true
       },
       {
@@ -744,7 +763,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{12} = −(2×4−3×1) = −(8−3) = −5",
+       "text": "(A_{12} = −(2×4−3×1) = −(8−3) = −5)",
        "answer": true
       },
       {
@@ -764,7 +783,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{13} = +(2×2−1×1) = +(4−1) = 3",
+       "text": "(A_{13} = +(2×2−1×1) = +(4−1) = 3)",
        "answer": true
       }
      ]
@@ -807,7 +826,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{21} = −(3×4−1×2) = −(12−2) = −10",
+       "text": "(A_{21} = −(3×4−1×2) = −(12−2) = −10)",
        "answer": true
       },
       {
@@ -827,7 +846,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{22} = +(5×4−1×1) = +(20−1) = 19",
+       "text": "(A_{22} = +(5×4−1×1) = +(20−1) = 19)",
        "answer": true
       },
       {
@@ -852,7 +871,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{23} = −(5×2−3×1) = −(10−3) = −7",
+       "text": "(A_{23} = −(5×2−3×1) = −(10−3) = −7)",
        "answer": true
       }
      ],
@@ -924,6 +943,11 @@
        "hi": "Cofactors: 8, minus 13, minus 1.",
        "dev": "कोफ़ैक्टर्स: एट, माइनस थर्टीन, माइनस वन।",
        "en": "The cofactors: 8, minus 13, minus 1."
+      },
+      {
+       "hi": "Ab nau cofactors unki position par ek matrix me likho.",
+       "dev": "अब नौ कोफ़ैक्टर्स उनकी पोज़िशन पर एक मैट्रिक्स में लिखो।",
+       "en": "Now write the nine cofactors in their places, as one matrix."
       }
      ],
      "board": [
@@ -951,7 +975,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{31} = +(3×3−1×1) = +(9−1) = 8",
+       "text": "(A_{31} = +(3×3−1×1) = +(9−1) = 8)",
        "answer": true
       },
       {
@@ -971,7 +995,7 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{32} = −(5×3−1×2) = −(15−2) = −13",
+       "text": "(A_{32} = −(5×3−1×2) = −(15−2) = −13)",
        "answer": true
       },
       {
@@ -991,8 +1015,16 @@
        "type": "write",
        "color": "blue",
        "size": "sm",
-       "text": "A_{33} = +(5×1−3×2) = +(5−6) = −1",
+       "text": "(A_{33} = +(5×1−3×2) = +(5−6) = −1)",
        "answer": true
+      },
+      {
+       "at": 2.5,
+       "type": "write",
+       "color": "blue",
+       "mark": "½",
+       "text": "Matrix of cofactors = \\mat{−2,−5,3;−10,19,−7;8,−13,−1}",
+       "check_text": "The nine cofactors (as a list or as one matrix): A_{11} = −2, A_{12} = −5, A_{13} = 3, A_{21} = −10, A_{22} = 19, A_{23} = −7, A_{31} = 8, A_{32} = −13, A_{33} = −1"
       }
      ]
     }
@@ -1146,15 +1178,15 @@
        "at": 0.3,
        "type": "write",
        "color": "blue",
-       "mark": "1",
+       "mark": "½",
        "text": "adj A = \\mat{−2,−10,8;−5,19,−13;3,−7,−1}"
       },
       {
        "at": 1.3,
        "type": "write",
        "color": "blue",
-       "mark": "½",
-       "text": "∴ A^{−1} = {1/|A|} adj A"
+       "text": "∴ A^{−1} = {1/|A|} adj A",
+       "answer": true
       },
       {
        "at": 2.2,
@@ -1185,6 +1217,219 @@
        "indent": 1,
        "mark": "½",
        "text": "= {1/22} \\mat{2,10,−8;5,−19,13;−3,7,1}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sq",
+   "title": "P = A² − 5A",
+   "part": "iiib",
+   "scenes": [
+    {
+     "id": "s11",
+     "title": "One entry of A²",
+     "say": [
+      {
+       "hi": "OR wala part: P equal to A square minus 5 A.",
+       "dev": "ऑर वाला पार्ट: पी इक्वल टू, ए स्क्वेयर माइनस फ़ाइव ए।",
+       "en": "The OR part: P = A^2 − 5A."
+      },
+      {
+       "hi": "A square yaani A into A: do matrices ka product.",
+       "dev": "ए स्क्वेयर यानी ए इनटू ए: दो मैट्रिसेज़ का प्रोडक्ट।",
+       "en": "A^2 means A times A: the product of two matrices."
+      },
+      {
+       "hi": "Copy me nikalo: A square ki row 1, column 1 wali entry kitni hai?",
+       "dev": "कॉपी में निकालो: ए स्क्वेयर की रो वन, कॉलम वन वाली एंट्री कितनी है?",
+       "en": "Work it out in your copy: what is the entry in row 1, column 1 of A^2?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "sq"
+      },
+      {
+       "at": 0.05,
+       "type": "heading",
+       "text": "(iii) (b)"
+      },
+      {
+       "at": 0.5,
+       "type": "write",
+       "color": "blue",
+       "size": "sm",
+       "text": "(to find : P = A^2 − 5A)"
+      },
+      {
+       "at": 1.45,
+       "type": "write",
+       "color": "blue",
+       "text": "A^2 = \\mat{5,3,1;2,1,3;1,2,4}\\mat{5,3,1;2,1,3;1,2,4}",
+       "answer": true
+      },
+      {
+       "at": "ans",
+       "type": "show",
+       "ids": [
+        "rw1",
+        "cl1"
+       ]
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "color": "blue",
+       "size": "sm",
+       "text": "(R_1 × C_1 : 5×5+3×2+1×1 = 25+6+1 = 32)"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "Work out A^2, row 1, column 1, on paper. Tap its value (one of 4)",
+      "xp": 10,
+      "options": [
+       {
+        "v": "sq",
+        "t": "25",
+        "say": [
+         {
+          "hi": "Ye sirf 5 ka square hai; matrix ka square entry by entry nahi hota, phir socho.",
+          "dev": "ये सिर्फ़ फ़ाइव का स्क्वेयर है; मैट्रिक्स का स्क्वेयर एंट्री बाय एंट्री नहीं होता, फिर सोचो।",
+          "en": "This is just 5 squared; a matrix is not squared entry by entry; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "32",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi!",
+          "dev": "सही!",
+          "en": "Right!"
+         },
+         {
+          "hi": "Row 1 into column 1: 25 plus 6 plus 1, yaani 32.",
+          "dev": "रो वन इनटू कॉलम वन: ट्वेंटी फ़ाइव प्लस सिक्स प्लस वन, यानी थर्टी टू।",
+          "en": "Row 1 into column 1: 25 + 6 + 1, that is 32."
+         }
+        ]
+       },
+       {
+        "v": "rr",
+        "t": "35",
+        "say": [
+         {
+          "hi": "Ye row 1 into row 1 ho gaya; doosre A se row nahi lete, phir socho.",
+          "dev": "ये रो वन इनटू रो वन हो गया; दूसरे ए से रो नहीं लेते, फिर सोचो।",
+          "en": "That is row 1 times row 1; from the second A you do not take a row; think again."
+         }
+        ]
+       },
+       {
+        "v": "cc",
+        "t": "30",
+        "say": [
+         {
+          "hi": "Ye column 1 into column 1 hai; pehle A se column nahi lete, phir socho.",
+          "dev": "ये कॉलम वन इनटू कॉलम वन है; पहले ए से कॉलम नहीं लेते, फिर सोचो।",
+          "en": "That is column 1 times column 1; from the first A you do not take a column; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "A into A: pehle A se kya lete ho, aur doosre A se kya?",
+        "dev": "ए इनटू ए: पहले ए से क्या लेते हो, और दूसरे ए से क्या?",
+        "en": "A times A: what do you take from the first A, and what from the second?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s12",
+     "title": "A², 5A and P",
+     "say": [
+      {
+       "hi": "Baaki entries bhi isi tarah: har row into har column.",
+       "dev": "बाक़ी एंट्रीज़ भी इसी तरह: हर रो इनटू हर कॉलम।",
+       "en": "The other entries the same way: each row into each column."
+      },
+      {
+       "hi": "Inko jodo: ye raha A square.",
+       "dev": "इनको जोड़ो: ये रहा ए स्क्वेयर।",
+       "en": "Add them up: here is A^2."
+      },
+      {
+       "hi": "5 A me A ki har entry 5 se multiply hoti hai.",
+       "dev": "फ़ाइव ए में ए की हर एंट्री फ़ाइव से मल्टिप्लाई होती है।",
+       "en": "In 5A, every entry of A is multiplied by 5."
+      },
+      {
+       "hi": "Ab A square se 5 A ki corresponding entries subtract karo.",
+       "dev": "अब ए स्क्वेयर से फ़ाइव ए की कॉरेस्पॉन्डिंग एंट्रीज़ सबट्रैक्ट करो।",
+       "en": "Now subtract the corresponding entries of 5A from A^2."
+      },
+      {
+       "hi": "Ye raha P, aur yahi answer hai.",
+       "dev": "ये रहा पी, और यही आंसर है।",
+       "en": "Here is P, and this is the answer."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.45,
+       "type": "write",
+       "color": "blue",
+       "indent": 1,
+       "mark": "½",
+       "text": "= \\mat{25+6+1,15+3+2,5+9+4;10+2+3,6+1+6,2+3+12;5+4+4,3+2+8,1+6+16}"
+      },
+      {
+       "at": 1.45,
+       "type": "write",
+       "color": "blue",
+       "indent": 1,
+       "mark": "½",
+       "text": "= \\mat{32,20,18;15,13,17;13,13,23}"
+      },
+      {
+       "at": 2.4,
+       "type": "write",
+       "color": "blue",
+       "mark": "½",
+       "text": "5A = \\mat{25,15,5;10,5,15;5,10,20}"
+      },
+      {
+       "at": 3.1,
+       "type": "write",
+       "color": "blue",
+       "text": "∴ P = A^2−5A",
+       "answer": true
+      },
+      {
+       "at": 3.55,
+       "type": "write",
+       "color": "blue",
+       "indent": 1,
+       "text": "= \\mat{32−25,20−15,18−5;15−10,13−5,17−15;13−5,13−10,23−20}",
+       "answer": true
+      },
+      {
+       "at": 4.4,
+       "type": "write",
+       "color": "green",
+       "indent": 1,
+       "mark": "½",
+       "text": "= \\mat{7,5,13;5,8,2;8,3,3}"
       }
      ]
     }

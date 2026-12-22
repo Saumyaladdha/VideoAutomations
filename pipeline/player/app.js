@@ -26,38 +26,56 @@ async function scQues(){
   for (const sel = new Set();;) { const a = await ask();
     if (a.act === "ptog") { sel.has(a.v) ? sel.delete(a.v) : sel.add(a.v);
       document.querySelectorAll(".pchb").forEach(b => { const on = sel.has(b.dataset.v); b.classList.toggle("sel", on); b.setAttribute("aria-pressed", on); });
-      const go = document.querySelector(".pchgo"); if (go) { go.disabled = !sel.size; go.textContent = sel.size ? `Solve ${Q.parts.filter(p => sel.has(p.key)).map(p => p.label).join(", ")}` : "Solve the chosen parts"; } continue; }
+      const go = document.querySelector(".pchgo"); if (go) { go.disabled = !sel.size; go.textContent = sel.size ? `Solve ${Q.parts.filter(p => sel.has(p.key)).map(p => (p.alt ? "OR " : "") + p.label).join(", ")}` : "Solve the chosen parts"; } continue; }
     if (a.act !== "a") continue;
     if (a.v === "parts" && sel.size) { picked = true; stopLine(); return "part:" + Q.parts.filter(p => sel.has(p.key)).map(p => p.key).join(","); }
     if (a.v === "solved" || a.v === "stuck") { picked = true; stopLine(); return a.v; } }
 }
 
-/* "Solve kar liya": match the copy with the model answer, step by step, and count marks */
-const MDEF = [["full","Yes, I wrote it"],["half","Half / wrong"],["no","Not written"]];
+/* "Solve kar liya": match the copy with the model answer, step by step, and count marks.
+   Marking (the teachers' second review, rules/teacher-review.md R13): an MCQ or assertion–reason answer is all or nothing and the letter
+   alone earns it; every other line is right or wrong (a formula written halfway earns 0); a half only where the line names what earns it.
+   A question with an OR: the student first says which alternative they wrote, and that one is checked. */
+const MDEF = [["full","Yes, I wrote it"],["no","No, or it is wrong"]];
+const optsOf = s => s.kind === "mcq" ? [["full", s.letter ? `Yes, I chose (${s.letter})` : "Yes, this option"], ["no", "No, or left blank"]]
+  : s.half ? [["full","Yes, all of it"], ["half", s.half.t], ["no","No, or it is wrong"]] : MDEF;
+const mkWord = m => `${fmtM(m)} ${m > 1 ? "marks" : "mark"}`;
 function milaoBoard(st){
   const got = st.res.reduce((a,b) => a + (b || 0), 0);
   return `<div class="mh"><span class="chalkt hwf">Check your copy</span><span class="score">${fmtM(got)} <small>/ ${Q.marks}</small></span></div><div class="steps">`
     + Q.MS.map((s,i) => { const r = st.res[i], cur = i === st.i && !st.end;
       const si = r == null ? `<span class="si">${i+1}</span>` : r === s.m ? `<span class="si ok">✓</span>` : r > 0 ? `<span class="si hf">½</span>` : `<span class="si no">✕</span>`;
-      return `<div class="st${cur ? " cur" : ""}">${si}<span>${s.short}</span><span class="mk">${r == null ? fmtM(s.m) : fmtM(r) + "/" + fmtM(s.m)}</span></div>`; }).join("")
+      return `<div class="st${cur ? " cur" : ""}">${si}<span class="sx">${s.short}</span><span class="mk">${r == null ? fmtM(s.m) : fmtM(r) + "/" + fmtM(s.m)}</span></div>`; }).join("")
     + `</div><div class="cl dim msn">Marks split is a sample. Check it against the marking scheme.</div>`;
 }
 function milaoSheet(st){
-  const s = Q.MS[st.i], last = st.i === Q.MS.length - 1, o = s.opts || MDEF;
+  const s = Q.MS[st.i], last = st.i === Q.MS.length - 1, o = optsOf(s), mcq = s.kind === "mcq";
   return st.mist
     ? { q:"Students often slip here. Take care.", cn:`Step ${st.i+1}/${Q.MS.length}`, body:`<div class="model">${s.full}</div><div class="mist">${capHTML(ENT(Q.mxLine(st.i)))}</div>`, foot:btn(last ? "See the result →" : "Next step →", "next", {ghost:true}) }
-    : { q:"Did you write this in your copy?", cn:`Step ${st.i+1}/${Q.MS.length} · ${fmtM(s.m)} mark`, body:`<div class="model">${s.full}</div><div style="height:8px"></div>` + optsHTML(o, {}, "h"), opts:o };
+    : { q:mcq ? "Did you choose this option?" : "Did you write this in your copy?", cn:`Step ${st.i+1}/${Q.MS.length} · ${mkWord(s.m)}${mcq ? " · all or nothing" : ""}`,
+        body:`<div class="model ckm">${s.full}</div>` + (mcq ? `<div class="msl">The letter alone gets the full mark.</div>` : `<div style="height:8px"></div>`) + optsHTML(o, {}, "h ck"), opts:o };   // a long line scrolls inside its box: the choices are always in sight
 }
 async function scMilao(){
   MODE = "check"; setStage(0); flush(); setSheet(null);
+  /* an OR in the question: which one did the student write? Then the check covers that one, and the marks stay out of the same total */
+  const alts = [];
+  Q.MS = Q.msFor(alts);
+  for (const [a, b] of Q.orPairs || []) {
+    setBoard(Q.paper());
+    const base = a.label.replace(/\s*\([a-z]\)\s*$/, "") || a.label;
+    setSheet({ q:`${MX(base)} had an OR. Which one did you solve?`, cn:"Answer check", body:optsHTML([[a.key, `${MX(a.label)} ${esc(a.title || "")}`], [b.key, `${MX(b.label)} ${esc(b.title || "")}`]], {}, "ck v") });
+    if (CAP.mm_or) sayBg("mm_or");
+    const v = await askV([a.key, b.key]); stopLine(); if (v === b.key) alts.push(b.key);
+  }
+  Q.MS = Q.msFor(alts);
   const st = {i:0, res:[], mist:false, end:false};
   const draw = () => { setBoard(milaoBoard(st)); if (st.end) setSheet(null); else setSheet(milaoSheet(st)); };
-  setBoard(milaoBoard(st)); await say("mm_intro");
+  setBoard(milaoBoard(st)); setSheet(null); await say("mm_intro");
   for (st.i = 0; st.i < Q.MS.length; st.i++) {
     setStep(st.i); st.mist = false; draw(); sayBg(Q.msLine(st.i));
-    const v = await askV(["full","half","no"]); stopLine(); const s = Q.MS[st.i];
+    const s = Q.MS[st.i], v = await askV(optsOf(s).map(x => x[0])); stopLine();
     if (v === "full") { st.res[st.i] = s.m; draw(); await wait(350); continue; }
-    st.res[st.i] = v === "half" && s.m === 1 ? .5 : 0; st.mist = true; draw();
+    st.res[st.i] = v === "half" && s.half ? s.half.v : 0; st.mist = true; draw();
     await say(Q.mxLine(st.i), {soft:true, prompt:true}); await waitOrTap(1800); stopLine();   // no "continue" tap needed: the next step comes by itself, the button only skips ahead
   }
   st.end = true; P.marks = st.res.reduce((a,b) => a + b, 0); draw(); await say("m_done");
@@ -175,7 +193,7 @@ async function runQ(qid, start, part, back){
     for (const k of order) {
       const pk = sel && Q.partOf ? Q.partOf(k) : null, p = pk != null ? Q.parts.find(x => x.key === pk) : null;
       if (p && !sel.has(pk)) {                                                              // a part the student did not ask for:
-        if (p.alt || k !== p.first) continue;                                               //   an OR alternative is skipped; otherwise
+        if (p.alt || k !== p.first || Q.parts.some(x => x.alt != null && String(x.alt) === pk && sel.has(x.key))) continue;   //   an OR alternative is skipped, and so is the part whose alternative the student chose; otherwise
         if (!first) { await wait(450); check(tok); }
         const v = await Q.checkPart(pk)(); check(tok); first = false;                       //   its answer is shown to check their own; "teach me" plays it after all
         if (v === "teach") { sel.add(pk); BACK.taught.add(pk); } else continue;

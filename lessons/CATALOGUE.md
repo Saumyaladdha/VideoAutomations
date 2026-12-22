@@ -26,8 +26,8 @@ Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 |---|---|---|---|---|---|---|---|---|---|
 | [c12-chem-carbonyl-01](chemistry/c12-chem-carbonyl-01/) | Four clues name A, B and C | 8. Aldehydes, Ketones and Carboxylic Acids | 3 | identify-from-case | earlier bank Q4 | sort/given-or-asked, tiles/next-step, tiles/compute | 2:17 of 2:30 | 17 | PASS |
 | [c12-chem-d-block-01](chemistry/c12-chem-d-block-01/) | Yellow turned orange | 4. The d- and f-Block Elements | 1 | situation-application | earlier bank Q1 | mcq/why | 0:54 of 1:15 | 12 | PASS |
-| [c12-chem-electrochemistry-01](chemistry/c12-chem-electrochemistry-01/) | Zn–Cu cell: will it run? | 2. Electrochemistry | 4 | source-analysis | chem-ch02-q016 | tiles/units-or-sign, pick/predict-then-see, cell/where-in-grid, mcq/compute | 1:57 of 3:30 | 17 | PASS |
-| [c12-chem-solutions-01](chemistry/c12-chem-solutions-01/) | Count the particles first | 1. Solutions | 5 | multi-step-numerical | earlier bank Q5 | mcq/why, tiles/compute, examine/be-the-examiner, sort/choose-formula | 2:32 of 4:00 | 19 | PASS |
+| [c12-chem-electrochemistry-01](chemistry/c12-chem-electrochemistry-01/) | Zn–Cu cell: will it run? | 2. Electrochemistry | 4 | source-analysis | chem-ch02-q016 | tiles/units-or-sign, pick/predict-then-see, cell/where-in-grid, mcq/compute, mcq/compute | 1:57 of 3:30 | 17 | PASS |
+| [c12-chem-solutions-01](chemistry/c12-chem-solutions-01/) | Count the particles first | 1. Solutions | 5 | multi-step-numerical | earlier bank Q5 | mcq/why, tiles/compute, examine/be-the-examiner, sort/choose-formula | 2:35 of 4:00 | 19 | PASS |
 
 Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
@@ -40,9 +40,9 @@ Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
 | Lesson | Title | Chapter | Marks | Pattern | Question | Asks | Voice | 1st ask | Check |
 |---|---|---|---|---|---|---|---|---|---|
-| [c12-math-determinants-01](maths/c12-math-determinants-01/) | Three bills, one matrix | 4. Determinants | 4 | situation-application | earlier bank QChapter 4 · Case Based Q2 | cell/where-in-grid, mcq/compute, tiles/units-or-sign, mcq/next-step | 2:17 of 3:30 | 19 | PASS |
+| [c12-math-determinants-01](maths/c12-math-determinants-01/) | Three bills, one matrix | 4. Determinants | 4 | situation-application | earlier bank QChapter 4 · Case Based Q2 | cell/where-in-grid, mcq/compute, tiles/units-or-sign, mcq/next-step, tiles/compute | 2:21 of 3:30 | 19 | PASS |
 | [c12-math-integrals-01](maths/c12-math-integrals-01/) | Is this integral really 3? | 7. Integrals | 1 | misconception-check | earlier bank QChapter 7 · Assertion–Reason Q1 | tiles/next-step, mcq/why | 1:13 of 1:15 | 19 | PASS |
-| [c12-math-vectors-01](maths/c12-math-vectors-01/) | Section formula: R at 2:1 | 10. Vector Algebra | 2 | formula-numerical | earlier bank QChapter 10 · Case Based Q3, part (iii) (a) | mcq/predict-then-see, examine/be-the-examiner | 1:08 of 2:00 | 16 | PASS |
+| [c12-math-vectors-01](maths/c12-math-vectors-01/) | Drone route: PQ, M, R, S | 10. Vector Algebra | 4 | situation-application | earlier bank QChapter 10 · Case Based Q3 | tiles/compute, mcq/predict-then-see, examine/be-the-examiner, cell/where-in-grid | 1:48 of 3:30 | 17 | PASS |
 
 Style of each lesson (hook, opening, skeleton, exam write-up, ending):
 
