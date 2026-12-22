@@ -91,3 +91,67 @@ After both fixes:
 - A fresh agent then re-checks the lesson.
 
 Verdict: FIX
+
+## Re-check after the fixes
+
+Reviewer: a new fresh agent (did not write this lesson, did not make the first final check). State checked: `lesson.json` 21 Dec 22:06, `index.html` and the voice clips `s02_hint`, `s09_hint` 22:28, screenshots of all three sizes 22 Dec 11:09 to 11:12, so they were taken after the last change and show the current lesson. (The writer's note that the tests could not finish is out of date: all three runs finished on 22 Dec.)
+
+### The numbers
+- `validate.py`: PASS, 0 errors, 12 warnings (the same 9 "three or more =" on the cofactor lines and 3 C8 line counts as before; they follow from "write every step").
+- `test/360x640-wrong`, `test/1280x720`, `test/390x844` `report.json`: finished true; errors, overflow, hidden, sizeChanges, figure, figureNotes, tapWarnings, figcut all empty; every ask found; at 360x640 a wrong answer was tapped first on each of the 4 asks.
+- Speech check 0 wrong. `s02_hint` 12 words, 3.23 words/s; `s09_hint` 14 words, 3.02 words/s.
+- Python, again from A = [[5,3,1],[2,1,3],[1,2,4]]:
+  - |A| = −22.
+  - Cofactors [[−2,−5,3],[−10,19,−7],[8,−13,−1]], adj A = [[−2,−10,8],[−5,19,−13],[3,−7,−1]].
+  - 22·A⁻¹ = [[2,10,−8],[5,−19,13],[−3,7,1]], A·A⁻¹ = I, prices 10, 20, 50.
+  - All nine written cofactor lines agree term by term.
+  - The distractors are right: s04 gives 8 (middle term +), −28 (last term −) and 22 (each minor as bc − ad). s07 gives 7 (no sign) and −13 (A₃₂). s09 gives −2, −5, 3 (row 1 of the cofactors) and −2, 10, 8 (minors of column 1).
+  - s02: A[2][3] = 3, and the nudged cells hold (3,2) = 2 and (1,3) = 1.
+  - Everything matches the teachers' model answer in `question.json`.
+
+### The two fixes
+1. **s02 hint: applied, and it passes.** The new hint is "First write Vikram's bill as an equation in x, y and z." That is the first line of the model method. It does not say that a bill is a row of A or that the unknowns are its columns. Between (2,3) and the figure's (3,2), the student still has to know how the coefficient matrix is laid out.
+2. **s09 hint: applied, and it passes.** The new hint is "Recall the definition of adj A: how is it made from the matrix of cofactors?" It asks for the definition without giving it. The word "transpose" appears only after the answer: in the ans line, in the green status, in the copy-row nudge, and in the end Remember.
+
+Nothing that states the rule comes before either answer. I checked the hook, the intro, Sir's lines, the prompts, the status lines, the figures (data-p groups `hc1`, `r1`, `sr2`, `h23`, `x23` only at "ans"), and the remember list, which the player shows only at the end.
+
+### The asks (judged again from the start)
+
+| Scene | Kind | On the board / said before the ask opens | Verdict | Why |
+|---|---|---|---|---|
+| s02 | cell (9 cells) | The bills figure side by side with "1 pen = ₹ x" and so on; "(i)"; "(to find : A, X and B, with AX = B)". Sir: "The three bills will make one matrix equation: AX = B." | pass | An outsider is split between (2,3) and the figure's own (3,2), so the chapter's layout of A decides. This is the (i) mark. The hint is now the method, not the rule. The nudges come only after a wrong tap. |
+| s04 | mcq (4) | "(ii)", the figure of \|A\| alone, with no signs and no shading. | pass | No working is shown, and an outsider cannot expand a 3 × 3. All three wrong values are computed real mistakes. The hint gives the method (the minor of 5), not a value. |
+| s07 | tiles (3) | A₁₁ to A₂₂ with their products; the sign grid with row 1 only; the A_ij formula. No shading for A₂₃. | pass | The student finds the minor (10 − 3) and its sign. 7 and −13 are real mistakes. The hint is the method. |
+| s09 | mcq (3) | The cofactor grid and an empty adj A grid. Nothing about the transpose is said or written. | pass | Row against column of the cofactors is the guide's named trap, and the chapter decides it. The hint no longer states the fact. |
+
+Wording:
+- Every prompt can be understood without Sir.
+- Praise is at most 13 words, a word and the reason.
+- Nudges are 12 to 18 words and all end "phir socho" / "think again".
+- The hints are 11 and 15 words.
+- The screen is English, with no Devanagari.
+
+Every calculation Sir says is a written line in the same scene. The end shows the whole (iii)(a) model answer, `answer: true` plus the marked lines: the "Let" line, the three equations, AX = B with A, X and B, the \|A\| chain, "Since \|A\| ≠ 0", all nine cofactors, adj A and A⁻¹ with both lines.
+
+### Screens
+I looked at all four `360x640-wrong` sheets, all three `1280x720` sheets, and `390x844/sheet1.png`. I opened these singly: `360x640-wrong/02_1-0-ask.png`, `23_ask-s07.png`, `30_4-0-ask.png`, `38_5-0-end.png`, `39_end.png`; `1280x720/21_4-0-ask.png`, `26_5-0-end.png`, `27_end.png`; `390x844/27_end.png`.
+
+I found no fault that blocks the lesson:
+- No stamp sits on numbers.
+- All options are fully visible.
+- Only the cells, options and tiles look tappable.
+- The bills stay visible when s02 opens.
+- No end line is cut at the right edge.
+- There is no draft tag.
+
+Polish. None of it misleads a student, and none of it is required.
+- `360x640-wrong/23_ask-s07.png`: the A₂₃ card covers the A₂₁ and A₂₂ lines, and half of the A₁₂ line peeks at the card's top edge. At 390x844 (`17_ask-s07.png`) they are visible. The ask needs only A and the formula, which are both shown.
+- `360x640-wrong/38_5-0-end.png` and `1280x720/26_5-0-end.png`: while the board glides at the end, the "Earlier boards · 6" pill touches "adj A" of the top line and the last letter of "THE INVERSE". This is a shared-player issue already in `pipeline/KNOWN-ISSUES.md`.
+- s02 card: it could end "(one of 9 cells)" for R4. The cell grid makes the choice obvious, and the C4 test raised no warning.
+- s09: the option "−2, 10, 8" is the weakest distractor, because the signed cofactors are on the board. It is still a real mistake, so keep it.
+- The word card "adjoint (adj A)", one tap away under Aa, gives the book's definition (R11). The new hint "Recall the definition" may send a student there. That is learning the definition, and the student still has to apply it. Leave it.
+
+### Fixes
+None.
+
+Verdict: PASS

@@ -43,3 +43,61 @@ Looked at: sheets 0–2 of `360x640-wrong`, sheets 0–1 of `1280x720`; singly `
 Polish, not blocking: the end card's model answer holds the four marked lines and the answer but not the two formulas or the two "Intermediate consumption of … = purchases from …" lines of the teachers' answer (the Economics teacher liked the formula written before the numbers). If they are wanted there, mark those board lines `"answer": true` and check at 360x640 that the end board still starts at the model answer's top.
 
 Verdict: FIX
+
+## Re-check after the fixes
+
+Checked on 22 Dec 2026 by a fresh checker (did not write, review or fix this lesson): `lesson.json` of 21 Dec 19:50; voice and speech check 20:28 (29 of 29 clips, 0 wrong, 0 without a current recording); `index.html` 20:28; screenshots 390x844 22 Dec 11:05, 360x640-wrong 11:05 and 1280x720 11:06 (all after the build, so they show this `lesson.json`; the 360x640 run the writer could not finish has now finished); `script.md` 21 Dec 22:44. The writer's account (`writer-notes.md`, "final-check fixes") was checked against the files, not taken on trust.
+
+**The three fixes**
+
+1. Applied. s05 say 0 is now "Ab firm X: uska output table me diya hi nahi hai." / "Now firm X: its output is not given in the table at all." The line "GVA of X = GVA of Y = ₹ 550 crore (given equal)." is at `"ans"`, just before "Intermediate consumption of X = purchases from Y = ₹ 200 crore". The option C nudge is "Question dobara padho: equal kya diya hai, output ya GVA, phir socho." (12 words). On screen (`360x640-wrong/14_ask-s05.png`) only "4 Across to firm X" and "Step 2: Output of firm X" are above the card. After the answer (`18_after-s05.png`, `19_3-0-ask.png`) the working reads: GVA of X (given equal), Intermediate consumption of X, the formula, then 550 + 200 = ₹ 750 crore ✓ 1. Clips `s05` and `s05_w2` were recorded again.
+2. Applied. The `s02` line-1 nudge is "Line one me sirf formula hai; NCERT ka GVA formula yaad karo, phir socho." (14 words). It points the student to the formula and no longer says the line is right. Clip `s02_w0` was recorded again.
+3. Done. `validate.py c12-eco-national-income-02`, run now: PASS, 0 errors, 1 warning (no picture in the opening, as before), pattern T A:examine T T A:mcq A:tiles A:mcq, about 3.2 min of speech. `compare`: 0 errors, 0 warnings. `test/*/report.json` at all three sizes: finished; errors, overflow, hidden, sizeChanges, figure, tapWarnings and figcut all empty. `script.md` carries the three new lines.
+
+The writer also applied the first check's polish: `"answer": true` on six more lines (the two formulas in s03, "Intermediate consumption of Y = …" in s04, "GVA of X = GVA of Y …" and "Intermediate consumption of X = …" in s05, "Firm Y has no exports …" in s07). That polish asked for one check: that at 360x640 the end board still starts at the model answer's top. It does not; see the screen fault below.
+
+**The asks, judged again**
+
+| Scene | Kind | On the board and said before it | Verdict | Why |
+|---|---|---|---|---|
+| s02 | examine, Kunal's 3 lines | The question card (its table one tap away behind "Full question"). Kunal's copy: "GVA = Output − Intermediate consumption" / "Intermediate consumption = ₹ 200 crore" / "GVA = 700 − 200 = ₹ 500 crore". Hook: "Kunal lost marks in Step 1." Sir: "Be the examiner: is each of Kunal's lines right or wrong?" | pass | Line 2 needs the chapter: Y's intermediate consumption is its own purchases (row iv, 150), not its sales to X (row ii, 200). Line 3 follows from it. The key is ✓ ✗ ✗. Every nudge now points without answering: line 1 to the NCERT formula, line 2 to "a firm's own purchases", line 3 to "check line two first". Praise is 13 words. |
+| s05 | mcq (4) | In view: only the section heading and "Step 2: Output of firm X". Above, scrolled off: Given (with "GVA of X = GVA of Y"), both formulas, the firms figure, the red note, "Intermediate consumption of Y = purchases from X = ₹ 150 crore", "GVA of Y = 700 − 150 = ₹ 550 crore ✓ 1". Sir: "Now firm X: its output is not given in the table at all. So how do we get the Output of X?" | pass | The student now does the whole Step 2 line. They read "equal" as equal GVA, not equal output (C, a real misreading). They turn the GVA formula round (A, 550 − 200 = 350, is the sign slip). They take X's own purchase, 200, not Y's 150 (D, the question's own trap). The key is B, ₹ 750 crore, as in the teachers' answer. Three options start with "550", which shows X's GVA, but the equality is stated in the question itself; the chapter steps are still the student's. Nudges are 12 to 14 words and end "phir socho". |
+| s06 | tiles 700 / 650 / 600 / 750 | Heading "Step 3: Domestic sales" and the bar "Firm X · Output: 750". Sir: "X's output is 750 crore, but not all of it was sold at home. So what are X's domestic sales?" | pass | The student takes the Value of Output formula the other way round and chooses which items come off and with which sign. Each wrong tile is a computed real slip: 750 − 100 + 50 = 700 (stock added), 750 − 100 = 650 (stock forgotten), 750 (nothing taken off). The formula line and the split bar come only after the right answer. |
+| s07 | mcq (4) | The split bar of X (600 / 100 / 50), the bar "Firm Y · Output: 700", and the X formula line. Sir: "…the question asks for both the firms. So what will Y's domestic sales be?" | pass | Two things are needed: an item the table does not give is nil, and Y's sales to firm X are still domestic sales. ₹ 500 crore (700 − 200) and "Cannot be found" are real slips, and ₹ 550 crore (Y's GVA) is a mix-up. The reason line "Firm Y has no exports…" is written only after the answer. |
+
+Numbers recomputed in Python: GVA of Y = 700 − 150 = 550. GVA of X = 550. Output of X = 550 + 200 = 750 (check: 750 − 200 = 550). Domestic sales of X = 750 − 100 − 50 = 600 (check: 600 + 100 + 50 = 750). Domestic sales of Y = 700. Wrong options: 550 − 200 = 350; 550 + 150 = 700; 750 − 100 + 50 = 700; 750 − 100 = 650; 700 − 200 = 500; Kunal's 700 − 200 = 500. The split figure is to scale: 360 units for 750 gives 288 / 48 / 24, and 700 gives 336. All four marked lines and both formulas equal the teachers' answer in `question.json`. Praise lines are 11 to 13 words and nudges 12 to 16 words (Hinglish), all ending "phir socho". No Devanagari on screen, no draft tag.
+
+**Screens looked at.** Sheets 0–2 of 360x640-wrong and 0–1 of 1280x720. Singly: `360x640-wrong/14_ask-s05.png`, `33_4-1-end.png`, `34_end.png`, `1280x720/22_end.png` and `390x844/22_end.png`. Every ask card shows all its options, or all three marking rows with ✓ and ✗, and says what to tap. Only the buttons look tappable. The firms and split figures are clean, with colours by firm and item.
+
+**Screen fault**
+
+- **End screen: the model answer no longer fits, and its top is out of view** (`360x640-wrong/34_end.png`, `1280x720/22_end.png`, `390x844/22_end.png`). With the six extra answer lines the block is 11 lines long, about 20 wrapped lines at 360x640. That is about 420 px of the roughly 325 px of board above the end card.
+  - **At 360x640 and 1280x720:** the end title "Two firms: X ₹ 600 crore, Y ₹ 700 crore", the "Model answer" label, both formulas, "Intermediate consumption of Y …" and the first mark "GVA of Y = 700 − 150 = ₹ 550 crore ✓ 1" are all above the top edge. The first visible line, "GVA of X = GVA of Y = ₹ 550 crore (given …", is cut through by the edge. A teacher sees "Marks: 4 of 4" with only three ✓ 1 on screen.
+  - **At 390x844:** the title and the "Model answer" label are above the edge.
+  - **Before the polish** the first final check saw the whole end board, from the title to the remember points, in view at these sizes.
+  - **The shared player is involved:** `ansTop` (KNOWN-ISSUES, "End board and the model answer") should glide the answer's top back into view. These shots are taken 3.5 s into the end, and other long-answer lessons built after the 19:44 runtime change show the same state (`c12-eco-national-income-03/test/360x640-wrong/40_end.png`, `c12-pol-bipolarity-02/test/360x640-wrong/20_end.png`).
+  - **Why it still counts here:** even after that glide, a block this tall cannot be seen whole at 360x640 or 1280x720. Either its top or its last lines (the fourth ✓ 1, the Answer line, "Marks: 4 of 4") are under the end card. The lesson can avoid this, and the first check made the polish conditional on exactly this.
+- Shared, not counted: the "45 XP in this question" chip is half under the end card at all three sizes (KNOWN-ISSUES). Passing frames while the board glides: `33_4-1-end.png` (the pill over the split figure's "sold at home: 600" as the figure leaves the view and the end title is half written), `19_3-0-ask.png` and `32_after-s07.png`.
+
+**Fixes**
+
+1. **Make the end card's model answer fit.** In `lesson.json` remove `"answer": true` from these five board items and change nothing else:
+   - s03 `"GVA = Value of Output − Intermediate Consumption"`
+   - s03 `"Value of Output = Domestic Sales + Exports + Change in Stock"`
+   - s04 `"Intermediate consumption of Y = purchases from X = ₹ 150 crore"`
+   - s05 `"GVA of X = GVA of Y = ₹ 550 crore (given equal)."`
+   - s05 `"Intermediate consumption of X = purchases from Y = ₹ 200 crore"`
+
+   Keep `"answer": true` on s07 "Firm Y has no exports and no change in stock, so all its output is sold at home." (the reason behind the fourth mark) and on the "Answer: Domestic sales of X = ₹ 600 crore, of Y = ₹ 700 crore." line. The model answer then reads:
+   - GVA of Y = 700 − 150 = ₹ 550 crore ✓ 1
+   - Output of X = 550 + 200 = ₹ 750 crore ✓ 1
+   - Domestic sales of X = 750 − 100 − 50 = ₹ 600 crore ✓ 1
+   - Firm Y has no exports … sold at home.
+   - Domestic sales of Y = Output of Y = ₹ 700 crore ✓ 1
+   - Answer: …
+   - Marks: 4 of 4
+
+   This is the block the first check saw fit, plus the line for Y. The formulas stay on the board in s03, written before the numbers as the teacher wants. No spoken words change, so no voice is needed.
+2. **Check the end screens.** After fix 1 run `validate.py`, `compare.py`, `build.py` and the three screen tests (360x640 `--wrong`, 390x844, 1280x720), then export `script.md`. In the end screenshots (`*_end.png`) at 360x640 and 1280x720, everything must be in view above the end card: the title "Two firms: X ₹ 600 crore, Y ₹ 700 crore", the "Model answer" label, all four "✓ 1" lines, the Answer line and "Marks: 4 of 4". No line may be cut at the top edge. If anything is still above the edge at 360x640, also remove `"answer": true` from "Firm Y has no exports …" (that is exactly the state the first check saw fit), and rebuild and test again.
+
+Verdict: FIX

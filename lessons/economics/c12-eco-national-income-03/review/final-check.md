@@ -99,3 +99,41 @@ Looked at: all four sheets of `360x640-wrong`, sheets 0 and 1 of `1280x720`, she
 3. After 1 and 2: build, the three screen tests (check at 360x640 that "Govt’s free medicines" fits its tile in at most two lines), and export `script.md` again.
 
 Verdict: FIX
+
+## Second re-check
+
+Checked on 22 Dec 2026, 11:15: `lesson.json`, `index.html` and the clips `s04_w0`, `s08_ok` of 21 Dec, 19:47; `script.md` of 21:19 (matches `lesson.json`: the medicines tile and the new s08 praise are in it); screenshots of 22 Dec, 11:11 to 11:13 (newer than the lesson, and they show the current asks). A fresh checker who did not write the lesson and did not review it before.
+
+**The writer's account, checked.** Fix 1: tile 0 is `{"v": "med", "t": "Govt’s free medicines"}` with the nudge as written (16 words hi, 17 en, ends "phir socho"); say lines, figure, prompt, tile order, Used car, Scholarship and hint are unchanged. Clip `s04_w0` is 6.87 s (nudge limit 7 s). Fix 2: the s08 praise is "Kamaal! / Pollution ka harm GDP se minus nahi hota." (9 words); clip `s08_ok` is 4.74 s (was 7.2 s; limit 6 s). Fix 3: built, tested, `script.md` exported again; "Govt’s free medicines" fits its tile in two lines at 360x640 (`14_ask-s04.png`) and at 1280x720 (`11_ask-s04.png`). `validate.py` run again now: 0 errors. One slip in `writer-notes.md`: its heading says 22:15, but the files it describes are from 19:47 (the speech check of 19:47 covers the two new clips). That does not change the lesson.
+
+### The asks, judged fresh
+
+| Scene | Kind | On the board and said before it | Verdict | Why |
+|---|---|---|---|---|
+| s02 | sort, 4 cards, 2 boxes | Question card; note "Only final expenditure is counted (consumption, investment, government and net exports)". Sir has said the same. | pass | An outsider puts the tyres (a firm buys them) and the pension (the government spends it) in Counted. Sorting them out needs "intermediate good" and "transfer payment": the two precautions, 1½ + 1½. |
+| s04 | tiles (Govt’s free medicines / Used car / Scholarship) | Figure: Govt → "₹ salary" → Teacher, Govt → "₹ old-age pension" → Old person. Sir: "The salary is counted, the old-age pension is not. Which payment is left out for the same reason?" "classes" and "nothing in return" are not on the figure until the praise (`14_ask-s04.png`, `18_after-s04.png`). | pass | Every tile is one a real student picks: "free medicines" is the "free means a transfer" mistake (the government buys a good, so it is government final consumption expenditure and is counted); "Used car" is left out but for another reason (no new output). An outsider sees two free things from the government and has no way to choose; only "nothing is given in return" picks the scholarship. The reason is not on the screen, in the hint (it asks what the government gets back) or in a nudge. Answer checked against the teachers' point 2 ("old-age pensions, scholarships … not made in return for any good or service"). |
+| s06 | mcq (defended / refuted / partly true) | Part (ii) on the card, "Defend or refute" highlighted; no formula, no verdict | pass | The verdict line is 1 mark and the trap: "defended" is what a student who equates GDP with welfare writes, "partly true" is the hedge that loses the mark. Asked before the proof; the formula comes after it. |
+| s08 | mcq (harm deducted / harm not deducted / nothing added) | Heading "(ii) GDP and welfare", nothing written under it. Sir: a factory's output rose, its waste pollutes a river; what is added to GDP, what is taken off? | pass | Needs the chapter: GDP takes no account of harmful externalities. A is the real mistake, and Sir's "what is taken off?" makes it tempting rather than giving the answer away. The right answer is B, not the first. The line "Pollution: a harmful externality, not deducted from GDP" appears only with the praise (`35_after-s08.png`, `36_4-0-ask.png`). It is part of the teachers' third point (1 mark). |
+
+Numbers recomputed in Python: 105 ÷ 107 = 0.9813 (board: "≈ 0.98 < 1"); ₹ 10,00,000 ÷ 100 = ₹ 10,000; challenge 107 ÷ 105 = 1.019 (per head rises, so "defend" is right there); marks 1½ + 1½ + 1 + 1 + 1 = 6, as the teachers' answer. Word counts: s04 nudge 16 / 17 (hi / en), s04 praise 14, s08 praise 9 (hi) / 10 (en). Choose-one asks: 2 of 4 (the validator allows ceil(4/3) = 2).
+
+### The screens
+
+Looked at: all four sheets of `360x640-wrong` and all three of `1280x720`. Singly: `360x640-wrong/03_ask-s02.png`, `14_ask-s04.png`, `15_after-s04.png` (wrong tap on the medicines), `18_after-s04.png`, `22_ask-s06.png`, `31_ask-s08.png`, `35_after-s08.png`, `40_end.png`; `1280x720/11_ask-s04.png`, `28_end.png`; `390x844/28_end.png`.
+
+- No lesson fault. Nothing covers the figure or the lines; every tile and option is fully visible (`13_1-1-ask.png` cuts the tiles only while the card is still sliding up; `14_ask-s04.png` is the open card); only the tiles and options look tappable; no draft tag, no Devanagari. The question is one tap away (the question button in the top bar) during s04 and s08, and on the board during s02 and s06.
+- End screens: the model answer is complete (part (i) with both precautions and their reasons; part (ii) with the verdict line, population growth with the 5% / 7% example, distribution of GDP with externalities; "Marks: 6 of 6"). No end line is cut at the right edge (`360x640-wrong/40_end.png`, `390x844/28_end.png`, `1280x720/28_end.png`).
+- Shared player, not this lesson, both already in `pipeline/KNOWN-ISSUES.md`: the "N XP in this question" chip is half under the end card at all three sizes; the "Earlier boards" pill sits over the part heading for a moment while the board glides (`360x640-wrong/08_1-0-s03.png`).
+
+### The numbers
+
+- `validate.py`: PASS, 0 errors, 3 warnings (s02 prompt long; s04 tiles 0 and 2 long; both tiles fit in two lines on screen). Voice 148 s of 300 s, 4 asks (4 or 5 allowed), first ask at 18 s, longest talk 40 s.
+- `test/*/report.json` at 360x640-wrong, 390x844 and 1280x720: finished; errors, overflow, hidden, sizeChanges and figure are all empty. The wrong-first run tapped "med" in s04 and "deduct" in s08 and got the nudges.
+
+### Polish (not blocking)
+
+1. The s08 praise repeats the right option instead of giving the reason; the board line written at the same moment names "harmful externality". If the clip is recorded again some day: "Kamaal! Harm ka market price nahi, isliye GDP se minus nahi hota." (12 words; check it stays under 6 s.)
+2. The s04 prompt would be clearer without Sir as "Which payment is left out of national income for the same reason as the old-age pension?" (screen only, no voice).
+3. Figure labels such as "₹ old-age pension" and "nothing in return" are about 10 px on a 360 px screen (noted before).
+
+Verdict: PASS
