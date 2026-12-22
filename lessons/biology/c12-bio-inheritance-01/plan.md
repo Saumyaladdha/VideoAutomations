@@ -243,3 +243,57 @@ Warnings left, with the reason:
 
 - A table header that keeps lower-case letters (`cols` are set in capitals, so gametes A and a cannot be the header of a Punnett square). Worked around with a first row.
 - At ask 4 (s08) on phones, the answer card covers most of the Punnett square: the student sees the title and the gametes row and must scroll up for the cells. Sir recalls the square in s08 and the status line says "II-1: a child of I-1 and I-2, both Aa". A way to keep a named block in view above the answer card would help.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`; Biology: "a bit lengthy, lacks engagement, can be concise"; the explanation of this question was judged correct) and the outsider test added the same day (R7: a person who has not studied the chapter must not be able to answer an ask from the screen). The sections above describe the first version; this section says what the lesson is now. `lesson.json` is written by `make_lesson.py` (the first `make_lesson.py` was out of date and is replaced).
+
+| | Before | Now | Budget (4 marks) |
+|---|---|---|---|
+| Voice, main path | 298 s recorded (226 s by its words) | 108 s by its words (about 125 s at the voice's pace: genotypes are spelt out) | 210 s |
+| Asks | 6: lightning, mcq, pick, sort, tiles, mcq with a bet | 4: mcq, tiles, sort, mcq | 3 or 4 |
+| First ask | 31 s | 13 s | 20 s |
+| Longest talk | 66 s | 29 s | 45 s |
+
+**The lesson now, ask by ask**
+
+| Part | Scene | What happens | Marks on the copy |
+|---|---|---|---|
+| | s01 | the question card: the stem gives "autosome-linked recessive"; the marks are for the evidence | |
+| (a) | s02, ask 1 `mcq` | which fact from the pedigree proves "recessive"? | |
+| (a) | s03 | the same pattern in III-1; such parents are carriers; the point "(a) Recessive" with the people named | 1 |
+| (b) | s04, ask 2 `tiles` | suppose the gene is on the X: which relative of II-2 must be affected? (mother / father / brother) | |
+| (b) | s05 | a daughter always gets her father's only X (drawn now, after the answer); I-1 is unaffected; the point "(b) Autosomal" | 1 |
+| (c) | s06, ask 3 `sort` | the student sorts II-3, III-1, I-1, II-1 and II-4 into aa / Aa / AA or Aa (the lesson's one panel ask) | |
+| (c) | s07 | the genotype line with its reason | 1 |
+| (c) | s08 | Sir writes the Punnett square row by row, the ratio and {1/4} (25%) | ½ |
+| (c) | s09, ask 4 `mcq` | the trap: the probability that II-1 is a carrier ({2/3}, not {1/2}) | |
+| (c) | s10 | the square with the aa cell crossed; the line with the reason and {2/3} | ½ |
+
+**The four asks and the chapter knowledge each needs (the outsider test)**
+
+| Ask | What it needs from the chapter | What is not on the screen before it |
+|---|---|---|
+| 1 `mcq` (why) | a recessive trait can appear in a child of two unaffected parents; a dominant one cannot. The wrong options are real mistakes: "few are affected, so recessive" and the fact that belongs to (b) | Sir does not state the rule; the hook and the intro no longer mention the affected children and their parents |
+| 2 `tiles` (what if) | sex-linked inheritance: a daughter gets one X from her father, so an affected daughter of an X-linked recessive trait needs an affected father. The usual mistake, "X comes from the mother", is an option | the rule and its drawing (`xtest`) come after the answer |
+| 3 `sort` | genotype notation: affected = aa (homozygous recessive), a carrier = Aa (heterozygous), an unaffected person with no affected child shown = AA or Aa | no genotype is written on the pedigree before the sort; Sir gives only the symbols A and a |
+| 4 `mcq` (compute) | conditional probability on the monohybrid ratio: II-1 is known to be unaffected, so the aa cell is dropped: 2 of 3. Reading the square on the board gives 2 of 4 = {1/2}, the wrong option most students choose | the reason and the crossed cell come after the answer |
+
+The first rules-2 version failed this test in three asks: ask 1 was a count of filled symbols after Sir had said what to count; ask 2 came after Sir had said and drawn "a daughter always gets her father's X"; the sort came after a status line that gave the rule and after Aa had been written beside I-1. All three were replaced or stripped of the give-away. The bet on ask 4 was removed: a plain option card is one tap less and the screen says exactly what to do. After the ask review (`review/ask-review-1.md`, verdict PASS, four polish points applied): the two nudges of ask 1 and the "mother" nudge of ask 2 no longer name the place that is the answer (they point to "the generation above an affected child" and to "who has only one X"); the prompt of ask 2 is a question, not a blank; both prompts say how many choices there are. Once the genotypes are written on the pedigree no person is pulsed any more (a pulsing symbol grew with its number into the genotype under it), and the three options of ask 1 are one line each so that the whole pedigree stays visible above the card at 360×640.
+
+**What was cut, and why**
+- The true-or-false round at the start (`lightning`, 5 cards): a warm-up that earned no mark; it also pushed the first real step to 31 s (R7). The student now starts with the evidence itself at 13 s.
+- The `mcq` on the parents' genotype in (a): the same rule is the student's job in the sort of (c), where it earns the mark (R7, R11).
+- The `pick` on the pedigree in (b): three Biology lessons already use a tap on the figure, and `compare.py` fails a subject where every lesson has one. The pedigree stays pinned above the tiles.
+- The `tiles` ask on {1/4}: the easy half mark, and finishing a square Sir has set up fails the outsider test; Sir writes the square, the ratio and the chance, every step on the board (R9).
+- Praise that ran 10 to 20 s: now one word and the reason (at most 15 words) (R8).
+- Nudges: one line each, at most 18 words, pointing at the pedigree or the square, ending "phir socho" (R8).
+- The end: 2 sentences, about 8 s, the 2/3 trap (R8). The end board draws the model answer (`"end": {"answer": true}`, R10).
+
+**Figures:** the two small figures (`xtest`, `two3`) lost their cartoon faces and drawn sperm and eggs (R8, R12). `xtest` is now one compact row (father, his Y and his only X, the daughter, the mother's X) so that the point of (b) is not cut off under the pinned pedigree. In `two3` the red cross on the aa cell sat on top of the label "aa"; it is now in the free top right corner of the cell, so nothing in a figure covers anything else. Same facts, same labels.
+
+**What stayed:** the question and its pedigree exactly as the paper draws it; the teachers' model answer word for word (the ratio line and the 2/3 line are each one sentence of the teachers', with its ½ mark); the Punnett square as a table.
+
+**Numbers checked in Python (`make_lesson.py`):** Aa × Aa gives AA, Aa, Aa, aa; affected = 1/4 = 25%; of the three unaffected cells two are Aa, so 2/3; two affected children have both parents unaffected.
+
+**Variety:** hook `surprise` (the stem gives the answer, yet there are 4 marks), opening `work-backwards`, ending `recap-trap`; devices `why` (mcq), `what-if` (tiles), `next-step` (sort), `compute` (mcq).

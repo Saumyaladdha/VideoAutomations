@@ -1,24 +1,33 @@
 {
  "lesson": "c12-eco-national-income-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 48,
+  "voice_est_s": 44,
+  "recorded": 10,
+  "clips": 10,
+  "asks": 1,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 31,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [
-  "lesson: 3 asks for 1 marks (expected 1 to 2)"
- ],
+ "warnings": [],
  "asks": [
   [
    "s02",
-   "lightning"
-  ],
-  [
-   "s03",
    "mcq"
-  ],
-  [
-   "s04",
-   "cell"
   ]
  ],
- "pattern": "T A:lightning A:mcq A:cell",
- "speech_minutes": 2.9,
- "clips": 17
+ "pattern": "T A:mcq T",
+ "speech_minutes": 1.2,
+ "clips": 10
 }

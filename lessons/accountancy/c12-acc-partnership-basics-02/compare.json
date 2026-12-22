@@ -5,7 +5,9 @@
   "c12-acc-partnership-basics-01",
   "c12-acc-partnership-basics-03"
  ],
- "pattern": "T A:mcq T A:pick A:mcq T A:tiles T A:mcq A:lightning",
+ "pattern": "T A:mcq T A:mcq A:mcq T A:tiles T",
  "errors": [],
- "warnings": []
+ "warnings": [
+  "variety: no signature interaction: every lesson should have at least one of pick, catch, slider, examine, order, sort, estimate, circuit, aim, two, lightning or a bet, where it really teaches"
+ ]
 }

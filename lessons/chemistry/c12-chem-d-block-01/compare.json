@@ -3,12 +3,12 @@
  "chapter": "The d- and f-Block Elements",
  "compared_with": [
   "c12-chem-carbonyl-01",
+  "c12-chem-electrochemistry-01",
   "c12-chem-solutions-01"
  ],
- "pattern": "T A:mcq A:tiles A:sort T",
+ "pattern": "A:mcq T T",
  "errors": [],
  "warnings": [
-  "variety: s04: device \"why\" does not usually suit a sort ask (suits mcq)",
-  "variety: device \"why\" is in 2 of 3 lessons: choose another way to make this point"
+  "variety: no signature interaction: every lesson should have at least one of pick, catch, slider, examine, order, sort, estimate, circuit, aim, two, lightning or a bet, where it really teaches"
  ]
 }

@@ -4,16 +4,17 @@
  "subject": "Geography",
  "chapter": "Human Settlements",
  "topic": "Trends of urbanisation: reading the table",
- "title": "Towns fell, people rose",
+ "title": "Twelve fewer towns in 1911",
  "marks": 3,
  "pattern": "graph-or-data-interpretation",
  "format": "case",
  "source": {
   "label": "Competency-based question · teachers' bank"
  },
+ "rules": 2,
  "style": {
   "hook": "trap",
-  "opening": "recall-first",
+  "opening": "work-backwards",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
   "ending": "exam-tip"
@@ -82,18 +83,13 @@
  },
  "hook": {
   "title": "Class 12 · Human Settlements · 3 marks",
-  "text": "In 1911 India had twelve fewer towns. Did the urban population fall too? One small word, 'so', decides a mark here. Try it yourself first!"
+  "text": "In 1911 India had twelve fewer towns. Did the urban population fall too? Three parts, one mark each, all from one table."
  },
  "intro": [
   {
-   "hi": "1911 me India me barah towns kam ho gaye, par kya shehron me log bhi kam hue?",
-   "dev": "उन्नीस सौ ग्यारह में इंडिया में बारह टाउन्स कम हो गए, पर क्या शहरों में लोग भी कम हुए?",
-   "en": "In 1911 India had twelve fewer towns, but did the cities have fewer people too?"
-  },
-  {
-   "hi": "Ek small sa word, 'so', yahan ek mark le jaata hai, chalo khel ke pakadte hain.",
-   "dev": "एक स्मॉल सा वर्ड, सो, यहाँ एक मार्क ले जाता है, चलो खेल के पकड़ते हैं।",
-   "en": "One small word, 'so', takes a mark away here; let's catch it through a game."
+   "hi": "Is table se teen marks nikalne hain.",
+   "dev": "इस टेबल से तीन मार्क्स निकालने हैं।",
+   "en": "Three marks are to be taken from this table."
   }
  ],
  "parts": [
@@ -110,9 +106,9 @@
    "marks": 1,
    "say": [
     {
-     "hi": "Question ke 4.2 me Rohan ek claim karta hai; chalo, use table se check karte hain.",
-     "dev": "क्वेश्चन के फ़ोर पॉइंट टू में रोहन एक क्लेम करता है, चलो, उसे टेबल से चेक करते हैं।",
-     "en": "In part 4.2 of the question, Rohan makes a claim; let's check it against the table."
+     "hi": "4.2 me Rohan ka claim table se check karna hai.",
+     "dev": "फ़ोर पॉइंट टू में, रोहन का क्लेम टेबल से चेक करना है।",
+     "en": "In 4.2, Rohan's claim is to be checked against the table."
     }
    ]
   },
@@ -123,13 +119,18 @@
    "marks": 1,
    "say": [
     {
-     "hi": "4.3 decennial growth ka trend poochta hai, aur growth ka ek reason bhi.",
-     "dev": "फ़ोर पॉइंट थ्री डिकेनियल ग्रोथ का ट्रेंड पूछता है, और ग्रोथ का एक रीज़न भी।",
-     "en": "4.3 asks for the trend of decennial growth, and one reason for the growth too."
+     "hi": "4.3 me trend aur ek reason likhna hai.",
+     "dev": "फ़ोर पॉइंट थ्री में, ट्रेंड और एक रीज़न लिखना है।",
+     "en": "In 4.3, the trend and one reason are to be written."
     }
    ]
   }
  ],
+ "figures": {
+  "level": "<svg viewBox=\"0 0 400 92\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Level of urbanisation: 10.84 per cent in 1901, 17.29 per cent in 1951, a rise of 6.45 percentage points\"><text class=\"lb sm\" x=\"42\" y=\"21\" text-anchor=\"end\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1B2A4E\">1901</text><rect class=\"ln s3 f3\" x=\"50\" y=\"8\" width=\"135.5\" height=\"18\" rx=\"3\" fill=\"#DDF2E6\" stroke=\"#1E8C5A\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"lb sm t3\" x=\"191.5\" y=\"22\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1E8C5A\">10.84 per cent</text><text class=\"lb sm\" x=\"42\" y=\"75\" text-anchor=\"end\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1B2A4E\">1951</text><rect class=\"ln s3 f3\" x=\"50\" y=\"62\" width=\"216.1\" height=\"18\" rx=\"3\" fill=\"#DDF2E6\" stroke=\"#1E8C5A\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"lb sm t3\" x=\"272.1\" y=\"76\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1E8C5A\">17.29 per cent</text><path class=\"ln dash\" d=\"M185.5 8V84\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln s3 bold\" d=\"M185.5 46H266.1\" fill=\"none\" stroke=\"#1E8C5A\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"t3\" d=\"M266.1 46l-9 -5v10z\" fill=\"#1E8C5A\"/><text class=\"lb sm t3\" x=\"179.5\" y=\"51\" text-anchor=\"end\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1E8C5A\">+6.45 percentage points</text></svg>",
+  "ba": "<svg viewBox=\"0 0 400 182\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1901 to 1911: the towns fell by 12, the urban population rose by 0.35 per cent, the level of urbanisation fell from 10.84 to 10.29 per cent\"><g data-p=\"hd\" data-on><text class=\"lb\" x=\"164\" y=\"24\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1B2A4E\">1901</text><text class=\"lb\" x=\"276\" y=\"24\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1B2A4E\">1911</text><path class=\"ln thin\" d=\"M8 34H392\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-p=\"tw\"><text class=\"lb sm t1\" x=\"60\" y=\"59\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1F6FB2\">Towns/UAs</text><text class=\"lb t1\" x=\"164\" y=\"68\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1F6FB2\">1,827</text><path class=\"ln s1\" d=\"M210 62H224\" fill=\"none\" stroke=\"#1F6FB2\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"t1\" d=\"M230 62l-9 -5v10z\" fill=\"#1F6FB2\"/><text class=\"lb t1\" x=\"276\" y=\"68\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1F6FB2\">1,815</text></g><g data-p=\"twd\"><path class=\"ln bad\" d=\"M326 50V68\" fill=\"none\" stroke=\"#D7332F\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill=\"#d6453d\" d=\"M326 74l-6 -9h12z\"/><text class=\"lb sm r\" x=\"336\" y=\"67\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D7332F\">−12</text></g><g data-p=\"pp\"><text class=\"lb sm t2\" x=\"60\" y=\"107\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D97706\">Urban population</text><text class=\"lb sm t2\" x=\"60\" y=\"124\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D97706\">(thousand)</text><text class=\"lb t2\" x=\"164\" y=\"116\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#D97706\">25,851.9</text><path class=\"ln s2\" d=\"M210 110H224\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"t2\" d=\"M230 110l-9 -5v10z\" fill=\"#D97706\"/><text class=\"lb t2\" x=\"276\" y=\"116\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#D97706\">25,941.6</text></g><g data-p=\"ppu\"><path class=\"ln good\" d=\"M326 118V100\" fill=\"none\" stroke=\"#14833F\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill=\"#2e9e5b\" d=\"M326 94l-6 9h12z\"/><text class=\"lb sm g\" x=\"336\" y=\"115\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#14833F\">+0.35%</text></g><g data-p=\"lv\"><text class=\"lb sm t3\" x=\"60\" y=\"155\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1E8C5A\">Level of</text><text class=\"lb sm t3\" x=\"60\" y=\"172\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1E8C5A\">urbanisation</text><text class=\"lb t3\" x=\"164\" y=\"164\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1E8C5A\">10.84%</text><path class=\"ln s3\" d=\"M210 158H224\" fill=\"none\" stroke=\"#1E8C5A\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"t3\" d=\"M230 158l-9 -5v10z\" fill=\"#1E8C5A\"/><text class=\"lb t3\" x=\"276\" y=\"164\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1E8C5A\">10.29%</text></g><g data-p=\"lvd\"><path class=\"ln bad\" d=\"M326 146V164\" fill=\"none\" stroke=\"#D7332F\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill=\"#d6453d\" d=\"M326 170l-6 -9h12z\"/><text class=\"lb sm r\" x=\"336\" y=\"158\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D7332F\">−0.55</text><text class=\"lb sm r\" x=\"336\" y=\"173\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D7332F\">points</text></g></svg>",
+  "gr": "<svg viewBox=\"0 0 400 148\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Decennial growth of urban population rising every decade from 1911 to 1951\"><g data-p=\"ax\" data-on><path class=\"ln\" d=\"M90 122H392\"/><text class=\"lb t5\" x=\"10\" y=\"20\">Decennial</text><text class=\"lb t5\" x=\"10\" y=\"40\">growth (%)</text><text class=\"lb sm\" x=\"120\" y=\"142\" text-anchor=\"middle\">1911</text><text class=\"lb sm\" x=\"184\" y=\"142\" text-anchor=\"middle\">1921</text><text class=\"lb sm\" x=\"248\" y=\"142\" text-anchor=\"middle\">1931</text><text class=\"lb sm\" x=\"312\" y=\"142\" text-anchor=\"middle\">1941</text><text class=\"lb sm\" x=\"376\" y=\"142\" text-anchor=\"middle\">1951</text></g><g data-p=\"g11\"><rect class=\"ln s5 f5\" x=\"100\" y=\"119.5\" width=\"40\" height=\"2.5\" rx=\"3\"/><text class=\"lb sm t5\" x=\"120\" y=\"112.5\" text-anchor=\"middle\">0.35</text></g><g data-p=\"g21\"><rect class=\"ln s5 f5\" x=\"164\" y=\"102.4\" width=\"40\" height=\"19.6\" rx=\"3\"/><text class=\"lb sm t5\" x=\"184\" y=\"95.4\" text-anchor=\"middle\">8.27</text></g><g data-p=\"g31\"><rect class=\"ln s5 f5\" x=\"228\" y=\"76.8\" width=\"40\" height=\"45.2\" rx=\"3\"/><text class=\"lb sm t5\" x=\"248\" y=\"69.8\" text-anchor=\"middle\">19.12</text></g><g data-p=\"g41\"><rect class=\"ln s5 f5\" x=\"292\" y=\"46.4\" width=\"40\" height=\"75.6\" rx=\"3\"/><text class=\"lb sm t5\" x=\"312\" y=\"39.4\" text-anchor=\"middle\">31.97</text></g><g data-p=\"g51\"><rect class=\"ln s5 f5\" x=\"356\" y=\"24\" width=\"40\" height=\"98\" rx=\"3\"/><text class=\"lb sm t5\" x=\"376\" y=\"17\" text-anchor=\"middle\">41.42</text></g><g data-p=\"tr\"><path class=\"ln s5 dash bold\" d=\"M110 92L318 16\"/><path class=\"t5\" d=\"M329.3 11.9L316.1 22.7L312.2 12.1Z\"/></g><g data-p=\"nt\"><text class=\"lb sm t1\" x=\"10\" y=\"98\">Towns</text><text class=\"lb sm t1\" x=\"10\" y=\"114\">1,815 to</text><text class=\"lb sm t1\" x=\"10\" y=\"130\">2,843</text></g></svg>"
+ },
  "sections": [
   {
    "id": "level",
@@ -138,59 +139,256 @@
    "scenes": [
     {
      "id": "s01",
-     "title": "Rohan's claim",
+     "title": "What 4.1 asks",
      "say": [
       {
-       "hi": "Dekho, ye 3 marks ka question hai, India me 1901 se 1951 tak urbanisation ki ek table pe.",
-       "dev": "देखो, ये तीन मार्क्स का क्वेश्चन है, इंडिया में उन्नीस सौ एक से उन्नीस सौ इक्यावन तक अर्बनाइज़ेशन की एक टेबल पे।",
-       "en": "Look, this is a 3-mark question on a table of urbanisation in India, from 1901 to 1951."
-      },
-      {
-       "hi": "Question ke part 4.2 me Rohan kehta hai, 1911 me towns kam hue, so urban log bhi kam hue.",
-       "dev": "क्वेश्चन के पार्ट फ़ोर पॉइंट टू में रोहन कहता है, उन्नीस सौ ग्यारह में टाउन्स कम हुए, सो अर्बन लोग भी कम हुए।",
-       "en": "In part 4.2 of the question, Rohan says that in 1911 the towns fell, so the urban people fell too."
-      },
-      {
-       "hi": "To ab is table ke baare me chaar cards aayenge, aur har card pe tumhe batana hai: true ya false.",
-       "dev": "तो अब इस टेबल के बारे में चार कार्ड्स आएँगे, और हर कार्ड पे तुम्हें बताना है, ट्रू या फ़ॉल्स।",
-       "en": "So now four cards about this table are coming, and on each one you tell me: true or false."
+       "hi": "4.1 level of urbanisation ka rise poochta hai, 1901 se 1951 tak.",
+       "dev": "फ़ोर पॉइंट वन, लेवल ऑफ़ अर्बनाइज़ेशन का राइज़ पूछता है, उन्नीस सौ एक से उन्नीस सौ इक्यावन तक।",
+       "en": "4.1 asks for the rise in the level of urbanisation, from 1901 to 1951."
       }
      ],
      "board": [
       {
+       "at": 0,
        "type": "question",
-       "label": "Source-based question",
-       "at": 0.25
+       "label": "Source-based question"
       },
       {
+       "at": 0.25,
        "type": "mark",
-       "target": "ro",
-       "style": "highlight",
-       "at": 1.33
+       "target": "lvl",
+       "style": "highlight"
       },
       {
-       "type": "mark",
-       "target": "t01",
-       "style": "underline",
-       "at": 1.65
-      },
-      {
-       "type": "mark",
-       "target": "t11",
-       "style": "underline",
-       "at": 1.79
-      },
-      {
+       "at": 0.6,
        "type": "table",
        "id": "tq",
+       "size": "sm",
+       "title": "From the table: 1901 and 1951",
+       "cols": [
+        "Year",
+        "Towns/UAs",
+        "Urban population ('000)",
+        "% of total population",
+        "Decennial growth (%)"
+       ],
+       "rows": [
+        [
+         "1901",
+         "1,827",
+         "25,851.9",
+         "10.84",
+         "-"
+        ],
+        [
+         "1951",
+         "2,843",
+         "62,443.7",
+         "17.29",
+         "41.42"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "The rise",
+     "say": [
+      {
+       "hi": "To level kitne percentage points badha?",
+       "dev": "तो लेवल कितने परसेंटेज पॉइंट्स बढ़ा?",
+       "en": "So by how many percentage points did the level rise?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.5,
+       "type": "mark",
+       "target": "pp",
+       "style": "underline"
+      },
+      {
+       "at": "ok:0.4",
+       "type": "write",
+       "wrap": true,
+       "size": "sm",
+       "text": "Level of urbanisation = percentage of urban population to total population"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "prompt": "By how many percentage points did the level rise? Tap a value.",
+      "xp": 10,
+      "options": [
+       {
+        "v": "ok",
+        "t": "6.45",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Perfect!",
+          "dev": "परफ़ेक्ट!",
+          "en": "Perfect!"
+         },
+         {
+          "hi": "Level, total population me urban population ka percentage hai.",
+          "dev": "लेवल, टोटल पॉपुलेशन में अर्बन पॉपुलेशन का परसेंटेज है।",
+          "en": "The level is the percentage of urban population to total population."
+         }
+        ]
+       },
+       {
+        "v": "growth",
+        "t": "41.42",
+        "say": [
+         {
+          "hi": "Ye decennial growth ka column hai, level ka nahi.",
+          "dev": "ये डिकेनियल ग्रोथ का कॉलम है, लेवल का नहीं।",
+          "en": "This is the decennial growth column, not the level."
+         },
+         {
+          "hi": "Level kis population ka percentage hai, phir socho.",
+          "dev": "लेवल किस पॉपुलेशन का परसेंटेज है, फिर सोचो।",
+          "en": "Think again: the level is a percentage of which population?"
+         }
+        ]
+       },
+       {
+        "v": "pct",
+        "t": "59.5",
+        "say": [
+         {
+          "hi": "Tumne rise ko per cent me nikala hai.",
+          "dev": "तुमने राइज़ को पर सेंट में निकाला है।",
+          "en": "You worked out the rise as a per cent."
+         },
+         {
+          "hi": "Question percentage points maangta hai, phir socho.",
+          "dev": "क्वेश्चन परसेंटेज पॉइंट्स माँगता है, फिर सोचो।",
+          "en": "The question asks for percentage points; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Level kis cheez ka percentage hai?",
+        "dev": "लेवल किस चीज़ का परसेंटेज है?",
+        "en": "The level is a percentage of what?"
+       },
+       {
+        "hi": "Us column ki do figures lo.",
+        "dev": "उस कॉलम की दो फ़िगर्स लो।",
+        "en": "Take the two figures of that column."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "Write 4.1",
+     "say": [
+      {
+       "hi": "Working likho: 17.29 minus 10.84, equal 6.45.",
+       "dev": "वर्किंग लिखो, सत्रह पॉइंट दो नौ, माइनस दस पॉइंट आठ चार, इक्वल छह पॉइंट चार पाँच।",
+       "en": "Write the working: 17.29 minus 10.84 equals 6.45."
+      },
+      {
+       "hi": "Unit percentage points hai, kyunki ye do percentages ka difference hai.",
+       "dev": "यूनिट परसेंटेज पॉइंट्स है, क्योंकि ये दो परसेंटेजेज़ का डिफ़रेंस है।",
+       "en": "The unit is percentage points, because this is the difference of two percentages."
+      },
+      {
+       "hi": "Yahan per cent likha, to mark gaya.",
+       "dev": "यहाँ पर सेंट लिखा, तो मार्क गया।",
+       "en": "Write per cent here and the mark is gone."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.2,
+       "type": "mark",
+       "target": "l51",
+       "style": "underline"
+      },
+      {
+       "at": 0.45,
+       "type": "mark",
+       "target": "l01",
+       "style": "underline"
+      },
+      {
+       "at": 0.3,
+       "type": "write",
+       "wrap": true,
+       "text": "Rise in level = 17.29 − 10.84 = 6.45 percentage points"
+      },
+      {
+       "at": 1.2,
+       "type": "draw",
+       "fig": "level",
+       "title": "1901 to 1951"
+      },
+      {
+       "at": 2.1,
+       "type": "write",
+       "wrap": true,
+       "color": "red",
+       "text": "Not '6.45 per cent': two percentages differ by percentage points."
+      },
+      {
+       "at": 2.7,
+       "type": "point",
+       "n": "4.1",
+       "mark": "1",
+       "text": "The level of urbanisation increased by 6.45 percentage points (from 10.84 per cent to 17.29 per cent)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rohan",
+   "title": "4.2 Rohan's claim",
+   "part": "4.2",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Is Rohan correct?",
+     "say": [
+      {
+       "hi": "Rohan kehta hai: towns decrease hue, so urban population bhi.",
+       "dev": "रोहन कहता है, टाउन्स डिक्रीज़ हुए, सो अर्बन पॉपुलेशन भी।",
+       "en": "Rohan says: the towns decreased, so the urban population did too."
+      },
+      {
+       "hi": "To kya Rohan correct hai?",
+       "dev": "तो क्या रोहन करेक्ट है?",
+       "en": "So is Rohan correct?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "write",
+       "wrap": true,
+       "size": "sm",
+       "text": "Rohan: the towns decreased in 1911, so the urban population also decreased."
+      },
+      {
+       "at": 0.5,
+       "type": "table",
+       "id": "tq2",
        "size": "sm",
        "title": "From the table: 1901 and 1911",
        "cols": [
         "Year",
-        "Towns",
-        "Urban people ('000)",
-        "% of total",
-        "Growth (%)"
+        "Towns/UAs",
+        "Urban population ('000)",
+        "% of total population",
+        "Decennial growth (%)"
        ],
        "rows": [
         [
@@ -207,533 +405,147 @@
          "10.29",
          "0.35"
         ]
-       ],
-       "at": 2.1
-      }
-     ]
-    },
-    {
-     "id": "s02",
-     "title": "True or false blitz",
-     "say": [
-      {
-       "hi": "Chalo, har card ko table se milao: sach hai ya nahi?",
-       "dev": "चलो, हर कार्ड को टेबल से मिलाओ, सच है या नहीं?",
-       "en": "Come on, match each card with the table: true or not?"
-      }
-     ],
-     "board": [],
-     "ask": {
-      "kind": "lightning",
-      "device": "quick-recall",
-      "prompt": "True or false? Look at the table.",
-      "seconds": 24,
-      "xp_each": 5,
-      "cards": [
-       {
-        "t": "In 1911 India had fewer towns than in 1901.",
-        "true": true
-       },
-       {
-        "t": "So in 1911 there were fewer urban people too.",
-        "true": false
-       },
-       {
-        "t": "In 1911 the share of urban people was lower than in 1901.",
-        "true": true
-       },
-       {
-        "t": "The table gives a decennial growth for 1901.",
-        "true": false
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Achha khela!",
-        "dev": "अच्छा खेला!",
-        "en": "Well played!"
-       },
-       {
-        "hi": "Aur dhyan do, doosra card wahi Rohan wala 'so' tha; 4.2 me table se hi dikhayenge ki wo galat kyun hai.",
-        "dev": "और ध्यान दो, दूसरा कार्ड वही रोहन वाला सो था, फ़ोर पॉइंट टू में टेबल से ही दिखाएँगे कि वो ग़लत क्यों है।",
-        "en": "And notice: the second card was Rohan's very 'so'; in 4.2 we'll show from the table itself why it's false."
-       }
-      ],
-      "focus": "t11"
-     }
-    },
-    {
-     "id": "s03",
-     "title": "Four columns, four pictures",
-     "say": [
-      {
-       "hi": "Table ke chaar columns ko chaar pictures me dekho: towns ki ginti, urban log, total population me unka share, aur das saal ki growth.",
-       "dev": "टेबल के चार कॉलम्स को चार पिक्चर्स में देखो, टाउन्स की गिनती, अर्बन लोग, टोटल पॉपुलेशन में उनका शेयर, और दस साल की ग्रोथ।",
-       "en": "See the table's four columns as four pictures: the count of towns, the urban people, their share of the total population, and the growth over ten years."
+       ]
       },
       {
-       "hi": "Ab 4.1 dekho: ye level of urbanisation ka rise poochta hai, aur wo bhi percentage points me.",
-       "dev": "अब फ़ोर पॉइंट वन देखो, ये लेवल ऑफ़ अर्बनाइज़ेशन का राइज़ पूछता है, और वो भी परसेंटेज पॉइंट्स में।",
-       "en": "Now look at 4.1: it asks for the rise in the level of urbanisation, and in percentage points at that."
-      },
-      {
-       "hi": "To pehle ye batao, NCERT ke hisaab se level kaunsi picture hai?",
-       "dev": "तो पहले ये बताओ, एनसीईआरटी के हिसाब से लेवल कौन सी पिक्चर है?",
-       "en": "So first tell me: according to NCERT, which picture is the level?"
-      }
-     ],
-     "board": [
-      {
+       "at": "ans",
        "type": "fig",
-       "fig": "cols",
-       "at": 0
+       "fig": "ba",
+       "size": "l"
       },
       {
+       "at": "ok:0.3",
        "type": "show",
        "ids": [
-        "cT"
-       ],
-       "at": 0.3
-      },
-      {
-       "type": "show",
-       "ids": [
-        "cP"
-       ],
-       "at": 0.45
-      },
-      {
-       "type": "show",
-       "ids": [
-        "cS"
-       ],
-       "at": 0.65
-      },
-      {
-       "type": "show",
-       "ids": [
-        "cG"
-       ],
-       "at": 0.88
-      },
-      {
-       "type": "mark",
-       "target": "lvl",
-       "style": "highlight",
-       "at": 1.27
-      },
-      {
-       "type": "mark",
-       "target": "pp",
-       "style": "underline",
-       "at": 1.78
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "cS"
-       ],
-       "at": "ok:1.4"
+        "tw",
+        "pp",
+        "lv"
+       ]
       }
      ],
      "ask": {
-      "kind": "pick",
-      "device": "where-on-figure",
-      "prompt": "Which picture is the level of urbanisation?",
+      "kind": "mcq",
+      "device": "why",
+      "prompt": "Is Rohan correct? Tap your verdict and the column that decides it.",
       "xp": 10,
       "options": [
        {
-        "v": "T",
-        "t": "Towns count",
+        "v": "towns",
+        "t": "Yes, by the Towns/UAs column",
         "say": [
          {
-          "hi": "Ye to bas towns ki ginti hai, aur ginti se level nahi banta.",
-          "dev": "ये तो बस टाउन्स की गिनती है, और गिनती से लेवल नहीं बनता।",
-          "en": "That's just a count of towns, and a count doesn't make a level."
+          "hi": "Towns gire, ye sahi hai.",
+          "dev": "टाउन्स गिरे, ये सही है।",
+          "en": "The towns did fall."
          },
          {
-          "hi": "Level kisi cheez ke comparison me hota hai; kiske, phir socho.",
-          "dev": "लेवल किसी चीज़ के कम्पैरिज़न में होता है, किसके, फिर सोचो।",
-          "en": "A level is always measured against something; think again what that is."
-         }
-        ]
-       },
-       {
-        "v": "P",
-        "t": "Urban people",
-        "say": [
-         {
-          "hi": "Ye urban logon ki ginti hai, thousands me.",
-          "dev": "ये अर्बन लोगों की गिनती है, थाउज़ेंड्स में।",
-          "en": "This is the count of urban people, in thousands."
-         },
-         {
-          "hi": "Par sirf ginti se ye nahi pata chalta ki poore desh ke kitne log shehar me hain, phir socho.",
-          "dev": "पर सिर्फ़ गिनती से ये पता नहीं चलता कि पूरे देश के कितने लोग शहर में हैं, फिर सोचो।",
-          "en": "But a count alone doesn't tell you how much of the whole country lives in towns; think again."
-         }
-        ]
-       },
-       {
-        "v": "S",
-        "t": "Share of total %",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Sahi pehchana!",
-          "dev": "सही पहचाना!",
-          "en": "Well spotted!"
-         },
-         {
-          "hi": "NCERT kehta hai, level of urbanisation total population me urban population ka percentage hai, yaani yahi share.",
-          "dev": "एनसीईआरटी कहता है, लेवल ऑफ़ अर्बनाइज़ेशन टोटल पॉपुलेशन में अर्बन पॉपुलेशन का परसेंटेज है, यानी यही शेयर।",
-          "en": "NCERT says the level of urbanisation is the percentage of urban population to total population: this very share."
-         }
-        ]
-       },
-       {
-        "v": "G",
-        "t": "Growth in 10 years",
-        "say": [
-         {
-          "hi": "Ye growth hai, yaani das saal me kitna badha.",
-          "dev": "ये ग्रोथ है, यानी दस साल में कितना बढ़ा।",
-          "en": "This is growth: how much it rose in ten years."
-         },
-         {
-          "hi": "Par level ek saal ki tasveer hai, badhat nahi, phir socho.",
-          "dev": "पर लेवल एक साल की तस्वीर है, बढ़त नहीं, फिर सोचो।",
-          "en": "But a level is a picture of one year, not a rise; think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Level matlab total population ka kitna hissa urban hai: kaunsi picture hissa dikhati hai?",
-        "dev": "लेवल मतलब टोटल पॉपुलेशन का कितना हिस्सा अर्बन है, कौन सी पिक्चर हिस्सा दिखाती है?",
-        "en": "The level means how much of the total population is urban: which picture shows a part of a whole?"
-       }
-      ]
-     }
-    },
-    {
-     "id": "s04",
-     "title": "The rise",
-     "say": [
-      {
-       "hi": "Yaad hai, abhi humne dekha ki level yahi share hai.",
-       "dev": "याद है, अभी हमने देखा कि लेवल यही शेयर है।",
-       "en": "Remember, we just saw that the level is this very share."
-      },
-      {
-       "hi": "Ab question ke do saal khud table me dhoondho, aur batao level kitne percentage points badha?",
-       "dev": "अब क्वेश्चन के दो साल ख़ुद टेबल में ढूँढो, और बताओ लेवल कितने परसेंटेज पॉइंट्स बढ़ा?",
-       "en": "Now find the question's two years in the table yourself, and tell me: by how many percentage points did the level rise?"
-      }
-     ],
-     "board": [
-      {
-       "type": "pulse",
-       "ids": [
-        "cS"
-       ],
-       "at": 0.81
-      },
-      {
-       "type": "mark",
-       "target": "l01",
-       "style": "underline",
-       "at": "ok:1.02"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "b01"
-       ],
-       "at": "ok:1.18"
-      },
-      {
-       "type": "mark",
-       "target": "l51",
-       "style": "underline",
-       "at": "ok:1.43"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "b51"
-       ],
-       "at": "ok:1.61"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "gap"
-       ],
-       "at": "ok:1.85"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "4.1 The level of urbanisation increased by 6.45 percentage points (from 10.84 per cent to 17.29 per cent).",
-       "at": "ok:2.31",
-       "mark": "1"
-      }
-     ],
-     "ask": {
-      "kind": "tiles",
-      "device": "compute",
-      "prompt": "4.1: by how many percentage points did the level rise?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "growth",
-        "t": "41.07",
-        "say": [
-         {
-          "hi": "Tumne 41.42 minus 0.35 kiya, par ye to decennial growth ka column hai.",
-          "dev": "तुमने इकतालीस पॉइंट चार दो माइनस ज़ीरो पॉइंट तीन पाँच किया, पर ये तो डिकेनियल ग्रोथ का कॉलम है।",
-          "en": "You did 41.42 minus 0.35, but that's the decennial growth column."
-         },
-         {
-          "hi": "Yaad karo, abhi level kaunsi picture thi, phir socho.",
-          "dev": "याद करो, अभी लेवल कौन सी पिक्चर थी, फिर सोचो।",
-          "en": "Remember which picture the level was just now; think again."
+          "hi": "Par 'so' ke baad wala part bhi check karo, phir socho.",
+          "dev": "पर सो के बाद वाला पार्ट भी चेक करो, फिर सोचो।",
+          "en": "But check the part after 'so' as well; think again."
          }
         ]
        },
        {
         "v": "ok",
-        "t": "6.45",
+        "t": "No, by the Urban population column",
         "ok": true,
         "say": [
          {
-          "hi": "Zabardast, saal bhi sahi pakde!",
-          "dev": "ज़बरदस्त, साल भी सही पकड़े!",
-          "en": "Superb, you picked the right years too!"
+          "hi": "Wah!",
+          "dev": "वाह!",
+          "en": "Right!"
          },
          {
-          "hi": "1901 me share 10.84 per cent tha, aur 1951 me 17.29, to farak 6.45.",
-          "dev": "उन्नीस सौ एक में शेयर दस पॉइंट आठ चार पर सेंट था, और उन्नीस सौ इक्यावन में सत्रह पॉइंट दो नौ, तो फ़र्क़ छह पॉइंट चार पाँच।",
-          "en": "In 1901 the share was 10.84 per cent, and in 1951 it was 17.29, so the gap is 6.45."
-         },
-         {
-          "hi": "Aur dhyan do, do percentages ka farak percentage points me likhte hain; 6.45 per cent likha to mark gaya, samjho.",
-          "dev": "और ध्यान दो, दो परसेंटेजेज़ का फ़र्क़ परसेंटेज पॉइंट्स में लिखते हैं, छह पॉइंट चार पाँच पर सेंट लिखा, तो मार्क गया, समझो।",
-          "en": "And note: the gap between two percentages is written in percentage points; write 6.45 per cent and the mark is gone, remember."
+          "hi": "Claim urban population par hai, aur wo figure badhi hai.",
+          "dev": "क्लेम अर्बन पॉपुलेशन पर है, और वो फ़िगर बढ़ी है।",
+          "en": "The claim is about the urban population, and that figure rose."
          }
         ]
        },
        {
-        "v": "dip",
-        "t": "7.00",
+        "v": "level",
+        "t": "Yes, by the % of total population column",
         "say": [
          {
-          "hi": "Tumne 10.29 se ghataya, par wo to 1911 ki figure hai.",
-          "dev": "तुमने दस पॉइंट दो नौ से घटाया, पर वो तो उन्नीस सौ ग्यारह की फ़िगर है।",
-          "en": "You subtracted 10.29, but that's the 1911 figure."
+          "hi": "Ye percentage ek share hai, total population ka.",
+          "dev": "ये परसेंटेज एक शेयर है, टोटल पॉपुलेशन का।",
+          "en": "This percentage is a share of the total population."
          },
          {
-          "hi": "Question kis saal se shuru karta hai, phir dekho.",
-          "dev": "क्वेश्चन किस साल से शुरू करता है, फिर देखो।",
-          "en": "Look again at the year the question starts from."
-         }
-        ]
-       },
-       {
-        "v": "pct",
-        "t": "59.5",
-        "say": [
-         {
-          "hi": "Ye to percent rise hai, yaani 1901 ke level pe kitne percent badha.",
-          "dev": "ये तो परसेंट राइज़ है, यानी उन्नीस सौ एक के लेवल पे कितने परसेंट बढ़ा।",
-          "en": "That's the per cent rise: by how many per cent the 1901 level grew."
-         },
-         {
-          "hi": "Question percentage points poochta hai, percent rise nahi, phir socho.",
-          "dev": "क्वेश्चन परसेंटेज पॉइंट्स पूछता है, परसेंट राइज़ नहीं, फिर सोचो।",
-          "en": "The question asks for percentage points, not the per cent rise; think again."
+          "hi": "Share gira, to kya people bhi kam hue, phir socho.",
+          "dev": "शेयर गिरा, तो क्या पीपल भी कम हुए, फिर सोचो।",
+          "en": "Think again: the share fell, but did the people become fewer?"
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Pehle 4.1 me do saal dhoondho, phir unke saamne share wala column padho.",
-        "dev": "पहले फ़ोर पॉइंट वन में दो साल ढूँढो, फिर उनके सामने शेयर वाला कॉलम पढ़ो।",
-        "en": "First find the two years in 4.1, then read the share column against them."
+        "hi": "Rohan ke claim ke do parts hain; table me dono check karo.",
+        "dev": "रोहन के क्लेम के दो पार्ट्स हैं, टेबल में दोनों चेक करो।",
+        "en": "Rohan's claim has two parts; check both in the table."
        }
       ]
      }
-    }
-   ]
-  },
-  {
-   "id": "rohan",
-   "title": "4.2 Rohan's 'so'",
-   "part": "4.2",
-   "scenes": [
+    },
     {
      "id": "s05",
-     "title": "Rohan's 'so'",
+     "title": "Write 4.2",
      "say": [
       {
-       "hi": "Dekho, Rohan ka pehla half bilkul sahi hai: 1,827 se 1,815 towns, yaani barah kam.",
-       "dev": "देखो, रोहन का पहला हाफ़ बिल्कुल सही है, अठारह सौ सत्ताईस से अठारह सौ पंद्रह टाउन्स, यानी बारह कम।",
-       "en": "Look, Rohan's first half is quite right: from 1,827 to 1,815 towns, twelve fewer."
+       "hi": "Towns sach me kam hue, aur level bhi gira.",
+       "dev": "टाउन्स सच में कम हुए, और लेवल भी गिरा।",
+       "en": "The towns did fall, and the level fell too."
       },
       {
-       "hi": "Par 'so' ke baad wo logon pe aa jaata hai; socho, bus kam ho jaayen to bhi sawari badh sakti hai na?",
-       "dev": "पर सो के बाद वो लोगों पे आ जाता है, सोचो, बस कम हो जाएँ तो भी सवारी बढ़ सकती है न?",
-       "en": "But after 'so' he jumps to people; think, even with fewer buses, the passengers can grow, right?"
+       "hi": "Par level ek share hai; urban population khud badhi.",
+       "dev": "पर लेवल एक शेयर है, अर्बन पॉपुलेशन ख़ुद बढ़ी।",
+       "en": "But the level is a share; the urban population itself rose."
       },
       {
-       "hi": "Towns aur log alag columns hain, to 1911 ki kaunsi figure Rohan ka second half test karegi?",
-       "dev": "टाउन्स और लोग अलग कॉलम्स हैं, तो उन्नीस सौ ग्यारह की कौन सी फ़िगर रोहन का सेकंड हाफ़ टेस्ट करेगी?",
-       "en": "Towns and people are different columns, so which 1911 figure will test Rohan's second half?"
+       "hi": "Copy me verdict, phir dono figures unit ke saath.",
+       "dev": "कॉपी में वर्डिक्ट, फिर दोनों फ़िगर्स यूनिट के साथ।",
+       "en": "In the copy: the verdict, then both figures with their unit."
       }
      ],
      "board": [
       {
-       "type": "question",
-       "label": "The table, again",
-       "at": 0
+       "at": 0.3,
+       "type": "show",
+       "ids": [
+        "twd"
+       ]
       },
       {
-       "type": "mark",
-       "target": "t01",
-       "style": "underline",
-       "at": 0.41
+       "at": 0.75,
+       "type": "show",
+       "ids": [
+        "lvd"
+       ]
       },
       {
-       "type": "mark",
-       "target": "t11",
-       "style": "underline",
-       "at": 0.62
+       "at": 1.6,
+       "type": "show",
+       "ids": [
+        "ppu"
+       ]
       },
       {
-       "type": "note",
-       "title": "Like a bus depot",
-       "lines": [
-        "Fewer buses ≠ fewer passengers"
-       ],
-       "at": 1.51
+       "at": 2.2,
+       "type": "point",
+       "n": "4.2",
+       "mark": "1",
+       "text": "No, he is not correct. The urban population increased slightly from 25,851.9 thousand in 1901 to 25,941.6 thousand in 1911, a growth of 0.35 per cent."
       },
       {
-       "type": "mark",
-       "target": "ro",
-       "style": "highlight",
-       "at": 2.68
-      },
-      {
-       "type": "mark",
-       "target": "p11",
-       "style": "underline",
-       "at": "ans"
-      },
-      {
-       "type": "draw",
-       "fig": "ba",
-       "title": "1901 to 1911",
-       "at": "ok:0.3"
-      },
-      {
+       "at": 2.8,
        "type": "write",
        "wrap": true,
+       "size": "sm",
        "color": "blue",
-       "text": "4.2 No, he is not correct.",
-       "at": "ok:1.1"
-      },
-      {
-       "type": "mark",
-       "target": "p01",
-       "style": "underline",
-       "at": "ok:1.4"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "The urban population increased slightly from 25,851.9 thousand in 1901",
-       "at": "ok:1.6",
-       "indent": 1
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "to 25,941.6 thousand in 1911, a growth of 0.35 per cent.",
-       "at": "ok:1.85",
-       "indent": 1,
-       "mark": "1"
+       "text": "The level fell because the total population grew faster than the urban population."
       }
-     ],
-     "ask": {
-      "kind": "catch",
-      "device": "trap-word",
-      "prompt": "Which 1911 figure tests Rohan's second half?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "t11",
-        "t": "1,815",
-        "say": [
-         {
-          "hi": "Ye to towns ki ginti hai, aur wo half hum check kar chuke.",
-          "dev": "ये तो टाउन्स की गिनती है, और वो हाफ़ हम चेक कर चुके।",
-          "en": "That's the count of towns, and we've already checked that half."
-         },
-         {
-          "hi": "'So' ke baad Rohan kis cheez ki baat karta hai, phir dekho.",
-          "dev": "सो के बाद रोहन किस चीज़ की बात करता है, फिर देखो।",
-          "en": "Look again at what Rohan talks about after 'so'."
-         }
-        ]
-       },
-       {
-        "v": "l11",
-        "t": "10.29",
-        "say": [
-         {
-          "hi": "Ye to share hai, wahi 4.1 wala level.",
-          "dev": "ये तो शेयर है, वही फ़ोर पॉइंट वन वाला लेवल।",
-          "en": "That's the share, the same level as in 4.1."
-         },
-         {
-          "hi": "Rohan ke words me share kahin hai kya, phir socho.",
-          "dev": "रोहन के वर्ड्स में शेयर कहीं है क्या, फिर सोचो।",
-          "en": "See if Rohan's words mention a share at all; think again."
-         }
-        ]
-       },
-       {
-        "v": "p11",
-        "t": "25,941.6",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Ye hui na baat, tumne logon wala column pakda!",
-          "dev": "ये हुई न बात, तुमने लोगों वाला कॉलम पकड़ा!",
-          "en": "That's it, you caught the people column!"
-         },
-         {
-          "hi": "Rohan sahi nahi hai, kyunki 1911 me urban log 25,851.9 thousand se 25,941.6 thousand ho gaye, yaani thode badhe.",
-          "dev": "रोहन सही नहीं है, क्योंकि उन्नीस सौ ग्यारह में अर्बन लोग, पच्चीस हज़ार आठ सौ इक्यावन पॉइंट नौ थाउज़ेंड से, पच्चीस हज़ार नौ सौ इकतालीस पॉइंट छह थाउज़ेंड हो गए, यानी थोड़े बढ़े।",
-          "en": "Rohan is not correct, because in 1911 the urban people went from 25,851.9 thousand to 25,941.6 thousand: a slight rise."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Rohan ke second half ka main word dekho: wo kis cheez ka column hai?",
-        "dev": "रोहन के सेकंड हाफ़ का मेन वर्ड देखो, वो किस चीज़ का कॉलम है?",
-        "en": "Look at the main word of Rohan's second half: which thing's column is it?"
-       }
-      ]
-     }
+     ]
     }
    ]
   },
@@ -744,203 +556,90 @@
    "scenes": [
     {
      "id": "s06",
-     "title": "Read the bars",
+     "title": "Write 4.3",
      "say": [
       {
-       "hi": "Ab 4.3 pe aao: decennial yaani das saal, to 1911 ke saamne wali 0.35 growth 1901 se 1911 tak ki hai.",
-       "dev": "अब फ़ोर पॉइंट थ्री पे आओ, डिकेनियल यानी दस साल, तो उन्नीस सौ ग्यारह के सामने वाली ज़ीरो पॉइंट तीन पाँच ग्रोथ, उन्नीस सौ एक से उन्नीस सौ ग्यारह तक की है।",
-       "en": "Now come to 4.3: decennial means ten years, so the 0.35 growth against 1911 is the growth from 1901 to 1911."
+       "hi": "Bars me decennial growth dekho: har decade pehle se higher.",
+       "dev": "बार्स में डिकेनियल ग्रोथ देखो, हर डिकेड पहले से हायर।",
+       "en": "Look at the decennial growth in the bars: every decade is higher than the one before."
       },
       {
-       "hi": "To ab baaki bars bhi dekho: 1921, 1931, 1941 aur 1951.",
-       "dev": "तो अब बाक़ी बार्स भी देखो, उन्नीस सौ इक्कीस, उन्नीस सौ इकतीस, उन्नीस सौ इकतालीस और उन्नीस सौ इक्यावन।",
-       "en": "So now see the other bars too: 1921, 1931, 1941 and 1951."
+       "hi": "To trend likho: increased continuously, pehli aur last figure ke saath.",
+       "dev": "तो ट्रेंड लिखो, इनक्रीज़्ड कंटिन्यूअसली, पहली और लास्ट फ़िगर के साथ।",
+       "en": "So write the trend: increased continuously, with the first and the last figure."
+      },
+      {
+       "hi": "Reason NCERT ka: enlargement of urban centres, aur emergence of new towns.",
+       "dev": "रीज़न एन सी ई आर टी का, एनलार्जमेंट ऑफ़ अर्बन सेंटर्स, और इमर्जेंस ऑफ़ न्यू टाउन्स।",
+       "en": "The reason is NCERT's: enlargement of urban centres and emergence of new towns."
+      },
+      {
+       "hi": "Trend aur reason dono likhe, tabhi mark poora.",
+       "dev": "ट्रेंड और रीज़न दोनों लिखे, तभी मार्क पूरा।",
+       "en": "Only with both the trend and the reason is the mark complete."
       }
      ],
      "board": [
       {
+       "at": 0,
        "type": "fig",
-       "fig": "gr",
-       "at": 0
+       "fig": "gr"
       },
       {
-       "type": "status",
-       "text": "Asked: the trend + one reason",
-       "tone": "amber",
-       "at": 0.17
-      },
-      {
+       "at": 0.15,
        "type": "show",
        "ids": [
         "g11"
-       ],
-       "at": 0.54
+       ]
       },
       {
+       "at": 0.3,
        "type": "show",
        "ids": [
         "g21"
-       ],
-       "at": 1.27
+       ]
       },
       {
+       "at": 0.45,
        "type": "show",
        "ids": [
         "g31"
-       ],
-       "at": 1.45
+       ]
       },
       {
+       "at": 0.6,
        "type": "show",
        "ids": [
         "g41"
-       ],
-       "at": 1.61
+       ]
       },
       {
+       "at": 0.75,
        "type": "show",
        "ids": [
         "g51"
-       ],
-       "at": 1.82
-      }
-     ]
-    },
-    {
-     "id": "s07",
-     "title": "Trend and a reason",
-     "say": [
-      {
-       "hi": "Ab reason ke liye socho: ye growth purane towns ke bade hone se aayi, naye towns se, ya dono se?",
-       "dev": "अब रीज़न के लिए सोचो, ये ग्रोथ पुराने टाउन्स के बड़े होने से आई, नए टाउन्स से, या दोनों से?",
-       "en": "Now think about the reason: did this growth come from old towns getting bigger, from new towns, or from both?"
-      }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "compare-answers",
-      "prompt": "Decennial growth, 1911 to 1951: which answer earns the mark?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "trend",
-        "t": "Increased continuously, 0.35 to 41.42 per cent.",
-        "say": [
-         {
-          "hi": "Trend to ekdum sahi hai, par question me ek cheez aur maangi hai.",
-          "dev": "ट्रेंड तो एकदम सही है, पर क्वेश्चन में एक चीज़ और माँगी है।",
-          "en": "The trend is spot on, but the question asks for one more thing."
-         },
-         {
-          "hi": "Upar status line padho, kya chhoot gaya, phir socho.",
-          "dev": "ऊपर स्टेटस लाइन पढ़ो, क्या छूट गया, फिर सोचो।",
-          "en": "Read the status line above and spot what got left out; think again."
-         }
-        ]
-       },
-       {
-        "v": "dip",
-        "t": "First fell, then rose, as new towns came up.",
-        "say": [
-         {
-          "hi": "Ruko, wo fall to level ke column me tha, 10.84 se 10.29; aur 1901 ka dash koi figure hi nahi.",
-          "dev": "रुको, वो फ़ॉल तो लेवल के कॉलम में था, दस पॉइंट आठ चार से दस पॉइंट दो नौ, और उन्नीस सौ एक का डैश कोई फ़िगर ही नहीं।",
-          "en": "Wait, that fall was in the level column, 10.84 to 10.29; and the 1901 dash isn't a figure at all."
-         },
-         {
-          "hi": "Growth ka column 1911 se neeche padho, phir socho.",
-          "dev": "ग्रोथ का कॉलम उन्नीस सौ ग्यारह से नीचे पढ़ो, फिर सोचो।",
-          "en": "Read the growth column down from 1911; think again."
-         }
-        ]
-       },
-       {
-        "v": "ok",
-        "t": "Increased continuously; towns grew and new ones came up.",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Bahut khoob, trend aur reason dono ek saath!",
-          "dev": "बहुत ख़ूब, ट्रेंड और रीज़न दोनों एक साथ!",
-          "en": "Well done, the trend and the reason together!"
-         },
-         {
-          "hi": "Growth 0.35 se 41.42 per cent tak har decade badhi, kahin giri nahi, yaani increased continuously.",
-          "dev": "ग्रोथ ज़ीरो पॉइंट तीन पाँच से इकतालीस पॉइंट चार दो पर सेंट तक हर डिकेड बढ़ी, कहीं गिरी नहीं, यानी इनक्रीज़्ड कंटिन्यूअसली।",
-          "en": "Growth rose every decade from 0.35 to 41.42 per cent and never fell: it increased continuously."
-         },
-         {
-          "hi": "Aur reason bhi aa gaya: urban centres bade hue, naye towns bane, aur towns 1,815 se 2,843 ho gaye.",
-          "dev": "और रीज़न भी आ गया, अर्बन सेंटर्स बड़े हुए, नए टाउन्स बने, और टाउन्स अठारह सौ पंद्रह से अट्ठाईस सौ तैंतालीस हो गए।",
-          "en": "And the reason is there too: urban centres grew, new towns came up, and the towns went from 1,815 to 2,843."
-         }
-        ]
-       },
-       {
-        "v": "towns",
-        "t": "Towns rose from 1,815 to 2,843, so growth rose.",
-        "say": [
-         {
-          "hi": "Ye to towns ke column ka trend hai, growth ka nahi.",
-          "dev": "ये तो टाउन्स के कॉलम का ट्रेंड है, ग्रोथ का नहीं।",
-          "en": "That's the trend of the towns column, not of growth."
-         },
-         {
-          "hi": "Question kis column ka trend maangta hai, phir socho.",
-          "dev": "क्वेश्चन किस कॉलम का ट्रेंड माँगता है, फिर सोचो।",
-          "en": "Check which column's trend the question asks for; think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Do cheezein maangi hain, trend aur ek reason: dono kis answer me hain?",
-        "dev": "दो चीज़ें माँगी हैं, ट्रेंड और एक रीज़न, दोनों किस आंसर में हैं?",
-        "en": "Two things are asked, a trend and a reason: which answer has both?"
-       }
-      ]
-     },
-     "board": [
-      {
-       "type": "pulse",
-       "ids": [
-        "g21",
-        "g31",
-        "g41",
-        "g51"
-       ],
-       "at": 0.27
+       ]
       },
       {
+       "at": 1.2,
        "type": "show",
        "ids": [
         "tr"
-       ],
-       "at": "ok:1.3"
+       ]
       },
       {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "4.3 The decennial growth increased continuously from 0.35 per cent in 1911 to 41.42 per cent in 1951.",
-       "at": "ok:1.6"
+       "at": 1.4,
+       "type": "point",
+       "n": "4.3",
+       "mark": "1",
+       "text": "The decennial growth increased continuously from 0.35 per cent in 1911 to 41.42 per cent in 1951. Enlargement of urban centres and emergence of new towns played a significant role in this growth."
       },
       {
+       "at": 2.6,
        "type": "show",
        "ids": [
         "nt"
-       ],
-       "at": "ok:2.3"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "Enlargement of urban centres and emergence of new towns played a significant role in this growth.",
-       "at": "ok:2.35",
-       "indent": 1,
-       "mark": "1"
+       ]
       }
      ]
     }
@@ -948,9 +647,8 @@
   }
  ],
  "remember": [
-  "Two percentages differ by percentage points",
-  "Test a claim in its own column",
-  "Quote the cells: 25,851.9 thousand"
+  "Level of urbanisation: a share, not a count",
+  "Two percentages differ by percentage points"
  ],
  "words": [
   [
@@ -985,40 +683,24 @@
   ]
  ],
  "end": {
-  "title": "Quote the cells, with their units",
-  "card": "Trend + one reason = one mark",
+  "title": "A share, not a count",
+  "card": "The level is a share of the total population.",
+  "answer": true,
   "say": [
    {
-    "hi": "Dekha, teeno marks tumne table ki figures se khud nikale.",
-    "dev": "देखा, तीनों मार्क्स तुमने टेबल की फ़िगर्स से ख़ुद निकाले।",
-    "en": "See, you got all three marks yourself from the figures of the table."
+    "hi": "Yaad rakho, level of urbanisation ek share hai, count nahi.",
+    "dev": "याद रखो, लेवल ऑफ़ अर्बनाइज़ेशन एक शेयर है, काउंट नहीं।",
+    "en": "Remember: the level of urbanisation is a share, not a count."
    },
    {
-    "hi": "Ek exam tip yaad rakhna: do percentages ka farak hamesha percentage points me likho, percent me nahi.",
-    "dev": "एक एग्ज़ाम टिप याद रखना, दो परसेंटेजेज़ का फ़र्क़ हमेशा परसेंटेज पॉइंट्स में लिखो, परसेंट में नहीं।",
-    "en": "One exam tip to remember: always write the gap between two percentages in percentage points, not per cent."
-   },
-   {
-    "hi": "Aur Rohan jaisa koi claim aaye, to use usi cheez ke column me check karo jiski wo baat karta hai.",
-    "dev": "और रोहन जैसा कोई क्लेम आए, तो उसे उसी चीज़ के कॉलम में चेक करो जिसकी वो बात करता है।",
-    "en": "And when a claim like Rohan's comes up, check it in the column of the very thing it talks about."
-   },
-   {
-    "hi": "Har answer me cells ko unit ke saath quote karo, thousand ya per cent; aur do cheezein maangi hon, to dono likho.",
-    "dev": "हर आंसर में सेल्स को यूनिट के साथ कोट करो, थाउज़ेंड या पर सेंट, और दो चीज़ें माँगी हों, तो दोनों लिखो।",
-    "en": "Quote the cells with their units in every answer, thousand or per cent; and when two things are asked, write both."
+    "hi": "Aur do percentages ka difference percentage points me.",
+    "dev": "और दो परसेंटेजेज़ का डिफ़रेंस, परसेंटेज पॉइंट्स में।",
+    "en": "And the difference of two percentages is in percentage points."
    }
   ],
   "remember_at": [
-   1.6,
-   2.6,
-   3.35
-  ],
-  "card_at": 3.8
- },
- "figures": {
-  "cols": "<svg viewBox=\"0 0 400 228\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four columns of the table as pictures: towns, urban people, share of total population, growth in ten years\"><g data-p=\"cT\" data-pick=\"T\"><rect class=\"ln thin s1\" x=\"8\" y=\"8\" width=\"86\" height=\"114\" rx=\"12\" fill=\"#fff\"/><path class=\"ln s1 f1\" d=\"M23 54V38L31 29L39 38V54Z\"/><path class=\"ln s1 f1\" d=\"M43 54V32L51 23L59 32V54Z\"/><path class=\"ln s1 f1\" d=\"M63 54V40L71 31L79 40V54Z\"/><path class=\"ln\" d=\"M17 54H85\"/><text class=\"lb sm t1\" x=\"51\" y=\"92\" text-anchor=\"middle\">Towns</text><text class=\"lb sm t1\" x=\"51\" y=\"110\" text-anchor=\"middle\">count</text><rect x=\"8\" y=\"8\" width=\"86\" height=\"114\" fill=\"transparent\"/></g><g data-p=\"cP\" data-pick=\"P\"><rect class=\"ln thin s2\" x=\"106\" y=\"8\" width=\"86\" height=\"114\" rx=\"12\" fill=\"#fff\"/><circle class=\"ln s2 f2\" cx=\"131\" cy=\"29.8\" r=\"5.1\"/><path class=\"ln s2 f2\" d=\"M124.2 53.6V42.5Q131 34.9 137.8 42.5V53.6Z\"/><circle class=\"ln s2 f2\" cx=\"149\" cy=\"28\" r=\"6\"/><path class=\"ln s2 f2\" d=\"M141 56V43Q149 34 157 43V56Z\"/><circle class=\"ln s2 f2\" cx=\"167\" cy=\"29.8\" r=\"5.1\"/><path class=\"ln s2 f2\" d=\"M160.2 53.6V42.5Q167 34.9 173.8 42.5V53.6Z\"/><text class=\"lb sm t2\" x=\"149\" y=\"92\" text-anchor=\"middle\">Urban</text><text class=\"lb sm t2\" x=\"149\" y=\"110\" text-anchor=\"middle\">people</text><rect x=\"106\" y=\"8\" width=\"86\" height=\"114\" fill=\"transparent\"/></g><g data-p=\"cS\" data-pick=\"S\"><rect class=\"ln thin s3\" x=\"204\" y=\"8\" width=\"86\" height=\"114\" rx=\"12\" fill=\"#fff\"/><circle class=\"ln\" cx=\"247\" cy=\"40\" r=\"21\" fill=\"#fff\"/><path class=\"ln s3 f3\" d=\"M247 40V19A21 21 0 0 1 265.6 30.2Z\"/><text class=\"lb sm t3\" x=\"247\" y=\"92\" text-anchor=\"middle\">Share of</text><text class=\"lb sm t3\" x=\"247\" y=\"110\" text-anchor=\"middle\">total %</text><rect x=\"204\" y=\"8\" width=\"86\" height=\"114\" fill=\"transparent\"/></g><g data-p=\"cG\" data-pick=\"G\"><rect class=\"ln thin s5\" x=\"302\" y=\"8\" width=\"86\" height=\"114\" rx=\"12\" fill=\"#fff\"/><rect class=\"ln s5 f5\" x=\"321\" y=\"48\" width=\"12\" height=\"10\"/><rect class=\"ln s5 f5\" x=\"338\" y=\"38\" width=\"12\" height=\"20\"/><rect class=\"ln s5 f5\" x=\"355\" y=\"26\" width=\"12\" height=\"32\"/><path class=\"ln s5\" d=\"M319 44L367 20\"/><path class=\"t5\" d=\"M371 17l-10 1l5 7z\"/><text class=\"lb sm t5\" x=\"345\" y=\"92\" text-anchor=\"middle\">Growth</text><text class=\"lb sm t5\" x=\"345\" y=\"110\" text-anchor=\"middle\">in 10 years</text><rect x=\"302\" y=\"8\" width=\"86\" height=\"114\" fill=\"transparent\"/></g><g data-p=\"b01\"><text class=\"lb sm\" x=\"54\" y=\"159\" text-anchor=\"end\">1901</text><rect class=\"ln s3 f3\" x=\"62\" y=\"146\" width=\"151.8\" height=\"18\" rx=\"3\"/><text class=\"lb sm t3\" x=\"219.8\" y=\"160\">10.84 %</text></g><g data-p=\"b51\"><text class=\"lb sm\" x=\"54\" y=\"213\" text-anchor=\"end\">1951</text><rect class=\"ln s3 f3\" x=\"62\" y=\"200\" width=\"242.1\" height=\"18\" rx=\"3\"/><text class=\"lb sm t3\" x=\"310.1\" y=\"214\">17.29 %</text></g><g data-p=\"gap\"><path class=\"ln dash\" d=\"M213.8 146V220\"/><path class=\"ln s3 bold\" d=\"M213.8 184H304.1\"/><path class=\"t3\" d=\"M304.1 184l-9 -5v10z\"/><text class=\"lb sm t3\" x=\"207.8\" y=\"190\" text-anchor=\"end\">+6.45 points</text></g></svg>",
-  "ba": "<svg viewBox=\"0 0 400 196\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1901 to 1911: the towns fell by 12, the urban people rose by 0.35 per cent\"><g data-p=\"hd\" data-on><text class=\"lb\" x=\"160\" y=\"26\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1B2A4E\">1901</text><text class=\"lb\" x=\"270\" y=\"26\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1B2A4E\">1911</text><path class=\"ln thin\" d=\"M8 36H392\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-p=\"tw\"><path class=\"ln s1 f1\" d=\"M12.6 74.7V64.8L17.6 59.2L22.6 64.8V74.7Z\" fill=\"#DCEBF8\" stroke=\"#1F6FB2\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln s1 f1\" d=\"M25 74.7V61L30 55.5L35 61V74.7Z\" fill=\"#DCEBF8\" stroke=\"#1F6FB2\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln s1 f1\" d=\"M37.4 74.7V66L42.4 60.4L47.4 66V74.7Z\" fill=\"#DCEBF8\" stroke=\"#1F6FB2\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln\" d=\"M8.9 74.7H51.1\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"lb sm t1\" x=\"82\" y=\"68\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1F6FB2\">Towns</text><text class=\"lb t1\" x=\"160\" y=\"78\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1F6FB2\">1,827</text><path class=\"ln s1\" d=\"M206 72H220\" fill=\"none\" stroke=\"#1F6FB2\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"t1\" d=\"M226 72l-9 -5v10z\" fill=\"#1F6FB2\"/><text class=\"lb t1\" x=\"270\" y=\"78\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#1F6FB2\">1,815</text></g><g data-p=\"twd\"><path class=\"ln bad\" d=\"M322 58V80\" fill=\"none\" stroke=\"#D7332F\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill=\"#d6453d\" d=\"M322 86l-6 -9h12z\"/><text class=\"lb r\" x=\"332\" y=\"78\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#D7332F\">−12</text></g><g data-p=\"pp\"><circle class=\"ln s2 f2\" cx=\"18.8\" cy=\"137.7\" r=\"3.2\" fill=\"#FDEBD3\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln s2 f2\" d=\"M14.6 152.4V145.6Q18.8 140.8 23.1 145.6V152.4Z\" fill=\"#FDEBD3\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle class=\"ln s2 f2\" cx=\"30\" cy=\"136.6\" r=\"3.7\" fill=\"#FDEBD3\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln s2 f2\" d=\"M25 153.9V145.9Q30 140.3 35 145.9V153.9Z\" fill=\"#FDEBD3\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle class=\"ln s2 f2\" cx=\"41.2\" cy=\"137.7\" r=\"3.2\" fill=\"#FDEBD3\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"ln s2 f2\" d=\"M36.9 152.4V145.6Q41.2 140.8 45.4 145.6V152.4Z\" fill=\"#FDEBD3\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"lb sm t2\" x=\"82\" y=\"142\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D97706\">Urban</text><text class=\"lb sm t2\" x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#D97706\">people</text><text class=\"lb t2\" x=\"160\" y=\"152\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#D97706\">25,851.9</text><path class=\"ln s2\" d=\"M206 146H220\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"t2\" d=\"M226 146l-9 -5v10z\" fill=\"#D97706\"/><text class=\"lb t2\" x=\"270\" y=\"152\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#D97706\">25,941.6</text><text class=\"lb sm\" x=\"215\" y=\"174\" text-anchor=\"middle\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"15\" fill=\"#1B2A4E\">thousand</text></g><g data-p=\"ppu\"><path class=\"ln good\" d=\"M322 154V132\" fill=\"none\" stroke=\"#14833F\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill=\"#2e9e5b\" d=\"M322 126l-6 9h12z\"/><text class=\"lb g\" x=\"332\" y=\"152\" font-family=\"'Caveat Brush', Caveat, cursive\" font-size=\"19\" fill=\"#14833F\">+0.35%</text></g></svg>",
-  "gr": "<svg viewBox=\"0 0 400 148\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Decennial growth of urban population rising every decade from 1911 to 1951\"><g data-p=\"ax\" data-on><path class=\"ln\" d=\"M90 122H392\"/><text class=\"lb t5\" x=\"10\" y=\"20\">Decennial</text><text class=\"lb t5\" x=\"10\" y=\"40\">growth (%)</text><text class=\"lb sm\" x=\"120\" y=\"142\" text-anchor=\"middle\">1911</text><text class=\"lb sm\" x=\"184\" y=\"142\" text-anchor=\"middle\">1921</text><text class=\"lb sm\" x=\"248\" y=\"142\" text-anchor=\"middle\">1931</text><text class=\"lb sm\" x=\"312\" y=\"142\" text-anchor=\"middle\">1941</text><text class=\"lb sm\" x=\"376\" y=\"142\" text-anchor=\"middle\">1951</text></g><g data-p=\"g11\"><rect class=\"ln s5 f5\" x=\"100\" y=\"119.5\" width=\"40\" height=\"2.5\" rx=\"3\"/><text class=\"lb sm t5\" x=\"120\" y=\"112.5\" text-anchor=\"middle\">0.35</text></g><g data-p=\"g21\"><rect class=\"ln s5 f5\" x=\"164\" y=\"102.4\" width=\"40\" height=\"19.6\" rx=\"3\"/><text class=\"lb sm t5\" x=\"184\" y=\"95.4\" text-anchor=\"middle\">8.27</text></g><g data-p=\"g31\"><rect class=\"ln s5 f5\" x=\"228\" y=\"76.8\" width=\"40\" height=\"45.2\" rx=\"3\"/><text class=\"lb sm t5\" x=\"248\" y=\"69.8\" text-anchor=\"middle\">19.12</text></g><g data-p=\"g41\"><rect class=\"ln s5 f5\" x=\"292\" y=\"46.4\" width=\"40\" height=\"75.6\" rx=\"3\"/><text class=\"lb sm t5\" x=\"312\" y=\"39.4\" text-anchor=\"middle\">31.97</text></g><g data-p=\"g51\"><rect class=\"ln s5 f5\" x=\"356\" y=\"24\" width=\"40\" height=\"98\" rx=\"3\"/><text class=\"lb sm t5\" x=\"376\" y=\"17\" text-anchor=\"middle\">41.42</text></g><g data-p=\"tr\"><path class=\"ln s5 dash bold\" d=\"M110 92L318 16\"/><path class=\"t5\" d=\"M329.3 11.9L316.1 22.7L312.2 12.1Z\"/></g><g data-p=\"nt\"><path class=\"ln s1 f1\" d=\"M18.4 81.8V70.6L24 64.3L29.6 70.6V81.8Z\"/><path class=\"ln s1 f1\" d=\"M32.4 81.8V66.4L38 60.1L43.6 66.4V81.8Z\"/><path class=\"ln s1 f1\" d=\"M46.4 81.8V72L52 65.7L57.6 72V81.8Z\"/><path class=\"ln\" d=\"M14.2 81.8H61.8\"/><text class=\"lb sm t1\" x=\"10\" y=\"98\">Towns</text><text class=\"lb sm t1\" x=\"10\" y=\"114\">1,815 to</text><text class=\"lb sm t1\" x=\"10\" y=\"130\">2,843</text></g></svg>"
+   0.5,
+   1.5
+  ]
  }
 }

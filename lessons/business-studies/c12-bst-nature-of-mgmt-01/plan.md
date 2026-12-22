@@ -156,3 +156,22 @@ About 1.6 minutes of voice; with the two answers, near 2 minutes of video. If a 
 - L4 and L5 moved out of the s04 praise into a new scene **s05 "The answer line"** (no ask), written as Sir dictates them (L4 at 0.25, L5 green, mark 1, at 1.1). Reason: under the open ask card and then the end card, the answer line was never visible. The s04 praise is now "Perfect!" plus the trap reason: crossing the budget does not leave the task unfinished, so the team stays effective.
 - `₹` and its amount are joined by a no-break space on the card and on L4, so the sign never ends a line at 360×640.
 - To stay within 100 s, the intro, s01, s03, s04 and end lines were shortened. The main path is now 229 words, about 100 s at 2.3 words a second.
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+What the teachers said (docs/teacher-review-2026-12.md): Q1 is a 1-mark MCQ; Sir asked 3 things and talked 1.8 minutes for it.
+What the user said on the reshaped draft: the figure looked odd, and the tap-a-phrase ask was confusing. What the ask review said (review/ask-review-1.md): the tap ask had more than one defensible answer, and by the time of the paper's MCQ the board already said "effective" and showed "+ ₹ 2,00,000", so option (C) was read off the board.
+
+The lesson now, and why:
+
+- **One ask: the paper's own MCQ**, with (A) to (D) as printed (`"paper": true`), within 20 s. Cut: the "Riya or Aman" two-copies ask (a warm-up, no mark) and the tap-a-phrase catch (confusing; budget, extra expense and outsourcing can each be defended).
+- **Before the MCQ the board has only the two definitions**, in the teachers' words, and no verdict. The student applies the two terms to the case alone: that is the whole mark. The paper's options hold the real mistakes ((B) is the two terms swapped).
+- **After the answer comes the proof** (scene s02): the figure, "…so it was effective", "…so it was not efficient", then the green answer line "(C) Effective but not efficient" with its mark. `end.answer` is on.
+- **Nudges point to the case's words** ('additional expense', 'on time'), not to a figure.
+- **Voice about 110 s → about 50 s** (limit 75 s). Praise is one word and the reason; nudges 15 words at most, ending "phir socho"; the end is one sentence.
+- **No second ask.** A what-if ("8 months, ₹ 11,00,000") was tried after the answer line; the validator does not allow an ask after the marked answer line (R10), and placed before it, it would break proof-then-answer. One ask is within the table for 1 mark.
+- **Figure redrawn** (`fig_project.py`): two rows, Time and Cost, no people. Each verdict ("EFFECTIVE ✓", "NOT EFFICIENT ✗") has its own space at the right of its row; the extra ₹ 2,00,000 is a red piece joined to the end of the budget bar. Nothing is drawn over anything. The figure is shown only in the proof scene, and each part appears as Sir says it.
+- `fig_auto.py` / `fig_auto.svg` in this folder are an old drawing; the lesson does not use them.
+
+Warnings that stay, on purpose: "the lesson should open with Sir talking" (Sir gives two definitions, then the paper's question, so that the ask is within 20 s); "no signature interaction" (a 1-mark MCQ with one ask: the paper's own card).

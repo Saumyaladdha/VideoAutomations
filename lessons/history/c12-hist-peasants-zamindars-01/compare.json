@@ -5,10 +5,10 @@
   "c12-hist-colonialism-countryside-01",
   "c12-hist-kinship-caste-class-01"
  ],
- "pattern": "T A:pick A:mcq A:mcq",
+ "pattern": "T A:sort T",
  "errors": [],
  "warnings": [
-  "variety: pick asks are in 3 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
-  "variety: device \"where-on-figure\" is in 2 of 3 lessons: choose another way to make this point"
+  "variety: sort asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
+  "variety: ending \"recap-trap\" is used by 2 of 3 lessons (budget: 1 in 2)"
  ]
 }

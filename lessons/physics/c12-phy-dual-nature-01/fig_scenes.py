@@ -19,7 +19,9 @@ wall     part (iv): the same ladder as thr. The red-light pillar 1.77 eV stops 0
 Every height is to scale (52 px for 1 eV). Part names and pick values are the ones lesson.json uses.
 Colours (figure-guide.md): photocell cathode and caesium orange 2 (as φ_0 everywhere), blue light 1, red light crimson 4, lamp gold 7,
 photon energy pillars green 3 (just enough) and crimson 4 (red light), electrons blue 1, the shortfall purple 5, photons gold 7.
-People, the sun and the cloud come from the scene kit (pipeline/tools/scene.py).
+People come from the scene kit (pipeline/tools/scene.py); the lesson no longer shows them (parts blue, red stay hidden).
+Figure rule of 21 December 2026 (every shape carries information from the question, nothing decorative): the street has no skyline,
+moon, stars or bushes; the photon panels have no sun or cloud (the words "dim" and "brighter" say it); the caesium block has no texture.
 """
 import json, math, os, re, sys
 
@@ -114,10 +116,6 @@ def street():
            f'<radialGradient id="street-glass" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#E3F1FB"/><stop offset="1" stop-color="#C3DDF2"/></radialGradient>'
            f'<linearGradient id="street-steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C3CCDA"/><stop offset="1" stop-color="#7C89A2"/></linearGradient></defs>'
            f'<rect x="3" y="3" width="394" height="{H - 6}" rx="14" fill="url(#street-sky)"/>'
-           f'<path d="M34 24a12 12 0 1 0 14 17a10 10 0 0 1 -14 -17Z" fill="#FFF7D6" stroke="#E6D08A" stroke-width="1.4" stroke-linejoin="round"/>'
-           f'<circle cx="84" cy="30" r="1.5" fill="#F4DD98"/><circle cx="300" cy="46" r="1.5" fill="#F4DD98"/><circle cx="352" cy="74" r="1.3" fill="#F4DD98"/><circle cx="20" cy="76" r="1.3" fill="#F4DD98"/>'
-           + town +
-           f'<circle cx="194" cy="{G - 13}" r="13" fill="#D3E7D8"/><circle cx="228" cy="{G - 10}" r="10" fill="#DCEDDF"/><path d="M194 {G}v-12M228 {G}v-9" stroke="#B9CDBF" stroke-width="2.4" stroke-linecap="round"/>'
            f'<path d="M3 {G}H397V{H - 17}Q397 {H - 3} 383 {H - 3}H17Q3 {H - 3} 3 {H - 17}Z" fill="#DFE4EC"/>'
            f'<rect x="3" y="{G}" width="394" height="9" fill="#F3EEE3"/>'
            f'<path d="M3 {G + 9}H397" stroke="#B9C2D0" stroke-width="1.6"/><path d="M3 {G}H397" stroke="{NAVY}" stroke-width="2.4"/>'
@@ -180,7 +178,7 @@ def ladder(name, bars):
          f'<text class="lb" x="40" y="{B + 23}">energy of ONE photon</text></g>',
          f'<g data-p="need"><g class="dep"><path d="M{BX0} {B}V{f(top + 7)}Q{BX0} {f(top)} {BX0 + 7} {f(top)}H392V{B}Z" fill="url(#{name}-metal)" stroke="{PAL[2]}" stroke-width="2.4" stroke-linejoin="round"/>'
          f'<path d="M{BX0 + 7} {f(top + 9)}V{B - 8}" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>'
-         f'<path d="M{BX0 + 22} {f(top + 26)}h22M{BX0 + 40} {f(top + 48)}h26M{BX0 + 20} {f(top + 72)}h18M{BX0 + 46} {f(top + 92)}h24" fill="none" stroke="#E09A48" stroke-width="1.8" stroke-linecap="round" opacity=".7"/></g>'
+         f'</g>'
          f'<path class="ln dash s2 bold" d="M40 {f(top)}H{BX0}"/>'
          f'<text class="lb t2" x="40" y="{f(top - 10)}">φ<tspan dy="5" font-size="15">0</tspan><tspan dy="-5"> = 2.14 eV</tspan></text><text class="lb t2" x="{(BX0 + 392) // 2}" y="{f(top - 10)}" text-anchor="middle">caesium</text></g>']
     for (lab, e, col, part, x) in bars:
@@ -219,8 +217,7 @@ def photons():
                 f'<path d="M{x0 - 8} 162H{x0 + 180}V166Q{x0 + 180} 178 {x0 + 168} 178H{x0 + 4}Q{x0 - 8} 178 {x0 - 8} 166Z" fill="#D9E1EC" opacity=".8"/>')
     dph, del_ = panel(14, 2, 'dim')
     bph, bel = panel(214, 4, 'bri')
-    dim_sky = K.sun(14 + 152, 56, 8, face=False) + K.cloud(14 + 142, 61, 48)
-    bri_sky = f'<circle cx="{214 + 152}" cy="56" r="22" fill="#FFE27A" opacity=".45"/>' + K.sun(214 + 152, 56, 10.5, face=False)
+    dim_sky = bri_sky = ''                      # no sun, no cloud: the words "dim" and "brighter" carry it
     s = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dim daylight: two photons free two electrons from the caesium plate. Brighter light of the same frequency: four photons free four electrons">',
          '<defs><linearGradient id="photons-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C383"/><stop offset="1" stop-color="#E9A24C"/></linearGradient>'
          '<radialGradient id="photons-e" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#8DC3F0"/><stop offset="1" stop-color="#2F7FC4"/></radialGradient>'

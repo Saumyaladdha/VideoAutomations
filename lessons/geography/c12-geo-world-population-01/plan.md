@@ -170,3 +170,23 @@ A first draft of these lines ran to 262 words (114 s), so every part above is ca
 
 - **[player] The pinned figure grows when end mode starts (screen review round 1, fix 3).** At 360x640 the s04 curve widens from about 435 px to about 540 px (on the 720 px screenshot) as the end card opens, and the "Stage II" label goes under the "Earlier boards · 2" pill. It is the player re-fitting the pinned figure in end mode, not lesson data, so this lesson cannot fix it. Wanted: keep the figure at its last size in end mode ("sizes never jump"). Not logged in `pipeline/KNOWN-ISSUES.md` by the writer (writers do not edit `pipeline/`); the orchestrator should add it there.
 - **[player] The end card covers the lower half of the copy.** In end mode the board is not scrolled so that its last line sits above the end card, so "Ans. (D) S" is hidden under the card once the lesson ends (it is on screen, above the bubble, for the whole last sentence, about 2.5 s at 360x640 without audio). Wanted: in end mode, scroll the board so that its last written line stays above the card.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers' review (`pipeline/rules/teacher-review.md`) sets 1 mark = at most 75 s of voice and 1 or 2 asks, the first within 20 s.
+
+- **Before:** 115 s of recorded voice, 3 asks (estimate, mcq, pick), the first after about 30 s.
+- **Now:** 63 s of recorded voice, 1 ask, at 18 s. Pattern: tell, ask (the paper's own MCQ), proof, exam copy.
+- **Cut:** the story figure (`fig_story`) and its scenes; the estimate ask (a guess at a number the curve does not give);
+  the pick ask "where is the population growing the fastest" (the outsider test: anyone can see the widest gap on the screen);
+  the long recap. The trap (R, where the birth rate has fallen but the gap is still open) stays as one red line in the copy.
+- **The one ask** is the paper's question, with the paper's options (A) P to (D) S, asked *before* Sir translates the clues.
+  The student must link "family size controlled" to a low birth rate and "almost stable" to births and deaths almost equal:
+  that is the chapter (the stages of demographic transition). The two rows that prove it are written after the answer.
+- **Figure:** the labels of `fig_curve.py` were moved apart (stage names higher, P to S lower and smaller, "Stage III" kept inside the
+  frame, "Birth rate" and "Death rate" away from the dotted columns) so that no two labels are closer than 6 px on a 360 px phone.
+- **Taps:** the card says "Which position best represents Country Z? Tap one option." The curve and the two clues
+  ("Z: family size controlled · almost stable", the status line) stay in view above the card.
+- compare.py warns that the lesson has no signature interaction: with one ask that must be the paper's MCQ, there is none to give.
+- Ask review 1 (`review/ask-review-1.md`): PASS. Its optional point 1 is applied (the nudge for Q now says where to read: under the figure).
+  Point 2 (one more spoken line on P in the proof) is not: it would take the talk after the ask past 45 s; the nudge for P already says it.

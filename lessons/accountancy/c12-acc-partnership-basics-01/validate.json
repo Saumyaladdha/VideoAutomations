@@ -1,24 +1,39 @@
 {
  "lesson": "c12-acc-partnership-basics-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 59,
+  "voice_est_s": 57,
+  "recorded": 17,
+  "clips": 17,
+  "asks": 2,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 30,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.7 to 1.7 min)"
+  "lesson: 1 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)"
  ],
  "asks": [
   [
    "s02",
-   "examine"
-  ],
-  [
-   "s03",
    "sort"
   ],
   [
-   "s04",
+   "s03",
    "mcq"
   ]
  ],
- "pattern": "T A:examine A:sort A:mcq T T",
- "speech_minutes": 3.6,
- "clips": 22
+ "pattern": "T A:sort A:mcq T",
+ "speech_minutes": 2.0,
+ "clips": 17
 }

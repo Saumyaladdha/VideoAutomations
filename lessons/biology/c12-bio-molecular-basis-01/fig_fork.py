@@ -36,7 +36,7 @@ Parts, in the order Sir names them:
   lig    a teal enzyme on each of the two breaks, "DNA ligase" and a thin pointer to each
   rOK    "Built: 5′→3′" in green, two lines under the right tag (s04)
   rR     "R says: 3′→5′" in orange (neutral until (C) is marked), two lines under the left tag (s04)
-  rX     a red stroke through rR: the claim struck out when the student marks (C) (s04)
+  rX     a red cross under rR, in its own free space: the claim marked wrong when the student marks (C)
 Hidden until the tiles ask (s04) is answered: eL, eR, ahR. lig only in s05. Nothing that is hidden at the start shows a direction:
 the right pieces fade in together (no pen stroke), and their arrowheads are a separate part.
 
@@ -292,7 +292,8 @@ def build():
     # ---- the direction found (green) against the direction R claims (orange, struck out in red), under the two tags ----
     o.append(f'<g data-p="rOK">{text(510, 455, "Built:", FS_CMP, "lb t3")}{text(510, 489, "5" + PRIME + "→3" + PRIME, FS_CMP, "lb t3")}</g>')
     o.append(f'<g data-p="rR">{text(68, 455, "R says:", FS_CMP, "lb t2")}{text(68, 489, "3" + PRIME + "→5" + PRIME, FS_CMP, "lb t2")}</g>')
-    o.append(f'<path data-p="rX" class="ray dr" pathLength="1" style="stroke-width:4" d="M22 479L{f1(114)} 479"/>')
+    # the claim marked wrong: a red cross in its own free space under the claim (nothing is drawn over the label itself)
+    o.append('<path data-p="rX" class="ray dr" pathLength="1" style="stroke-width:4" d="M59 507L77 525M77 507L59 525"/>')
     o.append('</svg>')
     svg = ''.join(o)
 

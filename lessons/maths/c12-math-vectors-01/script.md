@@ -11,239 +11,176 @@ Based on the above information, answer the following questions :
 
 (iii) (a) Find the position vector of the point R which divides PQ internally in the ratio 2:1.
 
-**Hook on the question screen:** Riya says flag A, Kabir says flag B. Who found checkpoint R?
+**Hook on the question screen:** Find R yourself first. Then find the line where Aman lost a mark.
 
 ## Intro (question screen)
 
-> **Drone ke route par checkpoint R kahan hai?**  
-> _Where is checkpoint R on the drone's route?_
-> **Riya aur Kabir me jhagda ho gaya hai: pehle tum faisla karo, phir 2 marks ki copy.**  
-> _Riya and Kabir have got into an argument: first you decide, then the 2-mark copy._
+> **Section formula, 2 marks: pehle R khud nikalo.**  
+> _The section formula, 2 marks: first find R yourself._
 
-## 1. Which flag is R?
+## 1. Find R, then Aman’s copy
 
-### s01 · The drone’s route
+### s01 · The route  (9 s)
 
-> **Drone P se straight Q tak udta hai, aur control station origin par hai.**  
-> _The drone flies straight from P to Q, and the control station is at the origin._
-> **Checkpoint R, PQ ko internally 2:1 me baantega.**  
-> _Checkpoint R will divide PQ internally in 2:1._
+> **R drone ke route PQ ko internally 2:1 me divide karta hai.**  
+> _R divides the drone's route PQ internally in 2:1._
+> **P aur Q ke position vectors: vector p aur vector q.**  
+> _The position vectors of P and Q: vector p and vector q._
 
 **Board**
 
 - *sentence 0* — figure "route"
 - *sentence 0* — question card
-- *sentence 0.08* — figure shows drone
-- *sentence 0.12* — figure shows P
-- *sentence 0.22* — underline "p" in the question
-- *sentence 0.3* — figure shows seg
-- *sentence 0.42* — figure shows Q
-- *sentence 0.48* — underline "q" in the question
-- *sentence 0.75* — figure shows O
-- *sentence 1.12* — highlight "ask" in the question
-- *sentence 1.55* — underline "int" in the question
-- *sentence 1.72* — circle "ratio" in the question
-- *sentence 1.86* — figure shows flagA
-- *sentence 1.94* — figure shows flagB
+- *sentence 0.05* — figure shows P
+- *sentence 0.2* — figure shows seg
+- *sentence 0.3* — figure shows Q, O
+- *sentence 0.45* — highlight "ask" in the question
+- *sentence 0.6* — underline "int" in the question
+- *sentence 0.72* — underline "ratio" in the question
+- *sentence 0.78* — figure shows cuts, R
+- *sentence 0.84* — figure shows two
+- *sentence 0.92* — figure shows one
+- *sentence 1.15* — underline "p" in the question
+- *sentence 1.3* — underline "q" in the question
+- *sentence 1.5* — figure shows arrP
+- *sentence 1.6* — figure shows arrQ
+- *sentence 1.8* — writes "Let \vec{p} = \hat{i}+2\hat{j}−\hat{k} and \vec{q} = 4\hat{i}−\hat{j}+5\hat{k}."
 
-### s02 · Who is right?
+### s02 · Find R yourself  (5 s)
 
-> **Riya kehti hai flag A, Kabir kehta hai flag B: kaun sahi hai, aur tum kitne sure ho?**  
-> _Riya says flag A, Kabir says flag B: who is right, and how sure are you?_
-
-**Board**
-
-- *sentence 0.12* — figure shows riya
-- *sentence 0.3* — figure shows kabir
-- *sentence 0.6* — pulses flagA, flagB
-- *during the praise 2.05* — figure swaps ['flagA', 'flagB', 'riya', 'kabir'] → ['cuts', 'R']
-- *during the praise 2.3* — figure shows two
-- *during the praise 2.6* — figure shows one
-
-**Ask (mcq):** Who is right, Riya or Kabir?
-
-_The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing ×½ XP)._
-
-- **Sure, but wrong:**
-  > **Bilkul pakka the, to ek baar route par dhyan se dekho.**  
-  > _You were completely sure, so look at the route carefully once more._
-
-- ❌ **Riya: the 2 comes first, so R is near P (flag A)**
-  > **Flag A par PR aur RQ gino, kaunsa part bada hai, phir socho.**  
-  > _At flag A, count PR and RQ: which part is bigger; think again._
-
-- ✅ **Kabir: PR = 2 parts, RQ = 1 part (flag B)**
-  > **Kabir jeet gaya!**  
-  > _Kabir wins!_
-  > **Zyaadatar log Riya jaisa sochte hain: 2 pehle aaya, to R P ke paas, par baat opposite hai!**  
-  > _Most people think like Riya: the 2 came first, so R is near P, but it is the opposite!_
-  > **B par PR 2 parts hai aur RQ 1 part, isliye R, Q ke zyada paas hai.**  
-  > _At B, PR is 2 parts and RQ is 1 part, so R is closer to Q._
-
-- ❌ **Both**
-  > **Dono ek saath sahi nahi ho sakte, R ek hi point hai, phir socho.**  
-  > _Both cannot be right at once, since R is a single point; think again._
-
-- **Hint (if idle):**
-  > **P se chalo: pehle PR gino, phir RQ.**  
-  > _Start from P: count PR first, then RQ._
-
-
-### s03 · Name the vectors
-
-> **Station se P tak ka arrow vector p hai, aur Q tak ka arrow vector q.**  
-> _The arrow from the station to P is vector p, and the arrow to Q is vector q._
-> **Copy ki pehli line me inhe naam do.**  
-> _Name them in the first line of the copy._
+> **Section formula se R copy me nikalo: uska position vector kya hai?**  
+> _Find R in your copy with the section formula: what is its position vector?_
 
 **Board**
 
-- *sentence 0.35* — figure shows arrP
-- *sentence 0.8* — figure shows arrQ
-- *sentence 1.3* — writes "Let \vec{p} = \hat{i}+2\hat{j}−\hat{k} and \vec{q} = 4\hat{i}−\hat{j}+5\hat{k}."
+- *on the right answer* — figure shows ans
 
-## 2. Checkpoint R
+**Ask (mcq):** Find R on paper, then tap its position vector (one of 4)
 
-### s04 · Aman’s answer
+- ❌ **2\hat{i}+\hat{j}+\hat{k}**
+  > **Ye point P ke paas padta hai; par R, Q ke paas hai, phir socho.**  
+  > _This point lies near P; but R is near Q; think again._
 
-> **Aman ne yahi question section formula se kiya.**  
-> _Aman did this very question with the section formula._
-> **Ab tum examiner ho: kaunsi line sahi, kaunsi galat?**  
-> _Now you are the examiner: which line is right, and which is wrong?_
-
-**Board**
-
-- *sentence 0* — figure "route"
-- *sentence 0.02* — figure shows O, seg, P, Q, drone, cuts, R, two, one, arrP, arrQ
-- *sentence 0.55* — Aman’s answer: \vec{r} = {m\vec{q}+n\vec{p}/m+n} / m : n = PR : RQ = 2 : 1 / \vec{r} = {2\vec{p}+1⋅\vec{q}/2+1}
-- *during the praise 1.45* — figure shows w2
-- *during the praise 1.92* — status line "R is nearer Q: Q’s vector takes the 2"
-- *during the praise 1.78* — figure shows w1
-
-**Ask (examine):** Mark each line of Aman’s answer
-
-- line 1: ✓ right
-  > **Line 1 ko figure se milao: R jis end ke zyada close hai, bada number kis vector ko milna chahiye, phir socho.**  
-  > _Check line 1 against the figure: R is closer to one end, so which vector should get the bigger number; think again._
-
-- line 2: ✓ right
-  > **PQ ko 2:1 me divide karna matlab pehle PR, phir RQ, phir dekho.**  
-  > _Dividing PQ in 2:1 means PR first, then RQ; look again._
-
-- line 3: ✗ wrong
-  > **Line 3 me 2 kis vector par laga hai, aur line 1 me m kis par tha, phir dekho.**  
-  > _In line 3, which vector carries the 2, and which one carried m in line 1; look again._
-
-- **When done:**
-  > **Wah, sharp examiner!**  
-  > _Wow, a sharp examiner!_
-  > **R, Q ke paas hai, isliye 2 vector q ko milta hai, aur 1 vector p ko.**  
-  > _R is near Q, so the 2 goes to vector q, and the 1 to vector p._
-
-- **Hint (if idle):**
-  > **Figure dekho: R kis end ke zyada close hai?**  
-  > _Look at the figure: which end is R closer to?_
-
-
-### s05 · Formula, then values
-
-> **To copy me sahi line likho.**  
-> _So write the right line in the copy._
-> **Equal to, 2 vector q plus 1 into vector p, by 2 plus 1; internally hai, isliye upar aur neeche dono plus.**  
-> _Equals 2 vector q plus 1 into vector p, by 2 plus 1; it is internal, so plus both above and below._
-> **Ab values rakho, aur neeche 3.**  
-> _Now put in the values, and 3 below._
-
-**Board**
-
-- *sentence 0* — heading "(iii) (a)"
-- *sentence 0.45* — writes "Position vector of R, dividing PQ internally in the ratio 2:1," (wraps)
-- *sentence 1.1* — writes "= {2\vec{q}+1⋅\vec{p}/2+1}" (indent 1)  **[1]**
-- *sentence 1.3* — pulses w2, w1
-- *sentence 2.3* — writes "= {(8\hat{i}−2\hat{j}+10\hat{k})+(\hat{i}+2\hat{j}−\hat{k})/3}" (indent 1)
-
-### s06 · Add the columns
-
-> **Column by column jodo.**  
-> _Add column by column._
-> **Kaunse column ka sum zero banta hai?**  
-> _Which column's sum comes to zero?_
-
-**Board**
-
-- *during the praise 1.5* — writes "= {9\hat{i}+0\hat{j}+9\hat{k}/3}" (indent 1)
-
-**Ask (cell):** Which sum is 0? Tap its cell.
-
-- **When done:**
-  > **Sahi, minus 2 plus 2, zero!**  
-  > _Right, minus 2 plus 2 is zero!_
-  > **Baaki do: 8 plus 1, 9, aur 10 minus 1, 9.**  
-  > _The other two: 8 plus 1 is 9, and 10 minus 1 is 9._
-
-- **Hint (if idle):**
-  > **Har column ke do numbers unke signs ke saath jodo.**  
-  > _Add the two numbers of each column, with their signs._
-
-
-### s07 · Divide by 3
-
-> **Ab neeche ka 3 bacha hai: R ka position vector kya hai?**  
-> _Now the 3 below is left: what is the position vector of R?_
-
-**Board**
-
-- *during the praise 2.4* — writes "= 3\hat{i}+3\hat{k}" (indent 1)
-
-**Ask (mcq):** What is the position vector of R?
-
-- ❌ **9\hat{i}+9\hat{k}**
-  > **Ye sirf upar ka sum hai, neeche bhi kuch likha hai, phir socho.**  
-  > _This is only the sum on top; something is written below as well, so think again._
-
-- ❌ **3\hat{i}+3\hat{j}+3\hat{k}**
-  > **j cap ka sum zero tha, aur zero by 3 kitna hota hai, phir socho.**  
-  > _The j cap sum was zero, and what is zero by 3; think again._
+- ❌ **{5/2}\hat{i}+{1/2}\hat{j}+2\hat{k}**
+  > **Ye PQ ka mid-point hai; 2:1 me R beech me nahi hota, phir socho.**  
+  > _This is the mid-point of PQ; in 2:1, R is not in the middle; think again._
 
 - ✅ **3\hat{i}+3\hat{k}**
   > **Perfect!**  
   > _Perfect!_
-  > **9 by 3, 3; zero by 3, zero; 9 by 3, 3.**  
-  > _9 by 3 is 3; zero by 3 is zero; 9 by 3 is 3._
-  > **Zero j cap answer me nahi likhte.**  
-  > _Zero j cap is not written in the answer._
+  > **Ab dekho, Aman ka mark kahan gaya.**  
+  > _Now see where Aman lost his mark._
+
+- ❌ **7\hat{i}−4\hat{j}+11\hat{k}**
+  > **Ye point PQ ke bahar hai; R, P aur Q ke beech hota hai, phir socho.**  
+  > _This point is outside PQ; R lies between P and Q; think again._
 
 - **Hint (if idle):**
-  > **Har component ko 3 se divide karo.**  
-  > _Divide each component by 3._
+  > **Figure dekho: R kis end ke paas hai?**  
+  > _Look at the figure: which end is R near?_
 
 
-### s08 · The last line
+### s03 · Aman’s answer  (7 s)
 
-> **Ab Hence line: R's position vector is 3 i cap plus 3 k cap.**  
-> _Now the Hence line: R's position vector is 3 i cap plus 3 k cap._
-> **Station se R tak ka arrow yahi hai, aur doosra mark isi line par hai.**  
-> _This is the arrow from the station to R, and the second mark is on this very line._
+> **Ek student, Aman, ne section formula aise lagaya.**  
+> _A student, Aman, applied the section formula like this._
+> **Tum examiner ho: kaunsi line galat hai?**  
+> _You are the examiner: which line is wrong?_
+
+**Board**
+
+- *sentence 0.4* — Aman’s answer: m : n = PR : RQ = 2 : 1 / internal division, so + / \vec{r} = {2\vec{p}+1⋅\vec{q}/2+1}
+- *during the praise 1.3* — figure shows w2
+- *during the praise 1.6* — figure shows w1
+- *during the praise 1.8* — status line "R is nearer Q: Q’s vector takes the 2"
+
+**Ask (examine):** Mark each line of Aman’s answer ✓ or ✗, then tap Done marking
+
+- line 1: ✓ right
+  > **PQ ko 2:1 me divide karna matlab PR pehle, RQ baad me, phir socho.**  
+  > _Dividing PQ in 2:1 means PR first, then RQ; think again._
+
+- line 2: ✓ right
+  > **R, P aur Q ke beech hai: internal division me plus hi aata hai, phir socho.**  
+  > _R lies between P and Q: internal division always takes plus; think again._
+
+- line 3: ✗ wrong
+  > **Figure dekho: R, Q ke paas hai; 2 kis vector par hona chahiye, phir socho.**  
+  > _Look at the figure: R is near Q; which vector should the 2 be on; think again._
+
+- **When done:**
+  > **Sharp examiner!**  
+  > _A sharp examiner!_
+  > **Line 3 me 2 galat vector par laga hai.**  
+  > _In line 3 the 2 sits on the wrong vector._
+
+- **Hint (if idle):**
+  > **Teeno lines figure se milao: ratio, sign, aur number kis vector par hai?**  
+  > _Check all three lines against the figure: the ratio, the sign, and which vector each number is on._
+
+
+## 2. Checkpoint R
+
+### s04 · The formula line  (10 s)
+
+> **Copy me sahi line: 2 vector q plus 1 into vector p, by 2 plus 1.**  
+> _The right line in the copy: 2 vector q plus 1 into vector p, by 2 plus 1._
+> **Internal division, isliye dono plus.**  
+> _Internal division, so both are plus._
+
+**Board**
+
+- *sentence 0* — figure "route"
+- *sentence 0.02* — figure shows O, seg, P, Q, cuts, R, two, one, arrP, arrQ, w2, w1, ans
+- *sentence 0* — heading "(iii) (a)"
+- *sentence 0.25* — writes "Position vector of R, dividing PQ internally in the ratio 2:1," (wraps)
+- *sentence 0.55* — writes "= {2\vec{q}+1⋅\vec{p}/2+1}" (indent 1)  **[1]**
+- *sentence 0.9* — writes "(section formula : {m\vec{q}+n\vec{p}/m+n}, m = 2, n = 1)"
+- *sentence 1.4* — writes "(internal division, so + above and below)"
+- *sentence 1.7* — pulses w2, w1
+- *sentence 1.8* — writes "(R is nearer Q, so 2 goes with \vec{q})"
+
+### s05 · The steps in the copy  (20 s)
+
+> **Values rakho: 2 vector q, yaani 8, minus 2, 10.**  
+> _Put in the values: 2 vector q, that is 8, minus 2, 10._
+> **1 into vector p add karo; neeche 2 plus 1, 3.**  
+> _Add 1 into vector p; below, 2 plus 1 is 3._
+> **i cap me 8 plus 1, 9; j cap me zero; k cap me 9.**  
+> _In i cap, 8 plus 1 is 9; in j cap, zero; in k cap, 9._
+> **Ab 3 se divide karo: zero j cap likhte nahi.**  
+> _Now divide by 3: zero j cap is not written._
+
+**Board**
+
+- *sentence 0.1* — writes "= {2(4\hat{i}−\hat{j}+5\hat{k})+1(\hat{i}+2\hat{j}−\hat{k})/2+1}" (indent 1)
+- *sentence 0.4* — writes "(2\vec{q} = 2(4\hat{i}−\hat{j}+5\hat{k}) = 8\hat{i}−2\hat{j}+10\hat{k})"
+- *sentence 1.2* — writes "(1⋅\vec{p} = \hat{i}+2\hat{j}−\hat{k})"
+- *sentence 1.5* — writes "= {(8\hat{i}−2\hat{j}+10\hat{k})+(\hat{i}+2\hat{j}−\hat{k})/3}" (indent 1)
+- *sentence 1.8* — writes "(below : 2+1 = 3)"
+- *sentence 2.2* — writes "(\hat{i} : 8+1 = 9, \hat{j} : −2+2 = 0, \hat{k} : 10−1 = 9)"
+- *sentence 2.95* — writes "= {9\hat{i}+0\hat{j}+9\hat{k}/3}" (indent 1)
+- *sentence 3.3* — writes "({9/3} = 3, {0/3} = 0 : 0\hat{j} is not written)"
+- *sentence 3.7* — writes "= 3\hat{i}+3\hat{k}" (indent 1)
+
+### s06 · The answer line  (4 s)
+
+> **Last me Hence line likho: yahi answer hai.**  
+> _Last, write the Hence line: this is the answer._
 
 **Board**
 
 - *sentence 0.3* — writes "Hence, R's position vector is 3\hat{i}+3\hat{k}."  **[1]**
-- *sentence 1.25* — figure shows ans
+- *sentence 0.7* — pulses ans
 
 ## End
 
-> **Checkpoint R mil gaya, dono marks copy par hain.**  
-> _Checkpoint R is found, and both marks are on the copy._
-> **Yaad rakho: m vector q ke saath, n vector p ke saath, neeche m plus n.**  
-> _Remember: m goes with vector q, n with vector p, and m plus n below._
-> **R jis end ke paas hai, bada number usi ke vector ko.**  
-> _The end R is near is the one whose vector gets the bigger number._
-> **Ab khud try karo: ratio 1:2 ho, to R kahan hoga?**  
-> _Now try it yourself: if the ratio were 1:2, where would R be?_
-> **Clue: flag A yaad karo.**  
-> _A clue: remember flag A._
+> **Yaad rakho: R jis end ke paas hai, bada number usi ke vector par.**  
+> _Remember: the end R is near is the one whose vector takes the bigger number._
+> **Ab socho: ratio 1:2 ho, to R kahan hoga?**  
+> _Now think: if the ratio were 1:2, where would R be?_
 
-**Remember:** Internal m : n gives {m\vec{q}+n\vec{p}/m+n} · R nearer Q: \vec{q} takes the bigger number
+**Remember:** R nearer Q: \vec{q} takes the bigger number · Internal m : n gives {m\vec{q}+n\vec{p}/m+n}
 
 ## Word cards
 
@@ -252,3 +189,5 @@ _The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing �
 - **divides internally** — The point lies on the segment, between its two ends. _R lies on the path, between P and Q._
 - **ratio 2:1** — The first part is 2 when the second part is 1. _PR is 2 parts and RQ is 1 part, so PQ is 3 parts in all._
 - **respectively** — In the same order. _The first vector is for P and the second is for Q._
+
+_Total voice: 2.1 minutes in 18 clips._

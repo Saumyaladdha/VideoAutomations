@@ -10,9 +10,9 @@
   "c12-tir-bulb-tank-01",
   "c12-tir-three-liquids-01"
  ],
- "pattern": "T A:two T T A:pick A:mcq A:lightning T A:tiles T T A:tiles T",
+ "pattern": "T A:pick T A:tiles T A:mcq T A:tiles T",
  "errors": [],
  "warnings": [
-  "variety: two asks are in 3 of 8 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
+  "variety: same ending as the recent lesson c12-phy-dual-nature-01"
  ]
 }

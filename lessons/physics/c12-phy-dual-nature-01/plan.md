@@ -182,3 +182,50 @@ Main path now about 319 s (734 words), inside 200 to 320 s.
 - **[player] The finished handwriting pen** (`.pen`, left 100%, rotated) sticks about 23 px out of a full-width `.hw`; test.js counts it as overflow on a copy line before the mark boxes appear.
 - **[player] A `mark` should scroll its piece above Sir's caption**, and a long card should not scroll back to the top before the scene's last line ends (screen review round 1, fix 1). Still open after the colour pass (screen review of that run, fix 1): at 360×640 (`02`, `03`) and 1280×720 (`03`) the `bright` highlight on part (iii) of the s01 card is below the view while Sir says it; the view reaches (iii) only in s02. Not yet in `pipeline/KNOWN-ISSUES.md` (the nearest entry, line 17, is the ask-card case); the orchestrator should log it there or fix `peek()`, with an all-blocks case (tall question card, a mark on its third part, 360×640).
 - **[player] The "Earlier boards · N" pill** covers board text during glides (screen review round 1, fix 6).
+
+## Reshaped for rules version 2 (21 December 2026)
+
+Rewritten after the teachers' review (`pipeline/rules/teacher-review.md`); the script is in `reshape_rules2.py`, which rewrites `lesson.json` (question, figures and word cards are kept). Where this section and the plan above disagree, this section is what the lesson does.
+
+| | Before | After | Limit (4 marks) |
+|---|---|---|---|
+| Voice on the main path | 263 s recorded (239 s by its words) | 135 s by its words | 210 s |
+| Asks | 6: pick, examine, mcq, pick, tiles, mcq | 4, one for each MCQ of the paper: mcq, tiles, mcq with a bet, mcq | 3 or 4 |
+| First ask | 30 s | 19 s | 20 s |
+| End | 26 s | 7 s | 10 s |
+
+**The Physics teacher's comment ("option A is correct but Sir said option C")**
+- Part (iv) showed three re-worded options in a new order, so Sir's "option C" was the card's A. Now **every part is answered on the paper's own four options, (A) to (D), in the paper's order** (`"paper": true` on parts (i), (iii) and (iv); part (ii) shows the same four lettered options as tiles, "(A) h", "(B) e/h", "(C) h/e", "(D) φ₀/e").
+- Each part ends with Sir naming the option by its letter and its words ("Answer: option C, no electrons are emitted") as the answer line is written.
+
+**What was cut, and why**
+- **The two pick asks and the mark-a-copy ask:** warm-ups and a panel that earned no mark; six asks for four marks. Each of the four asks left is the paper's own MCQ, so each earns its mark.
+- **Praise lines of 21 to 64 words** that did the working aloud. Now one word and the reason; the working is written in the scene after the ask, line by line (2.14 × 1.6 × 10⁻¹⁹ = 3.42 × 10⁻¹⁹; ÷ 6.63 × 10⁻³⁴).
+- **The long ending.** The end is the one trap: brightness changes the number of photons, not the energy of a photon.
+
+**Changes on 21 December (second pass)**
+- Part (i) was tiles with the lettered values: at 360 px the unit "Hz" was cut off at the bottom of each tile. It is now the paper's option card (mcq).
+- Because every ask must not be the same kind, part (ii), whose options are short, is the tiles ask; the letter stays outside the stacked fraction ("(B) {e/h}"). The bet moved from (ii) to (iii), the rule students half-remember (brighter light and stopping potential).
+
+**Warnings left, and why**
+- `validate.py` (advice): 7 lines on the copy of (i) for 1 mark. They are Given, the relation, the red unit line (eV to J: the trap), two lines of working, the result and the answer line.
+- `compare.py`: same ending id (`recap-trap`) as a recent lesson: rules version 2 asks every lesson to end on the one trap. The bet is in 3 of 8 Physics lessons (budget 1 in 3): it is this lesson's only signature interaction.
+
+**Changes on 21 December (third pass: the outsider test, figures, taps)**
+- **Outsider test (R7): someone who never studied the chapter must not be able to answer from the screen.**
+  - (i) The relation hν₀ = φ₀ was written before the ask and the picture showed the pillar just reaching φ₀, so the ask was a division. Now the board shows only Given and To find; the relation, the picture and the working come after the answer. The student brings hν₀ = φ₀ and the eV to J step.
+  - (ii) Einstein's equation was said and written before the ask, so the ask was "divide by e". Now only the axes are drawn (V₀ against ν) and Sir asks for the slope; the equation, the division by e and y = mx + c are written after the answer.
+  - (iv) "One electron takes one photon" and the φ₀ level were on the board before the ask. Now only the 1.77 eV photon is drawn; the level, the 0.37 eV gap and the sentence come with the answer. The nudge for (A) says what the slip was (φ₀ minus the photon's energy; kinetic energy is never negative).
+  - (iii) unchanged: the student must know which quantity follows the number of photons (saturation current) and which follow the frequency (V₀, ν₀).
+- **Figure rule:** the test found "ν₀" touching "5.2 × 10¹⁴ Hz" on the graph: the value now sits 13 units lower (`fig_v0nu.py`). Decoration was taken out of `fig_scenes.py`: the skyline, moon, stars and bushes of the street, the sun and cloud of the photon panels (the words "dim" and "brighter" say it), the texture lines on the caesium block. The street light is there from the first moment (no empty box).
+- **Taps:** with the picture of (i) moved, the whole Given block is visible above the option card at 360 × 640 (before, its first row was under the pinned figure).
+- Voice by its words: 136 s of 210 s; first ask at 18 s.
+
+**Changes on 21 December (fourth pass: ask review 1, `review/ask-review-1.md`)**
+- **(iii), ask before explaining (fix 1):** before the card the board shows the dim and brighter panels and "Brighter daylight, same frequency"; Sir only asks what changes in the photocell. "One photon frees at most one electron", "brighter means more photons every second" and the counts (2 photons → 2 electrons, 4 → 4) come after the answer.
+- **(iii), nudges (fix 2):** (D) no longer says "count the photons in the figure"; (A) no longer says "look at the board".
+- **No confidence step (fix 3):** `"bet"` and `sure_say` are gone. `compare.py` now warns "no signature interaction"; the reviewer's optional order ask for (ii) was not added, because ordering three lines of algebra can be done without the chapter.
+- **(i) (fixes 4, 5):** Sir asks only "Nu naught kitna aayega?" (he no longer names the units trap). The nudge for (A), which is half the answer, says that the whole of φ₀ equals hν₀, in joule.
+- **Wording (fix 7):** "about" for "lagbhag".
+- Figures: the street light, the photon ladder of (i) and the graph of (ii) are full size (at size s their labels were about 7 px on a 360 px phone); the two that sit above a four-option card stay small.
+- By its words: 133 s of 210 s; first ask at 17 s.

@@ -17,370 +17,258 @@ The net profit for the year ended 31st March, 2025, **before** interest on Aarav
 Prepare the Profit and Loss Appropriation Account and the Partners' Capital Accounts for the year ended 31st March, 2025.
 
 
-**Hook on the question screen:** The examiner gives ½ + ½ for the working notes and 5 marks for two accounts. One line of the question hides a catch: guess first whose share it touches.
+**Hook on the question screen:** The examiner gives ½ + ½ for the working notes and 5 marks for the two accounts. The deed is silent about interest on Aarav's loan: start there.
 
 ## Intro (question screen)
 
-> **Theek hai, sawaal lamba hai, par ghabrao mat: 6 me se 5 marks sirf do accounts par hain.**  
-> _The question is long, but don't worry: 5 of its 6 marks sit on just two accounts._
-> **Par is question ki ek line me kuch chhupa hai; pehle guess karna, wo kiske share ko chhooti hai.**  
-> _But one line of this question hides something; first guess whose share it touches._
+> **6 me se 5 marks do accounts par hain, par shuruaat Aarav ke loan se.**  
+> _5 of the 6 marks are for the two accounts, but we start with Aarav's loan._
 
-## 1. The firm and its money
+## 1. The loan comes first
 
-### s01 · GreenLeaf Organics
+### s01 · Aarav's loan  (7 s)
 
-> **GreenLeaf Organics teen doston ki firm hai: Aarav, Kabir aur Zoya.**  
-> _GreenLeaf Organics is a firm of three friends: Aarav, Kabir and Zoya._
-> **Ek October ko Aarav ne firm ko ek lakh ka loan diya, par deed is loan ke interest par silent hai.**  
-> _On 1st October Aarav gave the firm a loan of ₹ 1,00,000, but the deed is silent about interest on this loan._
+> **GreenLeaf Organics me Aarav ne ek October ko firm ko ek lakh ka loan diya.**  
+> _At GreenLeaf Organics, Aarav gave the firm a loan of ₹ 1,00,000 on 1st October._
+> **Deed is loan ke interest par silent hai.**  
+> _The deed is silent about interest on this loan._
 
 **Board**
 
 - *sentence 0* — figure "firm"
 - *sentence 0* — question card
-- *sentence 0.05* — figure shows firm
-- *sentence 0.62* — figure shows pA
-- *sentence 0.75* — figure shows pK
-- *sentence 0.88* — figure shows pZ
-- *sentence 1.1* — underline "oct1" in the question
-- *sentence 1.4* — figure shows loan
-- *sentence 1.5* — underline "loan" in the question
-- *sentence 1.85* — highlight "sil" in the question
+- *sentence 0.15* — figure shows firm, pA, pK, pZ
+- *sentence 0.45* — underline "oct1" in the question
+- *sentence 0.7* — figure shows loan
+- *sentence 0.8* — underline "loan" in the question
+- *sentence 1.55* — highlight "sil" in the question
 
-### s02 · Guess first
+### s02 · Interest on the loan  (4 s)
 
-> **Ab guess karo: Aarav ke is loan se kya Zoya ka profit share badlega?**  
-> _Now guess: will this loan of Aarav's change Zoya's share of profit?_
+> **To ikattis March tak, is loan par interest kitna banega?**  
+> _So up to 31st March, how much interest is due on this loan?_
 
 **Board**
 
-- *sentence 0.3* — pulses loan
-- *sentence 0.65* — pulses pZ
-- *during the praise 1.2* — writes "Guess: Zoya's share falls. By how much?"
-- *during the praise 2.2* — underline "cap" in the question
-- *during the praise 2.3* — figure shows cA, cK, cZ
-- *during the praise 2.75* — figure shows profit
-- *during the praise 3.35* — highlight "bef" in the question
-- *during the praise 3.7* — highlight "ask" in the question
-- *during the praise 3.8* — writes "Asked: Appropriation A/c, Capital A/cs" (wraps)
+- *sentence 0.3* — heading "Working Note 1: Interest on Aarav's loan"
+- *during the praise 1.25* — writes "The deed is silent, so interest is allowed @ 6% p.a." (wraps)
 
-**Ask (mcq):** Aarav's loan to the firm: does Zoya's share of profit change?
+**Ask (mcq):** Choose the interest on Aarav's loan for this year
 
-- ❌ **No change**
-  > **Loan Aarav ka hai, ye baat sahi hai.**  
-  > _The loan is Aarav's, that much is right._
-  > **Par profit to poori firm ka hai; loan ka asar us par padega ya nahi, phir socho.**  
-  > _But the profit belongs to the whole firm; whether the loan touches it or not: think again._
-
-- ✅ **Yes, it falls**
-  > **Sahi andaza!**  
-  > _Good guess!_
-  > **Share girta hai, par kyun aur kitna, ye end me check karenge.**  
-  > _Her share falls, but why and by how much, we will check at the end._
-  > **Ab baaki story: teeno ka capital chhe lakh, chaar lakh aur do lakh hai, aur saal ka profit teen lakh teis hazaar.**  
-  > _Now the rest of the story: their capitals are ₹ 6,00,000, ₹ 4,00,000 and ₹ 2,00,000, and the year's profit is ₹ 3,23,000._
-  > **Dhyan do, ye profit loan ke interest se before ka hai, aur poochhe hain do accounts.**  
-  > _Note: this profit is before the interest on the loan, and two accounts are asked._
-
-- ❌ **Yes, it rises**
-  > **Firm ke paas paisa badha, ye baat sahi hai.**  
-  > _The firm has more money, that much is right._
-  > **Par kya udhaar ka paisa firm ko free me milta hai, phir socho.**  
-  > _But does the firm get borrowed money for free: think again._
-
-- **Hint (if idle):**
-  > **Socho, firm ne udhaar liya hai; uska asar sirf Aarav par padega, ya poori firm ke profit par?**  
-  > _Think: the firm has borrowed; does that touch only Aarav, or the whole firm's profit?_
-
-
-## 2. The loan comes first
-
-### s03 · Riya or Mohit?
-
-> **Working Note 1 me wahi loan: ye capital nahi, udhaar hai, aur jahan deed silent hai, wahan Partnership Act bolta hai.**  
-> _Working Note 1 is that loan: it is not capital but money lent, and where the deed is silent, the Partnership Act speaks._
-> **Ye do students ki copies hain, batao, loan ka interest kisne sahi treat kiya?**  
-> _Here are two students' copies: tell me, who has treated the loan interest correctly?_
-
-**Board**
-
-- *sentence 0* — heading "Working Note 1: Interest on Aarav's loan"
-- *sentence 0.4* — writes "Loan ₹ 1,00,000 (1st October): not capital" (wraps)
-- *sentence 1.3* — two answers: Riya: Deed is silent: / no interest / Net profit / = ₹ 3,23,000 | Mohit: Interest @ 6% p.a. / on the loan: / debited to the / Appropriation A/c
-- *during the praise 1.5* — writes "The deed is silent, so interest is allowed @ 6% p.a. It is a charge: credited to Aarav's Loan A/c." (wraps)
-
-**Ask (two):** Who has treated the loan interest correctly?
-
-- ❌ **Riya**
-  > **Riya ne capital aur drawings wala rule loan par laga diya: deed silent hai, to kuch nahi.**  
-  > _Riya used the rule for capital and drawings on the loan: the deed is silent, so nothing._
-  > **Par loan to udhaar hai, aur silent deed par Act kya kehta hai, phir socho.**  
-  > _But a loan is money lent, and what the Act says when the deed is silent: think again._
-
-- ❌ **Mohit**
-  > **Mohit ka rate theek hai, par usne interest Appropriation Account ke debit me daal diya.**  
-  > _Mohit's rate is right, but he put the interest on the debit side of the Appropriation Account._
-  > **Appropriation Account sirf profit baant-ta hai, kya loan ka interest profit ka hissa hai, phir socho.**  
-  > _The Appropriation Account only divides profit; whether loan interest is a share of profit: think again._
-
-- ✅ **Neither**
-  > **Dono ki galti pakdi!**  
-  > _You caught both mistakes!_
-  > **Deed silent ho, to Section 13(d), Indian Partnership Act, 1932 ke hisaab se loan par 6% per annum interest milta hai.**  
-  > _When the deed is silent, Section 13(d), Indian Partnership Act, 1932 allows interest on a loan at 6% per annum._
-  > **Aur ye ek charge hai, profit ho ya na ho, dena padega, isliye ye Aarav ke Loan Account me credit hota hai.**  
-  > _And it is a charge, payable whether there is profit or not, so it is credited to Aarav's Loan Account._
-
-- **Hint (if idle):**
-  > **Do sawaal poocho: interest milega ya nahi, aur milega to kis account me jaayega.**  
-  > _Ask two questions: is interest due or not, and if it is, which account does it go to._
-
-
-### s04 · Six months, not twelve
-
-> **To interest dena hai, aur wo Aarav ke Loan Account me jaayega.**  
-> _So interest is due, and it goes to Aarav's Loan Account._
-> **Loan ek lakh ka hai, rate 6% per annum, aur loan ek October twenty twenty four ko diya gaya.**  
-> _The loan is ₹ 1,00,000, the rate 6% per annum, and the loan was given on 1st October, 2024._
-> **Saal ikattis March twenty twenty five ko khatam hota hai, to is saal ka interest kitna hoga?**  
-> _The year ends on 31st March, 2025; so what is the interest for this year?_
-
-**Board**
-
-- *on the right answer* — writes "Interest = ₹ 1,00,000 × {6/100} × {6/12}"
-- *during the praise 1.85* — writes "= ₹ 3,000" (indent 1)
-- *during the praise 2.15* — draw {"fig": "charge"}
-- *during the praise 2.7* — writes "Net profit = ₹ 3,23,000 − ₹ 3,000"
-- *during the praise 3.4* — writes "= ₹ 3,20,000" (indent 1)  **[½]**
-
-**Ask (mcq):** Interest on Aarav's loan for this year?
+- ❌ **Nil**
+  > **Question me 'is silent' dekho: loan par Act khud rate deta hai, phir socho.**  
+  > _Look at "is silent" in the question and think again: for a loan, the Act itself gives a rate._
 
 - ❌ **₹ 6,000**
-  > **Ye poore saal ka interest hai.**  
-  > _That is the interest for a full year._
-  > **Loan ek October ko aaya, to wo is saal firm me kitne mahine raha, phir socho.**  
-  > _The loan came on 1st October, so how many months it was with the firm this year: think again._
+  > **Ye poore saal ka interest hai; figure me loan ki date dekho, phir socho.**  
+  > _That is a full year's interest, so look at the loan's date in the figure and think again._
 
 - ✅ **₹ 3,000**
   > **Bilkul!**  
   > _Exactly!_
-  > **Ek October se ikattis March tak chhe mahine, to ek lakh par 6% per annum, chhe mahine ka, teen hazaar.**  
-  > _1st October to 31st March is 6 months, so 6% per annum on ₹ 1,00,000 for 6 months is ₹ 3,000._
-  > **Profit is interest se before ka tha, isliye teen lakh teis hazaar me se teen hazaar nikaalo.**  
-  > _The profit was before this interest, so take ₹ 3,000 out of ₹ 3,23,000._
-  > **Bache teen lakh bees hazaar, yahi net profit for appropriation hai.**  
-  > _₹ 3,20,000 is left: this is the net profit for appropriation._
+  > **Deed silent ho, to Act 6% per annum deta hai.**  
+  > _When the deed is silent, the Act allows 6% per annum._
 
 - ❌ **₹ 4,000**
-  > **Ye 8% se aaya, jo deed ne capital ke liye diya hai.**  
-  > _That comes from 8%, the rate the deed gives for capital._
-  > **Loan capital nahi hai, aur uske liye deed silent hai, to rate kahan se aayega, phir socho.**  
-  > _A loan is not capital, and the deed is silent on it, so where the rate comes from: think again._
+  > **8% deed ne capital ke liye diya hai; loan par deed silent hai, phir socho.**  
+  > _The deed gives 8% for capital, but it is silent on the loan, so think again._
 
 - **Hint (if idle):**
-  > **Teen cheezein saath rakho: ek lakh, 6% per annum, aur ek October se ikattis March tak ke mahine.**  
-  > _Keep three things together: ₹ 1,00,000, 6% per annum, and the months from 1st October to 31st March._
+  > **Teen cheezein jodo: ek lakh, Act ka rate, aur mahine.**  
+  > _Put three things together: ₹ 1,00,000, the Act's rate, and the months._
 
 
-## 3. Interest on capital and drawings
+### s03 · A charge comes off first  (20 s)
 
-### s05 · Interest on capital
+> **Ye charge against profit hai: profit ho ya na ho, dena hi hai.**  
+> _This is a charge against profit: it must be paid whether there is profit or not._
+> **Isliye Appropriation Account se pehle deduct hoga, aur Loan Account me credit.**  
+> _So it is deducted before the Appropriation Account, and credited to Aarav's Loan Account._
+> **Ek lakh par 6%, chhe mahine ka: teen hazaar.**  
+> _6% on ₹ 1,00,000 for 6 months: ₹ 3,000._
+> **Diya hua profit is interest se before ka hai.**  
+> _The profit given is before this interest._
+> **Teen lakh teis hazaar minus teen hazaar: net profit teen lakh bees hazaar.**  
+> _₹ 3,23,000 minus ₹ 3,000: the net profit is ₹ 3,20,000._
 
-> **To net profit ready hai, ab deed ke clauses ek-ek karke.**  
-> _So the net profit is ready; now the clauses of the deed, one by one._
-> **Capital ek April se firm me tha, to 8% poore saal ka lagega.**  
-> _The capital was in the firm from 1st April, so 8% is for the full year._
-> **Aarav ka adtaalis hazaar.**  
-> _Aarav's is ₹ 48,000._
-> **Kabir ka battis hazaar, aur Zoya ka solah hazaar.**  
-> _Kabir's is ₹ 32,000, and Zoya's ₹ 16,000._
-> **Teeno milake chhiyaanve hazaar.**  
-> _Together, ₹ 96,000._
+**Board**
+
+- *sentence 1.45* — writes "It is a charge: credited to Aarav's Loan A/c." (wraps)
+- *sentence 2.25* — writes "Interest = ₹ 1,00,000 × {6/100} × {6/12}"
+- *sentence 2.8* — writes "= ₹ 3,000" (indent 1)
+- *sentence 3.5* — highlight "bef" in the question
+- *sentence 3.75* — draw {"fig": "charge"}
+- *sentence 4.3* — writes "Net profit = ₹ 3,23,000 − ₹ 3,000"
+- *sentence 4.75* — writes "= ₹ 3,20,000" (indent 1)  **[½]**
+
+## 2. Interest on capital and drawings
+
+### s04 · Interest on capital  (9 s)
+
+> **Capital par 8%, poore saal ka.**  
+> _On capital, 8% for the full year._
+> **Aarav adtaalees hazaar, Kabir battees hazaar, Zoya solah hazaar: total chhiyaanve hazaar.**  
+> _Aarav ₹ 48,000, Kabir ₹ 32,000, Zoya ₹ 16,000: in all ₹ 96,000._
 
 **Board**
 
 - *sentence 0* — figure "timeline"
-- *sentence 0.3* — heading "Working Note 2: Interest on capital @ 8%"
-- *sentence 2.2* — writes "Aarav: ₹ 6,00,000 × 8% = ₹ 48,000"
-- *sentence 3.05* — writes "Kabir: ₹ 4,00,000 × 8% = ₹ 32,000"
-- *sentence 3.5* — writes "Zoya: ₹ 2,00,000 × 8% = ₹ 16,000"
-- *sentence 4.0* — writes "Total ₹ 96,000"
-- *sentence 1.35* — figure shows cap
+- *sentence 0.2* — heading "Working Note 2: Interest on capital @ 8%"
+- *sentence 0.6* — figure shows cap
+- *sentence 1.1* — writes "Aarav: ₹ 6,00,000 × 8% = ₹ 48,000"
+- *sentence 1.35* — writes "Kabir: ₹ 4,00,000 × 8% = ₹ 32,000"
+- *sentence 1.6* — writes "Zoya: ₹ 2,00,000 × 8% = ₹ 16,000"
+- *sentence 1.85* — writes "Total ₹ 96,000"
 
-### s06 · At the end of every month
+### s05 · At the end of every month  (6 s)
 
-> **Ab drawings: Aarav ne barah baar das hazaar nikaale, yaani saal me ek lakh bees hazaar.**  
-> _Now drawings: Aarav took out ₹ 10,000 twelve times, that is ₹ 1,20,000 in the year._
-> **Par ye poora ek lakh bees hazaar poore saal firm se bahar nahi raha.**  
-> _But the whole ₹ 1,20,000 was not out of the firm for the whole year._
-> **Pehle das hazaar April ke end me nikle, aur last das hazaar ikattis March ko, saal ke last din.**  
-> _The first ₹ 10,000 left at the end of April, and the last ₹ 10,000 on 31st March, the last day of the year._
-> **Interest in periods ke average par lagta hai, to average period kitne mahine ka hoga?**  
-> _Interest is charged on the average of these periods; so how many months is the average period?_
+> **Aarav ne har mahine ke end me das hazaar nikaale.**  
+> _Aarav drew ₹ 10,000 at the end of every month._
+> **To average period kitne mahine ka hoga?**  
+> _So how many months is the average period?_
 
 **Board**
 
-- *sentence 0.3* — heading "Working Note 3: Interest on drawings @ 6%"
-- *sentence 0.7* — writes "Aarav: ₹ 10,000 at the end of every month = ₹ 1,20,000" (wraps)
-- *on the right answer* — writes "Average period = 5½ months"
-- *during the praise 3.2* — writes "Interest = ₹ 1,20,000 × {6/100} × {5.5/12}"
-- *during the praise 3.85* — writes "= ₹ 3,300" (indent 1)
-- *sentence 0.35* — figure shows aarav
-- *sentence 2.2* — figure shows first
-- *sentence 2.75* — figure shows last
-- *during the praise 1.45* — figure shows out
-- *during the praise 2.5* — figure shows avg
+- *sentence 0.1* — heading "Working Note 3: Interest on drawings @ 6%"
+- *sentence 0.3* — figure shows aarav
+- *sentence 0.65* — writes "Aarav: ₹ 10,000 at the end of every month = ₹ 1,20,000" (wraps)
+- *sentence 1.2* — figure shows first
+- *sentence 1.5* — figure shows last
+- *on the right answer* — writes "Average period = {11 + 0/2} = 5½ months"
+- *during the praise 1.2* — figure shows out
+- *during the praise 1.75* — figure shows avg
 
-**Ask (tiles):** Average period of Aarav's drawings (months)?
+**Ask (tiles):** Tap the average period of Aarav's drawings, in months
+
+- ❌ **6½**
+  > **Saadhe chhe beginning wali drawings ka hai; timeline me pehli drawing dekho, phir socho.**  
+  > _6½ is for drawings at the beginning of the month, so look at the first drawing on the timeline and think again._
 
 - ✅ **5½**
   > **Hisaab pakka!**  
   > _Sound working!_
-  > **April ke end wali drawing gyarah mahine bahar rahi, aur ikattis March wali zero mahine.**  
-  > _The drawing at the end of April stayed out 11 months, and the one on 31st March 0 months._
-  > **Gyarah aur zero ka average, saadhe paanch mahine.**  
-  > _The average of 11 and 0 is 5½ months._
-  > **To interest, ek lakh bees hazaar par 6%, saadhe paanch mahine ka, teen hazaar teen sau.**  
-  > _So the interest is 6% on ₹ 1,20,000 for 5½ months: ₹ 3,300._
+  > **Pehli drawing gyarah mahine bahar rahi, last zero: average saadhe paanch.**  
+  > _The first drawing was out for 11 months, the last for 0: the average is 5½._
 
 - ❌ **6**
-  > **Chhe mahine tab hota, jab har drawing mahine ke middle me hoti.**  
-  > _6 months would be right if every drawing were in the middle of the month._
-  > **Yahan har drawing mahine ke end me hai, phir socho.**  
-  > _Here every drawing is at the end of the month; think again._
-
-- ❌ **6½**
-  > **Saadhe chhe mahine tab hota, jab drawing mahine ki beginning me hoti.**  
-  > _6½ months would be right if the drawings were at the beginning of the month._
-  > **Yahan har das hazaar mahine ke end me nikla, to wo kitni der bahar raha, phir socho.**  
-  > _Here each ₹ 10,000 left at the end of the month, so how long it stayed out: think again._
+  > **Chhe mahine middle wali drawings ka hai; yahan har drawing end me hai, phir socho.**  
+  > _6 months is for drawings in the middle of the month; here each one is at the end, so think again._
 
 - ❌ **12**
-  > **Barah mahine tab hote, jab poora ek lakh bees hazaar ek April ko hi nikal jaata.**  
-  > _12 months would be right only if the whole ₹ 1,20,000 had left on 1st April._
-  > **Pehli drawing kab nikli aur last kab, phir socho.**  
-  > _When the first drawing left, and when the last: think again._
+  > **Barah mahine tab, jab poori amount ek April ko nikalti; timeline dekho, phir socho.**  
+  > _12 months only if the whole amount had left on 1st April, so look at the timeline and think again._
 
 - **Hint (if idle):**
-  > **Pehli drawing kitne mahine bahar rahi, aur last kitne, dono ka average lo.**  
-  > _Take the months the first drawing was out and the months the last was out, and average the two._
+  > **Pehli drawing kitne mahine bahar rahi, last kitne: dono ka average.**  
+  > _How many months was the first drawing out, and the last: take the average._
 
 
-### s07 · Kabir's one withdrawal
+### s06 · Interest on drawings  (16 s)
 
-> **Ab Kabir ki date pehchano, wahi ek October, jo loan ki thi.**  
-> _Now recognise Kabir's date: the same 1st October as the loan._
-> **Ek hi drawing hai, to koi average nahi, chaalis hazaar par 6%, chhe mahine ka, barah sau.**  
-> _There is one drawing, so no average: 6% on ₹ 40,000 for 6 months is ₹ 1,200._
-> **Zoya ne kuch nahi nikaala, to teen hazaar teen sau aur barah sau, total saadhe chaar hazaar.**  
-> _Zoya drew nothing, so ₹ 3,300 and ₹ 1,200 make a total of ₹ 4,500._
+> **To ek lakh bees hazaar par 6%, saadhe paanch mahine ka: teen hazaar teen sau.**  
+> _So 6% on ₹ 1,20,000 for 5½ months: ₹ 3,300._
+> **Kabir ki ek hi drawing hai, ek October ko: chaalis hazaar, chhe mahine.**  
+> _Kabir has only one drawing, on 1st October: ₹ 40,000, for 6 months._
+> **Us par 6%, chhe mahine ka: barah sau.**  
+> _6% on it for 6 months: ₹ 1,200._
+> **Dono ka total saadhe chaar hazaar; Zoya ne kuch nahi nikaala.**  
+> _Together that is ₹ 4,500; Zoya drew nothing._
 
 **Board**
 
-- *sentence 0.75* — writes "Kabir: ₹ 40,000 for 6 months (1st October to 31st March)." (wraps)
-- *sentence 1.45* — writes "Interest = ₹ 40,000 × {6/100} × {6/12}"
-- *sentence 1.9* — writes "= ₹ 1,200" (indent 1)  **[½]**
-- *sentence 2.35* — writes "Total = ₹ 3,300 + ₹ 1,200 = ₹ 4,500"
-- *sentence 0.1* — figure hides first, last
-- *sentence 0.6* — figure shows kabir
-- *sentence 1.3* — figure shows six
+- *sentence 0.35* — writes "Interest = ₹ 1,20,000 × {6/100} × {5.5/12}"
+- *sentence 0.8* — writes "= ₹ 3,300" (indent 1)
+- *sentence 1.05* — figure hides first, last
+- *sentence 1.3* — figure shows kabir
+- *sentence 1.55* — writes "Kabir: ₹ 40,000 for 6 months (1st October to 31st March)." (wraps)
+- *sentence 1.85* — figure shows six
+- *sentence 2.3* — writes "Interest = ₹ 40,000 × {6/100} × {6/12}"
+- *sentence 2.75* — writes "= ₹ 1,200" (indent 1)  **[½]**
+- *sentence 3.3* — writes "Total = ₹ 3,300 + ₹ 1,200 = ₹ 4,500"
 
-## 4. What is left to share
+## 3. What is left to share
 
-### s08 · Commission on which profit?
+### s07 · Commission on which profit?  (12 s)
 
-> **Profit ke do figures ban chuke: diya hua teen lakh teis hazaar, aur loan interest ke baad teen lakh bees hazaar.**  
-> _So far we have two profit figures: the ₹ 3,23,000 given, and ₹ 3,20,000 after the loan interest._
-> **Ab deed ke do clauses bache: Zoya ki salary teen hazaar mahina, to barah mahine ki chhattis hazaar.**  
-> _Two clauses of the deed are left: Zoya's salary is ₹ 3,000 a month, so ₹ 36,000 for twelve months._
-> **Kabir ko 5% commission milta hai, net profit as shown by the Profit and Loss Account ka.**  
-> _Kabir gets a 5% commission on the net profit as shown by the Profit and Loss Account._
-> **Teesra figure baaki appropriations ke baad ka hai, to Kabir ka 5% kis profit par lagega?**  
-> _A third figure is the profit after the other appropriations; so on which profit is Kabir's 5% taken?_
+> **Zoya ki salary teen hazaar mahina: barah mahine ki chhattis hazaar.**  
+> _Zoya's salary is ₹ 3,000 a month: ₹ 36,000 for 12 months._
+> **Kabir ka commission 5% hai, net profit as shown by the Profit and Loss Account ka.**  
+> _Kabir's commission is 5% of the net profit as shown by the Profit and Loss Account._
+> **To Kabir ka commission kitna banega?**  
+> _So how much is Kabir's commission?_
 
 **Board**
 
 - *sentence 0* — figure "ladder"
-- *sentence 0.2* — heading "Working Note 4: Salary, commission, divisible profit"
-- *sentence 0.5* — figure shows r1
-- *sentence 0.8* — figure shows r2, chg
-- *sentence 1.8* — writes "Zoya's salary = ₹ 3,000 × 12 = ₹ 36,000"
-- *sentence 3.1* — figure shows r3
+- *sentence 0.1* — heading "Working Note 4: Salary, commission, divisible profit"
+- *sentence 0.55* — writes "Zoya's salary = ₹ 3,000 × 12 = ₹ 36,000"
+- *sentence 1.25* — figure shows r1
+- *sentence 1.5* — figure shows r2, chg
 - *on the right answer* — writes "Kabir's commission = 5% of ₹ 3,20,000"
-- *during the praise 1.4* — figure shows pl
-- *during the praise 2.6* — writes "= ₹ 16,000" (indent 1)
+- *during the praise 1.3* — figure shows pl
 
-**Ask (mcq):** Kabir's 5% is taken on which profit?
+**Ask (tiles):** Tap one tile: Kabir's commission, in ₹
 
-- ❌ **₹ 3,23,000: the profit given**
-  > **Tumne question ka diya hua profit hi le liya, par wo kis account ka figure hai?**  
-  > _You took the profit the question gives, but which account's figure is it?_
-  > **Deed ke words dobara padho, phir socho.**  
-  > _Read the deed's words again, and think again._
+- ❌ **16,150**
+  > **Ye diye hue profit ka 5% hai, loan interest se before ka; ladder dekho, phir socho.**  
+  > _This is 5% of the profit given, before the loan interest; look at the ladder and think again._
 
-- ❌ **₹ 1,92,500: after other appropriations**
-  > **Deed ye nahi kehti ki commission baaki appropriations ke baad lagega.**  
-  > _The deed does not say the commission comes after the other appropriations._
-  > **Commission kis account ke profit par hai, deed ke words me dekho, phir socho.**  
-  > _Look in the deed's words for which account's profit the commission is on; think again._
-
-- ✅ **₹ 3,20,000: after loan interest**
+- ✅ **16,000**
   > **Sahi base!**  
   > _The right base!_
-  > **Profit and Loss Account har charge ke baad ka profit dikhata hai, yaani loan interest ke baad, teen lakh bees hazaar.**  
-  > _The Profit and Loss Account shows the profit after every charge, that is after the loan interest: ₹ 3,20,000._
-  > **Uska 5%, solah hazaar.**  
-  > _5% of it is ₹ 16,000._
+  > **Ye account charge ke baad ka profit dikhata hai: teen lakh bees hazaar.**  
+  > _That account shows the profit after the charge: ₹ 3,20,000._
+
+- ❌ **9,625**
+  > **Ye baaki appropriations ke baad ke profit ka 5% hai; deed ke words padho, phir socho.**  
+  > _This is 5% of the profit left after the other appropriations; read the deed's words and think again._
 
 - **Hint (if idle):**
   > **Deed ke words padho: kis account me dikhaya gaya profit?**  
   > _Read the deed's words: the profit shown in which account?_
 
 
-### s09 · Divisible profit, 2 : 2 : 1
+### s08 · Divisible profit, 2 : 2 : 1  (19 s)
 
-> **Ab divisible profit nikaalte hain.**  
-> _Now we work out the divisible profit._
-> **Interest on capital, salary aur commission deduct honge, kyunki ye partners ko profit me se milte hain.**  
-> _Interest on capital, salary and commission are deducted, because the partners get them out of profit._
-> **Interest on drawings partners firm ko dete hain, ye firm ki income hai, isliye saadhe chaar hazaar add hoga.**  
-> _The partners pay interest on drawings to the firm; it is the firm's income, so ₹ 4,500 is added._
-> **To bacha divisible profit, ek lakh chhihattar hazaar paanch sau.**  
-> _So the divisible profit left is ₹ 1,76,500._
-> **2 is to 2 is to 1 me Aarav aur Kabir ko sattar hazaar chhe sau, aur Zoya ko paintees hazaar teen sau.**  
-> _In 2 : 2 : 1, Aarav and Kabir get ₹ 70,600 each and Zoya ₹ 35,300._
-
-**Board**
-
-- *sentence 0.4* — figure shows base4
-- *sentence 1.1* — figure shows sIoc
-- *sentence 1.35* — figure shows sSal
-- *sentence 1.6* — figure shows sCom
-- *sentence 2.5* — figure shows iod
-- *sentence 3.2* — writes "Divisible profit = 3,20,000 + 4,500 − 96,000 − 36,000 − 16,000 = ₹ 1,76,500" (wraps)
-- *sentence 3.6* — figure shows sDiv
-- *sentence 4.1* — draw {"fig": "split"}
-- *sentence 4.6* — writes "Shared 2 : 2 : 1: Aarav ₹ 70,600; Kabir ₹ 70,600; Zoya ₹ 35,300" (wraps)
-
-## 5. Appropriation Account
-
-### s10 · Which side of the account?
-
-> **To working notes poore, ab 3 marks wala account, aur iska rule ek hi hai.**  
-> _So the working notes are done; now the 3-mark account, and it has just one rule._
-> **Jo partners ko profit me se milta hai, wo debit; jo is account me aata hai, wo credit.**  
-> _What the partners get out of profit is a debit; what comes into this account is a credit._
-> **Jaise net profit is account me aata hai, isliye credit side par, By Profit and Loss Account.**  
-> _For example, the net profit comes into this account, so it is on the credit side: By Profit and Loss Account._
-> **Ab baaki paanch items ko unke sahi box me rakho, aur dekho, kya koi item yahan aata hi nahi?**  
-> _Now put the other five items in their right boxes, and see whether some item does not come here at all._
+> **To commission, teen lakh bees hazaar ka 5%: solah hazaar.**  
+> _So the commission is 5% of ₹ 3,20,000: ₹ 16,000._
+> **Divisible profit me interest on drawings add hoga: firm ki income hai.**  
+> _For the divisible profit, interest on drawings is added: it is the firm's income._
+> **Interest on capital, salary, commission minus karo: bacha ek lakh chhihattar hazaar paanch sau.**  
+> _Take off interest on capital, salary and commission: ₹ 1,76,500 is left._
+> **2 is to 2 is to 1 me Aarav, Kabir ko sattar hazaar chhe sau.**  
+> _In 2 : 2 : 1, Aarav and Kabir get ₹ 70,600 each._
+> **Zoya ko paintees hazaar teen sau.**  
+> _Zoya gets ₹ 35,300._
 
 **Board**
 
-- *sentence 1.1* — writes "Dr.: what partners get out of profit"
-- *sentence 1.6* — writes "Cr.: what comes into this account"
-- *sentence 2.25* — account "a1": Profit and Loss Appropriation Account for the year ended 31st March, 2025 (pieces wait for reveal)
+- *sentence 0.75* — writes "= ₹ 16,000" (indent 1)
+- *sentence 1.15* — figure shows base4
+- *sentence 1.5* — figure shows iod
+- *sentence 2.1* — figure shows sIoc
+- *sentence 2.25* — figure shows sSal
+- *sentence 2.4* — figure shows sCom
+- *sentence 2.55* — writes "Divisible profit = 3,20,000 + 4,500 − 96,000 − 36,000 − 16,000 = ₹ 1,76,500" (wraps)
+- *sentence 2.8* — figure shows sDiv
+- *sentence 3.3* — writes "{2/5} of ₹ 1,76,500 = ₹ 70,600; {1/5} = ₹ 35,300"
+- *sentence 3.6* — draw {"fig": "split"}
+- *sentence 4.3* — writes "Shared 2 : 2 : 1: Aarav ₹ 70,600; Kabir ₹ 70,600; Zoya ₹ 35,300" (wraps)
+
+## 4. Appropriation Account
+
+### s09 · Which side of the account?  (10 s)
+
+> **Ab 3 marks wala Appropriation Account.**  
+> _Now the Appropriation Account, worth 3 marks._
+> **Net profit isme aata hai: credit side.**  
+> _The net profit comes into this account: the credit side._
+> **Ye chaar items kis side jaayenge, aur kaunsa yahan aata hi nahi?**  
+> _Which side do these four items go on, and which one does not come here at all?_
+
+**Board**
+
+- *sentence 0.5* — account "a1": Profit and Loss Appropriation Account for the year ended 31st March, 2025 (pieces wait for reveal)
     dr0: To Interest on Capital : … 
     dr1: › Aarav 48,000 … 
     dr2: › Kabir 32,000 … 
@@ -396,80 +284,74 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
     cr2: › Aarav 3,300 … 
     cr3: › Kabir 1,200 … 4,500
     total: ['3,24,500', '3,24,500']
-- *sentence 2.9* — writes into "a1": cr0
-- *during the praise 1.1* — writes into "a1": dr0, dr1, dr2, dr3
-- *during the praise 1.3* — writes into "a1": dr4
-- *during the praise 1.45* — writes into "a1": dr5
-- *during the praise 2.3* — writes into "a1": cr1, cr2, cr3
+- *sentence 1.5* — writes into "a1": cr0
 
-**Ask (sort):** Appropriation A/c: which side?
+**Ask (sort):** Put each item on its side of the Appropriation A/c
 
 - **Salary** → Dr.
-  > **Salary Zoya ko profit me se milti hai; rule ke hisaab se wo kis side jaayegi, phir socho.**  
-  > _Zoya gets her salary out of profit; which side it goes on by the rule: think again._
+  > **Salary Zoya ko profit me se milti hai: appropriation kis side likhte hain, phir socho.**  
+  > _Zoya gets her salary out of profit, so think again: on which side is an appropriation written?_
 
 - **Loan interest** → Not in this A/c
-  > **Loan ka interest appropriation hai ya charge, Working Note 1 yaad karo, phir socho.**  
-  > _Whether loan interest is an appropriation or a charge: recall Working Note 1 and think again._
-
-- **Commission** → Dr.
-  > **Commission Kabir ko profit me se milta hai, bilkul salary ki tarah, phir socho.**  
-  > _Kabir gets the commission out of profit, just like a salary; think again._
+  > **Working Note 1 dekho: loan ka interest charge tha ya appropriation, phir socho.**  
+  > _Look at Working Note 1 and think again: was the loan interest a charge or an appropriation?_
 
 - **Interest on capital** → Dr.
-  > **Interest on capital firm partners ko deti hai; ye is account me aata hai ya yahan se jaata hai, phir socho.**  
-  > _The firm pays interest on capital to the partners; whether it comes into this account or goes out of it: think again._
+  > **Interest on capital firm partners ko deti hai, profit me se, phir socho.**  
+  > _The firm pays interest on capital to the partners, out of profit, so think again._
 
 - **Interest on drawings** → Cr.
-  > **Ye interest partners firm ko dete hain; firm ke liye ye aana hai ya jaana, phir socho.**  
-  > _The partners pay this interest to the firm; whether it is coming in or going out for the firm: think again._
+  > **Ye interest partners firm ko dete hain: firm ke liye income hai, phir socho.**  
+  > _The partners pay this interest to the firm: for the firm it is income, so think again._
 
 - **When done:**
-  > **Har item sahi box me!**  
-  > _Every item in the right box!_
-  > **Interest on capital, salary aur commission partners ko profit me se milte hain, isliye teeno debit side par.**  
-  > _Interest on capital, salary and commission go to the partners out of profit, so all three are on the debit side._
-  > **Interest on drawings firm ki income hai, isliye credit side par.**  
-  > _Interest on drawings is the firm's income, so it is on the credit side._
-  > **Aur loan ka interest charge tha, Working Note 1 me hi nikal gaya, isliye is account me kahin nahi.**  
-  > _And the loan interest was a charge, already taken out in Working Note 1, so it is nowhere in this account._
+  > **Shabaash!**  
+  > _Well done!_
+  > **Loan interest charge tha, pehle hi nikal gaya, isliye is account me nahi.**  
+  > _The loan interest was a charge, already taken off, so it is not in this account._
 
 - **Hint (if idle):**
-  > **Har item par ek hi sawaal poocho: ye partners ko milta hai, account me aata hai, ya pehle hi nikal chuka hai?**  
-  > _Ask one question of each item: does it go to the partners, come into the account, or has it already been taken out?_
+  > **Poocho: partners ko milta hai, firm ko, ya pehle hi nikal gaya?**  
+  > _Ask: does it go to the partners, come to the firm, or was it taken off earlier?_
 
 
-### s11 · Profit transferred, totals
+### s10 · Profit transferred, totals  (19 s)
 
-> **Ab bacha ek lakh chhihattar hazaar paanch sau teeno ke Capital Accounts me transfer hota hai, 2 is to 2 is to 1 me.**  
-> _Now the ₹ 1,76,500 left is transferred to the three Capital Accounts, in 2 : 2 : 1._
-> **Dono sides ka total teen lakh chaubees hazaar paanch sau aata hai.**  
-> _Both sides total ₹ 3,24,500._
-> **Totals equal hain, aur examiner ke 3 marks isi account par hain.**  
-> _The totals are equal, and the examiner's 3 marks sit on this account._
-
-**Board**
-
-- *sentence 0.3* — writes into "a1": dr6
-- *sentence 0.7* — writes into "a1": dr7, dr8, dr9
-- *sentence 1.5* — writes into "a1": total  **[3]**
-
-## 6. Partners' Capital Accounts
-
-### s12 · The credit side
-
-> **Ab pehle account ka har debit, ek partner ke Capital Account me credit banta hai.**  
-> _Now every debit of the first account becomes a credit in a partner's Capital Account._
-> **Exam copy me dono sides side by side likhte hain, aur credit side par pehle opening capital, By Balance b d.**  
-> _In the exam copy both sides are written side by side, and on the credit side first the opening capital, By Balance b/d._
-> **Phir interest on capital, aur Zoya ki salary, sirf uske column me.**  
-> _Then interest on capital, and Zoya's salary, only in her column._
-> **Ab Kabir ka commission, solah hazaar, tap karke batao, kis cell me jaayega?**  
-> _Now Kabir's commission of sixteen thousand: tap the cell it goes in._
+> **Jo partners ko profit me se milta hai, wo debit: interest on capital, salary, commission.**  
+> _What the partners get out of profit is a debit: interest on capital, salary, commission._
+> **Interest on drawings firm ki income hai: credit side.**  
+> _Interest on drawings is the firm's income: the credit side._
+> **Bacha ek lakh chhihattar hazaar paanch sau Capital Accounts me transfer.**  
+> _The ₹ 1,76,500 left is transferred to the Capital Accounts._
+> **Dono sides ka total equal: account tally, 3 marks.**  
+> _Both sides total the same: the account tallies, 3 marks._
 
 **Board**
 
-- *sentence 0.9* — account "c1": Partners' Capital Accounts for the year ended 31st March, 2025 (pieces wait for reveal)
+- *sentence 0.55* — writes into "a1": dr0, dr1, dr2, dr3
+- *sentence 0.75* — writes into "a1": dr4
+- *sentence 0.9* — writes into "a1": dr5
+- *sentence 1.4* — writes into "a1": cr1, cr2, cr3
+- *sentence 2.3* — writes into "a1": dr6
+- *sentence 2.6* — writes into "a1": dr7, dr8, dr9
+- *sentence 3.45* — writes into "a1": total  **[3]**
+
+## 5. Partners' Capital Accounts
+
+### s11 · The credit side  (14 s)
+
+> **Ab 2 marks wale Capital Accounts: fluctuating hain, to sab kuch inhi me.**  
+> _Now the Capital Accounts, worth 2 marks: they are fluctuating, so everything goes into them._
+> **Credit side par opening capital, phir interest on capital.**  
+> _On the credit side, the opening capital, then interest on capital._
+> **Zoya ki salary, Kabir ka commission: apne apne column me.**  
+> _Zoya's salary and Kabir's commission, each in its own column._
+> **Phir profit ka share.**  
+> _Then the share of profit._
+
+**Board**
+
+- *sentence 0.35* — account "c1": Partners' Capital Accounts for the year ended 31st March, 2025 (pieces wait for reveal)
     dr0: To Drawings … 1,20,000
     dr1: To Interest on Drawings … 3,300
     dr2: To Balance c/d … 5,95,300
@@ -479,102 +361,75 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
     cr3: By Commission … –
     cr4: By P&L Appropriation A/c … 70,600
     total: [['7,18,600', '5,18,600', '2,87,300'], ['7,18,600', '5,18,600', '2,87,300']]
-- *sentence 1.75* — writes into "c1": cr0
-- *sentence 2.3* — writes into "c1": cr1
-- *sentence 2.7* — writes into "c1": cr2
-- *during the praise 1.5* — writes into "c1": cr3
-- *during the praise 2.6* — writes into "c1": cr4
+- *sentence 1.3* — writes into "c1": cr0
+- *sentence 1.7* — writes into "c1": cr1
+- *sentence 2.3* — writes into "c1": cr2
+- *sentence 2.7* — writes into "c1": cr3
+- *sentence 3.5* — writes into "c1": cr4
 
-**Ask (cell):** Kabir's commission ₹ 16,000: which cell?
+### s12 · Aarav's Balance c/d  (7 s)
 
-- **When done:**
-  > **Sahi cell!**  
-  > _Right cell!_
-  > **Commission se Kabir ka capital increase hota hai, isliye credit side, sirf Kabir ke column me.**  
-  > _The commission increases Kabir's capital, so it is on the credit side, only in Kabir's column._
-  > **Aur last me profit ka share, By P and L Appropriation Account.**  
-  > _And last the share of profit, By P&L Appropriation Account._
-
-- **Hint (if idle):**
-  > **Pehle socho capital increase hota hai ya decrease, phir dekho commission kiska hai.**  
-  > _First ask whether the capital increases or decreases, then whose commission it is._
-
-
-### s13 · Aarav's closing balance
-
-> **Ab debit side: drawings aur interest on drawings capital ko kam karte hain, isliye debit side par.**  
-> _Now the debit side: drawings and interest on drawings reduce the capital, so they go on the debit side._
-> **Dono sides ka difference Balance c d hai, jo debit side par likhte hain.**  
-> _The difference of the two sides is the Balance c/d, written on the debit side._
-> **To Aarav ka Balance c d kitna hoga?**  
-> _So what is Aarav's Balance c/d?_
+> **Aarav ka credit total: saat lakh athaarah hazaar chhe sau.**  
+> _Aarav's credit total is ₹ 7,18,600._
+> **To uska Balance c d kitna hoga?**  
+> _So what is his Balance c/d?_
 
 **Board**
 
-- *sentence 0.45* — writes into "c1": dr0
-- *sentence 1.05* — writes into "c1": dr1
-- *on the right answer* — writes into "c1": dr2
+- *sentence 0.4* — writes into "c1": crtotal
+- *during the praise 1.1* — writes into "c1": dr0
+- *during the praise 1.35* — writes into "c1": dr1
 
-**Ask (tiles):** Aarav's Balance c/d (₹)?
+**Ask (mcq):** Aarav's credit total is ₹ 7,18,600: choose his Balance c/d
 
-- ❌ **5,98,300**
-  > **Tumne loan ka teen hazaar interest Aarav ke capital me jod diya.**  
-  > _You added the ₹ 3,000 loan interest to Aarav's capital._
-  > **Wo interest kis account me credit hua tha, phir socho.**  
-  > _Which account that interest was credited to: think again._
+- ❌ **₹ 6,01,900**
+  > **Yahan interest on drawings add ho gaya; usse capital increase hota hai ya decrease, phir socho.**  
+  > _Here interest on drawings got added, so think again: does it increase or decrease the capital?_
 
-- ❌ **6,01,900**
-  > **Tumne interest on drawings ko Aarav ke capital me jod diya.**  
-  > _You added interest on drawings to Aarav's capital._
-  > **Aarav ye interest firm ko deta hai ya firm se leta hai, phir socho.**  
-  > _Does Aarav pay this interest to the firm or receives it from the firm: think again._
+- ✅ **₹ 5,95,300**
+  > **Sahi balance!**  
+  > _Right balance!_
+  > **Drawings aur interest on drawings debit: dono se capital kam hota hai.**  
+  > _Drawings and interest on drawings are debited: both bring the capital down._
 
-- ✅ **5,95,300**
-  > **Bahut badhiya!**  
-  > _Very good!_
-  > **Saat lakh atharah hazaar chhe sau me se drawings aur interest on drawings nikaalo, to paanch lakh pachaanve hazaar teen sau.**  
-  > _The credit side totals ₹ 7,18,600; take out drawings and interest on drawings and you get ₹ 5,95,300._
-  > **Isi tarah Kabir ka chaar lakh sattattar hazaar chaar sau, aur Zoya ka do lakh sattaasi hazaar teen sau.**  
-  > _In the same way Kabir's is ₹ 4,77,400 and Zoya's ₹ 2,87,300._
+- ❌ **₹ 5,98,300**
+  > **Isme loan ka teen hazaar jud gaya; wo kis account me credit hua tha, phir socho.**  
+  > _The ₹ 3,000 on the loan got added here, so think again: which account was it credited to?_
+
+- ❌ **₹ 7,15,300**
+  > **Yahan drawings chhoot gayi; Working Note 3 me Aarav ki drawings dekho, phir socho.**  
+  > _The drawings are left out here; see Aarav's drawings in Working Note 3 and think again._
 
 - **Hint (if idle):**
-  > **Credit side ke teen rows jodo, phir debit side ke do rows nikaalo, loan ko chhue bina.**  
-  > _Add Aarav's three credit rows, then take out his two debit rows, without touching the loan._
+  > **Drawings aur interest on drawings: capital increase karte hain ya decrease?**  
+  > _Drawings and interest on drawings: do they increase or decrease the capital?_
 
 
-### s14 · Totals and the check
+### s13 · Balances and the check  (22 s)
 
-> **To har partner ke dono sides ke totals equal ho gaye, aur 2 marks isi account par hain.**  
-> _So both sides total equal for each partner, and 2 marks sit on this account._
-> **Check: dono accounts tally karte hain, Appropriation Account teen lakh chaubees hazaar paanch sau par.**  
-> _Check: both accounts tally, the Appropriation Account at ₹ 3,24,500._
-> **Aur loan ka teen hazaar Aarav ke Loan Account me hai, in dono accounts me kahin nahi.**  
-> _And the ₹ 3,000 on the loan is in Aarav's Loan Account, nowhere in these two accounts._
-> **Ab pehla guess check karo: loan interest na hota, to Zoya ko paintees hazaar aath sau sattar milte.**  
-> _Now check your first guess: without the loan interest, Zoya would get ₹ 35,870._
-> **Zoya ka loan se koi lena-dena nahi, phir bhi use paanch sau sattar kam mile!**  
-> _Zoya has nothing to do with the loan, and still she gets ₹ 570 less!_
+> **Saat lakh athaarah hazaar chhe sau minus drawings minus interest: paanch lakh pachaanve hazaar teen sau.**  
+> _₹ 7,18,600 minus the drawings minus the interest: ₹ 5,95,300._
+> **Kabir ka chaar lakh sattattar hazaar chaar sau, Zoya ka do lakh sattaasi hazaar teen sau.**  
+> _Kabir's is ₹ 4,77,400 and Zoya's ₹ 2,87,300._
+> **Exam copy me dono sides side by side; totals equal, 2 marks.**  
+> _In the exam copy the two sides sit side by side; the totals are equal, 2 marks._
+> **Check: loan ka teen hazaar Loan Account me hai, Capital me nahi.**  
+> _Check: the ₹ 3,000 on the loan is in the Loan Account, not in the Capital Account._
 
 **Board**
 
-- *sentence 0.45* — writes into "c1": total  **[2]**
-- *sentence 1.6* — writes "Checks: both accounts tally (Appropriation A/c ₹ 3,24,500)." (wraps)
-- *sentence 2.55* — writes "Loan interest ₹ 3,000 is in Aarav's Loan A/c." (wraps)
-- *sentence 3.45* — writes "Your guess, checked: without the loan interest Zoya gets ₹ 35,870; with it ₹ 35,300." (wraps)
-- *sentence 4.6* — writes "The loan cost her ₹ 570."
+- *sentence 0.5* — writes into "c1": dr2
+- *sentence 1.75* — writes into "c1": drtotal  **[2]**
+- *sentence 2.2* — writes "Aarav's Balance c/d = 7,18,600 − 1,20,000 − 3,300 = 5,95,300" (wraps)
+- *sentence 2.55* — writes "Kabir's Balance c/d = 5,18,600 − 40,000 − 1,200 = 4,77,400" (wraps)
+- *sentence 3.4* — writes "Checks: both accounts tally. Loan interest ₹ 3,000 goes to Aarav's Loan A/c, not his Capital A/c." (wraps)
 
 ## End
 
-> **Dekha, ek chhupa hua charge, aur usne net profit, commission aur har share badal diya.**  
-> _You saw it: one hidden charge, and it changed the net profit, the commission and every share._
-> **Yaad rakho: deed loan par silent ho, to 6% per annum, aur wo ek charge hai.**  
-> _Remember: if the deed is silent on a loan, it is 6% per annum, and it is a charge._
-> **Charge pehle deduct hota hai, phir Appropriation Account khulta hai.**  
-> _The charge comes off first, then the Appropriation Account opens._
-> **Aur loan ka interest Loan Account me jaata hai, Capital Account me nahi.**  
-> _And loan interest goes to the Loan Account, not the Capital Account._
-> **Ye Loan Account dissolution me phir milega, jab firm band hoti hai, aur wahan partner ka loan capital se pehle chukaya jaata hai.**  
-> _You will meet this Loan Account again at dissolution, when a firm is closed, and there a partner's loan is paid before capital._
+> **Yaad rakho: loan ka interest charge hai, Appropriation Account se pehle deduct hota hai.**  
+> _Remember: interest on a partner's loan is a charge, deducted before the Appropriation Account._
+> **Wo Loan Account me jaata hai, Capital Account me nahi.**  
+> _It goes to the Loan Account, not the Capital Account._
 
 **Remember:** Deed silent on a loan: 6% p.a., a charge · Charge first, then the Appropriation A/c · Loan interest: Loan A/c, not Capital A/c
 
@@ -589,3 +444,5 @@ Prepare the Profit and Loss Appropriation Account and the Partners' Capital Acco
 - **Average period** — The average time for which the drawings stay out of the firm in the year. _Interest on Aarav's drawings is charged for this period._
 - **Balance c/d** — Balance carried down: the closing figure that makes both sides equal. _Each partner's closing capital on 31st March, 2025._
 - **p.a.** — Per annum: for one full year. _8% p.a. on capital means 8% of the capital for the whole year._
+
+_Total voice: 5.3 minutes in 40 clips._

@@ -2,17 +2,14 @@
  "lesson": "c12-bio-inheritance-01",
  "chapter": "Principles of Inheritance and Variation",
  "compared_with": [
+  "c12-bio-biotech-principles-01",
   "c12-bio-health-disease-01",
   "c12-bio-molecular-basis-01"
  ],
- "pattern": "T A:lightning T A:mcq A:pick T A:sort T A:tiles A:mcq T",
+ "pattern": "T A:mcq T A:tiles T A:sort T T A:mcq T",
  "errors": [],
  "warnings": [
   "variety: s06: device \"next-step\" does not usually suit a sort ask (suits mcq, tiles)",
-  "variety: pick asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
-  "variety: lightning asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
-  "variety: bet asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
-  "variety: device \"confidence-bet\" is in 2 of 3 lessons: choose another way to make this point",
-  "variety: device \"quick-recall\" is in 2 of 3 lessons: choose another way to make this point"
+  "variety: same ending as the recent lesson c12-bio-health-disease-01"
  ]
 }

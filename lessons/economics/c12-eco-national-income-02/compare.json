@@ -5,7 +5,7 @@
   "c12-eco-national-income-01",
   "c12-eco-national-income-03"
  ],
- "pattern": "T A:examine A:sort T T A:mcq A:tiles A:mcq",
+ "pattern": "T A:examine T T A:mcq A:tiles A:mcq",
  "errors": [],
  "warnings": []
 }

@@ -173,3 +173,21 @@ A trial draft of these lines came to 205 words (about 89 s), with "H C l" and th
   - Start state (`--hide`): the tube only. Nothing orange, no Cr_2O_7^{2−}, no H^{+}, no "acid" before the ask.
   - Look at it before it goes in: `node pipeline/tools/render_svg.js fig.svg fig.png` (all parts, then `--hide`), and at phone width.
 - Reviewer's list items that apply: 1, 2 (the equation is balanced: Cr 2, O 8, H 2, charge −2 on each side; checked again in Python for this plan), 8 (chromate yellow, dichromate orange), 11.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`) and the ask review (`review/ask-review-1.md`). The question and the model answer are unchanged, word for word.
+
+- **Length:** 115 s of voice → 58 s recorded on the main path (limit 75 s for 1 mark). **Asks:** 3 (mcq, tiles, sort) → 1 (the paper's own MCQ). First ask at 28 s → 14 s. Longest talk 42 s (limit 45 s).
+- **The one ask (mcq, `"paper": true`):** the paper's four options, with the paper's letters and order. Before it Sir tells only the story: yellow potassium chromate went in, the colour turned orange, a few drops were already in the tube. That orange is dichromate, that dichromate forms in acid, and so which liquid it was, is the student's step. Methyl orange stays a live trap.
+- **The outsider test:** the first reshaped version asked for the H^{+} in the equation and then for the option with "acidified" and 2H^{+} already on the board. Both could be answered without the chapter (counting atoms; picking the acid), so the gap ask was removed and the NCERT line on pH moved to after the ask.
+- **After the ask Sir writes the proof:** CrO_4^{2−} ⇌ Cr_2O_7^{2−} depends on pH (NCERT), the teachers' three lines, the answer line with the mark, and the trap in red. The label Cr_2O_7^{2−} on the orange liquid and the H^{+} of the drops appear only at the answer.
+- **Cut:** the warm-up MCQ on the colour change, the closing sort of the four liquids, the gap-in-the-equation ask.
+- **No confidence step:** the "Sure / Think so / Guessing" step was removed on the user's instruction for Chemistry (no guessing asks). The lesson has no signature interaction; `compare.py` warns about it.
+- **Figure:** redrawn as `fig_tube.py` → `fig_tube.svg` (the old `fig_lab` with a cartoon student, a poster and a shelf is no longer used). Only what the question gives: the test tube, the K_2CrO_4 bottle, yellow then orange, "a few drops : ?". Every label has its own space, 6 px or more from its neighbours at 360 wide.
+- **Feedback:** praise is one word and the reason, naming option (D) by its words; each nudge is one true fact about that liquid and ends "phir socho". The end is two sentences: the methyl orange trap.
+- **Validator warning kept:** "the lesson should open with Sir talking": the first ask has to come within 20 s, so the first scene carries it.
+
+### Needs
+
+- **Shared player, 360x640:** the card of an MCQ with four options is about 10 px too short when one option wraps to two lines ("Sodium hydrogen carbonate solution"): the bottom edge of option (D) is cut. The prompt bubble has a fixed height and the card height comes from the player (`runtime.js`: four options give the "l" card; 7 text lines are needed for "xl"), so nothing in `lesson.json` changes it; the paper's options cannot be reworded. `test.js --wrong --size 360x640` fails on it; 390x844 and 1280x720 pass.

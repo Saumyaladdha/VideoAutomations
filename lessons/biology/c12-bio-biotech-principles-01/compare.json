@@ -1,0 +1,12 @@
+{
+ "lesson": "c12-bio-biotech-principles-01",
+ "chapter": "Biotechnology: Principles and Processes",
+ "compared_with": [
+  "c12-bio-health-disease-01",
+  "c12-bio-inheritance-01",
+  "c12-bio-molecular-basis-01"
+ ],
+ "pattern": "T A:tiles T A:two T",
+ "errors": [],
+ "warnings": []
+}

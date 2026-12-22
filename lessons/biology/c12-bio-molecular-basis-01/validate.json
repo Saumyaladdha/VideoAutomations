@@ -1,25 +1,37 @@
 {
  "lesson": "c12-bio-molecular-basis-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 61,
+  "voice_est_s": 60,
+  "recorded": 14,
+  "clips": 14,
+  "asks": 2,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 16,
+  "longest_talk_s": 32,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [
-  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.7 to 1.7 min)",
-  "lesson: 3 asks for 1 marks (expected 1 to 2)"
- ],
+ "warnings": [],
  "asks": [
   [
    "s02",
-   "catch"
+   "pick"
   ],
   [
-   "s04",
-   "tiles"
-  ],
-  [
-   "s05",
+   "s03",
    "mcq"
   ]
  ],
- "pattern": "T A:catch T A:tiles A:mcq T T",
- "speech_minutes": 3.1,
- "clips": 24
+ "pattern": "T A:pick A:mcq T",
+ "speech_minutes": 1.7,
+ "clips": 14
 }

@@ -11,12 +11,13 @@
  "source": {
   "label": "Competency-based question · teachers' bank"
  },
+ "rules": 2,
  "style": {
-  "hook": "predict",
-  "opening": "draw-first",
+  "hook": "examiner",
+  "opening": "predict-first",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
-  "ending": "real-life-link"
+  "ending": "exam-tip"
  },
  "question": {
   "text": "Read the following source carefully and answer the questions that follow :",
@@ -33,18 +34,13 @@
  },
  "hook": {
   "title": "Class 12 · History · 4 marks",
-  "text": "One deal, two men, one receipt. Before any reading: who holds the proof?"
+  "text": "Four marks in three parts: 1 + 1 + 2. Two answers come from the source; the last one needs the chapter too."
  },
  "intro": [
   {
-   "hi": "Attharah sau tihattar ki ek deed hai, teen parts, 1, 1 aur 2 marks.",
-   "dev": "अट्ठारह सौ तिहत्तर की एक डीड है, तीन पार्ट्स, वन, वन और टू मार्क्स।",
-   "en": "A deed of 1873, three parts, for 1, 1 and 2 marks."
-  },
-  {
-   "hi": "Padhne se pehle ek small game: is deal me jeet kiski hai?",
-   "dev": "पढ़ने से पहले एक स्मॉल गेम, इस डील में जीत किसकी है?",
-   "en": "Before any reading, a small game: who wins in this deal?"
+   "hi": "Ek deed, teen parts, chaar marks: answer source ke words se.",
+   "dev": "एक डीड, तीन पार्ट्स, चार मार्क्स, आंसर सोर्स के वर्ड्स से।",
+   "en": "One deed, three parts, four marks: the answer comes from the source's words."
   }
  ],
  "parts": [
@@ -61,9 +57,9 @@
    "marks": 1,
    "say": [
     {
-     "hi": "Ab (5.2): dhyan do, do sawaal hain aur mark sirf ek.",
-     "dev": "अब फ़ाइव पॉइंट टू, ध्यान दो, दो सवाल हैं और मार्क सिर्फ़ एक।",
-     "en": "Now (5.2): careful, two questions and only one mark."
+     "hi": "(5.2) me do sawaal hain, aur mark sirf ek.",
+     "dev": "फ़ाइव पॉइंट टू में दो सवाल हैं, और मार्क सिर्फ़ एक।",
+     "en": "(5.2) has two questions and only one mark."
     }
    ]
   },
@@ -74,198 +70,122 @@
    "marks": 2,
    "say": [
     {
-     "hi": "(5.3) do marks ka hai, aur question khud kehta hai ki ryots ki complaints ki help lo.",
-     "dev": "फ़ाइव पॉइंट थ्री दो मार्क्स का है, और क्वेश्चन ख़ुद कहता है कि रैयतों की कंप्लेंट्स की हेल्प लो।",
-     "en": "(5.3) is for two marks, and the question itself says to use the ryots' complaints."
+     "hi": "(5.3) do marks ka hai: ek point source se, ek chapter se.",
+     "dev": "फ़ाइव पॉइंट थ्री दो मार्क्स का है, एक पॉइंट सोर्स से, एक चैप्टर से।",
+     "en": "(5.3) is for two marks: one point from the source, one from the chapter."
     }
    ]
   }
  ],
  "figures": {
-  "deal": "<svg viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A peasant sells his carts and bullocks to a moneylender and hires them back at Rupees four a month, with a receipt\"><g data-p=\"pz\" data-pick=\"peasant\"><circle class=\"ln s2 f2\" cx=\"58\" cy=\"57\" r=\"12\"/><path class=\"ln s2 f2\" d=\"M44 54Q58 33 72 54Q58 48 44 54Z\"/><path class=\"ln s2 f2\" d=\"M38 114L42 80Q58 72 74 80L78 114Z\"/><text class=\"lb t2\" x=\"58\" y=\"140\" text-anchor=\"middle\">Peasant</text><rect x=\"14\" y=\"26\" width=\"92\" height=\"124\" fill=\"transparent\"/></g><g data-p=\"ml\" data-pick=\"ml\"><circle class=\"ln s5 f5\" cx=\"342\" cy=\"57\" r=\"12\"/><rect class=\"ln s5 f5\" x=\"331\" y=\"36\" width=\"22\" height=\"9\" rx=\"2\"/><path class=\"ln s5 f5\" d=\"M322 114L326 80Q342 72 358 80L362 114Z\"/><rect class=\"ln s5 f5\" x=\"356\" y=\"86\" width=\"16\" height=\"20\" rx=\"2\"/><text class=\"lb t5\" x=\"342\" y=\"140\" text-anchor=\"middle\">Moneylender</text><rect x=\"290\" y=\"26\" width=\"104\" height=\"124\" fill=\"transparent\"/></g><g data-p=\"cart\"><g class=\"dep\"><ellipse class=\"ln s7 f7\" cx=\"178\" cy=\"84\" rx=\"16\" ry=\"9\"/><circle class=\"ln s7 f7\" cx=\"161\" cy=\"78\" r=\"6\"/><path class=\"ln s7\" d=\"M157 73l-4 -6M165 73l4 -6M168 91v8M188 91v8M194 82H204\"/><rect class=\"ln s7 f7\" x=\"204\" y=\"70\" width=\"36\" height=\"18\" rx=\"2\"/><circle class=\"ln s7\" cx=\"222\" cy=\"94\" r=\"9\" fill=\"#FBFAF6\"/><path class=\"ln thin s7\" d=\"M222 85v18M213 94h18\"/></g><text class=\"lb t7\" x=\"200\" y=\"126\" text-anchor=\"middle\">2 carriages, 4 bullocks</text></g><g data-p=\"sold\"><text class=\"lb t4\" x=\"200\" y=\"24\" text-anchor=\"middle\">“I have sold to you”</text><path class=\"ln s4\" d=\"M92 38H298\"/><path class=\"s4 f4\" style=\"stroke-width:2\" d=\"M306 38l-11 -6v12Z\"/></g><g data-p=\"hire\"><path class=\"ln s1\" d=\"M306 160H100\"/><path class=\"s1 f1\" style=\"stroke-width:2\" d=\"M92 160l11 -6v12Z\"/><text class=\"lb t1\" x=\"200\" y=\"182\" text-anchor=\"middle\">on hire: “the very same”</text></g><g data-p=\"pay\"><path class=\"ln dash s3\" d=\"M92 202H292\"/><path class=\"s3 f3\" style=\"stroke-width:2\" d=\"M300 202l-11 -6v12Z\"/><text class=\"lb t3\" x=\"196\" y=\"228\" text-anchor=\"middle\">Rupees four a month</text></g><g data-p=\"rc\"><path class=\"ln s6 f6\" d=\"M318 192h18l6 6v24h-24Z\"/><path class=\"ln thin s6\" d=\"M322 203h14M322 209h14M322 215h10\"/></g><g data-p=\"rcq\"><text class=\"lb t6\" x=\"352\" y=\"214\" text-anchor=\"start\">?</text></g><g data-p=\"pen\" class=\"glow\"><path class=\"ln s5\" style=\"stroke-width:3.4\" d=\"M354 182L336 204\"/><text class=\"lb t5\" x=\"396\" y=\"242\" text-anchor=\"end\">his handwriting</text></g></svg>",
-  "same": "<svg viewBox=\"12 0 380 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Before the debt the cart and bullocks are his own; after the deed he hires the very same ones\"><g data-on><path class=\"ln thin\" d=\"M200 30V118\"/></g><g data-p=\"bef\"><text class=\"lb \" x=\"100\" y=\"22\" text-anchor=\"middle\">Before the debt</text><circle class=\"ln s2 f2\" cx=\"34\" cy=\"53\" r=\"12\"/><path class=\"ln s2 f2\" d=\"M20 50Q34 29 48 50Q34 44 20 50Z\"/><path class=\"ln s2 f2\" d=\"M14 110L18 76Q34 68 50 76L54 110Z\"/><g class=\"dep\"><ellipse class=\"ln s7 f7\" cx=\"92\" cy=\"90\" rx=\"16\" ry=\"9\"/><circle class=\"ln s7 f7\" cx=\"75\" cy=\"84\" r=\"6\"/><path class=\"ln s7\" d=\"M71 79l-4 -6M79 79l4 -6M82 97v8M102 97v8M108 88H118\"/><rect class=\"ln s7 f7\" x=\"118\" y=\"76\" width=\"36\" height=\"18\" rx=\"2\"/><circle class=\"ln s7\" cx=\"136\" cy=\"100\" r=\"9\" fill=\"#FBFAF6\"/><path class=\"ln thin s7\" d=\"M136 91v18M127 100h18\"/></g><text class=\"lb t2\" x=\"114\" y=\"136\" text-anchor=\"middle\">his own</text></g><g data-p=\"aft\"><text class=\"lb \" x=\"300\" y=\"22\" text-anchor=\"middle\">After the deed</text><circle class=\"ln s2 f2\" cx=\"234\" cy=\"53\" r=\"12\"/><path class=\"ln s2 f2\" d=\"M220 50Q234 29 248 50Q234 44 220 50Z\"/><path class=\"ln s2 f2\" d=\"M214 110L218 76Q234 68 250 76L254 110Z\"/><g class=\"dep\"><ellipse class=\"ln s7 f7\" cx=\"292\" cy=\"90\" rx=\"16\" ry=\"9\"/><circle class=\"ln s7 f7\" cx=\"275\" cy=\"84\" r=\"6\"/><path class=\"ln s7\" d=\"M271 79l-4 -6M279 79l4 -6M282 97v8M302 97v8M308 88H318\"/><rect class=\"ln s7 f7\" x=\"318\" y=\"76\" width=\"36\" height=\"18\" rx=\"2\"/><circle class=\"ln s7\" cx=\"336\" cy=\"100\" r=\"9\" fill=\"#FBFAF6\"/><path class=\"ln thin s7\" d=\"M336 91v18M327 100h18\"/></g><text class=\"lb t1\" x=\"314\" y=\"136\" text-anchor=\"middle\">on hire</text></g><g data-p=\"rent\"><text class=\"lb t3\" x=\"314\" y=\"160\" text-anchor=\"middle\">Rupees four a month</text></g><g data-p=\"vs\"><path class=\"ln dash s7\" d=\"M114 148C130 204 314 204 314 172\"/><text class=\"lb t7\" x=\"222\" y=\"214\" text-anchor=\"middle\">“the very same”</text></g><g data-p=\"hl\"><text class=\"lb t4\" x=\"200\" y=\"240\" text-anchor=\"middle\">owner → hirer: debt made him helpless</text></g></svg>",
-  "year": "<svg viewBox=\"0 0 400 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Twelve months, Rs 4 in each, make Rs 48 in a year\"><g data-on><text class=\"lb sm\" x=\"28.0\" y=\"22\" text-anchor=\"middle\">J</text><rect class=\"ln s3\" fill=\"#fff\" x=\"14.0\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"59.2\" y=\"22\" text-anchor=\"middle\">F</text><rect class=\"ln s3\" fill=\"#fff\" x=\"45.2\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"90.4\" y=\"22\" text-anchor=\"middle\">M</text><rect class=\"ln s3\" fill=\"#fff\" x=\"76.4\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"121.6\" y=\"22\" text-anchor=\"middle\">A</text><rect class=\"ln s3\" fill=\"#fff\" x=\"107.6\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"152.8\" y=\"22\" text-anchor=\"middle\">M</text><rect class=\"ln s3\" fill=\"#fff\" x=\"138.8\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"184.0\" y=\"22\" text-anchor=\"middle\">J</text><rect class=\"ln s3\" fill=\"#fff\" x=\"170.0\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"215.2\" y=\"22\" text-anchor=\"middle\">J</text><rect class=\"ln s3\" fill=\"#fff\" x=\"201.2\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"246.4\" y=\"22\" text-anchor=\"middle\">A</text><rect class=\"ln s3\" fill=\"#fff\" x=\"232.4\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"277.6\" y=\"22\" text-anchor=\"middle\">S</text><rect class=\"ln s3\" fill=\"#fff\" x=\"263.6\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"308.8\" y=\"22\" text-anchor=\"middle\">O</text><rect class=\"ln s3\" fill=\"#fff\" x=\"294.8\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"340.0\" y=\"22\" text-anchor=\"middle\">N</text><rect class=\"ln s3\" fill=\"#fff\" x=\"326.0\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/><text class=\"lb sm\" x=\"371.2\" y=\"22\" text-anchor=\"middle\">D</text><rect class=\"ln s3\" fill=\"#fff\" x=\"357.2\" y=\"30\" width=\"28\" height=\"32\" rx=\"4\"/></g><g data-p=\"fill\"><rect class=\"f3\" x=\"16.0\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"28.0\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"47.2\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"59.2\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"78.4\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"90.4\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"109.6\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"121.6\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"140.8\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"152.8\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"172.0\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"184.0\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"203.2\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"215.2\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"234.4\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"246.4\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"265.6\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"277.6\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"296.8\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"308.8\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"328.0\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"340.0\" y=\"52\" text-anchor=\"middle\">4</text><rect class=\"f3\" x=\"359.2\" y=\"32\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"371.2\" y=\"52\" text-anchor=\"middle\">4</text></g><g data-p=\"tot\"><text class=\"lb t3\" x=\"200\" y=\"92\" text-anchor=\"middle\">12 months × Rs 4 = Rs 48</text></g></svg>",
-  "rcpt": "<svg viewBox=\"0 0 400 208\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The peasant pays Rs 4, gets no receipt, the payment counts as not paid, he is asked to pay again and the court enforces the deed\"><g data-on><circle class=\"ln s2 f2\" cx=\"44\" cy=\"21\" r=\"12\"/><path class=\"ln s2 f2\" d=\"M30 18Q44 -3 58 18Q44 12 30 18Z\"/><path class=\"ln s2 f2\" d=\"M24 78L28 44Q44 36 60 44L64 78Z\"/><text class=\"lb t2\" x=\"44\" y=\"100\" text-anchor=\"middle\">Peasant</text><circle class=\"ln s5 f5\" cx=\"356\" cy=\"21\" r=\"12\"/><rect class=\"ln s5 f5\" x=\"345\" y=\"0\" width=\"22\" height=\"9\" rx=\"2\"/><path class=\"ln s5 f5\" d=\"M336 78L340 44Q356 36 372 44L376 78Z\"/><text class=\"lb t5\" x=\"348\" y=\"100\" text-anchor=\"middle\">Moneylender</text></g><g data-p=\"pay\"><path class=\"ln s3\" d=\"M76 34H310\"/><path class=\"s3 f3\" style=\"stroke-width:2\" d=\"M318 34l-11 -6v12Z\"/><text class=\"lb t3\" x=\"197\" y=\"24\" text-anchor=\"middle\">Rs 4 paid</text></g><g data-p=\"rq\"><path class=\"ln s6 f6\" d=\"M186 46h18l6 6v24h-24Z\"/><path class=\"ln thin s6\" d=\"M190 57h14M190 63h14M190 69h10\"/><text class=\"lb t6\" x=\"214\" y=\"68\" text-anchor=\"start\">?</text></g><g data-p=\"ref\"><path class=\"ln s6 f6\" d=\"M186 46h18l6 6v24h-24Z\"/><path class=\"ln thin s6\" d=\"M190 57h14M190 63h14M190 69h10\"/><path class=\"ln s4\" style=\"stroke-width:3\" d=\"M180 44L216 80M216 44L180 80\"/><text class=\"lb t4\" x=\"222\" y=\"70\" text-anchor=\"start\">refused</text></g><g data-p=\"den\"><text class=\"lb t4\" x=\"200\" y=\"124\" text-anchor=\"middle\">No receipt = “not paid”</text></g><g data-p=\"again\"><path class=\"ln s4\" d=\"M250 150H84\"/><path class=\"s4 f4\" style=\"stroke-width:2\" d=\"M76 150l11 -6v12Z\"/><text class=\"lb t4\" x=\"163\" y=\"172\" text-anchor=\"middle\">pay again!</text></g><g data-p=\"court\"><path class=\"ln\" d=\"M280 150L310 134L340 150ZM284 152H336M290 154V176M310 154V176M330 154V176M280 178H340\"/><text class=\"lb \" x=\"310\" y=\"200\" text-anchor=\"middle\">deed enforced in court</text></g></svg>",
-  "map": "<svg viewBox=\"0 0 400 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Map: 69 to 78 E, 17 to 22 N. Marked: Bombay, Poona, Supa, Ahmednagar\"><g data-p=\"outline\" data-on=\"\"><path class=\"f3\" fill-rule=\"evenodd\" d=\"M400 0l0 210-214 0-.4-1.8 .7 .4 .3-2.1-.6-3.1-3-6.8 2.5 .9-3.2-4.6 .4-3.8-2.3-3.5 3.1-1.2-2.5-.7-.8-1.1-.6-2.7 .7-2.1-4.3-9.5 .7-1.7-1.3-.9 1.6-2.4-1.4 1.2-.9-1.2-.8-5.6-1.7-1.3 .6-2.7 1.3 1.8 3.2 .8 .3 1.8 .6-3.8-3.9-1-.1-1.4-2.5-1.4-1-3 .7-4.2 1.7-.3 2.5 3.5 .3-.8-2.3-3.7-2.1-.2-2.4-7 .6-3.5 2-.1 .5-1.1 2.8 4.2-.1-2.1 1-1.6-1.4-.8 0-1.7-1.5 .6-2-1.6 .7-1.2 .6 .5 .3-1.6 1.7 0 .4-.7-1.4-.3 3.9-1.1 .4-.9-2.9 .7 .2-2.9-1-1.1 .3-3.1-1.6 2.1-.1 3.5-1.8 1.8-.2-1.4-.7 .6-1.9 4.7-.8-.3 0-2.1-1.1 1-.3-.5 1.4-2.3 0-1.7 .6 .3 .3-1-.6-.5 .5-4.5-.5-.3-.7 1.1-.5-.4 2-4-2.2 2 .4-4.7 3.4-.2 1.4 1.2 2.9-.2 2.3 3.9 .9-.5-2.6-3.7-3.6-.2-2.6-1.8-1.4 .7-1.6-2.1-.4-4.5 5.1-2.2-3.4 .2-2.2-2.3-.3 1.5 .9 1.2-1.4-.8-1.5-8.2 .9 1.2 .7-.4-.5-1.7 .8-1.5-.2-.6-2 2 0-2.3-1.2-2.3 .6-4.4 1.6-2 .3-3.7 1.9-5.8-.6-.4 .2-2.4 1.4-3.1 1.5-1.1 .5-2.7 2.3-4.1 0-3.8 1-3.5-.4-1.5 2-1.2-1.2-1.2 0-1.5-.8 1-.6-.4 .6-2.6-2.6 1.4 1.2-2.7-1.2-1.4 2-1.4 .1-1-2.3 .5-2.5-2.3-.2-.6 3.5-.4-1.7-3.6-2.2 .9-.6-.6-.3 1.4-1.4 .7 1.2-3.2-.7-.7-1.5 .5-.4 2.5-1.2 .5-.9-.9 .6-1.3 4.3-2.8-3.6-2.4-.1-.8-1.1 .8-1.3-3.8 2.4-1-2.7-.2-.6-.8 2.9-.9 3.8-2.6 .8 .6-.4-1.3-6.3 2.9 1.5-3.1 6.3-4.1 2-2.8 2.8 .2 9.4-4.2 .6-1-8.5 3.2-12.8 0-2.7 .8-.9-1.2 1.3-4.6-23.3 0 .2 .5 .9-.5 0 1.1 5.9-.8 2.4 4 2 .5 1 1.6-2.2 7.6-5.7 7.2-.6 2.7 .6 2.1-4.7 3.1-2.7 .2-6.7 4.3-1.9 0-5.5 3.2-1.4 .3 .8-1.2-.8 .2-3.6 3.9-5.9 1.6-10.6 4.8-2.3-.1-1 1.4-5.9 .3-2.7-1.1-1.4 .4-16.7-9.1-11.6-9.9-8.7-10.4-1.4-3.3-2.2-1-14.3-13.6z\"/><path class=\"ln\" style=\"stroke-width:1.25\" d=\"M186 210l-.4-1.8 .7 .4 .3-2.1-.6-3.1-3-6.8 2.5 .9-3.2-4.6 .4-3.8-2.3-3.5 3.1-1.2-2.5-.7-.8-1.1-.6-2.7 .7-2.1-4.3-9.5 .7-1.7-1.3-.9 1.6-2.4-1.4 1.2-.9-1.2-.8-5.6-1.7-1.3 .6-2.7 1.3 1.8 3.2 .8 .3 1.8 .6-3.8-3.9-1-.1-1.4-2.5-1.4-1-3 .7-4.2 1.7-.3 2.5 3.5 .3-.8-2.3-3.7-2.1-.2-2.4-7 .6-3.5 2-.1 .5-1.1 2.8 4.2-.1-2.1 1-1.6-1.4-.8 0-1.7-1.5 .6-2-1.6 .7-1.2 .6 .5 .3-1.6 1.7 0 .4-.7-1.4-.3 3.9-1.1 .4-.9-2.9 .7 .2-2.9-1-1.1 .3-3.1-1.6 2.1-.1 3.5-1.8 1.8-.2-1.4-.7 .6-1.9 4.7-.8-.3 0-2.1-1.1 1-.3-.5 1.4-2.3 0-1.7 .6 .3 .3-1-.6-.5 .5-4.5-.5-.3-.7 1.1-.5-.4 2-4-2.2 2 .4-4.7 3.4-.2 1.4 1.2 2.9-.2 2.3 3.9 .9-.5-2.6-3.7-3.6-.2-2.6-1.8-1.4 .7-1.6-2.1-.4-4.5 5.1-2.2-3.4 .2-2.2-2.3-.3 1.5 .9 1.2-1.4-.8-1.5-8.2 .9 1.2 .7-.4-.5-1.7 .8-1.5-.2-.6-2 2 0-2.3-1.2-2.3 .6-4.4 1.6-2 .3-3.7 1.9-5.8-.6-.4 .2-2.4 1.4-3.1 1.5-1.1 .5-2.7 2.3-4.1 0-3.8 1-3.5-.4-1.5 2-1.2-1.2-1.2 0-1.5-.8 1-.6-.4 .6-2.6-2.6 1.4 1.2-2.7-1.2-1.4 2-1.4 .1-1-2.3 .5-2.5-2.3-.2-.6 3.5-.4-1.7-3.6-2.2 .9-.6-.6-.3 1.4-1.4 .7 1.2-3.2-.7-.7-1.5 .5-.4 2.5-1.2 .5-.9-.9 .6-1.3 4.3-2.8-3.6-2.4-.1-.8-1.1 .8-1.3-3.8 2.4-1-2.7-.2-.6-.8 2.9-.9 3.8-2.6 .8 .6-.4-1.3-6.3 2.9 1.5-3.1 6.3-4.1 2-2.8 2.8 .2 9.4-4.2 .6-1-4.6 1.9M176.1 3.7l-3.9 1.3-12.8 0-2.7 .8-.9-1.2 1.1-3.5M156.9 1.1l.2-1.1M133.8 0l.2 .5 .8-.5M134.9 0l0 1.1 2.1-.6M137 .5l1.2 .6 2.6-.8M140.8 .3l2.4 4 2 .5 1.1 2.8-3.2 7.9-4.8 5.7-.6 2.7 .6 2.1-4.7 3.1-2.7 .2-6.7 4.3-1.9 0-5.5 3.2-1.4 .3 .8-1.2-.8 .2-3.6 3.9-5.9 1.6-10.6 4.8-2.3-.1-1 1.4-5.9 .3-2.7-1.1-1.4 .4-16.7-9.1-11.6-9.9-8.7-10.4-1.4-3.3-2.2-1-5.2-5.5-2.6-1.5-3.7-4.5-2.1-1.3M27.8 .8l-.7-.8\"/><rect class=\"ln\" x=\".5\" y=\".5\" width=\"399\" height=\"209\" style=\"stroke-width:1;stroke-opacity:.28\"/></g><g data-p=\"pin_bombay\"><circle class=\"t1\" cx=\"169.9\" cy=\"120.3\" r=\"4.6\" style=\"stroke:#FEFEFC;stroke-width:1.5\"/></g><g data-p=\"lab_bombay\"><text class=\"lb t1\" x=\"104.6\" y=\"124.9\" style=\"font-size:20.0px;paint-order:stroke;stroke:#FEFEFC;stroke-width:3.2px;stroke-linejoin:round\">Bombay</text></g><g data-p=\"pin_poona\"><circle class=\"t2\" cx=\"210.7\" cy=\"143.5\" r=\"4.6\" style=\"stroke:#FEFEFC;stroke-width:1.5\"/></g><g data-p=\"lab_poona\"><text class=\"lb t2\" x=\"188.6\" y=\"130.7\" style=\"font-size:20.0px;paint-order:stroke;stroke:#FEFEFC;stroke-width:3.2px;stroke-linejoin:round\">Poona</text></g><g data-p=\"pin_supa\"><circle class=\"t4\" cx=\"232.2\" cy=\"151.4\" r=\"4.6\" style=\"stroke:#FEFEFC;stroke-width:1.5\"/></g><g data-p=\"lab_supa\"><text class=\"lb t4\" x=\"240.2\" y=\"156.0\" style=\"font-size:20.0px;paint-order:stroke;stroke:#FEFEFC;stroke-width:3.2px;stroke-linejoin:round\">Supa</text></g><g data-p=\"pin_ahmednagar\"><circle class=\"t2\" cx=\"247.5\" cy=\"118.6\" r=\"4.6\" style=\"stroke:#FEFEFC;stroke-width:1.5\"/></g><g data-p=\"lab_ahmednagar\"><text class=\"lb t2\" x=\"255.5\" y=\"123.2\" style=\"font-size:20.0px;paint-order:stroke;stroke:#FEFEFC;stroke-width:3.2px;stroke-linejoin:round\">Ahmednagar</text></g></svg>"
+  "same": "<svg viewBox=\"0 0 400 132\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Before the debt the carriages and bullocks are his own; after the deed he has the very same ones on hire\"><g data-p=\"bef\"><rect class=\"ln s2 f2\" x=\"12\" y=\"12\" width=\"172\" height=\"76\" rx=\"6\"/><text class=\"lb sm\" x=\"98\" y=\"32\" text-anchor=\"middle\">Before the debt</text><text class=\"lb t2\" x=\"98\" y=\"55\" text-anchor=\"middle\">his own carriages</text><text class=\"lb t2\" x=\"98\" y=\"78\" text-anchor=\"middle\">and bullocks</text></g><g data-p=\"vs\"><text class=\"lb sm\" x=\"200\" y=\"40\" text-anchor=\"middle\">sold</text><path class=\"ln\" d=\"M189 52H211\"/><path class=\"ln\" d=\"M203 46l9 6l-9 6\"/></g><g data-p=\"aft\"><rect class=\"ln s3 f3\" x=\"216\" y=\"12\" width=\"172\" height=\"76\" rx=\"6\"/><text class=\"lb sm\" x=\"302\" y=\"32\" text-anchor=\"middle\">After the deed</text><text class=\"lb t3\" x=\"302\" y=\"55\" text-anchor=\"middle\">the very same,</text><text class=\"lb t3\" x=\"302\" y=\"78\" text-anchor=\"middle\">hired: Rs 4 a month</text></g><g data-p=\"hl\"><text class=\"lb t4\" x=\"200\" y=\"116\" text-anchor=\"middle\">owner → hirer: debt made him helpless</text></g></svg>",
+  "year": "<svg viewBox=\"0 0 400 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Twelve months, Rs 4 in each, make Rs 48 in a year\"><g data-p=\"mon\" data-on><text class=\"lb sm\" x=\"28\" y=\"22\" text-anchor=\"middle\">J</text><text class=\"lb sm\" x=\"59.2\" y=\"22\" text-anchor=\"middle\">F</text><text class=\"lb sm\" x=\"90.4\" y=\"22\" text-anchor=\"middle\">M</text><text class=\"lb sm\" x=\"121.6\" y=\"22\" text-anchor=\"middle\">A</text><text class=\"lb sm\" x=\"152.8\" y=\"22\" text-anchor=\"middle\">M</text><text class=\"lb sm\" x=\"184\" y=\"22\" text-anchor=\"middle\">J</text><text class=\"lb sm\" x=\"215.2\" y=\"22\" text-anchor=\"middle\">J</text><text class=\"lb sm\" x=\"246.4\" y=\"22\" text-anchor=\"middle\">A</text><text class=\"lb sm\" x=\"277.6\" y=\"22\" text-anchor=\"middle\">S</text><text class=\"lb sm\" x=\"308.8\" y=\"22\" text-anchor=\"middle\">O</text><text class=\"lb sm\" x=\"340\" y=\"22\" text-anchor=\"middle\">N</text><text class=\"lb sm\" x=\"371.2\" y=\"22\" text-anchor=\"middle\">D</text></g><g data-p=\"fill\"><rect class=\"ln thin s3 f3\" x=\"16\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"28\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"47.2\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"59.2\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"78.4\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"90.4\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"109.6\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"121.6\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"140.8\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"152.8\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"172\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"184\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"203.2\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"215.2\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"234.4\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"246.4\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"265.6\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"277.6\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"296.8\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"308.8\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"328\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"340\" y=\"50\" text-anchor=\"middle\">4</text><rect class=\"ln thin s3 f3\" x=\"359.2\" y=\"30\" width=\"24\" height=\"28\" rx=\"3\"/><text class=\"lb sm t3\" x=\"371.2\" y=\"50\" text-anchor=\"middle\">4</text></g><g data-p=\"tot\"><text class=\"lb t3\" x=\"200\" y=\"86\" text-anchor=\"middle\">12 months × Rs 4 = Rs 48</text></g></svg>",
+  "rcpt": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The peasant pays the hire; the receipt is written by the moneylender; with no receipt he cannot claim that the hire was paid\"><g data-p=\"pay\"><rect class=\"ln s2 f2\" x=\"12\" y=\"12\" width=\"140\" height=\"60\" rx=\"6\"/><text class=\"lb t2\" x=\"82\" y=\"37\" text-anchor=\"middle\">Peasant pays</text><text class=\"lb t2\" x=\"82\" y=\"60\" text-anchor=\"middle\">hire: Rs 4</text><path class=\"ln\" d=\"M158 42H190\"/><path class=\"ln\" d=\"M182 36l9 6l-9 6\"/></g><g data-p=\"rq\"><rect class=\"ln s5 f5\" x=\"198\" y=\"12\" width=\"190\" height=\"60\" rx=\"6\"/><text class=\"lb t5\" x=\"293\" y=\"37\" text-anchor=\"middle\">Receipt: written</text><text class=\"lb t5\" x=\"293\" y=\"60\" text-anchor=\"middle\">by the moneylender</text></g><g data-p=\"den\"><text class=\"lb t4\" x=\"200\" y=\"100\" text-anchor=\"middle\">No receipt = no claim that hire was paid</text></g><g data-p=\"ref\"><text class=\"lb t1\" x=\"200\" y=\"128\" text-anchor=\"middle\">Ryots’ complaint: receipts were refused</text></g><g data-p=\"court\"><text class=\"lb t4\" x=\"200\" y=\"156\" text-anchor=\"middle\">Pay again: the court enforces the deed</text></g></svg>"
  },
  "sections": [
   {
-   "id": "read",
-   "title": "The deal",
+   "id": "deed",
+   "title": "The deed: a prediction",
    "scenes": [
     {
      "id": "s01",
      "title": "Sold, then hired",
      "say": [
       {
-       "hi": "Dekho, ye 4 marks ka source-based question hai: November 1873 ki ek deed, jo ek peasant ne moneylender ke saath sign ki.",
-       "dev": "देखो, ये चार मार्क्स का सोर्स-बेस्ड क्वेश्चन है, नवंबर अट्ठारह सौ तिहत्तर की एक डीड, जो एक पीज़ेंट ने मनीलेंडर के साथ साइन की।",
-       "en": "Look, this is a 4-mark source-based question: a deed from November 1873 that a peasant signed with a moneylender."
+       "hi": "November 1873 ki deed: peasant debt me dooba hai.",
+       "dev": "नवंबर अट्ठारह सौ तिहत्तर की डीड, पीज़ेंट डेट में डूबा है।",
+       "en": "A deed of November 1873: the peasant is deep in debt."
       },
       {
-       "hi": "Karz me doobe peasant ne carriages aur bullocks moneylender ko bech diye, aur phir wahi hire par liye, chaar rupaye mahina.",
-       "dev": "क़र्ज़ में डूबे पीज़ेंट ने कैरिजेज़ और बुलक्स मनीलेंडर को बेच दिए, और फिर वही हायर पर लिए, चार रुपये महीना।",
-       "en": "The peasant, sunk in debt, sold his carriages and bullocks to the moneylender, and then took the very same on hire, at four rupees a month."
-      },
-      {
-       "hi": "Proof ke liye ek receipt, in your own handwriting.",
-       "dev": "प्रूफ़ के लिए एक रिसीट, इन योर ओन हैंडराइटिंग।",
-       "en": "For proof, a receipt, in your own handwriting."
+       "hi": "Usne carriages aur bullocks moneylender ko bech diye, phir wahi hire par liye.",
+       "dev": "उसने कैरिजेज़ और बुलक्स मनीलेंडर को बेच दिए, फिर वही हायर पर लिए।",
+       "en": "He sold his carriages and bullocks to the moneylender, then took the very same on hire."
       }
      ],
      "board": [
       {
-       "type": "fig",
-       "fig": "deal",
-       "at": 0
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pz",
-        "ml"
-       ],
-       "at": 0.78
-      },
-      {
-       "type": "show",
-       "ids": [
-        "cart"
-       ],
-       "at": 1.25
-      },
-      {
-       "type": "show",
-       "ids": [
-        "sold"
-       ],
-       "at": 1.45
-      },
-      {
-       "type": "show",
-       "ids": [
-        "hire"
-       ],
-       "at": 1.65
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pay"
-       ],
-       "at": 1.85
-      },
-      {
-       "type": "show",
-       "ids": [
-        "rc",
-        "rcq"
-       ],
-       "at": 2.2
-      },
-      {
        "type": "question",
        "label": "The deed",
-       "at": 2.35
+       "at": 0.1
+      },
+      {
+       "type": "mark",
+       "target": "sold",
+       "style": "underline",
+       "at": 1.4
       },
       {
        "type": "mark",
        "target": "same",
        "style": "highlight",
-       "at": 2.5
-      },
-      {
-       "type": "mark",
-       "target": "rate",
-       "style": "highlight",
-       "at": 2.6
-      },
-      {
-       "type": "mark",
-       "target": "own",
-       "style": "highlight",
-       "at": 2.75
+       "at": 1.8
       }
      ]
     },
     {
      "id": "s01b",
-     "title": "Who writes the receipt?",
+     "title": "Receipts",
      "say": [
       {
-       "hi": "Ruko, yahan ek chhupi hui baat hai, deed ke words dhyan se dekho.",
-       "dev": "रुको, यहाँ एक छुपी हुई बात है, डीड के वर्ड्स ध्यान से देखो।",
-       "en": "Wait, there is a hidden point here, so look at the deed's words carefully."
-      },
-      {
-       "hi": "Ek tap me batao: receipt kiski handwriting me hogi?",
-       "dev": "एक टैप में बताओ, रिसीट किसकी हैंडराइटिंग में होगी?",
-       "en": "In one tap: whose handwriting will the receipt be in?"
+       "hi": "Last line receipts par hai: ryots ki petitions me receipts par kaunsi complaint thi?",
+       "dev": "लास्ट लाइन रिसीट्स पर है, रैयतों की पेटिशन्स में रिसीट्स पर कौनसी कंप्लेंट थी?",
+       "en": "The last line is about receipts: which complaint did the ryots’ petitions make about receipts?"
       }
      ],
      "board": [
       {
        "type": "mark",
-       "target": "own",
+       "target": "rcpt",
        "style": "underline",
-       "at": "ok:1.2"
-      },
-      {
-       "type": "swap",
-       "hide": [
-        "rcq"
-       ],
-       "show": [
-        "pen"
-       ],
-       "at": "ok:1.2"
+       "at": 0.3
       }
      ],
      "ask": {
-      "kind": "pick",
-      "device": "predict-then-see",
-      "prompt": "Tap the man whose handwriting is on the receipt",
+      "kind": "mcq",
+      "device": "why",
+      "prompt": "The ryots’ petitions made one complaint about receipts. Which?",
       "xp": 10,
       "options": [
        {
-        "v": "peasant",
-        "t": "The peasant’s",
+        "v": "small",
+        "t": "Receipts showed a smaller sum than was paid",
         "say": [
          {
-          "hi": "Dekho, deed me peasant khud bol raha hai: I have sold to you.",
-          "dev": "देखो, डीड में पीज़ेंट ख़ुद बोल रहा है, आई हैव सोल्ड टू यू।",
-          "en": "Look, in the deed the peasant himself is speaking: I have sold to you."
-         },
-         {
-          "hi": "To your own handwriting kiski hui, phir socho.",
-          "dev": "तो योर ओन हैंडराइटिंग किसकी हुई, फिर सोचो।",
-          "en": "So whose own handwriting is it; think again."
+          "hi": "Fictitious figures bonds me likhe jaate the, receipts me nahi; phir socho.",
+          "dev": "फ़िक्टिशस फ़िगर्स बॉन्ड्स में लिखे जाते थे, रिसीट्स में नहीं, फिर सोचो।",
+          "en": "Fictitious figures were entered in bonds, not in receipts; think again."
          }
         ]
        },
        {
-        "v": "ml",
-        "t": "The moneylender’s",
+        "v": "rcpt",
+        "t": "Moneylenders refused to give receipts",
         "ok": true,
         "say": [
          {
-          "hi": "Wah, pakad liya!",
-          "dev": "वाह, पकड़ लिया!",
-          "en": "Wow, you caught it!"
-         },
+          "hi": "Bilkul, loan repay hone par bhi receipt nahi di jaati thi.",
+          "dev": "बिल्कुल, लोन रीपे होने पर भी रिसीट नहीं दी जाती थी।",
+          "en": "Exactly: even when a loan was repaid, no receipt was given."
+         }
+        ]
+       },
+       {
+        "v": "read",
+        "t": "Receipts were in a script the ryot could not read",
+        "say": [
          {
-          "hi": "Dekho, deed me you moneylender hai, to receipt uski handwriting me, aur proof bhi uske haath me.",
-          "dev": "देखो, डीड में यू मनीलेंडर है, तो रिसीट उसकी हैंडराइटिंग में, और प्रूफ़ भी उसके हाथ में।",
-          "en": "See, in the deed, you is the moneylender, so the receipt is in his handwriting, and the proof is in his hands too."
+          "hi": "Ryots bina samjhe bonds sign karte the; receipts ki complaint alag thi, phir socho.",
+          "dev": "रैयत बिना समझे बॉन्ड्स साइन करते थे, रिसीट्स की कंप्लेंट अलग थी, फिर सोचो।",
+          "en": "Ryots signed bonds without knowing what was in them; the complaint about receipts was a different one; think again."
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Deed me I peasant hai; to your own handwriting kiski hai?",
-        "dev": "डीड में आई पीज़ेंट है, तो योर ओन हैंडराइटिंग किसकी है?",
-        "en": "In the deed, I is the peasant; so whose is your own handwriting?"
+        "hi": "Wo complaint yaad karo jo loan repay hone ke time ki thi.",
+        "dev": "वो कंप्लेंट याद करो जो लोन रीपे होने के टाइम की थी।",
+        "en": "Recall the complaint that was about the time a loan was repaid."
        }
       ]
      }
@@ -279,22 +199,17 @@
    "scenes": [
     {
      "id": "s02",
-     "title": "What the phrase reveals",
+     "title": "(5.1) What the words reveal",
      "say": [
       {
-       "hi": "(5.1): pehle carriages aur bullocks uske apne, phir deed kehti hai, I have sold to you.",
-       "dev": "फ़ाइव पॉइंट वन, पहले कैरिजेज़ और बुलक्स उसके अपने, फिर डीड कहती है, आई हैव सोल्ड टू यू।",
-       "en": "(5.1): first the carriages and bullocks are his own, then the deed says, I have sold to you."
+       "hi": "(5.1): the very same dikhata hai, debt ne use helpless banaya.",
+       "dev": "फ़ाइव पॉइंट वन, द वेरी सेम दिखाता है, डेट ने उसे हेल्पलेस बनाया।",
+       "en": "(5.1): the very same shows that debt had made him helpless."
       },
       {
-       "hi": "Aur ab on hire, the very same, chaar rupaye mahina.",
-       "dev": "और अब ऑन हायर, द वेरी सेम, चार रुपये महीना।",
-       "en": "And now, on hire, the very same, at four rupees a month."
-      },
-      {
-       "hi": "To socho, ye peasant ki condition ke baare me kya batata hai?",
-       "dev": "तो सोचो, ये पीज़ेंट की कंडीशन के बारे में क्या बताता है?",
-       "en": "So think: what does this tell us about the peasant's condition?"
+       "hi": "Mark condition ka hai, quotation ka nahi.",
+       "dev": "मार्क कंडीशन का है, कोटेशन का नहीं।",
+       "en": "The mark is for his condition, not for the quotation."
       }
      ],
      "board": [
@@ -304,39 +219,43 @@
        "at": 0
       },
       {
-       "type": "show",
-       "ids": [
-        "bef"
-       ],
-       "at": 0.2
+       "type": "question",
+       "label": "The deed, for (5.1)",
+       "at": 0.05
       },
       {
        "type": "show",
        "ids": [
-        "aft"
+        "bef"
        ],
-       "at": 1.0
+       "at": 0.15
       },
       {
        "type": "show",
        "ids": [
         "vs"
        ],
-       "at": 1.35
+       "at": 0.25
       },
       {
        "type": "show",
        "ids": [
-        "rent"
+        "aft"
        ],
-       "at": 1.7
+       "at": 0.35
+      },
+      {
+       "type": "mark",
+       "target": "cond",
+       "style": "highlight",
+       "at": 0.45
       },
       {
        "type": "show",
        "ids": [
         "hl"
        ],
-       "at": "ok:1.3"
+       "at": 0.7
       },
       {
        "type": "point",
@@ -344,89 +263,9 @@
        "head": "They reveal how helpless debt had made the peasant,",
        "text": "who now had to pay hire for the same carts and bullocks that the peasant had once owned.",
        "mark": "1",
-       "at": "ok:1.5"
+       "at": 0.8
       }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "next-step",
-      "prompt": "What does “the very same” reveal about him?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "rich",
-        "t": "He owned carts and bullocks, so he was well off",
-        "say": [
-         {
-          "hi": "Tumne carts aur bullocks ki list ko uski wealth samajh liya.",
-          "dev": "तुमने कार्ट्स और बुलक्स की लिस्ट को उसकी वेल्थ समझ लिया।",
-          "en": "You took the list of carts and bullocks as his wealth."
-         },
-         {
-          "hi": "Deed ki pehli line padho, I have sold to you, ye cheezein ab kiski hain, phir socho.",
-          "dev": "डीड की पहली लाइन पढ़ो, आई हैव सोल्ड टू यू, ये चीज़ें अब किसकी हैं, फिर सोचो।",
-          "en": "Read the deed's first line, I have sold to you, and ask whose these things are now; think again."
-         }
-        ]
-       },
-       {
-        "v": "help",
-        "t": "Debt made him helpless: he now hires what he once owned",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Bahut khoob, the very same pe dhyan gaya!",
-          "dev": "बहुत ख़ूब, द वेरी सेम पे ध्यान गया!",
-          "en": "Very good, you noticed the very same!"
-         },
-         {
-          "hi": "Jo carts aur bullocks kabhi uske apne the, unhi ka ab wo hire deta hai, yaani debt ne use helpless bana diya.",
-          "dev": "जो कार्ट्स और बुलक्स कभी उसके अपने थे, उन्हीं का अब वो हायर देता है, यानी डेट ने उसे हेल्पलेस बना दिया।",
-          "en": "The carts and bullocks that were once his own, he now pays hire for: debt had made him helpless."
-         }
-        ]
-       },
-       {
-        "v": "kind",
-        "t": "The moneylender kindly lent them back to him",
-        "say": [
-         {
-          "hi": "Tumne hire ko favour samajh liya.",
-          "dev": "तुमने हायर को फ़ेवर समझ लिया।",
-          "en": "You took the hire as a favour."
-         },
-         {
-          "hi": "Deed kehti hai on hire, aur hire ke paise lagte hain, phir socho.",
-          "dev": "डीड कहती है ऑन हायर, और हायर के पैसे लगते हैं, फिर सोचो।",
-          "en": "The deed says on hire, and hire costs money; think again."
-         }
-        ]
-       },
-       {
-        "v": "new",
-        "t": "The moneylender gave him new carts to start again",
-        "say": [
-         {
-          "hi": "Tumne inhe new carts maan liya.",
-          "dev": "तुमने इन्हें न्यू कार्ट्स मान लिया।",
-          "en": "You took them to be new carts."
-         },
-         {
-          "hi": "Phrase me the very same likha hai, new nahi, phir socho.",
-          "dev": "फ़्रेज़ में द वेरी सेम लिखा है, न्यू नहीं, फिर सोचो।",
-          "en": "The phrase says the very same, not new; think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Jo cheez tumne bech di, use hire par lena pade, to tumhara haal kaisa hoga?",
-        "dev": "जो चीज़ तुमने बेच दी, उसे हायर पर लेना पड़े, तो तुम्हारा हाल कैसा होगा?",
-        "en": "If you had to hire the very thing you sold, what would your condition be?"
-       }
-      ]
-     }
+     ]
     }
    ]
   },
@@ -437,22 +276,17 @@
    "scenes": [
     {
      "id": "s03",
-     "title": "The reason, from the box",
+     "title": "(5.2) The amount and the reason",
      "say": [
       {
-       "hi": "Pehle reason wala half, kyunki bachche aksar yahi chhod dete hain.",
-       "dev": "पहले रीज़न वाला हाफ़, क्योंकि बच्चे अक्सर यही छोड़ देते हैं।",
-       "en": "First the reason half, because students often leave exactly this out."
+       "hi": "(5.2) me do sawaal, mark ek: Rs 48, aur reason.",
+       "dev": "फ़ाइव पॉइंट टू में दो सवाल, मार्क एक, रुपीज़ फ़ोर्टी एट, और रीज़न।",
+       "en": "(5.2) has two questions and one mark: Rs 48, and the reason."
       },
       {
-       "hi": "Dekho, source box kehta hai usne saari possessions de di thi; to wo hire se mana kyun nahi kar sakta tha?",
-       "dev": "देखो, सोर्स बॉक्स कहता है उसने सारी पज़ेशन्स दे दी थीं, तो वो हायर से मना क्यों नहीं कर सकता था?",
-       "en": "Look, the source box says he had given over all his possessions; so why could he not refuse the hire?"
-      },
-      {
-       "hi": "Dhyan se dhundho: box ki kaunsi line ye batati hai?",
-       "dev": "ध्यान से ढूँढो, बॉक्स की कौनसी लाइन ये बताती है?",
-       "en": "Look carefully: which line of the box tells us this?"
+       "hi": "Reason source me hai: animals ke bina cultivation continue nahi ho sakti thi.",
+       "dev": "रीज़न सोर्स में है, एनिमल्स के बिना कल्टिवेशन कंटिन्यू नहीं हो सकती थी।",
+       "en": "The reason is in the source itself: without animals he could not continue to cultivate."
       }
      ],
      "board": [
@@ -469,175 +303,54 @@
       },
       {
        "type": "mark",
-       "target": "rfs",
-       "style": "highlight",
-       "at": 0.2
-      },
-      {
-       "type": "status",
-       "text": "1-mark source part: answer from the box",
-       "tone": "blue",
-       "at": 2.45
-      },
-      {
-       "type": "mark",
-       "target": "poss",
-       "style": "underline",
-       "at": 1.32
-      },
-      {
-       "type": "mark",
-       "target": "need",
-       "style": "underline",
-       "at": "ans"
-      }
-     ],
-     "ask": {
-      "kind": "catch",
-      "device": "given-or-asked",
-      "prompt": "Which words show why he could not refuse?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "sign",
-        "t": "He had to sign a deed of hire",
-        "say": [
-         {
-          "hi": "Deed sign karna to bas tareeka tha jisse animals mile.",
-          "dev": "डीड साइन करना तो बस तरीक़ा था जिससे ऐनिमल्स मिले।",
-          "en": "Signing the deed was just the way he got the animals."
-         },
-         {
-          "hi": "Par sawaal ye hai ki wo mana kyun nahi kar sakta tha, phir socho.",
-          "dev": "पर सवाल ये है कि वो मना क्यों नहीं कर सकता था, फिर सोचो।",
-          "en": "But the question is why he could not refuse; think again."
-         }
-        ]
-       },
-       {
-        "v": "rent",
-        "t": "So he took land on rent and animals on hire",
-        "say": [
-         {
-          "hi": "Ye line batati hai ki usne kya kiya.",
-          "dev": "ये लाइन बताती है कि उसने क्या किया।",
-          "en": "This line tells us what he did."
-         },
-         {
-          "hi": "Par kyun kiya, wo reason dhundho, phir socho.",
-          "dev": "पर क्यों किया, वो रीज़न ढूँढो, फिर सोचो।",
-          "en": "But find the reason why he did it; think again."
-         }
-        ]
-       },
-       {
-        "v": "need",
-        "t": "without animals he could not continue to cultivate",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Haan, yahi!",
-          "dev": "हाँ, यही!",
-          "en": "Yes, this one!"
-         },
-         {
-          "hi": "Animals ke bina kheti hi continue nahi ho sakti thi, isliye mana karna possible nahi tha.",
-          "dev": "ऐनिमल्स के बिना खेती ही कंटिन्यू नहीं हो सकती थी, इसलिए मना करना पॉसिबल नहीं था।",
-          "en": "Without animals he could not continue to cultivate, so refusing was not possible."
-         }
-        ]
-       },
-       {
-        "v": "notown",
-        "t": "these animals and carts did not belong to him",
-        "say": [
-         {
-          "hi": "Ye deed ki ek condition hai, ki animals aur carts uske nahi hain.",
-          "dev": "ये डीड की एक कंडीशन है, कि ऐनिमल्स और कार्ट्स उसके नहीं हैं।",
-          "en": "This is a condition of the deed: the animals and carts are not his."
-         },
-         {
-          "hi": "Ye reason nahi hai ki wo mana kyun nahi kar sakta tha, phir socho.",
-          "dev": "ये रीज़न नहीं है कि वो मना क्यों नहीं कर सकता था, फिर सोचो।",
-          "en": "It is not the reason why he could not refuse; think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Peasant ko animals kis kaam ke liye chahiye the?",
-        "dev": "पीज़ेंट को ऐनिमल्स किस काम के लिए चाहिए थे?",
-        "en": "What did the peasant need the animals for?"
-       },
-       {
-        "hi": "Wo kaam jis line me hai, wahi dhundho.",
-        "dev": "वो काम जिस लाइन में है, वही ढूँढो।",
-        "en": "Find the line that names that work."
-       }
-      ]
-     }
-    },
-    {
-     "id": "s04",
-     "title": "The year's hire",
-     "say": [
-      {
-       "hi": "Ab wapas pehle half pe, yaani hisaab.",
-       "dev": "अब वापस पहले हाफ़ पे, यानी हिसाब।",
-       "en": "Now back to the first half: the sum."
-      },
-      {
-       "hi": "Deed ki line suno: I shall pay every month the hire thereof at Rupees four a month.",
-       "dev": "डीड की लाइन सुनो, आई शैल पे एवरी मंथ द हायर देयरऑफ़ ऐट रुपीज़ फ़ोर अ मंथ।",
-       "en": "Listen to the deed's line: I shall pay every month the hire thereof at Rupees four a month."
-      },
-      {
-       "hi": "Question in one year poochhta hai; to saal ka hire kitna hua?",
-       "dev": "क्वेश्चन इन वन ईयर पूछता है, तो साल का हायर कितना हुआ?",
-       "en": "The question asks for one year; so how much hire is that in a year?"
-      }
-     ],
-     "board": [
-      {
-       "type": "mark",
        "target": "rate",
        "style": "underline",
-       "at": 1.74
-      },
-      {
-       "type": "write",
-       "text": "Rate: “Rupees four a month”",
-       "size": "sm",
-       "color": "blue",
-       "at": 1.8
+       "at": 0.3
       },
       {
        "type": "mark",
        "target": "yr",
        "style": "highlight",
-       "at": 2.2
+       "at": 0.4
+      },
+      {
+       "type": "write",
+       "text": "“the hire thereof”: one hire for the set",
+       "size": "sm",
+       "color": "blue",
+       "at": 0.45
       },
       {
        "type": "show",
        "ids": [
         "fill"
        ],
-       "at": "ok:2.15"
+       "at": 0.5
       },
       {
        "type": "show",
        "ids": [
         "tot"
        ],
-       "at": "ok:2.7"
+       "at": 0.7
       },
       {
-       "type": "write",
-       "text": "4 × 12 = 48",
-       "size": "sm",
-       "color": "blue",
-       "at": "ok:2.8"
+       "type": "mark",
+       "target": "rfs",
+       "style": "highlight",
+       "at": 1.1
+      },
+      {
+       "type": "status",
+       "text": "1-mark source part: answer from the source",
+       "tone": "blue",
+       "at": 1.25
+      },
+      {
+       "type": "mark",
+       "target": "need",
+       "style": "underline",
+       "at": 1.4
       },
       {
        "type": "point",
@@ -645,99 +358,9 @@
        "head": "The peasant would pay Rs 48 in a year.",
        "text": "Refusing was not possible, because the peasant could not continue to cultivate the land without animals.",
        "mark": "1",
-       "at": "ok:3.3"
+       "at": 1.6
       }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "compute",
-      "prompt": "By “the hire thereof”, how much hire in one year?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "4",
-        "t": "Rs 4",
-        "say": [
-         {
-          "hi": "Ye to ek mahine ka hire hai, deed ka apna rate.",
-          "dev": "ये तो एक महीने का हायर है, डीड का अपना रेट।",
-          "en": "That is one month's hire, the deed's own rate."
-         },
-         {
-          "hi": "Question poore saal ka poochh raha hai, phir socho.",
-          "dev": "क्वेश्चन पूरे साल का पूछ रहा है, फिर सोचो।",
-          "en": "The question asks for the whole year; think again."
-         }
-        ]
-       },
-       {
-        "v": "48",
-        "t": "Rs 48",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Zabardast, thereof pakad liya!",
-          "dev": "ज़बरदस्त, देयरऑफ़ पकड़ लिया!",
-          "en": "Superb, you caught the thereof!"
-         },
-         {
-          "hi": "Thereof yaani us sab ka: do carriages aur chaar bullocks, poore set ka ek hi hire.",
-          "dev": "देयरऑफ़ यानी उस सब का, दो कैरिजेज़ और चार बुलक्स, पूरे सेट का एक ही हायर।",
-          "en": "Thereof means of all of it: two carriages and four bullocks, one hire for the whole set."
-         },
-         {
-          "hi": "To chaar rupaye mahina, barah mahine: chaar into barah, adtalis rupaye saal ke.",
-          "dev": "तो चार रुपये महीना, बारह महीने, चार इनटू बारह, अड़तालीस रुपये साल के।",
-          "en": "So four rupees a month, twelve months: four times twelve, forty-eight rupees a year."
-         },
-         {
-          "hi": "Aur box wala reason is sentence ka doosra half banta hai.",
-          "dev": "और बॉक्स वाला रीज़न इस सेंटेंस का दूसरा हाफ़ बनता है।",
-          "en": "And the reason from the box becomes the second half of this sentence."
-         }
-        ]
-       },
-       {
-        "v": "192",
-        "t": "Rs 192",
-        "say": [
-         {
-          "hi": "Tumne har bullock ka alag hire laga diya.",
-          "dev": "तुमने हर बुलक का अलग हायर लगा दिया।",
-          "en": "You charged a separate hire for each bullock."
-         },
-         {
-          "hi": "Deed ki line phir padho: the hire thereof, yaani kiska hire, phir socho.",
-          "dev": "डीड की लाइन फिर पढ़ो, द हायर देयरऑफ़, यानी किसका हायर, फिर सोचो।",
-          "en": "Read the deed's line again: the hire thereof, the hire of what; think again."
-         }
-        ]
-       },
-       {
-        "v": "288",
-        "t": "Rs 288",
-        "say": [
-         {
-          "hi": "Tumne chhe cheezon ka alag-alag hire jod diya, do carriages aur chaar bullocks.",
-          "dev": "तुमने छह चीज़ों का अलग-अलग हायर जोड़ दिया, दो कैरिजेज़ और चार बुलक्स।",
-          "en": "You added a separate hire for six things, two carriages and four bullocks."
-         },
-         {
-          "hi": "Deed me rate sirf ek baar aata hai, the hire thereof; ye thereof kis cheez ka hai, phir socho.",
-          "dev": "डीड में रेट सिर्फ़ एक बार आता है, द हायर देयरऑफ़, ये देयरऑफ़ किस चीज़ का है, फिर सोचो।",
-          "en": "The deed gives the rate just once, the hire thereof; think again about what that thereof refers to."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Thereof yaani uska; deed me isse just pehle kin cheezon ka naam aaya hai?",
-        "dev": "देयरऑफ़ यानी उसका, डीड में इससे जस्ट पहले किन चीज़ों का नाम आया है?",
-        "en": "Thereof means of that; what things does the deed name just before it?"
-       }
-      ]
-     }
+     ]
     }
    ]
   },
@@ -748,17 +371,17 @@
    "scenes": [
     {
      "id": "s05",
-     "title": "Point (I): the receipt clause",
+     "title": "(5.3) Point (I): the receipt clause",
      "say": [
       {
-       "hi": "Ab deed ki last line dekho: contend yaani claim karna.",
-       "dev": "अब डीड की लास्ट लाइन देखो, कंटेंड यानी क्लेम करना।",
-       "en": "Now look at the deed's last line: contend means to claim."
+       "hi": "(5.3) ka pehla point source se: contend yaani claim karna.",
+       "dev": "फ़ाइव पॉइंट थ्री का पहला पॉइंट सोर्स से, कंटेंड यानी क्लेम करना।",
+       "en": "(5.3)’s first point is from the source: contend means to claim."
       },
       {
-       "hi": "Neha, ek student, ne is point ke liye teen lines likhi; ab tum examiner ho, batao kaunsi line galat hai?",
-       "dev": "नेहा, एक स्टूडेंट, ने इस पॉइंट के लिए तीन लाइन्स लिखीं, अब तुम एग्ज़ामिनर हो, बताओ कौनसी लाइन ग़लत है?",
-       "en": "Neha, a student, wrote three lines for this point; now you are the examiner: which line is wrong?"
+       "hi": "Receipt moneylender likhta hai; receipt nahi, to real payment bhi deny ho sakta tha.",
+       "dev": "रिसीट मनीलेंडर लिखता है, रिसीट नहीं, तो रियल पेमेंट भी डिनाई हो सकता था।",
+       "en": "The moneylender writes the receipt; with no receipt, even a real payment could be denied."
       }
      ],
      "board": [
@@ -772,54 +395,50 @@
        "text": "Sample split: (I) 1 + (II) 1",
        "size": "sm",
        "color": "blue",
-       "at": 0
+       "at": 0.15
+      },
+      {
+       "type": "question",
+       "label": "The deed, for (5.3)",
+       "at": 0.25
       },
       {
        "type": "show",
        "ids": [
         "pay"
        ],
-       "at": 0.15
-      },
-      {
-       "type": "question",
-       "label": "The deed, for (5.3)",
-       "at": 0.3
+       "at": 0.4
       },
       {
        "type": "mark",
        "target": "rcpt",
        "style": "underline",
-       "at": 0.4
+       "at": 0.7
+      },
+      {
+       "type": "mark",
+       "target": "own",
+       "style": "underline",
+       "at": 1.1
       },
       {
        "type": "show",
        "ids": [
         "rq"
        ],
-       "at": 0.8
-      },
-      {
-       "type": "copy",
-       "who": "Neha",
-       "lines": [
-        "The moneylender wrote the receipt.",
-        "No receipt: he could not claim payment.",
-        "So this condition protected him."
-       ],
-       "at": 1.37
+       "at": 1.2
       },
       {
        "type": "show",
        "ids": [
         "den"
        ],
-       "at": "ok:1.2"
+       "at": 1.5
       },
       {
        "type": "heading",
        "text": "(5.3) From the source",
-       "at": "ok:1.4"
+       "at": 1.6
       },
       {
        "type": "point",
@@ -827,350 +446,69 @@
        "head": "The peasant had agreed not to claim",
        "text": "that the hire was paid if there was no receipt, so even a real payment could be denied.",
        "mark": "1",
-       "at": "ok:1.6"
-      }
-     ],
-     "ask": {
-      "kind": "examine",
-      "device": "be-the-examiner",
-      "prompt": "Mark each line of Neha’s point",
-      "xp": 10,
-      "lines": [
-       {
-        "ok": true,
-        "say": [
-         {
-          "hi": "Deed kehti hai your own handwriting, aur deed me you moneylender hai, phir socho.",
-          "dev": "डीड कहती है योर ओन हैंडराइटिंग, और डीड में यू मनीलेंडर है, फिर सोचो।",
-          "en": "The deed says your own handwriting, and in the deed you is the moneylender; think again."
-         }
-        ]
-       },
-       {
-        "ok": true,
-        "say": [
-         {
-          "hi": "Last line padho, I shall not contend that the hire had been paid, phir socho.",
-          "dev": "लास्ट लाइन पढ़ो, आई शैल नॉट कंटेंड दैट द हायर हैड बीन पेड, फिर सोचो।",
-          "en": "Read the last line, I shall not contend that the hire had been paid; think again."
-         }
-        ]
-       },
-       {
-        "ok": false,
-        "say": [
-         {
-          "hi": "Jo proof moneylender likhe aur wahi rakhe, wo peasant ko kaise bachayega, phir socho.",
-          "dev": "जो प्रूफ़ मनीलेंडर लिखे और वही रखे, वो पीज़ेंट को कैसे बचाएगा, फिर सोचो।",
-          "en": "How can a proof that the moneylender writes and keeps protect the peasant; think again."
-         }
-        ]
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Ekdum sahi!",
-        "dev": "एकदम सही!",
-        "en": "Exactly right!"
-       },
-       {
-        "hi": "Teesri line galat thi: receipt nahi, to peasant claim hi nahi kar sakta, yaani sach me diya paisa bhi deny ho sakta tha.",
-        "dev": "तीसरी लाइन ग़लत थी, रिसीट नहीं, तो पीज़ेंट क्लेम ही नहीं कर सकता, यानी सच में दिया पैसा भी डिनाई हो सकता था।",
-        "en": "The third line was wrong: with no receipt the peasant cannot even claim, so money really paid could still be denied."
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Har line ko deed ki last do lines se milao.",
-        "dev": "हर लाइन को डीड की लास्ट दो लाइन्स से मिलाओ।",
-        "en": "Match each line with the last two lines of the deed."
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "id": "p53m",
-   "part": "5.3",
-   "title": "(5.3) The Bombay Deccan",
-   "scenes": [
-    {
-     "id": "s05b",
-     "title": "Where the ryots rose, 1875",
-     "say": [
-      {
-       "hi": "Ye deed Bombay Deccan ki hai: Bombay se andar, Poona ki taraf.",
-       "dev": "ये डीड बॉम्बे डेक्कन की है, बॉम्बे से अंदर, पूना की तरफ़।",
-       "en": "This deed is from the Bombay Deccan: inland from Bombay, towards Poona."
-      },
-      {
-       "hi": "Attharah sau pachhattar me Poona ke Supa gaon se revolt utha: ryots ne moneylenders ke account books jalaye aur debt bonds destroy kiye.",
-       "dev": "अट्ठारह सौ पचहत्तर में पूना के सूपा गाँव से रिवोल्ट उठा, रैयतों ने मनीलेंडर्स के अकाउंट बुक्स जलाए और डेट बॉन्ड्स डिस्ट्रॉय किए।",
-       "en": "In 1875 a revolt began at Supa, a village in Poona district: ryots burnt the moneylenders' account books and destroyed debt bonds."
-      },
-      {
-       "hi": "Revolt Ahmednagar tak phaila, aur iski jaanch ke liye Deccan Riots Commission bani.",
-       "dev": "रिवोल्ट अहमदनगर तक फैला, और इसकी जाँच के लिए डेक्कन रायट्स कमीशन बनी।",
-       "en": "The revolt spread to Ahmednagar, and the Deccan Riots Commission was set up to enquire into it."
-      }
-     ],
-     "board": [
-      {
-       "type": "fig",
-       "fig": "map",
-       "at": 0
-      },
-      {
-       "type": "status",
-       "text": "The Bombay Deccan",
-       "tone": "blue",
-       "at": 0.3
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pin_bombay"
-       ],
-       "at": 0.55
-      },
-      {
-       "type": "show",
-       "ids": [
-        "lab_bombay"
-       ],
-       "at": 0.62
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pin_poona"
-       ],
-       "at": 0.82
-      },
-      {
-       "type": "show",
-       "ids": [
-        "lab_poona"
-       ],
-       "at": 0.9
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "pin_poona"
-       ],
-       "at": 1.2
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pin_supa"
-       ],
-       "at": 1.28
-      },
-      {
-       "type": "show",
-       "ids": [
-        "lab_supa"
-       ],
-       "at": 1.36
-      },
-      {
-       "type": "status",
-       "text": "1875: account books burnt, bonds destroyed",
-       "tone": "amber",
-       "at": 1.65
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pin_ahmednagar"
-       ],
-       "at": 2.12
-      },
-      {
-       "type": "show",
-       "ids": [
-        "lab_ahmednagar"
-       ],
-       "at": 2.2
-      },
-      {
-       "type": "status",
-       "text": "Enquiry: the Deccan Riots Commission",
-       "tone": "blue",
-       "at": 2.7
+       "at": 1.75
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "p53b",
-   "part": "5.3",
-   "title": "(5.3) The ryots’ complaint",
-   "scenes": [
+    },
     {
      "id": "s06",
-     "title": "Point (II): from the chapter",
+     "title": "(5.3) Point (II): from the chapter",
      "say": [
       {
-       "hi": "Ab doosra point, aur ye box me nahi milega: box me ryots ki ek bhi complaint nahi hai.",
-       "dev": "अब दूसरा पॉइंट, और ये बॉक्स में नहीं मिलेगा, बॉक्स में रैयतों की एक भी कंप्लेंट नहीं है।",
-       "en": "Now the second point, and you won't find it in the box: the box has not a single complaint of the ryots."
-      },
-      {
-       "hi": "Yaad hai, Deccan Riots Commission ke paas ryots ki petitions thi; to kaunsi complaint is condition ko hathiyaar banati hai?",
-       "dev": "याद है, डेक्कन रायट्स कमीशन के पास रैयतों की पिटिशन्स थीं, तो कौनसी कंप्लेंट इस कंडीशन को हथियार बनाती है?",
-       "en": "Remember, the Deccan Riots Commission had the ryots' petitions; so which complaint turns this condition into a weapon?"
+       "hi": "Doosra point chapter se: tumhara prediction, moneylenders receipts dene se refuse karte the.",
+       "dev": "दूसरा पॉइंट चैप्टर से, तुम्हारा प्रेडिक्शन, मनीलेंडर्स रिसीट्स देने से रिफ़्यूज़ करते थे।",
+       "en": "The second point comes from the chapter: your prediction, moneylenders refused to give receipts."
       }
      ],
      "board": [
-      {
-       "type": "fig",
-       "fig": "rcpt",
-       "at": 0
-      },
-      {
-       "type": "show",
-       "ids": [
-        "pay",
-        "rq",
-        "den"
-       ],
-       "at": 0
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "rq"
-       ],
-       "at": 0.55
-      },
       {
        "type": "heading",
        "text": "(5.3) From the chapter",
-       "at": 1.0
+       "at": 0.2
       },
       {
-       "type": "swap",
-       "hide": [
-        "rq"
+       "type": "pulse",
+       "ids": [
+        "den"
        ],
-       "show": [
-        "ref"
-       ],
-       "at": "ans"
+       "at": 0.45
       },
       {
        "type": "show",
        "ids": [
-        "again"
+        "ref"
        ],
-       "at": "ok:1.4"
-      },
+       "at": 0.7
+      }
+     ]
+    },
+    {
+     "id": "s08",
+     "title": "(5.3) Point (II): pay again",
+     "say": [
+      {
+       "hi": "To hire dobara maanga ja sakta tha, aur deed court se enforce ho sakti thi.",
+       "dev": "तो हायर दोबारा माँगा जा सकता था, और डीड कोर्ट से एनफ़ोर्स हो सकती थी।",
+       "en": "So the hire could be demanded again, and the deed enforced through the court."
+      }
+     ],
+     "board": [
       {
        "type": "point",
        "n": "(II)",
        "head": "Ryots complained that moneylenders",
        "text": "refused to give receipts. The peasant could thus be asked to pay again, and such deeds could be enforced through the court.",
        "mark": "1",
-       "at": "ok:1.6"
+       "at": 0.2
       },
       {
        "type": "show",
        "ids": [
         "court"
        ],
-       "at": "ok:2.4"
+       "at": 0.75
       }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "next-step",
-      "prompt": "Which complaint fits the receipt condition?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "rcpt",
-        "t": "Moneylenders refused to give receipts",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Kamaal!",
-          "dev": "कमाल!",
-          "en": "Excellent!"
-         },
-         {
-          "hi": "Receipt di hi nahi, to payment hua hi nahi maana jaata, aur peasant se dobara maanga ja sakta tha.",
-          "dev": "रिसीट दी ही नहीं, तो पेमेंट हुआ ही नहीं माना जाता, और पीज़ेंट से दोबारा माँगा जा सकता था।",
-          "en": "If no receipt was given, the payment counted as never made, and the peasant could be asked to pay again."
-         },
-         {
-          "hi": "Aur chapter batata hai, box nahi: aisi deeds court ke through enforce ho sakti thi.",
-          "dev": "और चैप्टर बताता है, बॉक्स नहीं, ऐसी डीड्स कोर्ट के थ्रू एनफ़ोर्स हो सकती थीं।",
-          "en": "And the chapter, not the box, tells us: such deeds could be enforced through the court."
-         }
-        ]
-       },
-       {
-        "v": "bond",
-        "t": "They forced a new bond every three years",
-        "say": [
-         {
-          "hi": "Ye complaint sach hai, chapter me hai.",
-          "dev": "ये कंप्लेंट सच है, चैप्टर में है।",
-          "en": "This complaint is true; it is in the chapter."
-         },
-         {
-          "hi": "Par isme receipt ki baat kahan hai, phir socho.",
-          "dev": "पर इसमें रिसीट की बात कहाँ है, फिर सोचो।",
-          "en": "But there is nothing about a receipt in it; think again."
-         }
-        ]
-       },
-       {
-        "v": "int",
-        "t": "Over Rs 2,000 interest on a loan of Rs 100",
-        "say": [
-         {
-          "hi": "Ye bhi chapter ki sachchi complaint hai, interest ke baare me.",
-          "dev": "ये भी चैप्टर की सच्ची कंप्लेंट है, इंटरेस्ट के बारे में।",
-          "en": "This too is a true complaint from the chapter, about interest."
-         },
-         {
-          "hi": "Par hamari condition receipt ki hai, phir socho.",
-          "dev": "पर हमारी कंडीशन रिसीट की है, फिर सोचो।",
-          "en": "But our condition is about the receipt; think again."
-         }
-        ]
-       },
-       {
-        "v": "again",
-        "t": "He agreed not to claim payment without a receipt",
-        "say": [
-         {
-          "hi": "Ye to deed ki apni line hai, yaani point (I) dobara.",
-          "dev": "ये तो डीड की अपनी लाइन है, यानी पॉइंट वन दोबारा।",
-          "en": "That is the deed's own line, so point (I) again."
-         },
-         {
-          "hi": "Question ryots ki complaint maangta hai, jo chapter me hai, phir socho.",
-          "dev": "क्वेश्चन रैयतों की कंप्लेंट माँगता है, जो चैप्टर में है, फिर सोचो।",
-          "en": "The question asks for the ryots' complaint, which is in the chapter; think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Point (I) box se aa chuka; ab chapter ki wo complaint dhundho jo isi condition ko peasant ke khilaaf kar de.",
-        "dev": "पॉइंट वन बॉक्स से आ चुका, अब चैप्टर की वो कंप्लेंट ढूँढो जो इसी कंडीशन को पीज़ेंट के ख़िलाफ़ कर दे।",
-        "en": "Point (I) has come from the box; now find the chapter's complaint that turns this very condition against the peasant."
-       }
-      ]
-     }
+     ]
     }
    ]
   }
@@ -1188,7 +526,7 @@
   [
    "deed",
    "A signed legal paper that records an agreement.",
-   "The peasant signed one in November 1873; it could be enforced through the court."
+   "The peasant signed one in November 1873."
   ],
   [
    "contend",
@@ -1204,32 +542,17 @@
  "end": {
   "title": "Sold, then hired back",
   "card": "No receipt, no proof of payment.",
-  "card_at": 1.5,
+  "answer": true,
   "say": [
    {
-    "hi": "Aaj bhi fees dete ho to receipt maangte ho: likha hua proof hi payment ko payment banata hai.",
-    "dev": "आज भी फ़ीस देते हो तो रिसीट माँगते हो, लिखा हुआ प्रूफ़ ही पेमेंट को पेमेंट बनाता है।",
-    "en": "Even today you ask for a receipt when you pay fees: written proof is what makes a payment count."
-   },
-   {
-    "hi": "Is peasant ke liye wo proof moneylender ke haath me tha.",
-    "dev": "इस पीज़ेंट के लिए वो प्रूफ़ मनीलेंडर के हाथ में था।",
-    "en": "For this peasant, that proof was in the moneylender's hands."
-   },
-   {
-    "hi": "Yaad rakho: ek mark ke parts source ke apne words se likho.",
-    "dev": "याद रखो, एक मार्क के पार्ट्स सोर्स के अपने वर्ड्स से लिखो।",
-    "en": "Remember: write the one-mark parts in the source's own words."
-   },
-   {
-    "hi": "Aur do mark ke part me ek point source se, ek chapter se.",
-    "dev": "और दो मार्क के पार्ट में एक पॉइंट सोर्स से, एक चैप्टर से।",
-    "en": "And in the two-mark part, one point from the source and one from the chapter."
+    "hi": "Exam tip: two-mark part me ek point chapter se zaroor do.",
+    "dev": "एग्ज़ाम टिप, टू-मार्क पार्ट में एक पॉइंट चैप्टर से ज़रूर दो।",
+    "en": "Exam tip: in a two-mark part, always give one point from the chapter."
    }
   ],
   "remember_at": [
-   2.4,
-   3.4
+   0.15,
+   0.6
   ]
  }
 }

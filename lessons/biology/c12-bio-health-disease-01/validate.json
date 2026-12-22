@@ -1,26 +1,37 @@
 {
  "lesson": "c12-bio-health-disease-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 2.0,
+  "row": 2,
+  "max_s": 120,
+  "voice_s": 71,
+  "voice_est_s": 69,
+  "recorded": 17,
+  "clips": 17,
+  "asks": 2,
+  "asks_allowed": [
+   2,
+   2
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 29,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [],
  "asks": [
   [
    "s02",
-   "estimate"
-  ],
-  [
-   "s04",
    "pick"
   ],
   [
-   "s05",
-   "lightning"
-  ],
-  [
-   "s07",
-   "mcq"
+   "s04",
+   "examine"
   ]
  ],
- "pattern": "T A:estimate T A:pick A:lightning T A:mcq",
- "speech_minutes": 3.8,
- "clips": 21
+ "pattern": "T A:pick T A:examine T",
+ "speech_minutes": 1.9,
+ "clips": 17
 }

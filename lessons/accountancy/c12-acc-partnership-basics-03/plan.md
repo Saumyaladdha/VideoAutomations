@@ -239,3 +239,37 @@ Inside the 520 s limit with about 100 s to spare. Where the writer must hold the
 - **Ask 6 has three tiles, not four.** Four tiles of an 8-character amount (`5,98,300`) do not fit at 390 × 844: the last digit breaks onto a second line. Four mcq options of the same amounts stack one under another and the fourth is cut off at every size. The player can show three amount tiles side by side, so `6,95,300` (the ₹ 1,00,000 loan itself added to capital) was dropped; the loan trap is still caught by `5,98,300` (loan interest added). Order now: `5,98,300` · `6,01,900` · **`5,95,300` ✓** (right answer 3rd). A wider tile, or a two-row tile grid, would let the fourth option back in.
 - **Students' cards hold about 18 characters a line.** Riya's and Mohit's lines are split into four short lines each (same words as the plan) so that no line wraps inside the card.
 - **A question card taller than the board cannot keep its last line in view (round 1).** When the layout changes, `ensure(…, relax)` in `pipeline/player/engine.js` sends a question card taller than the board back to its top. That undoes the `peek()` that a `mark` on the card's last sentence makes. At 360 × 640 and 1280 × 720 the highlighted "Prepare … Capital Accounts" sentence never came into view, and at 390 × 844 it stayed under Sir's bar. Workaround in this lesson: a short navy line under the card at s02 3.6 (`Asked: Appropriation A/c, Capital A/cs`). It is a normal block, so the view scrolls to it, and the highlighted sentence sits just above it at every size. Player fix: in `ensure()`, when the newest block is a tall question card that has just been marked, keep the last marked piece in view, as `peek()` does (this is close to KNOWN-ISSUES item 17).
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers' report on this lesson (Accountancy Q3): "word fumble", "not going back"; and on all of them: too long, too many easy questions. The lesson was cut to the 6-mark budget and its asks re-judged by the outsider test.
+
+| | before | now | budget |
+|---|---|---|---|
+| Voice on the main path | 466 s | 212 s by words (VOICE03) | 300 s |
+| Asks | 8: mcq, two, mcq, tiles, mcq, sort, cell, tiles | 5: mcq, tiles, mcq, sort, cell | 4 or 5 |
+| First ask | 32 s | 18 s by words | 20 s |
+| Longest talk | 84 s | 39 s by words | 45 s |
+
+**What was cut and why**
+- "Guess first" (mcq) and "Riya or Mohit" (two): warm-ups before any teaching, no mark.
+- The closing-balance tiles ask: arithmetic on numbers already on the board.
+- Long praise lines: now a word and the reason; one nudge per wrong answer.
+- Pictures: the firm scene with three people, a house and a money bag is now `firm`, a plain diagram (the firm, three partner boxes with their capitals, the loan). `charge` has a box "Profit given" in place of the money bag. `ladder` is redrawn: the tag of the answer sits inside its own bar (it used to sit between two bars, where the highlight touched it), the fourth row has a measure line in place of an empty outline box that the four pieces were drawn over, and its three labels are 6 px apart at 360 wide. All three come from the new `fig_plain.py`; `fig_story.py` is marked partly superseded.
+
+**The asks, by the outsider test (R7)**
+1. s02, mcq: interest on Aarav's loan. Needs the chapter: the deed is silent, so the Act's 6% p.a. applies, for the 6 months from 1st October. Nil, ₹ 6,000 (a full year) and ₹ 4,000 (the deed's 8% for capital) are the real mistakes.
+2. s05, tiles: the average period of drawings made at the end of every month (5 and a half; 6 and a half is the beginning, 6 the middle, 12 the whole year). Sir no longer says "the first at the end of April, the last on 31st March" before the ask.
+3. s07, mcq: Kabir's commission. Before this change the options were three profits with their labels ("after loan interest"); now they are the three amounts (₹ 16,150, ₹ 16,000, ₹ 9,625), each computed from a real mistake about the base. Needs the chapter: the profit "as shown by the Profit and Loss Account" is after charges and before appropriations.
+4. s09, sort: five items to Dr., Cr. or "Not in this A/c" of the Appropriation Account. Before this change Sir said the rule and it stood on the board ("Dr.: what the partners get out of profit"), so three cards could be placed by reading. The rule is now said after the answer, as the rows are written (s10).
+5. s12, cell: Aarav's interest on drawings in the Partners' Capital Accounts. Before this change the ask was Kabir's commission, straight after Sir had put Zoya's salary on the credit side: the answer followed by copying the pattern. Now Sir writes the whole credit side, and the ask is the one debit students misplace: every row on the board is a credit, so copying the pattern gives the wrong side.
+
+**Prompts now say what to do:** "Choose the interest on Aarav's loan for this year", "Tap the average period of Aarav's drawings, in months", "Choose Kabir's commission for the year", "Put each item on its side of the Appropriation A/c", "Tap the cell for Aarav's interest on drawings, ₹ 3,300".
+
+**Warnings left (advisory)**
+- C8: 46 lines on the copy for 6 marks. The teachers' model answer is four working notes and two accounts; every revealed account row counts as a line. Nothing here is outside that answer.
+- "The right answer ₹ 16,000 may already be visible before the s07 ask": Zoya's interest on capital (Working Note 2) happens to be ₹ 16,000 too. It is in another section and has nothing to do with the commission.
+- compare.py: sort in 2 of the chapter's 3 lessons (see lesson 01).
+
+**Screens.** In s13 the two balance lines are written only after the account's last reveal: a reveal brings the whole account back into view and would hide lines written under it (this was the one failing test of the first reshape).

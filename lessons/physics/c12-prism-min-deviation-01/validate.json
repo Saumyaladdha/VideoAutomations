@@ -1,10 +1,40 @@
 {
  "lesson": "c12-prism-min-deviation-01",
+ "rules": 1,
+ "rules2": {
+  "marks": 2.0,
+  "row": 2,
+  "max_s": 120,
+  "voice_s": 252,
+  "voice_est_s": 214,
+  "recorded": 23,
+  "clips": 23,
+  "asks": 4,
+  "asks_allowed": [
+   2,
+   2
+  ],
+  "first_ask_s": 92,
+  "longest_talk_s": 92,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
   "lesson: no \"pattern\": name the question pattern (pipeline/rules/formats.md)",
   "scene s05: about 15 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
-  "scene s07: about 13 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+  "scene s07: about 13 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "rules 2: lesson: C6 the main path is 252 s (214 s by its words) of voice for 2 marks; the limit is 120 s (R6). Cut about 132 s",
+  "rules 2: lesson: C6 4 asks for 2 marks; the table allows 2 (R6): s04 sort, s05 mcq, s06 tiles, s07 aim",
+  "rules 2: scene s04: C6 the first ask comes after 92 s (84 s by its words) of Sir talking; the limit is 20 s (R7). Shorten the intro and the scenes before it, or move an ask forward",
+  "rules 2: intro → s04: C11 Sir talks for 92 s (84 s by its words) without an ask; the limit is 45 s (R7)",
+  "rules 2: s07_ok → end: C11 Sir talks for 60 s (48 s by its words) without an ask; the limit is 45 s (R7)",
+  "rules 2: praise: C11 the line after a right answer is one word of praise and the reason, at most 15 words / 6 s (R8). Too long (4): s04_ok 26 words, 12.4 s; s05_ok 18 words, 11.2 s; s06_ok 16 words, 8.4 s; s07_ok 38 words, 19.0 s. Move the working it writes into the next scene",
+  "rules 2: nudges: C11 a wrong-answer nudge is at most 18 words / 7 s (R8). Too long (3): s04_w3 24 words, 9.8 s; s05_w0 19 words, 9.3 s; s05_w2 25 words, 10.8 s",
+  "rules 2: sentences: C11 a spoken sentence has at most 16 words (R8). Too long (15), as clip[sentence] words: s01[2] 18, s03[1] 20, s03[3] 23, s04[2] 19, s04_hint[0] 17, s04_w3[0] 17, s05[0] 20, s05[1] 19, s05[2] 25, s05_ok[1] 17, s07[2] 18, s07[3] 18, s07_ok[1] 26, s07_hint[0] 17, end[2] 20",
+  "rules 2: end: C11 the end is 22 s (19 s by its words) (49 words); the limit is 10 s, about 26 words: the one trap to remember (R8)",
+  "rules 2: the lesson: C8 21 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)",
+  "rules 2: end: C8 the end card must show the complete model answer in points: set \"end\": {\"answer\": true} (R10; schema.md). Note: the player does not draw it yet (schema.md, \"Proposed for the player\")"
  ],
  "asks": [
   [

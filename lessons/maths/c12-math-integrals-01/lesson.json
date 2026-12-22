@@ -1,5 +1,6 @@
 {
  "id": "c12-math-integrals-01",
+ "rules": 2,
  "class": 12,
  "subject": "Mathematics",
  "chapter": "Integrals",
@@ -13,7 +14,7 @@
  },
  "style": {
   "hook": "examiner",
-  "opening": "wrong-answer-first",
+  "opening": "predict-first",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
   "ending": "recap-trap"
@@ -33,113 +34,33 @@
  },
  "intro": [
   {
-   "hi": "Yahan examiner sirf ek letter padhta hai: sahi letter par 1 mark, galat par zero.",
-   "dev": "यहाँ एग्ज़ामिनर सिर्फ़ एक लेटर पढ़ता है, सही लेटर पर वन मार्क, ग़लत पर ज़ीरो।",
-   "en": "Here the examiner reads just one letter: 1 mark for the right letter, zero for a wrong one."
+   "hi": "Ek letter, ek mark: Assertion ko khud test karo.",
+   "dev": "एक लेटर, एक मार्क: असर्शन को ख़ुद टेस्ट करो।",
+   "en": "One letter, one mark: test the Assertion yourself."
   }
  ],
  "figures": {
-  "desk": "<svg viewBox=\"0 0 400 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riya&#39;s exam desk: the question paper with the claim that the integral equals 3, her wristwatch with one minute left, and the answer sheet with bubbles A to D\"><defs><linearGradient id=\"desk-wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FBEFCB\"/><stop offset=\"0.55\" stop-color=\"#F5E1AE\"/><stop offset=\"1\" stop-color=\"#EBCD90\"/></linearGradient><radialGradient id=\"desk-dial\" cx=\"0.4\" cy=\"0.35\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"1\" stop-color=\"#DDEFF0\"/></radialGradient><linearGradient id=\"desk-strap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#3DB5B5\"/><stop offset=\"0.5\" stop-color=\"#0E8C8C\"/><stop offset=\"1\" stop-color=\"#0A6B6B\"/></linearGradient><linearGradient id=\"desk-pencil\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#FBD966\"/><stop offset=\"0.5\" stop-color=\"#F2B822\"/><stop offset=\"1\" stop-color=\"#D99A06\"/></linearGradient></defs><g data-p=\"desk\" data-on><rect class=\"ln thin s7\" style=\"fill:url(#desk-wood)\" x=\"3\" y=\"3\" width=\"394\" height=\"98\" rx=\"14\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 12.5Q53.9 9.1 97.8 12.5Q144.3 15.8 190.8 12.5Q233.8 9.1 276.7 12.5Q322.9 15.8 369 12.5Q379.5 9.1 390 12.5\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 25.4Q51.4 21.5 92.7 25.4Q138.5 29.2 184.2 25.4Q216.2 21.5 248.2 25.4Q286.4 29.2 324.6 25.4Q357.3 21.5 390 25.4\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 39.2Q40.2 36.2 70.5 39.2Q104.3 42.1 138 39.2Q172.9 36.2 207.8 39.2Q253.9 42.1 299.9 39.2Q343.3 36.2 386.7 39.2Q388.3 42.1 390 39.2\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 53.7Q50.8 51.8 91.6 53.7Q123.8 55.5 156 53.7Q186.1 51.8 216.1 53.7Q261.4 55.5 306.6 53.7Q340.3 51.8 373.9 53.7Q382 55.5 390 53.7\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 67.9Q45.1 64.2 80.1 67.9Q127 71.6 173.8 67.9Q213.2 64.2 252.7 67.9Q294.5 71.6 336.4 67.9Q363.2 64.2 390 67.9\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 81.3Q56.9 78 103.8 81.3Q149.5 84.5 195.1 81.3Q230.3 78 265.6 81.3Q301.9 84.5 338.2 81.3Q364.1 78 390 81.3\"/><path fill=\"none\" stroke=\"#C0902F\" stroke-opacity=\".42\" stroke-width=\"1.1\" stroke-linecap=\"round\" d=\"M10 91.6Q45.3 89.9 80.5 91.6Q121.1 93.2 161.7 91.6Q191.7 89.9 221.8 91.6Q263.6 93.2 305.5 91.6Q341.4 89.9 377.3 91.6Q383.7 93.2 390 91.6\"/><ellipse cx=\"318\" cy=\"36\" rx=\"3\" ry=\"1.3\" fill=\"none\" stroke=\"#C99A3A\" stroke-opacity=\".38\" stroke-width=\"1\"/><ellipse cx=\"318\" cy=\"36\" rx=\"7\" ry=\"2.9\" fill=\"none\" stroke=\"#C99A3A\" stroke-opacity=\".38\" stroke-width=\"1\"/><ellipse cx=\"318\" cy=\"36\" rx=\"11.5\" ry=\"4.8\" fill=\"none\" stroke=\"#C99A3A\" stroke-opacity=\".38\" stroke-width=\"1\"/><path fill=\"none\" stroke=\"#A8740A\" stroke-opacity=\".3\" stroke-width=\"3\" stroke-linecap=\"round\" d=\"M16 98.5H384\"/><path fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".65\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M16 6H384\"/><g transform=\"rotate(-6 238 50)\" class=\"dep\"><rect x=\"234\" y=\"12\" width=\"8\" height=\"7\" rx=\"2.2\" fill=\"#F29BB2\" stroke=\"#1B2A4E\" stroke-width=\"1.2\"/><rect x=\"234\" y=\"18\" width=\"8\" height=\"5.5\" fill=\"#C3CBD6\" stroke=\"#1B2A4E\" stroke-width=\"1.2\"/><path d=\"M234 23.5H242V76L238 88L234 76Z\" fill=\"url(#desk-pencil)\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M234 76Q236 73.5 238 76Q240 73.5 242 76L238 88Z\" fill=\"#F4D9B4\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M236.5 83.5H239.5L238 88Z\" fill=\"#1B2A4E\"/><path d=\"M236.7 26V73\" fill=\"none\" stroke=\"#FFF3B8\" stroke-opacity=\".8\" stroke-width=\"1.3\"/></g></g><g data-p=\"paper\"><g transform=\"rotate(-3 78 52)\"><path class=\"ln thin dep\" style=\"fill:#fff\" d=\"M17 13H139Q144 13 144 18V78L131 91H17Q12 91 12 86V18Q12 13 17 13Z\"/><path class=\"ln thin\" style=\"fill:#D9E0EA\" d=\"M144 78L131 91V81Q131 78 134 78Z\"/><path fill=\"none\" stroke=\"#8A94A6\" stroke-width=\"1.8\" stroke-linecap=\"round\" d=\"M19 19.5l7 -2.5\"/><path fill=\"none\" stroke=\"#C9D3E0\" stroke-width=\"1.2\" d=\"M30 37H126\"/><text class=\"lb sm\" x=\"80\" y=\"31\" text-anchor=\"middle\">Q · 1 mark</text><text class=\"lb\" x=\"34\" y=\"77\" text-anchor=\"middle\" style=\"font-size:34px\">∫</text><text class=\"lb sm\" x=\"46\" y=\"52\" text-anchor=\"start\">8</text><text class=\"lb sm\" x=\"42\" y=\"87\" text-anchor=\"start\">2</text><text class=\"lb\" x=\"94\" y=\"64\" text-anchor=\"middle\">(…) dx</text><text class=\"lb t4\" x=\"92\" y=\"84\" text-anchor=\"middle\">= 3 ?</text></g></g><g data-p=\"clock\"><g class=\"dep\"><path class=\"ln thin\" style=\"fill:url(#desk-strap)\" d=\"M179 20L181 7.5Q181 5 183.5 5H196.5Q199 5 199 7.5L201 20Z\"/><path class=\"ln thin\" style=\"fill:url(#desk-strap)\" d=\"M179 54L181 73Q181 75.5 183.5 75.5H196.5Q199 75.5 199 73L201 54Z\"/><rect x=\"184\" y=\"7.5\" width=\"12\" height=\"4.5\" rx=\"1.5\" fill=\"#E3E8EF\" stroke=\"#1B2A4E\" stroke-width=\"1.1\"/><circle cx=\"190\" cy=\"64.5\" r=\"1.3\" fill=\"#1B2A4E\" fill-opacity=\".65\"/><circle cx=\"190\" cy=\"70\" r=\"1.3\" fill=\"#1B2A4E\" fill-opacity=\".65\"/><rect x=\"211.5\" y=\"33.5\" width=\"5\" height=\"7\" rx=\"1.6\" fill=\"#C3CBD6\" stroke=\"#1B2A4E\" stroke-width=\"1.2\"/><circle class=\"ln s6\" style=\"fill:url(#desk-dial);stroke-width:3.4\" cx=\"190\" cy=\"37\" r=\"22\"/></g><circle fill=\"none\" stroke=\"#9FC9C9\" stroke-width=\"1\" cx=\"190\" cy=\"37\" r=\"19.4\"/><path class=\"ln thin\" d=\"M190 23L190 18\"/><path class=\"ln thin\" d=\"M198 23.1L199.5 20.5\"/><path class=\"ln thin\" d=\"M203.9 29L206.5 27.5\"/><path class=\"ln thin\" d=\"M204 37L209 37\"/><path class=\"ln thin\" d=\"M203.9 45L206.5 46.5\"/><path class=\"ln thin\" d=\"M198 50.9L199.5 53.5\"/><path class=\"ln thin\" d=\"M190 51L190 56\"/><path class=\"ln thin\" d=\"M182 50.9L180.5 53.5\"/><path class=\"ln thin\" d=\"M176.1 45L173.5 46.5\"/><path class=\"ln thin\" d=\"M176 37L171 37\"/><path class=\"ln thin\" d=\"M176.1 29L173.5 27.5\"/><path class=\"ln thin\" d=\"M182 23.1L180.5 20.5\"/><path style=\"fill:#C8384E\" fill-opacity=\".8\" d=\"M190 37L188.1 19.1A18 18 0 0 1 190 19Z\"/><path class=\"ln\" d=\"M190 37L194.9 28.3\"/><path class=\"ln\" style=\"stroke-width:2.2\" d=\"M190 37L188.4 21.6\"/><circle class=\"t6\" cx=\"190\" cy=\"37\" r=\"2.8\"/><path fill=\"none\" stroke=\"#fff\" stroke-opacity=\".9\" stroke-width=\"2.4\" stroke-linecap=\"round\" d=\"M175.6 31.2A15.5 15.5 0 0 1 180.9 24.5\"/><rect x=\"151\" y=\"80.5\" width=\"78\" height=\"16.5\" rx=\"8\" fill=\"#fff\" fill-opacity=\".85\"/><text class=\"lb sm t6\" x=\"190\" y=\"93.5\" text-anchor=\"middle\">1 min left</text></g><g data-p=\"omr\"><g transform=\"rotate(2 322 52)\"><path class=\"ln thin dep\" style=\"fill:#fff\" d=\"M256 12H387Q392 12 392 17V81L381 92H256Q251 92 251 87V17Q251 12 256 12Z\"/><path class=\"ln thin\" style=\"fill:#D9E0EA\" d=\"M392 81L381 92V84Q381 81 384 81Z\"/><rect x=\"257\" y=\"19\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"28.4\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"37.8\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"47.2\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"56.6\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"66\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"75.4\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><rect x=\"257\" y=\"84.8\" width=\"6\" height=\"3.6\" fill=\"#1B2A4E\"/><path fill=\"none\" stroke=\"#7A4FB0\" stroke-opacity=\".35\" stroke-width=\"1.2\" d=\"M270 33H386M270 66H386\"/><text class=\"lb sm t5\" x=\"328\" y=\"28\" text-anchor=\"middle\">Answer</text><circle class=\"ln thin s5 f5\" cx=\"290\" cy=\"49.5\" r=\"10.5\"/><circle fill=\"#fff\" cx=\"290\" cy=\"49.5\" r=\"8\"/><text class=\"lb sm t5\" x=\"290\" y=\"55\" text-anchor=\"middle\">A</text><circle class=\"ln thin s5 f5\" cx=\"315\" cy=\"49.5\" r=\"10.5\"/><circle fill=\"#fff\" cx=\"315\" cy=\"49.5\" r=\"8\"/><text class=\"lb sm t5\" x=\"315\" y=\"55\" text-anchor=\"middle\">B</text><circle class=\"ln thin s5 f5\" cx=\"340\" cy=\"49.5\" r=\"10.5\"/><circle fill=\"#fff\" cx=\"340\" cy=\"49.5\" r=\"8\"/><text class=\"lb sm t5\" x=\"340\" y=\"55\" text-anchor=\"middle\">C</text><circle class=\"ln thin s5 f5\" cx=\"365\" cy=\"49.5\" r=\"10.5\"/><circle fill=\"#fff\" cx=\"365\" cy=\"49.5\" r=\"8\"/><text class=\"lb sm t5\" x=\"365\" y=\"55\" text-anchor=\"middle\">D</text><text class=\"lb sm t5\" x=\"326\" y=\"82\" text-anchor=\"middle\">1 letter = 1 mark</text></g></g></svg>",
-  "mirror": "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A wooden scale from 2 to 8 with two pins: x and its mirror 10 minus x about 5, where a mirror stands. Below, the common denominator, which the numerators of (1) and (2) fill exactly, so they add up to 1\"><defs><linearGradient id=\"mirror-wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FBEBC0\"/><stop offset=\"0.6\" stop-color=\"#F3DDA4\"/><stop offset=\"1\" stop-color=\"#E6C783\"/></linearGradient><linearGradient id=\"mirror-glass\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#A9D6EE\"/><stop offset=\"0.45\" stop-color=\"#EEF8FD\"/><stop offset=\"0.7\" stop-color=\"#CDE8F6\"/><stop offset=\"1\" stop-color=\"#9CCBE6\"/></linearGradient><radialGradient id=\"mirror-b1\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#8CC2EC\"/><stop offset=\"0.6\" stop-color=\"#1F6FB2\"/><stop offset=\"1\" stop-color=\"#17568C\"/></radialGradient><radialGradient id=\"mirror-b2\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#FFC773\"/><stop offset=\"0.6\" stop-color=\"#D97706\"/><stop offset=\"1\" stop-color=\"#A85B04\"/></radialGradient><linearGradient id=\"mirror-g3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EAF8F0\"/><stop offset=\"1\" stop-color=\"#C9EAD7\"/></linearGradient><linearGradient id=\"mirror-g5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F4EEFB\"/><stop offset=\"1\" stop-color=\"#DCCDF1\"/></linearGradient><linearGradient id=\"mirror-tray\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E9EDF3\"/><stop offset=\"0.35\" stop-color=\"#F8FAFC\"/><stop offset=\"1\" stop-color=\"#FFFFFF\"/></linearGradient></defs><g data-p=\"nl\"><rect class=\"ln thin dep\" style=\"fill:url(#mirror-wood)\" x=\"22\" y=\"48\" width=\"356\" height=\"36\" rx=\"5\"/><path fill=\"none\" stroke=\"#C99A3A\" stroke-opacity=\".28\" stroke-width=\"1\" d=\"M30 65Q146.66666666666669 67.5 226.66666666666666 65T370 65\"/><path fill=\"none\" stroke=\"#C99A3A\" stroke-opacity=\".28\" stroke-width=\"1\" d=\"M30 75Q146.66666666666669 73 226.66666666666666 75T370 75\"/><path fill=\"none\" stroke=\"#A8740A\" stroke-opacity=\".3\" stroke-width=\"2.4\" stroke-linecap=\"round\" d=\"M26 82.4H374\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M45.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M50.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M56 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M61.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"1.2\" d=\"M66.7 48.8v7\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M72 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M77.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M82.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M88 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M98.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M104 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M109.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M114.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"1.2\" d=\"M120 48.8v7\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M125.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M130.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M136 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M141.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M152 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M157.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M162.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M168 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"1.2\" d=\"M173.3 48.8v7\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M178.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M184 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M189.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M194.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M205.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M210.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M216 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M221.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"1.2\" d=\"M226.7 48.8v7\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M232 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M237.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M242.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M248 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M258.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M264 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M269.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M274.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"1.2\" d=\"M280 48.8v7\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M285.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M290.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M296 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M301.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M312 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M317.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M322.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M328 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"1.2\" d=\"M333.3 48.8v7\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M338.7 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M344 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M349.3 48.8v4\"/><path stroke=\"#1B2A4E\" stroke-opacity=\".55\" stroke-width=\"0.8\" d=\"M354.7 48.8v4\"/><path class=\"ln thin\" d=\"M40 48V59\"/><text class=\"lb\" x=\"40\" y=\"77\" text-anchor=\"middle\">2</text><path class=\"ln thin\" d=\"M93.3 48V59\"/><text class=\"lb\" x=\"93.3\" y=\"77\" text-anchor=\"middle\">3</text><path class=\"ln thin\" d=\"M146.7 48V59\"/><text class=\"lb\" x=\"146.7\" y=\"77\" text-anchor=\"middle\">4</text><path class=\"ln thin\" d=\"M200 48V59\"/><text class=\"lb\" x=\"200\" y=\"77\" text-anchor=\"middle\">5</text><path class=\"ln thin\" d=\"M253.3 48V59\"/><text class=\"lb\" x=\"253.3\" y=\"77\" text-anchor=\"middle\">6</text><path class=\"ln thin\" d=\"M306.7 48V59\"/><text class=\"lb\" x=\"306.7\" y=\"77\" text-anchor=\"middle\">7</text><path class=\"ln thin\" d=\"M360 48V59\"/><text class=\"lb\" x=\"360\" y=\"77\" text-anchor=\"middle\">8</text><path class=\"ln\" d=\"M24 48H376\"/></g><g data-p=\"ab\"><text class=\"lb b\" x=\"40\" y=\"106\" text-anchor=\"middle\">a = 2</text><text class=\"lb b\" x=\"360\" y=\"106\" text-anchor=\"middle\">b = 8</text><text class=\"lb t7\" x=\"200\" y=\"106\" text-anchor=\"middle\">a + b = 10</text></g><g data-p=\"mid\"><ellipse cx=\"204\" cy=\"49\" rx=\"9\" ry=\"2\" fill=\"#1B2A4E\" fill-opacity=\".16\"/><path class=\"ln thin s7 dep\" style=\"fill:url(#mirror-glass)\" stroke-linejoin=\"round\" d=\"M195.5 48V13L204.5 5V40Z\"/><path fill=\"none\" stroke=\"#fff\" stroke-opacity=\".9\" stroke-width=\"1.5\" stroke-linecap=\"round\" d=\"M198 21L202 15M198 31L202 25\"/><path class=\"ln dash s7\" d=\"M200 48V59\"/></g><g data-p=\"x\"><path fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" d=\"M93.3 48V39\"/><ellipse cx=\"95.8\" cy=\"49.2\" rx=\"5\" ry=\"1.6\" fill=\"#1B2A4E\" fill-opacity=\".18\"/><circle cx=\"93.3\" cy=\"34\" r=\"7\" fill=\"url(#mirror-b1)\" stroke=\"#1F6FB2\" stroke-width=\"1.6\"/><ellipse cx=\"90.9\" cy=\"31.4\" rx=\"2.2\" ry=\"1.5\" fill=\"#fff\" fill-opacity=\".85\"/><text class=\"lb t1 mth\" x=\"76.3\" y=\"39\" text-anchor=\"middle\">x</text></g><g data-p=\"mx\"><path fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" d=\"M306.7 48V39\"/><ellipse cx=\"309.2\" cy=\"49.2\" rx=\"5\" ry=\"1.6\" fill=\"#1B2A4E\" fill-opacity=\".18\"/><circle cx=\"306.7\" cy=\"34\" r=\"7\" fill=\"url(#mirror-b2)\" stroke=\"#D97706\" stroke-width=\"1.6\"/><ellipse cx=\"304.3\" cy=\"31.4\" rx=\"2.2\" ry=\"1.5\" fill=\"#fff\" fill-opacity=\".85\"/><text class=\"lb t2\" x=\"319.7\" y=\"39\" text-anchor=\"start\">10 − x</text><path class=\"ln s2 dash\" fill=\"none\" d=\"M99.3 26Q200 -14 299.7 26\"/><path class=\"t2\" d=\"M301.2 27l-12.5 -8l3.5 11.5Z\"/></g><g data-p=\"den\"><rect class=\"ln thin dash\" style=\"fill:url(#mirror-tray)\" x=\"30\" y=\"120\" width=\"300\" height=\"40\" rx=\"6\"/><text class=\"lb\" x=\"180\" y=\"147\" text-anchor=\"middle\">same denominator: √x + √(10−x)</text></g><g data-p=\"j1\"><rect class=\"ln thin s3 dep\" style=\"fill:url(#mirror-g3)\" x=\"30\" y=\"120\" width=\"181.3\" height=\"40\" rx=\"6\"/><path fill=\"none\" stroke=\"#fff\" stroke-opacity=\".9\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M37 124.5H204.3\"/><path fill=\"none\" stroke=\"#1E8C5A\" stroke-opacity=\".28\" stroke-width=\"2.6\" stroke-linecap=\"round\" d=\"M37 156.6H204.3\"/><text class=\"lb t3\" x=\"120.7\" y=\"147\" text-anchor=\"middle\">√(10−x)</text></g><g data-p=\"j2\"><rect class=\"ln thin s5 dep\" style=\"fill:url(#mirror-g5)\" x=\"211.3\" y=\"120\" width=\"118.7\" height=\"40\" rx=\"6\"/><path fill=\"none\" stroke=\"#fff\" stroke-opacity=\".9\" stroke-width=\"2\" stroke-linecap=\"round\" d=\"M218.3 124.5H323\"/><path fill=\"none\" stroke=\"#7A4FB0\" stroke-opacity=\".28\" stroke-width=\"2.6\" stroke-linecap=\"round\" d=\"M218.3 156.6H323\"/><text class=\"lb t5\" x=\"270.7\" y=\"147\" text-anchor=\"middle\">√x</text></g><text class=\"lb g\" x=\"340\" y=\"148\" text-anchor=\"start\" data-p=\"one\">= 1</text></svg>",
-  "verdict": "<svg viewBox=\"0 0 400 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pin board with two notes: the Assertion, I = 3, stamped true; the Reason, the a+b−x rule, stamped true; a thread from R to A with the tag R gives A; and the answer strip with bubble A filled: Answer (A)\"><defs><linearGradient id=\"verdict-frame\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#D8A868\"/><stop offset=\"1\" stop-color=\"#B98244\"/></linearGradient><linearGradient id=\"verdict-cork\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F6E8CC\"/><stop offset=\"1\" stop-color=\"#ECD7AE\"/></linearGradient><linearGradient id=\"verdict-n6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EAF9F8\"/><stop offset=\"1\" stop-color=\"#C5E9E7\"/></linearGradient><linearGradient id=\"verdict-n7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFF8DF\"/><stop offset=\"1\" stop-color=\"#F5E2A6\"/></linearGradient><radialGradient id=\"verdict-p6\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#7ED3D3\"/><stop offset=\"0.6\" stop-color=\"#0E8C8C\"/><stop offset=\"1\" stop-color=\"#075A5A\"/></radialGradient><radialGradient id=\"verdict-p7\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#F3CF6A\"/><stop offset=\"0.6\" stop-color=\"#B8860B\"/><stop offset=\"1\" stop-color=\"#7A5905\"/></radialGradient><radialGradient id=\"verdict-a8\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#E58CC8\"/><stop offset=\"0.7\" stop-color=\"#C2459A\"/><stop offset=\"1\" stop-color=\"#98307A\"/></radialGradient></defs><g data-p=\"board\" data-on><rect x=\"2\" y=\"2\" width=\"396\" height=\"146\" rx=\"10\" fill=\"url(#verdict-frame)\" stroke=\"#8B5E2B\" stroke-width=\"1.6\"/><path fill=\"none\" stroke=\"#fff\" stroke-opacity=\".4\" stroke-width=\"1.4\" stroke-linecap=\"round\" d=\"M12 4.6H388\"/><rect x=\"8\" y=\"8\" width=\"384\" height=\"134\" rx=\"5\" fill=\"url(#verdict-cork)\" stroke=\"#9C7240\" stroke-width=\"1.2\"/><circle cx=\"182.1\" cy=\"82.7\" r=\"1.4\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"181.9\" cy=\"120.4\" r=\"0.8\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"190.9\" cy=\"89.6\" r=\"0.8\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"126.1\" cy=\"22.6\" r=\"1.3\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"250.6\" cy=\"87.2\" r=\"1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"257.9\" cy=\"89.8\" r=\"0.7\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"324.7\" cy=\"19.1\" r=\"0.6\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"237.5\" cy=\"110.6\" r=\"0.9\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"328.8\" cy=\"77.4\" r=\"1.2\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"13.7\" cy=\"21.9\" r=\"1.2\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"387.1\" cy=\"138.4\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"107.5\" cy=\"108\" r=\"1.1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"38.4\" cy=\"109.1\" r=\"1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"157.3\" cy=\"133.6\" r=\"1.4\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"92.3\" cy=\"129.7\" r=\"0.6\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"380.6\" cy=\"61.9\" r=\"0.7\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"86.6\" cy=\"97.4\" r=\"0.9\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"137.1\" cy=\"134.4\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"62.6\" cy=\"101.5\" r=\"0.6\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"311.7\" cy=\"33.7\" r=\"1.1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"203.3\" cy=\"137.1\" r=\"1.3\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"254\" cy=\"25.9\" r=\"1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"12.2\" cy=\"121.6\" r=\"1.5\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"126.4\" cy=\"124.3\" r=\"0.8\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"386.4\" cy=\"88.1\" r=\"1.1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"384\" cy=\"38.3\" r=\"0.8\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"135.7\" cy=\"48.9\" r=\"0.7\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"90.5\" cy=\"92.5\" r=\"0.6\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"151.8\" cy=\"69\" r=\"1.5\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"325\" cy=\"28.4\" r=\"0.9\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"70\" cy=\"127.3\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"284.7\" cy=\"31.3\" r=\"1.2\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"85.9\" cy=\"132.6\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"41.5\" cy=\"17.1\" r=\"0.7\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"374\" cy=\"41.5\" r=\"1.2\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"170.2\" cy=\"126.8\" r=\"1\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"78\" cy=\"103.2\" r=\"0.7\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"192.2\" cy=\"94.6\" r=\"1.2\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"117.4\" cy=\"128.4\" r=\"0.8\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"38\" cy=\"63.7\" r=\"0.8\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"78.3\" cy=\"58.2\" r=\"1.1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"46.7\" cy=\"28.7\" r=\"1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"259\" cy=\"99.5\" r=\"1.1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"233.8\" cy=\"129.2\" r=\"1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"275.6\" cy=\"134.2\" r=\"0.6\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"40.1\" cy=\"19.6\" r=\"0.9\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"387.8\" cy=\"20.6\" r=\"1.1\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"28.7\" cy=\"130.8\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"310.3\" cy=\"128.1\" r=\"0.9\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"190\" cy=\"20.9\" r=\"1.4\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"336.7\" cy=\"84.3\" r=\"1.2\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"154.6\" cy=\"12.6\" r=\"0.7\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"252.4\" cy=\"138.1\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"136.1\" cy=\"130.6\" r=\"1.2\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"177.6\" cy=\"118.3\" r=\"0.7\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"23.2\" cy=\"88\" r=\"1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"372\" cy=\"25.4\" r=\"1.3\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"358.1\" cy=\"43.7\" r=\"0.6\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"65.9\" cy=\"89.3\" r=\"1.1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"260.2\" cy=\"67.6\" r=\"1.4\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"164.2\" cy=\"43.1\" r=\"1.2\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"343\" cy=\"60.2\" r=\"1.1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"90.9\" cy=\"28.2\" r=\"0.9\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"279.4\" cy=\"132.6\" r=\"0.8\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"54.4\" cy=\"71.3\" r=\"1.4\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"155.8\" cy=\"77.6\" r=\"1.2\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"327.5\" cy=\"136.7\" r=\"1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"323.6\" cy=\"46.6\" r=\"1.1\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"278.4\" cy=\"84\" r=\"0.9\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"19.2\" cy=\"28.4\" r=\"1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"301.2\" cy=\"45.1\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"382\" cy=\"25.8\" r=\"0.7\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"258.3\" cy=\"114.3\" r=\"1.5\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"86.5\" cy=\"116.5\" r=\"0.8\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"16\" cy=\"71.4\" r=\"1.2\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"97.1\" cy=\"110.7\" r=\"1.1\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"200.2\" cy=\"138.6\" r=\"0.7\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"352.7\" cy=\"22.2\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"157.9\" cy=\"68.7\" r=\"0.8\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"153.7\" cy=\"83.8\" r=\"1.4\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"186.4\" cy=\"94.4\" r=\"0.8\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"337.7\" cy=\"113.2\" r=\"1.4\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"92.2\" cy=\"126.2\" r=\"1.5\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"213.9\" cy=\"112.2\" r=\"0.9\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"333.8\" cy=\"55.6\" r=\"0.7\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"140.6\" cy=\"64.9\" r=\"0.8\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"94.1\" cy=\"122\" r=\"1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"77\" cy=\"53.9\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"188.9\" cy=\"139\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"327.8\" cy=\"99.2\" r=\"1.5\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"229.7\" cy=\"99.2\" r=\"1.3\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"210\" cy=\"48.1\" r=\"1.3\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"73.8\" cy=\"76.8\" r=\"1.4\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"129.2\" cy=\"59.8\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"90.3\" cy=\"119.9\" r=\"1.5\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"114.6\" cy=\"74.7\" r=\"1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"201.2\" cy=\"88.5\" r=\"0.6\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"206\" cy=\"62.3\" r=\"1.3\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"57.8\" cy=\"22.9\" r=\"0.8\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"184.6\" cy=\"128.9\" r=\"1.3\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"113.2\" cy=\"71.6\" r=\"0.7\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"350.7\" cy=\"130.8\" r=\"1.4\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"131.3\" cy=\"35.5\" r=\"1.2\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"60.7\" cy=\"110.7\" r=\"0.6\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"70.5\" cy=\"12.5\" r=\"0.9\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"145.6\" cy=\"90.3\" r=\"0.7\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"230.9\" cy=\"120\" r=\"1.2\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"86.3\" cy=\"78.9\" r=\"1\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"250\" cy=\"116.6\" r=\"1.2\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"88.8\" cy=\"91.8\" r=\"1.2\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"93.3\" cy=\"80.5\" r=\"1.1\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"99.5\" cy=\"105.8\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"130.8\" cy=\"51.3\" r=\"1.4\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"304.6\" cy=\"35.9\" r=\"0.7\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"61.8\" cy=\"22.3\" r=\"0.9\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"324.9\" cy=\"65\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"87.4\" cy=\"91.4\" r=\"1.3\" fill=\"#B88E52\" fill-opacity=\".62\"/><circle cx=\"87.6\" cy=\"98.3\" r=\"1.4\" fill=\"#C9A46A\" fill-opacity=\".62\"/><circle cx=\"55.4\" cy=\"75.7\" r=\"1.3\" fill=\"#FFFFFF\" fill-opacity=\".62\"/><circle cx=\"387.5\" cy=\"117.6\" r=\"1.3\" fill=\"#C9A46A\" fill-opacity=\".62\"/></g><g data-p=\"ca\"><g transform=\"rotate(-2 98 19)\"><path class=\"ln thin s6 dep\" style=\"fill:url(#verdict-n6)\" d=\"M18 14H178Q182 14 182 18V74L170 86H18Q14 86 14 82V18Q14 14 18 14Z\"/><path class=\"ln thin s6\" style=\"fill:#D9E0EA\" d=\"M182 74L170 86V77Q170 74 173 74Z\"/><text class=\"lb sm t6\" x=\"98\" y=\"41\" text-anchor=\"middle\">Assertion (A)</text><text class=\"lb t6\" x=\"60\" y=\"71\" text-anchor=\"middle\">I = 3</text><ellipse cx=\"100\" cy=\"22.5\" rx=\"5\" ry=\"2\" fill=\"#1B2A4E\" fill-opacity=\".22\"/><circle cx=\"98\" cy=\"19\" r=\"5.2\" fill=\"url(#verdict-p6)\" stroke=\"#1B2A4E\" stroke-width=\"1\"/><ellipse cx=\"96.3\" cy=\"17.2\" rx=\"1.7\" ry=\"1.2\" fill=\"#fff\" fill-opacity=\".9\"/></g></g><g data-p=\"ta\"><g transform=\"rotate(-7 136 65)\"><rect x=\"103\" y=\"52\" width=\"66\" height=\"26\" rx=\"6\" fill=\"#E3F4EA\" fill-opacity=\".85\" stroke=\"#14833F\" stroke-width=\"2\"/><rect x=\"106\" y=\"55\" width=\"60\" height=\"20\" rx=\"4\" fill=\"none\" stroke=\"#14833F\" stroke-opacity=\".45\" stroke-width=\"1\"/><text class=\"lb g\" x=\"136\" y=\"71\" text-anchor=\"middle\">✓ true</text></g></g><g data-p=\"cr\"><g transform=\"rotate(2 294 19)\"><path class=\"ln thin s7 dep\" style=\"fill:url(#verdict-n7)\" d=\"M204 14H384Q388 14 388 18V74L376 86H204Q200 86 200 82V18Q200 14 204 14Z\"/><path class=\"ln thin s7\" style=\"fill:#D9E0EA\" d=\"M388 74L376 86V77Q376 74 379 74Z\"/><text class=\"lb sm t7\" x=\"294\" y=\"41\" text-anchor=\"middle\">Reason (R)</text><text class=\"lb t7\" x=\"252\" y=\"71\" text-anchor=\"middle\">a+b−x rule</text><ellipse cx=\"296\" cy=\"22.5\" rx=\"5\" ry=\"2\" fill=\"#1B2A4E\" fill-opacity=\".22\"/><circle cx=\"294\" cy=\"19\" r=\"5.2\" fill=\"url(#verdict-p7)\" stroke=\"#1B2A4E\" stroke-width=\"1\"/><ellipse cx=\"292.3\" cy=\"17.2\" rx=\"1.7\" ry=\"1.2\" fill=\"#fff\" fill-opacity=\".9\"/></g></g><g data-p=\"tr\"><g transform=\"rotate(-7 343 66)\"><rect x=\"310\" y=\"53\" width=\"66\" height=\"26\" rx=\"6\" fill=\"#E3F4EA\" fill-opacity=\".85\" stroke=\"#14833F\" stroke-width=\"2\"/><rect x=\"313\" y=\"56\" width=\"60\" height=\"20\" rx=\"4\" fill=\"none\" stroke=\"#14833F\" stroke-opacity=\".45\" stroke-width=\"1\"/><text class=\"lb g\" x=\"343\" y=\"72\" text-anchor=\"middle\">✓ true</text></g></g><g data-p=\"link\"><path class=\"ln s8\" fill=\"none\" d=\"M262 90Q190 128 124 97\"/><path class=\"t8\" d=\"M117 93.5l15 .5l-7.5 11Z\"/><path fill=\"none\" stroke=\"#C2459A\" stroke-width=\"1.4\" d=\"M191 110V118\"/><path class=\"ln thin s8 dep\" style=\"fill:#fff\" d=\"M158 117H224Q230 117 230 123V136Q230 142 224 142H158Q152 142 152 136V123Q152 117 158 117Z\"/><text class=\"lb t8\" x=\"191\" y=\"136\" text-anchor=\"middle\">R gives A</text></g><g data-p=\"ans\"><rect class=\"ln thin dep\" style=\"fill:#fff\" x=\"242\" y=\"108\" width=\"150\" height=\"34\" rx=\"6\"/><text class=\"lb sm\" x=\"249\" y=\"130.5\" text-anchor=\"start\">Answer</text><circle cx=\"314\" cy=\"125\" r=\"11.5\" fill=\"url(#verdict-a8)\" stroke=\"#C2459A\" stroke-width=\"1.6\"/><text class=\"lb\" x=\"314\" y=\"131\" text-anchor=\"middle\" style=\"fill:#fff\">A</text><circle class=\"ln thin\" style=\"fill:#fff;stroke-opacity:.5\" cx=\"337\" cy=\"125\" r=\"8.5\"/><text class=\"lb sm\" x=\"337\" y=\"130\" text-anchor=\"middle\" style=\"fill-opacity:.5\">B</text><circle class=\"ln thin\" style=\"fill:#fff;stroke-opacity:.5\" cx=\"358\" cy=\"125\" r=\"8.5\"/><text class=\"lb sm\" x=\"358\" y=\"130\" text-anchor=\"middle\" style=\"fill-opacity:.5\">C</text><circle class=\"ln thin\" style=\"fill:#fff;stroke-opacity:.5\" cx=\"379\" cy=\"125\" r=\"8.5\"/><text class=\"lb sm\" x=\"379\" y=\"130\" text-anchor=\"middle\" style=\"fill-opacity:.5\">D</text></g></svg>"
+  "mirror": "<svg viewBox=\"0 0 400 128\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The number line from 2 to 8, the limits of the integral. A point x and the point 10 minus x, with an arrow from x to 10 minus x across the middle of the line at 5\"><g data-p=\"nl\"><path class=\"ln\" d=\"M30 66H370\"/><path class=\"ln thin\" d=\"M44 61V71\"/><text class=\"lb\" x=\"44\" y=\"90\" text-anchor=\"middle\">2</text><path class=\"ln thin\" d=\"M96 61V71\"/><text class=\"lb\" x=\"96\" y=\"90\" text-anchor=\"middle\">3</text><path class=\"ln thin\" d=\"M148 61V71\"/><text class=\"lb\" x=\"148\" y=\"90\" text-anchor=\"middle\">4</text><path class=\"ln thin\" d=\"M200 61V71\"/><text class=\"lb\" x=\"200\" y=\"90\" text-anchor=\"middle\">5</text><path class=\"ln thin\" d=\"M252 61V71\"/><text class=\"lb\" x=\"252\" y=\"90\" text-anchor=\"middle\">6</text><path class=\"ln thin\" d=\"M304 61V71\"/><text class=\"lb\" x=\"304\" y=\"90\" text-anchor=\"middle\">7</text><path class=\"ln thin\" d=\"M356 61V71\"/><text class=\"lb\" x=\"356\" y=\"90\" text-anchor=\"middle\">8</text></g><g data-p=\"x\"><circle class=\"t1\" cx=\"96\" cy=\"66\" r=\"5\"/><text class=\"lb t1 mth\" x=\"96\" y=\"53\" text-anchor=\"middle\">x</text></g><g data-p=\"ab\"><text class=\"lb b\" x=\"44\" y=\"116\" text-anchor=\"middle\">a = 2</text><text class=\"lb t7\" x=\"200\" y=\"116\" text-anchor=\"middle\">a + b = 10</text><text class=\"lb b\" x=\"356\" y=\"116\" text-anchor=\"middle\">b = 8</text></g><g data-p=\"mid\"><path class=\"ln dash s7\" d=\"M200 10V59\"/></g><g data-p=\"mx\"><circle class=\"t2\" cx=\"304\" cy=\"66\" r=\"5\"/><text class=\"lb t2\" x=\"304\" y=\"53\" text-anchor=\"middle\">10 − x</text><path class=\"ln thin s2 dash\" d=\"M99 34Q200 0 301 34\"/><path class=\"ln thin s2\" d=\"M291 32.5L301 34L296.5 24.5\"/></g></svg>",
+  "verdict": "<svg viewBox=\"0 0 400 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The judgment: Assertion (A), I = 3, true; Reason (R), x becomes a+b−x, true; the Reason explains the Assertion; Answer (A)\"><g data-p=\"ca\"><text class=\"lb sm t6\" x=\"96\" y=\"24\" text-anchor=\"middle\">Assertion (A)</text><text class=\"lb t6\" x=\"96\" y=\"52\" text-anchor=\"middle\">I = 3</text></g><g data-p=\"ta\"><text class=\"lb g\" x=\"96\" y=\"86\" text-anchor=\"middle\">✓ true</text></g><g data-p=\"cr\"><text class=\"lb sm t7\" x=\"304\" y=\"24\" text-anchor=\"middle\">Reason (R)</text><text class=\"lb t7\" x=\"304\" y=\"52\" text-anchor=\"middle\">x → a+b−x</text></g><g data-p=\"tr\"><text class=\"lb g\" x=\"304\" y=\"86\" text-anchor=\"middle\">✓ true</text></g><g data-p=\"link\"><path class=\"ln thin s8\" d=\"M244 54H138\"/><path class=\"ln thin s8\" d=\"M147 49L138 54L147 59\"/><text class=\"lb sm t8\" x=\"200\" y=\"40\" text-anchor=\"middle\">explains</text></g><g data-p=\"ans\"><text class=\"lb t8\" x=\"200\" y=\"86\" text-anchor=\"middle\">Answer : (A)</text></g></svg>"
  },
  "sections": [
   {
-   "id": "read",
-   "title": "Riya's last minute",
+   "id": "test",
+   "title": "Test the claim",
    "scenes": [
     {
      "id": "s01",
      "title": "The claim",
      "say": [
       {
-       "hi": "Riya, ek student, ke exam paper me ye one-mark Assertion hai: ye integral, 2 se 8 tak, 3 hai.",
-       "dev": "रिया, एक स्टूडेंट, के एग्ज़ाम पेपर में ये वन-मार्क असर्शन है, ये इंटीग्रल, टू से एट तक, थ्री है।",
-       "en": "A student, Riya, has this one-mark Assertion in the exam paper: this integral, from 2 to 8, is 3."
+       "hi": "Assertion: ye integral, 2 se 8 tak, 3 hai.",
+       "dev": "असर्शन: ये इंटीग्रल, टू से एट तक, थ्री है।",
+       "en": "The Assertion: this integral, from 2 to 8, is 3."
       },
       {
-       "hi": "Reason ek shortcut deta hai: x ko a plus b minus x banao.",
-       "dev": "रीज़न एक शॉर्टकट देता है, एक्स को, ए प्लस बी माइनस एक्स बनाओ।",
-       "en": "The Reason offers a shortcut: turn x into a+b−x."
-      }
-     ],
-     "board": [
-      {
-       "at": 0,
-       "type": "fig",
-       "fig": "desk"
-      },
-      {
-       "at": 0.05,
-       "type": "show",
-       "ids": [
-        "clock"
-       ]
-      },
-      {
-       "at": 0.3,
-       "type": "question",
-       "label": "Competency-based question",
-       "sub": "1 mark"
-      },
-      {
-       "at": 0.45,
-       "type": "show",
-       "ids": [
-        "paper"
-       ]
-      },
-      {
-       "at": 0.75,
-       "type": "mark",
-       "target": "lim",
-       "style": "highlight"
-      },
-      {
-       "at": 0.92,
-       "type": "mark",
-       "target": "val",
-       "style": "highlight"
-      },
-      {
-       "at": 1.3,
-       "type": "show",
-       "ids": [
-        "omr"
-       ]
-      },
-      {
-       "at": 1.7,
-       "type": "mark",
-       "target": "prop",
-       "style": "highlight"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "test",
-   "title": "Riya or Aman?",
-   "scenes": [
-    {
-     "id": "s02",
-     "title": "Replace x",
-     "say": [
-      {
-       "hi": "Is integral ko I bolo, ise equation 1 maan lo.",
-       "dev": "इस इंटीग्रल को आई बोलो, इसे इक्वेशन वन मान लो।",
-       "en": "Call this integral I, and take it as equation (1)."
-      },
-      {
-       "hi": "Ab x ko kya banaye?",
-       "dev": "अब एक्स को क्या बनाएँ?",
-       "en": "Now what should x become?"
-      },
-      {
-       "hi": "Riya aur ek classmate, Aman, alag-alag likhte hain: kaun sahi hai?",
-       "dev": "रिया और एक क्लासमेट, अमन, अलग-अलग लिखते हैं, कौन सही है?",
-       "en": "Riya and a classmate, Aman, write different things: who is right?"
+       "hi": "Ise I bolo, equation 1.",
+       "dev": "इसे आई बोलो, इक्वेशन वन।",
+       "en": "Call it I, equation (1)."
       }
      ],
      "board": [
@@ -149,131 +70,158 @@
        "fig": "mirror"
       },
       {
-       "at": 0.05,
-       "type": "write",
-       "text": "Assertion (A) :",
-       "color": "blue"
+       "at": 0,
+       "type": "question",
+       "label": "Competency-based question",
+       "sub": "1 mark"
       },
       {
-       "at": 0.25,
+       "at": 0.15,
        "type": "show",
        "ids": [
         "nl"
        ]
       },
       {
-       "at": 0.4,
+       "at": 0.55,
+       "type": "mark",
+       "target": "lim",
+       "style": "highlight"
+      },
+      {
+       "at": 0.85,
+       "type": "mark",
+       "target": "val",
+       "style": "highlight"
+      },
+      {
+       "at": 1.1,
+       "type": "write",
+       "text": "Assertion (A) :",
+       "color": "blue",
+       "answer": true
+      },
+      {
+       "at": 1.4,
        "type": "write",
        "id": "e1",
        "text": "Let I = ∫_{2}^{8} {√{10−x}/√{x}+√{10−x}} dx …(1)",
-       "color": "blue"
+       "color": "blue",
+       "answer": true
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Apply the property",
+     "say": [
+      {
+       "hi": "Reason ki property x ko a plus b minus x banati hai.",
+       "dev": "रीज़न की प्रॉपर्टी, एक्स को, ए प्लस बी माइनस एक्स बनाती है।",
+       "en": "The property in the Reason turns x into a+b−x."
       },
       {
-       "at": 1.0,
+       "hi": "I par lagao: numerator, root 10 minus x, kya banega?",
+       "dev": "आई पर लगाओ: न्यूमरेटर, रूट टेन माइनस एक्स, क्या बनेगा?",
+       "en": "Apply it to I: what does the numerator, root 10 minus x, become?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.4,
+       "type": "mark",
+       "target": "prop",
+       "style": "highlight"
+      },
+      {
+       "at": 0.5,
        "type": "show",
        "ids": [
         "x"
        ]
       },
       {
-       "at": 1.3,
-       "type": "students",
-       "students": [
-        {
-         "name": "Riya",
-         "lines": [
-          "b = 8, so",
-          "x → 8−x"
-         ]
-        },
-        {
-         "name": "Aman",
-         "lines": [
-          "a+b = 10, so",
-          "x → 10−x"
-         ]
-        }
-       ]
+       "at": 0.7,
+       "type": "write",
+       "size": "sm",
+       "text": "(by (R) : x is replaced by a+b−x)",
+       "color": "blue"
       },
       {
        "at": "ans",
        "type": "show",
        "ids": [
-        "ab"
-       ]
-      },
-      {
-       "at": "ans",
-       "type": "show",
-       "ids": [
-        "mid"
-       ]
-      },
-      {
-       "at": "ans",
-       "type": "show",
-       "ids": [
+        "ab",
+        "mid",
         "mx"
        ]
       },
       {
        "at": "ans",
        "type": "write",
-       "text": "I = ∫_{2}^{8} {√{10−(10−x)}/√{10−x}+√{10−(10−x)}} dx",
+       "size": "sm",
+       "text": "(limits : a = 2, b = 8)",
+       "color": "blue"
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "size": "sm",
+       "text": "(x → a+b−x = 2+8−x = 10−x)",
        "color": "blue"
       }
      ],
      "ask": {
-      "kind": "two",
-      "device": "compare-answers",
-      "prompt": "Who changed x correctly?",
+      "kind": "tiles",
+      "device": "next-step",
+      "prompt": "Replace x by a+b−x: tap what √(10−x) becomes (one of 3)",
       "xp": 10,
       "options": [
        {
-        "v": "riya",
-        "t": "Riya",
+        "v": "b",
+        "t": "√{2+x}",
         "say": [
          {
-          "hi": "Limits 2 se 8 hain, sirf 8 nahi; property me a plus b aata hai, phir socho.",
-          "dev": "लिमिट्स टू से एट हैं, सिर्फ़ एट नहीं, प्रॉपर्टी में ए प्लस बी आता है, फिर सोचो।",
-          "en": "The limits are 2 to 8, not just 8; the property uses a+b; think again."
+          "hi": "Ye x ko 8 minus x bana raha hai; property me a bhi hai, phir socho.",
+          "dev": "ये एक्स को, एट माइनस एक्स बना रहा है; प्रॉपर्टी में ए भी है, फिर सोचो।",
+          "en": "This turns x into 8 minus x; the property has a in it too; think again."
          }
         ]
        },
        {
-        "v": "aman",
-        "t": "Aman",
+        "v": "same",
+        "t": "√{10−x}",
+        "say": [
+         {
+          "hi": "x badla hi nahi: pehle x ko a plus b minus x banao, phir socho.",
+          "dev": "एक्स बदला ही नहीं: पहले एक्स को, ए प्लस बी माइनस एक्स बनाओ, फिर सोचो।",
+          "en": "x has not changed at all: first turn x into a+b−x; think again."
+         }
+        ]
+       },
+       {
+        "v": "ab",
+        "t": "√{x}",
         "ok": true,
         "say": [
          {
-          "hi": "Aman sahi hai!",
-          "dev": "अमन सही है!",
-          "en": "Aman is right!"
+          "hi": "Sahi!",
+          "dev": "सही!",
+          "en": "Right!"
          },
          {
-          "hi": "a plus b, 2 plus 8, 10 hai, isliye x ko 10 minus x banao.",
-          "dev": "ए प्लस बी, टू प्लस एट, टेन है, इसलिए एक्स को टेन माइनस एक्स बनाओ।",
-          "en": "Since a + b = 2 + 8 = 10, turn x into 10−x."
-         }
-        ]
-       },
-       {
-        "v": "both",
-        "t": "Both",
-        "say": [
-         {
-          "hi": "Dono ne x ko alag-alag badla hai, dono sahi nahi ho sakte, phir socho.",
-          "dev": "दोनों ने एक्स को अलग-अलग बदला है, दोनों सही नहीं हो सकते, फिर सोचो।",
-          "en": "They changed x in two different ways, so both cannot be right; think again."
+          "hi": "a plus b, yaani 2 plus 8, 10 hai.",
+          "dev": "ए प्लस बी, यानी टू प्लस एट, टेन है।",
+          "en": "a plus b, that is 2 plus 8, is 10."
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Reason ki property dobara dekho: usme x ko kya banaya hai?",
-        "dev": "रीज़न की प्रॉपर्टी दोबारा देखो, उसमें एक्स को क्या बनाया है?",
-        "en": "Look at the Reason's property again: what does it turn x into?"
+        "hi": "Limits dekho: a aur b kya hain, a plus b kitna?",
+        "dev": "लिमिट्स देखो: ए और बी क्या हैं, ए प्लस बी कितना?",
+        "en": "Look at the limits: what are a and b, and what is a plus b?"
        }
       ]
      }
@@ -283,38 +231,59 @@
      "title": "Equation (2)",
      "say": [
       {
-       "hi": "Ab simplify karte hain: 10 minus, 10 minus x, wapas x hai; ye equation 2.",
-       "dev": "अब सिंप्लिफ़ाई करते हैं, टेन माइनस, टेन माइनस एक्स, वापस एक्स है, ये इक्वेशन टू।",
-       "en": "Now let's simplify: 10 − (10 − x) is x again; this is equation (2)."
+       "hi": "To x ko 10 minus x se replace karo.",
+       "dev": "तो एक्स को, टेन माइनस एक्स से रिप्लेस करो।",
+       "en": "So replace x by 10 − x."
       },
       {
-       "hi": "Bracket me reason likho: wahi Reason wali property.",
-       "dev": "ब्रैकेट में रीज़न लिखो, वही रीज़न वाली प्रॉपर्टी।",
-       "en": "In brackets, write the reason: the very property given in the Reason."
+       "hi": "10 minus, 10 minus x: bracket khola to wapas x.",
+       "dev": "टेन माइनस, टेन माइनस एक्स: ब्रैकेट खोला तो वापस एक्स।",
+       "en": "10 minus (10 minus x): open the bracket and it is x again."
+      },
+      {
+       "hi": "Ye equation 2 hai, aur bracket me reason: wahi property.",
+       "dev": "ये इक्वेशन टू है, और ब्रैकेट में रीज़न: वही प्रॉपर्टी।",
+       "en": "This is equation (2), and in brackets the reason: the same property."
       }
      ],
      "board": [
       {
-       "at": 0.3,
+       "at": 0.45,
+       "type": "write",
+       "text": "I = ∫_{2}^{8} {√{10−(10−x)}/√{10−x}+√{10−(10−x)}} dx",
+       "color": "blue",
+       "answer": true
+      },
+      {
+       "at": 1.1,
        "type": "pulse",
        "ids": [
         "x"
        ]
       },
       {
-       "at": 0.5,
+       "at": 1.45,
+       "type": "write",
+       "size": "sm",
+       "text": "(10−(10−x) = 10−10+x = x)",
+       "color": "blue"
+      },
+      {
+       "at": 2.15,
        "type": "write",
        "id": "e2",
        "indent": 1,
        "text": "= ∫_{2}^{8} {√{x}/√{10−x}+√{x}} dx …(2)",
-       "color": "blue"
+       "color": "blue",
+       "answer": true
       },
       {
-       "at": 1.4,
+       "at": 2.65,
        "type": "write",
        "size": "sm",
        "text": "(∵ ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx)",
-       "color": "blue"
+       "color": "blue",
+       "answer": true
       }
      ]
     },
@@ -323,19 +292,19 @@
      "title": "Add (1) and (2)",
      "say": [
       {
-       "hi": "Ab equation 1 aur 2 add karo.",
-       "dev": "अब इक्वेशन वन और टू ऐड करो।",
-       "en": "So now add equations (1) and (2)."
+       "hi": "Ab equation 1 aur 2 add karo: denominator same hai.",
+       "dev": "अब इक्वेशन वन और टू ऐड करो: डिनॉमिनेटर सेम है।",
+       "en": "Now add equations (1) and (2): the denominator is the same."
       },
       {
-       "hi": "Dono ka denominator same hai, root x plus root 10 minus x.",
-       "dev": "दोनों का डिनॉमिनेटर सेम है, रूट एक्स प्लस रूट टेन माइनस एक्स।",
-       "en": "Both have the same denominator, √x + √(10−x)."
+       "hi": "Numerators ka sum bhi wahi hai, to fraction 1 ban gaya.",
+       "dev": "न्यूमरेटर्स का सम भी वही है, तो फ़्रैक्शन वन बन गया।",
+       "en": "The numerators add up to the same thing, so the fraction becomes 1."
       },
       {
-       "hi": "Ab batao, dono fractions milkar kya bante hain?",
-       "dev": "अब बताओ, दोनों फ़्रैक्शन्स मिलकर क्या बनते हैं?",
-       "en": "Now tell me, what do the two fractions add up to?"
+       "hi": "Ab 2 se 8 tak 1 ka integral nikalo, I nikalo, phir option chuno.",
+       "dev": "अब टू से एट तक, वन का इंटीग्रल निकालो, आई निकालो, फिर ऑप्शन चुनो।",
+       "en": "Now find the integral of 1 from 2 to 8, find I, then pick the option."
       }
      ],
      "board": [
@@ -343,142 +312,84 @@
        "at": 0.3,
        "type": "write",
        "text": "Adding (1) and (2),",
-       "color": "blue"
+       "color": "blue",
+       "answer": true
+      },
+      {
+       "at": 0.75,
+       "type": "write",
+       "text": "2I = ∫_{2}^{8} {√{10−x}+√{x}/√{x}+√{10−x}} dx",
+       "color": "blue",
+       "answer": true
       },
       {
        "at": 1.4,
-       "type": "show",
-       "ids": [
-        "den"
-       ]
+       "type": "write",
+       "size": "sm",
+       "text": "(numerator = denominator : fraction = 1)",
+       "color": "blue"
       },
       {
-       "at": "ans",
-       "type": "swap",
-       "hide": [
-        "den"
-       ],
-       "show": [
-        "j1",
-        "j2",
-        "one"
-       ]
+       "at": 1.75,
+       "type": "write",
+       "text": "2I = ∫_{2}^{8} 1 dx",
+       "color": "blue",
+       "answer": true
       },
       {
        "at": "ans",
        "type": "write",
-       "text": "2I = ∫_{2}^{8} 1 dx",
+       "size": "sm",
+       "text": "(∵ ∫_{2}^{8} 1 dx = [x]_{2}^{8})",
        "color": "blue"
-      }
-     ],
-     "ask": {
-      "kind": "tiles",
-      "device": "compute",
-      "prompt": "(1) + (2): the two fractions add up to ?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "half",
-        "t": "½",
-        "say": [
-         {
-          "hi": "Denominator same ho to sirf numerators add hote hain, phir socho.",
-          "dev": "डिनॉमिनेटर सेम हो तो सिर्फ़ न्यूमरेटर्स ऐड होते हैं, फिर सोचो।",
-          "en": "When the denominator is the same, only the numerators are added; think again."
-         }
-        ]
-       },
-       {
-        "v": "one",
-        "t": "1",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Bilkul!",
-          "dev": "बिल्कुल!",
-          "en": "Exactly!"
-         },
-         {
-          "hi": "Numerators add karo to wahi denominator ban jaata hai, isliye 1.",
-          "dev": "न्यूमरेटर्स ऐड करो तो वही डिनॉमिनेटर बन जाता है, इसलिए वन।",
-          "en": "Add the numerators and you get that same denominator, so the sum is 1."
-         }
-        ]
-       },
-       {
-        "v": "two",
-        "t": "2",
-        "say": [
-         {
-          "hi": "Har fraction 1 se small hai, phir socho.",
-          "dev": "हर फ़्रैक्शन वन से स्मॉल है, फिर सोचो।",
-          "en": "Each fraction is smaller than 1; think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Dono numerators add karo, phir denominator se milao.",
-        "dev": "दोनों न्यूमरेटर्स ऐड करो, फिर डिनॉमिनेटर से मिलाओ।",
-        "en": "Add the two numerators, then compare the sum with the denominator."
-       }
-      ]
-     }
-    },
-    {
-     "id": "s05",
-     "title": "Put in the limits",
-     "say": [
-      {
-       "hi": "To ab limits lagao: 8 minus 2, yaani 6.",
-       "dev": "तो अब लिमिट्स लगाओ, एट माइनस टू, यानी सिक्स।",
-       "en": "So now put in the limits: 8 − 2, that is 6."
       },
       {
-       "hi": "Ab A aur R judge karo: kaunsa option, aur kitne sure ho?",
-       "dev": "अब ए और आर जज करो, कौनसा ऑप्शन, और कितने श्योर हो?",
-       "en": "Now judge A and R: which option, and how sure are you?"
-      }
-     ],
-     "board": [
-      {
-       "at": 0.3,
+       "at": "ans",
        "type": "write",
        "indent": 1,
        "text": "= 8−2",
-       "color": "blue"
+       "color": "blue",
+       "answer": true
       },
       {
-       "at": 0.65,
+       "at": "ans",
        "type": "write",
-       "indent": 1,
-       "text": "= 6",
+       "text": "⇒ 2I = 6",
+       "color": "blue",
+       "answer": true
+      },
+      {
+       "at": "ans",
+       "type": "write",
+       "size": "sm",
+       "text": "(2I = 6, so I = {6/2})",
        "color": "blue"
       },
       {
        "at": "ans",
        "type": "write",
        "text": "⇒ I = 3",
-       "color": "blue"
+       "color": "blue",
+       "answer": true
       },
       {
        "at": "ok:1.6",
        "type": "write",
        "text": "Hence, Assertion (A) is true.",
-       "color": "green"
+       "color": "green",
+       "answer": true
       }
      ],
      "ask": {
       "kind": "mcq",
-      "bet": true,
-      "device": "confidence-bet",
-      "prompt": "Which option gets the 1 mark?",
+      "paper": true,
+      "device": "why",
+      "prompt": "2I = ∫_{2}^{8} 1 dx. Find I, then tap the correct option (one of 4)",
       "xp": 10,
       "options": [
        {
         "v": "A",
-        "t": "Both true; R explains A",
+        "t": "(A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
         "ok": true,
         "say": [
          {
@@ -487,58 +398,51 @@
           "en": "Well done!"
          },
          {
-          "hi": "2 I equal to 6, to I equal to 3: Assertion true.",
-          "dev": "टू आई इक्वल टू सिक्स, तो आई इक्वल टू थ्री, असर्शन ट्रू।",
-          "en": "2I equals 6, so I equals 3: the Assertion is true."
+          "hi": "1 ka integral x: 8 minus 2, yaani 6; to I 3, A true.",
+          "dev": "वन का इंटीग्रल एक्स: एट माइनस टू, यानी सिक्स; तो आई थ्री, ए ट्रू।",
+          "en": "The integral of 1 is x: 8 minus 2 is 6, so I is 3: A is true."
          }
         ]
        },
        {
         "v": "B",
-        "t": "Both true; R does not explain A",
+        "t": "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "say": [
          {
-          "hi": "Tumne R ko sirf ek formula maan liya; equation 2 ke neeche bracket me kya likha hai, wo dekho, phir socho.",
-          "dev": "तुमने आर को सिर्फ़ एक फ़ॉर्मूला मान लिया, इक्वेशन टू के नीचे ब्रैकेट में क्या लिखा है, वो देखो, फिर सोचो।",
-          "en": "You took R to be only a formula; look at what is written in brackets under equation (2), and think again."
+          "hi": "Equation 2 kis property se bana, aur Reason me kaunsi property likhi hai, phir socho.",
+          "dev": "इक्वेशन टू किस प्रॉपर्टी से बना, और रीज़न में कौनसी प्रॉपर्टी लिखी है, फिर सोचो।",
+          "en": "Which property made equation (2), and which property does the Reason state; think again."
          }
         ]
        },
        {
         "v": "C",
-        "t": "A true, R false",
+        "t": "(C) (A) is true and (R) is false.",
         "say": [
          {
-          "hi": "Property dono integrals ko equal kehti hai, f of x aur f of a plus b minus x ko nahi, phir socho.",
-          "dev": "प्रॉपर्टी दोनों इंटीग्रल्स को इक्वल कहती है, एफ़ ऑफ़ एक्स और एफ़ ऑफ़ ए प्लस बी माइनस एक्स को नहीं, फिर सोचो।",
-          "en": "The property says the two integrals are equal, not f(x) and f(a+b−x); think again."
+          "hi": "Equation 2 isi property se bana aur sahi nikla: R false kaise, phir socho.",
+          "dev": "इक्वेशन टू इसी प्रॉपर्टी से बना और सही निकला: आर फ़ॉल्स कैसे, फिर सोचो।",
+          "en": "Equation (2) came from this very property and worked: how can R be false; think again."
          }
         ]
        },
        {
         "v": "D",
-        "t": "A false, R true",
+        "t": "(D) (A) is false, but (R) is true.",
         "say": [
          {
-          "hi": "Board par dekho, 6 kiski value hai, I ki ya 2 I ki, phir socho.",
-          "dev": "बोर्ड पर देखो, सिक्स किसकी वैल्यू है, आई की, या टू आई की, फिर सोचो।",
-          "en": "Look at the board: is 6 the value of I or of 2I; think again."
+          "hi": "Left side 2I hai: integral ki value ko half karke hi I milta hai, phir socho.",
+          "dev": "लेफ़्ट साइड टू आई है: इंटीग्रल की वैल्यू को हाफ़ करके ही आई मिलता है, फिर सोचो।",
+          "en": "The left side is 2I: halve the integral's value to get I; think again."
          }
         ]
        }
       ],
-      "sure_say": [
-       {
-        "hi": "Itne sure the, isliye board ko ek baar aur dhyan se dekho.",
-        "dev": "इतने श्योर थे, इसलिए बोर्ड को एक बार और ध्यान से देखो।",
-        "en": "You were so sure, so look at the board carefully once more."
-       }
-      ],
       "hint": [
        {
-        "hi": "Teen cheezein check karo: I kitna hai, property true hai ya nahi, aur Assertion kaise mila.",
-        "dev": "तीन चीज़ें चेक करो, आई कितना है, प्रॉपर्टी ट्रू है या नहीं, और असर्शन कैसे मिला।",
-        "en": "Check three things: how much I is, whether the property is true, and how the Assertion was obtained."
+        "hi": "Pehle I nikalo, phir dekho A kis property se mila.",
+        "dev": "पहले आई निकालो, फिर देखो ए किस प्रॉपर्टी से मिला।",
+        "en": "Find I first, then see which property gave A."
        }
       ]
      }
@@ -550,28 +454,23 @@
    "title": "The letter",
    "scenes": [
     {
-     "id": "s06",
+     "id": "s05",
      "title": "Write the answer",
      "say": [
       {
-       "hi": "Reason ek standard property hai, isliye true hai.",
-       "dev": "रीज़न एक स्टैंडर्ड प्रॉपर्टी है, इसलिए ट्रू है।",
+       "hi": "Reason ek standard property hai, isliye true.",
+       "dev": "रीज़न एक स्टैंडर्ड प्रॉपर्टी है, इसलिए ट्रू।",
        "en": "The Reason is a standard property, so it is true."
       },
       {
-       "hi": "Assertion isi property se mila, isliye Reason uska correct explanation hai.",
-       "dev": "असर्शन इसी प्रॉपर्टी से मिला, इसलिए रीज़न उसका करेक्ट एक्सप्लेनेशन है।",
-       "en": "The Assertion came from this very property, so the Reason is its correct explanation."
+       "hi": "A isi property se mila, to R uska correct explanation hai.",
+       "dev": "ए इसी प्रॉपर्टी से मिला, तो आर उसका करेक्ट एक्सप्लेनेशन है।",
+       "en": "A came from this very property, so R is its correct explanation."
       },
       {
-       "hi": "Dono true, aur R explain karta hai.",
-       "dev": "दोनों ट्रू, और आर एक्सप्लेन करता है।",
-       "en": "Both true, and R explains A."
-      },
-      {
-       "hi": "Answer A, poora 1 mark.",
-       "dev": "आंसर ए, पूरा वन मार्क।",
-       "en": "Answer (A), the full 1 mark."
+       "hi": "Isliye option A: dono true, aur R correct explanation hai.",
+       "dev": "इसलिए ऑप्शन ए: दोनों ट्रू, और आर करेक्ट एक्सप्लेनेशन है।",
+       "en": "So it is option (A): both are true, and R is the correct explanation of A."
       }
      ],
      "board": [
@@ -599,13 +498,15 @@
        "at": 0.4,
        "type": "point",
        "head": "Reason (R)",
-       "text": "∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx is a standard property of definite integrals."
+       "text": "∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx is a standard property of definite integrals.",
+       "answer": true
       },
       {
        "at": 0.8,
        "type": "write",
        "text": "Hence, Reason (R) is true.",
-       "color": "green"
+       "color": "green",
+       "answer": true
       },
       {
        "at": 0.85,
@@ -615,6 +516,14 @@
        ]
       },
       {
+       "at": 1.3,
+       "type": "write",
+       "wrap": true,
+       "color": "blue",
+       "answer": true,
+       "text": "Since Assertion (A) has been obtained by applying this property, Reason (R) is the correct explanation of Assertion (A)."
+      },
+      {
        "at": 1.4,
        "type": "show",
        "ids": [
@@ -622,28 +531,22 @@
        ]
       },
       {
-       "at": 1.3,
+       "at": 2.2,
        "type": "write",
        "wrap": true,
        "color": "blue",
-       "text": "Since Assertion (A) has been obtained by applying this property, Reason (R) is the correct explanation of Assertion (A)."
-      },
-      {
-       "at": 2.0,
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
+       "answer": true,
        "text": "Hence, both (A) and (R) are true and (R) is the correct explanation of (A)."
       },
       {
-       "at": 3.0,
+       "at": 2.7,
        "type": "write",
        "text": "Answer : (A)",
        "color": "green",
        "mark": "1"
       },
       {
-       "at": 3.2,
+       "at": 2.85,
        "type": "show",
        "ids": [
         "ans"
@@ -693,16 +596,17 @@
  "end": {
   "title": "Where this mark is lost",
   "card": "Find a+b first. Halve 2I last.",
+  "answer": true,
   "say": [
    {
-    "hi": "Yaad rakho: a plus b minus x, sirf b minus x nahi.",
-    "dev": "याद रखो, ए प्लस बी माइनस एक्स, सिर्फ़ बी माइनस एक्स नहीं।",
-    "en": "Remember: it is a+b−x, not just b−x."
+    "hi": "Yaad rakho: x banta hai a plus b minus x, sirf b minus x nahi.",
+    "dev": "याद रखो: एक्स बनता है, ए प्लस बी माइनस एक्स, सिर्फ़ बी माइनस एक्स नहीं।",
+    "en": "Remember: x becomes a+b−x, not just b−x."
    },
    {
-    "hi": "Aur add karne par 2 I milta hai: pehle half, phir judge.",
-    "dev": "और ऐड करने पर टू आई मिलता है, पहले हाफ़, फिर जज।",
-    "en": "And adding gives 2I: halve first, then judge."
+    "hi": "Aur 2 I ko half karke hi A judge karo.",
+    "dev": "और टू आई को हाफ़ करके ही ए जज करो।",
+    "en": "And judge A only after halving 2I."
    }
   ],
   "remember_at": [

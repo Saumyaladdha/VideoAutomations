@@ -1,40 +1,49 @@
 {
  "lesson": "c12-bst-nature-of-mgmt-03",
+ "rules": 2,
+ "rules2": {
+  "marks": 6.0,
+  "row": 6,
+  "max_s": 300,
+  "voice_s": 135,
+  "voice_est_s": 123,
+  "recorded": 26,
+  "clips": 26,
+  "asks": 4,
+  "asks_allowed": [
+   4,
+   5
+  ],
+  "first_ask_s": 13,
+  "longest_talk_s": 43,
+  "choose_one": 2,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "scene s10: about 10 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+  "scene s05 ask option 0: tile text is long; tiles are for short values such as 3/2",
+  "scene s05 ask option 1: tile text is long; tiles are for short values such as 3/2",
+  "rules 2: part (i): C8 only 1 lines on the copy for 2 marks: write the answer the way it is written in the exam (R10)"
  ],
  "asks": [
   [
    "s02",
-   "lightning"
-  ],
-  [
-   "s04",
    "mcq"
   ],
   [
-   "s06",
+   "s04",
    "order"
+  ],
+  [
+   "s05",
+   "tiles"
   ],
   [
    "s07",
    "mcq"
-  ],
-  [
-   "s08",
-   "pick"
-  ],
-  [
-   "s09",
-   "mcq"
-  ],
-  [
-   "s11",
-   "mcq"
   ]
  ],
- "pattern": "T A:lightning T A:mcq T A:order A:mcq A:pick A:mcq T A:mcq",
- "speech_minutes": 7.9,
- "clips": 35
+ "pattern": "T A:mcq T A:order A:tiles T A:mcq T T",
+ "speech_minutes": 3.3,
+ "clips": 26
 }

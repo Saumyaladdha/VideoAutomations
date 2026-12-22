@@ -18,181 +18,139 @@ Reason (R) : ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx
 
 ## Intro (question screen)
 
-> **Yahan examiner sirf ek letter padhta hai: sahi letter par 1 mark, galat par zero.**  
-> _Here the examiner reads just one letter: 1 mark for the right letter, zero for a wrong one._
+> **Ek letter, ek mark: Assertion ko khud test karo.**  
+> _One letter, one mark: test the Assertion yourself._
 
-## 1. Riya's last minute
+## 1. Test the claim
 
-### s01 · The claim
+### s01 · The claim  (8 s)
 
-> **Riya exam hall me hai, ek minute bacha hai; paper kehta hai: ye integral, 2 se 8 tak, 3 hai.**  
-> _Riya is in the exam hall with one minute left; the paper says: this integral, from 2 to 8, is 3._
-> **Reason ek shortcut deta hai: x ko a plus b minus x banao.**  
-> _The Reason offers a shortcut: turn x into a+b−x._
-
-**Board**
-
-- *sentence 0* — figure "desk"
-- *sentence 0.05* — figure shows clock
-- *sentence 0.3* — question card
-- *sentence 0.45* — figure shows paper
-- *sentence 0.75* — highlight "lim" in the question
-- *sentence 0.92* — highlight "val" in the question
-- *sentence 1.3* — figure shows omr
-- *sentence 1.7* — highlight "prop" in the question
-
-## 2. Riya or Aman?
-
-### s02 · Replace x
-
-> **Is integral ko I bolo, ise equation 1 maan lo.**  
-> _Call this integral I, and take it as equation (1)._
-> **Ab x ko kya banaye?**  
-> _Now what should x become?_
-> **Riya aur Aman alag-alag likhte hain: kaun sahi hai?**  
-> _Riya and Aman write different things: who is right?_
+> **Assertion: ye integral, 2 se 8 tak, 3 hai.**  
+> _The Assertion: this integral, from 2 to 8, is 3._
+> **Ise I bolo, equation 1.**  
+> _Call it I, equation (1)._
 
 **Board**
 
 - *sentence 0* — figure "mirror"
-- *sentence 0.05* — writes "Assertion (A) :"
-- *sentence 0.25* — figure shows nl
-- *sentence 0.4* — writes "Let I = ∫_{2}^{8} {√{10−x}/√{x}+√{10−x}} dx …(1)"
-- *sentence 1.0* — figure shows x
-- *sentence 1.3* — two answers: Riya: b = 8, so / x → 8−x | Aman: a+b = 10, so / x → 10−x
-- *on the right answer* — figure shows ab
-- *on the right answer* — figure shows mid
-- *on the right answer* — figure shows mx
-- *on the right answer* — writes "I = ∫_{2}^{8} {√{10−(10−x)}/√{10−x}+√{10−(10−x)}} dx"
+- *sentence 0* — question card
+- *sentence 0.15* — figure shows nl
+- *sentence 0.55* — highlight "lim" in the question
+- *sentence 0.85* — highlight "val" in the question
+- *sentence 1.1* — writes "Assertion (A) :"
+- *sentence 1.4* — writes "Let I = ∫_{2}^{8} {√{10−x}/√{x}+√{10−x}} dx …(1)"
 
-**Ask (two):** Who changed x correctly?
+### s02 · Apply the property  (10 s)
 
-- ❌ **Riya**
-  > **Limits 2 se 8 hain, sirf 8 nahi; property me a plus b aata hai, phir socho.**  
-  > _The limits are 2 to 8, not just 8; the property uses a+b; think again._
-
-- ✅ **Aman**
-  > **Aman sahi hai!**  
-  > _Aman is right!_
-  > **a plus b, 2 plus 8, 10 hai, isliye x ko 10 minus x banao.**  
-  > _Since a + b = 2 + 8 = 10, turn x into 10−x._
-
-- ❌ **Both**
-  > **Dono ne x ko alag-alag badla hai, dono sahi nahi ho sakte, phir socho.**  
-  > _They changed x in two different ways, so both cannot be right; think again._
-
-- **Hint (if idle):**
-  > **Reason ki property dobara dekho: usme x ko kya banaya hai?**  
-  > _Look at the Reason's property again: what does it turn x into?_
-
-
-### s03 · Equation (2)
-
-> **Ab simplify karte hain: 10 minus, 10 minus x, wapas x hai; ye equation 2.**  
-> _Now let's simplify: 10 − (10 − x) is x again; this is equation (2)._
-> **Bracket me reason likho: wahi Reason wali property.**  
-> _In brackets, write the reason: the very property given in the Reason._
+> **Reason ki property x ko a plus b minus x banati hai.**  
+> _The property in the Reason turns x into a+b−x._
+> **I par lagao: numerator, root 10 minus x, kya banega?**  
+> _Apply it to I: what does the numerator, root 10 minus x, become?_
 
 **Board**
 
-- *sentence 0.3* — pulses x
-- *sentence 0.5* — writes "= ∫_{2}^{8} {√{x}/√{10−x}+√{x}} dx …(2)" (indent 1)
-- *sentence 1.4* — writes "(∵ ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx)"
+- *sentence 0.4* — highlight "prop" in the question
+- *sentence 0.5* — figure shows x
+- *sentence 0.7* — writes "(by (R) : x is replaced by a+b−x)"
+- *on the right answer* — figure shows ab, mid, mx
+- *on the right answer* — writes "(limits : a = 2, b = 8)"
+- *on the right answer* — writes "(x → a+b−x = 2+8−x = 10−x)"
 
-### s04 · Add (1) and (2)
+**Ask (tiles):** Replace x by a+b−x: tap what √(10−x) becomes (one of 3)
 
-> **Ab equation 1 aur 2 add karo.**  
-> _So now add equations (1) and (2)._
-> **Dono ka denominator same hai, root x plus root 10 minus x.**  
-> _Both have the same denominator, √x + √(10−x)._
-> **Ab batao, dono fractions milkar kya bante hain?**  
-> _Now tell me, what do the two fractions add up to?_
+- ❌ **√{2+x}**
+  > **Ye x ko 8 minus x bana raha hai; property me a bhi hai, phir socho.**  
+  > _This turns x into 8 minus x; the property has a in it too; think again._
+
+- ❌ **√{10−x}**
+  > **x badla hi nahi: pehle x ko a plus b minus x banao, phir socho.**  
+  > _x has not changed at all: first turn x into a+b−x; think again._
+
+- ✅ **√{x}**
+  > **Sahi!**  
+  > _Right!_
+  > **a plus b, yaani 2 plus 8, 10 hai.**  
+  > _a plus b, that is 2 plus 8, is 10._
+
+- **Hint (if idle):**
+  > **Limits dekho: a aur b kya hain, a plus b kitna?**  
+  > _Look at the limits: what are a and b, and what is a plus b?_
+
+
+### s03 · Equation (2)  (12 s)
+
+> **To x ko 10 minus x se replace karo.**  
+> _So replace x by 10 − x._
+> **10 minus, 10 minus x: bracket khola to wapas x.**  
+> _10 minus (10 minus x): open the bracket and it is x again._
+> **Ye equation 2 hai, aur bracket me reason: wahi property.**  
+> _This is equation (2), and in brackets the reason: the same property._
+
+**Board**
+
+- *sentence 0.45* — writes "I = ∫_{2}^{8} {√{10−(10−x)}/√{10−x}+√{10−(10−x)}} dx"
+- *sentence 1.1* — pulses x
+- *sentence 1.45* — writes "(10−(10−x) = 10−10+x = x)"
+- *sentence 2.15* — writes "= ∫_{2}^{8} {√{x}/√{10−x}+√{x}} dx …(2)" (indent 1)
+- *sentence 2.65* — writes "(∵ ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx)"
+
+### s04 · Add (1) and (2)  (13 s)
+
+> **Ab equation 1 aur 2 add karo: denominator same hai.**  
+> _Now add equations (1) and (2): the denominator is the same._
+> **Numerators ka sum bhi wahi hai, to fraction 1 ban gaya.**  
+> _The numerators add up to the same thing, so the fraction becomes 1._
+> **Ab 2 se 8 tak 1 ka integral nikalo, I nikalo, phir option chuno.**  
+> _Now find the integral of 1 from 2 to 8, find I, then pick the option._
 
 **Board**
 
 - *sentence 0.3* — writes "Adding (1) and (2),"
-- *sentence 1.4* — figure shows den
-- *on the right answer* — figure swaps ['den'] → ['j1', 'j2', 'one']
-- *on the right answer* — writes "2I = ∫_{2}^{8} 1 dx"
-
-**Ask (tiles):** (1) + (2): the two fractions add up to ?
-
-- ❌ **½**
-  > **Denominator same ho to sirf numerators add hote hain, phir socho.**  
-  > _When the denominator is the same, only the numerators are added; think again._
-
-- ✅ **1**
-  > **Bilkul!**  
-  > _Exactly!_
-  > **Numerators add karo to wahi denominator ban jaata hai, isliye 1.**  
-  > _Add the numerators and you get that same denominator, so the sum is 1._
-
-- ❌ **2**
-  > **Har fraction 1 se small hai, phir socho.**  
-  > _Each fraction is smaller than 1; think again._
-
-- **Hint (if idle):**
-  > **Dono numerators add karo, phir denominator se milao.**  
-  > _Add the two numerators, then compare the sum with the denominator._
-
-
-### s05 · Put in the limits
-
-> **To ab limits lagao: 8 minus 2, yaani 6.**  
-> _So now put in the limits: 8 − 2, that is 6._
-> **Ab A aur R judge karo: kaunsa option, aur kitne sure ho?**  
-> _Now judge A and R: which option, and how sure are you?_
-
-**Board**
-
-- *sentence 0.3* — writes "= 8−2" (indent 1)
-- *sentence 0.65* — writes "= 6" (indent 1)
+- *sentence 0.75* — writes "2I = ∫_{2}^{8} {√{10−x}+√{x}/√{x}+√{10−x}} dx"
+- *sentence 1.4* — writes "(numerator = denominator : fraction = 1)"
+- *sentence 1.75* — writes "2I = ∫_{2}^{8} 1 dx"
+- *on the right answer* — writes "(∵ ∫_{2}^{8} 1 dx = [x]_{2}^{8})"
+- *on the right answer* — writes "= 8−2" (indent 1)
+- *on the right answer* — writes "⇒ 2I = 6"
+- *on the right answer* — writes "(2I = 6, so I = {6/2})"
 - *on the right answer* — writes "⇒ I = 3"
 - *during the praise 1.6* — writes "Hence, Assertion (A) is true."
 
-**Ask (mcq):** Which option gets the 1 mark?
+**Ask (mcq):** 2I = ∫_{2}^{8} 1 dx. Find I, then tap the correct option (one of 4)
 
-_The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing ×½ XP)._
-
-- **Sure, but wrong:**
-  > **Itne sure the, isliye board ko ek baar aur dhyan se dekho.**  
-  > _You were so sure, so look at the board carefully once more._
-
-- ✅ **Both true; R explains A**
+- ✅ **(A) Both (A) and (R) are true and (R) is the correct explanation of (A).**
   > **Shabaash!**  
   > _Well done!_
-  > **2 I equal to 6, to I equal to 3: Assertion true.**  
-  > _2I equals 6, so I equals 3: the Assertion is true._
+  > **1 ka integral x: 8 minus 2, yaani 6; to I 3, A true.**  
+  > _The integral of 1 is x: 8 minus 2 is 6, so I is 3: A is true._
 
-- ❌ **Both true; R does not explain A**
-  > **Tumne R ko sirf ek formula maan liya; equation 2 ke neeche bracket me kya likha hai, wo dekho, phir socho.**  
-  > _You took R to be only a formula; look at what is written in brackets under equation (2), and think again._
+- ❌ **(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).**
+  > **Equation 2 kis property se bana, aur Reason me kaunsi property likhi hai, phir socho.**  
+  > _Which property made equation (2), and which property does the Reason state; think again._
 
-- ❌ **A true, R false**
-  > **Property dono integrals ko equal kehti hai, f of x aur f of a plus b minus x ko nahi, phir socho.**  
-  > _The property says the two integrals are equal, not f(x) and f(a+b−x); think again._
+- ❌ **(C) (A) is true and (R) is false.**
+  > **Equation 2 isi property se bana aur sahi nikla: R false kaise, phir socho.**  
+  > _Equation (2) came from this very property and worked: how can R be false; think again._
 
-- ❌ **A false, R true**
-  > **Board par dekho, 6 kiski value hai, I ki ya 2 I ki, phir socho.**  
-  > _Look at the board: is 6 the value of I or of 2I; think again._
+- ❌ **(D) (A) is false, but (R) is true.**
+  > **Left side 2I hai: integral ki value ko half karke hi I milta hai, phir socho.**  
+  > _The left side is 2I: halve the integral's value to get I; think again._
 
 - **Hint (if idle):**
-  > **Teen cheezein check karo: I kitna hai, property true hai ya nahi, aur Assertion kaise mila.**  
-  > _Check three things: how much I is, whether the property is true, and how the Assertion was obtained._
+  > **Pehle I nikalo, phir dekho A kis property se mila.**  
+  > _Find I first, then see which property gave A._
 
 
-## 3. The letter
+## 2. The letter
 
-### s06 · Write the answer
+### s05 · Write the answer  (12 s)
 
-> **Reason ek standard property hai, isliye true hai.**  
+> **Reason ek standard property hai, isliye true.**  
 > _The Reason is a standard property, so it is true._
-> **Assertion isi property se mila, isliye Reason uska correct explanation hai.**  
-> _The Assertion came from this very property, so the Reason is its correct explanation._
-> **Dono true, aur R explain karta hai.**  
-> _Both true, and R explains A._
-> **Answer A, poora 1 mark.**  
-> _Answer (A), the full 1 mark._
+> **A isi property se mila, to R uska correct explanation hai.**  
+> _A came from this very property, so R is its correct explanation._
+> **Isliye option A: dono true, aur R correct explanation hai.**  
+> _So it is option (A): both are true, and R is the correct explanation of A._
 
 **Board**
 
@@ -202,18 +160,18 @@ _The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing �
 - *sentence 0.4* — point  **Reason (R)** · ∫_{a}^{b} f(x) dx = ∫_{a}^{b} f(a+b−x) dx is a standard property of definite integrals.
 - *sentence 0.8* — writes "Hence, Reason (R) is true."
 - *sentence 0.85* — figure shows tr
-- *sentence 1.4* — figure shows link
 - *sentence 1.3* — writes "Since Assertion (A) has been obtained by applying this property, Reason (R) is the correct explanation of Assertion (A)." (wraps)
-- *sentence 2.0* — writes "Hence, both (A) and (R) are true and (R) is the correct explanation of (A)." (wraps)
-- *sentence 3.0* — writes "Answer : (A)"  **[1]**
-- *sentence 3.2* — figure shows ans
+- *sentence 1.4* — figure shows link
+- *sentence 2.2* — writes "Hence, both (A) and (R) are true and (R) is the correct explanation of (A)." (wraps)
+- *sentence 2.7* — writes "Answer : (A)"  **[1]**
+- *sentence 2.85* — figure shows ans
 
 ## End
 
-> **Yaad rakho: a plus b minus x, sirf b minus x nahi.**  
-> _Remember: it is a+b−x, not just b−x._
-> **Aur add karne par 2 I milta hai: pehle half, phir judge.**  
-> _And adding gives 2I: halve first, then judge._
+> **Yaad rakho: x banta hai a plus b minus x, sirf b minus x nahi.**  
+> _Remember: x becomes a+b−x, not just b−x._
+> **Aur 2 I ko half karke hi A judge karo.**  
+> _And judge A only after halving 2I._
 
 **Remember:** Limits a to b: replace x by a+b−x, not b−x · Adding gives 2I: halve it, then judge (A)
 
@@ -225,3 +183,5 @@ _The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing �
 - **Property of definite integrals** — A rule that changes the look of a definite integral but not its value. _The Reason states one such property._
 - **f(a+b−x)** — The same function with every x replaced by a+b−x. _The limits a and b stay as they are._
 - **Correct explanation** — R is the correct explanation of A when A is obtained by using R. _Look at how the Assertion was worked out._
+
+_Total voice: 2.0 minutes in 16 clips._

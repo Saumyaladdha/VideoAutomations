@@ -171,3 +171,24 @@ Main path, budget per part: intro 35 words · s01 40 · s02 70 · s03 30 + prais
 - [player] At 360x640 the estimate's "Lock my guess" button sits below the card's fold (`asks.js` `ASKX.estimate`).
 - [player] The "Earlier boards · N" tab covers the top line of the board (360x640 `20_2-0-s04.png`, `40_3-0-s08.png`).
 - [player] The s01 question card appears late at 360x640, and long source labels push the "5 marks" chip off the card. This lesson works around the chip with a shorter `label` on its s01 card.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`) and the ask review (`review/ask-review-1.md`). The question and the model answer are unchanged.
+
+- **Length:** 349 s of voice → about 150 s of speech on the main path (limit 240 s for 5 marks). **Asks:** 6 (examine, mcq, tiles, estimate, catch, mcq) → 4 (mcq, tiles, examine, sort). First ask at 37 s → within 20 s. Longest talk 75 s → about 42 s.
+- **Cut:** the opening with three vessels and Neha's copy, the estimate of the osmotic pressure, the catch ask and the last MCQ, the long ending.
+- **The teacher's fault report** ("marked answer is wrong but still showing correct", part (ii)): the estimate ask is gone. A far guess proved nothing and earned no mark. No ask in this lesson is a guess; there is no confidence step.
+- **The outsider test (each ask needs the chapter):**
+  - **Ask 1 (mcq, part i):** i = 0.5: what the acid molecules do in benzene. Before the ask the note reads only "i = particles after / particles before"; Sir does not say "association" or "dissociation". Options from real confusions: ionise as a weak acid does; form dimers through hydrogen bonds (right); form dimers through covalent bonds.
+  - **Ask 2 (tiles):** the particles one K_2SO_4 gives in water (2 = kinds of ion, 3, 7 = atoms).
+  - **Ask 3 (examine):** mark a student's three lines. The Given shows "T = 25 °C" and nothing on the board says C = n/V before the copy is marked: that C is per litre and T goes in kelvin comes from the chapter. "C = n/V, T in kelvin" is written after the ask, and "T = 25 + 273 = 298 K" in the working.
+  - **Ask 4 (sort, part iii):** build the formula for M_2: each term (w_1 benzene, K_f, 1000, ΔT_f, w_2 sulphur) goes on top or at the bottom. This is the ½-mark formula line. Sir then substitutes: 256 g mol^{−1}. The earlier asks here (256, 2.56, 0.256; before that x = 256/32) could be answered without the chapter and were removed. Four fraction tiles do not fit a 360 px card, so the arrangement is asked term by term.
+- **Board, point-wise:** part (i) is two numbered points in the teachers' words, ½ each (the bank gives 1 mark for the two sentences together; each point needs its mark to appear in the model answer). Parts (ii) and (iii): Given and To find, Formula, working, the ∴ line with its unit. Each marked line is whole. "For S_x : 32 × x = 256 , so x = 256/32 = 8" is one line, as the teachers wrote it (the validator warns about three "=").
+- **Differs from the teachers' answer in order only:** their Given for (ii) has "T = 25 °C = 298 K"; here the Given has "T = 25 °C" and the conversion is a line of the working, after the student has marked the copy.
+- **`"format": "case"`** (was "numerical"): the copy is three labelled parts, and part (i) is a reason without a Given. With "numerical" the validator demands a Given before the first marked line of the whole lesson (see Needs). Parts (ii) and (iii) keep the numerical layout.
+- **Figures:** no tiled wall and no bench behind the beakers (`fig_visual.py`); the "2 shoes → 1 pair" picture is deleted from `fig_dimer.py`; in `s8` the thermometer moved to the left so the zoom on one molecule crosses nothing, and the label under the lens has its own space.
+- **Taps:** every prompt says what to do ("Tap the number of particles one K_2SO_4 gives in water", "Tap ✓ or ✗ on each line of the student's working", "Build M_2 : tap a term, then tap top or bottom").
+- **Small screen:** all marks on the part (iii) question card are made while the card is read (s06). In s07 they pulled the view up and a line sat under the subtitles at 360x640.
+- **Scene titles carry no formulas:** the player writes headings without markup.
+- **Validator warnings kept:** "the lesson should open with Sir talking" (the first ask must come within 20 s); three "=" on the teachers' own line for x. `compare.py`: same opening as carbonyl, same ending as d-block, sort asks in 2 of 4 Chemistry lessons.

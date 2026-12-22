@@ -1,34 +1,48 @@
 {
  "lesson": "c12-acc-partnership-basics-02",
+ "rules": 2,
+ "rules2": {
+  "marks": 4.0,
+  "row": 4,
+  "max_s": 210,
+  "voice_s": 104,
+  "voice_est_s": 113,
+  "recorded": 32,
+  "clips": 32,
+  "asks": 4,
+  "asks_allowed": [
+   3,
+   4
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 27,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "scene s06 ask: the right answer \"₹ 30,000\" may already be visible before this ask (board line in scene s04); make sure it does not give the answer away",
+  "scene s08 ask: the right answer \"Nil\" may already be visible before this ask (board line in scene s05); make sure it does not give the answer away"
+ ],
  "asks": [
   [
-   "s02",
+   "s03",
    "mcq"
-  ],
-  [
-   "s04",
-   "pick"
   ],
   [
    "s05",
    "mcq"
   ],
   [
-   "s07",
-   "tiles"
-  ],
-  [
-   "s09",
+   "s06",
    "mcq"
   ],
   [
-   "s10",
-   "lightning"
+   "s08",
+   "tiles"
   ]
  ],
- "pattern": "T A:mcq T A:pick A:mcq T A:tiles T A:mcq A:lightning",
- "speech_minutes": 6.3,
- "clips": 33
+ "pattern": "T A:mcq T A:mcq A:mcq T A:tiles T",
+ "speech_minutes": 3.7,
+ "clips": 32
 }

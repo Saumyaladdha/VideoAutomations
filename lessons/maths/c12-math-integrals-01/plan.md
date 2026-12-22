@@ -176,3 +176,35 @@ Written by the lesson-writer after the first build (the lesson passes every chec
 6. **At 3x the handwriting lags Sir.** `test.js` plays silent at 3x, but the pen animation of a `write` line runs at 1x (blocks.css), so at 3x a line written late in a short scene is still being drawn when the next card opens (seen in s05 and s06 of the round-1 screen review). At 1x every line is on the board before its card (checked at 360x640 and 390x844 with `test.js --rate 1` and a frame-by-frame capture; frames in `test/realspeed-1x/`). Wanted: the pen speed follows RATE in tests, or the screen review reads 1x frames for timing.
 
 Sections 1 to 7 of this plan describe the lesson as built after review round 1 (second pass): six scenes, Sir does x → 10−x with "a plus b, 2 plus 8, 10 hai", Ask 1 is the tiles "the two fractions add up to ?" in s04, Ask 2 is the bet in s05, the letter in s06.
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`; Maths: "solutions are all correct, but many things spoken were not written; every step of the solution should be written"). The lesson declares `"rules": 2`. This section replaces what sections 4 to 7 above say about the scenes, the asks and the figures.
+
+| | Before | Now | Limit for 1 mark |
+|---|---|---|---|
+| Voice on the main path | 119 s | 73 s recorded (73 s by its words) | 75 s |
+| Asks | 3 (two, tiles, mcq with bet) | 2 (tiles, the paper's own MCQ with bet) | 1 or 2 |
+| First ask | after 36 s | after 19 s | 20 s |
+| Longest talk | 36 s | 28 s | 45 s |
+
+What was cut, and why:
+- **The exam-hall story of Riya and Aman and the `two` ask** ("who replaced x correctly?"): a story and a warm-up for one mark (R6, R8, R12).
+- **The tiles ask "what does the fraction add up to?"** It earned no mark of its own (R7). Sir now writes the sum as lines of the copy.
+- **Praise and nudges** cut to one word and the reason (at most 15 words) and one nudge ending "phir socho" (R8). The end is the one trap: a+b−x, and halve 2I.
+
+The asks (each passes the outsider test: nothing to read off the board, no arithmetic that Sir has set up):
+1. **s02, tiles (next-step), 19 s in.** Sir marks the Reason and says "apply it to I". Prompt: "Replace x by a+b−x: tap what √(10−x) becomes (one of 3)". Tiles: √x (right); √(2+x) (the b−x mistake: 10−(8−x)); √(10−x) (nothing replaced). The limits a = 2, b = 8 and the replacement x → 10−x are written only after the answer. The earlier version asked "x → ?" with 10−x on a tile, which the Reason on the board already gave away.
+2. **s04, the paper's own MCQ with the bet** (`"paper": true`): the four options (A) to (D) in the paper's words and order; Sir names the answer by its words and its letter (R3).
+
+What was added to the board (R9: every step Sir speaks is written): the limits a = 2, b = 8; x → a+b−x = 2+8−x = 10−x; 10−(10−x) = 10−10+x = x; the property in brackets under equation (2); the sum line 2I = ∫ (√(10−x)+√x)/(√x+√(10−x)) dx and "(numerator = denominator : fraction = 1)" before the teachers' line 2I = ∫ 1 dx; ∫ 1 dx = [x] from 2 to 8; 2I = 6, so I = 6/2. The copy holds every line of the teachers' model answer, in their order and words (`make_lesson.py` asserts it). `end.answer` shows the model answer on the end board.
+
+After the final check (`review/final-check.md`): the line above the option card now reads "⇒ 2I = 6" (it was "= 6", which pushed the student to the wrong option), and the sentence "Hence, both (A) and (R) are true and (R) is the correct explanation of (A)." is flagged `"answer": true`, so the end Model answer shows it before "Answer : (A)".
+
+Figures (redrawn for the figure rule: nothing covers anything, no decoration, every shape carries information from the question):
+- `mirror`: a plain number line from 2 to 8 with x, a+b−x and the mid-point 5. The desk, ruler and paper of the old drawing are gone.
+- `verdict`: text only. "Assertion (A): I = 3, true", "Reason (R): x → a+b−x, true", an arrow "explains", and "Answer : (A)" in its own free place. The cork board, pins and stamps are gone.
+- `fig_desk.svg` is no longer used and was removed from the folder.
+
+Style: hook `examiner`, opening `predict-first`, ending `recap-trap`; asks `tiles` (next-step) and `mcq` with bet (confidence-bet). `validate.py` 0 errors, `compare.py` passes, the three screen tests pass.

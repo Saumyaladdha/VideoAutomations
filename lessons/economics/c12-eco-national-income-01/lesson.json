@@ -11,9 +11,10 @@
  "source": {
   "label": "Competency-based question · teachers' bank"
  },
+ "rules": 2,
  "style": {
   "hook": "trap",
-  "opening": "recall-first",
+  "opening": "read-and-mark",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
   "ending": "recap-trap"
@@ -21,49 +22,44 @@
  "question": {
   "text": "Read the following statements: Assertion (A) and Reason (R). [[ask|Choose the correct option]] from those given below:\nAssertion (A) : Goods such as cars, refrigerators etc. are [[nd|non-durable]] in nature, [[hf|regardless of whether they are used by households or firms]].\nReason (R) : Consumer durable goods and capital goods have [[dur|a common feature of durability]], even though they may have [[eu|different end users]].",
   "options": [
-   "[[oa|(A)]] Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
-   "[[ob|(B)]] Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
-   "[[oc|(C)]] Assertion (A) is true, but Reason (R) is false.",
-   "[[od|(D)]] Assertion (A) is false, but Reason (R) is true."
+   "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+   "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+   "(C) Assertion (A) is true, but Reason (R) is false.",
+   "(D) Assertion (A) is false, but Reason (R) is true."
   ]
  },
  "hook": {
   "title": "Class 12 · National Income and Related Aggregates · 1 mark",
-  "text": "One word in this question decides the mark. Warm up first: a quick true/false game!"
+  "text": "One word in this question decides the mark. Read both statements, then choose."
  },
  "intro": [
   {
-   "hi": "Is question me ek hi word poora mark decide karta hai.",
-   "dev": "इस क्वेश्चन में एक ही वर्ड पूरा मार्क डिसाइड करता है।",
-   "en": "In this question one single word decides the whole mark."
-  },
-  {
-   "hi": "Chalo, pehle ek quick game!",
-   "dev": "चलो, पहले एक क्विक गेम!",
-   "en": "Come on, first a quick game!"
+   "hi": "Is Assertion-Reason me ek hi word poora mark decide karta hai.",
+   "dev": "इस असर्शन रीज़न में एक ही वर्ड पूरा मार्क डिसाइड करता है।",
+   "en": "In this Assertion-Reason question, one single word decides the whole mark."
   }
  ],
  "figures": {
-  "goods": "<svg viewBox=\"0 0 400 236\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A household with a car and a fridge, a firm with a van and a fridge, and milk and bread, each with a bar for how long it lasts\"><g data-p=\"house\"><text class=\"lb t1\" x=\"69\" y=\"26\" text-anchor=\"middle\">Household</text><path class=\"ln s1 f1\" d=\"M14 62 L69 34 L124 62 Z\"/><path class=\"ln s1\" d=\"M20 62 V116 H118 V62\"/></g><g data-p=\"hcar\"><path class=\"ln s1 f1\" d=\"M25 110 v-10 l10 -2 l9 -10 h22 l9 10 l8 2 v10 z\"/><path class=\"ln thin s1\" d=\"M46 97 l6 -6 h14 l6 6 z\"/><circle class=\"ln s1\" cx=\"37\" cy=\"111\" r=\"5\" fill=\"#fff\"/><circle class=\"ln s1\" cx=\"71\" cy=\"111\" r=\"5\" fill=\"#fff\"/></g><g data-p=\"hfridge\"><rect class=\"ln s1 f1\" x=\"92\" y=\"66\" width=\"20\" height=\"46\" rx=\"3\"/><path class=\"ln thin s1\" d=\"M92 82H112M107 71v7M107 87v10\"/></g><g data-p=\"firm\"><text class=\"lb t2\" x=\"200\" y=\"26\" text-anchor=\"middle\">Firm</text><path class=\"ln s2 f2\" d=\"M145 66 L163 50 L163 66 L181 50 L181 66 L199 50 L199 66 L217 50 L217 66 L255 66 Z\"/><rect class=\"ln s2 f2\" x=\"236\" y=\"34\" width=\"12\" height=\"32\"/><path class=\"ln s2\" d=\"M145 66 V116 H255 V66\"/></g><g data-p=\"fvan\"><path class=\"ln s2 f2\" d=\"M150 110 V86 h42 v8 h12 l10 9 v7 z\"/><path class=\"ln thin s2\" d=\"M194 96 h9 l7 6 h-16 z\"/><circle class=\"ln s2\" cx=\"162\" cy=\"111\" r=\"5\" fill=\"#fff\"/><circle class=\"ln s2\" cx=\"202\" cy=\"111\" r=\"5\" fill=\"#fff\"/></g><g data-p=\"ffridge\"><rect class=\"ln s2 f2\" x=\"226\" y=\"66\" width=\"22\" height=\"46\" rx=\"3\"/><path class=\"ln thin s2\" d=\"M226 82H248M243 71v7M243 87v10\"/></g><g data-p=\"milk\"><text class=\"lb t3\" x=\"331\" y=\"26\" text-anchor=\"middle\">Milk, bread</text><path class=\"ln s3 f3\" d=\"M284 114 V72 l8 -10 h20 l8 10 V114 Z\"/><path class=\"ln thin s3\" d=\"M284 72 H320\"/><path class=\"ln s3 f3\" d=\"M326 114 V96 a12 12 0 0 1 12 -12 h30 a12 12 0 0 1 12 12 V114 Z\"/><path class=\"ln thin s3\" d=\"M341 92 v14 M353 90 v16 M365 92 v14\"/></g><g data-p=\"bar1\"><rect class=\"ln thin dash\" x=\"14\" y=\"126\" width=\"110\" height=\"10\" rx=\"5\" fill=\"none\"/><rect class=\"ln s1 f1\" x=\"14\" y=\"126\" width=\"110\" height=\"10\" rx=\"5\"/><text class=\"lb sm t1\" x=\"69\" y=\"156\" text-anchor=\"middle\">lasts many years</text></g><g data-p=\"bar2\"><rect class=\"ln thin dash\" x=\"145\" y=\"126\" width=\"110\" height=\"10\" rx=\"5\" fill=\"none\"/><rect class=\"ln s2 f2\" x=\"145\" y=\"126\" width=\"110\" height=\"10\" rx=\"5\"/><text class=\"lb sm t2\" x=\"200\" y=\"156\" text-anchor=\"middle\">lasts many years</text></g><g data-p=\"bar3\"><rect class=\"ln thin dash\" x=\"276\" y=\"126\" width=\"110\" height=\"10\" rx=\"5\" fill=\"none\"/><rect class=\"ln s3 f3\" x=\"276\" y=\"126\" width=\"13\" height=\"10\" rx=\"5\"/><text class=\"lb sm t3\" x=\"331\" y=\"156\" text-anchor=\"middle\">lasts a few days</text></g><g data-p=\"dlab\"><path class=\"ln s5\" d=\"M14 166 v6 H255 v-6\"/><text class=\"lb t5\" x=\"134\" y=\"192\" text-anchor=\"middle\">both durable</text></g><g data-p=\"ndlab\"><text class=\"lb t3\" x=\"331\" y=\"192\" text-anchor=\"middle\">non-durable</text></g><g data-p=\"lblcd\"><text class=\"lb sm t1\" x=\"69\" y=\"224\" text-anchor=\"middle\">Consumer durable</text></g><g data-p=\"lblcap\"><text class=\"lb sm t2\" x=\"200\" y=\"224\" text-anchor=\"middle\">Capital good</text></g></svg>"
+  "goods": "<svg viewBox=\"0 -26 400 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A household’s car and a firm’s car: both last many years; one is a consumer durable, the other a capital good\"><g data-p=\"c1\"><rect class=\"ln s1 f1\" x=\"14\" y=\"4\" width=\"180\" height=\"30\" rx=\"7\"/><text class=\"lb t1\" x=\"104\" y=\"25\" text-anchor=\"middle\">Household’s car</text><text class=\"lb sm\" x=\"104\" y=\"54\" text-anchor=\"middle\">end user: a household</text></g><g data-p=\"bar1\"><rect class=\"ln s1 f1\" x=\"24\" y=\"64\" width=\"160\" height=\"10\" rx=\"5\"/><text class=\"lb sm t1\" x=\"104\" y=\"92\" text-anchor=\"middle\">lasts many years</text></g><g data-p=\"t1\"><text class=\"lb t1\" x=\"104\" y=\"120\" text-anchor=\"middle\">Consumer durable</text></g><g data-p=\"c2\"><rect class=\"ln s2 f2\" x=\"206\" y=\"4\" width=\"180\" height=\"30\" rx=\"7\"/><text class=\"lb t2\" x=\"296\" y=\"25\" text-anchor=\"middle\">Firm’s car</text><text class=\"lb sm\" x=\"296\" y=\"54\" text-anchor=\"middle\">end user: a firm</text></g><g data-p=\"bar2\"><rect class=\"ln s2 f2\" x=\"216\" y=\"64\" width=\"160\" height=\"10\" rx=\"5\"/><text class=\"lb sm t2\" x=\"296\" y=\"92\" text-anchor=\"middle\">lasts many years</text></g><g data-p=\"t2\"><text class=\"lb t2\" x=\"296\" y=\"120\" text-anchor=\"middle\">Capital good</text></g><g data-p=\"dlab\"><path class=\"ln s5\" d=\"M14 130v6H386v-6\"/><text class=\"lb t5\" x=\"200\" y=\"156\" text-anchor=\"middle\">both durable, different end users</text></g></svg>"
  },
  "sections": [
   {
-   "id": "durable",
-   "title": "Durable or not?",
+   "id": "judge",
+   "title": "Read A and R",
    "scenes": [
     {
      "id": "s01",
-     "title": "A home and a firm",
+     "title": "Read A and R",
      "say": [
       {
-       "hi": "Ye 1 mark ka Assertion-Reason question hai.",
-       "dev": "ये एक मार्क का असर्शन रीज़न क्वेश्चन है।",
-       "en": "This is a 1-mark Assertion-Reason question."
+       "hi": "Assertion: cars aur refrigerators non-durable hain, user koi bhi ho.",
+       "dev": "असर्शन: कार्स और रेफ़्रिजरेटर्स नॉन ड्यूरेबल हैं, यूज़र कोई भी हो।",
+       "en": "The Assertion: cars and refrigerators are non-durable, whoever the user is."
       },
       {
-       "hi": "Cars, fridges ghar ke hon ya firm ke, durable hain ya nahi, sahi option chuno.",
-       "dev": "कार्स, फ़्रिज घर के हों या फ़र्म के, ड्यूरेबल हैं या नहीं, सही ऑप्शन चुनो।",
-       "en": "Cars and fridges, at home or in a firm: durable or not, pick the right option."
+       "hi": "Reason: consumer durables aur capital goods dono durable hain, end users alag.",
+       "dev": "रीज़न: कंज़्यूमर ड्यूरेबल्स और कैपिटल गुड्स दोनों ड्यूरेबल हैं, एंड यूज़र्स अलग।",
+       "en": "The Reason: consumer durables and capital goods are both durable, with different end users."
       }
      ],
      "board": [
@@ -74,296 +70,100 @@
        "sub": "1 mark"
       },
       {
-       "at": 1.3,
+       "at": 0.6,
        "type": "mark",
        "target": "hf",
-       "style": "highlight"
-      },
-      {
-       "at": 1.8,
-       "type": "mark",
-       "target": "ask",
-       "style": "highlight"
-      },
-      {
-       "at": 1.86,
-       "type": "mark",
-       "target": "oa",
        "style": "underline"
       },
       {
-       "at": 1.9,
+       "at": 1.65,
        "type": "mark",
-       "target": "ob",
-       "style": "underline"
-      },
-      {
-       "at": 1.94,
-       "type": "mark",
-       "target": "oc",
-       "style": "underline"
-      },
-      {
-       "at": 1.97,
-       "type": "mark",
-       "target": "od",
+       "target": "eu",
        "style": "underline"
       }
      ]
     },
     {
      "id": "s02",
-     "title": "Quick game",
+     "title": "Choose the option",
      "say": [
       {
-       "hi": "Pehle ek warm-up: goods ke ye cards true hain ya false?",
-       "dev": "पहले एक वॉर्म अप: गुड्स के ये कार्ड्स ट्रू हैं या फ़ॉल्स?",
-       "en": "First a warm-up: are these cards about goods true or false?"
-      }
-     ],
-     "board": [],
-     "ask": {
-      "kind": "lightning",
-      "device": "quick-recall",
-      "prompt": "Warm-up: true or false?",
-      "seconds": 20,
-      "cards": [
-       {
-        "t": "A car bought by a family is a consumer durable good.",
-        "true": true
-       },
-       {
-        "t": "Cotton bought by a textile mill is a capital good.",
-        "true": false
-       },
-       {
-        "t": "A fridge in a hotel's kitchen is a capital good.",
-        "true": true
-       },
-       {
-        "t": "Capital goods are used up within a year.",
-        "true": false
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Yaad rakho, cotton mill me khatam hota hai, to wo intermediate good hai.",
-        "dev": "याद रखो, कॉटन मिल में ख़त्म होता है, तो वो इंटरमीडिएट गुड है।",
-        "en": "Remember, cotton gets used up in the mill, so it's an intermediate good."
-       },
-       {
-        "hi": "Ab yahi goods ek picture me dekho.",
-        "dev": "अब यही गुड्स एक पिक्चर में देखो।",
-        "en": "Now look at these goods in a picture."
-       }
-      ]
-     }
-    },
-    {
-     "id": "s03",
-     "title": "Judge A",
-     "say": [
-      {
-       "hi": "Dekho, ghar ki car aur fridge, firm ki van aur fridge.",
-       "dev": "देखो, घर की कार और फ़्रिज, फ़र्म की वैन और फ़्रिज।",
-       "en": "Look: the home's car and fridge, the firm's van and fridge."
-      },
-      {
-       "hi": "Ye kai saal chalte hain, aur doodh, bread kuch din me khatam.",
-       "dev": "ये कई साल चलते हैं, और दूध, ब्रेड कुछ दिन में ख़त्म।",
-       "en": "These last for many years, and milk and bread are gone in a few days."
-      },
-      {
-       "hi": "To Assertion true hai ya false?",
-       "dev": "तो असर्शन ट्रू है या फ़ॉल्स?",
-       "en": "So is the Assertion true or false?"
+       "hi": "Ab paper ka kaunsa option likhoge?",
+       "dev": "अब पेपर का कौनसा ऑप्शन लिखोगे?",
+       "en": "Now which option of the paper will you write?"
       }
      ],
      "board": [
       {
-       "at": 0,
-       "type": "fig",
-       "fig": "goods"
-      },
-      {
-       "at": 0.12,
-       "type": "show",
-       "ids": [
-        "house"
-       ]
-      },
-      {
-       "at": 0.3,
-       "type": "show",
-       "ids": [
-        "hcar"
-       ]
-      },
-      {
-       "at": 0.45,
-       "type": "show",
-       "ids": [
-        "hfridge"
-       ]
-      },
-      {
-       "at": 0.62,
-       "type": "show",
-       "ids": [
-        "firm"
-       ]
-      },
-      {
-       "at": 0.78,
-       "type": "show",
-       "ids": [
-        "fvan"
-       ]
-      },
-      {
-       "at": 0.93,
-       "type": "show",
-       "ids": [
-        "ffridge"
-       ]
-      },
-      {
-       "at": 1.15,
-       "type": "show",
-       "ids": [
-        "bar1"
-       ]
-      },
-      {
-       "at": 1.3,
-       "type": "show",
-       "ids": [
-        "bar2"
-       ]
-      },
-      {
-       "at": 1.6,
-       "type": "show",
-       "ids": [
-        "milk"
-       ]
-      },
-      {
-       "at": 1.85,
-       "type": "show",
-       "ids": [
-        "bar3"
-       ]
-      },
-      {
-       "at": "ok:1.88",
-       "type": "show",
-       "ids": [
-        "dlab"
-       ]
-      },
-      {
-       "at": "ok:1.4",
-       "type": "point",
-       "head": "Check Assertion (A)",
-       "text": "Cars and refrigerators are not non-durable goods. They last for many years, so they are durable goods, whether households or firms use them. So A is **false**."
-      },
-      {
-       "at": "ok:2.15",
+       "at": "ok:1.1",
        "type": "mark",
        "target": "nd",
        "style": "highlight"
-      },
-      {
-       "at": "ok:2.22",
-       "type": "show",
-       "ids": [
-        "ndlab"
-       ]
       }
      ],
      "ask": {
       "kind": "mcq",
-      "device": "why",
-      "prompt": "Is Assertion (A) true or false?",
+      "paper": true,
+      "device": "spot-the-slip",
+      "prompt": "Judge A and R: tap one of the 4 options",
       "xp": 10,
       "options": [
        {
-        "v": "t-car",
-        "t": "True: a car lasts for years with a household or a firm",
+        "v": "a",
+        "t": "(A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
         "say": [
          {
-          "hi": "Haan, car kai saal chalti hai, ye baat sahi hai.",
-          "dev": "हाँ, कार कई साल चलती है, ये बात सही है।",
-          "en": "Yes, a car lasts for many years, that part is right."
-         },
-         {
-          "hi": "Par ruko, A in goods ko kya keh raha hai, ek ek word padh ke phir socho.",
-          "dev": "पर रुको, ए इन गुड्स को क्या कह रहा है, एक एक वर्ड पढ़ के फिर सोचो।",
-          "en": "But wait, read word by word what A calls these goods, then think again."
+          "hi": "Assertion me non-durable padho: car kitne saal chalti hai, phir socho.",
+          "dev": "असर्शन में नॉन ड्यूरेबल पढ़ो: कार कितने साल चलती है, फिर सोचो।",
+          "en": "Read non-durable in the Assertion: how many years does a car last; think again."
          }
         ]
        },
        {
-        "v": "f-dur",
-        "t": "False: they last for many years, so they are durable",
+        "v": "b",
+        "t": "(B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "say": [
+         {
+          "hi": "Ye option Assertion ko true maanta hai; non-durable word dobara padho, phir socho.",
+          "dev": "ये ऑप्शन असर्शन को ट्रू मानता है; नॉन ड्यूरेबल वर्ड दोबारा पढ़ो, फिर सोचो।",
+          "en": "This option takes the Assertion as true; read the word non-durable again and think again."
+         }
+        ]
+       },
+       {
+        "v": "c",
+        "t": "(C) Assertion (A) is true, but Reason (R) is false.",
+        "say": [
+         {
+          "hi": "Ye bhi Assertion ko true maanta hai; cars ke liye non-durable check karo, phir socho.",
+          "dev": "ये भी असर्शन को ट्रू मानता है; कार्स के लिए नॉन ड्यूरेबल चेक करो, फिर सोचो।",
+          "en": "This too takes the Assertion as true; check non-durable for cars and think again."
+         }
+        ]
+       },
+       {
+        "v": "d",
+        "t": "(D) Assertion (A) is false, but Reason (R) is true.",
         "ok": true,
         "say": [
          {
-          "hi": "Sahi pakda!",
-          "dev": "सही पकड़ा!",
-          "en": "Well caught!"
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
          },
          {
-          "hi": "Koi bhi use kare, cars, fridges kai saal chalte hain, to durable hain.",
-          "dev": "कोई भी यूज़ करे, कार्स, फ़्रिज कई साल चलते हैं, तो ड्यूरेबल हैं।",
-          "en": "Whoever uses them, cars and fridges last for many years, so they're durable."
-         },
-         {
-          "hi": "A inhe non-durable bolta hai, yahin mark jaata hai, to A false.",
-          "dev": "ए इन्हें नॉन ड्यूरेबल बोलता है, यहीं मार्क जाता है, तो ए फ़ॉल्स।",
-          "en": "A calls them non-durable; that's where the mark goes, so A is false."
-         }
-        ]
-       },
-       {
-        "v": "t-used",
-        "t": "True: goods that households consume get used up",
-        "say": [
-         {
-          "hi": "Ruko, ek hi ghar me doodh bhi hai aur fridge bhi.",
-          "dev": "रुको, एक ही घर में दूध भी है और फ़्रिज भी।",
-          "en": "Wait, the same home has milk and a fridge."
-         },
-         {
-          "hi": "Kya fridge bhi doodh ki tarah kuch din me khatam ho jaata hai, phir socho.",
-          "dev": "क्या फ़्रिज भी दूध की तरह कुछ दिन में ख़त्म हो जाता है, फिर सोचो।",
-          "en": "Think again: is the fridge used up in a few days like the milk?"
-         }
-        ]
-       },
-       {
-        "v": "f-use",
-        "t": "False: at home it is a consumer good, in a firm a capital good",
-        "say": [
-         {
-          "hi": "Dekho, ye reason sirf itna batata hai ki use kaun kar raha hai, ghar ya firm.",
-          "dev": "देखो, ये रीज़न सिर्फ़ इतना बताता है कि यूज़ कौन कर रहा है, घर या फ़र्म।",
-          "en": "Look, this reason only tells who is using the good, a home or a firm."
-         },
-         {
-          "hi": "Par A khud kehta hai ki user se farak nahi padta, to A ko kis word pe judge karoge, phir socho.",
-          "dev": "पर ए ख़ुद कहता है कि यूज़र से फ़र्क़ नहीं पड़ता, तो ए को किस वर्ड पे जज करोगे, फिर सोचो।",
-          "en": "But A itself says the user makes no difference, so think again which word you will judge A on."
+          "hi": "Cars kai saal chalti hain: Assertion false, par Reason true.",
+          "dev": "कार्स कई साल चलती हैं: असर्शन फ़ॉल्स, पर रीज़न ट्रू।",
+          "en": "Cars last for many years: the Assertion is false, but the Reason is true."
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Ek kaam karo, A ka har word dhyan se padho, aur socho ki fridge kitne saal chalta hai.",
-        "dev": "एक काम करो, ए का हर वर्ड ध्यान से पढ़ो, और सोचो कि फ़्रिज कितने साल चलता है।",
-        "en": "Do one thing: read every word of A carefully, and think how many years a fridge lasts."
+        "hi": "Assertion ka har word padho: sab sach hai kya?",
+        "dev": "असर्शन का हर वर्ड पढ़ो: सब सच है क्या?",
+        "en": "Read every word of the Assertion: is all of it true?"
        }
       ]
      }
@@ -371,27 +171,32 @@
    ]
   },
   {
-   "id": "reason",
-   "title": "R on its own",
+   "id": "proof",
+   "title": "Check A, check R, the answer",
    "scenes": [
     {
-     "id": "s04",
-     "title": "Judge R",
+     "id": "s03",
+     "title": "The proof",
      "say": [
       {
-       "hi": "Ab Reason, ghar ki car consumer durable hai, firm ki van capital good.",
-       "dev": "अब रीज़न, घर की कार कंज़्यूमर ड्यूरेबल है, फ़र्म की वैन कैपिटल गुड।",
-       "en": "Now the Reason: the home's car is a consumer durable, the firm's van a capital good."
+       "hi": "Check A: household ki car ho ya firm ki, dono kai saal chalti hain.",
+       "dev": "चेक ए: हाउसहोल्ड की कार हो या फ़र्म की, दोनों कई साल चलती हैं।",
+       "en": "Check A: a household’s car or a firm’s, both last for many years."
       },
       {
-       "hi": "Reason kehta hai, dono me durability common hai, bas end users alag.",
-       "dev": "रीज़न कहता है, दोनों में ड्यूरेबिलिटी कॉमन है, बस एंड यूज़र्स अलग।",
-       "en": "The Reason says both share durability; only the end users differ."
+       "hi": "Isliye dono durable hain, aur Assertion false hai.",
+       "dev": "इसलिए दोनों ड्यूरेबल हैं, और असर्शन फ़ॉल्स है।",
+       "en": "So both are durable, and the Assertion is false."
       },
       {
-       "hi": "R bhi judge karo: dono verdicts grid ke kis cell me milte hain?",
-       "dev": "आर भी जज करो: दोनों वर्डिक्ट्स ग्रिड के किस सेल में मिलते हैं?",
-       "en": "Now judge R too: in which cell of the grid do your two verdicts meet?"
+       "hi": "Check R: pehli consumer durable hai, doosri capital good; sirf end users alag hain.",
+       "dev": "चेक आर: पहली कंज़्यूमर ड्यूरेबल है, दूसरी कैपिटल गुड; सिर्फ़ एंड यूज़र्स अलग हैं।",
+       "en": "Check R: the first is a consumer durable, the second a capital good; only the end users differ."
+      },
+      {
+       "hi": "Isliye Reason true hai; answer option D: Assertion false, Reason true.",
+       "dev": "इसलिए रीज़न ट्रू है; आंसर ऑप्शन डी: असर्शन फ़ॉल्स, रीज़न ट्रू।",
+       "en": "So the Reason is true; the answer is option D: the Assertion is false, but the Reason is true."
       }
      ],
      "board": [
@@ -401,158 +206,70 @@
        "fig": "goods"
       },
       {
-       "at": 0.05,
+       "at": 0.3,
        "type": "show",
        "ids": [
-        "house",
-        "hcar",
-        "hfridge",
-        "firm",
-        "fvan",
-        "ffridge",
-        "milk",
-        "bar1",
-        "bar2",
-        "bar3",
-        "dlab",
-        "ndlab"
+        "c1",
+        "c2"
        ]
       },
       {
-       "at": 0.5,
+       "at": 0.7,
        "type": "show",
-       "ids": [
-        "lblcd"
-       ]
-      },
-      {
-       "at": 0.88,
-       "type": "show",
-       "ids": [
-        "lblcap"
-       ]
-      },
-      {
-       "at": 1.45,
-       "type": "pulse",
        "ids": [
         "bar1",
         "bar2"
        ]
       },
       {
-       "at": 1.85,
-       "type": "pulse",
+       "type": "point",
+       "head": "Check Assertion (A)",
+       "text": "Cars and refrigerators are not non-durable goods. They last for many years, so they are durable goods, whether households or firms use them. So A is **false**.",
+       "at": 1.1
+      },
+      {
+       "at": 2.3,
+       "type": "show",
        "ids": [
-        "house",
-        "firm"
+        "t1"
        ]
       },
       {
-       "at": "ok:0.5",
-       "type": "point",
-       "head": "Check Reason (R)",
-       "text": "Consumer durable goods (used by households) and capital goods (used by firms) both last for many years. Only their end users are different. So R is **true**."
+       "at": 2.55,
+       "type": "show",
+       "ids": [
+        "t2"
+       ]
       },
       {
-       "at": "ok:1.7",
+       "at": 2.8,
+       "type": "show",
+       "ids": [
+        "dlab"
+       ]
+      },
+      {
+       "type": "point",
+       "head": "Check Reason (R)",
+       "text": "Consumer durable goods (used by households) and capital goods (used by firms) both last for many years. Only their end users are different. So R is **true**.",
+       "at": 3.05
+      },
+      {
+       "at": 3.45,
        "type": "write",
        "wrap": true,
        "color": "green",
        "mark": "1",
        "text": "Answer: (D) Assertion (A) is false, but Reason (R) is true."
       }
-     ],
-     "ask": {
-      "kind": "cell",
-      "device": "where-in-grid",
-      "prompt": "Tap the cell that matches your verdicts on A and R",
-      "xp": 10,
-      "rows": 2,
-      "cols": 2,
-      "ok": [
-       2,
-       1
-      ],
-      "bracket": "none",
-      "rowh": [
-       "A true",
-       "A false"
-      ],
-      "colh": [
-       "R true",
-       "R false"
-      ],
-      "value": "(D)",
-      "wrong": [
-       {
-        "cell": [
-         1,
-         1
-        ],
-        "say": [
-         {
-          "hi": "Ruko, is row me Assertion true hai, par abhi humne dekha cars aur fridges non-durable nahi, phir socho.",
-          "dev": "रुको, इस रो में असर्शन ट्रू है, पर अभी हमने देखा कार्स और फ़्रिज नॉन ड्यूरेबल नहीं, फिर सोचो।",
-          "en": "Wait, this row has the Assertion true, but we just saw cars and fridges aren't non-durable, so think again."
-         }
-        ]
-       },
-       {
-        "cell": [
-         1,
-         2
-        ],
-        "say": [
-         {
-          "hi": "Assertion ka verdict tumne abhi diya tha, ye row uska opposite hai, phir socho.",
-          "dev": "असर्शन का वर्डिक्ट तुमने अभी दिया था, ये रो उसका ऑपोज़िट है, फिर सोचो।",
-          "en": "You gave the Assertion's verdict a moment ago; this row is its opposite, so think again."
-         }
-        ]
-       },
-       {
-        "cell": [
-         2,
-         2
-        ],
-        "say": [
-         {
-          "hi": "Picture me dono goods ki life bars dekho, durability common hai ya nahi, phir socho.",
-          "dev": "पिक्चर में दोनों गुड्स की लाइफ़ बार्स देखो, ड्यूरेबिलिटी कॉमन है या नहीं, फिर सोचो।",
-          "en": "Look at the life bars of both goods in the picture and think again whether durability is common."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Row Assertion ke verdict se chuno, column Reason ke verdict se.",
-        "dev": "रो असर्शन के वर्डिक्ट से चुनो, कॉलम रीज़न के वर्डिक्ट से।",
-        "en": "Choose the row by the Assertion's verdict and the column by the Reason's."
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Sahi, R true hai, dono goods kai saal chalte hain, sirf end user alag.",
-        "dev": "सही, आर ट्रू है, दोनों गुड्स कई साल चलते हैं, सिर्फ़ एंड यूज़र अलग।",
-        "en": "Right, R is true: both goods last for many years, only the end user differs."
-       },
-       {
-        "hi": "Assertion false hai, to options A, B, C gaye, sirf D bachta hai.",
-        "dev": "असर्शन फ़ॉल्स है, तो ऑप्शन्स ए, बी, सी गए, सिर्फ़ डी बचता है।",
-        "en": "The Assertion is false, so options A, B and C go; only D is left."
-       }
-      ]
-     }
+     ]
     }
    ]
   }
  ],
  "remember": [
-  "Read A word by word: non-durable ≠ durable",
-  "Judge R on its own, even if A is false",
-  "A false: (A), (B), (C) are out"
+  "Read every word of the Assertion",
+  "One flipped word: non-durable ≠ durable"
  ],
  "words": [
   [
@@ -599,27 +316,22 @@
  "end": {
   "title": "One flipped word: option (D)",
   "card": "Read every word before you judge.",
+  "answer": true,
   "say": [
    {
-    "hi": "Yaad rakho, A ko word by word padho, cars aur fridges durable hain, non-durable nahi.",
-    "dev": "याद रखो, ए को वर्ड बाय वर्ड पढ़ो, कार्स और फ़्रिज ड्यूरेबल हैं, नॉन ड्यूरेबल नहीं।",
-    "en": "Remember: read A word by word; cars and fridges are durable, not non-durable."
+    "hi": "Yaad rakho, Assertion ka har word padho.",
+    "dev": "याद रखो, असर्शन का हर वर्ड पढ़ो।",
+    "en": "Remember: read every word of the Assertion."
    },
    {
-    "hi": "R ko alag se judge karo, A false ho tab bhi.",
-    "dev": "आर को अलग से जज करो, ए फ़ॉल्स हो तब भी।",
-    "en": "Judge R on its own, even when A is false."
-   },
-   {
-    "hi": "Assertion false ho, to options A, B, C bahar, sirf D bachta hai.",
-    "dev": "असर्शन फ़ॉल्स हो, तो ऑप्शन्स ए, बी, सी बाहर, सिर्फ़ डी बचता है।",
-    "en": "If the Assertion is false, options A, B and C are out; only D is left."
+    "hi": "Yahan ek flipped word, non-durable, ne poora mark decide kiya.",
+    "dev": "यहाँ एक फ़्लिप्ड वर्ड, नॉन ड्यूरेबल, ने पूरा मार्क डिसाइड किया।",
+    "en": "Here one flipped word, non-durable, decided the whole mark."
    }
   ],
   "remember_at": [
-   0.55,
-   1.4,
-   2.4
+   0.5,
+   1.5
   ]
  }
 }

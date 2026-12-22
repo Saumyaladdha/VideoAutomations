@@ -14,437 +14,264 @@ Subject: Geography · pattern: compare-or-differentiate · format: table
 Identify the types of animal rearing shown in Case 1 and Case 2. Compare them on the basis of any five points.
 
 
-**Hook on the question screen:** Rohan compared Tenzin and Peter in three lines, and only one of them earns a mark. Can you catch the other two?
+**Hook on the question screen:** Tenzin's family moves with the seasons; Peter's farm never moves. Most students name Case 1 wrongly. Name both types, then build the five-mark table.
 
 ## Intro (question screen)
 
-> **Aaj tum examiner bhi ho, ek copy me galti pakadni hai.**  
-> _Today you are the examiner too: there is a mistake to catch in a copy._
-> **Pehle do families ki kahani dekho, Tenzin aur Peter.**  
-> _First look at the story of two families, Tenzin and Peter._
-> **Phir unhi se paanch marks ki table banegi.**  
-> _Then a five-mark table will be built from them._
+> **Do cases, paanch marks, ek table.**  
+> _Two cases, five marks, one table._
 
 ## 1. Two cases, two types
 
-### s01 · Two families
+### s01 · The two cases  (11 s)
 
-> **Tenzin ki family sheep lekar summer me mountain pastures jaati hai, aur winter me wapas.**  
-> _Tenzin's family takes its sheep to the mountain pastures in summer, and back in winter._
-> **Peter ke farm par only cattle hain, aur unka meat doosre countries jaata hai.**  
-> _Peter's farm has only cattle, and their meat goes to other countries._
+> **Case 1: Tenzin ki family sheep ke saath plains se mountain pastures jaati hai.**  
+> _Case 1: Tenzin's family goes with its sheep from the plains to the mountain pastures._
+> **Case 2: Peter permanent farm par only cattle rakhta hai, meat export hota hai.**  
+> _Case 2: Peter keeps only cattle on a permanent farm, and the meat is exported._
 
 **Board**
 
-- *sentence 0* — question card
 - *sentence 0* — figure "cases"
-- *sentence 0.05* — figure shows land
-- *sentence 0.18* — figure shows family
-- *sentence 0.3* — highlight "c1move" in the question
-- *sentence 0.35* — figure shows sheep
-- *sentence 0.6* — figure shows path
-- *sentence 1.1* — figure shows fence
-- *sentence 1.25* — figure shows cattle
-- *sentence 1.3* — highlight "c2one" in the question
-- *sentence 1.6* — figure shows export
-- *sentence 1.75* — highlight "c2export" in the question
+- *sentence 0.3* — pulses c1
+- *sentence 1.1* — figure shows c2
 
-### s02 · Rohan's copy
+### s02 · Name both types  (4 s)
 
-> **Rohan ne in dono ki comparison ki teen lines aise likhi hain.**  
-> _Rohan wrote three lines comparing the two like this._
-> **Tum examiner bano, har line sahi ya galat?**  
-> _Be the examiner: is each line right or wrong?_
+> **To ye animal rearing ke kaunse do types hain?**  
+> _So which two types of animal rearing are these?_
 
 **Board**
 
-- *sentence 0.15* — Rohan’s answer: Purpose: Tenzin own use, Peter sale / Animals: Tenzin sheep, Peter cattle / Capital: Tenzin high, Peter low
-- *during the praise 2.45* — underline "typ" in the question
-- *during the praise 2.8* — underline "five" in the question
+- *during the praise 0.3* — figure shows name1
+- *during the praise 0.6* — figure shows name2
+- *during the praise 0.8* — writes "Case 1 shows **nomadic herding (pastoral nomadism)**" (wraps)
+- *during the praise 1.4* — writes "and Case 2 shows **commercial livestock rearing (ranching)**." (wraps) (indent 1)
 
-**Ask (examine):** Mark each line of Rohan's copy
+**Ask (mcq):** Case 1 and Case 2 show which types? Tap one pair.
 
-- line 1: ✓ right
-  > **Tenzin ke jaanwar family ke kaam aate hain, aur Peter ka meat bikta hai.**  
-  > _Tenzin's animals serve the family, and Peter's meat is sold._
-  > **To is line me galti kahan hai, phir dekho.**  
-  > _So where is the mistake in this line; look again._
+- ❌ **Transhumance · Dairy farming**
+  > **Transhumance seasonal movement ka naam hai; dairy me milk bikta hai.**  
+  > _Transhumance is the name of a seasonal movement; in dairy farming milk is sold._
+  > **Dono cases dobara dekho, phir socho.**  
+  > _Look at both cases again, and think again._
 
-- line 2: ✗ wrong
-  > **Ranch par sheep bhi paali jaati hain, aur herders cattle bhi rakhte hain.**  
-  > _Sheep are reared on ranches too, and herders keep cattle too._
-  > **To sheep versus cattle sach me fark hai, phir socho.**  
-  > _So is sheep against cattle really a difference; think again._
+- ❌ **Nomadic herding · Factory farming**
+  > **Factory farming me animals stalls aur pens me rehte hain.**  
+  > _In factory farming the animals are kept in stalls and pens._
+  > **Peter ke fenced parcels dekho, phir socho.**  
+  > _Look at Peter's fenced parcels, and think again._
 
-- line 3: ✗ wrong
-  > **Fences, packing aur export me bahut paisa lagta hai.**  
-  > _Fences, packing and export need a lot of money._
-  > **Capital kiska high hai, phir socho.**  
-  > _Whose capital is high; think again._
+- ✅ **Nomadic herding · Commercial livestock rearing**
+  > **Kamaal!**  
+  > _Brilliant!_
+  > **Transhumance movement ka naam hai; type nomadic herding hai.**  
+  > _Transhumance is the name of the movement; the type is nomadic herding._
 
-- **When done:**
-  > **Shabaash, examiner!**  
-  > _Well done, examiner!_
-  > **Sheep aur cattle dono taraf mil sakte hain, aur capital ki sides swap ho gayi thin, Peter ka high hai.**  
-  > _Sheep and cattle can be found on both sides, and the capital sides were swapped: Peter's is high._
-  > **Ab sahi copy, question do kaam maangta hai, dono types ka naam, phir five points ki comparison.**  
-  > _Now the right copy: the question asks for two things, the names of both types, then a comparison on five points._
+- ❌ **Transhumance · Commercial livestock rearing**
+  > **Case 2 sahi hai, par transhumance seasonal movement ka naam hai.**  
+  > _Case 2 is right, but transhumance is the name of a seasonal movement._
+  > **Question type poochta hai, phir socho.**  
+  > _The question asks for the type; think again._
 
 - **Hint (if idle):**
-  > **Har line ko picture se milao, kaun kya karta hai.**  
-  > _Match each line with the picture: who does what._
-
-
-### s03 · Case 1
-
-> **Tenzin ki family jaanwaron ke saath khud chalti hai, aur unhi par jeeti hai.**  
-> _Tenzin's family itself moves with its animals and lives on them._
-> **Picture me dekho, unka ghar ek tent hai, jo jaanwaron ke saath chalta hai.**  
-> _Look at the picture: their home is a tent that moves with the animals._
-> **To Case 1 me animal rearing ka kaunsa type hai?**  
-> _So which type of animal rearing is Case 1?_
-
-**Board**
-
-- *sentence 0.45* — pulses path
-- *sentence 0.8* — underline "c1needs" in the question
-- *sentence 1.4* — pulses family
-- *during the praise 1.3* — figure shows name1
-- *during the praise 1.6* — writes "Case 1 shows **nomadic herding (pastoral nomadism)**" (wraps)
-
-**Ask (mcq):** Case 1 shows which type?
-
-- ❌ **Transhumance**
-  > **Transhumance ek movement ka naam hai, summer me upar aur winter me neeche.**  
-  > _Transhumance is the name of a movement: up in summer and down in winter._
-  > **Question types of animal rearing poochta hai, phir socho.**  
-  > _The question asks for the types of animal rearing; think again._
-
-- ❌ **Shifting cultivation**
-  > **Shifting cultivation crops ki farming hai, forest clear karke.**  
-  > _Shifting cultivation is the farming of crops on cleared forest land._
-  > **Picture me fields hain ya animals, phir dekho.**  
-  > _Are there fields or animals in the picture; look again._
-
-- ✅ **Nomadic herding**
-  > **Sahi socha!**  
-  > _Well reasoned!_
-  > **Ye nomadic herding hai, NCERT ka doosra naam pastoral nomadism.**  
-  > _This is nomadic herding; NCERT's other name for it is pastoral nomadism._
-  > **Plains se pastures aur wapas jaana transhumance hai, par wo movement hai, type nahi.**  
-  > _Going from the plains to the pastures and back is transhumance, but that is a movement, not a type._
-
-
-### s04 · Case 2
-
-> **Ab Peter, uske paas only cattle hain, aur wo bhi ek permanent farm par.**  
-> _Now Peter: he has only cattle, and that too on a permanent farm._
-> **Picture me Peter ka farm aur ship dekho.**  
-> _Look at Peter's farm and the ship in the picture._
-> **Case 2 ka type kya hai, aur kitne sure ho?**  
-> _What type is Case 2, and how sure are you?_
-
-**Board**
-
-- *sentence 0.4* — pulses cattle
-- *sentence 0.8* — underline "c2perm" in the question
-- *sentence 1.55* — pulses fence
-- *sentence 1.6* — underline "c2fence" in the question
-- *sentence 1.85* — pulses export
-- *during the praise 1.5* — figure shows name2
-- *during the praise 1.8* — writes "and Case 2 shows **commercial livestock rearing (ranching)**." (wraps) (indent 1)
-
-**Ask (mcq):** Case 2 shows which type?
-
-_The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing ×½ XP)._
-
-- **Sure, but wrong:**
-  > **Itne sure the, chalo ek baar picture dobara dekho.**  
-  > _You were so sure; let us look at the picture once more._
-
-- ❌ **Dairy farming**
-  > **Only cattle dekh kar dairy socha, par dairy farming milk ke liye hoti hai.**  
-  > _You thought dairy because of only cattle, but dairy farming is for milk._
-  > **Ship par Peter kya bhejta hai, phir dekho.**  
-  > _What does Peter send on the ship; look again._
-
-- ✅ **Commercial livestock rearing**
-  > **Kya baat hai!**  
-  > _Excellent!_
-  > **Fenced parcels wala permanent ranch, aur meat ka export, ye commercial livestock rearing hai, yaani ranching.**  
-  > _A permanent ranch of fenced parcels and meat for export: this is commercial livestock rearing, that is, ranching._
-  > **Ab copy par dono naam hain, aur poori table inhi do columns par khadi hogi.**  
-  > _Now both names are on the copy, and the whole table will stand on these two columns._
-
-- ❌ **Mixed farming**
-  > **Mixed farming me crops aur animals dono hote hain.**  
-  > _Mixed farming has both crops and animals._
-  > **Peter ke farm par koi crop hai, phir socho.**  
-  > _Is there any crop on Peter's farm; think again._
+  > **Movement ka naam aur rearing ka type, do alag cheezein hain.**  
+  > _The name of a movement and the type of rearing are two different things._
 
 
 ## 2. Five bases, one row each
 
-### s05 · Row 1
+### s03 · Rows 1 and 2  (20 s)
 
-> **Ab compare, yaani table, har row me ek basis aur dono sides.**  
-> _Now compare, that is a table: each row has one basis and both sides._
-> **Tenzin aur Peter upar picture me hain, har row ka jawab wahin se niklega.**  
-> _Tenzin and Peter are in the picture above; every row's answer will come from there._
-> **Tenzin ke jaanwar family ko food, clothing aur shelter dete hain, Peter ka meat bikta hai.**  
-> _Tenzin's animals give the family food, clothing and shelter; Peter's meat is sold._
-> **Ye fark kis basis ka hai?**  
-> _Which basis is this difference about?_
+> **Ab comparison: paanch bases, har row ek mark.**  
+> _Now the comparison: five bases, one mark a row._
+> **Pehla basis purpose: nomadic herding primitive subsistence activity hai, commercial rearing me products export hote hain.**  
+> _The first basis is purpose: nomadic herding is a primitive subsistence activity; in commercial rearing the products are exported._
+> **Doosra basis movement: herders pastures aur water ki search me ghoomte hain.**  
+> _The second basis is movement: herders move in search of pastures and water._
+> **Ranch permanent hai; animals bas ek fenced parcel se doosre me jaate hain.**  
+> _A ranch is permanent; the animals only go from one fenced parcel to another._
 
 **Board**
 
-- *sentence 0* — figure "cases"
-- *sentence 0* — figure shows land, family, sheep, path, fence, cattle, export, name1, name2
-- *sentence 1.4* — pulses name1, name2
-- *sentence 2.35* — pulses family
-- *sentence 2.8* — pulses export
-- *sentence 1.0* — table "t1" (rows wait for reveal)
-    | Basis | Nomadic herding | Commercial livestock rearing |
+- *sentence 0.3* — table "t1" (rows wait for reveal)
+    | Basis | Nomadic herding (Case 1) | Commercial livestock rearing (Case 2) |
     | 0: Purpose | It is a primitive subsistence activity. Herders rely on animals for food, clothing, shelter, tools and transport. | It is a commercial activity. Meat, wool, hides and skin are exported to different world markets. |
     | 1: Movement | Herders move from one place to another with their livestock in search of pastures and water. | It is practised on permanent ranches. Animals are only moved from one fenced parcel to another. |
     | 2: Capital and method | It is carried on by tradition with the help of natural pastures. | It is more organised and capital intensive, and is run on a scientific basis. |
     | 3: Animals | A wide variety of animals is kept in different regions, such as cattle, sheep, goats, camel, yak and reindeer. | It is a specialised activity in which only one type of animal is reared, such as sheep, cattle, goats or horses. |
-- *during the praise 1.2* — writes into "t1": 0  **[1]**
+- *sentence 1.2* — writes into "t1": 0  **[1]**
+- *sentence 2.2* — writes into "t1": 1  **[1]**
 
-**Ask (tiles):** Food for the family, meat for sale: which basis?
+### s04 · Row 3  (8 s)
 
-- ❌ **Movement**
-  > **Movement batata hai jaanwar kahan jaate hain.**  
-  > _Movement tells where the animals go._
-  > **Yahan baat ye hai ki jaanwar kiske liye hain, phir socho.**  
-  > _Here the point is whom the animals are for; think again._
-
-- ✅ **Purpose**
-  > **Bahut badhiya!**  
-  > _Very good!_
-  > **Purpose, nomadic herding ek primitive subsistence activity hai, herders food, clothing, shelter, tools aur transport ke liye animals par rely karte hain.**  
-  > _Purpose: nomadic herding is a primitive subsistence activity; herders rely on animals for food, clothing, shelter, tools and transport._
-  > **Commercial side par meat, wool, hides aur skin world markets me export hote hain, jaise Peter ka meat.**  
-  > _On the commercial side, meat, wool, hides and skin are exported to world markets, like Peter's meat._
-
-- ❌ **Animals**
-  > **Animals ka basis batata hai kitni tarah ke jaanwar hain.**  
-  > _The animals basis tells how many kinds of animals there are._
-  > **Food aur sale kis sawaal ka jawab hai, phir socho.**  
-  > _Food and sale answer which question; think again._
-
-
-### s06 · Which side?
-
-> **Agli do rows ke phrases Kabir ne likhe, par sides mix kar di.**  
-> _Kabir wrote the phrases for the next two rows, but mixed up the sides._
-> **Side ka test simple hai, family ki zaroorat aur purana tareeka ek taraf, bechna, paisa aur planning doosri taraf.**  
-> _The test for the side is simple: the family's needs and the old way on one side; selling, money and planning on the other._
-> **To batao, har phrase kis side ka hai?**  
-> _So tell me, which side does each phrase belong to?_
+> **Teesra basis: nomadic herding tradition se chalti hai, natural pastures par.**  
+> _The third basis: nomadic herding is carried on by tradition, on natural pastures._
+> **To ranching kis cheez me intensive hai?**  
+> _So in what is ranching intensive?_
 
 **Board**
 
-- *during the praise 1.2* — pulses path
-- *during the praise 1.3* — writes into "t1": 1  **[1]**
-- *during the praise 1.6* — pulses fence
-- *during the praise 2.2* — pulses family
-- *during the praise 2.3* — writes into "t1": 2  **[1]**
+- *sentence 0.4* — writes "Row 3 · nomadic herding: by tradition, on natural pastures" (wraps)
+- *during the praise 0.4* — writes "Peter's ranch: fences, packing, export, all need capital" (wraps)
+- *during the praise 1.2* — writes into "t1": 2  **[1]**
 
-**Ask (sort):** Put each phrase on its side
+**Ask (tiles):** Ranching is '___ intensive'. Tap the word.
 
-- **in search of pastures** → Nomadic herding
-  > **Ranch par ghaas fenced parcels ke andar hi hai.**  
-  > _On a ranch, the grass is inside the fenced parcels themselves._
-  > **Pastures dhoondhne kaun nikalta hai, phir socho.**  
-  > _Who goes out looking for pastures; think again._
+- ❌ **labour**
+  > **Labour intensive wo hai jahan bahut workers chahiye.**  
+  > _Labour intensive is where many workers are needed._
+  > **Peter ke farm par kya-kya laga hai, phir socho.**  
+  > _Think again: what all has gone into Peter's farm?_
 
-- **one fenced parcel** → Ranching
-  > **Moved dekh ke nomadic maan liya?**  
-  > _Did you take it as nomadic because of moved?_
-  > **Fence permanent place par lagti hai ya moving path par, phir socho.**  
-  > _Is a fence put up at a permanent place or on a moving path; think again._
+- ✅ **capital**
+  > **Badhiya!**  
+  > _Good!_
+  > **Fences, packing, export, sab me capital lagta hai, aur method scientific hai.**  
+  > _Fences, packing and export all need capital, and the method is scientific._
 
-- **by tradition** → Nomadic herding
-  > **Tradition matlab peedhiyon se chala aa raha tareeka.**  
-  > _Tradition means a way handed down over generations._
-  > **Purana tareeka kiska hai, phir socho.**  
-  > _Whose is the old way; think again._
-
-- **scientific basis** → Ranching
-  > **Science lagane me paisa aur planning lagti hai.**  
-  > _Applying science needs money and planning._
-  > **Kis type me capital zyada hai, phir socho.**  
-  > _Which type has more capital; think again._
-
-- **When done:**
-  > **Kamaal kar diya!**  
-  > _Brilliant work!_
-  > **Doosri row movement, herders pastures aur paani ki talaash me ghoomte hain, par ranch par animals bas ek fenced parcel se doosre me jaate hain.**  
-  > _Row two is movement: herders move in search of pastures and water, but on a ranch the animals only move from one fenced parcel to another._
-  > **Teesri row capital and method, ek taraf tradition aur natural pastures, doosri taraf organised, capital intensive aur scientific.**  
-  > _Row three is capital and method: tradition and natural pastures on one side; organised, capital intensive and scientific on the other._
+- ❌ **land**
+  > **Ranch bada hai, par ye row method ki hai.**  
+  > _A ranch is big, but this row is about the method._
+  > **Organised, scientific method ko kya chahiye, phir socho.**  
+  > _Think again: what does an organised, scientific method need?_
 
 - **Hint (if idle):**
-  > **Har phrase ka deciding word dhoondho, pastures, fence, tradition, science.**  
-  > _Find the deciding word of each phrase: pastures, fence, tradition, science._
+  > **Peter ka case dekho: uska farm kin cheezon par chalta hai?**  
+  > _Look at Peter's case: what does his farm run on?_
 
 
-### s07 · Animals
+### s05 · Row 4  (7 s)
 
-> **Chauthi row animals, yahin Rohan ki galti thi.**  
-> _Row four is animals, right where Rohan went wrong._
-> **Nomadic herders cattle, sheep, goats, camel, yak aur reindeer tak rakhte hain, alag alag regions me.**  
-> _Nomadic herders keep cattle, sheep, goats, camel, yak and even reindeer, in different regions._
-> **Only one type of animal kis cell me jaayega?**  
-> _Which cell does only one type of animal go into?_
+> **Chautha basis animals.**  
+> _The fourth basis is animals._
+> **Rohan aur Meera ne ye row alag-alag likhi hai.**  
+> _Rohan and Meera have written this row differently._
+> **To kiski row mark layegi?**  
+> _So whose row will earn the mark?_
 
 **Board**
 
-- *sentence 1.3* — pulses sheep
-- *during the praise 1.3* — pulses cattle
-- *during the praise 1.5* — writes into "t1": 3  **[1]**
-- *during the praise 2.45* — writes "Sheep and cattle appear on both sides, so 'sheep against cattle' is not a difference." (wraps)
+- *sentence 0* — two answers: Rohan: Nomadic herding: / sheep / Commercial: / cattle | Meera: Nomadic herding: / a wide variety / Commercial: / only one type
+- *during the praise 0.5* — writes into "t1": 3  **[1]**
 
-**Ask (cell):** Where does 'only one type of animal' go?
+**Ask (two):** Whose 'Animals' row earns the mark? Tap a name.
 
-- **When done:**
-  > **Bilkul theek!**  
-  > _Exactly right!_
-  > **Ranch sirf ek hi type paalta hai, jabki nomadic herders ke paas wide variety hoti hai.**  
-  > _A ranch rears only one type, and nomadic herders have a wide variety._
-  > **Sheep aur cattle dono sides par hain, isliye sheep versus cattle fark nahi hai.**  
-  > _Sheep and cattle are on both sides, so sheep against cattle is not a difference._
+- ❌ **Rohan**
+  > **Sheep ranches par bhi hain, aur herders cattle bhi rakhte hain.**  
+  > _Sheep are on ranches too, and herders keep cattle too._
+  > **Real difference dhoondho, phir socho.**  
+  > _Look for the real difference, and think again._
+
+- ✅ **Meera**
+  > **Zabardast!**  
+  > _Superb!_
+  > **Difference variety ka hai: nomadic me many animals, ranching me only one type.**  
+  > _The difference is variety: many animals in nomadic herding, only one type in ranching._
+
+- ❌ **Both**
+  > **Rohan ki row sirf in do cases par chalti hai.**  
+  > _Rohan's row works only for these two cases._
+  > **Question types compare karta hai, phir socho.**  
+  > _The question compares the types; think again._
 
 - **Hint (if idle):**
-  > **Basis animals hai, aur ek hi type rakhna specialisation hai.**  
-  > _The basis is animals, and keeping only one type is specialisation._
+  > **Kya ranch par sirf cattle hi rear kiye jaate hain?**  
+  > _Are only cattle reared on ranches?_
 
 
 ## 3. Main areas on the map
 
-### s08 · Main areas
+### s06 · The third area  (14 s)
 
-> **Last basis main areas, aur yahan sirf NCERT ki places chalti hain.**  
-> _The last basis is main areas, and here only NCERT's places count._
-> **Nomadic herding ke areas map par dekho, pehle commercial side decide karo.**  
-> _See the areas of nomadic herding on the map; first decide the commercial side._
-> **Isi chapter me grain aur dairy farming ki lists bhi hain, aur bachche unhe mila dete hain.**  
-> _The same chapter has lists for grain and dairy farming too, and students mix them up._
-> **Commercial livestock rearing ke column me kaunsi list jaayegi?**  
-> _Which list goes in the commercial livestock rearing column?_
+> **Paanchva basis main areas.**  
+> _The fifth basis is main areas._
+> **Nomadic herding ka core region North Africa se Mongolia aur Central China tak hai.**  
+> _The core region of nomadic herding runs from North Africa to Mongolia and Central China._
+> **Doosra region tundra of Eurasia hai.**  
+> _The second region is the tundra of Eurasia._
+> **Teesra area southern hemisphere me hai: A, B ya C?**  
+> _The third area is in the southern hemisphere: A, B or C?_
 
 **Board**
 
-- *sentence 0.05* — figure "areas"
-- *sentence 3.1* — table "t2" (rows wait for reveal): Row 5 of the same table
-    | Basis | Nomadic herding | Commercial livestock rearing |
+- *sentence 0* — figure "areas"
+- *sentence 1.15* — figure shows pin_north_africa, lab_north_africa
+- *sentence 1.5* — figure shows pin_mongolia, lab_mongolia
+- *sentence 1.75* — figure shows pin_central_china, lab_central_china
+- *sentence 2.4* — figure shows pin_tundra_of_eurasia, lab_tundra_of_eurasia
+- *sentence 3.3* — figure shows pin_a, lab_a, pin_b, lab_b, pin_c, lab_c
+- *sentence 3.4* — status line "Named pins: areas of nomadic herding"
+- *during the praise 0.5* — figure hides pin_b, lab_b, pin_c, lab_c
+- *during the praise 0.5* — figure shows pin_madagascar, lab_madagascar
+- *during the praise 0.6* — status line "A is South-west Africa"
+
+**Ask (pick):** Tap A, B or C on the map: the third area of nomadic herding.
+
+- ✅ **A**
+  > **Shaandaar!**  
+  > _Splendid!_
+  > **A South-west Africa hai, aur saath me Madagascar.**  
+  > _A is South-west Africa, and with it Madagascar._
+
+- ❌ **B**
+  > **B Argentina hai, jo ranching ka country hai.**  
+  > _B is Argentina, which is a ranching country._
+  > **Nomadic herding ka area dhoondho, phir socho.**  
+  > _Look for the area of nomadic herding, and think again._
+
+- ❌ **C**
+  > **C Australia hai, wahan commercial ranches hain.**  
+  > _C is Australia, where there are commercial ranches._
+  > **Baaki do me se chuno, phir socho.**  
+  > _Choose from the other two, and think again._
+
+- **Hint (if idle):**
+  > **Ranching ke countries yaad karo, unhe hata do.**  
+  > _Recall the countries of ranching, and rule them out._
+
+
+### s07 · Row 5  (12 s)
+
+> **To nomadic side me South-west Africa aur Madagascar bhi likho.**  
+> _So on the nomadic side, write South-west Africa and Madagascar too._
+> **Commercial side: New Zealand, Australia, Argentina, Uruguay aur United States of America.**  
+> _The commercial side: New Zealand, Australia, Argentina, Uruguay and United States of America._
+> **Paanch rows, paanch marks poore.**  
+> _Five rows, all five marks._
+
+**Board**
+
+- *sentence 0.1* — table "t2" (rows wait for reveal): Row 5 of the same table
+    | Basis | Nomadic herding (Case 1) | Commercial livestock rearing (Case 2) |
     | 0: Main areas | North Africa to Mongolia and Central China, tundra region of Eurasia, South-west Africa and Madagascar. | New Zealand, Australia, Argentina, Uruguay and United States of America. |
-- *sentence 1.1* — figure shows pin_north_africa, lab_north_africa
-- *sentence 1.2* — figure shows pin_mongolia, lab_mongolia
-- *sentence 1.3* — figure shows pin_central_china, lab_central_china
-- *sentence 1.4* — figure shows pin_tundra_of_eurasia, lab_tundra_of_eurasia
-- *sentence 1.5* — figure shows pin_south_west_africa, lab_south_west_africa
-- *sentence 1.6* — figure shows pin_madagascar, lab_madagascar
-- *sentence 1.85* — status line "Orange pins: areas of nomadic herding"
-
-**Ask (mcq):** Which list completes the commercial side?
-
-- ✅ **New Zealand, Australia, Argentina, Uruguay and United States of America**
-  > **Ekdum perfect!**  
-  > _Absolutely perfect!_
-
-- ❌ **Canadian and American Prairies, Pampas of Argentina, Velds of South Africa and Australian Downs**
-  > **Ye NCERT ki grain farming ki grasslands hain, wheat ki kheti ki.**  
-  > _These are NCERT's grasslands of grain farming, where wheat is grown._
-  > **Ranching ke countries kaunse hain, phir socho.**  
-  > _Which are the countries of ranching; think again._
-
-- ❌ **North Western Europe, Canada, South Eastern Australia, New Zealand and Tasmania**
-  > **Ye NCERT ke dairy regions hain, milch animals wale.**  
-  > _These are NCERT's dairy regions, of milch animals._
-  > **Ranching ki list alag hai, phir socho.**  
-  > _The list for ranching is different; think again._
-
-
-### s08b · Both sides
-
-> **Nomadic side par North Africa se Mongolia aur Central China, tundra region of Eurasia, aur South-west Africa aur Madagascar.**  
-> _On the nomadic side: North Africa to Mongolia and Central China, the tundra region of Eurasia, and South-west Africa and Madagascar._
-> **Commercial side par NCERT ki yahi paanch countries hain, aur paanch rows me paanch marks poore.**  
-> _On the commercial side, NCERT gives exactly these five countries, and five rows give all five marks._
-
-**Board**
-
-- *sentence 0.0* — writes into "t2": 0  **[1]**
-- *sentence 0.14* — pulses pin_north_africa
-- *sentence 0.28* — pulses pin_mongolia
-- *sentence 0.42* — pulses pin_central_china
-- *sentence 0.55* — pulses pin_tundra_of_eurasia
-- *sentence 0.78* — pulses pin_south_west_africa
-- *sentence 0.92* — pulses pin_madagascar
-- *sentence 1.1* — figure shows c_new_zealand, lab_c_new_zealand
-- *sentence 1.18* — figure shows c_australia, lab_c_australia
-- *sentence 1.26* — figure shows c_argentina, lab_c_argentina
-- *sentence 1.34* — figure shows c_uruguay, lab_c_uruguay
-- *sentence 1.42* — figure shows c_usa, lab_c_usa
-- *sentence 1.5* — status line "Orange: nomadic herding · Red: ranching"
-
-## 4. Five different bases
-
-### s09 · Five different bases
-
-> **Riya ne apne paanch bases aise chune.**  
-> _Riya chose her five bases like this._
-> **Maan lo har row ki dono sides bilkul sahi hain, phir bhi use kitne marks milenge?**  
-> _Suppose both sides of every row are exactly right: how many marks will she still get?_
-
-**Board**
-
-- *sentence 0.4* — note "Riya's five bases"
-
-**Ask (tiles):** Riya's five rows earn how many marks?
-
-- ❌ **5**
-  > **Paanch rows to hain, par har row ka basis alag hai kya?**  
-  > _There are five rows, but is the basis of each row different?_
-  > **Search for pastures kis basis ki baat hai, phir socho.**  
-  > _What basis is search for pastures about; think again._
-
-- ✅ **4**
-  > **Sahi pakda!**  
-  > _Well caught!_
-  > **Search for pastures movement hi hai, ek basis do baar, to wo row kuch nahi laati.**  
-  > _Search for pastures is movement again: one basis twice, so that row brings nothing._
-  > **Isliye any five points me paanchon bases alag hone chahiye.**  
-  > _So in any five points, all five bases must be different._
-
-- ❌ **3**
-  > **Teen bahut kam hain, sirf ek row repeat hui hai.**  
-  > _Three is too few; only one row is repeated._
-  > **Kitni rows alag bases par hain, gin kar phir socho.**  
-  > _How many rows are on different bases; count and think again._
-
+- *sentence 0.4* — writes into "t2": 0  **[1]**
+- *sentence 1.15* — figure shows c_new_zealand, lab_c_new_zealand
+- *sentence 1.3* — figure shows c_australia, lab_c_australia
+- *sentence 1.45* — figure shows c_argentina, lab_c_argentina
+- *sentence 1.6* — figure shows c_uruguay, lab_c_uruguay
+- *sentence 1.75* — figure shows c_usa, lab_c_usa
+- *sentence 2.1* — status line "A = South-west Africa · Red = ranching"
 
 ## End
 
-> **Dekha, dono naam aur saari sides tumne khud decide kin, ek examiner ki tarah.**  
-> _See, you decided both names and every side yourself, like an examiner._
-> **Copy par type ka naam likho, movement ka nahi.**  
-> _On the copy, write the name of the type, not of the movement._
-> **Har row me ek naya basis aur uski dono sides, ek row ek mark.**  
-> _Each row has a new basis and both its sides; one row, one mark._
-> **Aur animals row me fark variety aur only one type ka hai.**  
-> _And in the animals row, the difference is variety against only one type._
+> **Yaad rakho, transhumance movement hai, rearing ka type nahi.**  
+> _Remember: transhumance is a movement, not a type of rearing._
+> **Ab socho: Peter meat nahi, milk bechta, to kaunsa type hota?**  
+> _Now think: if Peter sold milk, not meat, which type would it be?_
 
-**Remember:** Name the type, not the movement · Five different bases, one row each · Sheep and cattle sit on both sides
+**Remember:** Name the type: transhumance is only a movement · Animals row: wide variety against one type
 
 ## Word cards
 
+- **transhumance** — The seasonal movement of herders: to the mountain pastures in summer, back to the plains in winter. _It is what Tenzin's family does, but it is not the name of the type._
+- **subsistence** — Producing for one's own needs, not for sale. _Row 1: nomadic herding is a primitive subsistence activity._
 - **herders** — People who look after a herd of animals. _Row 1: herders rely on animals for food, clothing, shelter, tools and transport._
 - **livestock** — Animals kept for use or sale, such as cattle, sheep and goats. _Both columns are about rearing livestock._
 - **pastures** — Grassland where animals graze. _Row 2: herders move in search of pastures and water._
-- **hides and skin** — The outer covering of animals, used for leather. _Row 1: exported to world markets._
+- **ranch** — A large permanent farm where animals are reared for sale. _Peter's farm; commercial livestock rearing is also called ranching._
 - **capital intensive** — Needing a lot of money for land, fences, animals and their care. _Row 3, the commercial side._
-- **scientific basis** — With breeding, disease control and health care of the animals. _Row 3, the commercial side._
+- **hides and skin** — The outer covering of animals, used for leather. _Row 1: exported to world markets._
 - **tundra** — The very cold, treeless region of the far north. _Row 5: the tundra region of Eurasia._
+
+_Total voice: 3.2 minutes in 26 clips._

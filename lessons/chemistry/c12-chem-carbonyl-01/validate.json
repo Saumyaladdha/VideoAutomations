@@ -1,28 +1,45 @@
 {
  "lesson": "c12-chem-carbonyl-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 3.0,
+  "row": 3,
+  "max_s": 150,
+  "voice_s": 137,
+  "voice_est_s": 113,
+  "recorded": 23,
+  "clips": 23,
+  "asks": 3,
+  "asks_allowed": [
+   2,
+   3
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 45,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "scene s05 board[4]: \"C6H5COCH3 + H2N–NH–C6H3(NO2)2 \": leave a space between a number and its unit (30 cm, 6 V)"
+  "scene s05 board[4]: \"C6H5COCH3 + H2N–⁠NH–⁠C6H3(NO2)\": leave a space between a number and its unit (30 cm, 6 V)",
+  "lesson: two \"tiles\" asks in a row (s03, s06); vary the way the student answers",
+  "lesson: the lesson should open with Sir talking, not with an ask"
  ],
  "asks": [
   [
-   "s02a",
-   "two"
+   "s01",
+   "sort"
   ],
   [
    "s03",
-   "mcq"
-  ],
-  [
-   "s05",
-   "order"
+   "tiles"
   ],
   [
    "s06",
    "tiles"
   ]
  ],
- "pattern": "T T T A:two A:mcq T A:order A:tiles T",
- "speech_minutes": 5.6,
- "clips": 27
+ "pattern": "A:sort T A:tiles T T A:tiles T T",
+ "speech_minutes": 3.1,
+ "clips": 23
 }

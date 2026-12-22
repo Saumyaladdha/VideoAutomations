@@ -6,13 +6,14 @@
  "topic": "Interest on capital against profit",
  "title": "Interest on capital vs profit",
  "marks": 4,
+ "rules": 2,
  "pattern": "situation-application",
  "format": "case",
  "source": {
   "label": "Competency-based question · teachers' bank"
  },
  "style": {
-  "hook": "two-students",
+  "hook": "predict",
   "opening": "given-first",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
@@ -64,265 +65,85 @@
  },
  "hook": {
   "title": "Class 12 · Accounting for Partnership: Basic Concepts · 4 marks",
-  "text": "Tanvi ticked ₹ 50,000 and Rohan ₹ 60,000 for part (i). Who gets the mark? First, you run the firm's books!"
+  "text": "The deed allows 10% interest on capital. The year's profit is ₹ 90,000. Four parts, one mark each: work out each answer before you look at the options."
  },
  "intro": [
   {
-   "hi": "Is case ke part (i) me Tanvi ne pachaas hazaar tick kiya aur Rohan ne saath hazaar.",
-   "dev": "इस केस के पार्ट वन में तन्वी ने पचास हज़ार टिक किया और रोहन ने साठ हज़ार।",
-   "en": "In part (i) of this case Tanvi ticked ₹ 50,000 and Rohan ₹ 60,000."
-  },
-  {
-   "hi": "Par pehle tum khud is firm ke accountant bano, aur faisla karo.",
-   "dev": "पर पहले तुम ख़ुद इस फ़र्म के अकाउंटेंट बनो, और फ़ैसला करो।",
-   "en": "But first you become this firm's accountant and decide."
+   "hi": "Deed 10% interest on capital deti hai.",
+   "dev": "डीड टेन परसेंट इंटरेस्ट ऑन कैपिटल देती है।",
+   "en": "The deed allows 10% interest on capital."
   }
  ],
- "sections": [
+ "figures": {
+  "due": "<svg viewBox=\"0 0 400 130\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Interest due ₹ 1,50,000 against a profit of ₹ 90,000, and how the ₹ 90,000 is divided 1 : 2\"><g data-p=\"dueT\"><text class=\"lb sm t5\" x=\"20\" y=\"14\" text-anchor=\"start\">Interest due ₹ 1,50,000</text></g><g data-p=\"dueA\"><rect class=\"ln s1 f1\" x=\"20\" y=\"20\" width=\"100\" height=\"26\"/><text class=\"lb sm t1\" x=\"70\" y=\"38.5\" text-anchor=\"middle\">Abha</text></g><g data-p=\"dueB\"><rect class=\"ln s2 f2\" x=\"120\" y=\"20\" width=\"200\" height=\"26\"/><text class=\"lb sm t2\" x=\"220\" y=\"38.5\" text-anchor=\"middle\">Babita</text></g><g data-p=\"prof\"><rect class=\"ln s3 f3\" x=\"20\" y=\"74\" width=\"180\" height=\"26\"/><text class=\"lb sm t3\" x=\"110\" y=\"92.5\" text-anchor=\"middle\">Profit ₹ 90,000</text></g><g data-p=\"short\"><rect class=\"ln dash bad\" x=\"200\" y=\"74\" width=\"120\" height=\"26\" fill=\"none\"/><text class=\"lb sm r\" x=\"260\" y=\"92.5\" text-anchor=\"middle\">short ₹ 60,000</text></g><g data-p=\"limit\"><path class=\"ray dash\" d=\"M200 52V106\"/><text class=\"lb sm r\" x=\"207\" y=\"67\" text-anchor=\"start\">the limit</text></g><g data-p=\"split\"><path class=\"ln thin\" d=\"M20 102V108\"/><path class=\"ln thin\" d=\"M80 102V108\"/><path class=\"ln thin\" d=\"M200 102V108\"/><text class=\"lb sm t1\" x=\"48\" y=\"123\" text-anchor=\"middle\">Abha 30,000</text><text class=\"lb sm t2\" x=\"144\" y=\"123\" text-anchor=\"middle\">Babita 60,000</text><text class=\"lb sm\" x=\"214\" y=\"123\" text-anchor=\"start\">allowed, in 1 : 2</text></g></svg>",
+  "flow": "<svg viewBox=\"0 0 400 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profit ₹ 90,000: interest on capital takes all of it first, so nothing is left to share\"><g data-p=\"pT\"><rect class=\"ln s3 f3\" x=\"20\" y=\"6\" width=\"230\" height=\"26\"/><text class=\"lb sm t3\" x=\"135\" y=\"24.5\" text-anchor=\"middle\">Profit ₹ 90,000</text></g><g data-p=\"iT\"><text class=\"lb sm t5\" x=\"20\" y=\"58\" text-anchor=\"start\">Interest on capital first: all ₹ 90,000</text><rect class=\"ln s1 f1\" x=\"20\" y=\"64\" width=\"76.7\" height=\"26\"/><text class=\"lb sm t1\" x=\"58.3\" y=\"82.5\" text-anchor=\"middle\">Abha</text><rect class=\"ln s2 f2\" x=\"96.7\" y=\"64\" width=\"153.3\" height=\"26\"/><text class=\"lb sm t2\" x=\"173.3\" y=\"82.5\" text-anchor=\"middle\">Babita</text></g><g data-p=\"nil\"><text class=\"lb sm g\" x=\"264\" y=\"82.5\" text-anchor=\"start\">Left to share: Nil</text></g></svg>",
+  "big": "<svg viewBox=\"0 0 400 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profit ₹ 2,40,000: full interest ₹ 1,50,000 first, the remaining ₹ 90,000 shared 2 : 1\"><g data-p=\"pT\"><rect class=\"ln s3 f3\" x=\"20\" y=\"6\" width=\"300\" height=\"26\"/><text class=\"lb sm t3\" x=\"170\" y=\"24.5\" text-anchor=\"middle\">Profit ₹ 2,40,000</text></g><g data-p=\"iT\"><text class=\"lb sm t5\" x=\"20\" y=\"58\" text-anchor=\"start\">Full interest ₹ 1,50,000 first</text><rect class=\"ln s1 f1\" x=\"20\" y=\"64\" width=\"62.5\" height=\"26\"/><text class=\"lb sm t1\" x=\"51.2\" y=\"82.5\" text-anchor=\"middle\">Abha</text><rect class=\"ln s2 f2\" x=\"82.5\" y=\"64\" width=\"125\" height=\"26\"/><text class=\"lb sm t2\" x=\"145\" y=\"82.5\" text-anchor=\"middle\">Babita</text></g><g data-p=\"rem\"><rect class=\"ln s7 f7 dash\" x=\"207.5\" y=\"64\" width=\"112.5\" height=\"26\"/><text class=\"lb sm t7\" x=\"263.8\" y=\"82.5\" text-anchor=\"middle\">Remaining</text></g><g data-p=\"remAmt\"><text class=\"lb sm t7\" x=\"263.8\" y=\"58\" text-anchor=\"middle\">₹ 90,000</text></g><g data-p=\"split\"><path class=\"ln thin\" d=\"M207.5 94V100H320V94\"/><text class=\"lb sm\" x=\"320\" y=\"117\" text-anchor=\"end\">shared 2 : 1 → <tspan class=\"t1\">Abha 60,000</tspan>, <tspan class=\"t2\">Babita 30,000</tspan></text></g></svg>"
+ },
+ "parts": [
   {
-   "id": "case",
-   "title": "You keep the books",
-   "scenes": [
+   "key": "i",
+   "label": "(i)",
+   "marks": 1,
+   "title": "Interest allowed to Abha"
+  },
+  {
+   "key": "ii",
+   "label": "(ii)",
+   "marks": 1,
+   "title": "Babita's share in profit",
+   "carry": [
+    "Allowed: Abha ₹ 30,000, Babita ₹ 60,000"
+   ],
+   "say": [
     {
-     "id": "s01",
-     "title": "Abha and Babita's firm",
-     "say": [
-      {
-       "hi": "Is case me Abha aur Babita ki clay toy firm hai, aur profit ye 2 is to 1 me share karti hain.",
-       "dev": "इस केस में आभा और बबीता की क्ले टॉय फ़र्म है, और प्रॉफ़िट ये टू इज़ टू वन में शेयर करती हैं।",
-       "en": "This case is about Abha and Babita's clay toy firm, and they share profits 2 : 1."
-      },
-      {
-       "hi": "Abha ne paanch lakh capital lagaya, Babita ne das lakh, aur deed kehti hai capital par 10% interest milega.",
-       "dev": "आभा ने पाँच लाख कैपिटल लगाया, बबीता ने दस लाख, और डीड कहती है कैपिटल पर टेन परसेंट इंटरेस्ट मिलेगा।",
-       "en": "Abha put in ₹ 5,00,000 of capital, Babita ₹ 10,00,000, and the deed says capital earns 10% interest."
-      },
-      {
-       "hi": "Saal ke end me galle me profit hai sirf nabbe hazaar.",
-       "dev": "साल के एंड में गल्ले में प्रॉफ़िट है सिर्फ़ नब्बे हज़ार।",
-       "en": "At the year end the cash box holds a profit of only ₹ 90,000."
-      }
-     ],
-     "board": [
-      {
-       "type": "fig",
-       "fig": "firm",
-       "at": 0
-      },
-      {
-       "type": "question",
-       "at": 0.07,
-       "label": "CBQ · Teachers' bank"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "abha"
-       ],
-       "at": 0.27
-      },
-      {
-       "type": "show",
-       "ids": [
-        "babita"
-       ],
-       "at": 0.41
-      },
-      {
-       "type": "mark",
-       "target": "ratio",
-       "style": "underline",
-       "at": 0.73
-      },
-      {
-       "type": "show",
-       "ids": [
-        "capA"
-       ],
-       "at": 1.2
-      },
-      {
-       "type": "mark",
-       "target": "capA",
-       "style": "underline",
-       "at": 1.25
-      },
-      {
-       "type": "show",
-       "ids": [
-        "capB"
-       ],
-       "at": 1.4
-      },
-      {
-       "type": "mark",
-       "target": "capB",
-       "style": "underline",
-       "at": 1.45
-      },
-      {
-       "type": "show",
-       "ids": [
-        "deed"
-       ],
-       "at": 1.7
-      },
-      {
-       "type": "mark",
-       "target": "rate",
-       "style": "underline",
-       "at": 1.85
-      },
-      {
-       "type": "show",
-       "ids": [
-        "profit"
-       ],
-       "at": 2.3
-      },
-      {
-       "type": "mark",
-       "target": "profit",
-       "style": "highlight",
-       "at": 2.6
-      }
-     ]
-    },
-    {
-     "id": "s02",
-     "title": "Whose claim?",
-     "say": [
-      {
-       "hi": "Abha kehti hai, profit me mera two-thirds hissa hai, to interest bhi mujhe zyada milna chahiye.",
-       "dev": "आभा कहती है, प्रॉफ़िट में मेरा टू-थर्ड्स हिस्सा है, तो इंटरेस्ट भी मुझे ज़्यादा मिलना चाहिए।",
-       "en": "Abha says: I get two-thirds of the profit, so I should get more interest too."
-      },
-      {
-       "hi": "Babita kehti hai, mera capital double hai, to interest mujhe zyada milna chahiye.",
-       "dev": "बबीता कहती है, मेरा कैपिटल डबल है, तो इंटरेस्ट मुझे ज़्यादा मिलना चाहिए।",
-       "en": "Babita says: my capital is double, so I should get more interest."
-      },
-      {
-       "hi": "Ab tum accountant ho, batao, kiski baat maanoge?",
-       "dev": "अब तुम अकाउंटेंट हो, बताओ, किसकी बात मानोगे?",
-       "en": "Now you're the accountant: tell me, whose claim do you accept?"
-      }
-     ],
-     "board": [
-      {
-       "type": "pulse",
-       "ids": [
-        "abha"
-       ],
-       "at": 0.17
-      },
-      {
-       "type": "status",
-       "text": "Abha: \"I take {2/3} of the profit!\"",
-       "tone": "blue",
-       "at": 0.34
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "babita",
-        "capB"
-       ],
-       "at": 1.17
-      },
-      {
-       "type": "status",
-       "text": "Babita: \"My capital is double!\"",
-       "tone": "amber",
-       "at": 1.33
-      },
-      {
-       "type": "show",
-       "ids": [
-        "glowB"
-       ],
-       "at": "ok:1.3"
-      },
-      {
-       "type": "status",
-       "text": "Interest goes by capital, not by the profit ratio",
-       "tone": "green",
-       "at": "ok:1.5"
-      }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "what-if",
-      "prompt": "You keep the books: whose claim stands?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "abha",
-        "t": "Abha's: she takes {2/3} of the profit",
-        "say": [
-         {
-          "hi": "Abha ko profit me bada hissa milta hai, par interest kis cheez par milta hai?",
-          "dev": "आभा को प्रॉफ़िट में बड़ा हिस्सा मिलता है, पर इंटरेस्ट किस चीज़ पर मिलता है?",
-          "en": "Abha gets the bigger share of profit, but what does interest go on?"
-         },
-         {
-          "hi": "Dono bars ko dekho, phir socho.",
-          "dev": "दोनों बार्स को देखो, फिर सोचो।",
-          "en": "Look at the two bars and think again."
-         }
-        ]
-       },
-       {
-        "v": "babita",
-        "t": "Babita's: her capital is double",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Bilkul sahi!",
-          "dev": "बिल्कुल सही!",
-          "en": "Exactly right!"
-         },
-         {
-          "hi": "Interest capital par milta hai, aur Babita ka capital double hai, to uska interest bhi double.",
-          "dev": "इंटरेस्ट कैपिटल पर मिलता है, और बबीता का कैपिटल डबल है, तो उसका इंटरेस्ट भी डबल।",
-          "en": "Interest goes on capital, and Babita's capital is double, so her interest is double too."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Interest on capital kis cheez par lagta hai, bars me dekho.",
-        "dev": "इंटरेस्ट ऑन कैपिटल किस चीज़ पर लगता है, बार्स में देखो।",
-        "en": "Look at the bars: what is interest on capital worked out on?"
-       }
-      ]
-     }
+     "hi": "Part (i) se: poora nabbe hazaar interest me gaya, Abha tees hazaar, Babita saath hazaar.",
+     "dev": "पार्ट वन से, पूरा नब्बे हज़ार इंटरेस्ट में गया, आभा तीस हज़ार, बबीता साठ हज़ार।",
+     "en": "From part (i): the whole ₹ 90,000 went as interest, ₹ 30,000 to Abha and ₹ 60,000 to Babita."
     }
    ]
   },
   {
+   "key": "iii",
+   "label": "(iii)",
+   "marks": 1,
+   "title": "A profit of ₹ 2,40,000",
+   "carry": [
+    "Due: Abha ₹ 50,000 + Babita ₹ 1,00,000"
+   ],
+   "say": [
+    {
+     "hi": "Part (i) se: dono ka interest due milakar dedh lakh hai.",
+     "dev": "पार्ट वन से, दोनों का इंटरेस्ट ड्यू मिलाकर डेढ़ लाख है।",
+     "en": "From part (i): the interest due to both comes to ₹ 1,50,000."
+    }
+   ]
+  },
+  {
+   "key": "iv",
+   "label": "(iv)",
+   "marks": 1,
+   "title": "A loss of ₹ 30,000"
+  }
+ ],
+ "sections": [
+  {
    "id": "p1",
    "title": "Due or allowed?",
+   "part": "i",
    "scenes": [
     {
-     "id": "s03",
-     "title": "Interest due",
+     "id": "s01",
+     "title": "Profit and capitals",
      "say": [
       {
-       "hi": "Chalo, ab part (i): Abha ko interest on capital kitna allowed hoga?",
-       "dev": "चलो, अब पार्ट वन, आभा को इंटरेस्ट ऑन कैपिटल कितना अलाउड होगा?",
-       "en": "Come on, now part (i): how much interest on capital will Abha be allowed?"
+       "hi": "Is saal firm ka profit nabbe hazaar hai.",
+       "dev": "इस साल फ़र्म का प्रॉफ़िट नब्बे हज़ार है।",
+       "en": "This year the firm's profit is ₹ 90,000."
       },
       {
-       "hi": "Pehle due dekho: Abha ka paanch lakh ka 10%, yaani pachaas hazaar.",
-       "dev": "पहले ड्यू देखो, आभा का पाँच लाख का टेन परसेंट, यानी पचास हज़ार।",
-       "en": "First see what is due: 10% of Abha's ₹ 5,00,000, that is ₹ 50,000."
-      },
-      {
-       "hi": "Aur Babita ka das lakh ka 10%, yaani ek lakh.",
-       "dev": "और बबीता का दस लाख का टेन परसेंट, यानी एक लाख।",
-       "en": "And 10% of Babita's ₹ 10,00,000, that is ₹ 1,00,000."
+       "hi": "Abha ka capital paanch lakh hai, Babita ka das lakh.",
+       "dev": "आभा का कैपिटल पाँच लाख है, बबीता का दस लाख।",
+       "en": "Abha's capital is ₹ 5,00,000 and Babita's is ₹ 10,00,000."
       }
      ],
      "board": [
@@ -334,72 +155,19 @@
       {
        "type": "fig",
        "fig": "due",
-       "at": 0.17
+       "at": 0
       },
       {
        "type": "question",
-       "only": 0,
-       "at": 0.32,
-       "label": "CBQ · Teachers' bank",
-       "sub": "1 mark"
+       "at": 0.05,
+       "label": "CBQ · Teachers' bank"
       },
       {
        "type": "mark",
-       "target": "q1",
-       "style": "highlight",
-       "at": 0.66
+       "target": "profit",
+       "style": "underline",
+       "at": 0.35
       },
-      {
-       "type": "show",
-       "ids": [
-        "dueT"
-       ],
-       "at": 1.2
-      },
-      {
-       "type": "write",
-       "text": "Abha: ₹ 5,00,000 × 10% = ₹ 50,000",
-       "color": "blue",
-       "at": 1.55
-      },
-      {
-       "type": "show",
-       "ids": [
-        "dueA"
-       ],
-       "at": 1.8
-      },
-      {
-       "type": "write",
-       "text": "Babita: ₹ 10,00,000 × 10% = ₹ 1,00,000",
-       "color": "blue",
-       "at": 2.5
-      },
-      {
-       "type": "show",
-       "ids": [
-        "dueB"
-       ],
-       "at": 2.75
-      }
-     ]
-    },
-    {
-     "id": "s04",
-     "title": "Due against profit",
-     "say": [
-      {
-       "hi": "Dono ka due milakar dedh lakh hai, aur galle me profit sirf nabbe hazaar.",
-       "dev": "दोनों का ड्यू मिलाकर डेढ़ लाख है, और गल्ले में प्रॉफ़िट सिर्फ़ नब्बे हज़ार।",
-       "en": "Together the dues come to ₹ 1,50,000, and the cash box holds only ₹ 90,000."
-      },
-      {
-       "hi": "To ab socho, bar par interest kahan tak de sakte ho?",
-       "dev": "तो अब सोचो, बार पर इंटरेस्ट कहाँ तक दे सकते हो?",
-       "en": "So think now: how far along the bar can you pay interest?"
-      }
-     ],
-     "board": [
       {
        "type": "show",
        "ids": [
@@ -408,190 +176,120 @@
        "at": 0.6
       },
       {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "at": 0.7,
-       "text": "Total due ₹ 1,50,000, but the profit is only ₹ 90,000."
+       "type": "mark",
+       "target": "capA",
+       "style": "underline",
+       "at": 1.25
       },
       {
-       "type": "show",
-       "ids": [
-        "short"
-       ],
-       "at": "ok:1.1"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "limit"
-       ],
-       "at": "ok:1.3"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "at": "ok:1.6",
-       "text": "Interest on capital is an appropriation, so it cannot exceed the profit."
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "dueA"
-       ],
-       "at": "ok:2.38"
+       "type": "mark",
+       "target": "capB",
+       "style": "underline",
+       "at": 1.7
       }
-     ],
-     "ask": {
-      "kind": "pick",
-      "device": "predict-then-see",
-      "prompt": "Tap where the interest allowed must stop",
-      "xp": 10,
-      "options": [
-       {
-        "v": "p150",
-        "t": "the end of the due bar",
-        "say": [
-         {
-          "hi": "Dedh lakh due zaroor hai, par interest kis cheez me se diya jaata hai?",
-          "dev": "डेढ़ लाख ड्यू ज़रूर है, पर इंटरेस्ट किस चीज़ में से दिया जाता है?",
-          "en": "₹ 1,50,000 is certainly due, but what is interest paid out of?"
-         },
-         {
-          "hi": "Galle me kitna hai, phir socho.",
-          "dev": "गल्ले में कितना है, फिर सोचो।",
-          "en": "Think again: how much is actually in the cash box?"
-         }
-        ]
-       },
-       {
-        "v": "p90",
-        "t": "the end of the profit bar",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Zabardast!",
-          "dev": "ज़बरदस्त!",
-          "en": "Brilliant!"
-         },
-         {
-          "hi": "Interest on capital ek appropriation hai, profit me se hi diya jaata hai, isliye profit se zyada ho hi nahi sakta.",
-          "dev": "इंटरेस्ट ऑन कैपिटल एक अप्रोप्रिएशन है, प्रॉफ़िट में से ही दिया जाता है, इसलिए प्रॉफ़िट से ज़्यादा हो ही नहीं सकता।",
-          "en": "Interest on capital is an appropriation, paid only out of profit, so it can never exceed the profit."
-         },
-         {
-          "hi": "To ek student, Tanvi, ne jo pachaas hazaar tick kiya tha, wo nahi chalega.",
-          "dev": "तो एक स्टूडेंट, तन्वी, ने जो पचास हज़ार टिक किया था, वो नहीं चलेगा।",
-          "en": "So the ₹ 50,000 that one student, Tanvi, ticked does not stand."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Interest kis cheez me se diya jaata hai, us bar ka end dhoondho.",
-        "dev": "इंटरेस्ट किस चीज़ में से दिया जाता है, उस बार का एंड ढूँढो।",
-        "en": "Find the end of the bar that interest is paid out of."
-       }
-      ]
-     }
+     ]
     },
     {
-     "id": "s05",
-     "title": "Which split?",
+     "id": "s03",
+     "title": "Abha's interest on capital",
      "say": [
       {
-       "hi": "Ek aur student, Rohan, ne ye limit pakdi, aur nabbe hazaar ko 2 is to 1 me baant diya, ye upar wala bar.",
-       "dev": "एक और स्टूडेंट, रोहन, ने ये लिमिट पकड़ी, और नब्बे हज़ार को टू इज़ टू वन में बाँट दिया, ये ऊपर वाला बार।",
-       "en": "Another student, Rohan, caught this limit and shared the ₹ 90,000 in 2 : 1: the upper bar."
+       "hi": "10% se interest due: pachaas hazaar aur ek lakh, total dedh lakh.",
+       "dev": "टेन परसेंट से इंटरेस्ट ड्यू, पचास हज़ार और एक लाख, टोटल डेढ़ लाख।",
+       "en": "At 10%, the interest due is ₹ 50,000 and ₹ 1,00,000: ₹ 1,50,000 in all."
       },
       {
-       "hi": "Neeche wala bar wahi nabbe hazaar 1 is to 2 me baantta hai.",
-       "dev": "नीचे वाला बार वही नब्बे हज़ार वन इज़ टू टू में बाँटता है।",
-       "en": "The lower bar shares the same ₹ 90,000 in 1 : 2."
-      },
-      {
-       "hi": "Ab tum batao, accountant ji, kaunsa split sahi hai?",
-       "dev": "अब तुम बताओ, अकाउंटेंट जी, कौनसा स्प्लिट सही है?",
-       "en": "Now you tell me, accountant: which split is right?"
+       "hi": "Part (i): Abha ko kitna interest on capital allowed hoga?",
+       "dev": "पार्ट वन, आभा को कितना इंटरेस्ट ऑन कैपिटल अलाउड होगा?",
+       "en": "Part (i): how much interest on capital is allowed to Abha?"
       }
      ],
      "board": [
       {
-       "type": "show",
-       "ids": [
-        "rohan"
-       ],
-       "at": 0.79
+       "at": 0.1,
+       "type": "mark",
+       "target": "rate",
+       "style": "underline"
       },
       {
-       "type": "show",
-       "ids": [
-        "dues"
-       ],
-       "at": 1.5
-      },
-      {
-       "type": "show",
-       "ids": [
-        "cross"
-       ],
-       "at": "ok:1.1"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "tick"
-       ],
-       "at": "ok:1.4"
-      },
-      {
+       "at": 0.2,
        "type": "write",
-       "text": "Ratio of interest due = 1 : 2",
        "color": "blue",
-       "at": "ok:1.7"
+       "wrap": true,
+       "text": "Interest due at 10%: Abha ₹ 50,000, Babita ₹ 1,00,000; total ₹ 1,50,000."
       },
       {
-       "type": "write",
-       "text": "Abha = ₹ 90,000 × {1/3} = ₹ 30,000",
-       "color": "blue",
-       "at": "ok:2.3"
+       "at": 0.4,
+       "type": "show",
+       "ids": [
+        "dueA"
+       ]
       },
       {
-       "type": "write",
-       "text": "Answer: (D) ₹ 30,000",
-       "color": "green",
-       "mark": "1",
-       "at": "ok:2.85"
+       "at": 0.6,
+       "type": "show",
+       "ids": [
+        "dueB"
+       ]
+      },
+      {
+       "at": 0.8,
+       "type": "show",
+       "ids": [
+        "dueT"
+       ]
+      },
+      {
+       "at": 1.3,
+       "type": "mark",
+       "target": "q1",
+       "style": "highlight"
       }
      ],
      "ask": {
       "kind": "mcq",
-      "bet": true,
-      "device": "confidence-bet",
-      "prompt": "Which split of the ₹ 90,000 is right?",
+      "paper": true,
+      "device": "compute",
+      "focus": "q1",
+      "prompt": "(i) Choose the interest on capital allowed to Abha",
       "xp": 10,
       "options": [
        {
-        "v": "rohan",
-        "t": "Rohan's 2 : 1 (upper bar)",
+        "v": "a",
+        "t": "₹ 50,000",
         "say": [
          {
-          "hi": "Case me dekho, 2 is to 1 kis cheez ka ratio hai: sharing profits ka.",
-          "dev": "केस में देखो, टू इज़ टू वन किस चीज़ का रेशियो है, शेयरिंग प्रॉफ़िट्स का।",
-          "en": "Look in the case: 2 : 1 is the ratio for sharing profits."
-         },
-         {
-          "hi": "Par yahan to interest bant raha hai, aur dono ka due is ratio me hai hi nahi, phir socho.",
-          "dev": "पर यहाँ तो इंटरेस्ट बँट रहा है, और दोनों का ड्यू इस रेशियो में है ही नहीं, फिर सोचो।",
-          "en": "But here it's interest being divided, and the two dues aren't in that ratio at all, so think again."
+          "hi": "Ye Abha ka poora due hai; board par total due aur profit compare karo, phir socho.",
+          "dev": "ये आभा का पूरा ड्यू है, बोर्ड पर टोटल ड्यू और प्रॉफ़िट कम्पेयर करो, फिर सोचो।",
+          "en": "That is Abha's full due; compare the total due with the profit on the board, then think again."
          }
         ]
        },
        {
-        "v": "dues",
-        "t": "1 : 2 (lower bar)",
+        "v": "b",
+        "t": "₹ 1,00,000",
+        "say": [
+         {
+          "hi": "Ye Babita ka due hai; question Abha ka allowed interest poochta hai, phir socho.",
+          "dev": "ये बबीता का ड्यू है, क्वेश्चन आभा का अलाउड इंटरेस्ट पूछता है, फिर सोचो।",
+          "en": "This is Babita's due; the question asks for the interest allowed to Abha, so think again."
+         }
+        ]
+       },
+       {
+        "v": "c",
+        "t": "₹ 60,000",
+        "say": [
+         {
+          "hi": "2 is to 1 profit sharing ratio hai; interest due ka ratio dekho, phir socho.",
+          "dev": "टू इज़ टू वन प्रॉफ़िट शेयरिंग रेशियो है, इंटरेस्ट ड्यू का रेशियो देखो, फिर सोचो।",
+          "en": "2 : 1 is the profit sharing ratio; look at the ratio of interest due and think again."
+         }
+        ]
+       },
+       {
+        "v": "d",
+        "t": "₹ 30,000",
         "ok": true,
         "say": [
          {
@@ -600,54 +298,130 @@
           "en": "Well done!"
          },
          {
-          "hi": "Short profit interest due ke ratio me bantta hai, pachaas hazaar is to ek lakh, yaani 1 is to 2.",
-          "dev": "शॉर्ट प्रॉफ़िट इंटरेस्ट ड्यू के रेशियो में बँटता है, पचास हज़ार इज़ टू एक लाख, यानी वन इज़ टू टू।",
-          "en": "A short profit is divided in the ratio of interest due, ₹ 50,000 : ₹ 1,00,000, that is 1 : 2."
-         },
-         {
-          "hi": "Abha ko nabbe hazaar ka one-third, tees hazaar: na Tanvi sahi, na Rohan, answer option D.",
-          "dev": "आभा को नब्बे हज़ार का वन थर्ड, तीस हज़ार, ना तन्वी सही, ना रोहन, आंसर ऑप्शन डी।",
-          "en": "Abha gets one-third of ₹ 90,000, ₹ 30,000: neither Tanvi nor Rohan is right; the answer is option (D)."
+          "hi": "Profit tak hi, aur wo bhi interest due ke ratio me.",
+          "dev": "प्रॉफ़िट तक ही, और वो भी इंटरेस्ट ड्यू के रेशियो में।",
+          "en": "Only up to the profit, and that in the ratio of interest due."
          }
         ]
        }
       ],
-      "sure_say": [
-       {
-        "hi": "Itna pakka tha, par ek baar aur dekho.",
-        "dev": "इतना पक्का था, पर एक बार और देखो।",
-        "en": "You were so sure, but look once more."
-       }
-      ],
       "hint": [
        {
-        "hi": "Due wale bar me Abha aur Babita ka hissa dekho, kaunsa split usi shape ka hai?",
-        "dev": "ड्यू वाले बार में आभा और बबीता का हिस्सा देखो, कौनसा स्प्लिट उसी शेप का है?",
-        "en": "Look at Abha's and Babita's pieces in the due bar: which split has the same shape?"
+        "hi": "Abha aur Babita ka interest due kis ratio me hai?",
+        "dev": "आभा और बबीता का इंटरेस्ट ड्यू किस रेशियो में है?",
+        "en": "In what ratio is the interest due to Abha and Babita?"
        }
       ]
      }
+    },
+    {
+     "id": "s04",
+     "title": "Why ₹ 30,000",
+     "say": [
+      {
+       "hi": "Interest on capital appropriation of profit hai: sirf profit me se allowed.",
+       "dev": "इंटरेस्ट ऑन कैपिटल अप्रोप्रिएशन ऑफ़ प्रॉफ़िट है, सिर्फ़ प्रॉफ़िट में से अलाउड।",
+       "en": "Interest on capital is an appropriation of profit: it is allowed only out of profit."
+      },
+      {
+       "hi": "To poora nabbe hazaar interest me hi jaayega.",
+       "dev": "तो पूरा नब्बे हज़ार इंटरेस्ट में ही जाएगा।",
+       "en": "So the whole ₹ 90,000 goes as interest."
+      },
+      {
+       "hi": "Due pachaas hazaar aur ek lakh hai: ratio 1 is to 2.",
+       "dev": "ड्यू पचास हज़ार और एक लाख है, रेशियो वन इज़ टू टू।",
+       "en": "The dues are ₹ 50,000 and ₹ 1,00,000: a ratio of 1 : 2."
+      },
+      {
+       "hi": "Abha ko nabbe hazaar ka one-third: tees hazaar.",
+       "dev": "आभा को नब्बे हज़ार का वन थर्ड, तीस हज़ार।",
+       "en": "Abha gets one-third of ₹ 90,000: ₹ 30,000."
+      },
+      {
+       "hi": "Answer: option D, tees hazaar.",
+       "dev": "आंसर, ऑप्शन डी, तीस हज़ार।",
+       "en": "Answer: option (D), ₹ 30,000."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.1,
+       "type": "write",
+       "color": "red",
+       "wrap": true,
+       "text": "Interest on capital is an appropriation of profit: it is allowed only out of profit."
+      },
+      {
+       "at": 0.75,
+       "type": "show",
+       "ids": [
+        "limit"
+       ]
+      },
+      {
+       "at": 1.2,
+       "type": "write",
+       "color": "blue",
+       "wrap": true,
+       "text": "Profit ₹ 90,000 is less than the ₹ 1,50,000 due, so only ₹ 90,000 can be allowed."
+      },
+      {
+       "at": 1.5,
+       "type": "show",
+       "ids": [
+        "short"
+       ]
+      },
+      {
+       "at": 2.1,
+       "type": "write",
+       "color": "blue",
+       "wrap": true,
+       "text": "It is divided in the ratio of interest due, 50,000 : 1,00,000 = 1 : 2."
+      },
+      {
+       "at": 3.45,
+       "type": "write",
+       "color": "blue",
+       "text": "Abha = ₹ 90,000 × {1/3} = ₹ 30,000"
+      },
+      {
+       "at": 3.7,
+       "type": "show",
+       "ids": [
+        "split"
+       ]
+      },
+      {
+       "at": 4.3,
+       "type": "write",
+       "color": "green",
+       "text": "Answer: (D) ₹ 30,000",
+       "mark": "1"
+      }
+     ]
     }
-   ],
-   "part": "i"
+   ]
   },
   {
    "id": "p2",
    "title": "Interest or share?",
+   "part": "ii",
    "scenes": [
     {
-     "id": "s06",
-     "title": "The year-end order",
+     "id": "s05",
+     "title": "Interest or share?",
      "say": [
       {
-       "hi": "Ab part (ii): yahan Babita ka share in profit poocha hai.",
-       "dev": "अब पार्ट टू, यहाँ बबीता का शेयर इन प्रॉफ़िट पूछा है।",
-       "en": "Now part (ii): here they ask for Babita's share in profit."
+       "hi": "Part (ii): ab Babita ka share in profit poocha hai.",
+       "dev": "पार्ट टू, अब बबीता का शेयर इन प्रॉफ़िट पूछा है।",
+       "en": "Part (ii) now asks for Babita's share in profit."
       },
       {
-       "hi": "Yaad rakho, saal ke end me pehle profit se interest on capital jaata hai, aur jo bachta hai wahi 2 is to 1 me share hota hai.",
-       "dev": "याद रखो, साल के एंड में पहले प्रॉफ़िट से इंटरेस्ट ऑन कैपिटल जाता है, और जो बचता है वही टू इज़ टू वन में शेयर होता है।",
-       "en": "Remember, at the year end interest on capital comes out of the profit first, and only what's left is shared 2 : 1."
+       "hi": "Is saal ke nabbe hazaar me uska share in profit kitna hua?",
+       "dev": "इस साल के नब्बे हज़ार में उसका शेयर इन प्रॉफ़िट कितना हुआ?",
+       "en": "Out of this year's ₹ 90,000, what is her share in profit?"
       }
      ],
      "board": [
@@ -677,153 +451,117 @@
       {
        "type": "show",
        "ids": [
-        "box1"
+        "pT"
        ],
-       "at": 1.23
+       "at": 1.2
       },
       {
        "type": "show",
        "ids": [
-        "box2"
+        "iT"
        ],
-       "at": 1.5
-      },
-      {
-       "type": "show",
-       "ids": [
-        "box3"
-       ],
-       "at": 1.82
-      }
-     ]
-    },
-    {
-     "id": "s07",
-     "title": "Babita's share",
-     "say": [
-      {
-       "hi": "To Babita ka share in profit kitna?",
-       "dev": "तो बबीता का शेयर इन प्रॉफ़िट कितना?",
-       "en": "So what is Babita's share in profit?"
-      }
-     ],
-     "board": [
-      {
-       "type": "pulse",
-       "ids": [
-        "box3"
-       ],
-       "at": 0.5
-      },
-      {
-       "type": "show",
-       "ids": [
-        "intAmt"
-       ],
-       "at": "ok:1.3"
+       "at": "ok:1.1"
       },
       {
        "type": "write",
-       "wrap": true,
        "color": "blue",
-       "at": "ok:1.4",
-       "text": "The entire ₹ 90,000 goes as interest on capital (Abha ₹ 30,000, Babita ₹ 60,000). Nothing is left to share."
+       "text": "Interest on capital is allowed first: the entire ₹ 90,000 (Abha ₹ 30,000, Babita ₹ 60,000). Nothing is left to share.",
+       "at": "ok:1.2",
+       "wrap": true
       },
       {
        "type": "show",
        "ids": [
-        "leftNil"
+        "nil"
        ],
-       "at": "ok:1.85"
+       "at": "ok:1.6"
       },
       {
        "type": "write",
-       "text": "Answer: (C) Nil",
        "color": "green",
-       "mark": "1",
-       "at": "ok:2.85"
+       "text": "Answer: (C) Nil",
+       "at": "ok:1.85",
+       "mark": "1"
       }
      ],
      "ask": {
-      "kind": "tiles",
-      "device": "compute",
-      "prompt": "What is Babita's share in profit?",
+      "kind": "mcq",
+      "paper": true,
+      "device": "next-step",
+      "focus": "q2",
+      "prompt": "(ii) Choose Babita's share in profit",
       "xp": 10,
       "options": [
        {
-        "v": "interest",
-        "t": "₹ 60,000",
+        "v": "a",
+        "t": "₹ 60,000",
         "say": [
          {
-          "hi": "Saath hazaar Babita ko mile zaroor, par kis naam se mile?",
-          "dev": "साठ हज़ार बबीता को मिले ज़रूर, पर किस नाम से मिले?",
-          "en": "Babita did get ₹ 60,000, but under which name?"
-         },
-         {
-          "hi": "Question uska share in profit pooch raha hai, interest nahi, phir socho.",
-          "dev": "क्वेश्चन उसका शेयर इन प्रॉफ़िट पूछ रहा है, इंटरेस्ट नहीं, फिर सोचो।",
-          "en": "The question asks for her share in profit, not her interest; think again."
+          "hi": "Saath hazaar Babita ka interest hai; question share in profit poochta hai, phir socho.",
+          "dev": "साठ हज़ार बबीता का इंटरेस्ट है, क्वेश्चन शेयर इन प्रॉफ़िट पूछता है, फिर सोचो।",
+          "en": "₹ 60,000 is Babita's interest; the question asks for her share in profit, so think again."
          }
         ]
        },
        {
-        "v": "ok",
+        "v": "b",
+        "t": "₹ 30,000",
+        "say": [
+         {
+          "hi": "Tumne nabbe hazaar direct share kar diya; pehle interest on capital jaata hai, phir socho.",
+          "dev": "तुमने नब्बे हज़ार डायरेक्ट शेयर कर दिया, पहले इंटरेस्ट ऑन कैपिटल जाता है, फिर सोचो।",
+          "en": "You shared the ₹ 90,000 directly; interest on capital comes out first, so think again."
+         }
+        ]
+       },
+       {
+        "v": "c",
         "t": "Nil",
         "ok": true,
         "say": [
          {
-          "hi": "Perfect, yahi to trap tha!",
-          "dev": "परफ़ेक्ट, यही तो ट्रैप था!",
-          "en": "Perfect, that was the trap!"
+          "hi": "Perfect!",
+          "dev": "परफ़ेक्ट!",
+          "en": "Perfect!"
          },
          {
-          "hi": "Poora nabbe hazaar interest me chala gaya, share karne ko kuch bacha hi nahi.",
-          "dev": "पूरा नब्बे हज़ार इंटरेस्ट में चला गया, शेयर करने को कुछ बचा ही नहीं।",
-          "en": "The whole ₹ 90,000 went as interest; nothing is left to share."
-         },
-         {
-          "hi": "Saath hazaar Babita ka interest hai, share of profit nahi, isliye answer option C, Nil.",
-          "dev": "साठ हज़ार बबीता का इंटरेस्ट है, शेयर ऑफ़ प्रॉफ़िट नहीं, इसलिए आंसर ऑप्शन सी, निल।",
-          "en": "The ₹ 60,000 is Babita's interest, not her share of profit, so the answer is option (C), Nil."
+          "hi": "Poora nabbe hazaar interest me gaya: share karne ko kuch nahi bacha.",
+          "dev": "पूरा नब्बे हज़ार इंटरेस्ट में गया, शेयर करने को कुछ नहीं बचा।",
+          "en": "The whole ₹ 90,000 went as interest: nothing is left to share."
          }
         ]
        },
        {
-        "v": "direct",
-        "t": "₹ 30,000",
+        "v": "d",
+        "t": "₹ 1,00,000",
         "say": [
          {
-          "hi": "Tumne nabbe hazaar ko direct 2 is to 1 me share kar diya.",
-          "dev": "तुमने नब्बे हज़ार को डायरेक्ट टू इज़ टू वन में शेयर कर दिया।",
-          "en": "You shared the ₹ 90,000 straight away in 2 : 1."
-         },
-         {
-          "hi": "Deed pehle interest on capital deti hai, uske baad kitna bacha, phir socho.",
-          "dev": "डीड पहले इंटरेस्ट ऑन कैपिटल देती है, उसके बाद कितना बचा, फिर सोचो।",
-          "en": "The deed gives interest on capital first, so think again: how much is left after that?"
+          "hi": "Ek lakh Babita ka interest due hai; interest ke baad kya bacha, phir socho.",
+          "dev": "एक लाख बबीता का इंटरेस्ट ड्यू है, इंटरेस्ट के बाद क्या बचा, फिर सोचो।",
+          "en": "₹ 1,00,000 is the interest due to Babita; think again: what is left after the interest?"
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Flow me dekho: interest me kitna gaya, aur teesre box ke liye kitna bacha.",
-        "dev": "फ़्लो में देखो, इंटरेस्ट में कितना गया, और तीसरे बॉक्स के लिए कितना बचा।",
-        "en": "See in the flow how much went as interest, and how much is left for the third box."
+        "hi": "Pehle interest on capital jaata hai: uske baad profit kitna bacha?",
+        "dev": "पहले इंटरेस्ट ऑन कैपिटल जाता है, उसके बाद प्रॉफ़िट कितना बचा?",
+        "en": "Interest on capital comes first: how much profit is left after it?"
        }
       ]
      }
     }
-   ],
-   "part": "ii"
+   ]
   },
   {
    "id": "p3",
    "title": "A bigger profit",
+   "part": "iii",
    "scenes": [
     {
-     "id": "s08",
-     "title": "Full interest now",
+     "id": "s06",
+     "title": "A bigger profit",
      "say": [
       {
        "hi": "Part (iii): maan lo profit do lakh chaalees hazaar hota.",
@@ -831,20 +569,15 @@
        "en": "Part (iii): suppose the profit had been ₹ 2,40,000."
       },
       {
-       "hi": "Due wahi dedh lakh hai, aur profit usse zyada hai.",
-       "dev": "ड्यू वही डेढ़ लाख है, और प्रॉफ़िट उससे ज़्यादा है।",
-       "en": "The due is the same ₹ 1,50,000, and the profit is more."
-      },
-      {
-       "hi": "To poora interest allowed hoga.",
-       "dev": "तो पूरा इंटरेस्ट अलाउड होगा।",
-       "en": "So the full interest is allowed."
+       "hi": "Tab interest on capital ke baad, remaining profit me Babita ka share kitna hota?",
+       "dev": "तब इंटरेस्ट ऑन कैपिटल के बाद, रिमेनिंग प्रॉफ़िट में बबीता का शेयर कितना होता?",
+       "en": "Then, after interest on capital, what would Babita's share in the remaining profit be?"
       }
      ],
      "board": [
       {
        "type": "heading",
-       "text": "(iii) If the profit had been ₹ 2,40,000",
+       "text": "(iii) If the profit had been ₹ 2,40,000",
        "at": 0
       },
       {
@@ -873,339 +606,328 @@
        "at": 0.75
       },
       {
+       "type": "mark",
+       "target": "q3",
+       "style": "highlight",
+       "at": 1.5
+      },
+      {
        "type": "show",
        "ids": [
         "iT"
        ],
-       "at": 1.3
+       "at": "ok:1.1"
       },
       {
        "type": "write",
-       "wrap": true,
        "color": "blue",
-       "at": 2.2,
-       "text": "Profit ₹ 2,40,000 is more than the full interest of ₹ 1,50,000, so full interest is allowed."
+       "text": "Profit ₹ 2,40,000 is more than the full interest of ₹ 1,50,000, so full interest is allowed.",
+       "at": "ok:1.2",
+       "wrap": true
       },
       {
        "type": "show",
        "ids": [
-        "rem"
-       ],
-       "at": 2.7
-      }
-     ]
-    },
-    {
-     "id": "s09",
-     "title": "Babita's working",
-     "say": [
-      {
-       "hi": "Ruko, yahan ek word dhyan se padho: remaining profit, yaani interest ke baad bacha profit.",
-       "dev": "रुको, यहाँ एक वर्ड ध्यान से पढ़ो, रिमेनिंग प्रॉफ़िट, यानी इंटरेस्ट के बाद बचा प्रॉफ़िट।",
-       "en": "Wait, read one word here carefully: remaining profit, that is, the profit left after interest."
-      },
-      {
-       "hi": "To Babita ka share kaunsi working se niklega?",
-       "dev": "तो बबीता का शेयर कौनसी वर्किंग से निकलेगा?",
-       "en": "So which working gives Babita's share?"
-      }
-     ],
-     "board": [
-      {
-       "type": "mark",
-       "target": "q3",
-       "style": "highlight",
-       "at": 0.4
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "rem"
-       ],
-       "at": 0.67
-      },
-      {
-       "type": "write",
-       "text": "Remaining = ₹ 2,40,000 − ₹ 1,50,000",
-       "color": "blue",
-       "at": "ok:1.2"
-      },
-      {
-       "type": "write",
-       "text": "= ₹ 90,000",
-       "indent": 1,
-       "color": "blue",
-       "at": "ok:1.7"
-      },
-      {
-       "type": "show",
-       "ids": [
+        "rem",
         "remAmt"
        ],
-       "at": "ok:1.75"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "split"
-       ],
-       "at": "ok:2.3"
-      },
-      {
-       "type": "write",
-       "text": "Babita = ₹ 90,000 × {1/3} = ₹ 30,000",
-       "color": "blue",
-       "at": "ok:2.4"
-      },
-      {
-       "type": "write",
-       "text": "Answer: (B) ₹ 30,000",
-       "color": "green",
-       "mark": "1",
-       "at": "ok:3.3"
+       "at": "ok:1.6"
       }
      ],
      "ask": {
       "kind": "mcq",
-      "device": "choose-formula",
-      "prompt": "Which working gives Babita's share?",
+      "paper": true,
+      "device": "what-if",
+      "focus": "q3",
+      "prompt": "(iii) Choose Babita's share in the remaining profit",
       "xp": 10,
       "options": [
        {
-        "v": "whole",
-        "t": "₹ 2,40,000 × {1/3}",
+        "v": "a",
+        "t": "₹ 80,000",
         "say": [
          {
-          "hi": "Tumne poora profit share kar diya.",
-          "dev": "तुमने पूरा प्रॉफ़िट शेयर कर दिया।",
-          "en": "You shared the whole profit."
-         },
-         {
-          "hi": "Question me remaining profit likha hai, after interest on capital, phir socho.",
-          "dev": "क्वेश्चन में रिमेनिंग प्रॉफ़िट लिखा है, आफ़्टर इंटरेस्ट ऑन कैपिटल, फिर सोचो।",
-          "en": "The question says remaining profit, after interest on capital; think again."
+          "hi": "Tumne poora profit share kar diya; pehle interest on capital nikalta hai, phir socho.",
+          "dev": "तुमने पूरा प्रॉफ़िट शेयर कर दिया, पहले इंटरेस्ट ऑन कैपिटल निकलता है, फिर सोचो।",
+          "en": "You shared the whole profit; interest on capital comes out first, so think again."
          }
         ]
        },
        {
-        "v": "swap",
-        "t": "(₹ 2,40,000 − ₹ 1,50,000) × {2/3}",
-        "say": [
-         {
-          "hi": "Interest pehle minus kiya, wo theek hai.",
-          "dev": "इंटरेस्ट पहले माइनस किया, वो ठीक है।",
-          "en": "You took the interest off first, and that is fine."
-         },
-         {
-          "hi": "Par 2 is to 1 me 2 kiska hai, ratio Abha, Babita ke order me likha hai, phir socho.",
-          "dev": "पर टू इज़ टू वन में टू किसका है, रेशियो आभा, बबीता के ऑर्डर में लिखा है, फिर सोचो।",
-          "en": "But see whose the 2 is in 2 : 1: the ratio is written in the order Abha, Babita; think again."
-         }
-        ]
-       },
-       {
-        "v": "ok",
-        "t": "(₹ 2,40,000 − ₹ 1,50,000) × {1/3}",
+        "v": "b",
+        "t": "₹ 30,000",
         "ok": true,
         "say": [
          {
-          "hi": "Ye hui na baat!",
-          "dev": "ये हुई ना बात!",
-          "en": "That's the way!"
+          "hi": "Wah!",
+          "dev": "वाह!",
+          "en": "Lovely!"
          },
          {
-          "hi": "Pehle interest minus karo: do lakh chaalees hazaar minus dedh lakh, to nabbe hazaar bacha.",
-          "dev": "पहले इंटरेस्ट माइनस करो, दो लाख चालीस हज़ार माइनस डेढ़ लाख, तो नब्बे हज़ार बचा।",
-          "en": "First take the interest off: ₹ 2,40,000 minus ₹ 1,50,000 leaves ₹ 90,000."
-         },
+          "hi": "Ab poora interest allowed hai; remaining nabbe hazaar me Babita ka one-third.",
+          "dev": "अब पूरा इंटरेस्ट अलाउड है, रिमेनिंग नब्बे हज़ार में बबीता का वन थर्ड।",
+          "en": "Now the full interest is allowed; of the remaining ₹ 90,000, Babita gets one-third."
+         }
+        ]
+       },
+       {
+        "v": "c",
+        "t": "₹ 60,000",
+        "say": [
          {
-          "hi": "Ye 2 is to 1 me bantega, to Babita ko one-third, tees hazaar; part (i) ka one-third interest due ke ratio se tha.",
-          "dev": "ये टू इज़ टू वन में बँटेगा, तो बबीता को वन थर्ड, तीस हज़ार, पार्ट वन का वन थर्ड, इंटरेस्ट ड्यू के रेशियो से था।",
-          "en": "This is shared 2 : 1, so Babita gets one-third, ₹ 30,000; the one-third in part (i) came from the ratio of interest due."
-         },
+          "hi": "Remaining nabbe hazaar sahi; 2 is to 1 me Babita ka share kaunsa, phir socho.",
+          "dev": "रिमेनिंग नब्बे हज़ार सही, टू इज़ टू वन में बबीता का शेयर कौनसा, फिर सोचो।",
+          "en": "The remaining ₹ 90,000 is right, but think again: in 2 : 1, which share is Babita's?"
+         }
+        ]
+       },
+       {
+        "v": "d",
+        "t": "₹ 1,30,000",
+        "say": [
          {
-          "hi": "Answer hai option B.",
-          "dev": "आंसर है ऑप्शन बी।",
-          "en": "The answer is option (B)."
+          "hi": "Isme Babita ka interest bhi add hai; question sirf remaining profit poochta hai, phir socho.",
+          "dev": "इसमें बबीता का इंटरेस्ट भी ऐड है, क्वेश्चन सिर्फ़ रिमेनिंग प्रॉफ़िट पूछता है, फिर सोचो।",
+          "en": "This adds Babita's interest too; the question asks only about the remaining profit, so think again."
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Do steps hain: pehle kitna bacha, phir kiska fraction.",
-        "dev": "दो स्टेप्स हैं, पहले कितना बचा, फिर किसका फ़्रैक्शन।",
-        "en": "There are two steps: first what remains, then whose fraction."
+        "hi": "Do steps: pehle interest ke baad remaining profit, phir Babita ka fraction.",
+        "dev": "दो स्टेप्स, पहले इंटरेस्ट के बाद रिमेनिंग प्रॉफ़िट, फिर बबीता का फ़्रैक्शन।",
+        "en": "Two steps: first the profit remaining after interest, then Babita's fraction."
        }
       ]
      }
+    },
+    {
+     "id": "s07",
+     "title": "Babita's share",
+     "say": [
+      {
+       "hi": "Do lakh chaalees hazaar minus dedh lakh: remaining nabbe hazaar.",
+       "dev": "दो लाख चालीस हज़ार माइनस डेढ़ लाख, रिमेनिंग नब्बे हज़ार।",
+       "en": "₹ 2,40,000 minus ₹ 1,50,000: ₹ 90,000 remains."
+      },
+      {
+       "hi": "2 is to 1 me Babita ka one-third: tees hazaar.",
+       "dev": "टू इज़ टू वन में बबीता का वन थर्ड, तीस हज़ार।",
+       "en": "In 2 : 1, Babita gets one-third: ₹ 30,000."
+      },
+      {
+       "hi": "Answer: option B, tees hazaar.",
+       "dev": "आंसर, ऑप्शन बी, तीस हज़ार।",
+       "en": "Answer: option (B), ₹ 30,000."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "color": "blue",
+       "text": "Remaining = ₹ 2,40,000 − ₹ 1,50,000",
+       "at": 0.1
+      },
+      {
+       "type": "write",
+       "color": "blue",
+       "text": "= ₹ 90,000",
+       "at": 0.8,
+       "indent": 1
+      },
+      {
+       "type": "show",
+       "ids": [
+        "split"
+       ],
+       "at": 1.2
+      },
+      {
+       "type": "write",
+       "color": "blue",
+       "text": "Babita = ₹ 90,000 × {1/3} = ₹ 30,000",
+       "at": 1.5
+      },
+      {
+       "type": "write",
+       "color": "green",
+       "text": "Answer: (B) ₹ 30,000",
+       "at": 2.3,
+       "mark": "1"
+      }
+     ]
     }
-   ],
-   "part": "iii"
+   ]
   },
   {
    "id": "p4",
    "title": "A year of loss",
+   "part": "iv",
    "scenes": [
     {
-     "id": "s10",
-     "title": "Loss year",
+     "id": "s08",
+     "title": "A year of loss",
      "say": [
       {
-       "hi": "Last part: maan lo is saal firm ko tees hazaar ka loss hua.",
-       "dev": "लास्ट पार्ट, मान लो इस साल फ़र्म को तीस हज़ार का लॉस हुआ।",
-       "en": "Last part: suppose the firm made a loss of ₹ 30,000 this year."
+       "hi": "Last part: maan lo firm ko tees hazaar ka loss hua.",
+       "dev": "लास्ट पार्ट, मान लो फ़र्म को तीस हज़ार का लॉस हुआ।",
+       "en": "The last part: suppose the firm made a loss of ₹ 30,000."
       },
       {
-       "hi": "Deed ab bhi 10% kehti hai.",
-       "dev": "डीड अब भी टेन परसेंट कहती है।",
-       "en": "The deed still says 10%."
+       "hi": "Deed ab bhi 10% interest on capital deti hai.",
+       "dev": "डीड अब भी टेन परसेंट इंटरेस्ट ऑन कैपिटल देती है।",
+       "en": "The deed still provides interest on capital at 10%."
       },
       {
-       "hi": "To loss ke saal me kya true hai, kya false, jaldi batao?",
-       "dev": "तो लॉस के साल में क्या ट्रू है, क्या फ़ॉल्स, जल्दी बताओ?",
-       "en": "So in a loss year, quickly tell me: what's true and what's false?"
+       "hi": "To is saal Abha ko kitna interest on capital allowed hoga?",
+       "dev": "तो इस साल आभा को कितना इंटरेस्ट ऑन कैपिटल अलाउड होगा?",
+       "en": "So how much interest on capital is allowed to Abha this year?"
       }
      ],
      "board": [
       {
        "type": "heading",
-       "text": "(iv) If the firm had a loss of ₹ 30,000",
+       "text": "(iv) If the firm had a loss of ₹ 30,000",
        "at": 0
-      },
-      {
-       "type": "fig",
-       "fig": "loss",
-       "at": 0.1
       },
       {
        "type": "question",
        "only": 3,
-       "at": 0.2,
+       "at": 0.15,
        "label": "CBQ · Teachers' bank",
        "sub": "1 mark"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "box"
-       ],
-       "at": 0.6
       },
       {
        "type": "mark",
        "target": "p4",
        "style": "underline",
-       "at": 0.8
-      },
-      {
-       "type": "show",
-       "ids": [
-        "lossL"
-       ],
-       "at": 0.85
-      },
-      {
-       "type": "show",
-       "ids": [
-        "deed"
-       ],
-       "at": 1.3
-      },
-      {
-       "type": "show",
-       "ids": [
-        "abha"
-       ],
-       "at": 2.25
-      },
-      {
-       "type": "show",
-       "ids": [
-        "arrow"
-       ],
-       "at": 2.5
-      },
-      {
-       "type": "show",
-       "ids": [
-        "cross"
-       ],
-       "at": "ok:1.4"
+       "at": 0.6
       },
       {
        "type": "write",
-       "wrap": true,
        "color": "blue",
-       "at": "ok:1.5",
-       "text": "Interest on capital comes only out of profits: none in a loss year, even if the deed provides for it."
-      },
-      {
-       "type": "show",
-       "ids": [
-        "nil"
-       ],
-       "at": "ok:2.8"
-      },
-      {
-       "type": "write",
-       "text": "Answer: (C) Nil",
-       "color": "green",
-       "mark": "1",
-       "at": "ok:2.85"
+       "text": "Deed: interest on capital @ 10% p.a.",
+       "at": 1.35
       }
      ],
      "ask": {
-      "kind": "lightning",
-      "device": "quick-recall",
-      "prompt": "A loss year: true or false?",
-      "seconds": 20,
-      "xp_each": 5,
-      "cards": [
+      "kind": "tiles",
+      "device": "what-if",
+      "xp": 10,
+      "prompt": "(iv) Tap one tile: Abha's interest on capital",
+      "options": [
        {
-        "t": "The deed says 10%, so Abha gets ₹ 50,000.",
-        "true": false
+        "v": "full",
+        "t": "₹ 50,000",
+        "say": [
+         {
+          "hi": "Ye deed ka poora 10% hai; ye interest kis me se milta hai, phir socho.",
+          "dev": "ये डीड का पूरा टेन परसेंट है, ये इंटरेस्ट किस में से मिलता है, फिर सोचो।",
+          "en": "That is the deed's full 10%; think again about what this interest is paid out of."
+         }
+        ]
        },
        {
-        "t": "Interest on capital is paid only out of profit.",
-        "true": true
+        "v": "split",
+        "t": "₹ 10,000",
+        "say": [
+         {
+          "hi": "Ye loss ko part (i) ki tarah baant diya; is saal profit kitna hai, phir socho.",
+          "dev": "ये लॉस को पार्ट वन की तरह बाँट दिया, इस साल प्रॉफ़िट कितना है, फिर सोचो।",
+          "en": "You divided the loss as in part (i); look at this year's profit and think again."
+         }
+        ]
        },
        {
-        "t": "Abha gets a smaller interest, as in part (i).",
-        "true": false
+        "v": "nil",
+        "t": "Nil",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum theek!",
+          "dev": "एकदम ठीक!",
+          "en": "Spot on!"
+         },
+         {
+          "hi": "Interest on capital sirf profit me se; loss me kuch nahi.",
+          "dev": "इंटरेस्ट ऑन कैपिटल सिर्फ़ प्रॉफ़िट में से, लॉस में कुछ नहीं।",
+          "en": "Interest on capital comes only out of profit; in a loss, none."
+         }
+        ]
        },
        {
-        "t": "The ₹ 30,000 loss is shared 2 : 1.",
-        "true": true
+        "v": "third",
+        "t": "₹ 16,667",
+        "say": [
+         {
+          "hi": "Ye due ka one-third hai; loss me interest kis me se doge, phir socho.",
+          "dev": "ये ड्यू का वन थर्ड है, लॉस में इंटरेस्ट किस में से दोगे, फिर सोचो।",
+          "en": "That is one-third of the due; think again about what it would come out of in a loss."
+         }
+        ]
        }
       ],
-      "ok_say": [
+      "hint": [
        {
-        "hi": "Wah!",
-        "dev": "वाह!",
-        "en": "Wonderful!"
-       },
-       {
-        "hi": "Interest on capital sirf profit me se milta hai; loss ke saal me bilkul nahi, chahe deed me likha ho.",
-        "dev": "इंटरेस्ट ऑन कैपिटल सिर्फ़ प्रॉफ़िट में से मिलता है, लॉस के साल में बिल्कुल नहीं, चाहे डीड में लिखा हो।",
-        "en": "Interest on capital is given only out of profit; in a year of loss none at all, even when the deed provides for it."
-       },
-       {
-        "hi": "Tees hazaar ka loss bas 2 is to 1 me share hoga, answer option C, Nil.",
-        "dev": "तीस हज़ार का लॉस बस टू इज़ टू वन में शेयर होगा, आंसर ऑप्शन सी, निल।",
-        "en": "The loss of ₹ 30,000 is simply shared 2 : 1; the answer is option (C), Nil."
+        "hi": "Socho: interest on capital kis me se diya jaata hai?",
+        "dev": "सोचो, इंटरेस्ट ऑन कैपिटल किस में से दिया जाता है?",
+        "en": "Think: out of what is interest on capital paid?"
        }
       ]
      }
+    },
+    {
+     "id": "s09",
+     "title": "No profit, no interest",
+     "say": [
+      {
+       "hi": "Interest on capital appropriation of profit hai.",
+       "dev": "इंटरेस्ट ऑन कैपिटल अप्रोप्रिएशन ऑफ़ प्रॉफ़िट है।",
+       "en": "Interest on capital is an appropriation of profit."
+      },
+      {
+       "hi": "Wo sirf profit me se allowed hai; loss me profit hai hi nahi.",
+       "dev": "वो सिर्फ़ प्रॉफ़िट में से अलाउड है, लॉस में प्रॉफ़िट है ही नहीं।",
+       "en": "It is allowed only out of profits; in a loss there is no profit at all."
+      },
+      {
+       "hi": "To Abha ka interest: option C, Nil.",
+       "dev": "तो आभा का इंटरेस्ट, ऑप्शन सी, निल।",
+       "en": "So Abha's interest: option (C), Nil."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "color": "blue",
+       "wrap": true,
+       "text": "Interest on capital is allowed only out of profits.",
+       "at": 1.15
+      },
+      {
+       "type": "write",
+       "color": "red",
+       "wrap": true,
+       "text": "In a year of loss none is allowed, even if the deed provides for it.",
+       "at": 1.65
+      },
+      {
+       "type": "write",
+       "color": "green",
+       "text": "Answer: (C) Nil",
+       "at": 2.15,
+       "mark": "1"
+      }
+     ]
     }
-   ],
-   "part": "iv"
+   ]
   }
  ],
  "remember": [
-  "Allowed interest can never exceed the profit",
-  "Short profit: use the ratio of interest due",
-  "Loss year: no interest on capital at all"
+  "Interest on capital never exceeds the profit",
+  "Short profit: divide it in the ratio of interest due",
+  "A year of loss: no interest on capital"
  ],
  "words": [
   [
@@ -1240,88 +962,26 @@
   ]
  ],
  "end": {
-  "title": "One firm, three profits, three rules",
-  "card": "Try: if the profit is exactly ₹ 1,50,000?",
-  "card_at": 3.3,
+  "title": "One deed, three profits",
+  "answer": true,
+  "card": "Try: if the profit is exactly ₹ 1,50,000?",
+  "card_at": 1.4,
+  "remember_at": [
+   0.5,
+   0.8,
+   1.2
+  ],
   "say": [
    {
-    "hi": "To chaaron marks ab tumhari copy par hain.",
-    "dev": "तो चारों मार्क्स, अब तुम्हारी कॉपी पर हैं।",
-    "en": "So all four marks are now on your copy."
+    "hi": "Yaad rakho: interest on capital appropriation hai, profit se zyada kabhi nahi.",
+    "dev": "याद रखो, इंटरेस्ट ऑन कैपिटल अप्रोप्रिएशन है, प्रॉफ़िट से ज़्यादा कभी नहीं।",
+    "en": "Remember: interest on capital is an appropriation, never more than the profit."
    },
    {
-    "hi": "Yaad rakho: allowed interest kabhi profit se zyada nahi, short profit interest due ke ratio me bantta hai, aur profit sharing ratio interest ke baad bache profit ke liye hai.",
-    "dev": "याद रखो, अलाउड इंटरेस्ट कभी प्रॉफ़िट से ज़्यादा नहीं, शॉर्ट प्रॉफ़िट, इंटरेस्ट ड्यू के रेशियो में बँटता है, और प्रॉफ़िट शेयरिंग रेशियो, इंटरेस्ट के बाद बचे प्रॉफ़िट के लिए है।",
-    "en": "Remember: the interest allowed never exceeds the profit, a short profit is divided in the ratio of interest due, and the profit sharing ratio is for the profit left after interest."
-   },
-   {
-    "hi": "Aur loss ke saal me interest on capital bilkul nahi.",
-    "dev": "और लॉस के साल में, इंटरेस्ट ऑन कैपिटल बिल्कुल नहीं।",
-    "en": "And in a year of loss no interest on capital at all."
-   },
-   {
-    "hi": "Ab khud try karo: agar profit theek dedh lakh hota, to Abha ka interest aur Babita ka share in profit kya hota?",
-    "dev": "अब ख़ुद ट्राई करो, अगर प्रॉफ़िट ठीक डेढ़ लाख होता, तो आभा का इंटरेस्ट, और बबीता का शेयर इन प्रॉफ़िट क्या होता?",
-    "en": "Now try it yourself: if the profit were exactly ₹ 1,50,000, what would Abha's interest and Babita's share in profit be?"
+    "hi": "Khud try karo: profit theek dedh lakh hota, to?",
+    "dev": "ख़ुद ट्राई करो, प्रॉफ़िट ठीक डेढ़ लाख होता, तो?",
+    "en": "Try it yourself: what if the profit were exactly ₹ 1,50,000?"
    }
-  ],
-  "remember_at": [
-   1.15,
-   1.5,
-   2.3
   ]
- },
- "figures": {
-  "firm": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Abha and Babita's clay toy firm: capital ₹ 5,00,000 and ₹ 10,00,000, deed 10% p.a., profit ₹ 90,000\"><g data-p=\"sign\" data-on><path class=\"ln s7 f7\" d=\"M16 14h18l-2 6q8 6 3 16h-20q-5 -10 3 -16z\"/><text class=\"lb\" x=\"42\" y=\"32\" text-anchor=\"start\">Clay toy firm</text><path class=\"ln thin\" d=\"M8 204H248\"/></g><g data-p=\"abha\"><path class=\"ln s1 f1 dep\" d=\"M24 204L27 174Q42 162 57 174L60 204Z\"/><circle class=\"ln s1 f1\" cx=\"42\" cy=\"150\" r=\"12\"/><text class=\"lb t1\" x=\"42\" y=\"226\" text-anchor=\"middle\">Abha</text></g><g data-p=\"capA\"><rect class=\"ln s1 f1\" x=\"70\" y=\"144\" width=\"34\" height=\"60.0\"/><text class=\"lb sm t1\" x=\"87\" y=\"136\" text-anchor=\"middle\">₹ 5,00,000</text><text class=\"lb sm t1\" x=\"87\" y=\"223\" text-anchor=\"middle\">capital</text></g><g data-p=\"babita\"><path class=\"ln s2 f2 dep\" d=\"M132 204L135 174Q150 162 165 174L168 204Z\"/><circle class=\"ln s2 f2\" cx=\"150\" cy=\"150\" r=\"12\"/><text class=\"lb t2\" x=\"150\" y=\"226\" text-anchor=\"middle\">Babita</text></g><g data-p=\"capB\"><rect class=\"ln s2 f2\" x=\"180\" y=\"84\" width=\"34\" height=\"120.0\"/><text class=\"lb sm t2\" x=\"197\" y=\"76\" text-anchor=\"middle\">₹ 10,00,000</text><text class=\"lb sm t2\" x=\"197\" y=\"223\" text-anchor=\"middle\">capital</text></g><g data-p=\"deed\"><rect class=\"ln s5 f5\" x=\"266\" y=\"12\" width=\"124\" height=\"82\" rx=\"6\"/><path class=\"ln s5\" d=\"M272 12v82M384 12v82\"/><text class=\"lb t5\" x=\"328\" y=\"36\" text-anchor=\"middle\">Deed</text><text class=\"lb sm t5\" x=\"328\" y=\"59\" text-anchor=\"middle\">Interest on capital</text><text class=\"lb sm t5\" x=\"328\" y=\"80\" text-anchor=\"middle\">@ 10% p.a.</text></g><g data-p=\"profit\"><path class=\"ln s3 f3 dep\" d=\"M272 144.4Q272 122 286 122H368Q382 122 382 144.4Z\"/><rect class=\"ln s3 f3\" x=\"272\" y=\"144.4\" width=\"110\" height=\"57.6\"/><rect class=\"ln s3\" x=\"320\" y=\"138.4\" width=\"14\" height=\"12\" rx=\"2\"/><text class=\"lb t3\" x=\"327\" y=\"168.4\" text-anchor=\"middle\">Profit</text><text class=\"lb sm t3\" x=\"327\" y=\"189.4\" text-anchor=\"middle\">₹ 90,000</text></g><g data-p=\"glowB\"><rect class=\"glow\" x=\"176\" y=\"80\" width=\"42\" height=\"124\" fill=\"none\"/></g></svg>",
-  "due": "<svg viewBox=\"0 0 400 184\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Interest due ₹ 1,50,000 against a profit of ₹ 90,000; two ways to share the ₹ 90,000\"><g data-p=\"dueT\"><text class=\"lb sm t5\" x=\"20\" y=\"17\" text-anchor=\"start\">Interest due ₹ 1,50,000</text></g><g data-p=\"dueA\"><rect class=\"ln s1 f1\" x=\"20\" y=\"23\" width=\"100\" height=\"26\"/><text class=\"lb sm t1\" x=\"70\" y=\"41.5\" text-anchor=\"middle\">Abha</text></g><g data-p=\"dueB\"><rect class=\"ln s2 f2\" x=\"120\" y=\"23\" width=\"200\" height=\"26\"/><text class=\"lb sm t2\" x=\"220\" y=\"41.5\" text-anchor=\"middle\">Babita</text><rect x=\"300\" y=\"18\" width=\"40\" height=\"34\" fill=\"transparent\" data-pick=\"p150\"/></g><g data-p=\"prof\"><text class=\"lb sm t3\" x=\"20\" y=\"70\" text-anchor=\"start\">Profit ₹ 90,000</text><rect class=\"ln s3 f3\" x=\"20\" y=\"76\" width=\"180\" height=\"26\"/><rect x=\"180\" y=\"70\" width=\"40\" height=\"36\" fill=\"transparent\" data-pick=\"p90\"/></g><g data-p=\"short\"><rect class=\"ln dash bad\" x=\"200\" y=\"76\" width=\"120\" height=\"26\" fill=\"none\"/><text class=\"lb sm r\" x=\"260\" y=\"94.5\" text-anchor=\"middle\">short ₹ 60,000</text></g><g data-p=\"limit\"><path class=\"ray dash\" d=\"M200 54V180\"/><text class=\"lb sm r\" x=\"206\" y=\"68\" text-anchor=\"start\">the limit</text></g><g data-p=\"rohan\"><rect class=\"ln s1 f1\" x=\"20\" y=\"116\" width=\"120\" height=\"26\"/><text class=\"lb sm t1\" x=\"80\" y=\"134.5\" text-anchor=\"middle\">60,000</text><rect class=\"ln s2 f2\" x=\"140\" y=\"116\" width=\"60\" height=\"26\"/><text class=\"lb sm t2\" x=\"170\" y=\"134.5\" text-anchor=\"middle\">30,000</text><text class=\"lb sm\" x=\"210\" y=\"135\" text-anchor=\"start\">Rohan: 2 : 1</text></g><g data-p=\"dues\"><rect class=\"ln s1 f1\" x=\"20\" y=\"152\" width=\"60\" height=\"26\"/><text class=\"lb sm t1\" x=\"50\" y=\"170.5\" text-anchor=\"middle\">30,000</text><rect class=\"ln s2 f2\" x=\"80\" y=\"152\" width=\"120\" height=\"26\"/><text class=\"lb sm t2\" x=\"140\" y=\"170.5\" text-anchor=\"middle\">60,000</text><text class=\"lb sm\" x=\"210\" y=\"171\" text-anchor=\"start\">Split 1 : 2</text></g><g data-p=\"cross\"><path class=\"ray\" d=\"M366 120L384 138M384 120L366 138\"/></g><g data-p=\"tick\"><path class=\"ln good\" d=\"M364 166l7 8l14 -16\"/></g></svg>",
-  "flow": "<svg viewBox=\"0 0 400 134\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Order: profit, then interest on capital, then the rest shared 2 : 1\"><g data-p=\"box1\"><rect class=\"ln s3 f3\" x=\"8\" y=\"14\" width=\"116\" height=\"66\" rx=\"10\"/><text class=\"lb t3\" x=\"66\" y=\"42\" text-anchor=\"middle\">Profit</text><text class=\"lb sm t3\" x=\"66\" y=\"66\" text-anchor=\"middle\">₹ 90,000</text></g><g data-p=\"box2\"><path class=\"ln\" d=\"M120 47.0h16\"/><path class=\"ln\" d=\"M131 41.0l6 6l-6 6\"/><rect class=\"ln s5 f5\" x=\"142\" y=\"14\" width=\"116\" height=\"66\" rx=\"10\"/><text class=\"lb t5\" x=\"200\" y=\"42\" text-anchor=\"middle\">1st: interest</text><text class=\"lb sm t5\" x=\"200\" y=\"66\" text-anchor=\"middle\">on capital</text></g><g data-p=\"box3\"><path class=\"ln\" d=\"M254 47.0h16\"/><path class=\"ln\" d=\"M265 41.0l6 6l-6 6\"/><rect class=\"ln s7 f7\" x=\"276\" y=\"14\" width=\"116\" height=\"66\" rx=\"10\"/><text class=\"lb t7\" x=\"334\" y=\"42\" text-anchor=\"middle\">2nd: the rest</text><text class=\"lb sm t7\" x=\"334\" y=\"66\" text-anchor=\"middle\">shared 2 : 1</text></g><g data-p=\"intAmt\"><text class=\"lb t5\" x=\"200\" y=\"108\" text-anchor=\"middle\">all ₹ 90,000</text></g><g data-p=\"leftNil\"><text class=\"lb g\" x=\"334\" y=\"108\" text-anchor=\"middle\">Left: Nil</text><path class=\"ln good\" d=\"M300 118H368\"/></g></svg>",
-  "big": "<svg viewBox=\"0 0 400 134\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profit ₹ 2,40,000: full interest ₹ 1,50,000 first, the remaining ₹ 90,000 shared 2 : 1\"><g data-p=\"pT\"><text class=\"lb sm t3\" x=\"20\" y=\"17\" text-anchor=\"start\">Profit ₹ 2,40,000</text><rect class=\"ln s3 f3\" x=\"20\" y=\"23\" width=\"300\" height=\"26\"/></g><g data-p=\"iT\"><text class=\"lb sm t5\" x=\"20\" y=\"70\" text-anchor=\"start\">Full interest ₹ 1,50,000 first</text><rect class=\"ln s1 f1\" x=\"20\" y=\"76\" width=\"62.5\" height=\"26\"/><text class=\"lb sm t1\" x=\"51.2\" y=\"94.5\" text-anchor=\"middle\">Abha</text><rect class=\"ln s2 f2\" x=\"82.5\" y=\"76\" width=\"125\" height=\"26\"/><text class=\"lb sm t2\" x=\"145\" y=\"94.5\" text-anchor=\"middle\">Babita</text></g><g data-p=\"rem\"><rect class=\"ln s7 f7 dash\" x=\"207.5\" y=\"76\" width=\"112.5\" height=\"26\"/><text class=\"lb sm t7\" x=\"263.8\" y=\"94.5\" text-anchor=\"middle\">Remaining</text></g><g data-p=\"remAmt\"><text class=\"lb sm t7\" x=\"263.8\" y=\"70\" text-anchor=\"middle\">₹ 90,000</text></g><g data-p=\"split\"><rect class=\"ln s1 f1\" x=\"207.5\" y=\"76\" width=\"75\" height=\"26\"/><rect class=\"ln s2 f2\" x=\"282.5\" y=\"76\" width=\"37.5\" height=\"26\"/><path class=\"ln thin\" d=\"M207.5 106V112H320V106\"/><text class=\"lb sm\" x=\"320\" y=\"128\" text-anchor=\"end\">Remaining 2 : 1 → <tspan class=\"t1\">Abha 60,000</tspan>, <tspan class=\"t2\">Babita 30,000</tspan></text></g></svg>",
-  "loss": "<svg viewBox=\"0 0 400 176\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A loss of ₹ 30,000: the deed says 10% p.a., but there is no profit, so no interest on capital\"><g data-p=\"deed\"><rect class=\"ln s5 f5\" x=\"8\" y=\"22\" width=\"124\" height=\"82\" rx=\"6\"/><path class=\"ln s5\" d=\"M14 22v82M126 22v82\"/><text class=\"lb t5\" x=\"70\" y=\"46\" text-anchor=\"middle\">Deed</text><text class=\"lb sm t5\" x=\"70\" y=\"69\" text-anchor=\"middle\">Interest on capital</text><text class=\"lb sm t5\" x=\"70\" y=\"90\" text-anchor=\"middle\">@ 10% p.a.</text></g><g data-p=\"box\"><path class=\"ln s3 f3 dep\" d=\"M150 53.5Q150 30 164 30H240Q254 30 254 53.5Z\"/><rect class=\"ln s3 f3\" x=\"150\" y=\"53.5\" width=\"104\" height=\"60.5\"/><rect class=\"ln s3\" x=\"195\" y=\"47.5\" width=\"14\" height=\"12\" rx=\"2\"/><text class=\"lb t3\" x=\"202\" y=\"77.5\" text-anchor=\"middle\">Profit</text><text class=\"lb sm t3\" x=\"202\" y=\"98.5\" text-anchor=\"middle\">none</text></g><g data-p=\"lossL\"><text class=\"lb r\" x=\"202\" y=\"140\" text-anchor=\"middle\">Loss ₹ 30,000</text></g><g data-p=\"abha\"><path class=\"ln s1 f1 dep\" d=\"M334 92L337 62Q352 50 367 62L370 92Z\"/><circle class=\"ln s1 f1\" cx=\"352\" cy=\"38\" r=\"12\"/><text class=\"lb t1\" x=\"352\" y=\"118\" text-anchor=\"middle\">Abha</text></g><g data-p=\"arrow\"><path class=\"ln dash\" d=\"M262 76H318\"/><path class=\"ln\" d=\"M311 70l7 6l-7 6\"/><text class=\"lb sm t5\" x=\"292\" y=\"62\" text-anchor=\"middle\">interest?</text></g><g data-p=\"cross\"><path class=\"ray\" d=\"M280 64L304 88M304 64L280 88\"/></g><g data-p=\"nil\"><text class=\"lb g\" x=\"292\" y=\"112\" text-anchor=\"middle\">Nil</text></g></svg>"
- },
- "parts": [
-  {
-   "key": "i",
-   "label": "(i)",
-   "marks": 1,
-   "title": "Interest allowed to Abha"
-  },
-  {
-   "key": "ii",
-   "label": "(ii)",
-   "marks": 1,
-   "title": "Babita's share in profit",
-   "carry": [
-    "Interest: Abha ₹ 30,000, Babita ₹ 60,000"
-   ],
-   "say": [
-    {
-     "hi": "Part (i) se: poora nabbe hazaar interest me gaya, Abha ko tees hazaar aur Babita ko saath hazaar.",
-     "dev": "पार्ट वन से, पूरा नब्बे हज़ार इंटरेस्ट में गया, आभा को तीस हज़ार और बबीता को साठ हज़ार।",
-     "en": "From part (i): the whole ₹ 90,000 went as interest, ₹ 30,000 to Abha and ₹ 60,000 to Babita."
-    }
-   ]
-  },
-  {
-   "key": "iii",
-   "label": "(iii)",
-   "marks": 1,
-   "title": "A profit of ₹ 2,40,000",
-   "carry": [
-    "Due: Abha ₹ 50,000 + Babita ₹ 1,00,000"
-   ],
-   "say": [
-    {
-     "hi": "Part (i) se: dono ka interest due milakar dedh lakh hai.",
-     "dev": "पार्ट वन से, दोनों का इंटरेस्ट ड्यू मिलाकर डेढ़ लाख है।",
-     "en": "From part (i): the interest due to both comes to ₹ 1,50,000."
-    }
-   ]
-  },
-  {
-   "key": "iv",
-   "label": "(iv)",
-   "marks": 1,
-   "title": "A loss of ₹ 30,000"
-  }
- ]
+ }
 }

@@ -178,3 +178,10 @@ If the draft runs over 230 words, cut in this order: shorten the second intro se
 - Line 5 (the years, 43 characters) was too wide as one line at all three sizes, and with `"wrap": true` it split "December" from "1991" at 360×640 (screen review round 1). It is now two `write` lines, `1917 → 1985 → November 1989 →` and `December 1991`, so the break is the same at every size. A `write` that keeps a month with its year (no-break spaces) would let it be one line.
 - Round 1 (examiner fix 2) asked to restore "General Secretary" in the slot: retested, it is cut off at 1280×720 ("too wide"), so "Gen." stays until `slots` rows can wrap (logged in `pipeline/KNOWN-ISSUES.md`).
 - The Ask 2 prompt was lengthened to "Which option matches the order in your copy?" (44 characters) so the player gives the card its tall size; with the 39-character prompt the fourth option, (D), was cut off at 390×844 and 1280×720.
+
+## Rules version 2 (21 December 2026)
+
+- 1 mark: budget 75 s, 1 or 2 asks. Now 1 ask (`order`, "Arrange the four events, oldest first"), which needs the four dates of the chapter.
+- The second ask (the paper's options, "which option is the order on your board?") was removed: it only read the order off the board (the outsider test). Sir now names option (B) by its words and its letter, and the answer line is written as he says it.
+- The intro sentence was reworded so that its recorded pace passes the speech check.
+- After ask review 1: the hook and intro now say what the lesson asks (put the events in order, then match the option); years are digits in the `hi` text, spoken in full in `dev`.

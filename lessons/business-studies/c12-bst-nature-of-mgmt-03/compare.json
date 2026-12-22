@@ -5,7 +5,7 @@
   "c12-bst-nature-of-mgmt-01",
   "c12-bst-nature-of-mgmt-02"
  ],
- "pattern": "T A:lightning T A:mcq T A:order A:mcq A:pick A:mcq T A:mcq",
+ "pattern": "T A:mcq T A:order A:tiles T A:mcq T T",
  "errors": [],
  "warnings": []
 }

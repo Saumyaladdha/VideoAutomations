@@ -8,7 +8,7 @@
          bk beaker + liquid · vol "2 L" mark (data-pick vol) · salt one K2SO4 (purple 5) · tC / tK the thermometer label before
          and after the kelvin step (data-pick temp) · ions 2 K+ (orange 2) + 1 SO4 2- (green 3) (data-pick ions) · lbl "3 particles, i = 3"
   s8     part (iii): the beaker of sulphur in benzene (gold 7) and a zoom on one S_x molecule
-         bk3 beaker · drop thermometer, down 0.512 K · zoom the dashed zoom on one molecule · q "S_x = 256" (before the s10 ask)
+         bk3 beaker · drop thermometer, down 0.512 K · zoom the dashed zoom on one molecule · q "S_x : 256 g mol^{−1}" (before the s10 ask)
          ring, atoms the S8 crown, 8 atoms of 32 · lbl "8 × 32 = 256 : S_8" (green 3), both only after the s10 ask
 
 Drawn as real things (figure polish): glass vessels with a rim, a shine and graduations, liquids with a lit surface, glass
@@ -87,6 +87,10 @@ def defs(pre, liquids=(), balls=()):
 
 
 def lab(pre, H, yb, x0=4, x1=396, thin=False):
+    return ''      # 21 Dec 2026 (teachers): no setting; every shape in a figure carries information from the question
+
+
+def lab_old(pre, H, yb, x0=4, x1=396, thin=False):
     """the setting, there from the start: a tiled lab wall and a wooden bench whose top the vessels stand on (their base at yb)"""
     wt, ya, yf, yk = (4, yb - 8, yb + 4, yb + 8) if thin else (4, yb - 9, yb + 6, yb + 12)                    # wall top; bench: back edge, front edge, bottom of its front face
     o = [f'<rect x="{x0}" y="{wt}" width="{x1 - x0}" height="{ya - wt + 4}" rx="10" fill="url(#{pre}-wall)"/>']
@@ -104,8 +108,7 @@ def lab(pre, H, yb, x0=4, x1=396, thin=False):
 def beaker(pre, x0, x1, yt, yb, lvl, n, marks=True):
     """a glass beaker standing on the bench: flared rim, liquid of palette colour n up to lvl with a lit surface, shine, graduations"""
     cx, rx = (x0 + x1) / 2, (x1 - x0) / 2
-    o = [f'<ellipse cx="{f(cx + 2)}" cy="{f(yb + 1)}" rx="{f(rx + 6)}" ry="4.2" fill="{NAVY}" opacity=".16"/>',                 # its shadow on the bench
-         f'<path d="M{x0} {yt + 4}V{yb - 9}Q{x0} {yb} {x0 + 9} {yb}H{x1 - 9}Q{x1} {yb} {x1} {yb - 9}V{yt + 4}Z" fill="url(#{pre}-glass)" opacity=".7"/>',
+    o = [f'<path d="M{x0} {yt + 4}V{yb - 9}Q{x0} {yb} {x0 + 9} {yb}H{x1 - 9}Q{x1} {yb} {x1} {yb - 9}V{yt + 4}Z" fill="url(#{pre}-glass)" opacity=".7"/>',
          f'<path d="M{x0 + 2} {lvl}V{yb - 9}Q{x0 + 2} {yb - 2} {x0 + 9} {yb - 2}H{x1 - 9}Q{x1 - 2} {yb - 2} {x1 - 2} {yb - 9}V{lvl}Z" fill="url(#{pre}-liq{n})"/>',
          f'<ellipse cx="{f(cx)}" cy="{lvl}" rx="{f(rx - 2)}" ry="3.2" fill="{mix(T[n], WHITE, .45)}" stroke="{mix(C[n], WHITE, .45)}" stroke-width="1.1"/>']
     if marks:
@@ -183,7 +186,7 @@ def bench():
     svg = (f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three vessels on a lab bench: ethanoic acid in benzene, '
            f'K2SO4 in 2 L of water at 25 degrees Celsius, and sulphur in benzene whose freezing point drops by 0.512 K">'
            + defs(pre, liquids=(1, 6, 7), balls=(6, 7)) + lab(pre, H, 140) + f'{v1}{v2}{temp}{v3}{drop}</svg>')
-    return svg, H, ['lab', 'v1', 'v2', 'temp', 'v3', 'drop']
+    return svg, H, ['v1', 'v2', 'temp', 'v3', 'drop']
 
 
 def ions():
@@ -220,7 +223,7 @@ def ions():
     svg = (f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A beaker of 2 L of K2SO4 solution on a lab bench; '
            f'one K2SO4 gives two K+ ions and one sulphate ion">' + defs(pre, liquids=(1,), balls=(2, 3)).replace('</defs>', cry + '</defs>')
            + lab(pre, H, 160) + f'{bk}{vol}{salt}{ion}{th}{tC}{tK}{lbl}</svg>')
-    return svg, H, ['lab', 'bk', 'vol', 'salt', 'ions', 'th', 'tC', 'tK', 'lbl']
+    return svg, H, ['bk', 'vol', 'salt', 'ions', 'th', 'tC', 'tK', 'lbl']
 
 
 CROWN = dict(cx=235, cy=86, R=62, k=0.65, up=4, r=11)
@@ -234,10 +237,10 @@ def crown_pts():
 
 def s8():
     """part (iii): the beaker of sulphur in benzene (gold, as in the opening) and a lens on one S_x molecule: 8 atoms of 32, the crown ring"""
-    H = 180; boxes.clear(); P = crown_pts(); pre = 's8'; cx, cy = CROWN['cx'], CROWN['cy']
-    dots = [(34, 122), (48, 102), (60, 129), (42, 133), (66, 110)]
+    H = 186; boxes.clear(); P = crown_pts(); pre = 's8'; cx, cy = CROWN['cx'], CROWN['cy']
+    dots = [(56, 100), (52, 127), (67, 133), (84, 126), (76, 106)]
     bk = '<g data-p="bk3">' + beaker(pre, 18, 96, 38, 140, 74, 7, marks=False) + grains(pre, dots, 7) + '</g>'
-    drop = (f'<g data-p="drop">{thermo(pre, 84, 30, 124, 92)}' + down_arrow(108, 10, 29) + text('0.512 K', 118, 22, 'lb t4', anchor='start') + '</g>')
+    drop = (f'<g data-p="drop">{thermo(pre, 34, 30, 124, 92)}' + down_arrow(58, 10, 29) + text('0.512 K', 68, 22, 'lb t4', anchor='start') + '</g>')
     zx, zy = dots[-1]
     zoom = (f'<g data-p="zoom"><path d="M{zx + 7} {zy - 6}L150 52L150 122L{zx + 7} {zy + 6}Z" fill="#F3D56A" opacity=".22"/>'
             f'<path class="ln thin dash s7" d="M{zx + 7} {zy - 6}L150 52M{zx + 7} {zy + 6}L150 122"/>'
@@ -246,7 +249,7 @@ def s8():
             f'<ellipse class="ln s7" style="stroke-width:3" cx="{cx}" cy="{cy}" rx="88" ry="64"/>'
             f'<ellipse cx="{cx}" cy="{cy}" rx="84" ry="60" fill="none" stroke="{WHITE}" stroke-width="2" opacity=".9"/>'
             f'<path d="M{cx - 70} {cy - 22}Q{cx - 58} {cy - 46} {cx - 34} {cy - 53}" fill="none" stroke="{WHITE}" stroke-width="3.4" stroke-linecap="round" opacity=".95"/></g>')
-    q = '<g data-p="q">' + text('S_x = 256', cx, cy + 7, 'lb t7') + '</g>'
+    q = '<g data-p="q">' + text('S_x : 256 g mol^{−1}', cx, cy + 7, 'lb t7') + '</g>'
     order = sorted(range(8), key=lambda j: P[j][1])                     # the far (upper) atoms first, so the near ones sit in front
     bond = lambda a, b: (f'<path d="M{f(a[0])} {f(a[1])}L{f(b[0])} {f(b[1])}" fill="none" stroke="{mix(C[7], NAVY, .15)}" stroke-width="6.4" stroke-linecap="round"/>'
                          f'<path d="M{f(a[0])} {f(a[1] - 1)}L{f(b[0])} {f(b[1] - 1)}" fill="none" stroke="#F3D56A" stroke-width="2.6" stroke-linecap="round"/>')
@@ -256,13 +259,13 @@ def s8():
                          f'<path d="M{f(x - 6.4)} {f(y - 3.6)}Q{f(x - 5)} {f(y - 7.4)} {f(x - 1)} {f(y - 8)}" fill="none" stroke="{WHITE}" stroke-width="1.8" stroke-linecap="round"/>'
                          + text('S', x, y + 5.5, 'lb sm', size=15))
     atoms = '<g data-p="atoms">' + ''.join(atom(*P[j]) for j in order) + '</g>'
-    lbl = '<g data-p="lbl">' + text('8 × 32 = 256 : S_8', cx, 168, 'lb t3') + '</g>'
+    lbl = '<g data-p="lbl">' + text('8 × 32 = 256 : S_8', cx, 174, 'lb t3') + '</g>'
     extra = (rad(f'{pre}-lens', [(0, '#FFFFFF'), (.7, '#FFFBEA'), (1, '#FBF0CF')], .5, .45, .62)
              + rad(f'{pre}-S', SULPHUR))
     svg = (f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sulphur in benzene on a lab bench; one sulphur molecule '
            f'under a lens: a ring of eight atoms of 32 each, 256 in all">' + defs(pre, liquids=(7,), balls=(7,)).replace('</defs>', extra + '</defs>')
            + lab(pre, H, 140, thin=True) + f'{bk}{drop}{zoom}{q}{ring}{atoms}{lbl}</svg>')
-    return svg, H, ['lab', 'bk3', 'drop', 'zoom', 'q', 'ring', 'atoms', 'lbl']
+    return svg, H, ['bk3', 'drop', 'zoom', 'q', 'ring', 'atoms', 'lbl']
 
 
 def check(name, svg, H, parts):

@@ -1,0 +1,45 @@
+{
+ "lesson": "c12-chem-electrochemistry-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 4.0,
+  "row": 4,
+  "max_s": 210,
+  "voice_s": 117,
+  "voice_est_s": 122,
+  "recorded": 31,
+  "clips": 31,
+  "asks": 4,
+  "asks_allowed": [
+   3,
+   4
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 35,
+  "choose_one": 1,
+  "alt_parts": []
+ },
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "tiles"
+  ],
+  [
+   "s03",
+   "pick"
+  ],
+  [
+   "s05",
+   "cell"
+  ],
+  [
+   "s07",
+   "mcq"
+  ]
+ ],
+ "pattern": "T A:tiles A:pick T A:cell T A:mcq T",
+ "speech_minutes": 4.0,
+ "clips": 31
+}

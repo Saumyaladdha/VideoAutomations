@@ -1,25 +1,35 @@
 {
  "lesson": "c12-hist-peasants-zamindars-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 45,
+  "voice_est_s": 45,
+  "recorded": 10,
+  "clips": 10,
+  "asks": 1,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 28,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "lesson: 1 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)",
-  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+  "lesson: 1 sections (3 to 7 expected; 2 are enough for a 1 or 2 mark question)"
  ],
  "asks": [
   [
-   "s01b",
-   "pick"
-  ],
-  [
    "s02",
-   "mcq"
-  ],
-  [
-   "s03",
-   "mcq"
+   "sort"
   ]
  ],
- "pattern": "T A:pick A:mcq A:mcq",
- "speech_minutes": 3.6,
- "clips": 20
+ "pattern": "T A:sort T",
+ "speech_minutes": 1.2,
+ "clips": 10
 }

@@ -1,26 +1,35 @@
 {
  "lesson": "c12-bst-nature-of-mgmt-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 48,
+  "voice_est_s": 44,
+  "recorded": 9,
+  "clips": 9,
+  "asks": 1,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 11,
+  "longest_talk_s": 37,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.8 to 1.7 min)",
-  "lesson: 3 asks for 1 marks (expected 1 to 2)",
   "lesson: the lesson should open with Sir talking, not with an ask"
  ],
  "asks": [
   [
    "s01",
-   "two"
-  ],
-  [
-   "s03",
-   "catch"
-  ],
-  [
-   "s04",
    "mcq"
   ]
  ],
- "pattern": "A:two T T A:catch A:mcq T",
- "speech_minutes": 3.3,
- "clips": 22
+ "pattern": "A:mcq T",
+ "speech_minutes": 1.2,
+ "clips": 9
 }

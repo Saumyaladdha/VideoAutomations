@@ -1,30 +1,47 @@
 {
  "lesson": "c12-eco-national-income-02",
+ "rules": 2,
+ "rules2": {
+  "marks": 4.0,
+  "row": 4,
+  "max_s": 210,
+  "voice_s": 91,
+  "voice_est_s": 88,
+  "recorded": 26,
+  "clips": 29,
+  "asks": 4,
+  "asks_allowed": [
+   3,
+   4
+  ],
+  "first_ask_s": 13,
+  "longest_talk_s": 41,
+  "choose_one": 2,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "lesson: no picture in the opening: show the situation as a figure within the first 10 seconds (pipeline/rules/visual-first.md)"
+ ],
  "asks": [
   [
    "s02",
    "examine"
   ],
   [
-   "s03",
-   "sort"
+   "s05",
+   "mcq"
   ],
   [
    "s06",
-   "mcq"
-  ],
-  [
-   "s07",
    "tiles"
   ],
   [
-   "s08",
+   "s07",
    "mcq"
   ]
  ],
- "pattern": "T A:examine A:sort T T A:mcq A:tiles A:mcq",
- "speech_minutes": 6.7,
- "clips": 35
+ "pattern": "T A:examine T T A:mcq A:tiles A:mcq",
+ "speech_minutes": 3.2,
+ "clips": 29
 }

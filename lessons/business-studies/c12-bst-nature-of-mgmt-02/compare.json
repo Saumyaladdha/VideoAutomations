@@ -5,11 +5,7 @@
   "c12-bst-nature-of-mgmt-01",
   "c12-bst-nature-of-mgmt-03"
  ],
- "pattern": "T T A:mcq A:two A:tiles A:mcq T",
- "errors": [
-  "variety: the chapter's previous lesson c12-bst-nature-of-mgmt-01 also has a two ask: use it in every other lesson at most"
- ],
- "warnings": [
-  "variety: two asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
- ]
+ "pattern": "T A:tiles A:two A:tiles T",
+ "errors": [],
+ "warnings": []
 }

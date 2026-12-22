@@ -5,7 +5,7 @@
   "c12-math-integrals-01",
   "c12-math-vectors-01"
  ],
- "pattern": "T A:estimate A:mcq T A:tiles T A:mcq T A:pick A:mcq",
+ "pattern": "T A:cell T A:mcq T T A:tiles T A:mcq T",
  "errors": [],
  "warnings": []
 }

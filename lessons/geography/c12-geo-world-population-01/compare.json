@@ -5,10 +5,9 @@
   "c12-geo-human-settlements-01",
   "c12-geo-primary-activities-01"
  ],
- "pattern": "T A:estimate A:mcq A:pick T",
+ "pattern": "T A:mcq T T",
  "errors": [],
  "warnings": [
-  "variety: pick asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
-  "variety: device \"where-on-figure\" is in 2 of 3 lessons: choose another way to make this point"
+  "variety: no signature interaction: every lesson should have at least one of pick, catch, slider, examine, order, sort, estimate, circuit, aim, two, lightning or a bet, where it really teaches"
  ]
 }

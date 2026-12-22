@@ -1,24 +1,36 @@
 {
  "lesson": "c12-chem-d-block-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 54,
+  "voice_est_s": 51,
+  "recorded": 10,
+  "clips": 10,
+  "asks": 1,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 12,
+  "longest_talk_s": 42,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "lesson: the main path is about 1.7 min of speech for 1 marks (target 0.7 to 1.7 min)"
+  "scene s02 board[0]: line is 47 characters and may not fit on a small phone",
+  "lesson: the lesson should open with Sir talking, not with an ask"
  ],
  "asks": [
   [
-   "s02",
+   "s01",
    "mcq"
-  ],
-  [
-   "s03",
-   "tiles"
-  ],
-  [
-   "s04",
-   "sort"
   ]
  ],
- "pattern": "T A:mcq A:tiles A:sort T",
- "speech_minutes": 3.1,
- "clips": 22
+ "pattern": "A:mcq T T",
+ "speech_minutes": 1.4,
+ "clips": 10
 }

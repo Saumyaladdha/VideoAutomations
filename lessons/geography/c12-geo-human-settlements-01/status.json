@@ -6,28 +6,28 @@
  },
  "validate": {
   "state": "done",
-  "at": "2026-12-18T15:07:21",
+  "at": "2026-12-21T19:32:03",
   "note": "0 errors, 0 warnings"
  },
  "compare": {
   "state": "done",
-  "at": "2026-12-18T14:20:40",
-  "note": "2 peers, 0 errors, 2 warnings"
+  "at": "2026-12-21T19:10:07",
+  "note": "2 peers, 0 errors, 1 warnings"
  },
  "build": {
   "state": "done",
-  "at": "2026-12-18T19:37:55",
-  "note": "31 clips, 59 with audio"
+  "at": "2026-12-21T19:32:03",
+  "note": "18 clips, 46 with audio"
  },
  "voice": {
   "state": "done",
-  "at": "2026-12-18T14:23:00",
-  "note": "31 of 31 clips, 377 s; speed far off: s03_ok"
+  "at": "2026-12-21T19:04:49",
+  "note": "18 of 18 clips, 128 s; speed far off: s02_ok"
  },
  "speech": {
   "state": "done",
-  "at": "2026-12-16T18:24:48",
-  "note": "0 wrong, 0 unchecked"
+  "at": "2026-12-21T19:04:59",
+  "note": "0 wrong (0 cut), 0 unchecked, 0 without a current recording"
  },
  "video": {
   "state": "done",

@@ -1,36 +1,45 @@
 {
  "lesson": "c12-bio-inheritance-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 4.0,
+  "row": 4,
+  "max_s": 210,
+  "voice_s": 123,
+  "voice_est_s": 109,
+  "recorded": 33,
+  "clips": 33,
+  "asks": 4,
+  "asks_allowed": [
+   3,
+   4
+  ],
+  "first_ask_s": 13,
+  "longest_talk_s": 37,
+  "choose_one": 2,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [
-  "scene s06b board[0]: \"(c) I-1 = Aa; II-3 = Aa; II-4 \": three or more \"=\" on one line: one operation per line"
- ],
+ "warnings": [],
  "asks": [
   [
    "s02",
-   "lightning"
-  ],
-  [
-   "s04",
    "mcq"
   ],
   [
-   "s05",
-   "pick"
+   "s04",
+   "tiles"
   ],
   [
    "s06",
    "sort"
   ],
   [
-   "s07",
-   "tiles"
-  ],
-  [
-   "s08",
+   "s09",
    "mcq"
   ]
  ],
- "pattern": "T A:lightning T A:mcq A:pick T A:sort T A:tiles A:mcq T",
- "speech_minutes": 6.7,
- "clips": 39
+ "pattern": "T A:mcq T A:tiles T A:sort T T A:mcq T",
+ "speech_minutes": 3.5,
+ "clips": 33
 }

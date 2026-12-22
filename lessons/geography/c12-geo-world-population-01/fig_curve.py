@@ -44,9 +44,9 @@ W, H = 340, 210
 XL, XR = 52.0, 330.0                   # t = 0 and t = 1
 Y35, Y15 = 60.0, 150.0                 # rate 35 and rate 15
 AX_X, AX_Y = 48.0, 186.0               # vertical axis at x, time axis at y
-COL_TOP = 43.0                         # dotted columns run from the time axis up to here
-LET_Y = 37.0                           # baseline of P, Q, R, S
-STG_Y = 16.0                           # baseline of the stage names
+COL_TOP = 45.0                         # dotted columns run from the time axis up to here
+LET_Y = 40.0                           # baseline of P, Q, R, S (6 px clear of the stage names above, rules 2: labels never touch)
+STG_Y = 13.0                           # baseline of the stage names
 TAP_W = 44.0
 X = lambda t: XL + (XR - XL) * t
 Y = lambda r: Y15 - (r - 15) * (Y15 - Y35) / 20
@@ -72,7 +72,8 @@ for k in range(3):
     b += f'<rect x="{f1(x0)}" y="2" width="{f1(x1 - x0)}" height="{f1(AX_Y - 2)}" fill="{fills[k]}"/>'
 for k in range(3):
     cx = (X(edges[k]) + X(edges[k + 1])) / 2
-    b += f'<text class="lb sm" x="{f1(cx)}" y="{f1(STG_Y)}" text-anchor="middle" style="font-weight:700">{names[k]}</text>'
+    anchor, tx = ('end', XR + 4) if k == 2 else ('middle', cx)          # "Stage III" is wider than its band: it ends at the frame, never past it
+    b += f'<text class="lb sm" x="{f1(tx)}" y="{f1(STG_Y)}" text-anchor="{anchor}" style="font-weight:700">{names[k]}</text>'
 b += '</g>'
 parts.append(b)
 
@@ -90,17 +91,17 @@ parts.append('<g data-p="ax" data-on>'
 # the two lines with their labels
 parts.append('<g data-p="birth" data-on pointer-events="none">'
              f'<path d="{path(birth)}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'
-             f'<text class="lb b" x="{f1(X(0.36))}" y="{f1(Y35 - 8)}">Birth rate</text></g>')
+             f'<text class="lb sm b" x="{f1(X(0.39))}" y="{f1(Y35 - 8)}">Birth rate</text></g>')
 parts.append('<g data-p="death" data-on pointer-events="none">'
              f'<path d="{path(death)}" fill="none" stroke="{RED}" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/>'
-             f'<text class="lb r" x="{f1(X(0.385))}" y="{f1(Y15 + 23)}">Death rate</text></g>')
+             f'<text class="lb sm r" x="{f1(X(0.39))}" y="{f1(Y15 + 22)}">Death rate</text></g>')
 
 # the four positions (above the lines so the tap rect catches every tap)
 for L, t in POS.items():
     x = X(t)
     parts.append(f'<g data-p="col{L}" data-pick="{L}" data-on>'
                  f'<path d="M{f1(x)} {f1(AX_Y)}V{f1(COL_TOP)}" fill="none" stroke="{GREY}" stroke-width="1.8" stroke-dasharray="0.1 5" stroke-linecap="round"/>'
-                 f'<text class="lb" x="{f1(x)}" y="{f1(LET_Y)}" text-anchor="middle" style="font-weight:700;font-size:21px">{L}</text>'
+                 f'<text class="lb" x="{f1(x)}" y="{f1(LET_Y)}" text-anchor="middle" style="font-weight:700;font-size:19px">{L}</text>'
                  f'<rect x="{f1(x - TAP_W / 2)}" y="20" width="{f1(TAP_W)}" height="{f1(AX_Y - 20 + 4)}" fill="transparent"/></g>')
 
 # ring on S

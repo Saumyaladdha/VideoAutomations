@@ -131,15 +131,16 @@ def post(x):
 
 bg.append(plank(LO_T, LO_F, LO_B, holes=False) + front(LO_F, LO_B))
 bg.append(plank(UP_T, UP_F, UP_B, holes=True))
-out.append('<g data-p="bg" data-on="">' + ''.join(bg) + '</g>')
+# 21 Dec 2026 (teachers): no wall, bench or rack; every shape in the figure carries information from the question
+# out.append('<g data-p="bg" data-on="">' + ''.join(bg) + '</g>')
 
 # ---------------------------------------------------------------- the four tubes, each with its question and what is seen
 for i, (x, t) in enumerate(zip(XS, tubes)):
     n = i + 1; l, r = x - TW / 2, x + TW / 2
     g = [f'<g data-p="t{n}" data-pick="{t["pick"]}">']
-    g.append(f'<ellipse cx="{x}" cy="{BOT + R + .5}" rx="{TW / 2 - 3}" ry="2.2" fill="{NAVY}" opacity=".22"/>')                 # where it stands in its cup
+    pass                 # where it stands in its cup
     g.append(f'<path d="{tube_path(x, 0, TOP + 2)}Z" fill="#FFFFFF" opacity=".5"/>')                                             # the glass: a little milky, the wall shows through
-    g.append(f'<rect x="{l}" y="{UP_T - 1.5}" width="{TW}" height="{UP_F - UP_T + 1.5}" fill="#EDF4F8"/>')                         # the tube fills its hole: no dark wood seen through the glass
+    pass                         # the tube fills its hole: no dark wood seen through the glass
     # the liquid: darker at the walls, a curved surface seen a little from above
     liq = (f'<g class="lq"><rect x="{l}" y="{LIQ}" width="{TW}" height="{BOT + R - LIQ + 2}" fill="url(#{ID}-liq{i})"/>'
            f'<ellipse cx="{x}" cy="{LIQ}" rx="{TW / 2 - 1.5}" ry="2.8" fill="{t["liq"][0]}" stroke="{t["liq"][2]}" stroke-width="1"/>')
@@ -182,9 +183,8 @@ for i, (x, t) in enumerate(zip(XS, tubes)):
         cr = ''.join(f'<path d="M{f(x + dx)} {f(BOT + dy)}l{w} -{h}l{w} {h}l-{w} {h}Z" fill="#FFFFFF" stroke="#9FB6C9" stroke-width=".9" stroke-linejoin="round"/>'
                      for dx, dy, w, h in ((-11, 10, 3.4, 2.6), (-3, 12.5, 3.8, 2.8), (5, 10.5, 3.2, 2.4), (-7, 6, 2.6, 2), (1, 7, 2.8, 2.1), (8, 5.5, 2.2, 1.8)))
         seen.append(f'<g clip-path="url(#{ID}-in{i})">{cr}</g>')
-        seen.append(f'<text class="lb t2" x="{x}" y="{BOT - 4}" text-anchor="middle">C</text>')
     if t['ok']:                     # the tick or cross on a small white tag beside the mouth of the tube
-        col = 'g' if t['ok'] == '✓' else 'r'; cx, cy = x + 32, TOP + 9
+        col = 'g' if t['ok'] == '✓' else 'r'; cx, cy = x + 41, TOP + 12     # in free space: 8 units clear of the lip, 25 from the next tube
         seen.append(f'<circle cx="{cx}" cy="{cy + .8}" r="10.5" fill="{NAVY}" opacity=".14"/><circle cx="{cx}" cy="{cy}" r="10.5" fill="#FFFFFF" stroke="#C5D6E2" stroke-width="1"/>'
                     f'<text class="lb {col}" x="{cx}" y="{cy + 6.5}" text-anchor="middle">{t["ok"]}</text>')
     out.append(f'<g data-p="r{n}">' + ''.join(seen) +
@@ -198,7 +198,7 @@ for x in XS:                        # the near rim of each hole, so the tube sit
               f'<path d="M{f(x - rx)} {f(cy)}A{rx} {f(ry)} 0 0 0 {f(x + rx)} {f(cy)}" fill="none" stroke="{NAVY}" stroke-width="1.1"/>')
 fr.append(front(UP_F, UP_B))
 fr.append(post(RX0 - 2) + post(RX1 + 2))
-out.append('<g data-p="rack" data-on="" pointer-events="none">' + ''.join(fr) + '</g>')
+# out.append('<g data-p="rack" data-on="" pointer-events="none">' + ''.join(fr) + '</g>')
 out.append('</svg>')
 svg = ''.join(out)
 # checks: every label inside the viewBox with 8 px margin (labels are centred, at most ~92 px wide)
@@ -206,8 +206,10 @@ assert XS[0] - 46 >= 0 and XS[-1] + 46 <= W, 'tube columns leave the canvas'
 assert Y_SEEN <= H - 8, 'bottom label too low'
 assert PY1 + 4 <= Y_REAG - 12, 'the reagent names touch the bench'
 assert UP_B + 12 <= LIQ, 'the upper plank hides the liquid surface'
-for part in [f'{k}{n}' for k in 'tqr' for n in range(1, 5)] + ['bg', 'rack']:
+for part in [f'{k}{n}' for k in 'tqr' for n in range(1, 5)]:
     assert svg.count(f'data-p="{part}"') == 1, part
+assert 'data-p="bg"' not in svg and 'data-p="rack"' not in svg
+assert XS[0] + 41 - 10.5 >= XS[0] + TW / 2 + 4.5 + 7 and XS[0] + 41 + 10.5 + 7 <= XS[1] - TW / 2 - 4.5, 'the tick has its own free space'
 assert all(f'data-pick="{t["pick"]}"' in svg for t in tubes)
 open(os.path.join(HERE, 'fig_clues.svg'), 'w', encoding='utf-8').write(svg)
 print('wrote fig_clues.svg', W, 'x', H)

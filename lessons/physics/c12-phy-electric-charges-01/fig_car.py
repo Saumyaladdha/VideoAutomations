@@ -14,10 +14,11 @@ Drawn like the scenes of the scene kit (pipeline/tools/scene.py): shapes with tr
 Everything is in page coordinates (viewBox 400 × 214).
 
 Parts, in the order Sir names them:
-  sky     (there from the start) a stormy sky, far hills, trees and a field: the place the story happens in
-  cloud   three dark storm clouds, shaded light on top and dark underneath; the big one hangs over the car
-  rain    slanted streaks that keep falling, behind the car
-  road    a wet asphalt road with its lines and a few splashes; "ground" on the verge below it
+  sky     (there from the start) a stormy sky and the ground: nothing else (figure rule of 21 December 2026: every shape carries
+          information from the question, so the hills, trees, tufts of grass, side clouds and splashes are gone)
+  cloud   one dark storm cloud over the car, shaded light on top and dark underneath: where the stroke comes from
+  rain    slanted streaks behind the car. NOT shown by the lesson any more: the streaks ran behind the labels
+  road    an asphalt road with its lines; "ground" on the verge below it
   car     a tall hatchback, side view: painted metal body (ONE closed outline, the shell), two side windows between the
           metal pillars, doors, lamps, wheels with rims, a shadow on the road
   safe    the cabin turns soft green: the inside is shielded (shown with "E = 0", after R is judged)
@@ -221,21 +222,14 @@ def sky_svg():
     x0, y0, x1, y1 = PANEL
     o = f'<rect x="{f1(x0)}" y="{f1(y0)}" width="{f1(x1 - x0)}" height="{f1(y1 - y0)}" rx="12" fill="url(#car-gS)"/>'
     o += '<g clip-path="url(#car-cP)">'
-    o += '<path d="M3 150C40 128 80 124 120 138S190 150 230 134S320 118 397 140V172H3Z" fill="#C4CFDD"/>'            # far hills, hazy
-    o += '<path d="M3 157C50 143 100 149 150 153S250 139 300 147S370 155 397 149V172H3Z" fill="#B3C9BA"/>'            # nearer hills
-    o += tree(24, 160, 22) + tree(43, 161, 30, '#9BB9A2', '#8CAD95') + tree(63, 160, 18) + tree(338, 158, 24) + tree(360, 159, 32, '#9BB9A2', '#8CAD95') + tree(381, 158, 20)
-    o += '<path d="M3 160C80 154 160 158 240 156S350 158 397 155V211H3Z" fill="url(#car-gF)"/>'                      # the field
-    o += ''.join(f'<path d="M{x} {y}l-2.5 -5M{x + 3} {y}v-6.5M{x + 6} {y}l2.5 -5" fill="none" stroke="#8DB583" stroke-width="1.4" stroke-linecap="round"/>'
-                 for x, y in ((20, 198), (74, 205), (118, 196), (236, 204), (262, 195)))                 # tufts of grass on the verge
+    o += '<path d="M3 160C80 154 160 158 240 156S350 158 397 155V211H3Z" fill="url(#car-gF)"/>'                      # the ground
     o += '</g>'
     return K.wrap(o, PANEL, 'sky', part='sky', on=True, bleed=True)
 
 
 # ---------------- the storm
 CLOUDS = [  # (puffs (x, y, r), flat base (x0, y0, x1, y1), how light): the big one over the car first
-    ([(116.0, 30.0, 13.0), (136.0, 23.0, 16.0), (163.0, 24.0, 18.0), (191.0, 24.0, 17.0), (214.0, 29.0, 13.0), (232.0, 33.0, 10.0)], (104.0, 28.0, 242.0, 44.0), 1.0),
-    ([(30.0, 21.0, 8.0), (44.0, 17.0, 11.0), (60.0, 20.0, 9.0), (72.0, 24.0, 6.0)], (22.0, 19.0, 78.0, 30.0), .8),
-    ([(304.0, 23.0, 9.0), (320.0, 18.0, 12.0), (340.0, 17.0, 13.0), (359.0, 21.0, 11.0), (374.0, 25.0, 8.0)], (296.0, 21.0, 382.0, 33.0), .8)]
+    ([(116.0, 30.0, 13.0), (136.0, 23.0, 16.0), (163.0, 24.0, 18.0), (191.0, 24.0, 17.0), (214.0, 29.0, 13.0), (232.0, 33.0, 10.0)], (104.0, 28.0, 242.0, 44.0), 1.0)]
 def cloud_bbox(c):
     puffs, b, _ = c
     return (min([x - r for x, y, r in puffs] + [b[0]]), min(y - r for x, y, r in puffs), max([x + r for x, y, r in puffs] + [b[2]]), b[3])
@@ -267,7 +261,7 @@ def rain_svg():
     o = ''.join(f'<path class="sk-rain" style="animation-delay:-{(i * 7 % 10) / 16:.2f}s" stroke-dashoffset="{(i * 7) % 20}" d="M{P(a)}L{P(b)}"/>' for i, (a, b) in enumerate(RAIN))
     return K.wrap(f'<g fill="none" stroke="#5F9BD8" stroke-width="1.9" stroke-linecap="round" opacity=".8">{o}</g>', PANEL, 'rain', part='rain', bleed=True)
 
-SPLASH = [(22, 176), (47, 169), (58, 181), (310, 173), (334, 180), (372, 171)]          # rain hitting the road, clear of the car and the flow
+SPLASH = []                                    # no splashes: decoration (figure rule of 21 December 2026)
 def road_svg():
     y0, y1 = ROAD; x0, x1 = PANEL[0], PANEL[2]
     o = f'<rect x="{f1(x0)}" y="{f1(y0)}" width="{f1(x1 - x0)}" height="{f1(y1 - y0)}" fill="url(#car-gA)"/>'
@@ -275,7 +269,6 @@ def road_svg():
     o += f'<path d="M{f1(x0 + 1)} {f1(y0 + 2.6)}H{f1(x1 - 1)}" stroke="#FFFFFF" stroke-width="1.1" opacity=".6"/>'                                    # far edge line
     o += f'<path d="M{f1(x0 + 6)} {f1(y0 + 7.5)}H{f1(x1 - 4)}" stroke="#FFFFFF" stroke-width="1.7" stroke-dasharray="13 10" opacity=".85"/>'             # centre line
     o += f'<path d="M{f1(x0 + 1)} {f1(y1 - 2.8)}H{f1(x1 - 1)}" stroke="#FFFFFF" stroke-width="2" opacity=".8"/>'                                      # near edge line
-    o += '<path d="M26 173.5h30M296 177.5h44M352 174h30" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity=".22"/>'                  # the wet shine
     o += ''.join(f'<path d="M{x - 3.5} {y - 2.5}Q{x - 2} {y} {x} {y}Q{x + 2} {y} {x + 3.5} {y - 2.5}M{x} {y - 1.5}v-2.5" fill="none" stroke="#E3EEF9" stroke-width="1.2" stroke-linecap="round"/>' for x, y in SPLASH)
     return K.wrap(o + text(LB_GROUND, 'ground', halo_c='#EEF5E8'), (x0, y0, x1, y1), 'road', part='road', bleed=True)
 
@@ -324,7 +317,7 @@ def car_top_svg():
     return K.wrap(o, (88, 86, 228, 122), 'car', part='car')
 
 G_SAFE = f'<path data-p="safe" class="f3 s3" style="fill:#A9E4C2;opacity:.82;stroke-width:1.6" d="{D_WIN}"/>'       # the cabin turns green when R is judged
-G_PERSON = K.bust(*SEAT, hair='short', top=7, mood='surprised', part='person')
+G_PERSON = K.bust(*SEAT, hair='short', top=7, part='person')
 
 def bolt_svg():
     main, twig = poly(BOLT), poly(TWIG)
@@ -497,7 +490,7 @@ def check():
     scene_ink = dense(pg) + [p for ln in solid + dash for p in dense(ln)] + [p for h in heads for p in h]
     card_gap = box_gap(CARD, scene_ink)
     ok(card_gap >= 6, f'the lift card comes within {card_gap:.1f} px of the car scene')
-    ok(CARD[2] <= W_VIEW - MARGIN and CARD[1] >= cloud_bbox(CLOUDS[2])[3] + 6, 'the lift card runs off the canvas or into a cloud')
+    ok(CARD[2] <= W_VIEW - MARGIN and CARD[1] >= cloud_bbox(CLOUDS[-1])[3] + 6, 'the lift card runs off the canvas or into a cloud')
     ok(DOORS[0] > CARD[0] + 8 and DOORS[2] < CARD[2] - 8 and DOORS[1] > CARD[1] + 8 and DOORS[3] < CARD[3] - 4, 'the lift doors are not inside the card')
     ok(all(math.dist(c, LENS[:2]) <= LENS[2] - 1.5 for c in ((PHONE[0], PHONE[1]), (PHONE[2], PHONE[1]), (PHONE[0], PHONE[3]), (PHONE[2], PHONE[3]))), 'the phone is not inside the round window')
     ok(DOORS[0] <= LENS[0] - LENS[2] * .9 and LENS[0] + LENS[2] * .9 <= DOORS[2] and DOORS[1] < LENS[1] - LENS[2] and LENS[1] + LENS[2] < DOORS[3], 'the round window is not on the lift doors')

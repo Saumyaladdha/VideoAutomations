@@ -5,3 +5,4 @@ pipeline/.venv/bin/python subjects/chemistry/tools/smiles.py "CC(=O)c1ccccc1" "C
 python3 lessons/chemistry/c12-chem-carbonyl-01/fig_post.py lessons/chemistry/c12-chem-carbonyl-01/fig_r1.svg --over "2,4-DNP" --over "H^{+}" --label "Acetophenone" --label "Acetophenone|2,4-dinitrophenylhydrazone"
 # Colour pass: Acetophenone blue (1), the hydrazone purple (5), O crimson, N teal, reagents pink.
 python3 lessons/chemistry/c12-chem-carbonyl-01/fig_colour.py lessons/chemistry/c12-chem-carbonyl-01/fig_r1.svg m1=1 m2=5
+python3 lessons/chemistry/c12-chem-carbonyl-01/fig_gap.py lessons/chemistry/c12-chem-carbonyl-01/fig_r1.svg

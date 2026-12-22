@@ -144,3 +144,30 @@ About 1.7 minutes. A draft of every main-path line was counted in Python: intro 
   - the question card re-wraps between screens (`.qcd p` font size follows the frame height; the `.hl` mark class collides with the link-button rule at `player.css:130`). This lesson now uses an underline, not a highlight, for the `ask` mark, which removes the `.hl` half;
   - the "Earlier boards · N" pill covers the first board line;
   - the chip sub says "1 marks" for a 1-mark question, and the wavy underline breaks into pieces at 360 px.
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers called the first lessons too long, too simple and full of questions (Accountancy Q1: "too lengthy", "over-simplifying", "too many questions"). This lesson was cut to the 1-mark budget and its asks were re-judged by the outsider test.
+
+| | before | now | budget |
+|---|---|---|---|
+| Voice on the main path | about 108 s | 73 s by words (VOICE01) | 75 s |
+| Asks | 3: examine, sort, mcq | 2: sort, the paper's MCQ | 1 or 2 |
+| First ask | 28 s | 19 s by words | 20 s |
+
+**What was cut and why**
+- The "Rohan's copy" section and its examine ask: a warm-up that earned no mark.
+- Praise lines cut to a word and the reason; each wrong answer gets one nudge ending "phir socho"; the end is two sentences.
+- The office picture (wall, shelf, coin stacks, ledgers on clipboards, a bill, rupee notes, two people at a desk). `fig_flow.py` now draws a plain flow diagram: Income, P&L A/c, the net profit arrow, P&L Appropriation A/c, Partners, and Charges under the P&L A/c. Every shape is an account or a flow, no label is nearer than 6 px to another at 360 wide, and nothing is drawn over anything.
+- The swap from "a year of loss" to "a year with profit". The picture stays a year of loss to the end: the cross on the net profit arrow, charges paid, the salary written in the Appropriation Account that the profit never reaches.
+
+**The asks, by the outsider test (R7)**
+1. s02, sort: rent to a partner, partners' salary, interest on a partner's loan into "Paid even in a loss" or "Only out of profit". Needs the chapter: a charge against profit or an appropriation of profit. The figure names no item before the answer. The trap is the salary (an employee's salary is an expense, a partner's is not).
+2. s04, the paper's own MCQ with its four options. Before this change Sir said "A is correct, and so is R" and the board showed both checks, so only the link was left to judge. Now nothing is declared before the ask: the student judges A, R and the link. The three checks (the teachers' wording, unchanged) are written after the answer, in s05.
+
+**Prompts now say what to do:** "Put each payment in its box: is it paid in a year of loss?" and "Choose the correct option for A and R".
+
+**Warnings left (compare.py, advisory):** the device `predict-then-see` on a sort ask, and sort in 2 of the chapter's 3 lessons (lesson 03 sorts the sides of the Appropriation Account). Both sorts are the mark-winning step of their question, so they stay.
+
+**Open, in the shared player:** at 360 x 640 the card of the paper's MCQ cannot show all four long assertion-reason options at once (option D is cut off at the card's bottom edge until the student scrolls). The options are the paper's own words, so the lesson cannot shorten them. The same happens in the other subjects' assertion-reason lessons.

@@ -39,7 +39,7 @@ TRI = (7e14, 9e14)           # run of the slope triangle
 V_TOP = 2.0                  # the V_0 axis is named for −2.14 V … +2 V
 
 # ---------------- the drawing (px)
-W, H_VIEW = 400, 230
+W, H_VIEW = 400, 229          # 229, not 230: 230 is 195.5 px at 340 wide and the height rounded both ways (final check fix 3)
 X0, KX = 72.0, 29.0          # V_0 axis at x = X0; KX px for 1 × 10^{14} Hz
 Y0, KY = 114.0, 45.0         # ν axis at y = Y0 (V_0 = 0); KY px for 1 V
 X = lambda nu: X0 + KX * nu / 1e14
@@ -73,9 +73,10 @@ LABELS = {
     'zero':  (X0 - 10, Y0 + 6.5, 'end', 'lb', '0', '0', -8.0, -0.6, 12.1, 0.1),
     'nu':    (W - 10, Y0 + 22, 'end', 'lb', f'<tspan {SYM}>ν</tspan> (Hz)', 'ν (Hz)', -43.6, -1.0, 13.7, 2.8),
     'nu0':   (p_nu0[0] + 8, Y0 + 19, 'start', 'lb t2', f'<tspan {SYM}>ν</tspan>{sub0}', 'ν0', -0.1, 16.4, 8.9, 5.1),
-    'nu0v':  (p_nu0[0] + 8, Y0 + 42, 'start', 'lb t2', f'<tspan font-size="17">{NU0_M} × 10</tspan><tspan dy="-7" font-size="15">{NU0_E}</tspan><tspan dy="7" font-size="17"> Hz</tspan>', f'{NU0_M} × 10{NU0_E} Hz', -0.1, 79.1, 16.7, 0.9),
-    'slope': (t_a[0] + 8, t_a[1] + 20, 'start', 'lb t3', f'slope = <tspan {SYM}>h/e</tspan>', 'slope = h/e', 0.8, 79.1, 13.6, 4.9),
-    'icpt':  (X0 - 10, p_icpt[1] + 6, 'end', 'lb t5', f'<tspan {SYM}>−φ</tspan>{sub0}<tspan dy="-5" {SYM}>/e</tspan>', '−φ0/e', -51.2, -0.4, 13.4, 5.1),
+    'nu0v':  (p_nu0[0] + 8, Y0 + 56, 'start', 'lb t2', f'<tspan font-size="17">{NU0_M} × 10</tspan><tspan dy="-7" font-size="15">{NU0_E}</tspan><tspan dy="7" font-size="17"> Hz</tspan>', f'{NU0_M} × 10{NU0_E} Hz', -0.1, 79.1, 16.7, 0.9),
+    # above the line, left of the triangle (final check fix 1): under the triangle's base the dashes read as a bar on the h (ħ)
+    'slope': (268 - 79.1, 62, 'start', 'lb t3', f'slope = <tspan {SYM}>h/e</tspan>', 'slope = h/e', 0.8, 79.1, 13.6, 4.9),
+    'icpt':  (X0 - 10, p_icpt[1] + 5, 'end', 'lb t5', f'<tspan {SYM}>−φ</tspan>{sub0}<tspan dy="-5" {SYM}>/e</tspan>', '−φ0/e', -51.2, -0.4, 13.4, 5.1),
 }
 def text(k):
     x, y, anchor, cls, inner = LABELS[k][:5]
@@ -194,6 +195,12 @@ def check():
             if k2 > k:
                 b2 = box(k2); ok(b[2] + 3 <= b2[0] or b2[2] + 3 <= b[0] or b[3] + 1 <= b2[1] or b2[3] + 1 <= b[1], f'labels {k} and {k2} overlap')
         print(f'  {k:<6} {LABELS[k][5]:<14} ({b[0]:6.1f}, {b[1]:6.1f}, {b[2]:6.1f}, {b[3]:6.1f})   {near[0]:5.1f} px from the {near[1]}')
+    # the slope label against the line and the triangle, its box as tall as the full font size (19 px) plus the descent
+    sx, sy = LABELS['slope'][0], LABELS['slope'][1]
+    sbox = (sx + LABELS['slope'][6], sy - 19, sx + LABELS['slope'][7], sy + LABELS['slope'][9])
+    for nm in ('line', 'tri'):
+        d = box_dist(sbox, lines[nm]); ok(d >= 8, f'"slope = h/e" is {d:.1f} px from the {nm} (at least 8)')
+        print(f'  "slope = h/e" (full height) is {d:.1f} px from the {nm}')
     ok(H_VIEW <= 230 and W == 400, 'the figure must be 400 wide and at most 230 high')
     if bad:
         print('\nFAILED:'); [print('  ', b) for b in bad]; sys.exit(1)

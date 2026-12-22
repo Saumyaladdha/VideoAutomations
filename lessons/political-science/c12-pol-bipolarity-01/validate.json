@@ -1,26 +1,35 @@
 {
  "lesson": "c12-pol-bipolarity-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 50,
+  "voice_est_s": 45,
+  "recorded": 10,
+  "clips": 10,
+  "asks": 1,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 19,
+  "longest_talk_s": 31,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.8 to 1.7 min)",
-  "lesson: 3 asks for 1 marks (expected 1 to 2)",
-  "lesson: the teachers' reason gives 1917, 1985, 1989, 1991: write each year on the board beside its event"
+  "rules 2: the lesson: C8 11 lines on the copy for 1 mark: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
   [
    "s02",
-   "pick"
-  ],
-  [
-   "s03",
    "order"
-  ],
-  [
-   "s04",
-   "mcq"
   ]
  ],
- "pattern": "T A:pick A:order A:mcq",
- "speech_minutes": 3.2,
- "clips": 19
+ "pattern": "T A:order T",
+ "speech_minutes": 1.3,
+ "clips": 10
 }

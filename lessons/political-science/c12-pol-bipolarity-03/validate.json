@@ -1,42 +1,45 @@
 {
  "lesson": "c12-pol-bipolarity-03",
+ "rules": 2,
+ "rules2": {
+  "marks": 6.0,
+  "row": 6,
+  "max_s": 300,
+  "voice_s": 119,
+  "voice_est_s": 113,
+  "recorded": 24,
+  "clips": 24,
+  "asks": 3,
+  "asks_allowed": [
+   4,
+   5
+  ],
+  "first_ask_s": 17,
+  "longest_talk_s": 42,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "scene s05 ask option 1: tile text is long; tiles are for short values such as 3/2",
+  "scene s05 ask option 2: tile text is long; tiles are for short values such as 3/2",
+  "rules 2: lesson: C6 3 asks for 6 marks; the table allows 4 or 5 (R6): s02 mcq, s05 tiles, s09 sort. Fewer is allowed only when any further ask would fail the outsider test (R7)"
+ ],
  "asks": [
   [
    "s02",
    "mcq"
   ],
   [
-   "s03",
-   "catch"
-  ],
-  [
    "s05",
-   "pick"
-  ],
-  [
-   "s06",
-   "examine"
-  ],
-  [
-   "s07",
    "tiles"
-  ],
-  [
-   "s08",
-   "mcq"
   ],
   [
    "s09",
    "sort"
-  ],
-  [
-   "s10",
-   "tiles"
   ]
  ],
- "pattern": "T A:mcq A:catch T A:pick A:examine A:tiles A:mcq A:sort A:tiles",
- "speech_minutes": 8.9,
- "clips": 42
+ "pattern": "T A:mcq T T A:tiles T T A:sort T",
+ "speech_minutes": 3.1,
+ "clips": 24
 }

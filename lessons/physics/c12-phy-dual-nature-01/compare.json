@@ -10,9 +10,10 @@
   "c12-tir-bulb-tank-01",
   "c12-tir-three-liquids-01"
  ],
- "pattern": "T A:pick T A:examine A:mcq A:pick A:tiles A:mcq",
+ "pattern": "T A:mcq T A:tiles T A:mcq T A:mcq T",
  "errors": [],
  "warnings": [
+  "variety: no signature interaction: every lesson should have at least one of pick, catch, slider, examine, order, sort, estimate, circuit, aim, two, lightning or a bet, where it really teaches",
   "variety: same ending as the recent lesson c12-tir-three-liquids-01"
  ]
 }

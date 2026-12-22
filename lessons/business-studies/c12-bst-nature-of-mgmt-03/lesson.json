@@ -1,5 +1,6 @@
 {
  "id": "c12-bst-nature-of-mgmt-03",
+ "rules": 2,
  "class": 12,
  "subject": "Business Studies",
  "chapter": "Nature and Significance of Management",
@@ -13,7 +14,7 @@
  },
  "style": {
   "hook": "trap",
-  "opening": "recall-first",
+  "opening": "read-and-mark",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
   "ending": "real-life-link"
@@ -30,18 +31,6 @@
   "title": "Class 12 · Nature and Significance of Management · 6 marks",
   "text": "The three headings are already printed in the question. One word decides where the 6 marks are."
  },
- "intro": [
-  {
-   "hi": "Exam hall me ye question aata hai, aur teeno headings isme pehle se print hain.",
-   "dev": "एग्ज़ाम हॉल में ये क्वेश्चन आता है, और तीनों हेडिंग्स इसमें पहले से प्रिंट हैं।",
-   "en": "In the exam hall this question comes, and all three headings are already printed in it."
-  },
-  {
-   "hi": "Bachche khush ho jaate hain, par ek word decide karta hai ki chhe me se kitne marks milenge.",
-   "dev": "बच्चे ख़ुश हो जाते हैं, पर एक वर्ड डिसाइड करता है कि छह में से कितने मार्क्स मिलेंगे।",
-   "en": "Students feel happy, but one word decides how many of the six marks they get."
-  }
- ],
  "parts": [
   {
    "key": "i",
@@ -62,37 +51,33 @@
    "marks": 2
   }
  ],
+ "intro": [
+  {
+   "hi": "Headings print hain; marks neeche ki lines ke hain.",
+   "dev": "हेडिंग्स प्रिंट हैं, मार्क्स नीचे की लाइन्स के हैं।",
+   "en": "The headings are printed; the marks are for the lines under them."
+  }
+ ],
  "figures": {
-  "meera": "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Meera, a manager, her team of four, and the heaters her company sells\"><g data-p=\"mee\" class=\"dep\"><g transform=\"translate(62 34) scale(1.6)\"><circle class=\"ln s8 f8\" cx=\"0\" cy=\"0\" r=\"9\"/><path class=\"ln s8 f8\" d=\"M-13 30Q-13 12 0 12Q13 12 13 30Z\"/></g><text class=\"lb t8\" x=\"62\" y=\"112\" text-anchor=\"middle\">Meera</text><text class=\"lb sm t8\" x=\"62\" y=\"132\" text-anchor=\"middle\">manager</text></g><g data-p=\"team\" class=\"dep\"><circle class=\"ln s1 f1\" cx=\"140\" cy=\"56\" r=\"9\"/><path class=\"ln s1 f1\" d=\"M127 86Q127 68 140 68Q153 68 153 86Z\"/><circle class=\"ln s3 f3\" cx=\"180\" cy=\"56\" r=\"9\"/><path class=\"ln s3 f3\" d=\"M167 86Q167 68 180 68Q193 68 193 86Z\"/><circle class=\"ln s5 f5\" cx=\"220\" cy=\"56\" r=\"9\"/><path class=\"ln s5 f5\" d=\"M207 86Q207 68 220 68Q233 68 233 86Z\"/><circle class=\"ln s6 f6\" cx=\"260\" cy=\"56\" r=\"9\"/><path class=\"ln s6 f6\" d=\"M247 86Q247 68 260 68Q273 68 273 86Z\"/><text class=\"lb sm\" x=\"200\" y=\"112\" text-anchor=\"middle\">her team</text></g><g data-p=\"heat\" class=\"dep\"><rect class=\"ln s4 f4\" x=\"312\" y=\"40\" width=\"74\" height=\"60\" rx=\"8\"/><path class=\"ln thin s4\" d=\"M325 48V92\"/><path class=\"ln thin s4\" d=\"M337 48V92\"/><path class=\"ln thin s4\" d=\"M349 48V92\"/><path class=\"ln thin s4\" d=\"M361 48V92\"/><path class=\"ln thin s4\" d=\"M373 48V92\"/><path class=\"ln s4\" d=\"M322 100V108M376 100V108\"/><text class=\"lb t4\" x=\"349\" y=\"132\" text-anchor=\"middle\">heaters</text></g><path data-p=\"team\" class=\"ln thin\" d=\"M20 150H380\"/></svg>",
   "copy": "<svg viewBox=\"0 0 400 176\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"One point on the exam copy: heading, two or three lines, an example\"><g data-p=\"pg\" data-on><rect class=\"ln thin\" x=\"20\" y=\"8\" width=\"268\" height=\"160\" rx=\"6\" style=\"fill:#fff\"/><path class=\"ln thin s4\" d=\"M46 8V168\"/></g><g data-p=\"head\"><rect class=\"ln s1 f1\" x=\"56\" y=\"18\" width=\"220\" height=\"30\" rx=\"5\"/><text class=\"lb t1\" x=\"66\" y=\"39\">(i) Heading</text><text class=\"lb sm t1\" x=\"170\" y=\"39\">printed</text></g><g data-p=\"sent\"><path class=\"ln s3 dr\" pathLength=\"1\" d=\"M60 66H270\"/><path class=\"ln s3 dr\" pathLength=\"1\" d=\"M60 82H262\"/><path class=\"ln s3 dr\" pathLength=\"1\" d=\"M60 98H214\"/><text class=\"lb sm t3\" x=\"222\" y=\"103\">2–3 lines</text></g><g data-p=\"ex\"><rect class=\"ln s2 f2\" x=\"56\" y=\"114\" width=\"220\" height=\"44\" rx=\"5\"/><text class=\"lb t2\" x=\"66\" y=\"142\">Example</text></g><g data-p=\"mk\"><path class=\"ln s7 bold\" d=\"M296 58H306V158H296\"/><text class=\"lb t7\" x=\"314\" y=\"104\">2 marks</text><text class=\"lb sm t7\" x=\"314\" y=\"126\">× 3 = 6</text></g></svg>",
-  "goal": "<svg viewBox=\"0 0 400 214\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four people working towards the organisation's goals\"><g data-p=\"ppl\" class=\"dep\"><circle class=\"ln s1 f1\" cx=\"40\" cy=\"40\" r=\"9\"/><path class=\"ln s1 f1\" d=\"M27 70Q27 52 40 52Q53 52 53 70Z\"/><circle class=\"ln s3 f3\" cx=\"40\" cy=\"120\" r=\"9\"/><path class=\"ln s3 f3\" d=\"M27 150Q27 132 40 132Q53 132 53 150Z\"/><circle class=\"ln s5 f5\" cx=\"110\" cy=\"166\" r=\"9\"/><path class=\"ln s5 f5\" d=\"M97 196Q97 178 110 178Q123 178 123 196Z\"/><circle class=\"ln s6 f6\" cx=\"150\" cy=\"22\" r=\"9\"/><path class=\"ln s6 f6\" d=\"M137 52Q137 34 150 34Q163 34 163 52Z\"/></g><g data-p=\"sc\"><path class=\"ln dash s1\" d=\"M58 54L89.6 22.4\"/><path class=\"t1\" d=\"M96 16L86.5 19.2L92.8 25.5Z\"/><path class=\"ln dash s3\" d=\"M58 134L33.7 187.8\"/><path class=\"t3\" d=\"M30 196L37.8 189.6L29.6 185.9Z\"/><path class=\"ln dash s5\" d=\"M128 180L175.7 200.5\"/><path class=\"t5\" d=\"M184 204L177.5 196.3L174 204.6Z\"/><path class=\"ln dash s6\" d=\"M168 36L206 16.2\"/><path class=\"t6\" d=\"M214 12L203.9 12.2L208.1 20.2Z\"/></g><g data-p=\"tgt\" class=\"dep\"><circle class=\"ln s4 f4\" cx=\"318\" cy=\"96\" r=\"42\"/><circle class=\"ln s4\" cx=\"318\" cy=\"96\" r=\"27\" style=\"fill:#fff\"/><circle class=\"ln s4 f4\" cx=\"318\" cy=\"96\" r=\"12\"/><text class=\"lb t4\" x=\"318\" y=\"46\" text-anchor=\"middle\">Goals</text></g><text data-p=\"hx\" class=\"lb sm t4\" x=\"318\" y=\"158\" text-anchor=\"middle\">5,000 heaters</text><g data-p=\"un\"><path class=\"ln s1\" d=\"M58 54L265.7 87.5\"/><path class=\"t1\" d=\"M274.6 89L266.4 83.1L265 92Z\"/><path class=\"ln s3\" d=\"M58 134L265.6 103.7\"/><path class=\"t3\" d=\"M274.5 102.4L264.9 99.2L266.2 108.1Z\"/><path class=\"ln s5\" d=\"M128 180L269.5 117.4\"/><path class=\"t5\" d=\"M277.8 113.8L267.7 113.3L271.3 121.5Z\"/><path class=\"ln s6\" d=\"M168 36L268.8 76.3\"/><path class=\"t6\" d=\"M277.1 79.7L270.5 72.1L267.1 80.5Z\"/></g><g data-p=\"bar\"><rect class=\"ln thin\" x=\"236\" y=\"186\" width=\"156\" height=\"16\" rx=\"8\" style=\"fill:#fff\"/><rect class=\"f3\" x=\"238\" y=\"188\" width=\"112\" height=\"12\" rx=\"6\"/><text class=\"lb sm t3\" x=\"230\" y=\"200\" text-anchor=\"end\">success</text></g></svg>",
-  "day": "<svg viewBox=\"0 0 400 228\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The five functions of management and one day of a manager\"><g data-p=\"c1\"><rect class=\"ln s1 f1\" x=\"13\" y=\"10\" width=\"70\" height=\"32\" rx=\"7\"/><text class=\"lb sm t1\" x=\"48.0\" y=\"32\" text-anchor=\"middle\">Plan</text></g><g data-p=\"c2\"><rect class=\"ln s2 f2\" x=\"89\" y=\"10\" width=\"70\" height=\"32\" rx=\"7\"/><text class=\"lb sm t2\" x=\"124.0\" y=\"32\" text-anchor=\"middle\">Organise</text></g><g data-p=\"c3\"><rect class=\"ln s3 f3\" x=\"165\" y=\"10\" width=\"70\" height=\"32\" rx=\"7\"/><text class=\"lb sm t3\" x=\"200.0\" y=\"32\" text-anchor=\"middle\">Staff</text></g><g data-p=\"c4\"><rect class=\"ln s5 f5\" x=\"241\" y=\"10\" width=\"70\" height=\"32\" rx=\"7\"/><text class=\"lb sm t5\" x=\"276.0\" y=\"32\" text-anchor=\"middle\">Direct</text></g><g data-p=\"c5\"><rect class=\"ln s6 f6\" x=\"317\" y=\"10\" width=\"70\" height=\"32\" rx=\"7\"/><text class=\"lb sm t6\" x=\"352.0\" y=\"32\" text-anchor=\"middle\">Control</text></g><g data-p=\"loop\"><path class=\"ln s7 bold dr\" pathLength=\"1\" d=\"M352 46C352 80 48 80 48 52\"/><path class=\"t7\" d=\"M48 44L42 55L54 55Z\"/><text class=\"lb t7\" x=\"200\" y=\"96\" text-anchor=\"middle\">together, again and again</text></g><g data-p=\"tl\"><path class=\"ln\" d=\"M30 148H370\"/><text class=\"lb sm\" x=\"200\" y=\"126\" text-anchor=\"middle\">One day of a manager</text></g><g data-p=\"m\" data-pick=\"m\"><path class=\"ln s7 f7\" d=\"M57 148A13 13 0 0 1 83 148Z\"/><text class=\"lb sm\" x=\"70\" y=\"178\" text-anchor=\"middle\">Morning</text><text class=\"lb sm\" x=\"70\" y=\"196\" text-anchor=\"middle\">plans next month</text><rect x=\"10\" y=\"132\" width=\"120\" height=\"70\" fill=\"transparent\"/></g><text data-p=\"km\" class=\"lb sm t1\" x=\"70\" y=\"218\" text-anchor=\"middle\">= Planning</text><g data-p=\"a\" data-pick=\"a\"><circle class=\"ln s7 f7\" cx=\"200\" cy=\"148\" r=\"11\"/><text class=\"lb sm\" x=\"200\" y=\"178\" text-anchor=\"middle\">Afternoon</text><text class=\"lb sm\" x=\"200\" y=\"196\" text-anchor=\"middle\">recruits staff</text><rect x=\"140\" y=\"132\" width=\"120\" height=\"70\" fill=\"transparent\"/></g><text data-p=\"ka\" class=\"lb sm t3\" x=\"200\" y=\"218\" text-anchor=\"middle\">= Staffing</text><g data-p=\"e\" data-pick=\"e\"><circle class=\"ln s1 f1\" cx=\"330\" cy=\"148\" r=\"11\"/><circle cx=\"336\" cy=\"143\" r=\"9\" style=\"fill:#fff\"/><text class=\"lb sm\" x=\"330\" y=\"178\" text-anchor=\"middle\">Evening</text><text class=\"lb sm\" x=\"330\" y=\"196\" text-anchor=\"middle\">checks output</text><rect x=\"270\" y=\"132\" width=\"120\" height=\"70\" fill=\"transparent\"/></g><text data-p=\"ke\" class=\"lb sm t6\" x=\"330\" y=\"218\" text-anchor=\"middle\">= Controlling</text></svg>",
-  "orgs": "<svg viewBox=\"0 0 400 156\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A school, a hospital, a party office and a business firm\"><g data-p=\"sch\" class=\"dep\"><path class=\"ln s7 f7\" d=\"M10 62L51.0 38L92 62Z\"/><rect class=\"ln s7 f7\" x=\"16\" y=\"62\" width=\"70\" height=\"52\" rx=\"3\"/><rect class=\"ln thin s7\" x=\"26\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"46\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"66\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln s7\" x=\"44\" y=\"92\" width=\"14\" height=\"22\" style=\"fill:#fff\"/><text class=\"lb t7\" x=\"51.0\" y=\"140\" text-anchor=\"middle\">School</text></g><g data-p=\"hos\" class=\"dep\"><rect class=\"ln s7\" x=\"140\" y=\"40\" width=\"18\" height=\"18\" style=\"fill:#fff\"/><path class=\"ln s7\" d=\"M149 43V55M143 49H155\"/><rect class=\"ln s7 f7\" x=\"114\" y=\"62\" width=\"70\" height=\"52\" rx=\"3\"/><rect class=\"ln thin s7\" x=\"124\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"144\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"164\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln s7\" x=\"142\" y=\"92\" width=\"14\" height=\"22\" style=\"fill:#fff\"/><text class=\"lb t7\" x=\"149.0\" y=\"140\" text-anchor=\"middle\">Hospital</text></g><g data-p=\"par\" class=\"dep\"><path class=\"ln s7\" d=\"M247 62V32\"/><path class=\"ln s7 f7\" d=\"M247 32H267L262 38L267 44H247\"/><rect class=\"ln s7 f7\" x=\"212\" y=\"62\" width=\"70\" height=\"52\" rx=\"3\"/><rect class=\"ln thin s7\" x=\"222\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"242\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"262\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln s7\" x=\"240\" y=\"92\" width=\"14\" height=\"22\" style=\"fill:#fff\"/><text class=\"lb t7\" x=\"247.0\" y=\"140\" text-anchor=\"middle\">Party</text></g><g data-p=\"firm\" class=\"dep\"><rect class=\"ln s7 f7\" x=\"358\" y=\"40\" width=\"12\" height=\"22\"/><path class=\"ln s7 dash\" d=\"M364 36Q372 28 366 22\"/><rect class=\"ln s7 f7\" x=\"310\" y=\"62\" width=\"70\" height=\"52\" rx=\"3\"/><rect class=\"ln thin s7\" x=\"320\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"340\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln thin s7\" x=\"360\" y=\"72\" width=\"12\" height=\"12\" style=\"fill:#fff\"/><rect class=\"ln s7\" x=\"338\" y=\"92\" width=\"14\" height=\"22\" style=\"fill:#fff\"/><text class=\"lb t7\" x=\"345.0\" y=\"140\" text-anchor=\"middle\">Firm</text></g></svg>",
+  "goal": "<svg viewBox=\"0 0 400 156\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four individuals working towards the organisation's goals\"><g data-p=\"ppl\"><circle class=\"ln s1 f1\" cx=\"30\" cy=\"22\" r=\"8\"/><circle class=\"ln s3 f3\" cx=\"30\" cy=\"54\" r=\"8\"/><circle class=\"ln s5 f5\" cx=\"30\" cy=\"86\" r=\"8\"/><circle class=\"ln s6 f6\" cx=\"30\" cy=\"118\" r=\"8\"/><text class=\"lb sm\" x=\"8\" y=\"149\">individuals</text></g><g data-p=\"sc\"><path class=\"ln dash s1\" d=\"M42 22L83.3 10.4\"/><path class=\"t1\" d=\"M92 8L82.1 6.1L84.5 14.8Z\"/><path class=\"ln dash s3\" d=\"M42 54L91.2 64.2\"/><path class=\"t3\" d=\"M100 66L92.1 59.8L90.3 68.6Z\"/><path class=\"ln dash s5\" d=\"M42 86L78 104\"/><path class=\"t5\" d=\"M86 108L80 100L75.9 108Z\"/><path class=\"ln dash s6\" d=\"M42 118L89.1 124.7\"/><path class=\"t6\" d=\"M98 126L89.7 120.3L88.5 129.2Z\"/></g><g data-p=\"tgt\"><circle class=\"ln s4 f4\" cx=\"318\" cy=\"72\" r=\"36\"/><circle class=\"ln s4\" cx=\"318\" cy=\"72\" r=\"23\" style=\"fill:#fff\"/><circle class=\"ln s4 f4\" cx=\"318\" cy=\"72\" r=\"10\"/><text class=\"lb t4\" x=\"318\" y=\"28\" text-anchor=\"middle\">Goals</text></g><text data-p=\"hx\" class=\"lb sm t4\" x=\"318\" y=\"125\" text-anchor=\"middle\">5,000 heaters</text><g data-p=\"un\"><path class=\"ln s1\" d=\"M42 22L270.8 63.4\"/><path class=\"t1\" d=\"M279.6 65L271.6 59L270 67.9Z\"/><path class=\"ln s3\" d=\"M42 54L270.1 68.9\"/><path class=\"t3\" d=\"M279.1 69.5L270.4 64.4L269.8 73.4Z\"/><path class=\"ln s5\" d=\"M42 86L270.1 74.4\"/><path class=\"t5\" d=\"M279.1 74L269.8 69.9L270.3 78.9Z\"/><path class=\"ln s6\" d=\"M42 118L270.7 79.9\"/><path class=\"t6\" d=\"M279.5 78.4L269.9 75.5L271.4 84.3Z\"/></g><g data-p=\"bar\"><rect class=\"ln thin\" x=\"236\" y=\"136\" width=\"156\" height=\"14\" rx=\"7\" style=\"fill:#fff\"/><rect class=\"f3\" x=\"238\" y=\"138\" width=\"112\" height=\"10\" rx=\"5\"/><text class=\"lb sm t3\" x=\"230\" y=\"149\" text-anchor=\"end\">success</text></g></svg>",
+  "day": "<svg viewBox=\"0 0 400 178\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The five functions of management and one day of a manager: morning, afternoon, evening\"><g data-p=\"c1\"><rect class=\"ln s1 f1\" x=\"13\" y=\"8\" width=\"70\" height=\"30\" rx=\"7\"/><text class=\"lb sm t1\" x=\"48.0\" y=\"29\" text-anchor=\"middle\">Plan</text></g><g data-p=\"c2\"><rect class=\"ln s2 f2\" x=\"89\" y=\"8\" width=\"70\" height=\"30\" rx=\"7\"/><text class=\"lb sm t2\" x=\"124.0\" y=\"29\" text-anchor=\"middle\">Organise</text></g><g data-p=\"c3\"><rect class=\"ln s3 f3\" x=\"165\" y=\"8\" width=\"70\" height=\"30\" rx=\"7\"/><text class=\"lb sm t3\" x=\"200.0\" y=\"29\" text-anchor=\"middle\">Staff</text></g><g data-p=\"c4\"><rect class=\"ln s5 f5\" x=\"241\" y=\"8\" width=\"70\" height=\"30\" rx=\"7\"/><text class=\"lb sm t5\" x=\"276.0\" y=\"29\" text-anchor=\"middle\">Direct</text></g><g data-p=\"c5\"><rect class=\"ln s6 f6\" x=\"317\" y=\"8\" width=\"70\" height=\"30\" rx=\"7\"/><text class=\"lb sm t6\" x=\"352.0\" y=\"29\" text-anchor=\"middle\">Control</text></g><g data-p=\"loop\"><path class=\"ln s7 dr\" pathLength=\"1\" d=\"M352 40C352 62 48 62 48 48\"/><path class=\"t7\" d=\"M48 40L43 49L53 49Z\"/><text class=\"lb sm t7\" x=\"200\" y=\"76\" text-anchor=\"middle\">together, again and again</text></g><g data-p=\"tl\"><text class=\"lb sm b\" x=\"200\" y=\"98\" text-anchor=\"middle\">One day of manager Meera</text></g><g data-p=\"m\"><rect class=\"ln thin\" x=\"12\" y=\"106\" width=\"116\" height=\"44\" rx=\"8\" style=\"fill:#fff\"/><text class=\"lb sm\" x=\"70\" y=\"124\" text-anchor=\"middle\">Morning</text><text class=\"lb sm\" x=\"70\" y=\"142\" text-anchor=\"middle\">plans next month</text></g><text data-p=\"km\" class=\"lb sm t1\" x=\"70\" y=\"170\" text-anchor=\"middle\">= Planning</text><g data-p=\"a\"><rect class=\"ln thin\" x=\"142\" y=\"106\" width=\"116\" height=\"44\" rx=\"8\" style=\"fill:#fff\"/><text class=\"lb sm\" x=\"200\" y=\"124\" text-anchor=\"middle\">Afternoon</text><text class=\"lb sm\" x=\"200\" y=\"142\" text-anchor=\"middle\">recruits staff</text></g><text data-p=\"ka\" class=\"lb sm t3\" x=\"200\" y=\"170\" text-anchor=\"middle\">= Staffing</text><g data-p=\"e\"><rect class=\"ln thin\" x=\"272\" y=\"106\" width=\"116\" height=\"44\" rx=\"8\" style=\"fill:#fff\"/><text class=\"lb sm\" x=\"330\" y=\"124\" text-anchor=\"middle\">Evening</text><text class=\"lb sm\" x=\"330\" y=\"142\" text-anchor=\"middle\">checks output</text></g><text data-p=\"ke\" class=\"lb sm t6\" x=\"330\" y=\"170\" text-anchor=\"middle\">= Controlling</text></svg>",
+  "orgs": "<svg viewBox=\"0 0 400 124\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Management is needed by a business firm, a school, a hospital and a political party\"><g data-p=\"mg\" data-on><rect class=\"ln s1 f1\" x=\"8\" y=\"6\" width=\"384\" height=\"26\" rx=\"6\"/><text class=\"lb t1\" x=\"200\" y=\"25\" text-anchor=\"middle\">Management</text></g><g data-p=\"firm\"><path class=\"ln thin\" d=\"M49 32V56\"/><rect class=\"ln s7 f7\" x=\"8\" y=\"56\" width=\"82\" height=\"30\" rx=\"5\"/><text class=\"lb sm t7\" x=\"49\" y=\"76\" text-anchor=\"middle\">Firm</text></g><g data-p=\"sch\"><path class=\"ln thin\" d=\"M149.7 32V56\"/><rect class=\"ln s7 f7\" x=\"108.7\" y=\"56\" width=\"82\" height=\"30\" rx=\"5\"/><text class=\"lb sm t7\" x=\"149.7\" y=\"76\" text-anchor=\"middle\">School</text></g><g data-p=\"hos\"><path class=\"ln thin\" d=\"M250.3 32V56\"/><rect class=\"ln s7 f7\" x=\"209.3\" y=\"56\" width=\"82\" height=\"30\" rx=\"5\"/><text class=\"lb sm t7\" x=\"250.3\" y=\"76\" text-anchor=\"middle\">Hospital</text></g><g data-p=\"par\"><path class=\"ln thin\" d=\"M351 32V56\"/><rect class=\"ln s7 f7\" x=\"310\" y=\"56\" width=\"82\" height=\"30\" rx=\"5\"/><text class=\"lb sm t7\" x=\"351\" y=\"76\" text-anchor=\"middle\">Party</text></g><g data-p=\"ce\"><path class=\"ln thin\" d=\"M49 90V96\"/><text class=\"lb sm\" x=\"49\" y=\"113\" text-anchor=\"middle\">economic</text></g><g data-p=\"cs\"><path class=\"ln thin\" d=\"M149.7 90V96H250.3V90\"/><text class=\"lb sm\" x=\"200\" y=\"113\" text-anchor=\"middle\">social</text></g><g data-p=\"cp\"><path class=\"ln thin\" d=\"M351 90V96\"/><text class=\"lb sm\" x=\"351\" y=\"113\" text-anchor=\"middle\">political</text></g></svg>",
   "world": "<svg viewBox=\"0 0 400 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Managers in India and Japan: the same five functions, arranged a different way\"><text x=\"200\" y=\"20\" style=\"font-family:'Caveat Brush',cursive;font-size:17px;fill:#1B2A4E\" text-anchor=\"middle\">same 5 functions</text><rect x=\"14\" y=\"30\" width=\"176\" height=\"118\" rx=\"8\" style=\"fill:#fff;stroke:#1B2A4E;stroke-width:1.6\"/><text x=\"26\" y=\"54\" style=\"font-family:'Caveat Brush',cursive;font-size:20px;fill:#1B2A4E\">India</text><rect x=\"210\" y=\"30\" width=\"176\" height=\"118\" rx=\"8\" style=\"fill:#fff;stroke:#1B2A4E;stroke-width:1.6\"/><text x=\"222\" y=\"54\" style=\"font-family:'Caveat Brush',cursive;font-size:20px;fill:#1B2A4E\">Japan</text><path d=\"M38 108H166\" style=\"fill:none;stroke:#1B2A4E;stroke-width:1.6\"/><circle cx=\"38\" cy=\"108\" r=\"12\" style=\"fill:#DCEBF8;stroke:#1F6FB2;stroke-width:2\"/><text x=\"38\" y=\"113\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#1F6FB2\" text-anchor=\"middle\">P</text><circle cx=\"70\" cy=\"108\" r=\"12\" style=\"fill:#FDEBD3;stroke:#D97706;stroke-width:2\"/><text x=\"70\" y=\"113\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#D97706\" text-anchor=\"middle\">O</text><circle cx=\"102\" cy=\"108\" r=\"12\" style=\"fill:#DDF2E6;stroke:#1E8C5A;stroke-width:2\"/><text x=\"102\" y=\"113\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#1E8C5A\" text-anchor=\"middle\">S</text><circle cx=\"134\" cy=\"108\" r=\"12\" style=\"fill:#ECE3F7;stroke:#7A4FB0;stroke-width:2\"/><text x=\"134\" y=\"113\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#7A4FB0\" text-anchor=\"middle\">D</text><circle cx=\"166\" cy=\"108\" r=\"12\" style=\"fill:#D8F1F0;stroke:#0E8C8C;stroke-width:2\"/><text x=\"166\" y=\"113\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#0E8C8C\" text-anchor=\"middle\">C</text><circle cx=\"326\" cy=\"100\" r=\"30\" style=\"fill:none;stroke:#1B2A4E;stroke-width:1.6\"/><circle cx=\"326\" cy=\"70\" r=\"12\" style=\"fill:#DCEBF8;stroke:#1F6FB2;stroke-width:2\"/><text x=\"326\" y=\"75\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#1F6FB2\" text-anchor=\"middle\">P</text><circle cx=\"354.5\" cy=\"90.7\" r=\"12\" style=\"fill:#FDEBD3;stroke:#D97706;stroke-width:2\"/><text x=\"354.5\" y=\"95.7\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#D97706\" text-anchor=\"middle\">O</text><circle cx=\"343.6\" cy=\"124.3\" r=\"12\" style=\"fill:#DDF2E6;stroke:#1E8C5A;stroke-width:2\"/><text x=\"343.6\" y=\"129.3\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#1E8C5A\" text-anchor=\"middle\">S</text><circle cx=\"308.4\" cy=\"124.3\" r=\"12\" style=\"fill:#ECE3F7;stroke:#7A4FB0;stroke-width:2\"/><text x=\"308.4\" y=\"129.3\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#7A4FB0\" text-anchor=\"middle\">D</text><circle cx=\"297.5\" cy=\"90.7\" r=\"12\" style=\"fill:#D8F1F0;stroke:#0E8C8C;stroke-width:2\"/><text x=\"297.5\" y=\"95.7\" style=\"font-family:'Caveat Brush',cursive;font-size:15px;fill:#0E8C8C\" text-anchor=\"middle\">C</text><text x=\"200\" y=\"170\" style=\"font-family:'Caveat Brush',cursive;font-size:17px;fill:#D97706\" text-anchor=\"middle\">different way: culture, conditions</text></svg>"
  },
  "sections": [
   {
-   "id": "meet",
-   "title": "Meera's team",
+   "id": "read",
+   "title": "Where the 2 marks sit",
    "scenes": [
     {
      "id": "s01",
-     "title": "Meera's team",
+     "title": "Where the 2 marks sit",
      "say": [
       {
-       "hi": "Ye chhe marks ka question hai: management ki teen characteristics explain karni hain.",
-       "dev": "ये छह मार्क्स का क्वेश्चन है, मैनेजमेंट की तीन कैरेक्टरिस्टिक्स एक्सप्लेन करनी हैं।",
-       "en": "This is a six-mark question: we have to explain three characteristics of management."
-      },
-      {
-       "hi": "Inhe samajhne ke liye ek example lete hain: Meera ek company me manager hai, company heaters bechti hai, aur uski team me char log hain.",
-       "dev": "इन्हें समझने के लिए एक एग्ज़ाम्पल लेते हैं, मीरा एक कंपनी में मैनेजर है, कंपनी हीटर्स बेचती है, और उसकी टीम में चार लोग हैं।",
-       "en": "To understand them, let's take an example: Meera is a manager in a company that sells heaters, and her team has four people."
-      },
-      {
-       "hi": "Par pehle ek quick game: kuch statements aayenge, batao har ek true hai ya false.",
-       "dev": "पर पहले एक क्विक गेम, कुछ स्टेटमेंट्स आएँगे, बताओ हर एक ट्रू है या फ़ॉल्स।",
-       "en": "But first a quick game: a few statements will come up; tell me whether each is true or false."
+       "hi": "Explain matlab heading ke neeche do teen lines, ek example.",
+       "dev": "एक्सप्लेन मतलब हेडिंग के नीचे दो तीन लाइन्स, एक एग्ज़ाम्पल।",
+       "en": "'Explain' means two or three lines and an example under each heading."
       }
      ],
      "board": [
@@ -103,172 +88,43 @@
        "at": 0
       },
       {
-       "type": "fig",
-       "fig": "meera",
-       "at": 1.32
-      },
-      {
-       "type": "show",
-       "ids": [
-        "mee"
-       ],
-       "at": 1.35
-      },
-      {
-       "type": "show",
-       "ids": [
-        "heat"
-       ],
-       "at": 1.62
-      },
-      {
-       "type": "show",
-       "ids": [
-        "team"
-       ],
-       "at": 1.84
-      },
-      {
        "type": "mark",
        "target": "exp",
        "style": "highlight",
-       "at": 0.78
+       "at": 0.08
       },
-      {
-       "type": "pulse",
-       "ids": [
-        "mee",
-        "team"
-       ],
-       "at": 2.23
-      }
-     ]
-    },
-    {
-     "id": "s02",
-     "title": "Four claims, fast",
-     "say": [
-      {
-       "hi": "Chalo, jaldi batao: true ya false?",
-       "dev": "चलो, जल्दी बताओ, ट्रू या फ़ॉल्स?",
-       "en": "Come on, quick: true or false?"
-      }
-     ],
-     "board": [],
-     "ask": {
-      "kind": "lightning",
-      "device": "quick-recall",
-      "prompt": "True or false?",
-      "seconds": 20,
-      "xp": 10,
-      "cards": [
-       {
-        "t": "Only business firms need management.",
-        "true": false
-       },
-       {
-        "t": "Management works towards set goals.",
-        "true": true
-       },
-       {
-        "t": "A manager's work ends once a plan is made.",
-        "true": false
-       },
-       {
-        "t": "The printed heading alone earns the 2 marks.",
-        "true": false
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Achha khela, par ek baat pakad lo: sirf heading se do marks nahi milte, kyun, abhi dekhte hain.",
-        "dev": "अच्छा खेला, पर एक बात पकड़ लो, सिर्फ़ हेडिंग से दो मार्क्स नहीं मिलते, क्यों, अभी देखते हैं।",
-        "en": "Well played, but hold on to one thing: the heading alone doesn't earn the two marks, and we'll see why right now."
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "id": "read",
-   "title": "Where the 2 marks sit",
-   "scenes": [
-    {
-     "id": "s03",
-     "title": "Where the 2 marks sit",
-     "say": [
-      {
-       "hi": "Dekho, explain ka matlab hai har point me heading, do teen lines, aur ek example.",
-       "dev": "देखो, एक्सप्लेन का मतलब है हर पॉइंट में हेडिंग, दो तीन लाइन्स, और एक एग्ज़ाम्पल।",
-       "en": "Look, explain means every point needs a heading, two or three lines, and an example."
-      },
-      {
-       "hi": "Heading to likhni hi hai, par do marks milte hain neeche ki lines aur example ke.",
-       "dev": "हेडिंग तो लिखनी ही है, पर दो मार्क्स मिलते हैं नीचे की लाइन्स और एग्ज़ाम्पल के।",
-       "en": "You must write the heading, but the two marks come from the lines and the example below it."
-      },
-      {
-       "hi": "Aur the following matlab sirf yehi teen, isi order me.",
-       "dev": "और द फ़ॉलोइंग मतलब सिर्फ़ यही तीन, इसी ऑर्डर में।",
-       "en": "And the following means only these three, in this order."
-      }
-     ],
-     "board": [
       {
        "type": "fig",
        "fig": "copy",
-       "at": 0.08
+       "at": 0.15
       },
       {
        "type": "show",
        "ids": [
         "head"
        ],
-       "at": 0.52
+       "at": 0.35
       },
       {
        "type": "show",
        "ids": [
         "sent"
        ],
-       "at": 0.73
+       "at": 0.6
       },
       {
        "type": "show",
        "ids": [
         "ex"
        ],
-       "at": 0.9
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "head"
-       ],
-       "at": 1.04
+       "at": 0.82
       },
       {
        "type": "show",
        "ids": [
         "mk"
        ],
-       "at": 1.37
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "sent",
-        "ex"
-       ],
-       "at": 1.74
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "head"
-       ],
-       "at": 2.3
+       "at": 0.95
       }
      ]
     }
@@ -280,56 +136,47 @@
    "part": "i",
    "scenes": [
     {
-     "id": "s04",
-     "title": "Many people, one target",
+     "id": "s02",
+     "title": "What management does",
      "say": [
       {
-       "hi": "To chalo, pehla point: goal-oriented.",
-       "dev": "तो चलो, पहला पॉइंट, गोल-ओरिएंटेड।",
-       "en": "So, the first point: goal-oriented."
+       "hi": "Pehla point, goal-oriented: company basic goals ke liye hi bani hai.",
+       "dev": "पहला पॉइंट, गोल ओरिएंटेड, कंपनी बेसिक गोल्स के लिए ही बनी है।",
+       "en": "The first point, goal-oriented: the company exists for its basic goals."
       },
       {
-       "hi": "Meera ki team me char log, sab apni apni direction me.",
-       "dev": "मीरा की टीम में चार लोग, सब अपनी अपनी डायरेक्शन में।",
-       "en": "Meera's team has four people, each going in their own direction."
-      },
-      {
-       "hi": "Par company ke kuch basic goals hain, wo unhi ke liye bani hai.",
-       "dev": "पर कंपनी के कुछ बेसिक गोल्स हैं, वो उन्हीं के लिए बनी है।",
-       "en": "But the company has a few basic goals; that's why it exists."
-      },
-      {
-       "hi": "To batao, in goals ke liye management kya karta hai?",
-       "dev": "तो बताओ, इन गोल्स के लिए मैनेजमेंट क्या करता है?",
-       "en": "So tell me, what does management do for these goals?"
+       "hi": "In goals ke liye management kya karta hai?",
+       "dev": "इन गोल्स के लिए मैनेजमेंट क्या करता है?",
+       "en": "What does management do for these goals?"
       }
      ],
      "board": [
       {
        "type": "fig",
        "fig": "goal",
-       "at": 0.49
-      },
-      {
-       "type": "show",
-       "ids": [
-        "ppl"
-       ],
-       "at": 1.3
-      },
-      {
-       "type": "show",
-       "ids": [
-        "sc"
-       ],
-       "at": 1.72
+       "at": 0.1
       },
       {
        "type": "show",
        "ids": [
         "tgt"
        ],
-       "at": 2.4
+       "at": 0.5
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "tgt"
+       ],
+       "at": 1.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ppl",
+        "sc"
+       ],
+       "at": "ans"
       },
       {
        "type": "swap",
@@ -339,41 +186,34 @@
        "show": [
         "un"
        ],
-       "at": "ans"
-      },
-      {
-       "type": "point",
-       "n": "(i)",
-       "head": "Management is a goal-oriented process",
-       "text": "An organisation has a set of basic goals, which are the reason for its existence. Management unites the efforts of different individuals to achieve these goals.",
-       "at": "ans"
+       "at": "ok:1.5"
       }
      ],
      "ask": {
       "kind": "mcq",
       "device": "why",
-      "prompt": "Why does an organisation need management for its goals?",
+      "prompt": "What does management do for the organisation's goals?",
       "xp": 10,
       "options": [
        {
-        "v": "own",
-        "t": "To set a goal for each member",
+        "v": "set",
+        "t": "Sets the organisation's goals",
         "say": [
          {
-          "hi": "Har member ka apna goal, ye to members ke personal purpose ki baat ho gayi.",
-          "dev": "हर मेंबर का अपना गोल, ये तो मेंबर्स के पर्सनल पर्पस की बात हो गई।",
-          "en": "A goal for each member is about the members' personal purposes."
+          "hi": "Goals to organisation ke pehle se hain.",
+          "dev": "गोल्स तो ऑर्गनाइज़ेशन के पहले से हैं।",
+          "en": "The organisation already has its goals."
          },
          {
-          "hi": "Yahan organisation ke basic goals ki baat hai, jo sabke liye same hain, phir socho.",
-          "dev": "यहाँ ऑर्गनाइज़ेशन के बेसिक गोल्स की बात है, जो सबके लिए सेम हैं, फिर सोचो।",
-          "en": "Here we mean the organisation's basic goals, the same for everyone; think again."
+          "hi": "Management in goals ke liye kya karta hai, phir socho.",
+          "dev": "मैनेजमेंट इन गोल्स के लिए क्या करता है, फिर सोचो।",
+          "en": "Ask what management does for these goals, and think again."
          }
         ]
        },
        {
         "v": "unite",
-        "t": "To unite all efforts towards them",
+        "t": "Unites the efforts of different individuals towards them",
         "ok": true,
         "say": [
          {
@@ -382,112 +222,95 @@
           "en": "Exactly!"
          },
          {
-          "hi": "Dekho, ab saare arrows ek hi target par, yahi management ka kaam hai.",
-          "dev": "देखो, अब सारे एरोज़ एक ही टारगेट पर, यही मैनेजमेंट का काम है।",
-          "en": "Look, now all the arrows are on one target: that is what management does."
-         },
-         {
-          "hi": "Yahi do lines copy par likhna, aur keyword yaad rakhna: unites the efforts.",
-          "dev": "यही दो लाइन्स कॉपी पर लिखना, और कीवर्ड याद रखना, यूनाइट्स द एफ़र्ट्स।",
-          "en": "Write these two lines in your copy, and remember the keyword: unites the efforts."
+          "hi": "Sabki direction alag thi; management efforts ko unite karta hai.",
+          "dev": "सबकी डायरेक्शन अलग थी, मैनेजमेंट एफ़र्ट्स को यूनाइट करता है।",
+          "en": "Everyone was pulling a different way; management unites the efforts."
          }
         ]
-       },
+       }
+      ],
+      "hint": [
        {
-        "v": "obj",
-        "t": "To set its social objectives",
-        "say": [
-         {
-          "hi": "Social objectives ek doosri list me aate hain, objectives of management ki.",
-          "dev": "सोशल ऑब्जेक्टिव्स एक दूसरी लिस्ट में आते हैं, ऑब्जेक्टिव्स ऑफ़ मैनेजमेंट की।",
-          "en": "Social objectives belong to another list, the objectives of management."
-         },
-         {
-          "hi": "Yahan characteristic poochi hai, ki goals tak pahunchne me management kya karta hai, phir socho.",
-          "dev": "यहाँ कैरेक्टरिस्टिक पूछी है, कि गोल्स तक पहुँचने में मैनेजमेंट क्या करता है, फिर सोचो।",
-          "en": "A characteristic is asked here: what management does to reach the goals; think again."
-         }
-        ]
+        "hi": "Organisation me bahut log hain, par goals wahi hain.",
+        "dev": "ऑर्गनाइज़ेशन में बहुत लोग हैं, पर गोल्स वही हैं।",
+        "en": "An organisation has many people, but the goals are the same ones."
        }
       ]
      }
     },
     {
-     "id": "s05",
-     "title": "5,000 heaters",
+     "id": "s03",
+     "title": "Write point (i)",
      "say": [
       {
-       "hi": "Meera ka target: paanch hazaar heaters, is winter.",
-       "dev": "मीरा का टारगेट, पाँच हज़ार हीटर्स, इस विंटर।",
-       "en": "Meera's target: 5,000 heaters this winter."
+       "hi": "Ab poora point copy par likho; keyword hai unites the efforts.",
+       "dev": "अब पूरा पॉइंट कॉपी पर लिखो, कीवर्ड है यूनाइट्स दि एफ़र्ट्स।",
+       "en": "Now write the whole point in your copy; the keyword is 'unites the efforts'."
       },
       {
-       "hi": "Season ke end me kaise pata chalega ki management successful thi?",
-       "dev": "सीज़न के एंड में कैसे पता चलेगा कि मैनेजमेंट सक्सेसफ़ुल थी?",
-       "en": "At the end of the season, how will we know the management was successful?"
+       "hi": "Success isi se judge hogi ki goals kitne achieve hue.",
+       "dev": "सक्सेस इसी से जज होगी कि गोल्स कितने अचीव हुए।",
+       "en": "Success is judged by how far the goals are achieved."
       },
       {
-       "hi": "Simple, target ke against kitne heaters bike, bas wahi dekho.",
-       "dev": "सिंपल, टारगेट के अगेंस्ट कितने हीटर्स बिके, बस वही देखो।",
-       "en": "Simple: just see how many heaters were sold against the target."
+       "hi": "Example me manager Meera ki company: paanch hazaar heaters, is winter.",
+       "dev": "एग्ज़ाम्पल में मैनेजर मीरा की कंपनी, पाँच हज़ार हीटर्स, इस विंटर।",
+       "en": "The example is manager Meera's company: 5,000 heaters this winter."
       },
       {
-       "hi": "Isliye company plan, organise aur direct karti hai, saare efforts isi target ki taraf.",
-       "dev": "इसलिए कंपनी प्लान, ऑर्गनाइज़ और डायरेक्ट करती है, सारे एफ़र्ट्स इसी टारगेट की तरफ़।",
-       "en": "So the company plans, organises and directs all its efforts towards this target."
+       "hi": "Wo plan, organise aur direct karti hai, saare efforts isi target ki taraf.",
+       "dev": "वो प्लान, ऑर्गनाइज़ और डायरेक्ट करती है, सारे एफ़र्ट्स इसी टारगेट की तरफ़।",
+       "en": "It plans, organises and directs all its efforts towards this target."
       }
      ],
      "board": [
       {
-       "type": "show",
-       "ids": [
-        "hx"
-       ],
-       "at": 0.4
+       "type": "heading",
+       "text": "The exam answer",
+       "at": 0.1
       },
       {
-       "type": "pulse",
-       "ids": [
-        "tgt"
-       ],
-       "at": 0.7
-      },
-      {
-       "type": "show",
-       "ids": [
-        "bar"
-       ],
-       "at": 2.43
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "Its success is judged by how far the goals are achieved.",
-       "at": 2.75
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "Example: a company aiming to sell 5,000 heaters in winter",
-       "at": 3.1
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "indent": 1,
-       "color": "blue",
-       "text": "plans, organises and directs all its efforts towards this target.",
+       "type": "point",
+       "n": "(i)",
+       "head": "Management is a goal-oriented process",
        "mark": "2",
-       "at": 3.6
+       "text": "An organisation has a set of basic goals, which are the reason for its existence. Management __unites the efforts__ of different individuals to achieve these goals. Its success is judged by how far the goals are achieved. Example: a company aiming to sell 5,000 heaters in winter plans, organises and directs all its efforts towards this target.",
+       "at": 0.25
       },
       {
        "type": "pulse",
        "ids": [
         "un"
        ],
-       "at": 3.9
+       "at": 0.75
+      },
+      {
+       "type": "show",
+       "ids": [
+        "bar"
+       ],
+       "at": 1.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "hx"
+       ],
+       "at": 2.45
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "tgt"
+       ],
+       "at": 2.75
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "un"
+       ],
+       "at": 3.6
       }
      ]
     }
@@ -499,7 +322,7 @@
    "part": "ii",
    "scenes": [
     {
-     "id": "s06",
+     "id": "s04",
      "title": "Five functions",
      "say": [
       {
@@ -508,95 +331,32 @@
        "en": "The second point, continuous: management is a series of functions."
       },
       {
-       "hi": "Ye paanch functions hain, batao, book me ye kis order me aate hain?",
-       "dev": "ये पाँच फ़ंक्शन्स हैं, बताओ, बुक में ये किस ऑर्डर में आते हैं?",
-       "en": "There are five functions; tell me, in what order does the book list them?"
+       "hi": "Book me paanch functions ek order me hain; pehla Planning hai.",
+       "dev": "बुक में पाँच फ़ंक्शन्स एक ऑर्डर में हैं, पहला प्लानिंग है।",
+       "en": "The book gives five functions in an order, and the first is Planning."
+      },
+      {
+       "hi": "Batao, baaki chaar ka order kya hai?",
+       "dev": "बताओ, बाक़ी चार का ऑर्डर क्या है?",
+       "en": "Tell me, what is the order of the other four?"
       }
      ],
      "board": [
       {
-       "type": "fig",
-       "fig": "day",
-       "at": 0.1
-      },
-      {
        "type": "slots",
-       "n": 5,
-       "title": "The book's order",
-       "at": 1.39
-      },
-      {
-       "type": "show",
-       "ids": [
-        "c1"
-       ],
-       "at": "ok:0.2"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "c2"
-       ],
-       "at": "ok:0.4"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "c3"
-       ],
-       "at": "ok:0.6"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "c4"
-       ],
-       "at": "ok:0.8"
-      },
-      {
-       "type": "show",
-       "ids": [
-        "c5"
-       ],
-       "at": "ok:0.95"
-      },
-      {
-       "type": "point",
-       "n": "(ii)",
-       "head": "Management is a continuous process",
-       "text": "Management is a series of functions (planning, organising, staffing, directing and controlling) performed by all managers, again and again, as long as the organisation exists.",
-       "at": "ok:1.1"
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "c1",
-        "c2",
-        "c3",
-        "c4",
-        "c5"
-       ],
-       "at": "ok:2.3"
+       "n": 4,
+       "title": "Planning, then …",
+       "at": 1.4
       }
      ],
      "ask": {
       "kind": "order",
       "device": "order-the-copy",
-      "prompt": "Put the five functions in the book's order",
+      "prompt": "Planning is first. Put the other four in the book's order",
       "xp": 10,
       "lines": [
        {
-        "t": "Planning"
-       },
-       {
-        "t": "Organising",
-        "say": [
-         {
-          "hi": "Kaam baantne se pehle pata hona chahiye ki karna kya hai, phir socho.",
-          "dev": "काम बाँटने से पहले पता होना चाहिए कि करना क्या है, फिर सोचो।",
-          "en": "Before the work is divided you must know what is to be done; think again."
-         }
-        ]
+        "t": "Organising"
        },
        {
         "t": "Staffing",
@@ -629,13 +389,6 @@
         ]
        }
       ],
-      "hint": [
-       {
-        "hi": "Pehle socho kya karna hai, phir kaam baanto, phir log, phir guide, phir check.",
-        "dev": "पहले सोचो क्या करना है, फिर काम बाँटो, फिर लोग, फिर गाइड, फिर चेक।",
-        "en": "First decide what to do, then divide the work, then people, then guide, then check."
-       }
-      ],
       "ok_say": [
        {
         "hi": "Bahut khoob!",
@@ -643,66 +396,75 @@
         "en": "Very nice!"
        },
        {
-        "hi": "Ye paanch saare managers karte hain, again and again, jab tak organisation exist karti hai.",
-        "dev": "ये पाँच सारे मैनेजर्स करते हैं, अगेन एंड अगेन, जब तक ऑर्गनाइज़ेशन एग्ज़िस्ट करती है।",
-        "en": "All managers perform these five, again and again, as long as the organisation exists."
-       },
+        "hi": "Saare managers ye paanch karte hain, again and again.",
+        "dev": "सारे मैनेजर्स ये पाँच करते हैं, अगेन एंड अगेन।",
+        "en": "All managers perform these five, again and again."
+       }
+      ],
+      "hint": [
        {
-        "hi": "Dhyan do, iska matlab ye nahi ki dukaan kabhi band nahi hoti, matlab ye hai ki functions kabhi khatam nahi hote.",
-        "dev": "ध्यान दो, इसका मतलब ये नहीं कि दुकान कभी बंद नहीं होती, मतलब ये है कि फ़ंक्शन्स कभी ख़त्म नहीं होते।",
-        "en": "Careful: it does not mean the shop never closes; it means the functions never come to an end."
+        "hi": "Posts ban-ne ke baad hi log rakhe jaate hain.",
+        "dev": "पोस्ट्स बनने के बाद ही लोग रखे जाते हैं।",
+        "en": "People are hired only after the posts have been made."
        }
       ]
      }
     },
     {
-     "id": "s07",
-     "title": "How they run",
+     "id": "s05",
+     "title": "How are they performed?",
      "say": [
       {
-       "hi": "Tumne ekdum neat line banayi, planning pehle, controlling last.",
-       "dev": "तुमने एकदम नीट लाइन बनाई, प्लानिंग पहले, कंट्रोलिंग लास्ट।",
-       "en": "You made a very neat line, planning first and controlling last."
+       "hi": "Continuous yaani ye functions kabhi khatam nahi hote.",
+       "dev": "कंटीन्यूअस यानी ये फ़ंक्शन्स कभी ख़त्म नहीं होते।",
+       "en": "Continuous means these functions never come to an end."
       },
       {
-       "hi": "Ab Meera ko socho: kya wo pehle poora mahina sirf planning karti hai, phir sirf staffing?",
-       "dev": "अब मीरा को सोचो, क्या वो पहले पूरा महीना सिर्फ़ प्लानिंग करती है, फिर सिर्फ़ स्टाफ़िंग?",
-       "en": "Now think of Meera: does she spend a whole month only planning, and then only staffing?"
-      },
-      {
-       "hi": "Par kya manager sach me inhe ek ke baad ek karta hai?",
-       "dev": "पर क्या मैनेजर सच में इन्हें एक के बाद एक करता है?",
-       "en": "But does a manager really do them one after another?"
+       "hi": "Ab socho, ek manager ye paanch functions kaise perform karta hai?",
+       "dev": "अब सोचो, एक मैनेजर ये पाँच फ़ंक्शन्स कैसे परफ़ॉर्म करता है?",
+       "en": "Now think, how does a manager perform these five functions?"
       }
      ],
      "board": [
       {
-       "type": "pulse",
+       "type": "fig",
+       "fig": "day",
+       "at": 0.05
+      },
+      {
+       "type": "show",
        "ids": [
         "c1"
+       ],
+       "at": 0.15
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c2"
+       ],
+       "at": 0.3
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c3"
+       ],
+       "at": 0.45
+      },
+      {
+       "type": "show",
+       "ids": [
+        "c4"
        ],
        "at": 0.6
       },
       {
-       "type": "pulse",
+       "type": "show",
        "ids": [
         "c5"
        ],
-       "at": 0.85
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "c1"
-       ],
-       "at": 1.45
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "c3"
-       ],
-       "at": 1.8
+       "at": 0.75
       },
       {
        "type": "pulse",
@@ -713,170 +475,15 @@
         "c4",
         "c5"
        ],
-       "at": 2.4
+       "at": 1.4
       },
       {
        "type": "show",
        "ids": [
-        "loop"
-       ],
-       "at": "ans"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "A manager performs these functions __simultaneously__, not one after another and then stops.",
-       "at": "ans"
-      }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "next-step",
-      "prompt": "How does a manager perform these five functions?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "seq",
-        "t": "One by one, in a fixed order",
-        "say": [
-         {
-          "hi": "Ye to book ki list ka order hai.",
-          "dev": "ये तो बुक की लिस्ट का ऑर्डर है।",
-          "en": "That is only the order of the list in the book."
-         },
-         {
-          "hi": "Kya manager ek function poora finish karke hi agla shuru karta hai, phir socho.",
-          "dev": "क्या मैनेजर एक फ़ंक्शन पूरा फ़िनिश करके ही अगला शुरू करता है, फिर सोचो।",
-          "en": "Ask yourself whether a manager finishes one function fully before starting the next, and think again."
-         }
-        ]
-       },
-       {
-        "v": "dyn",
-        "t": "Only if the environment changes",
-        "say": [
-         {
-          "hi": "Environment ke saath badalna ek alag characteristic hai, dynamic function.",
-          "dev": "एनवायरनमेंट के साथ बदलना एक अलग कैरेक्टरिस्टिक है, डायनैमिक फ़ंक्शन।",
-          "en": "Changing with the environment is a different characteristic, dynamic function."
-         },
-         {
-          "hi": "Yahan poocha hai ki paanch functions kis tarah chalte hain, phir socho.",
-          "dev": "यहाँ पूछा है कि पाँच फ़ंक्शन्स किस तरह चलते हैं, फिर सोचो।",
-          "en": "The question here is how the five functions run; think again."
-         }
-        ]
-       },
-       {
-        "v": "sim",
-        "t": "Simultaneously, all the time",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Ekdum sahi!",
-          "dev": "एकदम सही!",
-          "en": "Exactly right!"
-         },
-         {
-          "hi": "Functions saath saath chalte hain, aur ek round ke baad rukte nahi.",
-          "dev": "फ़ंक्शन्स साथ साथ चलते हैं, और एक राउंड के बाद रुकते नहीं।",
-          "en": "The functions run together, and they do not stop after one round."
-         },
-         {
-          "hi": "Meera bhi aisa hi karti hai, ek hi din me sab.",
-          "dev": "मीरा भी ऐसा ही करती है, एक ही दिन में सब।",
-          "en": "Meera does just this: all of them in one day."
-         },
-         {
-          "hi": "Ye line copy par zaroor likhna, kyunki examiner yahi keyword dhoondhta hai: simultaneously.",
-          "dev": "ये लाइन कॉपी पर ज़रूर लिखना, क्योंकि एग्ज़ामिनर यही कीवर्ड ढूँढता है, साइमल्टेनियसली।",
-          "en": "Be sure to write this line in your copy, because the examiner looks for exactly this keyword: simultaneously."
-         }
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "id": "s08",
-     "title": "A manager's day",
-     "say": [
-      {
-       "hi": "Example ke liye Meera ka ek din dekho.",
-       "dev": "एग्ज़ाम्पल के लिए मीरा का एक दिन देखो।",
-       "en": "For the example, look at one day in Meera's life."
-      },
-      {
-       "hi": "Uski diary me teen entries hain, dhyan se dekho.",
-       "dev": "उसकी डायरी में तीन एंट्रीज़ हैं, ध्यान से देखो।",
-       "en": "Her diary has three entries; look carefully."
-      },
-      {
-       "hi": "Morning me next month ki production plan, afternoon me staff recruit, aur evening me aaj ka output check.",
-       "dev": "मॉर्निंग में नेक्स्ट मंथ की प्रोडक्शन प्लान, आफ़्टरनून में स्टाफ़ रिक्रूट, और ईवनिंग में आज का आउटपुट चेक।",
-       "en": "In the morning she plans next month's production, in the afternoon she recruits staff, and in the evening she checks today's output."
-      },
-      {
-       "hi": "Batao, controlling kab ho raha hai?",
-       "dev": "बताओ, कंट्रोलिंग कब हो रहा है?",
-       "en": "Tell me, when is controlling happening?"
-      }
-     ],
-     "board": [
-      {
-       "type": "show",
-       "ids": [
-        "tl"
-       ],
-       "at": 0.4
-      },
-      {
-       "type": "show",
-       "ids": [
-        "m"
-       ],
-       "at": 1.2
-      },
-      {
-       "type": "show",
-       "ids": [
-        "a"
-       ],
-       "at": 1.45
-      },
-      {
-       "type": "show",
-       "ids": [
+        "tl",
+        "m",
+        "a",
         "e"
-       ],
-       "at": 1.7
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "m"
-       ],
-       "at": 2.1
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "a"
-       ],
-       "at": 2.45
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "e"
-       ],
-       "at": 2.8
-      },
-      {
-       "type": "show",
-       "ids": [
-        "ke"
        ],
        "at": "ans"
       },
@@ -884,77 +491,44 @@
        "type": "show",
        "ids": [
         "km",
-        "ka"
+        "ka",
+        "ke"
        ],
-       "at": "ok:1.4"
+       "at": "ok:1.3"
       },
       {
-       "type": "pulse",
+       "type": "show",
        "ids": [
-        "c1",
-        "c3",
-        "c5"
+        "loop"
        ],
-       "at": "ok:2.4"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "Example: a manager may plan next month's production in the morning,",
-       "at": "ok:3.07"
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "indent": 1,
-       "color": "blue",
-       "text": "recruit staff in the afternoon and check today's output in the evening.",
-       "mark": "2",
-       "at": "ok:3.59"
+       "at": "ok:1.75"
       }
      ],
      "ask": {
-      "kind": "pick",
-      "device": "where-on-figure",
-      "prompt": "Tap the time she is controlling",
+      "kind": "tiles",
+      "device": "next-step",
+      "prompt": "How does a manager perform the five functions?",
       "xp": 10,
       "options": [
        {
-        "v": "m",
-        "t": "Morning",
+        "v": "seq",
+        "t": "One after another",
         "say": [
          {
-          "hi": "Morning me wo agle month ka kaam pehle se decide kar rahi hai.",
-          "dev": "मॉर्निंग में वो अगले मंथ का काम पहले से डिसाइड कर रही है।",
-          "en": "In the morning she is deciding next month's work in advance."
+          "hi": "Order sirf book ki list ka hai.",
+          "dev": "ऑर्डर सिर्फ़ बुक की लिस्ट का है।",
+          "en": "The order belongs only to the book's list."
          },
          {
-          "hi": "Controlling me kaam ko plan se milakar check karte hain, phir socho.",
-          "dev": "कंट्रोलिंग में काम को प्लान से मिलाकर चेक करते हैं, फिर सोचो।",
-          "en": "Controlling checks the work against the plan; think again."
+          "hi": "Kya planning ke time baaki kaam rukta hai, phir socho.",
+          "dev": "क्या प्लानिंग के टाइम बाक़ी काम रुकता है, फिर सोचो।",
+          "en": "Ask whether the other work stops while planning goes on, and think again."
          }
         ]
        },
        {
-        "v": "a",
-        "t": "Afternoon",
-        "say": [
-         {
-          "hi": "Afternoon me wo log hire kar rahi hai, wo staffing hai.",
-          "dev": "आफ़्टरनून में वो लोग हायर कर रही है, वो स्टाफ़िंग है।",
-          "en": "In the afternoon she is hiring people; that's staffing."
-         },
-         {
-          "hi": "Wo kaam ko plan se milakar kab check kar rahi hai, phir socho.",
-          "dev": "वो काम को प्लान से मिलाकर कब चेक कर रही है, फिर सोचो।",
-          "en": "When is she checking the work against the plan; think again."
-         }
-        ]
-       },
-       {
-        "v": "e",
-        "t": "Evening",
+        "v": "sim",
+        "t": "Simultaneously",
         "ok": true,
         "say": [
          {
@@ -963,24 +537,84 @@
           "en": "Well done!"
          },
          {
-          "hi": "Evening me aaj ka output check, yahi controlling hai, aur morning planning, afternoon staffing.",
-          "dev": "ईवनिंग में आज का आउटपुट चेक, यही कंट्रोलिंग है, और मॉर्निंग प्लानिंग, आफ़्टरनून स्टाफ़िंग।",
-          "en": "Checking today's output in the evening is controlling; the morning is planning and the afternoon staffing."
-         },
-         {
-          "hi": "Ek hi din me teen functions, yahi simultaneously hai.",
-          "dev": "एक ही दिन में तीन फ़ंक्शन्स, यही साइमल्टेनियसली है।",
-          "en": "Three functions in one day: that is simultaneously."
-         },
-         {
-          "hi": "Aur copy me example yahi likhna: ek din, teen functions.",
-          "dev": "और कॉपी में एग्ज़ाम्पल यही लिखना, एक दिन, तीन फ़ंक्शन्स।",
-          "en": "And this is the example to write in your copy: one day, three functions."
+          "hi": "Meera ek hi din me plan, recruit aur check karti hai: simultaneously.",
+          "dev": "मीरा एक ही दिन में प्लान, रिक्रूट और चेक करती है, साइमल्टेनियसली।",
+          "en": "Meera plans, recruits and checks in a single day, that is, simultaneously."
          }
         ]
        }
+      ],
+      "hint": [
+       {
+        "hi": "Kya manager planning khatam karke hi staffing shuru karta hai?",
+        "dev": "क्या मैनेजर प्लानिंग ख़त्म करके ही स्टाफ़िंग शुरू करता है?",
+        "en": "Does a manager begin staffing only after planning is finished?"
+       }
       ]
      }
+    },
+    {
+     "id": "s06",
+     "title": "Write point (ii)",
+     "say": [
+      {
+       "hi": "Ab poora point likho: series of functions, saare managers, again and again.",
+       "dev": "अब पूरा पॉइंट लिखो, सीरीज़ ऑफ़ फ़ंक्शन्स, सारे मैनेजर्स, अगेन एंड अगेन।",
+       "en": "Now write the whole point: a series of functions, all managers, again and again."
+      },
+      {
+       "hi": "Keyword hai simultaneously: functions ek ke baad ek nahi, saath saath.",
+       "dev": "कीवर्ड है साइमल्टेनियसली, फ़ंक्शन्स एक के बाद एक नहीं, साथ साथ।",
+       "en": "The keyword is 'simultaneously': the functions are not done one after another, but together."
+      },
+      {
+       "hi": "Example me yahi din: morning me plan, afternoon me recruit, evening me check.",
+       "dev": "एग्ज़ाम्पल में यही दिन, मॉर्निंग में प्लान, आफ़्टरनून में रिक्रूट, ईवनिंग में चेक।",
+       "en": "The example is this very day: plan in the morning, recruit in the afternoon, check in the evening."
+      }
+     ],
+     "board": [
+      {
+       "type": "heading",
+       "text": "The exam answer",
+       "at": 0.1
+      },
+      {
+       "type": "point",
+       "n": "(ii)",
+       "head": "Management is a continuous process",
+       "mark": "2",
+       "text": "Management is a series of functions (planning, organising, staffing, directing and controlling) performed by all managers, again and again, as long as the organisation exists. A manager performs these functions __simultaneously__, not one after another and then stops. Example: a manager may plan next month's production in the morning, recruit staff in the afternoon and check today's output in the evening.",
+       "at": 0.2
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+       ],
+       "at": 0.65
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "loop"
+       ],
+       "at": 1.4
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "c1",
+        "c3",
+        "c5"
+       ],
+       "at": 2.6
+      }
+     ]
     }
    ]
   },
@@ -990,23 +624,18 @@
    "part": "iii",
    "scenes": [
     {
-     "id": "s09",
-     "title": "The line that does not belong",
+     "id": "s07",
+     "title": "A student's line",
      "say": [
       {
-       "hi": "Teesra point, all pervasive, aur yahin sabse zyada marks katte hain.",
-       "dev": "तीसरा पॉइंट, ऑल परवेसिव, और यहीं सबसे ज़्यादा मार्क्स कटते हैं।",
-       "en": "The third point, all pervasive, and this is where the most marks are lost."
+       "hi": "Teesra point, all pervasive: management ki activities sabhi organisations me common hain.",
+       "dev": "तीसरा पॉइंट, ऑल परवेसिव, मैनेजमेंट की एक्टिविटीज़ सभी ऑर्गनाइज़ेशन्स में कॉमन हैं।",
+       "en": "The third point, all pervasive: the activities of management are common to all organisations."
       },
       {
-       "hi": "Bachche yahan aksar doosri characteristic ki line likh dete hain.",
-       "dev": "बच्चे यहाँ अक्सर दूसरी कैरेक्टरिस्टिक की लाइन लिख देते हैं।",
-       "en": "Students often write a line of another characteristic here."
-      },
-      {
-       "hi": "Ek bachche ne is heading ke neeche likha: management means management of work, people and operations.",
-       "dev": "एक बच्चे ने इस हेडिंग के नीचे लिखा, मैनेजमेंट मीन्स मैनेजमेंट ऑफ़ वर्क, पीपल एंड ऑपरेशन्स।",
-       "en": "One student wrote under this heading: management means management of work, people and operations."
+       "hi": "Par yahin marks katte hain: ek student ne ye line likhi.",
+       "dev": "पर यहीं मार्क्स कटते हैं, एक स्टूडेंट ने ये लाइन लिखी।",
+       "en": "But this is where marks are lost: a student wrote this line."
       },
       {
        "hi": "Batao, isme slip kya hai?",
@@ -1016,9 +645,42 @@
      ],
      "board": [
       {
+       "type": "fig",
+       "fig": "orgs",
+       "at": 0.05
+      },
+      {
+       "type": "show",
+       "ids": [
+        "firm"
+       ],
+       "at": 0.5
+      },
+      {
+       "type": "show",
+       "ids": [
+        "sch"
+       ],
+       "at": 0.62
+      },
+      {
+       "type": "show",
+       "ids": [
+        "hos"
+       ],
+       "at": 0.74
+      },
+      {
+       "type": "show",
+       "ids": [
+        "par"
+       ],
+       "at": 0.86
+      },
+      {
        "type": "heading",
-       "text": "A student's line",
-       "at": 1.2
+       "text": "A student wrote under (iii) All pervasive",
+       "at": 1.5
       },
       {
        "type": "write",
@@ -1026,30 +688,23 @@
        "color": "red",
        "id": "slip",
        "text": "Management means management of work, people and operations.",
-       "at": 2.45
+       "at": 1.65
       },
       {
        "type": "strike",
        "ref": "slip",
-       "at": "ans"
-      },
-      {
-       "type": "point",
-       "n": "(iii)",
-       "head": "Management is all pervasive",
-       "text": "The activities of management are common to all organisations, whether economic, social or political, big or small, in any country.",
        "at": "ans"
       }
      ],
      "ask": {
       "kind": "mcq",
       "device": "spot-the-slip",
-      "prompt": "He wrote: 'management of work, people and operations'. The slip?",
+      "prompt": "This line is under '(iii) All pervasive'. What is the slip?",
       "xp": 10,
       "options": [
        {
         "v": "multi",
-        "t": "It explains multi-dimensional",
+        "t": "It belongs to multi-dimensional",
         "ok": true,
         "say": [
          {
@@ -1058,127 +713,112 @@
           "en": "Very good!"
          },
          {
-          "hi": "Work, people aur operations to multi-dimensional ke teen dimensions hain.",
-          "dev": "वर्क, पीपल और ऑपरेशन्स तो मल्टी डाइमेंशनल के तीन डाइमेंशन्स हैं।",
-          "en": "Work, people and operations are the three dimensions of multi-dimensional."
-         },
-         {
-          "hi": "Sahi baat, galat heading ke neeche, zero marks.",
-          "dev": "सही बात, ग़लत हेडिंग के नीचे, ज़ीरो मार्क्स।",
-          "en": "A right idea under the wrong heading: zero marks."
-         },
-         {
-          "hi": "All pervasive ki sahi line ab board par hai, aur keyword yaad rakhna: common to all organisations.",
-          "dev": "ऑल परवेसिव की सही लाइन अब बोर्ड पर है, और कीवर्ड याद रखना, कॉमन टू ऑल ऑर्गनाइज़ेशन्स।",
-          "en": "The right line for all pervasive is now on the board; remember the keyword: common to all organisations."
+          "hi": "Work, people, operations multi-dimensional ke hain; galat heading ke neeche zero.",
+          "dev": "वर्क, पीपल, ऑपरेशन्स मल्टी डाइमेंशनल के हैं, ग़लत हेडिंग के नीचे ज़ीरो।",
+          "en": "Work, people and operations belong to multi-dimensional; under the wrong heading they earn zero."
          }
         ]
        },
        {
         "v": "group",
-        "t": "It explains group activity",
+        "t": "It belongs to group activity",
         "say": [
          {
-          "hi": "Slip hai, ye tumne sahi dekha, par group activity me logon ke ek saath kaam karne ki baat hoti hai.",
-          "dev": "स्लिप है, ये तुमने सही देखा, पर ग्रुप एक्टिविटी में लोगों के एक साथ काम करने की बात होती है।",
-          "en": "There is a slip, you saw that right, but group activity is about people working together."
+          "hi": "Slip hai, ye sahi dekha.",
+          "dev": "स्लिप है, ये सही देखा।",
+          "en": "There is a slip, you saw that right."
          },
          {
-          "hi": "Work, people aur operations kis characteristic ke hain, phir socho.",
-          "dev": "वर्क, पीपल और ऑपरेशन्स किस कैरेक्टरिस्टिक के हैं, फिर सोचो।",
-          "en": "Think again about which characteristic work, people and operations belong to."
+          "hi": "Par work, people, operations kis characteristic ke hain, phir socho.",
+          "dev": "पर वर्क, पीपल, ऑपरेशन्स किस कैरेक्टरिस्टिक के हैं, फिर सोचो।",
+          "en": "But see which characteristic work, people and operations belong to, and think again."
          }
         ]
        },
        {
         "v": "none",
-        "t": "No slip: it is NCERT's own line",
+        "t": "No slip: NCERT's line for (iii)",
         "say": [
          {
-          "hi": "Baat NCERT ki hi hai, par sahi baat galat heading ke neeche zero deti hai.",
-          "dev": "बात एन सी ई आर टी की ही है, पर सही बात ग़लत हेडिंग के नीचे ज़ीरो देती है।",
-          "en": "The idea is indeed NCERT's, but a right idea under the wrong heading earns zero."
+          "hi": "Line NCERT ki hi hai.",
+          "dev": "लाइन एन सी ई आर टी की ही है।",
+          "en": "The line is indeed NCERT's."
          },
          {
-          "hi": "Dekho ki ye line kis heading ki hai, phir socho.",
-          "dev": "देखो कि ये लाइन किस हेडिंग की है, फिर सोचो।",
-          "en": "See which heading this line belongs to, and think again."
+          "hi": "Par isme organisations kahan hain, phir socho.",
+          "dev": "पर इसमें ऑर्गनाइज़ेशन्स कहाँ हैं, फिर सोचो।",
+          "en": "But find the organisations in this line, and think again."
          }
         ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Ye teen cheezein kis characteristic ki list hain?",
+        "dev": "ये तीन चीज़ें किस कैरेक्टरिस्टिक की लिस्ट हैं?",
+        "en": "Which characteristic lists these three things?"
        }
       ]
      }
     },
     {
-     "id": "s10",
-     "title": "Which box?",
+     "id": "s08",
+     "title": "Every organisation, every country",
      "say": [
       {
-       "hi": "Pervasive matlab har taraf: school, hospital, party aur firm, chaaron ko management chahiye.",
-       "dev": "परवेसिव मतलब हर तरफ़, स्कूल, हॉस्पिटल, पार्टी और फ़र्म, चारों को मैनेजमेंट चाहिए।",
-       "en": "Pervasive means everywhere: a school, a hospital, a party and a firm all need management."
+       "hi": "Firm economic hai, school aur hospital social, party political: management chaaron ko chahiye.",
+       "dev": "फ़र्म इकोनॉमिक है, स्कूल और हॉस्पिटल सोशल, पार्टी पॉलिटिकल, मैनेजमेंट चारों को चाहिए।",
+       "en": "A firm is economic, a school and a hospital are social, a party is political: all four need management."
       },
       {
-       "hi": "Meera ki company to business hai, par uske bete ka school, ya paas ka hospital?",
-       "dev": "मीरा की कंपनी तो बिज़नेस है, पर उसके बेटे का स्कूल, या पास का हॉस्पिटल?",
-       "en": "Meera's company is a business, but what about her son's school, or the hospital nearby?"
-      },
-      {
-       "hi": "Aur point me teen words aate hain: economic, social ya political.",
-       "dev": "और पॉइंट में तीन वर्ड्स आते हैं, इकोनॉमिक, सोशल या पॉलिटिकल।",
-       "en": "And the point uses three words: economic, social or political."
-      },
-      {
-       "hi": "Firm economic hai, school aur hospital social, aur party political, par management chaaron ko chahiye.",
-       "dev": "फ़र्म इकोनॉमिक है, स्कूल और हॉस्पिटल सोशल, और पार्टी पॉलिटिकल, पर मैनेजमेंट चारों को चाहिए।",
-       "en": "The firm is economic, the school and the hospital social, and the party political, but all four need management."
-      },
-      {
-       "hi": "School business nahi hai, phir bhi use management chahiye, yahi all pervasive hai.",
-       "dev": "स्कूल बिज़नेस नहीं है, फिर भी उसे मैनेजमेंट चाहिए, यही ऑल परवेसिव है।",
-       "en": "A school is not a business, yet it needs management: that is all pervasive."
+       "hi": "India ho ya Japan, functions wahi paanch; sirf way differ karta hai.",
+       "dev": "इंडिया हो या जापान, फ़ंक्शन्स वही पाँच, सिर्फ़ वे डिफ़र करता है।",
+       "en": "In India or in Japan the functions are the same five, and only the way differs."
       }
      ],
      "board": [
       {
-       "type": "fig",
-       "fig": "orgs",
-       "at": 0.05
-      },
-      {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "A school, a hospital, a political party and a business firm all need management.",
-       "at": 0.3
-      },
-      {
        "type": "show",
        "ids": [
-        "sch"
+        "ce"
        ],
-       "at": 0.35
+       "at": 0.1
       },
       {
-       "type": "show",
-       "ids": [
-        "hos"
-       ],
-       "at": 0.47
-      },
-      {
-       "type": "show",
-       "ids": [
-        "par"
-       ],
-       "at": 0.62
-      },
-      {
-       "type": "show",
+       "type": "pulse",
        "ids": [
         "firm"
        ],
-       "at": 0.78
+       "at": 0.12
+      },
+      {
+       "type": "show",
+       "ids": [
+        "cs"
+       ],
+       "at": 0.4
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "sch",
+        "hos"
+       ],
+       "at": 0.42
+      },
+      {
+       "type": "show",
+       "ids": [
+        "cp"
+       ],
+       "at": 0.65
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "par"
+       ],
+       "at": 0.67
       },
       {
        "type": "pulse",
@@ -1188,173 +828,67 @@
         "par",
         "firm"
        ],
-       "at": 2.56
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "firm"
-       ],
-       "at": 3.02
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "sch",
-        "hos"
-       ],
-       "at": 3.19
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "par"
-       ],
-       "at": 3.5
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "sch"
-       ],
-       "at": 4.03
-      }
-     ]
-    },
-    {
-     "id": "s11",
-     "title": "India and Japan",
-     "say": [
-      {
-       "hi": "Last line ke liye socho: Meera India me hai, aur uski company ka ek manager Japan me.",
-       "dev": "लास्ट लाइन के लिए सोचो, मीरा इंडिया में है, और उसकी कंपनी का एक मैनेजर जापान में।",
-       "en": "For the last line, think: Meera is in India, and a manager of her company is in Japan."
-      },
-      {
-       "hi": "Japan me log alag hain, culture alag hai, rules alag hain.",
-       "dev": "जापान में लोग अलग हैं, कल्चर अलग है, रूल्स अलग हैं।",
-       "en": "In Japan the people are different, the culture is different, the rules are different."
-      },
-      {
-       "hi": "Dono ki management me kya same rahega, aur kya differ karega?",
-       "dev": "दोनों की मैनेजमेंट में क्या सेम रहेगा, और क्या डिफ़र करेगा?",
-       "en": "What will be the same in their management, and what will differ?"
-      }
-     ],
-     "board": [
-      {
-       "type": "pulse",
-       "ids": [
-        "firm"
-       ],
-       "at": 0.5
-      },
-      {
-       "type": "pulse",
-       "ids": [
-        "sch",
-        "hos",
-        "par",
-        "firm"
-       ],
-       "at": 1.4
+       "at": 0.9
       },
       {
        "type": "draw",
        "fig": "world",
-       "at": "ok:1.2"
+       "at": 1.15
+      }
+     ]
+    },
+    {
+     "id": "s09",
+     "title": "Write point (iii)",
+     "say": [
+      {
+       "hi": "Ab poora point likho: activities sabhi organisations me common, big ya small.",
+       "dev": "अब पूरा पॉइंट लिखो, एक्टिविटीज़ सभी ऑर्गनाइज़ेशन्स में कॉमन, बिग या स्मॉल।",
+       "en": "Now write the whole point: the activities are common to all organisations, big or small."
       },
       {
-       "type": "write",
-       "wrap": true,
-       "color": "blue",
-       "text": "The basic functions are the same everywhere;",
-       "at": "ok:2.2"
+       "hi": "Example me school, hospital, political party aur business firm likho.",
+       "dev": "एग्ज़ाम्पल में स्कूल, हॉस्पिटल, पॉलिटिकल पार्टी और बिज़नेस फ़र्म लिखो।",
+       "en": "As examples write a school, a hospital, a political party and a business firm."
       },
       {
-       "type": "write",
-       "wrap": true,
-       "indent": 1,
-       "color": "blue",
-       "text": "only the way they are carried out differs with culture and conditions.",
-       "mark": "2",
-       "at": "ok:2.55"
+       "hi": "Last line: basic functions same everywhere, sirf way differ karta hai.",
+       "dev": "लास्ट लाइन, बेसिक फ़ंक्शन्स सेम एवरीवेयर, सिर्फ़ वे डिफ़र करता है।",
+       "en": "The last line: the basic functions are the same everywhere, only the way differs."
       }
      ],
-     "ask": {
-      "kind": "mcq",
-      "device": "what-if",
-      "prompt": "India and Japan: what is the same, what differs?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "rev",
-        "t": "Functions differ; the way same",
-        "say": [
-         {
-          "hi": "Pehle functions ko dekho.",
-          "dev": "पहले फ़ंक्शन्स को देखो।",
-          "en": "Look at the functions first."
-         },
-         {
-          "hi": "Kya Japan ka manager planning ya controlling chhod deta hai, phir socho.",
-          "dev": "क्या जापान का मैनेजर प्लानिंग या कंट्रोलिंग छोड़ देता है, फिर सोचो।",
-          "en": "Ask yourself whether the manager in Japan skips planning or controlling, and think again."
-         }
-        ]
-       },
-       {
-        "v": "ok",
-        "t": "Functions same; the way differs",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Zabardast!",
-          "dev": "ज़बरदस्त!",
-          "en": "Superb!"
-         },
-         {
-          "hi": "Functions wahi paanch rehte hain, bas unhe karne ka way badalta hai.",
-          "dev": "फ़ंक्शन्स वही पाँच रहते हैं, बस उन्हें करने का वे बदलता है।",
-          "en": "The functions stay the same five; only the way of doing them changes."
-         },
-         {
-          "hi": "Dekho, wahi paanch dots, India me line me, Japan me circle me: way culture aur conditions ke saath badalta hai.",
-          "dev": "देखो, वही पाँच डॉट्स, इंडिया में लाइन में, जापान में सर्कल में, वे कल्चर और कंडीशन्स के साथ बदलता है।",
-          "en": "Look, the same five dots, in a line in India and in a circle in Japan: the way changes with culture and conditions."
-         },
-         {
-          "hi": "Teesre point ke bhi do marks, aur copy complete, chhe me se chhe.",
-          "dev": "तीसरे पॉइंट के भी दो मार्क्स, और कॉपी कंप्लीट, छह में से छह।",
-          "en": "Two marks for the third point too, and the copy is complete: six out of six."
-         }
-        ]
-       },
-       {
-        "v": "all",
-        "t": "Nothing differs: all is the same",
-        "say": [
-         {
-          "hi": "All pervasive ka matlab ye nahi ki har country me sab kuch identical hai.",
-          "dev": "ऑल परवेसिव का मतलब ये नहीं, कि हर कंट्री में सब कुछ आइडेंटिकल है।",
-          "en": "All pervasive does not mean that everything is identical in every country."
-         },
-         {
-          "hi": "Culture aur conditions alag hon to kya badlega, phir socho.",
-          "dev": "कल्चर और कंडीशन्स अलग हों तो क्या बदलेगा, फिर सोचो।",
-          "en": "Think again about what changes when culture and conditions are different."
-         }
-        ]
-       }
-      ]
-     }
+     "board": [
+      {
+       "type": "heading",
+       "text": "The exam answer",
+       "at": 0.1
+      },
+      {
+       "type": "point",
+       "n": "(iii)",
+       "head": "Management is all pervasive",
+       "mark": "2",
+       "text": "The activities of management are __common to all organisations__, whether economic, social or political, big or small, in any country. A school, a hospital, a political party and a business firm all need management. The basic functions are the same everywhere; only the way they are carried out differs with culture and conditions.",
+       "at": 0.2
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "sch",
+        "hos",
+        "par",
+        "firm"
+       ],
+       "at": 1.45
+      }
+     ]
     }
    ]
   }
  ],
  "remember": [
-  "Explain = heading, 2–3 sentences, an example",
-  "Continuous = functions simultaneously",
+  "Explain = heading, 2–3 lines, an example",
+  "Continuous = again and again, simultaneously",
   "All pervasive = every organisation"
  ],
  "words": [
@@ -1371,17 +905,12 @@
   [
    "staffing",
    "Finding and placing the right people in the jobs.",
-   "One of the five functions of management named in point (ii)."
+   "It is named in the bracket of point (ii)."
   ],
   [
    "directing",
    "Guiding and leading people while they work.",
-   "One of the five functions of management named in point (ii)."
-  ],
-  [
-   "controlling",
-   "Checking the actual work against the plan and correcting it.",
-   "One of the five functions of management named in point (ii)."
+   "It is named in the bracket of point (ii)."
   ],
   [
    "recruit",
@@ -1397,38 +926,24 @@
  "end": {
   "title": "Three characteristics, 6 marks",
   "card": "Spot all three in your own school.",
+  "answer": true,
   "say": [
    {
-    "hi": "To copy par teen headings, aur har ek ke neeche do teen lines aur ek example.",
-    "dev": "तो कॉपी पर तीन हेडिंग्स, और हर एक के नीचे दो तीन लाइन्स और एक एग्ज़ाम्पल।",
-    "en": "So the copy has three headings, and under each one two or three lines and an example."
+    "hi": "Yaad rakho: all pervasive me har organisation aati hai, work, people, operations nahi.",
+    "dev": "याद रखो, ऑल परवेसिव में हर ऑर्गनाइज़ेशन आती है, वर्क, पीपल, ऑपरेशन्स नहीं।",
+    "en": "Remember: all pervasive is about every organisation, not work, people and operations."
    },
    {
-    "hi": "Continuous me functions simultaneously chalte hain, aur all pervasive me har organisation aati hai, teen dimensions nahi.",
-    "dev": "कंटीन्यूअस में फ़ंक्शन्स साइमल्टेनियसली चलते हैं, और ऑल परवेसिव में हर ऑर्गनाइज़ेशन आती है, तीन डाइमेंशन्स नहीं।",
-    "en": "In continuous the functions run simultaneously, and all pervasive covers every organisation, not three dimensions."
-   },
-   {
-    "hi": "Kal apne school ko is nazar se dekhna: ek result jo paana hai, planning aur checking jo poore saal baar baar chalti hai, aur management, jabki wo business nahi hai.",
-    "dev": "कल अपने स्कूल को इस नज़र से देखना, एक रिज़ल्ट जो पाना है, प्लानिंग और चेकिंग जो पूरे साल बार बार चलती है, और मैनेजमेंट, जबकि वो बिज़नेस नहीं है।",
-    "en": "Tomorrow, look at your own school this way: a result it wants to reach, planning and checking that go on all year, and management, even though it isn't a business."
-   },
-   {
-    "hi": "Yaad rakhne ke liye Meera ko yaad karo: uska target, uska poora din, aur har organisation me management.",
-    "dev": "याद रखने के लिए मीरा को याद करो, उसका टारगेट, उसका पूरा दिन, और हर ऑर्गनाइज़ेशन में मैनेजमेंट।",
-    "en": "To remember, think of Meera: her target, her whole day, and management in every organisation."
-   },
-   {
-    "hi": "Teeno characteristics tumhe wahin mil jayengi.",
-    "dev": "तीनों कैरेक्टरिस्टिक्स तुम्हें वहीं मिल जाएँगी।",
-    "en": "You will find all three characteristics right there."
+    "hi": "Apne school me bhi teeno characteristics dhundhna.",
+    "dev": "अपने स्कूल में भी तीनों कैरेक्टरिस्टिक्स ढूँढना।",
+    "en": "Look for all three characteristics in your own school too."
    }
   ],
   "remember_at": [
-   0.6,
-   1.3,
-   1.8
+   0.2,
+   0.45,
+   0.7
   ],
-  "card_at": 3.3
+  "card_at": 1.4
  }
 }

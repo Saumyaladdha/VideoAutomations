@@ -33,367 +33,272 @@ Read the following hypothetical situation and answer the questions that follow.
    (C) Nil
    (D) ₹ 16,667
 
-**Hook on the question screen:** Tanvi ticked ₹ 50,000 and Rohan ₹ 60,000 for part (i). Who gets the mark? First, you run the firm's books!
+**Hook on the question screen:** The deed allows 10% interest on capital. The year's profit is ₹ 90,000. Four parts, one mark each: work out each answer before you look at the options.
 
 ## Intro (question screen)
 
-> **Is case ke part (i) me Tanvi ne pachaas hazaar tick kiya aur Rohan ne saath hazaar.**  
-> _In part (i) of this case Tanvi ticked ₹ 50,000 and Rohan ₹ 60,000._
-> **Par pehle tum khud is firm ke accountant bano, aur faisla karo.**  
-> _But first you become this firm's accountant and decide._
+> **Deed 10% interest on capital deti hai.**  
+> _The deed allows 10% interest on capital._
 
-## 1. You keep the books
+## 1. Due or allowed?
 
-### s01 · Abha and Babita's firm
+### s01 · Profit and capitals  (6 s)
 
-> **Ye hai Abha aur Babita ki clay toy firm, aur profit ye 2 is to 1 me share karti hain.**  
-> _This is Abha and Babita's clay toy firm, and they share profits 2 : 1._
-> **Abha ne paanch lakh capital lagaya, Babita ne das lakh, aur deed kehti hai capital par 10% interest milega.**  
-> _Abha put in ₹ 5,00,000 of capital, Babita ₹ 10,00,000, and the deed says capital earns 10% interest._
-> **Saal ke end me galle me profit hai sirf nabbe hazaar.**  
-> _At the year end the cash box holds a profit of only ₹ 90,000._
-
-**Board**
-
-- *sentence 0* — figure "firm"
-- *sentence 0.05* — question card
-- *sentence 0.25* — figure shows abha
-- *sentence 0.4* — figure shows babita
-- *sentence 0.75* — underline "ratio" in the question
-- *sentence 1.2* — figure shows capA
-- *sentence 1.25* — underline "capA" in the question
-- *sentence 1.4* — figure shows capB
-- *sentence 1.45* — underline "capB" in the question
-- *sentence 1.7* — figure shows deed
-- *sentence 1.85* — underline "rate" in the question
-- *sentence 2.3* — figure shows profit
-- *sentence 2.6* — highlight "profit" in the question
-
-### s02 · Whose claim?
-
-> **Abha kehti hai, profit me mera do-tihaai hissa hai, to interest bhi mujhe zyada.**  
-> _Abha says: I take two-thirds of the profit, so I get more interest too._
-> **Babita kehti hai, mera capital double hai, to interest mujhe zyada.**  
-> _Babita says: my capital is double, so I get more interest._
-> **Tum kiski baat maanoge?**  
-> _Whose claim do you accept?_
-
-**Board**
-
-- *sentence 0.2* — pulses abha
-- *sentence 0.4* — status line "Abha: "I take {2/3} of the profit!""
-- *sentence 1.2* — pulses babita, capB
-- *sentence 1.4* — status line "Babita: "My capital is double!""
-- *during the praise 1.3* — figure shows glowB
-- *during the praise 1.5* — status line "Interest goes by capital, not by the profit ratio"
-
-**Ask (mcq):** You keep the books: whose claim stands?
-
-- ❌ **Abha's: she takes {2/3} of the profit**
-  > **Abha ko profit me bada hissa milta hai, par interest kis cheez par milta hai?**  
-  > _Abha gets the bigger share of profit, but what does interest go on?_
-  > **Dono bars ko dekho, phir socho.**  
-  > _Look at the two bars and think again._
-
-- ✅ **Babita's: her capital is double**
-  > **Bilkul sahi!**  
-  > _Exactly right!_
-  > **Interest capital par milta hai, aur Babita ka capital double hai, to uska interest bhi double.**  
-  > _Interest goes on capital, and Babita's capital is double, so her interest is double too._
-
-- **Hint (if idle):**
-  > **Interest on capital kis cheez par lagta hai, bars me dekho.**  
-  > _See in the bars what interest on capital is worked on._
-
-
-## 2. Due or allowed?
-
-### s03 · Interest due
-
-> **Part (i): Abha ko interest on capital kitna allowed hoga?**  
-> _Part (i): how much interest on capital is allowed to Abha?_
-> **Pehle due dekho: Abha ka paanch lakh ka 10%, yaani pachaas hazaar.**  
-> _First see what is due: 10% of Abha's ₹ 5,00,000, that is ₹ 50,000._
-> **Aur Babita ka das lakh ka 10%, yaani ek lakh.**  
-> _And 10% of Babita's ₹ 10,00,000, that is ₹ 1,00,000._
+> **Is saal firm ka profit nabbe hazaar hai.**  
+> _This year the firm's profit is ₹ 90,000._
+> **Abha ka capital paanch lakh hai, Babita ka das lakh.**  
+> _Abha's capital is ₹ 5,00,000 and Babita's is ₹ 10,00,000._
 
 **Board**
 
 - *sentence 0* — heading "(i) Interest on capital allowed to Abha"
-- *sentence 0.1* — figure "due"
-- *sentence 0.2* — question card
-- *sentence 0.6* — highlight "q1" in the question
-- *sentence 1.2* — figure shows dueT
-- *sentence 1.55* — writes "Abha: ₹ 5,00,000 × 10% = ₹ 50,000"
-- *sentence 1.8* — figure shows dueA
-- *sentence 2.5* — writes "Babita: ₹ 10,00,000 × 10% = ₹ 1,00,000"
-- *sentence 2.75* — figure shows dueB
-
-### s04 · Due against profit
-
-> **Dono ka due milakar dedh lakh hai, aur galle me profit sirf nabbe hazaar.**  
-> _Together the dues come to ₹ 1,50,000, and the cash box holds only ₹ 90,000._
-> **Tum accountant ho: bar par interest kahan tak de sakte ho?**  
-> _You are the accountant: how far along the bar can you pay interest?_
-
-**Board**
-
+- *sentence 0* — figure "due"
+- *sentence 0.05* — question card
+- *sentence 0.35* — underline "profit" in the question
 - *sentence 0.6* — figure shows prof
-- *sentence 0.7* — writes "Total due ₹ 1,50,000, but the profit is only ₹ 90,000." (wraps)
-- *during the praise 1.1* — figure shows short
-- *during the praise 1.3* — figure shows limit
-- *during the praise 1.6* — writes "Interest on capital is an appropriation, so it cannot exceed the profit." (wraps)
-- *during the praise 2.5* — pulses dueA
+- *sentence 1.25* — underline "capA" in the question
+- *sentence 1.7* — underline "capB" in the question
 
-**Ask (pick):** Tap where the interest allowed must stop
+### s03 · Abha's interest on capital  (10 s)
 
-- ❌ **the end of the due bar**
-  > **Dedh lakh due zaroor hai, par interest kis cheez me se diya jaata hai?**  
-  > _₹ 1,50,000 is certainly due, but what is interest paid out of?_
-  > **Galle me kitna hai, phir socho.**  
-  > _See how much is in the cash box; think again._
-
-- ✅ **the end of the profit bar**
-  > **Zabardast!**  
-  > _Brilliant!_
-  > **Interest on capital ek appropriation hai, profit me se hi diya jaata hai, isliye profit se zyada ho hi nahi sakta.**  
-  > _Interest on capital is an appropriation, paid only out of profit, so it can never exceed the profit._
-  > **To Tanvi ka pachaas hazaar nahi chalega.**  
-  > _So Tanvi's ₹ 50,000 does not stand._
-
-- **Hint (if idle):**
-  > **Interest kis cheez me se diya jaata hai, us bar ka end dhoondho.**  
-  > _Find the end of the bar that interest is paid out of._
-
-
-### s05 · Which split?
-
-> **Rohan ne ye limit pakdi, aur nabbe hazaar ko 2 is to 1 me baant diya, ye upar wala bar.**  
-> _Rohan caught this limit and shared the ₹ 90,000 in 2 : 1: the upper bar._
-> **Neeche wala bar wahi nabbe hazaar 1 is to 2 me baantta hai.**  
-> _The lower bar shares the same ₹ 90,000 in 1 : 2._
-> **Accountant tum ho: kaunsa split sahi hai?**  
-> _You are the accountant: which split is right?_
+> **10% se interest due: pachaas hazaar aur ek lakh, total dedh lakh.**  
+> _At 10%, the interest due is ₹ 50,000 and ₹ 1,00,000: ₹ 1,50,000 in all._
+> **Part (i): Abha ko kitna interest on capital allowed hoga?**  
+> _Part (i): how much interest on capital is allowed to Abha?_
 
 **Board**
 
-- *sentence 0.75* — figure shows rohan
-- *sentence 1.5* — figure shows dues
-- *during the praise 1.1* — figure shows cross
-- *during the praise 1.4* — figure shows tick
-- *during the praise 1.7* — writes "Ratio of interest due = 1 : 2"
-- *during the praise 2.3* — writes "Abha = ₹ 90,000 × {1/3} = ₹ 30,000"
-- *during the praise 2.85* — writes "Answer: (D) ₹ 30,000"  **[1]**
+- *sentence 0.1* — underline "rate" in the question
+- *sentence 0.2* — writes "Interest due at 10%: Abha ₹ 50,000, Babita ₹ 1,00,000; total ₹ 1,50,000." (wraps)
+- *sentence 0.4* — figure shows dueA
+- *sentence 0.6* — figure shows dueB
+- *sentence 0.8* — figure shows dueT
+- *sentence 1.3* — highlight "q1" in the question
 
-**Ask (mcq):** Which split of the ₹ 90,000 is right?
+**Ask (mcq):** (i) Choose the interest on capital allowed to Abha
 
-_The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing ×½ XP)._
+- ❌ **₹ 50,000**
+  > **Ye Abha ka poora due hai; board par total due aur profit compare karo, phir socho.**  
+  > _That is Abha's full due; compare the total due with the profit on the board, then think again._
 
-- **Sure, but wrong:**
-  > **Itna pakka tha, par ek baar aur dekho.**  
-  > _You were so sure, but look once more._
+- ❌ **₹ 1,00,000**
+  > **Ye Babita ka due hai; question Abha ka allowed interest poochta hai, phir socho.**  
+  > _This is Babita's due; the question asks for the interest allowed to Abha, so think again._
 
-- ❌ **Rohan's 2 : 1 (upper bar)**
-  > **2 is to 1 kis cheez ka ratio hai, case me padho: sharing profits.**  
-  > _See in the case what 2 : 1 is the ratio for: sharing profits._
-  > **Yahan interest bant raha hai, aur dono ka due is ratio me nahi hai, phir socho.**  
-  > _Here interest is being divided, and the two dues are not in this ratio; think again._
+- ❌ **₹ 60,000**
+  > **2 is to 1 profit sharing ratio hai; interest due ka ratio dekho, phir socho.**  
+  > _2 : 1 is the profit sharing ratio; look at the ratio of interest due and think again._
 
-- ✅ **1 : 2 (lower bar)**
+- ✅ **₹ 30,000**
   > **Kya baat hai!**  
   > _Well done!_
-  > **Short profit interest due ke ratio me bantta hai, pachaas hazaar is to ek lakh, yaani 1 is to 2.**  
-  > _A short profit is divided in the ratio of interest due, ₹ 50,000 : ₹ 1,00,000, that is 1 : 2._
-  > **Abha ko nabbe hazaar ka one-third, tees hazaar: na Tanvi sahi, na Rohan, answer option D.**  
-  > _Abha gets one-third of ₹ 90,000, ₹ 30,000: neither Tanvi nor Rohan is right; the answer is option (D)._
+  > **Profit tak hi, aur wo bhi interest due ke ratio me.**  
+  > _Only up to the profit, and that in the ratio of interest due._
 
 - **Hint (if idle):**
-  > **Due wale bar me Abha aur Babita ka hissa dekho, kaunsa split usi shape ka hai?**  
-  > _Look at Abha's and Babita's pieces in the due bar: which split has the same shape?_
+  > **Abha aur Babita ka interest due kis ratio me hai?**  
+  > _In what ratio is the interest due to Abha and Babita?_
 
 
-## 3. Interest or share?
+### s04 · Why ₹ 30,000  (17 s)
 
-### s06 · The year-end order
+> **Interest on capital appropriation of profit hai: sirf profit me se allowed.**  
+> _Interest on capital is an appropriation of profit: it is allowed only out of profit._
+> **To poora nabbe hazaar interest me hi jaayega.**  
+> _So the whole ₹ 90,000 goes as interest._
+> **Due pachaas hazaar aur ek lakh hai: ratio 1 is to 2.**  
+> _The dues are ₹ 50,000 and ₹ 1,00,000: a ratio of 1 : 2._
+> **Abha ko nabbe hazaar ka one-third: tees hazaar.**  
+> _Abha gets one-third of ₹ 90,000: ₹ 30,000._
+> **Answer: option D, tees hazaar.**  
+> _Answer: option (D), ₹ 30,000._
 
-> **Part (ii): ab Babita ka share in profit.**  
-> _Part (ii): now Babita's share in profit._
-> **Saal ke end me pehle profit se interest on capital jaata hai, aur jo bachta hai wahi 2 is to 1 me share hota hai.**  
-> _At the year end, interest on capital comes out of the profit first, and only what is left is shared 2 : 1._
+**Board**
+
+- *sentence 0.1* — writes "Interest on capital is an appropriation of profit: it is allowed only out of profit." (wraps)
+- *sentence 0.75* — figure shows limit
+- *sentence 1.2* — writes "Profit ₹ 90,000 is less than the ₹ 1,50,000 due, so only ₹ 90,000 can be allowed." (wraps)
+- *sentence 1.5* — figure shows short
+- *sentence 2.1* — writes "It is divided in the ratio of interest due, 50,000 : 1,00,000 = 1 : 2." (wraps)
+- *sentence 3.45* — writes "Abha = ₹ 90,000 × {1/3} = ₹ 30,000"
+- *sentence 3.7* — figure shows split
+- *sentence 4.3* — writes "Answer: (D) ₹ 30,000"  **[1]**
+
+## 2. Interest or share?
+
+### s05 · Interest or share?  (7 s)
+
+> **Part (ii): ab Babita ka share in profit poocha hai.**  
+> _Part (ii) now asks for Babita's share in profit._
+> **Is saal ke nabbe hazaar me uska share in profit kitna hua?**  
+> _Out of this year's ₹ 90,000, what is her share in profit?_
 
 **Board**
 
 - *sentence 0* — heading "(ii) Babita's share in profit"
 - *sentence 0.1* — figure "flow"
 - *sentence 0.2* — question card
-- *sentence 0.7* — highlight "q2" in the question
-- *sentence 1.15* — figure shows box1
-- *sentence 1.45* — figure shows box2
-- *sentence 1.8* — figure shows box3
+- *sentence 0.6* — highlight "q2" in the question
+- *sentence 1.2* — figure shows pT
+- *during the praise 1.1* — figure shows iT
+- *during the praise 1.2* — writes "Interest on capital is allowed first: the entire ₹ 90,000 (Abha ₹ 30,000, Babita ₹ 60,000). Nothing is left to share." (wraps)
+- *during the praise 1.6* — figure shows nil
+- *during the praise 1.85* — writes "Answer: (C) Nil"  **[1]**
 
-### s07 · Babita's share
+**Ask (mcq):** (ii) Choose Babita's share in profit
 
-> **To Babita ka share in profit kitna?**  
-> _So what is Babita's share in profit?_
+- ❌ **₹ 60,000**
+  > **Saath hazaar Babita ka interest hai; question share in profit poochta hai, phir socho.**  
+  > _₹ 60,000 is Babita's interest; the question asks for her share in profit, so think again._
 
-**Board**
-
-- *sentence 0.5* — pulses box3
-- *during the praise 1.3* — figure shows intAmt
-- *during the praise 1.4* — writes "The entire ₹ 90,000 goes as interest on capital (Abha ₹ 30,000, Babita ₹ 60,000). Nothing is left to share." (wraps)
-- *during the praise 1.85* — figure shows leftNil
-- *during the praise 2.85* — writes "Answer: (C) Nil"  **[1]**
-
-**Ask (tiles):** What is Babita's share in profit?
-
-- ❌ **₹ 60,000**
-  > **Saath hazaar Babita ko mile zaroor, par kis naam se mile?**  
-  > _Babita did get ₹ 60,000, but under which name?_
-  > **Question uska share in profit pooch raha hai, interest nahi, phir socho.**  
-  > _The question asks for her share in profit, not her interest; think again._
+- ❌ **₹ 30,000**
+  > **Tumne nabbe hazaar direct share kar diya; pehle interest on capital jaata hai, phir socho.**  
+  > _You shared the ₹ 90,000 directly; interest on capital comes out first, so think again._
 
 - ✅ **Nil**
   > **Perfect!**  
   > _Perfect!_
-  > **Poora nabbe hazaar interest me chala gaya, share karne ko kuch bacha hi nahi.**  
-  > _The whole ₹ 90,000 went as interest; nothing is left to share._
-  > **Saath hazaar Babita ka interest hai, share of profit nahi, isliye answer option C, Nil.**  
-  > _The ₹ 60,000 is Babita's interest, not her share of profit, so the answer is option (C), Nil._
+  > **Poora nabbe hazaar interest me gaya: share karne ko kuch nahi bacha.**  
+  > _The whole ₹ 90,000 went as interest: nothing is left to share._
 
-- ❌ **₹ 30,000**
-  > **Tumne nabbe hazaar ko direct 2 is to 1 me share kar diya.**  
-  > _You shared the ₹ 90,000 straight away in 2 : 1._
-  > **Deed pehle interest on capital deti hai, uske baad kitna bacha, phir socho.**  
-  > _The deed gives interest on capital first; think again about how much is there after it._
+- ❌ **₹ 1,00,000**
+  > **Ek lakh Babita ka interest due hai; interest ke baad kya bacha, phir socho.**  
+  > _₹ 1,00,000 is the interest due to Babita; think again: what is left after the interest?_
 
 - **Hint (if idle):**
-  > **Flow me dekho: interest me kitna gaya, aur teesre box ke liye kitna bacha.**  
-  > _See in the flow how much went as interest, and how much is left for the third box._
+  > **Pehle interest on capital jaata hai: uske baad profit kitna bacha?**  
+  > _Interest on capital comes first: how much profit is left after it?_
 
 
-## 4. A bigger profit
+## 3. A bigger profit
 
-### s08 · Full interest now
+### s06 · A bigger profit  (9 s)
 
 > **Part (iii): maan lo profit do lakh chaalees hazaar hota.**  
 > _Part (iii): suppose the profit had been ₹ 2,40,000._
-> **Due wahi dedh lakh hai, aur profit usse zyada hai.**  
-> _The due is the same ₹ 1,50,000, and the profit is more._
-> **To poora interest allowed hoga.**  
-> _So the full interest is allowed._
+> **Tab interest on capital ke baad, remaining profit me Babita ka share kitna hota?**  
+> _Then, after interest on capital, what would Babita's share in the remaining profit be?_
 
 **Board**
 
-- *sentence 0* — heading "(iii) If the profit had been ₹ 2,40,000"
+- *sentence 0* — heading "(iii) If the profit had been ₹ 2,40,000"
 - *sentence 0.1* — figure "big"
 - *sentence 0.2* — question card
 - *sentence 0.6* — underline "p3" in the question
 - *sentence 0.75* — figure shows pT
-- *sentence 1.3* — figure shows iT
-- *sentence 2.2* — writes "Profit ₹ 2,40,000 is more than the full interest of ₹ 1,50,000, so full interest is allowed." (wraps)
-- *sentence 2.7* — figure shows rem
+- *sentence 1.5* — highlight "q3" in the question
+- *during the praise 1.1* — figure shows iT
+- *during the praise 1.2* — writes "Profit ₹ 2,40,000 is more than the full interest of ₹ 1,50,000, so full interest is allowed." (wraps)
+- *during the praise 1.6* — figure shows rem, remAmt
 
-### s09 · Babita's working
+**Ask (mcq):** (iii) Choose Babita's share in the remaining profit
 
-> **Question remaining profit pooch raha hai, yaani interest ke baad bacha profit.**  
-> _The question asks about the remaining profit, the profit left after interest._
-> **To Babita ka share kaunsi working se niklega?**  
-> _So which working gives Babita's share?_
+- ❌ **₹ 80,000**
+  > **Tumne poora profit share kar diya; pehle interest on capital nikalta hai, phir socho.**  
+  > _You shared the whole profit; interest on capital comes out first, so think again._
 
-**Board**
+- ✅ **₹ 30,000**
+  > **Wah!**  
+  > _Lovely!_
+  > **Ab poora interest allowed hai; remaining nabbe hazaar me Babita ka one-third.**  
+  > _Now the full interest is allowed; of the remaining ₹ 90,000, Babita gets one-third._
 
-- *sentence 0.3* — highlight "q3" in the question
-- *sentence 0.6* — pulses rem
-- *during the praise 1.2* — writes "Remaining = ₹ 2,40,000 − ₹ 1,50,000"
-- *during the praise 1.7* — writes "= ₹ 90,000" (indent 1)
-- *during the praise 1.75* — figure shows remAmt
-- *during the praise 2.3* — figure shows split
-- *during the praise 2.4* — writes "Babita = ₹ 90,000 × {1/3} = ₹ 30,000"
-- *during the praise 3.3* — writes "Answer: (B) ₹ 30,000"  **[1]**
+- ❌ **₹ 60,000**
+  > **Remaining nabbe hazaar sahi; 2 is to 1 me Babita ka share kaunsa, phir socho.**  
+  > _The remaining ₹ 90,000 is right, but think again: in 2 : 1, which share is Babita's?_
 
-**Ask (mcq):** Which working gives Babita's share?
-
-- ❌ **₹ 2,40,000 × {1/3}**
-  > **Tumne poora profit share kar diya.**  
-  > _You shared the whole profit._
-  > **Question me remaining profit likha hai, after interest on capital, phir socho.**  
-  > _The question says remaining profit, after interest on capital; think again._
-
-- ❌ **(₹ 2,40,000 − ₹ 1,50,000) × {2/3}**
-  > **Interest pehle minus kiya, wo theek hai.**  
-  > _You took the interest off first, and that is fine._
-  > **Par 2 is to 1 me 2 kiska hai, ratio Abha, Babita ke order me likha hai, phir socho.**  
-  > _But see whose the 2 is in 2 : 1: the ratio is written in the order Abha, Babita; think again._
-
-- ✅ **(₹ 2,40,000 − ₹ 1,50,000) × {1/3}**
-  > **Ye hui na baat!**  
-  > _That's the way!_
-  > **Pehle interest minus karo: do lakh chaalees hazaar minus dedh lakh, to nabbe hazaar bacha.**  
-  > _First take the interest off: ₹ 2,40,000 minus ₹ 1,50,000 leaves ₹ 90,000._
-  > **Ye 2 is to 1 me bantega, to Babita ko one-third, tees hazaar; part (i) ka one-third interest due ke ratio se tha.**  
-  > _This is shared 2 : 1, so Babita gets one-third, ₹ 30,000; the one-third in part (i) came from the ratio of interest due._
-  > **Answer hai option B.**  
-  > _The answer is option (B)._
+- ❌ **₹ 1,30,000**
+  > **Isme Babita ka interest bhi add hai; question sirf remaining profit poochta hai, phir socho.**  
+  > _This adds Babita's interest too; the question asks only about the remaining profit, so think again._
 
 - **Hint (if idle):**
-  > **Do steps hain: pehle kitna bacha, phir kiska fraction.**  
-  > _There are two steps: first what remains, then whose fraction._
+  > **Do steps: pehle interest ke baad remaining profit, phir Babita ka fraction.**  
+  > _Two steps: first the profit remaining after interest, then Babita's fraction._
 
 
-## 5. A year of loss
+### s07 · Babita's share  (10 s)
 
-### s10 · Loss year
-
-> **Last part: maan lo is saal firm ko tees hazaar ka loss hua.**  
-> _Last part: suppose the firm made a loss of ₹ 30,000 this year._
-> **Deed ab bhi 10% kehti hai.**  
-> _The deed still says 10%._
-> **To loss ke saal me kya sach hai, kya galat, jaldi batao?**  
-> _So in a loss year, quickly: what is true and what is false?_
+> **Do lakh chaalees hazaar minus dedh lakh: remaining nabbe hazaar.**  
+> _₹ 2,40,000 minus ₹ 1,50,000: ₹ 90,000 remains._
+> **2 is to 1 me Babita ka one-third: tees hazaar.**  
+> _In 2 : 1, Babita gets one-third: ₹ 30,000._
+> **Answer: option B, tees hazaar.**  
+> _Answer: option (B), ₹ 30,000._
 
 **Board**
 
-- *sentence 0* — heading "(iv) If the firm had a loss of ₹ 30,000"
-- *sentence 0.1* — figure "loss"
-- *sentence 0.2* — question card
-- *sentence 0.6* — figure shows box
-- *sentence 0.8* — underline "p4" in the question
-- *sentence 0.85* — figure shows lossL
-- *sentence 1.3* — figure shows deed
-- *sentence 2.25* — figure shows abha
-- *sentence 2.5* — figure shows arrow
-- *during the praise 1.4* — figure shows cross
-- *during the praise 1.5* — writes "Interest on capital comes only out of profits: none in a loss year, even if the deed provides for it." (wraps)
-- *during the praise 2.8* — figure shows nil
-- *during the praise 2.85* — writes "Answer: (C) Nil"  **[1]**
+- *sentence 0.1* — writes "Remaining = ₹ 2,40,000 − ₹ 1,50,000"
+- *sentence 0.8* — writes "= ₹ 90,000" (indent 1)
+- *sentence 1.2* — figure shows split
+- *sentence 1.5* — writes "Babita = ₹ 90,000 × {1/3} = ₹ 30,000"
+- *sentence 2.3* — writes "Answer: (B) ₹ 30,000"  **[1]**
 
-**Ask (lightning):** A loss year: true or false?
+## 4. A year of loss
 
-- False: The deed says 10%, so Abha gets ₹ 50,000.
-- True: Interest on capital is paid only out of profit.
-- False: Abha gets a smaller interest, as in part (i).
-- True: The ₹ 30,000 loss is shared 2 : 1.
-- **When done:**
-  > **Wah!**  
-  > _Wonderful!_
-  > **Interest on capital sirf profit me se milta hai; loss ke saal me bilkul nahi, chahe deed me likha ho.**  
-  > _Interest on capital is given only out of profit; in a year of loss none at all, even when the deed provides for it._
-  > **Tees hazaar ka loss bas 2 is to 1 me share hoga, answer option C, Nil.**  
-  > _The loss of ₹ 30,000 is simply shared 2 : 1; the answer is option (C), Nil._
+### s08 · A year of loss  (12 s)
 
+> **Last part: maan lo firm ko tees hazaar ka loss hua.**  
+> _The last part: suppose the firm made a loss of ₹ 30,000._
+> **Deed ab bhi 10% interest on capital deti hai.**  
+> _The deed still provides interest on capital at 10%._
+> **To is saal Abha ko kitna interest on capital allowed hoga?**  
+> _So how much interest on capital is allowed to Abha this year?_
+
+**Board**
+
+- *sentence 0* — heading "(iv) If the firm had a loss of ₹ 30,000"
+- *sentence 0.15* — question card
+- *sentence 0.6* — underline "p4" in the question
+- *sentence 1.35* — writes "Deed: interest on capital @ 10% p.a."
+
+**Ask (tiles):** (iv) Tap one tile: Abha's interest on capital
+
+- ❌ **₹ 50,000**
+  > **Ye deed ka poora 10% hai; ye interest kis me se milta hai, phir socho.**  
+  > _That is the deed's full 10%; think again about what this interest is paid out of._
+
+- ❌ **₹ 10,000**
+  > **Ye loss ko part (i) ki tarah baant diya; is saal profit kitna hai, phir socho.**  
+  > _You divided the loss as in part (i); look at this year's profit and think again._
+
+- ✅ **Nil**
+  > **Ekdum theek!**  
+  > _Spot on!_
+  > **Interest on capital sirf profit me se; loss me kuch nahi.**  
+  > _Interest on capital comes only out of profit; in a loss, none._
+
+- ❌ **₹ 16,667**
+  > **Ye due ka one-third hai; loss me interest kis me se doge, phir socho.**  
+  > _That is one-third of the due; think again about what it would come out of in a loss._
+
+- **Hint (if idle):**
+  > **Socho: interest on capital kis me se diya jaata hai?**  
+  > _Think: out of what is interest on capital paid?_
+
+
+### s09 · No profit, no interest  (10 s)
+
+> **Interest on capital appropriation of profit hai.**  
+> _Interest on capital is an appropriation of profit._
+> **Wo sirf profit me se allowed hai; loss me profit hai hi nahi.**  
+> _It is allowed only out of profits; in a loss there is no profit at all._
+> **To Abha ka interest: option C, Nil.**  
+> _So Abha's interest: option (C), Nil._
+
+**Board**
+
+- *sentence 1.15* — writes "Interest on capital is allowed only out of profits." (wraps)
+- *sentence 1.65* — writes "In a year of loss none is allowed, even if the deed provides for it." (wraps)
+- *sentence 2.15* — writes "Answer: (C) Nil"  **[1]**
 
 ## End
 
-> **To chaaron marks ab tumhari copy par hain.**  
-> _So all four marks are now on your copy._
-> **Yaad rakho: allowed interest kabhi profit se zyada nahi, short profit interest due ke ratio me bantta hai, aur profit sharing ratio interest ke baad bache profit ke liye hai.**  
-> _Remember: the interest allowed never exceeds the profit, a short profit is divided in the ratio of interest due, and the profit sharing ratio is for the profit left after interest._
-> **Aur loss ke saal me interest on capital bilkul nahi.**  
-> _And in a year of loss no interest on capital at all._
-> **Ab khud try karo: agar profit theek dedh lakh hota, to Abha ka interest aur Babita ka share in profit kya hota?**  
-> _Now try it yourself: if the profit were exactly ₹ 1,50,000, what would Abha's interest and Babita's share in profit be?_
+> **Yaad rakho: interest on capital appropriation hai, profit se zyada kabhi nahi.**  
+> _Remember: interest on capital is an appropriation, never more than the profit._
+> **Khud try karo: profit theek dedh lakh hota, to?**  
+> _Try it yourself: what if the profit were exactly ₹ 1,50,000?_
 
-**Remember:** Allowed interest can never exceed the profit · Short profit: use the ratio of interest due · Loss year: no interest on capital at all
+**Remember:** Interest on capital never exceeds the profit · Short profit: divide it in the ratio of interest due · A year of loss: no interest on capital
 
 ## Word cards
 
@@ -403,3 +308,5 @@ _The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing �
 - **Appropriation** — A division of the firm's profit among the partners: interest on capital, salary, commission, share of profit. _Interest on capital is an appropriation of this firm's profit._
 - **Profit sharing ratio** — The ratio in which the partners share profit and loss. _Here it is 2 : 1, with Abha first._
 - **Respectively** — In the same order as the names. _The capitals are listed in the same order as the partners' names._
+
+_Total voice: 3.5 minutes in 32 clips._

@@ -108,3 +108,10 @@ None. The copy is a verdict and two headed points; nothing is computed or drawn 
 7. **Speech:** "last word", "last line" (not "aakhri"); "prove" (not "sabit"); "yahin par marks kat-te hain" if the phrase is used; every wrong-answer line and the hint name the mistake without the answer, and each wrong-answer line ends "phir socho."; a praise word is its own sentence entry.
 8. **The length note** (the teachers' answer is 97 words against CBSE's 50 to 60): nothing is cut from the copy. Sir's sentence in s03, that the marks sit on the two reasons, is the only remark on it.
 9. **Timing:** 8 of the 9 timed board items are mid-sentence (the question card at 0 is the exception). A `point` is one block, so each is placed on the sentence in which Sir says its heading.
+
+## Rules version 2 (21 December 2026)
+
+- 2 marks: budget 120 s, exactly 2 asks: `tiles` (the first word: Yes / No / It was) and `two` (Meera or Kabir).
+- The `two` ask was rebuilt for the outsider test: Meera's two reasons are problems of the Soviet system before 1991 (shortages of consumer goods, rise of nationalism); Kabir's are results of Shock Therapy (the ruble fell, the old welfare system destroyed). The student must tell causes of the collapse from results of Shock Therapy.
+- After ask review 1: the first ask is now an `mcq`, "Which opening line fits this question?" (the verdict with its reason; the wrong lines are the aim written as a result, a true fact from before 1991, and a false GDP fact). Because only one of two asks may be choose-one, the second ask became an `examine`: Meera's four reasons, tick only the results of Shock Therapy (lines 1 and 3 are causes of the disintegration). Same knowledge as the Meera or Kabir ask the review passed. The long sentence of s05 is split; years are digits in `hi`.
+- After the final check: the verdict line carries `"answer": true` and is split at the comma, so the end Model answer starts with it; Meera is introduced ("A student, Meera, …"); the examine prompt says what both buttons mean; the nudge for option A says it was the plan and that the best way is judged by its result.

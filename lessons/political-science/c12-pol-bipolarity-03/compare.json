@@ -5,10 +5,7 @@
   "c12-pol-bipolarity-01",
   "c12-pol-bipolarity-02"
  ],
- "pattern": "T A:mcq A:catch T A:pick A:examine A:tiles A:mcq A:sort A:tiles",
+ "pattern": "T A:mcq T T A:tiles T T A:sort T",
  "errors": [],
- "warnings": [
-  "variety: s09: device \"predict-then-see\" does not usually suit a sort ask (suits mcq, pick, slider, estimate)",
-  "variety: pick asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches"
- ]
+ "warnings": []
 }

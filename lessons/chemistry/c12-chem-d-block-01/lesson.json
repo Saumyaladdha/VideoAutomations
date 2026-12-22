@@ -1,5 +1,6 @@
 {
  "id": "c12-chem-d-block-01",
+ "rules": 2,
  "class": 12,
  "subject": "Chemistry",
  "chapter": "The d- and f-Block Elements",
@@ -12,11 +13,11 @@
   "label": "Competency-based question · teachers' bank"
  },
  "style": {
-  "hook": "predict",
-  "opening": "predict-first",
+  "hook": "trap",
+  "opening": "read-and-mark",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
-  "ending": "what-if-challenge"
+  "ending": "recap-trap"
  },
  "question": {
   "text": "While doing qualitative analysis in the chemistry lab, Abhishek added [[yel|yellow coloured potassium chromate solution]] into a test tube. He was surprised to see the colour of the solution [[org|changing immediately to orange]]. He realised that the test tube was [[dirty|not clean and contained a few drops of some liquid]]. Which of the following substances is [[ask|most likely to be present in the test tube]] before adding potassium chromate solution ?",
@@ -29,66 +30,55 @@
  },
  "hook": {
   "title": "Class 12 · The d- and f-Block Elements · 1 mark",
-  "text": "A lab mystery: yellow went in, orange came out. Guess the hidden liquid first, then prove it!"
+  "text": "Yellow went in, orange came out. The colour tells you which liquid was in the tube."
  },
  "intro": [
   {
-   "hi": "Ek mark ka lab mystery hai.",
-   "dev": "एक मार्क का लैब मिस्ट्री है।",
-   "en": "A one-mark lab mystery."
-  },
-  {
-   "hi": "Pehle guess, phir proof.",
-   "dev": "पहले गेस, फिर प्रूफ़।",
-   "en": "Guess first, then the proof."
+   "hi": "Ek mark ka question: yahan colour hi clue hai.",
+   "dev": "एक मार्क का क्वेश्चन, यहाँ कलर ही क्लू है।",
+   "en": "A one-mark question: here the colour is the clue."
   }
  ],
  "figures": {
-  "lab": "<svg viewBox=\"0 0 400 176\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"In the chemistry lab, Abhishek pours yellow potassium chromate solution from a bottle into a test tube in a rack; the tube has a few drops of a liquid at the bottom\"><defs><clipPath id=\"c12chemdblock01-lab-in\"><path d=\"M156 56V132A16 16 0 0 0 188 132V56Z\"/></clipPath><clipPath id=\"c12chemdblock01-lab-bot\"><path d=\"M244.7 41.8Q248.6 41 247.8 37.1L243.2 15.6Q242.4 11.7 238.5 12.5L213 17.9C208.1 18.9 210.7 28.6 206.8 29.4L200.4 30.8L202.5 40.6L208.9 39.2C212.8 38.4 214.4 48.3 219.3 47.2Z\"/></clipPath><clipPath id=\"c12chemdblock01-lab-pan\"><rect x=\"3\" y=\"3\" width=\"394\" height=\"170\" rx=\"12\"/></clipPath><linearGradient id=\"c12chemdblock01-lab-wall\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EEF6FB\"/><stop offset=\"1\" stop-color=\"#DDECF5\"/></linearGradient><linearGradient id=\"c12chemdblock01-lab-wood\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E4BC88\"/><stop offset=\"1\" stop-color=\"#CFA06A\"/></linearGradient><linearGradient id=\"c12chemdblock01-lab-rack\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EBC996\"/><stop offset=\"1\" stop-color=\"#D9AE78\"/></linearGradient><linearGradient id=\"c12chemdblock01-lab-coat\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#E6ECF4\"/><stop offset=\".42\" stop-color=\"#FFFFFF\"/><stop offset=\"1\" stop-color=\"#E9EEF5\"/></linearGradient><linearGradient id=\"c12chemdblock01-lab-yel\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F2C200\"/><stop offset=\".42\" stop-color=\"#FFE44D\"/><stop offset=\"1\" stop-color=\"#EFBB00\"/></linearGradient><linearGradient id=\"c12chemdblock01-lab-org\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#E46C00\"/><stop offset=\".42\" stop-color=\"#FF9A33\"/><stop offset=\"1\" stop-color=\"#DC6500\"/></linearGradient></defs><g data-p=\"room\" data-on><rect x=\"3\" y=\"3\" width=\"394\" height=\"170\" rx=\"12\" fill=\"url(#c12chemdblock01-lab-wall)\"/><path d=\"M29 3V154M55 3V154M81 3V154M107 3V154M133 3V154M159 3V154M185 3V154M211 3V154M237 3V154M263 3V154M289 3V154M315 3V154M341 3V154M367 3V154M393 3V154M3 29H397M3 55H397M3 81H397M3 107H397M3 133H397\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.2\" opacity=\".7\"/><rect x=\"15\" y=\"41\" width=\"94\" height=\"43\" rx=\"3\" fill=\"#fff\" stroke=\"#C5D3E2\" stroke-width=\"1.2\"/><circle cx=\"62\" cy=\"41\" r=\"2.2\" fill=\"#C8384E\"/><rect x=\"18\" y=\"46\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"101.3\" y=\"46\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"18\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"22.9\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"76.8\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"81.7\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"86.6\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"91.5\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"96.4\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"101.3\" y=\"50.9\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"18\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"22.9\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"76.8\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"81.7\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"86.6\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"91.5\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"96.4\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"101.3\" y=\"55.8\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"18\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"22.9\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"27.8\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"32.7\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"37.6\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"42.5\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"47.4\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"52.3\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"57.2\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"62.1\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"67\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"71.9\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"76.8\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"81.7\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"86.6\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"91.5\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"96.4\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"101.3\" y=\"60.7\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"18\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"22.9\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"27.8\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"32.7\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"37.6\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"42.5\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"47.4\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"52.3\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"57.2\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"62.1\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"67\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"71.9\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"76.8\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"81.7\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"86.6\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"91.5\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"96.4\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"101.3\" y=\"65.6\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"18\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"22.9\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"27.8\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"32.7\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"37.6\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"42.5\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"47.4\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"52.3\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"57.2\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"62.1\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"67\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"71.9\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"76.8\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"81.7\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"86.6\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"91.5\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"96.4\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"101.3\" y=\"70.5\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"18\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"22.9\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F5C6E0\"/><rect x=\"27.8\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"32.7\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"37.6\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"42.5\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"47.4\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"52.3\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"57.2\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"62.1\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"67\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"71.9\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#F8DC8E\"/><rect x=\"76.8\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"81.7\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"86.6\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"91.5\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"96.4\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"101.3\" y=\"75.4\" width=\"4.1\" height=\"4.1\" rx=\".8\" fill=\"#BFE5CF\"/><rect x=\"356\" y=\"70\" width=\"36\" height=\"4\" rx=\"1.5\" fill=\"#D9B387\"/><path d=\"M360 74v7M388 74v7\" stroke=\"#C9A377\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"55\" width=\"8\" height=\"15\" rx=\"2\" fill=\"#D7B08A\"/><rect x=\"362\" y=\"51\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#D7B08A\"/><rect x=\"361.4\" y=\"49\" width=\"5.2\" height=\"2.6\" rx=\"1\" fill=\"#8FA0B8\"/><rect x=\"360\" y=\"60.7\" width=\"8\" height=\"5\" fill=\"#fff\" opacity=\".8\"/><rect x=\"371\" y=\"52\" width=\"8\" height=\"18\" rx=\"2\" fill=\"#A9D8C0\"/><rect x=\"373\" y=\"48\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#A9D8C0\"/><rect x=\"372.4\" y=\"46\" width=\"5.2\" height=\"2.6\" rx=\"1\" fill=\"#8FA0B8\"/><rect x=\"371\" y=\"58.8\" width=\"8\" height=\"5\" fill=\"#fff\" opacity=\".8\"/><rect x=\"382\" y=\"57\" width=\"8\" height=\"13\" rx=\"2\" fill=\"#B5CFEA\"/><rect x=\"384\" y=\"53\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#B5CFEA\"/><rect x=\"383.4\" y=\"51\" width=\"5.2\" height=\"2.6\" rx=\"1\" fill=\"#8FA0B8\"/><rect x=\"382\" y=\"61.9\" width=\"8\" height=\"5\" fill=\"#fff\" opacity=\".8\"/></g><g data-p=\"abhi\" class=\"dep\"><g transform=\"translate(0 0) scale(1 1)\"><rect x=\"311.6\" y=\"77\" width=\"8.8\" height=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M279 158C279 110 281 93 303 87L316 102L329 87C351 93 353 110 353 158Z\" fill=\"url(#c12chemdblock01-lab-coat)\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M303 87H329L316 102Z\" fill=\"#7DABD2\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M303 87L296 100L316 121L316 102Z\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M329 87L336 100L316 121L316 102Z\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M316 121V158\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"320.5\" cy=\"131\" r=\"1.7\" fill=\"#C8D0DC\" stroke=\"#1B2A4E\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"320.5\" cy=\"144\" r=\"1.7\" fill=\"#C8D0DC\" stroke=\"#1B2A4E\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M336 114V124\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"121\" width=\"13\" height=\"11\" rx=\"1.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"316\" cy=\"64\" r=\"17\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M298.3,65.21C295.4,51.86 305.1,42.87 317.2,43.36C328.1,43.6 335.4,51.86 333.7,62.18C330,56.71 324.5,52.34 318.4,52.1C312.4,52.46 306.3,54.29 303.1,59.14C301.4,61.57 300.2,65.82 298.3,65.21Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"303.1\" cy=\"71.29\" r=\"3.28\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"323.5\" cy=\"71.29\" r=\"3.28\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"307.5\" cy=\"65.94\" r=\"2.12\" fill=\"#1B2A4E\"/><circle cx=\"319.2\" cy=\"65.94\" r=\"2.12\" fill=\"#1B2A4E\"/><path d=\"M308.7,71.77Q313.3,76.14 317.9,71.77\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g data-p=\"wow\"><ellipse cx=\"313.3\" cy=\"73.7\" rx=\"6.2\" ry=\"4.2\" fill=\"#EDBE94\"/><ellipse cx=\"313.3\" cy=\"74.1\" rx=\"2.5\" ry=\"3.3\" fill=\"#8E3044\" stroke=\"#1B2A4E\" stroke-width=\"1.4\"/><path d=\"M304.8 59.9Q307.5 57.2 309.9 59.5M316.7 59.5Q319.2 57.2 321.8 59.9\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text class=\"lb t2\" x=\"341\" y=\"61\" style=\"font-size:26px\">!</text></g><g data-p=\"room\" data-on><g clip-path=\"url(#c12chemdblock01-lab-pan)\"><rect x=\"3\" y=\"154\" width=\"394\" height=\"6\" fill=\"#F4DDB8\"/><rect x=\"3\" y=\"160\" width=\"394\" height=\"13\" fill=\"url(#c12chemdblock01-lab-wood)\"/><path d=\"M22 165h46M96 168h30M150 164h64M246 168h40M308 165h52M3 160H397\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".75\"/><path d=\"M3 154H397\" stroke=\"#B98755\" stroke-width=\"1.4\"/></g><ellipse cx=\"194\" cy=\"157.6\" rx=\"63\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".16\"/><rect x=\"139\" y=\"97\" width=\"6\" height=\"49.5\" fill=\"#E6C08C\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"243\" y=\"97\" width=\"6\" height=\"49.5\" fill=\"#E6C08C\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M141 144.5H247L252 150.0H136Z\" fill=\"#F6E2BF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"136\" y=\"150.0\" width=\"116\" height=\"7\" rx=\"1.5\" fill=\"url(#c12chemdblock01-lab-rack)\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M141 88.0H247L252 93.0H136Z\" fill=\"#F6E2BF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><ellipse cx=\"172\" cy=\"90.5\" rx=\"17.5\" ry=\"1.7\" fill=\"#8E6A42\"/><ellipse cx=\"172\" cy=\"147.2\" rx=\"11\" ry=\"1.6\" fill=\"#D2AB79\"/><ellipse cx=\"216\" cy=\"90.5\" rx=\"17.5\" ry=\"1.7\" fill=\"#8E6A42\"/><ellipse cx=\"216\" cy=\"147.2\" rx=\"11\" ry=\"1.6\" fill=\"#D2AB79\"/></g><path data-p=\"tube\" d=\"M156 56V132A16 16 0 0 0 188 132V56Z\" fill=\"#fff\" opacity=\".55\"/><g clip-path=\"url(#c12chemdblock01-lab-in)\"><g data-p=\"st1\" class=\"lq\"><rect x=\"156\" y=\"104\" width=\"32\" height=\"44\" fill=\"url(#c12chemdblock01-lab-yel)\"/><ellipse cx=\"172\" cy=\"104.4\" rx=\"15\" ry=\"2.4\" fill=\"#FFF2A8\"/></g><g data-p=\"st2\" style=\"animation:none\"><rect x=\"156\" y=\"104.6\" width=\"32\" height=\"43.4\" fill=\"url(#c12chemdblock01-lab-yel)\"/></g><g data-p=\"st2\" class=\"fd\"><rect x=\"156\" y=\"104\" width=\"32\" height=\"44\" fill=\"url(#c12chemdblock01-lab-org)\"/><ellipse cx=\"172\" cy=\"104.4\" rx=\"15\" ry=\"2.4\" fill=\"#FFC27A\"/></g></g><path data-p=\"pour\" class=\"dr\" pathLength=\"1\" d=\"M200.4 37.6C193 38.4 179.5 44 177.5 62L177 110\" fill=\"none\" stroke=\"#D9A400\" stroke-width=\"5.2\" stroke-linecap=\"round\"/><path data-p=\"pour\" class=\"dr\" pathLength=\"1\" d=\"M200.4 37.6C193 38.4 179.5 44 177.5 62L177 110\" fill=\"none\" stroke=\"#FFD60A\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><g data-p=\"tube\"><path d=\"M161 68V130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".8\"/><path d=\"M184 72V124\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".14\"/><path class=\"ln\" style=\"stroke-width:2.3\" d=\"M153 56Q156 56.5 156 62V132A16 16 0 0 0 188 132V62Q188 56.5 191 56\" fill=\"none\"/><ellipse cx=\"172\" cy=\"56\" rx=\"18.7\" ry=\"2.5\" fill=\"#fff\" fill-opacity=\".45\" stroke=\"#1B2A4E\" stroke-width=\"1.5\"/></g><g data-p=\"room\" data-on><rect x=\"136\" y=\"93.0\" width=\"116\" height=\"5\" rx=\"1.5\" fill=\"url(#c12chemdblock01-lab-rack)\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M148 95.5h30M202 96.1h34\" stroke=\"#B98755\" stroke-width=\"1\" stroke-linecap=\"round\" opacity=\".7\"/></g><g data-p=\"drops\"><path class=\"ln thin s1 f1\" style=\"fill-opacity:.8;stroke-width:1.3\" d=\"M165.5 133.1C166.7 135.7 168.6 136.7 168.6 139.5A3.1 3.1 0 0 1 162.4 139.5C162.4 136.7 164.3 135.7 165.5 133.1Z\"/><circle cx=\"164.5\" cy=\"138.9\" r=\".9\" fill=\"#fff\"/><path class=\"ln thin s1 f1\" style=\"fill-opacity:.8;stroke-width:1.3\" d=\"M172.5 136.6C173.7 139.2 175.6 140.2 175.6 143A3.1 3.1 0 0 1 169.4 143C169.4 140.2 171.3 139.2 172.5 136.6Z\"/><circle cx=\"171.5\" cy=\"142.4\" r=\".9\" fill=\"#fff\"/><path class=\"ln thin s1 f1\" style=\"fill-opacity:.8;stroke-width:1.3\" d=\"M179 132.6C180.2 135.2 182.1 136.2 182.1 139A3.1 3.1 0 0 1 175.9 139C175.9 136.2 177.8 135.2 179 132.6Z\"/><circle cx=\"178\" cy=\"138.4\" r=\".9\" fill=\"#fff\"/><path class=\"ln thin s1\" style=\"stroke-width:1.3\" d=\"M133 142L160.4 139\"/><text class=\"lb sm t1\" x=\"103\" y=\"147\" text-anchor=\"end\">a few drops :</text></g><text data-p=\"q\" class=\"lb r\" x=\"109\" y=\"147\">?</text><text data-p=\"hplus\" class=\"lb t1\" x=\"109\" y=\"147\">H<tspan dy=\"-7\" style=\"font-size:15px\">+</tspan></text><g data-p=\"bottle\"><path d=\"M292 100Q268 100 247 60\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"16.4\" stroke-linecap=\"round\"/><path d=\"M292 100Q268 100 247 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M286 101.5Q270 102.5 253.5 69\" fill=\"none\" stroke=\"#DCE4EE\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"240.5\" cy=\"46.3\" r=\"7.6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.8\"/><path d=\"M244.7 41.8Q248.6 41 247.8 37.1L243.2 15.6Q242.4 11.7 238.5 12.5L213 17.9C208.1 18.9 210.7 28.6 206.8 29.4L200.4 30.8L202.5 40.6L208.9 39.2C212.8 38.4 214.4 48.3 219.3 47.2Z\" fill=\"#EEF7FC\" opacity=\".92\"/><rect clip-path=\"url(#c12chemdblock01-lab-bot)\" x=\"198.6\" y=\"35.5\" width=\"50\" height=\"12.8\" fill=\"#FFD60A\"/><path clip-path=\"url(#c12chemdblock01-lab-bot)\" d=\"M198.6 35.5H248.6\" stroke=\"#FFF2A8\" stroke-width=\"1.6\"/><path d=\"M232 44.5L225.7 15.2L238 12.6L244.2 41.9Z\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M231.4 26.3L229.7 18.4M234.5 25.6L233.2 19.7M237.6 24.9L236 17.1\" fill=\"none\" stroke=\"#9AA6B8\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M244.7 41.8Q248.6 41 247.8 37.1L243.2 15.6Q242.4 11.7 238.5 12.5L213 17.9C208.1 18.9 210.7 28.6 206.8 29.4L200.4 30.8L202.5 40.6L208.9 39.2C212.8 38.4 214.4 48.3 219.3 47.2Z\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M201.4 42.4L198.6 29.6L201.3 29.1L204 41.8Z\" fill=\"#EEF7FC\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M214.8 21.6L223.1 19.8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" opacity=\".9\"/><path d=\"M236 46.2L232.3 28.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.6\" stroke-linecap=\"round\"/><path d=\"M236 46.2L232.3 28.6\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M240.3 45.3L236.6 27.7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.6\" stroke-linecap=\"round\"/><path d=\"M240.3 45.3L236.6 27.7\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M244.6 44.4L240.9 26.8\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.6\" stroke-linecap=\"round\"/><path d=\"M244.6 44.4L240.9 26.8\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><path d=\"M237 10.3L231.9 15.4\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M237 10.3L231.9 15.4\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"4\" stroke-linecap=\"round\"/><text class=\"lb t7\" x=\"199\" y=\"75\">K<tspan dy=\"5\" style=\"font-size:15px\">2</tspan><tspan dy=\"-5\">CrO</tspan><tspan dy=\"5\" style=\"font-size:15px\">4</tspan></text></g><text data-p=\"name\" class=\"lb\" x=\"14\" y=\"28\">Abhishek's test tube</text><text data-p=\"st1\" class=\"lb t7\" x=\"130\" y=\"106\" text-anchor=\"end\">yellow</text><text data-p=\"ion1\" class=\"lb t7\" x=\"130\" y=\"128\" text-anchor=\"end\">CrO<tspan dy=\"5\" style=\"font-size:15px\">4</tspan><tspan dy=\"-12\" style=\"font-size:15px\">2−</tspan></text><text data-p=\"st2\" class=\"lb t2\" x=\"130\" y=\"106\" text-anchor=\"end\">orange</text><text data-p=\"ion2\" class=\"lb t2\" x=\"130\" y=\"128\" text-anchor=\"end\">Cr<tspan dy=\"5\" style=\"font-size:15px\">2</tspan><tspan dy=\"-5\">O</tspan><tspan dy=\"5\" style=\"font-size:15px\">7</tspan><tspan dy=\"-12\" style=\"font-size:15px\">2−</tspan></text></svg>",
-  "shelf": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four glass reagent bottles on a wooden lab shelf: A sodium hydrogen carbonate, B methyl orange, C sodium hydroxide, D hydrochloric acid\"><defs><clipPath id=\"c12chemdblock01-shelf-g1\"><path d=\"M29 106Q29 110 33 110H71Q75 110 75 106V70C75 61 60 62 60 56V52H44V56C44 62 29 61 29 70Z\"/></clipPath><clipPath id=\"c12chemdblock01-shelf-g2\"><path d=\"M127 106Q127 110 131 110H169Q173 110 173 106V70C173 61 158 62 158 56V52H142V56C142 62 127 61 127 70Z\"/></clipPath><clipPath id=\"c12chemdblock01-shelf-g3\"><path d=\"M227 106Q227 110 231 110H269Q273 110 273 106V70C273 61 258 62 258 56V52H242V56C242 62 227 61 227 70Z\"/></clipPath><clipPath id=\"c12chemdblock01-shelf-g4\"><path d=\"M325 106Q325 110 329 110H367Q371 110 371 106V70C371 61 356 62 356 56V52H340V56C340 62 325 61 325 70Z\"/></clipPath><linearGradient id=\"c12chemdblock01-shelf-wall\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EEF6FB\"/><stop offset=\"1\" stop-color=\"#DDECF5\"/></linearGradient><linearGradient id=\"c12chemdblock01-shelf-wood\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EBC996\"/><stop offset=\"1\" stop-color=\"#D3A56F\"/></linearGradient><linearGradient id=\"c12chemdblock01-shelf-shade\" x1=\"0\" x2=\"0\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1B2A4E\" stop-opacity=\"0.16\"/><stop offset=\"1\" stop-color=\"#1B2A4E\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"c12chemdblock01-shelf-clear\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#B3D7EE\"/><stop offset=\".4\" stop-color=\"#D6ECF9\"/><stop offset=\"1\" stop-color=\"#ABD1EA\"/></linearGradient><linearGradient id=\"c12chemdblock01-shelf-mo\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#DB4F08\"/><stop offset=\".4\" stop-color=\"#F57A2C\"/><stop offset=\"1\" stop-color=\"#D34A06\"/></linearGradient></defs><g data-p=\"shelf\" data-on><rect x=\"3\" y=\"3\" width=\"394\" height=\"166\" rx=\"12\" fill=\"url(#c12chemdblock01-shelf-wall)\"/><path d=\"M29 3V169M55 3V169M81 3V169M107 3V169M133 3V169M159 3V169M185 3V169M211 3V169M237 3V169M263 3V169M289 3V169M315 3V169M341 3V169M367 3V169M393 3V169M3 29H397M3 55H397M3 81H397M3 107H397M3 133H397M3 159H397\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.2\" opacity=\".7\"/><path d=\"M95 119H109L98 137Q95 140 95 135Z\" fill=\"#C8D0DC\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M98.4 123H102.6L98.4 130Z\" fill=\"#EEF6FB\"/><path d=\"M293 119H307L296 137Q293 140 293 135Z\" fill=\"#C8D0DC\" stroke=\"#1B2A4E\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M296.4 123H300.6L296.4 130Z\" fill=\"#EEF6FB\"/><rect x=\"12\" y=\"120\" width=\"376\" height=\"6\" fill=\"url(#c12chemdblock01-shelf-shade)\"/><path d=\"M14 106.0H386L392 112.0H8Z\" fill=\"#F6E2BF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"112.0\" width=\"384\" height=\"8\" rx=\"1.5\" fill=\"url(#c12chemdblock01-shelf-wood)\" stroke=\"#1B2A4E\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M26 115h52M120 117h34M196 115.4h60M292 117h30M342 115h34\" fill=\"none\" stroke=\"#B98755\" stroke-width=\"1.1\" stroke-linecap=\"round\" opacity=\".7\"/></g><g data-p=\"b1\"><ellipse cx=\"52\" cy=\"110.6\" rx=\"26\" ry=\"2.4\" fill=\"#1B2A4E\" opacity=\".16\"/><g class=\"dep\"><path d=\"M29 106Q29 110 33 110H71Q75 110 75 106V70C75 61 60 62 60 56V52H44V56C44 62 29 61 29 70Z\" fill=\"#F8FCFF\"/><g clip-path=\"url(#c12chemdblock01-shelf-g1)\"><rect x=\"29\" y=\"76\" width=\"46\" height=\"34\" fill=\"url(#c12chemdblock01-shelf-clear)\"/><ellipse cx=\"52\" cy=\"76.3\" rx=\"22\" ry=\"2.6\" fill=\"#F2FAFF\"/></g><path d=\"M29 106Q29 110 33 110H71Q75 110 75 106V70C75 61 60 62 60 56V52H44V56C44 62 29 61 29 70Z\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linejoin=\"round\"/><rect x=\"42\" y=\"51\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#F8FCFF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path class=\"ln s5\" style=\"stroke-width:2.2;fill:#B299D1\" d=\"M41 51V46Q41 42 45 42H59Q63 42 63 46V51Z\"/><path d=\"M45.5 45.4H51\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".75\"/><path d=\"M34 73V102\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M70.5 76V100\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".13\"/><rect x=\"38\" y=\"81\" width=\"28\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.3\"/><path class=\"s5\" d=\"M42 85H62\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><text class=\"lb t5\" x=\"52\" y=\"102\" text-anchor=\"middle\">A</text><text class=\"lb t5\" x=\"52\" y=\"138\" text-anchor=\"middle\">NaHCO<tspan dy=\"5\" style=\"font-size:15px\">3</tspan></text></g><g data-p=\"b2\"><ellipse cx=\"150\" cy=\"110.6\" rx=\"26\" ry=\"2.4\" fill=\"#1B2A4E\" opacity=\".16\"/><g class=\"dep\"><path d=\"M127 106Q127 110 131 110H169Q173 110 173 106V70C173 61 158 62 158 56V52H142V56C142 62 127 61 127 70Z\" fill=\"#F8FCFF\"/><g clip-path=\"url(#c12chemdblock01-shelf-g2)\"><rect x=\"127\" y=\"76\" width=\"46\" height=\"34\" fill=\"url(#c12chemdblock01-shelf-mo)\"/><ellipse cx=\"150\" cy=\"76.3\" rx=\"22\" ry=\"2.6\" fill=\"#FFB27A\"/></g><path d=\"M127 106Q127 110 131 110H169Q173 110 173 106V70C173 61 158 62 158 56V52H142V56C142 62 127 61 127 70Z\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"51\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#F8FCFF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path class=\"ln s6\" style=\"stroke-width:2.2;fill:#73BCBC\" d=\"M139 51V46Q139 42 143 42H157Q161 42 161 46V51Z\"/><path d=\"M143.5 45.4H149\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".75\"/><path d=\"M132 73V102\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M168.5 76V100\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".13\"/><rect x=\"136\" y=\"81\" width=\"28\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.3\"/><path class=\"s6\" d=\"M140 85H160\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><text class=\"lb t6\" x=\"150\" y=\"102\" text-anchor=\"middle\">B</text><text class=\"lb t6\" x=\"150\" y=\"138\" text-anchor=\"middle\">methyl</text><text class=\"lb t6\" x=\"150\" y=\"158\" text-anchor=\"middle\">orange</text></g><g data-p=\"b3\"><ellipse cx=\"250\" cy=\"110.6\" rx=\"26\" ry=\"2.4\" fill=\"#1B2A4E\" opacity=\".16\"/><g class=\"dep\"><path d=\"M227 106Q227 110 231 110H269Q273 110 273 106V70C273 61 258 62 258 56V52H242V56C242 62 227 61 227 70Z\" fill=\"#F8FCFF\"/><g clip-path=\"url(#c12chemdblock01-shelf-g3)\"><rect x=\"227\" y=\"76\" width=\"46\" height=\"34\" fill=\"url(#c12chemdblock01-shelf-clear)\"/><ellipse cx=\"250\" cy=\"76.3\" rx=\"22\" ry=\"2.6\" fill=\"#F2FAFF\"/></g><path d=\"M227 106Q227 110 231 110H269Q273 110 273 106V70C273 61 258 62 258 56V52H242V56C242 62 227 61 227 70Z\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linejoin=\"round\"/><rect x=\"240\" y=\"51\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#F8FCFF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path class=\"ln s3\" style=\"stroke-width:2.2;fill:#7CBC9F\" d=\"M239 51V46Q239 42 243 42H257Q261 42 261 46V51Z\"/><path d=\"M243.5 45.4H249\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".75\"/><path d=\"M232 73V102\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M268.5 76V100\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".13\"/><rect x=\"236\" y=\"81\" width=\"28\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.3\"/><path class=\"s3\" d=\"M240 85H260\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><text class=\"lb t3\" x=\"250\" y=\"102\" text-anchor=\"middle\">C</text><text class=\"lb t3\" x=\"250\" y=\"138\" text-anchor=\"middle\">NaOH</text></g><g data-p=\"b4\"><ellipse cx=\"348\" cy=\"110.6\" rx=\"26\" ry=\"2.4\" fill=\"#1B2A4E\" opacity=\".16\"/><g class=\"dep\"><path d=\"M325 106Q325 110 329 110H367Q371 110 371 106V70C371 61 356 62 356 56V52H340V56C340 62 325 61 325 70Z\" fill=\"#F8FCFF\"/><g clip-path=\"url(#c12chemdblock01-shelf-g4)\"><rect x=\"325\" y=\"76\" width=\"46\" height=\"34\" fill=\"url(#c12chemdblock01-shelf-clear)\"/><ellipse cx=\"348\" cy=\"76.3\" rx=\"22\" ry=\"2.6\" fill=\"#F2FAFF\"/></g><path d=\"M325 106Q325 110 329 110H367Q371 110 371 106V70C371 61 356 62 356 56V52H340V56C340 62 325 61 325 70Z\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linejoin=\"round\"/><rect x=\"338\" y=\"51\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#F8FCFF\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path class=\"ln s8\" style=\"stroke-width:2.2;fill:#DC93C4\" d=\"M337 51V46Q337 42 341 42H355Q359 42 359 46V51Z\"/><path d=\"M341.5 45.4H347\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".75\"/><path d=\"M330 73V102\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".85\"/><path d=\"M366.5 76V100\" stroke=\"#1B2A4E\" stroke-width=\"1.2\" stroke-linecap=\"round\" opacity=\".13\"/><rect x=\"334\" y=\"81\" width=\"28\" height=\"24\" rx=\"3\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.3\"/><path class=\"s8\" d=\"M338 85H358\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\"/></g><text class=\"lb t8\" x=\"348\" y=\"102\" text-anchor=\"middle\">D</text><text class=\"lb t8\" x=\"348\" y=\"138\" text-anchor=\"middle\">HCl</text></g><g data-p=\"okD\"><rect class=\"ln good\" x=\"317\" y=\"36\" width=\"62\" height=\"86\" rx=\"11\" fill=\"none\" style=\"stroke-width:3\"/><text class=\"lb t1\" x=\"308\" y=\"56\" text-anchor=\"end\">H<tspan dy=\"-7\" style=\"font-size:15px\">+</tspan></text></g><g data-p=\"noB\"><path class=\"ray\" d=\"M131 64L169 106M169 64L131 106\" fill=\"none\"/><text class=\"lb r\" x=\"150\" y=\"34\" text-anchor=\"middle\">no H<tspan dy=\"-7\" style=\"font-size:15px\">+</tspan></text></g></svg>"
+  "tube": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A test tube: yellow potassium chromate solution is poured in and turns orange; a few drops of a liquid were already inside\"><text data-p=\"name\" class=\"lb\" x=\"14\" y=\"24\">Abhishek's test tube</text><path data-p=\"st1\" class=\"lq\" d=\"M176 82V128A24 24 0 0 0 224 128V82Z\" fill=\"#FFD93B\"/><path data-p=\"st2\" style=\"animation:none\" d=\"M176 82V128A24 24 0 0 0 224 128V82Z\" fill=\"#FFD93B\"/><path data-p=\"st2\" class=\"fd\" d=\"M176 82V128A24 24 0 0 0 224 128V82Z\" fill=\"#F28C1E\"/><path data-p=\"pour\" class=\"dr\" pathLength=\"1\" d=\"M250.3 53.2Q206.0 51.2 200.0 50V88\" fill=\"none\" stroke=\"#C99700\" stroke-width=\"5\" stroke-linecap=\"round\"/><path data-p=\"pour\" class=\"dr\" pathLength=\"1\" d=\"M250.3 53.2Q206.0 51.2 200.0 50V88\" fill=\"none\" stroke=\"#FFD93B\" stroke-width=\"3\" stroke-linecap=\"round\"/><g data-p=\"tube\"><path class=\"ln\" d=\"M176 40V128A24.0 24.0 0 0 0 224 128V40\" fill=\"none\"/><path class=\"ln\" d=\"M171 40H178M222 40H229\"/></g><g data-p=\"bottle\"><g transform=\"translate(278 42) rotate(-112) scale(1.3)\"><path d=\"M-13 -14h26v30a4 4 0 0 1-4 4h-18a4 4 0 0 1-4-4Z\" fill=\"#fff\" stroke=\"#22315C\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M-11.5 -2h23v17a3 3 0 0 1-3 3h-17a3 3 0 0 1-3-3Z\" fill=\"#FFD93B\"/><path d=\"M-5 -14v-9h10v9\" fill=\"#fff\" stroke=\"#22315C\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></g><text class=\"lb t7\" x=\"314\" y=\"30\"><tspan dy=\"0\">K</tspan><tspan dy=\"4\" font-size=\"70%\">2</tspan><tspan dy=\"-4\">CrO</tspan><tspan dy=\"4\" font-size=\"70%\">4</tspan></text><text class=\"lb t7\" x=\"314\" y=\"56\">(yellow)</text></g><text data-p=\"st1\" class=\"lb t7\" x=\"162\" y=\"96\" text-anchor=\"end\">yellow</text><text data-p=\"ion1\" class=\"lb t7\" x=\"162\" y=\"124\" text-anchor=\"end\"><tspan dy=\"0\">CrO</tspan><tspan dy=\"4\" font-size=\"70%\">4</tspan><tspan dy=\"-11\" font-size=\"70%\">2−</tspan></text><text data-p=\"st2\" class=\"lb t2\" x=\"162\" y=\"96\" text-anchor=\"end\">orange</text><text data-p=\"ion2\" class=\"lb t2\" x=\"162\" y=\"124\" text-anchor=\"end\"><tspan dy=\"0\">Cr</tspan><tspan dy=\"4\" font-size=\"70%\">2</tspan><tspan dy=\"-4\">O</tspan><tspan dy=\"4\" font-size=\"70%\">7</tspan><tspan dy=\"-11\" font-size=\"70%\">2−</tspan></text><g data-p=\"drops\"><path class=\"ln thin\" d=\"M210 146H242\"/><circle cx=\"210\" cy=\"146\" r=\"2.8\" fill=\"#22315C\"/><text class=\"lb t1\" x=\"248\" y=\"152\">a few drops :</text></g><text data-p=\"q\" class=\"lb r\" x=\"352\" y=\"152\">?</text><text data-p=\"hplus\" class=\"lb t1\" x=\"352\" y=\"152\"><tspan dy=\"0\">H</tspan><tspan dy=\"-7\" font-size=\"70%\">+</tspan></text></svg>"
  },
  "sections": [
   {
-   "id": "story",
-   "title": "The mystery tube",
+   "id": "change",
+   "title": "Yellow to orange",
    "scenes": [
     {
      "id": "s01",
-     "title": "The story",
+     "title": "Which liquid was in the tube?",
      "say": [
       {
-       "hi": "Ek one-mark question: chemistry lab me Abhishek naam ka student qualitative analysis kar raha hai.",
-       "dev": "एक वन-मार्क क्वेश्चन, केमिस्ट्री लैब में अभिषेक नाम का स्टूडेंट क्वालिटेटिव एनालिसिस कर रहा है।",
-       "en": "A one-mark question: in the chemistry lab, a student named Abhishek is doing qualitative analysis."
+       "hi": "Abhishek ne tube me yellow potassium chromate daala, aur colour turant orange.",
+       "dev": "अभिषेक ने ट्यूब में यलो पोटैशियम क्रोमेट डाला, और कलर तुरंत ऑरेंज।",
+       "en": "Abhishek poured yellow potassium chromate into the tube, and the colour turned orange at once."
       },
       {
-       "hi": "Abhishek ki tube clean nahi thi, neeche kuch drops thin.",
-       "dev": "अभिषेक की ट्यूब क्लीन नहीं थी, नीचे कुछ ड्रॉप्स थीं।",
-       "en": "Abhishek's tube was not clean; a few drops sat at the bottom."
+       "hi": "Tube me pehle se kuch drops the.",
+       "dev": "ट्यूब में पहले से कुछ ड्रॉप्स थे।",
+       "en": "A few drops were already in the tube."
       },
       {
-       "hi": "Usne yellow potassium chromate daala, aur colour turant orange!",
-       "dev": "उसने यलो पोटैशियम क्रोमेट डाला, और कलर तुरंत ऑरेंज!",
-       "en": "He poured in yellow potassium chromate, and the colour turned orange at once!"
-      },
-      {
-       "hi": "Ab sawaal ye hai: wo drops kya thin?",
-       "dev": "अब सवाल ये है, वो ड्रॉप्स क्या थीं?",
-       "en": "So here’s the question: what were those drops?"
+       "hi": "To un drops me kaun sa liquid tha?",
+       "dev": "तो उन ड्रॉप्स में कौन सा लिक्विड था?",
+       "en": "So which liquid were those drops?"
       }
      ],
      "board": [
       {
        "at": 0,
        "type": "fig",
-       "fig": "lab"
+       "fig": "tube"
       },
       {
        "at": 0,
        "type": "show",
        "ids": [
         "name",
-        "abhi"
+        "tube"
        ]
       },
       {
@@ -98,41 +88,20 @@
        "sub": "1 mark"
       },
       {
-       "at": 1.15,
-       "type": "show",
-       "ids": [
-        "tube"
-       ]
-      },
-      {
-       "at": 1.45,
-       "type": "mark",
-       "target": "dirty",
-       "style": "underline"
-      },
-      {
-       "at": 1.7,
-       "type": "show",
-       "ids": [
-        "drops",
-        "q"
-       ]
-      },
-      {
-       "at": 2.05,
+       "at": 0.3,
        "type": "show",
        "ids": [
         "bottle"
        ]
       },
       {
-       "at": 2.3,
+       "at": 0.4,
        "type": "mark",
        "target": "yel",
        "style": "underline"
       },
       {
-       "at": 2.35,
+       "at": 0.45,
        "type": "show",
        "ids": [
         "pour",
@@ -141,7 +110,7 @@
        ]
       },
       {
-       "at": 2.75,
+       "at": 0.8,
        "type": "swap",
        "hide": [
         "st1",
@@ -149,145 +118,51 @@
         "pour"
        ],
        "show": [
-        "st2",
-        "wow"
+        "st2"
        ]
       },
       {
-       "at": 2.8,
+       "at": 0.85,
        "type": "mark",
        "target": "org",
        "style": "underline"
       },
       {
-       "at": 3.3,
+       "at": 1.2,
+       "type": "mark",
+       "target": "dirty",
+       "style": "underline"
+      },
+      {
+       "at": 1.4,
+       "type": "show",
+       "ids": [
+        "drops",
+        "q"
+       ]
+      },
+      {
+       "at": 1.7,
        "type": "mark",
        "target": "ask",
        "style": "highlight"
       },
       {
-       "at": 3.5,
+       "at": 2.5,
        "type": "pulse",
        "ids": [
         "q"
        ]
-      }
-     ]
-    },
-    {
-     "id": "s02",
-     "title": "Guess first",
-     "say": [
-      {
-       "hi": "Tumhara guess: drops acid thin, base ya dye?",
-       "dev": "तुम्हारा गेस, ड्रॉप्स एसिड थीं, बेस या डाई?",
-       "en": "Your guess: were the drops an acid, a base or a dye?"
-      }
-     ],
-     "board": [
-      {
-       "at": 0.3,
-       "type": "pulse",
-       "ids": [
-        "drops"
-       ]
-      }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "bet": true,
-      "device": "confidence-bet",
-      "prompt": "Guess first: the few drops were…",
-      "xp": 10,
-      "options": [
-       {
-        "v": "acid",
-        "t": "An acid",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Achha guess, acid!",
-          "dev": "अच्छा गेस, एसिड!",
-          "en": "Good guess, an acid!"
-         },
-         {
-          "hi": "End me check karenge.",
-          "dev": "एंड में चेक करेंगे।",
-          "en": "We will check it at the end."
-         }
-        ]
-       },
-       {
-        "v": "base",
-        "t": "A base",
-        "say": [
-         {
-          "hi": "Base me chromate yellow hi rehta hai, colour badalta nahi; phir socho.",
-          "dev": "बेस में क्रोमेट यलो ही रहता है, कलर बदलता नहीं, फिर सोचो।",
-          "en": "In a base chromate stays yellow, the colour does not change; think again."
-         }
-        ]
-       },
-       {
-        "v": "dye",
-        "t": "A dye",
-        "say": [
-         {
-          "hi": "Dye chromate ion ko nahi badalta, aur methyl orange jaisa indicator is basic solution me khud yellow dikhta hai; phir socho.",
-          "dev": "डाई क्रोमेट आयन को नहीं बदलता, और मिथाइल ऑरेंज जैसा इंडिकेटर इस बेसिक सॉल्यूशन में ख़ुद यलो दिखता है, फिर सोचो।",
-          "en": "A dye does not change the chromate ion, and an indicator like methyl orange is itself yellow in this basic solution; think again."
-         }
-        ]
-       }
-      ],
-      "sure_say": [
-       {
-        "hi": "Tum sure the, par ek baar aur dekho.",
-        "dev": "तुम श्योर थे, पर एक बार और देखो।",
-        "en": "You were sure, but take one more look."
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Colour turant badla, to drops ne chromate ion ko hi badla; kaun si cheez aisa karti hai?",
-        "dev": "कलर तुरंत बदला, तो ड्रॉप्स ने क्रोमेट आयन को ही बदला, कौन सी चीज़ ऐसा करती है?",
-        "en": "The colour changed at once, so the drops changed the chromate ion itself; what does that?"
-       }
-      ]
-     }
-    },
-    {
-     "id": "s03",
-     "title": "Fill the gap",
-     "say": [
-      {
-       "hi": "Dekho, orange isliye aaya kyunki yellow chromate ion, orange dichromate ion ban gaya.",
-       "dev": "देखो, ऑरेंज इसलिए आया क्योंकि यलो क्रोमेट आयन, ऑरेंज डाइक्रोमेट आयन बन गया।",
-       "en": "See, it turned orange because the yellow chromate ion became the orange dichromate ion."
       },
       {
-       "hi": "Ab khaali ghar tum bharo: drops ne kya diya?",
-       "dev": "अब खाली घर तुम भरो, ड्रॉप्स ने क्या दिया?",
-       "en": "Now you fill the gap: what did the drops give?"
-      }
-     ],
-     "board": [
-      {
-       "at": 0.55,
+       "at": "ok:1.1",
        "type": "show",
        "ids": [
         "ion2"
        ]
       },
       {
-       "at": 1.6,
-       "type": "pulse",
-       "ids": [
-        "drops"
-       ]
-      },
-      {
-       "at": "ok:0.2",
+       "at": "ok:1.15",
        "type": "swap",
        "hide": [
         "q"
@@ -297,7 +172,7 @@
        ]
       },
       {
-       "at": "ok:0.3",
+       "at": "ok:1.3",
        "type": "pulse",
        "ids": [
         "drops",
@@ -306,56 +181,68 @@
       }
      ],
      "ask": {
-      "kind": "tiles",
-      "device": "next-step",
-      "prompt": "2CrO_4^{2−} + 2 ? → Cr_2O_7^{2−} + H_2O",
+      "kind": "mcq",
+      "paper": true,
+      "device": "why",
+      "prompt": "Tap the liquid that was in the test tube",
       "xp": 10,
       "options": [
        {
-        "v": "h",
-        "t": "H^{+}",
+        "v": "a",
+        "t": "(A) Sodium hydrogen carbonate solution",
+        "say": [
+         {
+          "hi": "Sodium hydrogen carbonate ka solution basic hai; basic me chromate yellow hi rehta hai, phir socho.",
+          "dev": "सोडियम हाइड्रोजन कार्बोनेट का सॉल्यूशन बेसिक है, बेसिक में क्रोमेट यलो ही रहता है, फिर सोचो।",
+          "en": "A solution of sodium hydrogen carbonate is basic; in a base chromate stays yellow, think again."
+         }
+        ]
+       },
+       {
+        "v": "b",
+        "t": "(B) Methyl orange solution",
+        "say": [
+         {
+          "hi": "Methyl orange sirf indicator hai; ye chromate ko dichromate nahi banata, phir socho.",
+          "dev": "मिथाइल ऑरेंज सिर्फ़ इंडिकेटर है, ये क्रोमेट को डाइक्रोमेट नहीं बनाता, फिर सोचो।",
+          "en": "Methyl orange is only an indicator; it does not turn chromate into dichromate, think again."
+         }
+        ]
+       },
+       {
+        "v": "c",
+        "t": "(C) Sodium hydroxide solution",
+        "say": [
+         {
+          "hi": "Sodium hydroxide OH^{−} deta hai; OH^{−} se dichromate wapas yellow chromate banta hai, phir socho.",
+          "dev": "सोडियम हाइड्रॉक्साइड, ओ एच माइनस देता है, ओ एच माइनस से डाइक्रोमेट वापस यलो क्रोमेट बनता है, फिर सोचो।",
+          "en": "Sodium hydroxide supplies OH^{−}; with OH^{−} dichromate goes back to yellow chromate, think again."
+         }
+        ]
+       },
+       {
+        "v": "d",
+        "t": "(D) HCl solution",
         "ok": true,
         "say": [
          {
-          "hi": "Waah, H plus!",
-          "dev": "वाह, एच प्लस!",
-          "en": "Wow, H^{+}!"
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
          },
          {
-          "hi": "Kyunki do H plus se H two O bana, aur charge dono taraf two minus.",
-          "dev": "क्योंकि दो एच प्लस से एच टू ओ बना, और चार्ज दोनों तरफ़ टू माइनस।",
-          "en": "Because two H^{+} make the H_2O, and the charge is 2− on both sides."
-         }
-        ]
-       },
-       {
-        "v": "oh",
-        "t": "OH^{−}",
-        "say": [
-         {
-          "hi": "O H minus se left me do oxygen zyada ho jaate, aur charge bhi nahi milta; phir socho.",
-          "dev": "ओ एच माइनस से लेफ़्ट में दो ऑक्सीजन ज़्यादा हो जाते, और चार्ज भी नहीं मिलता, फिर सोचो।",
-          "en": "With OH^{−} the left gets two extra oxygens and the charge does not match; think again."
-         }
-        ]
-       },
-       {
-        "v": "na",
-        "t": "Na^{+}",
-        "say": [
-         {
-          "hi": "Na plus me hydrogen hi nahi, to right ka H two O kaise banega; phir socho.",
-          "dev": "एन ए प्लस में हाइड्रोजन ही नहीं, तो राइट का एच टू ओ कैसे बनेगा, फिर सोचो।",
-          "en": "Na^{+} has no hydrogen, so how would the H_2O on the right form; think again."
+          "hi": "Acid me yellow chromate, orange dichromate banta hai: option D, HCl solution.",
+          "dev": "एसिड में यलो क्रोमेट, ऑरेंज डाइक्रोमेट बनता है, ऑप्शन डी, एच सी एल सॉल्यूशन।",
+          "en": "In acid, yellow chromate becomes orange dichromate: option (D), HCl solution."
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Right side pe H two O hai; left me hydrogen kaun laayega?",
-        "dev": "राइट साइड पे एच टू ओ है, लेफ़्ट में हाइड्रोजन कौन लाएगा?",
-        "en": "There is H_2O on the right; who brings the hydrogen on the left?"
+        "hi": "Orange dichromate ka colour hai; chromate kis medium me dichromate banta hai?",
+        "dev": "ऑरेंज डाइक्रोमेट का कलर है, क्रोमेट किस मीडियम में डाइक्रोमेट बनता है?",
+        "en": "Orange is the colour of dichromate; in which medium does chromate become dichromate?"
        }
       ]
      }
@@ -364,66 +251,35 @@
   },
   {
    "id": "copy",
-   "title": "Which bottle?",
+   "title": "The answer in the exam",
    "scenes": [
     {
-     "id": "s04",
-     "title": "The copy and the bottle",
+     "id": "s02",
+     "title": "The reason and the equation",
      "say": [
       {
-       "hi": "Shelf dekho: chaar bottles, A, B, C, D.",
-       "dev": "शेल्फ़ देखो, चार बॉटल्स, ए, बी, सी, डी।",
-       "en": "Look at the shelf: four bottles, A, B, C, D."
+       "hi": "NCERT: chromate aur dichromate interconvertible hain, pH ke hisaab se.",
+       "dev": "एन सी ई आर टी, क्रोमेट और डाइक्रोमेट इंटरकन्वर्टिबल हैं, पी एच के हिसाब से।",
+       "en": "NCERT: chromate and dichromate are interconvertible, depending upon the pH."
       },
       {
-       "hi": "Copy me likho: acid me yellow chromate ion, orange dichromate ion ban jaata hai.",
-       "dev": "कॉपी में लिखो, एसिड में यलो क्रोमेट आयन, ऑरेंज डाइक्रोमेट आयन बन जाता है।",
-       "en": "In the copy, write: in acid, the yellow chromate ion becomes the orange dichromate ion."
+       "hi": "Exam ka answer: acidify karne par yellow chromate ion, orange dichromate ion banta hai.",
+       "dev": "एग्ज़ाम का आंसर, एसिडिफ़ाई करने पर यलो क्रोमेट आयन, ऑरेंज डाइक्रोमेट आयन बनता है।",
+       "en": "The exam answer: on acidifying, the yellow chromate ion becomes the orange dichromate ion."
       },
       {
-       "hi": "Aur equation wahi, jo tumne abhi bhara.",
-       "dev": "और इक्वेशन वही, जो तुमने अभी भरा।",
-       "en": "And the equation is the one you just filled in."
-      },
-      {
-       "hi": "Ab sort karo: kis bottle ke drops yellow chromate ko orange karenge, aur kiske drops ise yellow hi rehne denge?",
-       "dev": "अब सॉर्ट करो, किस बॉटल के ड्रॉप्स यलो क्रोमेट को ऑरेंज करेंगे, और किसके ड्रॉप्स इसे यलो ही रहने देंगे?",
-       "en": "Now sort them: which bottle’s drops would turn the yellow chromate orange, and which would leave it yellow?"
+       "hi": "Equation: do chromate ions aur do H^{+} se, ek dichromate ion aur water.",
+       "dev": "इक्वेशन, दो क्रोमेट आयन्स और दो एच प्लस से, एक डाइक्रोमेट आयन और वॉटर।",
+       "en": "The equation: two chromate ions and two H^{+} give one dichromate ion and water."
       }
      ],
      "board": [
       {
-       "at": 0,
-       "type": "fig",
-       "fig": "shelf"
-      },
-      {
-       "at": 0.45,
-       "type": "show",
-       "ids": [
-        "b1"
-       ]
-      },
-      {
-       "at": 0.6,
-       "type": "show",
-       "ids": [
-        "b2"
-       ]
-      },
-      {
-       "at": 0.75,
-       "type": "show",
-       "ids": [
-        "b3"
-       ]
-      },
-      {
-       "at": 0.9,
-       "type": "show",
-       "ids": [
-        "b4"
-       ]
+       "at": 0.4,
+       "type": "write",
+       "size": "sm",
+       "color": "navy",
+       "text": "CrO_4^{2−} and Cr_2O_7^{2−} interconvert : depends on pH"
       },
       {
        "at": 1.25,
@@ -433,126 +289,34 @@
        "text": "The yellow chromate ion changes to the orange dichromate ion when the solution is acidified :"
       },
       {
-       "at": 2.1,
+       "at": 2.15,
        "type": "write",
        "color": "blue",
        "text": "2CrO_4^{2−} + 2H^{+} → Cr_2O_7^{2−} + H_2O"
-      },
-      {
-       "at": 3.1,
-       "type": "pulse",
-       "ids": [
-        "b1",
-        "b2",
-        "b3",
-        "b4"
-       ]
       }
-     ],
-     "ask": {
-      "kind": "sort",
-      "device": "why",
-      "prompt": "Orange or still yellow? Sort the bottles",
-      "xp": 10,
-      "bins": [
-       "Turns it orange",
-       "Stays yellow"
-      ],
-      "cards": [
-       {
-        "t": "(A) NaHCO_3",
-        "bin": 1,
-        "say": [
-         {
-          "hi": "Sodium hydrogen carbonate ka solution basic hota hai, to H plus kahan se aayega; phir socho.",
-          "dev": "सोडियम हाइड्रोजन कार्बोनेट का सॉल्यूशन बेसिक होता है, तो एच प्लस कहाँ से आएगा, फिर सोचो।",
-          "en": "A solution of sodium hydrogen carbonate is basic, so where would H^{+} come from; think again."
-         }
-        ]
-       },
-       {
-        "t": "(B) methyl orange",
-        "bin": 1,
-        "say": [
-         {
-          "hi": "Naam me orange hai, par methyl orange H plus nahi deta, wo sirf colour se acid ya base batata hai; phir socho.",
-          "dev": "नाम में ऑरेंज है, पर मिथाइल ऑरेंज एच प्लस नहीं देता, वो सिर्फ़ कलर से एसिड या बेस बताता है, फिर सोचो।",
-          "en": "Its name says orange, but methyl orange gives no H^{+}; it only shows acid or base by its colour; think again."
-         }
-        ]
-       },
-       {
-        "t": "(C) NaOH",
-        "bin": 1,
-        "say": [
-         {
-          "hi": "N a O H pani me O H minus deta hai, H plus nahi; phir socho.",
-          "dev": "एन ए ओ एच पानी में ओ एच माइनस देता है, एच प्लस नहीं, फिर सोचो।",
-          "en": "NaOH gives OH^{−} in water, not H^{+}; think again."
-         }
-        ]
-       },
-       {
-        "t": "(D) HCl",
-        "bin": 0,
-        "say": [
-         {
-          "hi": "H C l pani me H plus deta hai, aur H plus hi chromate ko dichromate banata hai; phir socho.",
-          "dev": "एच सी एल पानी में एच प्लस देता है, और एच प्लस ही क्रोमेट को डाइक्रोमेट बनाता है, फिर सोचो।",
-          "en": "HCl gives H^{+} in water, and it is H^{+} that turns chromate into dichromate; think again."
-         }
-        ]
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Bilkul, sirf H C l H plus deta hai, isliye sirf wahi chromate ko orange karta hai.",
-        "dev": "बिल्कुल, सिर्फ़ एच सी एल एच प्लस देता है, इसलिए सिर्फ़ वही क्रोमेट को ऑरेंज करता है।",
-        "en": "Exactly, only HCl gives H^{+}, so only HCl turns the chromate orange."
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Socho, kaun H plus deta hai, kaun O H minus, aur kaun sirf colour dikhata hai.",
-        "dev": "सोचो, कौन एच प्लस देता है, कौन ओ एच माइनस, और कौन सिर्फ़ कलर दिखाता है।",
-        "en": "Think: which gives H^{+}, which gives OH^{−}, and which only shows a colour."
-       }
-      ]
-     }
+     ]
     },
     {
-     "id": "s05",
-     "title": "Guess checked",
+     "id": "s03",
+     "title": "The answer line",
      "say": [
       {
-       "hi": "To liquid ko H plus dena hi tha, yaani H C l solution.",
-       "dev": "तो लिक्विड को एच प्लस देना ही था, यानी एच सी एल सॉल्यूशन।",
-       "en": "So the liquid had to supply H^{+}, that is, HCl solution."
+       "hi": "Copy me therefore wali line: liquid ne H^{+} supply kiya, yaani HCl solution.",
+       "dev": "कॉपी में देयरफ़ोर वाली लाइन, लिक्विड ने एच प्लस सप्लाई किया, यानी एच सी एल सॉल्यूशन।",
+       "en": "In the copy, the 'therefore' line: the liquid supplied H^{+}, that is, HCl solution."
       },
       {
-       "hi": "To answer: option D, H C l solution.",
-       "dev": "तो आंसर, ऑप्शन डी, एच सी एल सॉल्यूशन।",
-       "en": "So the answer: option (D), HCl solution."
+       "hi": "Answer line: option D, HCl solution.",
+       "dev": "आंसर लाइन, ऑप्शन डी, एच सी एल सॉल्यूशन।",
+       "en": "The answer line: option (D), HCl solution."
       },
       {
-       "hi": "B mat lena, methyl orange H plus nahi deta.",
-       "dev": "बी मत लेना, मिथाइल ऑरेंज एच प्लस नहीं देता।",
-       "en": "Don’t pick (B): methyl orange gives no H^{+}."
-      },
-      {
-       "hi": "Aur tumhara guess, acid, ekdum sahi nikla!",
-       "dev": "और तुम्हारा गेस, एसिड, एकदम सही निकला!",
-       "en": "And your guess, an acid, turned out exactly right!"
+       "hi": "Option B, methyl orange solution, sirf ek indicator hai.",
+       "dev": "ऑप्शन बी, मिथाइल ऑरेंज सॉल्यूशन, सिर्फ़ एक इंडिकेटर है।",
+       "en": "Option (B), methyl orange solution, is only an indicator."
       }
      ],
      "board": [
-      {
-       "at": 0,
-       "type": "show",
-       "ids": [
-        "okD"
-       ]
-      },
       {
        "at": 0.2,
        "type": "write",
@@ -561,30 +325,18 @@
        "text": "∴ The liquid present must supply H^{+} ions, i.e. it is HCl solution."
       },
       {
-       "at": 1.15,
+       "at": 1.3,
        "type": "write",
        "color": "green",
        "mark": "1",
        "text": "Answer : (D) HCl solution"
       },
       {
-       "at": 2.1,
+       "at": 2.2,
        "type": "write",
        "color": "red",
+       "size": "sm",
        "text": "Not (B) : methyl orange gives no H^{+}"
-      },
-      {
-       "at": 2.25,
-       "type": "show",
-       "ids": [
-        "noB"
-       ]
-      },
-      {
-       "at": 3.3,
-       "type": "stamp",
-       "text": "Guess ✓",
-       "tone": "green"
       }
      ]
     }
@@ -592,8 +344,8 @@
   }
  ],
  "remember": [
-  "Yellow CrO_4^{2−} + acid : orange Cr_2O_7^{2−}",
-  "Methyl orange is only an indicator"
+  "Methyl orange is only an indicator",
+  "Yellow CrO_4^{2−} + acid : orange Cr_2O_7^{2−}"
  ],
  "words": [
   [
@@ -619,28 +371,22 @@
  ],
  "end": {
   "title": "The colour names the ion",
-  "card": "What if NaOH is added to the orange tube?",
+  "answer": true,
   "say": [
    {
-    "hi": "Yaad rakho, chromate me acid daalo, to orange dichromate banta hai.",
-    "dev": "याद रखो, क्रोमेट में एसिड डालो, तो ऑरेंज डाइक्रोमेट बनता है।",
-    "en": "Remember: add acid to chromate and orange dichromate forms."
+    "hi": "Yaad rakho: naam me orange hone se methyl orange answer nahi banta.",
+    "dev": "याद रखो, नाम में ऑरेंज होने से मिथाइल ऑरेंज आंसर नहीं बनता।",
+    "en": "Remember: having orange in its name does not make methyl orange the answer."
    },
    {
-    "hi": "Methyl orange bas ek indicator hai.",
-    "dev": "मिथाइल ऑरेंज बस एक इंडिकेटर है।",
-    "en": "Methyl orange is just an indicator."
-   },
-   {
-    "hi": "Socho, orange tube me N a O H daalo, to colour kya hoga?",
-    "dev": "सोचो, ऑरेंज ट्यूब में एन ए ओ एच डालो, तो कलर क्या होगा?",
-    "en": "Think: add NaOH to the orange tube, and what will the colour be?"
+    "hi": "Chromate ko orange sirf acid karta hai.",
+    "dev": "क्रोमेट को ऑरेंज सिर्फ़ एसिड करता है।",
+    "en": "Only an acid turns chromate orange."
    }
   ],
   "remember_at": [
-   0.6,
-   1.3
-  ],
-  "card_at": 2.4
+   0.5,
+   1.4
+  ]
  }
 }

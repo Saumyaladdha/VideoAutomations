@@ -1,26 +1,39 @@
 {
  "lesson": "c12-phy-electric-charges-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 62,
+  "voice_est_s": 67,
+  "recorded": 13,
+  "clips": 13,
+  "asks": 2,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 16,
+  "longest_talk_s": 35,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "intro sentence 0: dev contains Latin letters; write English words in Devanagari the way they are spoken (e.g. रेज़िस्टेंस) so the voice reads them correctly",
-  "lesson: the main path is about 1.8 min of speech for 1 marks (target 0.7 to 1.7 min)",
-  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+  "rules 2: the lesson: C8 7 lines on the copy for 1 mark: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
   [
    "s02",
-   "lightning"
+   "mcq"
   ],
   [
    "s03",
-   "catch"
-  ],
-  [
-   "s04",
-   "mcq"
+   "lightning"
   ]
  ],
- "pattern": "T A:lightning A:catch A:mcq T",
- "speech_minutes": 3.1,
- "clips": 17
+ "pattern": "T A:mcq A:lightning T",
+ "speech_minutes": 1.7,
+ "clips": 13
 }

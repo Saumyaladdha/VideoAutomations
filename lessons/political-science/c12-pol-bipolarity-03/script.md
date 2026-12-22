@@ -9,439 +9,250 @@ Subject: Political Science · pattern: conceptual-reasoning · format: points
 Examine any three reasons for the friendly and cooperative relations between India and Russia after the disintegration of the Soviet Union.
 
 
-**Hook on the question screen:** One tap before any explaining: Riya writes the Bhilai steel plant, Aman more than 80 agreements. Both are true. Whose point scores?
+**Hook on the question screen:** A true fact can still score zero here. One phrase in the question decides which facts count.
 
 ## Intro (question screen)
 
-> **Ye long answer ek dosti ki story hai, India aur Russia ki.**  
-> _This long answer is the story of a friendship, between India and Russia._
-> **Aur shuru me hi ek quick challenge hai, bas ek tap, dekhte hain tum pakad paate ho ya nahi.**  
-> _And there is a quick challenge right at the start, just one tap; let us see if you can catch it._
+> **Is long answer me ek phrase decide karta hai, kaunse facts count honge.**  
+> _In this long answer one phrase decides which facts will count._
 
 ## 1. Which facts count?
 
-### s01 · The story
+### s01 · Any three reasons  (5 s)
 
-> **India aur Russia pakke dost hain, aur examiner poochhta hai, kyon.**  
-> _India and Russia are firm friends, and the examiner asks why._
-> **Any three reasons chahiye, aur Examine yaani har reason khol kar likho.**  
-> _He wants any three reasons, and Examine means each reason is opened up._
-> **Riya ne pehla reason likha Bhilai steel plant, aur Aman ne more than 80 agreements.**  
-> _Riya wrote the Bhilai steel plant as her first reason, and Aman wrote more than 80 agreements._
+> **India aur Russia ke friendly relations ke any three reasons examine karne hain.**  
+> _We have to examine any three reasons for the friendly relations between India and Russia._
 
 **Board**
 
 - *sentence 0* — question card
-- *sentence 0.3* — figure "split"
-- *sentence 0.3* — highlight "rel" in the question
-- *sentence 0.4* — figure shows riya
-- *sentence 0.7* — figure shows aman
-- *sentence 1.15* — underline "n" in the question
-- *sentence 1.55* — underline "cmd" in the question
-- *sentence 2.25* — pulses riya
-- *sentence 2.65* — pulses aman
+- *sentence 0.75* — underline "cmd" in the question
+- *sentence 0.55* — underline "n" in the question
 
-### s02 · Quick challenge
+### s02 · Three true facts  (8 s)
 
-> **Ab ek tap me batao, Riya aur Aman me se marks kiske point ko milenge?**  
-> _Now in one tap: between Riya and Aman, whose point gets the marks?_
+> **Ye teeno facts sach hain, aur teeno isi friendship ke hain.**  
+> _All three of these facts are true, and all three belong to this friendship._
+> **Par is answer me marks sirf ek ko milenge: kaunsa?**  
+> _But only one of them earns marks in this answer: which one?_
 
 **Board**
 
-- *sentence 0.45* — pulses riya
-- *sentence 0.6* — pulses aman
-- *on the right answer* — figure shows yes
-
-**Ask (mcq):** Quick! Whose first fact earns marks?
-
-_The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing ×½ XP)._
-
-- **Sure, but wrong:**
-  > **Itne pakke the, to ek baar aur dekho.**  
-  > _You were so sure; take one more look._
-
-- ❌ **Riya’s point**
-  > **Riya ka fact sahi hai, par ye kis desh ke saath tha, aur kab?**  
-  > _Riya's fact is correct, but which country was it with, and when?_
-  > **Question ko ek baar aur padho, phir socho.**  
-  > _Read the question once more, and think again._
-
-- ✅ **Aman’s point**
-  > **Kya baat hai!**  
-  > _Brilliant!_
-  > **Marks Aman ke point ko milte hain, jabki Riya ka fact bhi sach hai.**  
-  > _The marks go to Aman's point, although Riya's fact is true as well._
-
-- ❌ **Both points**
-  > **Sach hona kaafi nahi hai, question ne ek time limit di hai.**  
-  > _Being true is not enough; the question has set a time limit._
-  > **Use question me dhundho, phir socho.**  
-  > _Find it in the question, and think again._
-
-
-### s03 · The phrase that decides
-
-> **Dono facts NCERT me hain, dono sach hain.**  
-> _Both facts are in NCERT, and both are true._
-> **To question ke kaun se words Riya ke fact ko bahar kar dete hain?**  
-> _So which words of the question rule Riya's fact out?_
-
-**Board**
-
+- *sentence 0.1* — figure "time"
+- *sentence 0.2* — figure shows f1
+- *sentence 0.4* — figure shows f2
+- *sentence 0.6* — figure shows f3
 - *on the right answer* — highlight "when" in the question
-- *during the praise 1.3* — figure shows axis, cut
-- *during the praise 1.75* — figure shows after, adot
-- *during the praise 2.3* — figure shows before, rdot
-- *during the praise 2.8* — figure shows no
-- *during the praise 3.5* — pulses yes
+- *during the praise 1.05* — figure shows axis, cut
+- *during the praise 1.25* — figure shows before, after
+- *during the praise 1.4* — figure shows d3, yes
+- *during the praise 1.75* — figure shows d12, no
 
-**Ask (catch):** Tap the words that rule Riya’s fact out
+**Ask (mcq):** Which fact earns marks in this answer?
 
-- ✅ **after the disintegration**
-  > **Bilkul sahi pakda!**  
-  > _Spot on!_
-  > **After the disintegration yaani December 1991 ke baad, jab Soviet Union toota aur Russia uska successor state bana.**  
-  > _After the disintegration means after December 1991, when the Soviet Union broke up and Russia became its successor state._
-  > **Riya ka Bhilai wala fact USSR ke time ka hai, sach hai, par is question me uske koi marks nahi.**  
-  > _Riya's Bhilai fact is from the time of the USSR; it is true, but it earns no marks in this question._
-  > **Isliye har fact December 1991 ke baad ka hoga, desh ka naam Russia, aur ab copy shuru karte hain.**  
-  > _So every fact will be from after December 1991, the country is Russia, and now we begin the copy._
+- ❌ **Aid for the Bhilai steel plant**
+  > **Bhilai ki aid Soviet Union ne di thi.**  
+  > _The aid for Bhilai came from the Soviet Union._
+  > **Question 'after the disintegration' kehta hai, phir socho.**  
+  > _The question says ‘after the disintegration’; think again._
 
-- ❌ **any three**
-  > **Any three sirf ginti batata hai, kitne points likhne hain.**  
-  > _Any three only gives the count of points._
-  > **Riya ka fact kis time ka hai, wo batane wale words dhundho, phir socho.**  
-  > _Find the words about the time of Riya's fact, and think again._
+- ✅ **More than 80 agreements**
+  > **Sahi pakda!**  
+  > _Well caught!_
+  > **Agreements Russia ke saath hain; baaki do facts Soviet Union ke time ke.**  
+  > _The agreements are with Russia; the other two facts are from the time of the Soviet Union._
 
-- ❌ **Examine**
-  > **Examine batata hai kaise likhna hai, ye koi fact bahar nahi karta.**  
-  > _Examine tells you how to write; it rules no fact out._
-  > **Time batane wale words dhundho, phir socho.**  
-  > _Find the words that give the time, and think again._
-
-- ❌ **friendly and cooperative relations**
-  > **Riya ka fact bhi dosti ka hi hai, to ye words use bahar nahi karte.**  
-  > _Riya's fact is about the friendship too, so these words do not rule it out._
-  > **Time batane wale words dhundho, phir socho.**  
-  > _Find the words that give the time, and think again._
-
-
-## 2. Reason 1: what both want
-
-### s04 · The opening line
-
-> **Copy ka structure dekho: opening line, teen headed points do do marks ke, aur closing line.**  
-> _Look at the shape of the copy: an opening line, three headed points of 2 marks each, and a closing line._
-> **Opening line likho: India has maintained good relations with all the post-communist countries, but its strongest relations are with Russia.**  
-> _Write the opening line: India has maintained good relations with all the post-communist countries, but its strongest relations are with Russia._
-> **Phir likho, the main reasons are, aur ab pehla reason.**  
-> _Then write: the main reasons are; and now the first reason._
-
-**Board**
-
-- *sentence 0.05* — figure "worlds"
-- *sentence 0.25* — figure shows sk1
-- *sentence 0.45* — figure shows sk2
-- *sentence 0.8* — figure shows sk3
-- *sentence 1.05* — figure shows skg
-- *sentence 1.35* — writes "India has maintained good relations with all the post-communist countries," (wraps)
-- *sentence 1.8* — writes "but its strongest relations are with Russia. The main reasons are:" (wraps) (indent 1)
-
-### s05 · Which world?
-
-> **Board par teen tarah ki duniya hain: ek superpower wali, do blocs wali, aur kai powers wali.**  
-> _The board shows three kinds of world: one with a single superpower, one with two blocs, and one with several powers._
-> **Cold War me do blocs the, aur 1991 ke baad sirf ek superpower bacha, US.**  
-> _In the Cold War there were two blocs, and after 1991 only one superpower was left, the US._
-> **India aur Russia dono kaisi duniya chahte hain?**  
-> _What kind of world do India and Russia both want?_
-
-**Board**
-
-- *sentence 0.35* — figure swaps ['sk1', 'sk2', 'sk3', 'skg'] → ['frame', 'w1']
-- *sentence 0.6* — figure shows w2
-- *sentence 0.85* — figure shows w3
-- *sentence 1.2* — pulses w2
-- *sentence 1.75* — pulses w1
-- *on the right answer* — figure shows g3
-- *during the praise 2.4* — pulses w3
-
-**Ask (pick):** Reason 1: which world do both want?
-
-- ❌ **One superpower**
-  > **Ye to wahi duniya hai jo 1991 ke baad bani.**  
-  > _That is the very world that came after 1991._
-  > **Vision us duniya ka hai jo dono banana chahte hain, phir socho.**  
-  > _A vision is about the world both want to build; think again._
-
-- ❌ **Two blocs**
-  > **Do blocs wali duniya to Cold War thi, jo 1991 me khatam hui.**  
-  > _The world of two blocs was the Cold War, which ended in 1991._
-  > **Dono har desh ki independent foreign policy maante hain, phir socho.**  
-  > _Both believe in an independent foreign policy for every country; think again._
-
-- ✅ **Several powers that co-exist**
-  > **Wah!**  
-  > _Wow!_
-  > **Kai powers saath saath co-exist karein, NCERT iske liye word deti hai, multipolar world.**  
-  > _Several powers co-existing side by side: NCERT's word for it is a multipolar world._
-  > **Ye vision dono ka shared hai, isliye heading hai: Shared vision of a multipolar world.**  
-  > _Both share this vision, so the heading is: Shared vision of a multipolar world._
-
-
-### s06 · Inside the vision
-
-> **Ab is multipolar duniya ko bada karke dekho.**  
-> _Now look at this multipolar world up close._
-> **Zoya ne is vision par chaar lines likhi hain, aur aaj examiner tum ho.**  
-> _Zoya has written four lines on this vision, and today you are the examiner._
-> **Har line par tick ya cross, kaunsi lines galat hain?**  
-> _A tick or a cross on each line: which lines are wrong?_
-
-**Board**
-
-- *sentence 0.4* — figure swaps ['frame', 'w1', 'w2', 'w3', 'g3'] → ['big', 'mlab']
-- *sentence 0.8* — figure shows ring
-- *sentence 1.0* — Zoya’s answer: Several powers co-exist / Security is collective / Conflicts are settled by force / Big powers decide for small ones
-- *sentence 2.2* — pulses big
-- *during the praise 1.1* — point 1. **Shared vision of a multipolar world:** · Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation,
-- *during the praise 1.6* — figure shows talk
-- *during the praise 3.3* — writes "every country has an independent foreign policy, and bodies like the UN are strengthened and democratised." (wraps)  **[2]**
-- *during the praise 3.6* — figure shows un
-
-**Ask (examine):** Mark each line of Zoya’s vision
-
-- line 1: ✓ right
-- line 2: ✓ right
-- line 3: ✗ wrong
-  > **Is line ko vision ke hisaab se dobara padho.**  
-  > _Read this line again against the vision._
-  > **Jhagde suljhane ka tareeka kya hona chahiye, phir socho.**  
-  > _How should conflicts be settled; think again._
-
-- line 4: ✗ wrong
-  > **Har desh ki foreign policy kaun tay kare?**  
-  > _Who should decide each country's foreign policy?_
-  > **Is line ko dobara padho, phir socho.**  
-  > _Read this line again, and think again._
-
-- **When done:**
-  > **Kya examiner ho!**  
-  > _What an examiner!_
-  > **Teesri line galat thi, conflicts are settled through negotiation, force se nahi.**  
-  > _The third line was wrong: conflicts are settled through negotiation, not by force._
-  > **Aur chauthi bhi, vision me har desh apni foreign policy khud tay karta hai.**  
-  > _And the fourth too: in the vision every country decides its own foreign policy._
-  > **Ab copy par likho: every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.**  
-  > _Now write on the copy: every country has an independent foreign policy, and bodies like the UN are strengthened and democratised._
-  > **Democratised yaani UN ke decisions me zyada deshon ki awaaz, aur pehle point ke poore do marks.**  
-  > _Democratised means more countries have a say in UN decisions; and point 1 gets its full 2 marks._
+- ❌ **Trade in Indian currency**
+  > **Ye trade Soviet Union ke saath hota tha.**  
+  > _This trade was with the Soviet Union._
+  > **Hume disintegration ke baad ka fact chahiye, phir socho.**  
+  > _We need a fact from after the disintegration; think again._
 
 - **Hint (if idle):**
-  > **Multipolar duniya me sab powers saath saath hain, koi kisi ka boss nahi.**  
-  > _In a multipolar world all powers stand side by side; no one is anyone’s boss._
+  > **Question kehta hai: after the disintegration of the Soviet Union.**  
+  > _The question says: after the disintegration of the Soviet Union._
 
 
-## 3. Reason 2: the agreements
+### s03 · Only after December 1991  (10 s)
 
-### s07 · Point 2: the heading
+> **Question ke last words dekho: after the disintegration.**  
+> _Look at the last words of the question: after the disintegration._
+> **Yaani December 1991 ke baad ke facts, aur naam Russia, USSR nahi.**  
+> _That means facts from after December 1991, and the name is Russia, not the USSR._
 
-> **Ab doosra reason, aur yahan Aman ka fact kaam aata hai.**  
-> _Now the second reason, and here Aman's fact comes in._
-> **India aur Russia ke beech more than 80 bilateral agreements, Indo-Russian Strategic Agreement of 2001 ke part ke roop me.**  
-> _Between India and Russia, more than 80 bilateral agreements, as part of the Indo-Russian Strategic Agreement of 2001._
-> **Is fact par Aman aur Zoya ne alag headings likhi hain, kaun sahi hai?**  
-> _Aman and Zoya have put different headings on this fact; who is right?_
+**Board**
+
+- *sentence 0.6* — pulses cut
+- *sentence 1.4* — writes "After December 1991: Russia, not the USSR"
+
+## 2. The opening line
+
+### s04 · The shape of the copy  (12 s)
+
+> **Copy me opening line, teen points do-do marks ke, phir closing line.**  
+> _The copy has an opening line, three points of 2 marks each, then a closing line._
+> **Any three yaani sirf teen points; chauthe ke marks nahi.**  
+> _'Any three' means only three points; a fourth earns no marks._
+> **Opening line likho: India ke strongest relations Russia ke saath hain.**  
+> _Write the opening line: India's strongest relations are with Russia._
+
+**Board**
+
+- *sentence 0.3* — writes "Opening line · 3 points × 2 marks · closing"
+- *sentence 1.4* — writes "any three: a fourth reason earns no marks"
+- *sentence 2.2* — writes "India has maintained good relations with all the post-communist countries," (wraps)
+- *sentence 2.65* — writes "but its strongest relations are with Russia. The main reasons are:" (wraps) (indent 1)
+
+## 3. Reason 1: the world both want
+
+### s05 · Which world order?  (7 s)
+
+> **Pehla reason dono countries ka shared vision hai.**  
+> _The first reason is a vision the two countries share._
+> **India aur Russia kis world order ka vision share karte hain?**  
+> _India and Russia share a vision of which world order?_
+
+**Board**
+
+- *sentence 0.5* — writes "Reason 1: a vision both countries share"
+- *during the praise 1.0* — figure "worlds"
+- *during the praise 1.05* — figure shows frame, w1
+- *during the praise 1.2* — figure shows w2
+- *during the praise 1.35* — figure shows w3
+- *during the praise 1.6* — figure shows g3
+
+**Ask (tiles):** India and Russia share a vision of which world order?
+
+- ❌ **Unipolar**
+  > **Unipolar world me ek hi superpower hota hai, jaise US.**  
+  > _A unipolar world has a single superpower, like the US._
+  > **Kya dono yahi chahte hain, phir socho.**  
+  > _Is this what the two want; think again._
+
+- ✅ **Multipolar**
+  > **Bilkul sahi.**  
+  > _Exactly right._
+  > **Multipolar world me several powers co-exist karti hain; figure me teeno dekho.**  
+  > _In a multipolar world several powers co-exist; see all three on the figure._
+
+- ❌ **Non-aligned**
+  > **Non-alignment India ki Cold War policy thi.**  
+  > _Non-alignment was India's policy in the Cold War._
+  > **Question disintegration ke baad ka vision poochta hai, phir socho.**  
+  > _The question asks for the vision after the disintegration; think again._
+
+- **Hint (if idle):**
+  > **World order yaani power kitni countries ke paas hai, kisi ek country ki policy nahi.**  
+  > _A world order is about how many countries hold power; it is not one country's policy._
+
+
+### s06 · Point 1 on the copy  (12 s)
+
+> **Is vision ka ek part collective security hai: ek country par attack, sab ke liye threat.**  
+> _One part of this vision is collective security: an attack on one country is a threat to all._
+> **Point one likho: heading, phir poora vision, UN strengthened and democratised tak.**  
+> _Write point one: the heading, then the whole vision, up to the UN strengthened and democratised._
+
+**Board**
+
+- *sentence 0.5* — writes "collective security: an attack on any country is a threat to all countries" (wraps)
+- *sentence 1.2* — point 1. **Shared vision of a multipolar world:** · Both countries want a world order in which several powers co-exist, security is collective, conflicts are settled through negotiation, every country has an independent foreign policy, and bodies like the UN are strengthened and democratised.  **[2]**
+
+## 4. Reason 2: the agreements
+
+### s08 · Point 2 on the copy  (18 s)
+
+> **Doosra reason: Strategic and political cooperation.**  
+> _The second reason: Strategic and political cooperation._
+> **Fact: more than 80 bilateral agreements, 2001 ke Strategic Agreement ke part.**  
+> _The fact: more than 80 bilateral agreements, part of the Strategic Agreement of 2001._
+> **India ke benefits: Kashmir, energy supplies, terrorism information, Central Asia ka access, China ke saath balance.**  
+> _India's benefits: Kashmir, energy supplies, information on terrorism, access to Central Asia, a balance with China._
 
 **Board**
 
 - *sentence 0.1* — figure "gains"
-- *sentence 0.55* — figure shows ind, rus
-- *sentence 1.35* — figure shows deal
-- *sentence 2.1* — figure shows hA
-- *sentence 2.35* — figure shows hZ
-- *on the right answer* — figure shows xz, ta
-- *during the praise 2.3* — point 2. **Strategic and political cooperation:** · More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001.
+- *sentence 0.35* — figure shows ind, rus
+- *sentence 1.2* — figure shows deal
+- *sentence 1.5* — point 2. **Strategic and political cooperation:** · More than 80 bilateral agreements have been signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001. India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism, access to Central Asia and balancing its relations with China.  **[2]**
+- *sentence 2.05* — status line "Examine: who benefits, on which issues"
+- *sentence 2.1* — figure shows glab
+- *sentence 2.2* — figure shows c1
+- *sentence 2.32* — figure shows c2
+- *sentence 2.5* — figure shows c3
+- *sentence 2.7* — figure shows c4
+- *sentence 2.88* — figure shows c5
 
-**Ask (tiles):** Whose heading fits the fact?
+## 5. Reason 3: who gains what?
 
-- ✅ **Aman**
-  > **Ekdum sahi!**  
-  > _Exactly right!_
-  > **Agreements ek strategic aur political rishta banate hain, bilateral yaani do deshon ke beech.**  
-  > _Agreements build a strategic and political relationship; bilateral means between two countries._
-  > **Heading likho, Strategic and political cooperation, phir Aman ka fact.**  
-  > _Write the heading, Strategic and political cooperation, then Aman's fact._
+### s09 · India benefits, or Russia?  (9 s)
 
-- ❌ **Zoya**
-  > **Zoya ki heading teesre reason ki hai, jahan arms aur oil ki baat hogi.**  
-  > _Zoya's heading belongs to the third reason, about arms and oil._
-  > **Agreements kis tarah ka rishta banate hain, phir socho.**  
-  > _What kind of relationship do agreements build; think again._
-
-- ❌ **Both**
-  > **Ek fact ke upar ek hi heading aati hai, aur ye do alag reasons ki headings hain.**  
-  > _One fact takes one heading, and these are the headings of two different reasons._
-  > **Agreements kis tarah ka rishta banate hain, phir socho.**  
-  > _What kind of relationship do agreements build; think again._
-
-
-### s08 · What Examine wants
-
-> **Bahut bachche yahin ruk jaate hain: heading, ek fact, aur agla point.**  
-> _Many students stop right here: a heading, one fact, and on to the next point._
-> **Point 1 me humne heading ke baad poora vision khol kar likha tha.**  
-> _In point 1 we wrote out the whole vision after the heading._
-> **To command word Examine hai, point 2 me abhi kya missing hai?**  
-> _The command word is Examine; what is point 2 still missing?_
-
-**Board**
-
-- *during the praise 1.5* — figure swaps ['hA', 'hZ', 'xz', 'ta'] → ['glab']
-- *during the praise 2.25* — writes "India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism," (wraps)
-- *during the praise 2.45* — figure shows c1
-- *during the praise 2.6* — figure shows c2
-- *during the praise 2.85* — figure shows c3
-- *during the praise 3.3* — figure shows c4
-- *during the praise 3.35* — writes "access to Central Asia and balancing its relations with China." (wraps) (indent 1)  **[2]**
-- *during the praise 3.7* — figure shows c5
-
-**Ask (mcq):** ‘Examine’: what must point 2 still say?
-
-- ❌ **Nothing: the fact is enough**
-  > **Heading aur ek fact se Examine poora nahi hota.**  
-  > _A heading and one fact do not complete Examine._
-  > **Point 1 ko dekho, wahan heading ke baad kitna likha tha, phir socho.**  
-  > _Look at point 1 and how much was written after the heading; think again._
-
-- ✅ **Who gains, on which issues**
-  > **Ye hui na baat!**  
-  > _That's the way!_
-  > **Examine ka matlab hai reason ko kholna, yahan, kisko kya mila, aur kis issue par.**  
-  > _Examine means opening up the reason; here, who gained what, and on which issue._
-  > **Copy par likho: India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism.**  
-  > _Write on the copy: India benefits on issues like Kashmir, energy supplies, sharing information on international terrorism._
-  > **Phir: access to Central Asia and balancing its relations with China.**  
-  > _Then: access to Central Asia and balancing its relations with China._
-
-- ❌ **The history of the friendship**
-  > **Purani kahani is question ne maangi hi nahi.**  
-  > _This question never asked for the old story._
-  > **Wo to 1991 se pehle ki baat ho jaati hai, phir socho.**  
-  > _That slides back to before 1991; think again._
-
-
-## 4. Reason 3: who gains what?
-
-### s09 · Sort the facts
-
-> **Dosti tabhi chalti hai jab dono taraf kuch mile, ek path Russia se India, ek India se Russia.**  
-> _A friendship lasts only when both sides gain: one road from Russia to India, one from India to Russia._
-> **Teesra reason hai cooperation in defence, energy and science, aur yahin bachche direction galat likh dete hain.**  
-> _The third reason is cooperation in defence, energy and science, and this is where students get the direction wrong._
-> **Har fact par poochho, zaroorat kiski thi, to batao, har card kis box me jayega?**  
-> _For each fact ask whose need it was; so, which box does each card go into?_
+> **Teesra reason: Cooperation in defence, energy and science.**  
+> _The third reason: Cooperation in defence, energy and science._
+> **Yahan direction par marks kat-te hain: kaunsa fact kis country ka benefit hai?**  
+> _Marks are lost here on the direction: which fact is which country's benefit?_
 
 **Board**
 
 - *sentence 0.1* — figure "twoway"
-- *sentence 0.3* — figure shows ind, rus
-- *sentence 0.72* — figure shows to_in, q
-- *sentence 0.9* — figure shows to_ru
-- *sentence 1.8* — pulses to_in, to_ru
-- *during the praise 1.45* — figure swaps ['q'] → ['l_ru']
-- *during the praise 1.85* — figure shows l_in
-- *during the praise 1.95* — figure shows both
-- *during the praise 2.2* — point 3. **Cooperation in defence, energy and science:** · Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia.
+- *sentence 0.35* — figure shows ind, rus
+- *sentence 1.3* — figure shows to_in, q
+- *sentence 1.6* — figure shows to_ru
+- *during the praise 1.15* — figure swaps ['q'] → ['l_ru']
+- *during the praise 1.6* — figure shows l_in
 
-**Ask (sort):** Where does each fact go?
+**Ask (sort):** Who benefits from each fact: India or Russia?
 
-- **Oil needs** → India benefits
-  > **Oil ki zaroorat kisko hai, phir socho.**  
-  > _Who needs the oil; think again._
+- **Oil and nuclear energy** → India benefits
+  > **Oil import kaun karta hai, India ya Russia?**  
+  > _Who imports oil, India or Russia?_
+  > **Need jiski, benefit usi ka; phir socho.**  
+  > _The one with the need gets the benefit; think again._
 
-- **Arms market** → Russia benefits
-  > **Arms bechta kaun hai, phir socho.**  
-  > _Who sells the arms; think again._
+- **A market for arms** → Russia benefits
+  > **Arms kaun bechta hai?**  
+  > _Who sells the arms?_
+  > **Market usi country ko mila, phir socho.**  
+  > _That country got the market; think again._
 
 - **Cryogenic rocket** → India benefits
-  > **Rocket ki zaroorat kisko thi, phir socho.**  
-  > _Who needed the rocket; think again._
-
-- **Nuclear energy** → India benefits
-  > **Nuclear plans kiske hain, phir socho.**  
-  > _Whose nuclear plans are these; think again._
+  > **Space industry kis country ki thi jise rocket chahiye tha, phir socho.**  
+  > _Whose space industry needed the rocket; think again._
 
 - **When done:**
-  > **Shabaash!**  
-  > _Well done!_
-  > **Is answer me Russia ka ek benefit hai, uske arms ka market, baaki teeno India ke hain.**  
-  > _In this answer Russia has one benefit, the market for its arms; the other three are India's._
-  > **Isliye point 3 shuru hota hai: Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia.**  
-  > _So point 3 begins: Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia._
+  > **Exactly.**  
+  > _Exactly._
+  > **Arms ka market Russia ka benefit; baaki do India ke.**  
+  > _The market for arms is Russia's benefit; the other two are India's._
 
 - **Hint (if idle):**
-  > **Har card par do sawaal: diya kisne, aur zaroorat kiski thi.**  
-  > _Two questions for every card: who gave it, and who needed it?_
+  > **Har card par poochho: need kis country ki thi?**  
+  > _Ask of each card: which country had the need?_
 
 
-### s10 · Finish the copy
+### s10 · Point 3 and the closing line  (17 s)
 
-> **To pehli line me Russia ka benefit aa gaya, ab India ka.**  
-> _So the first line has Russia's benefit; now India's._
-> **Likho: Russia is important for India’s oil needs and nuclear energy plans.**  
-> _Write: Russia is important for India’s oil needs and nuclear energy plans._
-> **Phir: and it helped India’s space industry by giving the cryogenic rocket when India needed it.**  
-> _Then: and it helped India’s space industry by giving the cryogenic rocket when India needed it._
-> **Ab socho, koi chautha sach reason bhi likh do, to kitne extra marks milenge?**  
-> _Now think: if you also write a fourth true reason, how many extra marks do you get?_
+> **Point three me pehle Russia ka benefit: India, one of the largest arms markets.**  
+> _Point three starts with Russia's benefit: India is one of the largest markets for its arms._
+> **Phir India ke teen: oil needs, nuclear energy plans, aur cryogenic rocket.**  
+> _Then India's three: oil needs, nuclear energy plans, and the cryogenic rocket._
+> **Last me closing line: mutual benefit, trust aur history of friendship.**  
+> _Last, the closing line: mutual benefit, trust and a history of friendship._
 
 **Board**
 
-- *sentence 1.2* — pulses l_in
-- *sentence 1.4* — writes "Russia is important for India’s oil needs and nuclear energy plans," (wraps)
-- *sentence 2.45* — writes "and it helped India’s space industry by giving the cryogenic rocket when India needed it." (wraps) (indent 1)  **[2]**
-- *during the praise 2.3* — writes "Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative." (wraps)
-
-**Ask (tiles):** A fourth true reason: extra marks?
-
-- ✅ **0**
-  > **Sahi jawab!**  
-  > _Right answer!_
-  > **Any three yaani teen points, har ek ke do marks, chautha kitna bhi sach ho, uske koi marks nahi.**  
-  > _Any three means three points of 2 marks each; a fourth, however true, earns nothing._
-  > **Last me closing line: Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative.**  
-  > _Last, the closing line: Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative._
-  > **Copy poori, teen headed points, har ek ke do marks.**  
-  > _The copy is complete: three headed points of 2 marks each._
-
-- ❌ **1**
-  > **Question ne kitne reasons maange the, wahi count hote hain.**  
-  > _Only as many reasons as the question asked for are counted._
-  > **Any three ka matlab yaad karo, phir socho.**  
-  > _Remember what any three means, and think again._
-
-- ❌ **2**
-  > **Har point ke do marks hain, par sirf teen points ke.**  
-  > _Each point carries 2 marks, but only three points do._
-  > **Question ne kitne reasons maange the, phir socho.**  
-  > _How many reasons did the question ask for; think again._
-
+- *sentence 0.3* — point 3. **Cooperation in defence, energy and science:** · Russia benefits because India is one of the largest markets for its arms, and the Indian military gets most of its hardware from Russia. Russia is important for India’s oil needs and nuclear energy plans, and it helped India’s space industry by giving the cryogenic rocket when India needed it.  **[2]**
+- *sentence 1.5* — figure shows both
+- *sentence 2.35* — writes "Thus, mutual benefit, trust and a history of friendship have kept Indo-Russian relations cooperative." (wraps)
 
 ## End
 
-> **Dekha, Riya aur Aman me fark sirf ek phrase ka tha, aur wo tumne khud pakda.**  
-> _See, the difference between Riya and Aman was just one phrase, and you caught it yourself._
-> **After the disintegration yaani December 1991 ke baad, to Russia likho, USSR nahi.**  
-> _After the disintegration means after December 1991, so write Russia, not the USSR._
-> **Har reason me heading, fact, phir use kholo, jaise kisko kya benefit mila, tabhi Examine ka answer poora hota hai.**  
-> _Each reason needs a heading, a fact, and then opening it up, such as who benefits; only then is Examine answered._
-> **Aur multipolar yaani kai powers saath saath co-exist karein.**  
-> _And multipolar means several powers co-existing side by side._
-> **Ye powers kaun hain, wo agla chapter batata hai, Contemporary Centres of Power, jaise European Union, ASEAN aur China.**  
-> _Who these powers are is the next chapter, Contemporary Centres of Power, such as the European Union, ASEAN and China._
+> **Yaad rakho: sirf December 1991 ke baad ke facts.**  
+> _Remember: only facts from after December 1991._
+> **Aur naam Russia likho, USSR nahi.**  
+> _And write the name Russia, not the USSR._
 
-**Remember:** After December 1991: Russia, not the USSR · Each reason: heading, fact, then open it up · Multipolar: several powers co-exist
+**Remember:** Only facts after December 1991 · Write Russia, not the USSR
 
 ## Word cards
 
@@ -457,3 +268,5 @@ _The student also says how sure they are (Sure ×2 · Think so ×1 · Guessing �
 - **Central Asia** — The region of Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan, once republics of the USSR. _Point 2: India gets access to it._
 - **cryogenic rocket** — A rocket engine that burns fuels kept as very cold liquids; it lifts heavy satellites. _Point 3: Russia gave it when India needed it._
 - **mutual benefit** — Both sides gain. _The closing line._
+
+_Total voice: 3.2 minutes in 24 clips._

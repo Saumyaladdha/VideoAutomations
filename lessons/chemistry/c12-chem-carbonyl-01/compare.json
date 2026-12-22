@@ -3,9 +3,12 @@
  "chapter": "Aldehydes, Ketones and Carboxylic Acids",
  "compared_with": [
   "c12-chem-d-block-01",
+  "c12-chem-electrochemistry-01",
   "c12-chem-solutions-01"
  ],
- "pattern": "T T T A:two A:mcq T A:order A:tiles T",
+ "pattern": "A:sort T A:tiles T T A:tiles T T",
  "errors": [],
- "warnings": []
+ "warnings": [
+  "variety: sort asks are in 2 of 4 lessons (budget: 1 in 3): use it only where moving or tapping really teaches"
+ ]
 }

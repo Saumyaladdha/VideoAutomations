@@ -1,31 +1,37 @@
 {
  "lesson": "c12-pol-bipolarity-02",
+ "rules": 2,
+ "rules2": {
+  "marks": 2.0,
+  "row": 2,
+  "max_s": 120,
+  "voice_s": 81,
+  "voice_est_s": 72,
+  "recorded": 18,
+  "clips": 18,
+  "asks": 2,
+  "asks_allowed": [
+   2,
+   2
+  ],
+  "first_ask_s": 18,
+  "longest_talk_s": 41,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [
-  "scene s05 ask option 0: tile text is long; tiles are for short values such as 3/2",
-  "scene s05 ask option 1: tile text is long; tiles are for short values such as 3/2",
-  "scene s05 ask option 2: tile text is long; tiles are for short values such as 3/2",
-  "lesson: the main path is about 3.0 min of speech for 2 marks (target 1.3 to 2.8 min)"
- ],
+ "warnings": [],
  "asks": [
   [
    "s02",
-   "two"
-  ],
-  [
-   "s04",
    "mcq"
   ],
   [
-   "s05",
-   "tiles"
-  ],
-  [
-   "s06",
-   "lightning"
+   "s04",
+   "examine"
   ]
  ],
- "pattern": "T T A:two T A:mcq A:tiles A:lightning",
- "speech_minutes": 4.4,
- "clips": 22
+ "pattern": "T A:mcq T A:examine T",
+ "speech_minutes": 2.3,
+ "clips": 18
 }

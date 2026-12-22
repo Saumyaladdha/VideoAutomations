@@ -5,13 +5,15 @@
   "c12-hist-colonialism-countryside-01",
   "c12-hist-peasants-zamindars-01"
  ],
- "pattern": "T A:two A:catch T T A:sort T T A:mcq A:pick T T T A:mcq T A:mcq",
+ "pattern": "T A:sort T T T T A:mcq A:pick T A:pick T T A:examine T T",
  "errors": [],
  "warnings": [
-  "variety: s03: device \"predict-then-see\" does not usually suit a sort ask (suits mcq, pick, slider, estimate)",
-  "variety: pick asks are in 3 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
-  "variety: catch asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
-  "variety: device \"where-on-figure\" is in 2 of 3 lessons: choose another way to make this point",
-  "variety: device \"predict-then-see\" is in 2 of 3 lessons: choose another way to make this point"
+  "variety: s01b: device \"predict-then-see\" does not usually suit a sort ask (suits mcq, pick, slider, estimate)",
+  "variety: s06: device \"compare-answers\" does not usually suit a pick ask (suits two, mcq)",
+  "variety: same ending as the recent lesson c12-hist-peasants-zamindars-01",
+  "variety: pick asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches",
+  "variety: sort asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
+  "variety: ending \"recap-trap\" is used by 2 of 3 lessons (budget: 1 in 2)",
+  "variety: device \"why\" is in 2 of 3 lessons: choose another way to make this point"
  ]
 }

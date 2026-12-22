@@ -1,0 +1,986 @@
+{
+ "id": "c12-chem-electrochemistry-01",
+ "rules": 2,
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Electrochemistry",
+ "topic": "Galvanic cell and E°cell",
+ "title": "Zn–Cu cell: will it run?",
+ "marks": 4,
+ "pattern": "source-analysis",
+ "format": "case",
+ "source": {
+  "board": "CBSE",
+  "year": 2024,
+  "paper": "Set 56/4/1",
+  "qno": 30
+ },
+ "style": {
+  "hook": "real-life",
+  "opening": "draw-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "what-if-challenge"
+ },
+ "question": {
+  "text": "In a galvanic cell, chemical energy of a redox reaction is converted into electrical energy, whereas in an electrolytic cell the redox reaction occurs on passing electricity. The simplest galvanic cell is in which [[zn|Zn rod is placed in a solution of ZnSO_4]] and [[cu|Cu rod is placed in a solution of CuSO_4]]. The two rods are connected by a [[wire|metallic wire through a voltmeter]]. The two solutions are joined by a [[sb|salt bridge]]. The difference between the two electrode potentials of the two electrodes is known as electromotive force. In the process of electrolysis, the decomposition of a substance takes place by passing an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu^{2+}. This was first formulated by Faraday in the form of laws of electrolysis.\nAnswer the following questions :",
+  "subs": [
+   {
+    "text": "(a) What is the [[fn|function of a salt bridge]] in a galvanic cell ?"
+   },
+   {
+    "text": "(b) [[when|When]] does galvanic cell behave like an electrolytic cell ?"
+   },
+   {
+    "text": "(c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the [[val|value of E°_{cell}]].\n([[ecu|E°_{Cu^{2+}}_{/Cu} = 0.34 V]]) ([[ezn|E°_{Zn^{2+}}_{/Zn} = −0.76 V]])"
+   },
+   {
+    "text": "OR\n(c) How much charge in terms of Faraday is required for the following :\n(i) 1 mol of MnO_4^{−} to Mn^{2+}\n(ii) 1 mol of H_2O to O_2"
+   }
+  ]
+ },
+ "hook": {
+  "title": "CBSE 2024 · Electrochemistry · 4 marks",
+  "text": "A zinc pot, and copper sulphate solution to store in it. Safe or not? The cell in the passage decides."
+ },
+ "intro": [
+  {
+   "hi": "Zinc pot me copper sulphate solution rakh sakte hain?",
+   "dev": "ज़िंक पॉट में कॉपर सल्फ़ेट सॉल्यूशन रख सकते हैं?",
+   "en": "Can copper sulphate solution be kept in a zinc pot?"
+  }
+ ],
+ "parts": [
+  {
+   "key": "a",
+   "label": "(a)",
+   "title": "Function of the salt bridge",
+   "marks": 1
+  },
+  {
+   "key": "b",
+   "label": "(b)",
+   "title": "Galvanic to electrolytic",
+   "marks": 1
+  },
+  {
+   "key": "c",
+   "label": "(c)",
+   "title": "The zinc pot",
+   "marks": 2
+  }
+ ],
+ "figures": {
+  "cell": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A zinc rod in zinc sulphate solution and a copper rod in copper sulphate solution, joined by a wire through a voltmeter and by a salt bridge\"><g data-p=\"zn\"><path d=\"M41.3 96H158.7V136Q158.7 142.7 152 142.7H48Q41.3 142.7 41.3 136Z\" fill=\"#EEF4F8\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD;stroke-opacity:.8\" d=\"M42 96H158\"/><path class=\"ln\" d=\"M36 82H40V136Q40 144 48 144H152Q160 144 160 136V82H164\"/><rect x=\"62\" y=\"47\" width=\"18\" height=\"87\" rx=\"2.5\" fill=\"#C3CCD6\" stroke=\"#5F6F82\" stroke-width=\"2.2\"/><path d=\"M67 52V129\" stroke=\"#fff\" stroke-opacity=\".55\" stroke-width=\"2.4\" stroke-linecap=\"round\" fill=\"none\"/><text class=\"lb t1\" x=\"55\" y=\"67\" text-anchor=\"end\">Zn</text><text class=\"lb sm\" x=\"108\" y=\"131\" text-anchor=\"middle\">ZnSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan></text></g><g data-p=\"cu\"><path d=\"M241.3 96H358.7V136Q358.7 142.7 352 142.7H248Q241.3 142.7 241.3 136Z\" fill=\"#9CCDF2\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD;stroke-opacity:.8\" d=\"M242 96H358\"/><path class=\"ln\" d=\"M236 82H240V136Q240 144 248 144H352Q360 144 360 136V82H364\"/><rect x=\"320\" y=\"47\" width=\"18\" height=\"87\" rx=\"2.5\" fill=\"#DE9255\" stroke=\"#9A5524\" stroke-width=\"2.2\"/><path d=\"M325 52V129\" stroke=\"#fff\" stroke-opacity=\".55\" stroke-width=\"2.4\" stroke-linecap=\"round\" fill=\"none\"/><text class=\"lb t2\" x=\"345\" y=\"67\" text-anchor=\"start\">Cu</text><text class=\"lb sm\" x=\"292\" y=\"131\" text-anchor=\"middle\">CuSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan></text></g><g data-p=\"wire\"><path class=\"ln\" d=\"M71 47V34H329V47\"/></g><g data-p=\"flow\"><path class=\"flow4\" d=\"M71 47V34H329V47\"/><polygon points=\"115.5,27.5 130.5,34 115.5,40.5\" style=\"fill:var(--c4)\"/><polygon points=\"271.5,27.5 286.5,34 271.5,40.5\" style=\"fill:var(--c4)\"/><text class=\"lb sm t4\" x=\"156\" y=\"25\" text-anchor=\"middle\" style=\"font-size:16px\">e<tspan dy=\"-6.5\" style=\"font-size:12.5px\">−</tspan></text><text class=\"lb sm t4\" x=\"244\" y=\"25\" text-anchor=\"middle\" style=\"font-size:16px\">e<tspan dy=\"-6.5\" style=\"font-size:12.5px\">−</tspan></text></g><g data-p=\"wire\"><circle cx=\"200\" cy=\"34\" r=\"12.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"2.4\"/><text class=\"lb sm\" x=\"200\" y=\"39.5\" text-anchor=\"middle\" style=\"font-size:16px\">V</text></g><g data-p=\"bridge\"><path d=\"M143 132V77Q143 67 153 67H247Q257 67 257 77V132\" fill=\"none\" stroke-width=\"14\" style=\"stroke:var(--c5)\" stroke-linejoin=\"round\"/><path d=\"M143 132V77Q143 67 153 67H247Q257 67 257 77V132\" fill=\"none\" stroke-width=\"9.4\" stroke=\"#E9DFF6\" stroke-linejoin=\"round\"/><text class=\"lb sm t5\" x=\"200\" y=\"102\" text-anchor=\"middle\">salt</text><text class=\"lb sm t5\" x=\"200\" y=\"118\" text-anchor=\"middle\">bridge</text></g><g data-p=\"e0\"><text class=\"lb sm t1\" x=\"100\" y=\"164\" text-anchor=\"middle\">E°(Zn<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\">/Zn) = −0.76 V</tspan></text><text class=\"lb sm t2\" x=\"300\" y=\"164\" text-anchor=\"middle\">E°(Cu<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\">/Cu) = +0.34 V</tspan></text></g><g data-p=\"anode\"><text class=\"lb sm t1\" x=\"71\" y=\"15\" text-anchor=\"middle\">anode (−)</text></g><g data-p=\"cathode\"><text class=\"lb sm t2\" x=\"329\" y=\"15\" text-anchor=\"middle\">cathode (+)</text></g></svg>",
+  "cell_a": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The working cell: positive charge builds up round the zinc rod and negative charge round the copper rod; ions of the salt bridge move to balance it\"><g data-p=\"zn\" data-on><path d=\"M41.3 96H158.7V136Q158.7 142.7 152 142.7H48Q41.3 142.7 41.3 136Z\" fill=\"#EEF4F8\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD;stroke-opacity:.8\" d=\"M42 96H158\"/><path class=\"ln\" d=\"M36 82H40V136Q40 144 48 144H152Q160 144 160 136V82H164\"/><rect x=\"62\" y=\"47\" width=\"18\" height=\"87\" rx=\"2.5\" fill=\"#C3CCD6\" stroke=\"#5F6F82\" stroke-width=\"2.2\"/><path d=\"M67 52V129\" stroke=\"#fff\" stroke-opacity=\".55\" stroke-width=\"2.4\" stroke-linecap=\"round\" fill=\"none\"/><text class=\"lb t1\" x=\"55\" y=\"67\" text-anchor=\"end\">Zn</text><text class=\"lb sm\" x=\"108\" y=\"131\" text-anchor=\"middle\">ZnSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan></text></g><g data-p=\"cu\" data-on><path d=\"M241.3 96H358.7V136Q358.7 142.7 352 142.7H248Q241.3 142.7 241.3 136Z\" fill=\"#9CCDF2\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD;stroke-opacity:.8\" d=\"M242 96H358\"/><path class=\"ln\" d=\"M236 82H240V136Q240 144 248 144H352Q360 144 360 136V82H364\"/><rect x=\"320\" y=\"47\" width=\"18\" height=\"87\" rx=\"2.5\" fill=\"#DE9255\" stroke=\"#9A5524\" stroke-width=\"2.2\"/><path d=\"M325 52V129\" stroke=\"#fff\" stroke-opacity=\".55\" stroke-width=\"2.4\" stroke-linecap=\"round\" fill=\"none\"/><text class=\"lb t2\" x=\"345\" y=\"67\" text-anchor=\"start\">Cu</text><text class=\"lb sm\" x=\"292\" y=\"131\" text-anchor=\"middle\">CuSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan></text></g><g data-p=\"wire\" data-on><path class=\"ln\" d=\"M71 47V34H329V47\"/></g><g data-p=\"flow\" data-on><path class=\"flow4\" d=\"M71 47V34H329V47\"/><polygon points=\"115.5,27.5 130.5,34 115.5,40.5\" style=\"fill:var(--c4)\"/><polygon points=\"271.5,27.5 286.5,34 271.5,40.5\" style=\"fill:var(--c4)\"/><text class=\"lb sm t4\" x=\"156\" y=\"25\" text-anchor=\"middle\" style=\"font-size:16px\">e<tspan dy=\"-6.5\" style=\"font-size:12.5px\">−</tspan></text><text class=\"lb sm t4\" x=\"244\" y=\"25\" text-anchor=\"middle\" style=\"font-size:16px\">e<tspan dy=\"-6.5\" style=\"font-size:12.5px\">−</tspan></text></g><g data-p=\"wire\" data-on><circle cx=\"200\" cy=\"34\" r=\"12.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"2.4\"/><text class=\"lb sm\" x=\"200\" y=\"39.5\" text-anchor=\"middle\" style=\"font-size:16px\">V</text></g><g data-p=\"bridge\" data-on><path d=\"M143 132V77Q143 67 153 67H247Q257 67 257 77V132\" fill=\"none\" stroke-width=\"14\" style=\"stroke:var(--c5)\" stroke-linejoin=\"round\"/><path d=\"M143 132V77Q143 67 153 67H247Q257 67 257 77V132\" fill=\"none\" stroke-width=\"9.4\" stroke=\"#E9DFF6\" stroke-linejoin=\"round\"/></g><g data-p=\"anode\" data-on><text class=\"lb sm t1\" x=\"71\" y=\"15\" text-anchor=\"middle\">anode (−)</text></g><g data-p=\"cathode\" data-on><text class=\"lb sm t2\" x=\"329\" y=\"15\" text-anchor=\"middle\">cathode (+)</text></g><g data-p=\"plus\"><circle cx=\"51\" cy=\"109\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"51\" y=\"113.8\" text-anchor=\"middle\" style=\"font-size:14px\">+</text><circle cx=\"51\" cy=\"129\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"51\" y=\"133.8\" text-anchor=\"middle\" style=\"font-size:14px\">+</text><circle cx=\"95\" cy=\"107\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"95\" y=\"111.8\" text-anchor=\"middle\" style=\"font-size:14px\">+</text><circle cx=\"120\" cy=\"107\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"120\" y=\"111.8\" text-anchor=\"middle\" style=\"font-size:14px\">+</text><text class=\"lb sm t1\" x=\"100\" y=\"164\" text-anchor=\"middle\">Zn<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\"> builds up</tspan></text></g><g data-p=\"minus\"><circle cx=\"349\" cy=\"109\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"349\" y=\"113.8\" text-anchor=\"middle\" style=\"font-size:14px\">−</text><circle cx=\"349\" cy=\"129\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"349\" y=\"133.8\" text-anchor=\"middle\" style=\"font-size:14px\">−</text><circle cx=\"305\" cy=\"107\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"305\" y=\"111.8\" text-anchor=\"middle\" style=\"font-size:14px\">−</text><circle cx=\"280\" cy=\"107\" r=\"6.5\" fill=\"#fff\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><text class=\"lb sm\" x=\"280\" y=\"111.8\" text-anchor=\"middle\" style=\"font-size:14px\">−</text><text class=\"lb sm t2\" x=\"300\" y=\"164\" text-anchor=\"middle\">Cu<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\"> used up</tspan></text></g><g data-p=\"ions\"><path class=\"ln s5\" d=\"M232 100H170\"/><polygon points=\"175,94.5 166,100 175,105.5\" style=\"fill:var(--c5)\"/><text class=\"lb sm t5\" x=\"200\" y=\"93\" text-anchor=\"middle\">anions</text><path class=\"ln s5\" d=\"M168 124H230\"/><polygon points=\"225,118.5 234,124 225,129.5\" style=\"fill:var(--c5)\"/><text class=\"lb sm t5\" x=\"200\" y=\"141\" text-anchor=\"middle\">cations</text></g><g data-pick=\"znsol\"><rect x=\"40\" y=\"82\" width=\"120\" height=\"62\" fill=\"transparent\"/></g><g data-pick=\"cusol\"><rect x=\"240\" y=\"82\" width=\"120\" height=\"62\" fill=\"transparent\"/></g><g data-pick=\"stay\"><rect x=\"166\" y=\"57\" width=\"68\" height=\"20\" fill=\"transparent\"/></g></svg>",
+  "cell_b": "<svg viewBox=\"0 0 400 172\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The same cell with an external source in the wire that opposes it\"><g data-p=\"zn\" data-on><path d=\"M41.3 96H158.7V136Q158.7 142.7 152 142.7H48Q41.3 142.7 41.3 136Z\" fill=\"#EEF4F8\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD;stroke-opacity:.8\" d=\"M42 96H158\"/><path class=\"ln\" d=\"M36 82H40V136Q40 144 48 144H152Q160 144 160 136V82H164\"/><rect x=\"62\" y=\"47\" width=\"18\" height=\"87\" rx=\"2.5\" fill=\"#C3CCD6\" stroke=\"#5F6F82\" stroke-width=\"2.2\"/><path d=\"M67 52V129\" stroke=\"#fff\" stroke-opacity=\".55\" stroke-width=\"2.4\" stroke-linecap=\"round\" fill=\"none\"/><text class=\"lb t1\" x=\"55\" y=\"67\" text-anchor=\"end\">Zn</text><text class=\"lb sm\" x=\"108\" y=\"131\" text-anchor=\"middle\">ZnSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan></text></g><g data-p=\"cu\" data-on><path d=\"M241.3 96H358.7V136Q358.7 142.7 352 142.7H248Q241.3 142.7 241.3 136Z\" fill=\"#9CCDF2\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD;stroke-opacity:.8\" d=\"M242 96H358\"/><path class=\"ln\" d=\"M236 82H240V136Q240 144 248 144H352Q360 144 360 136V82H364\"/><rect x=\"320\" y=\"47\" width=\"18\" height=\"87\" rx=\"2.5\" fill=\"#DE9255\" stroke=\"#9A5524\" stroke-width=\"2.2\"/><path d=\"M325 52V129\" stroke=\"#fff\" stroke-opacity=\".55\" stroke-width=\"2.4\" stroke-linecap=\"round\" fill=\"none\"/><text class=\"lb t2\" x=\"345\" y=\"67\" text-anchor=\"start\">Cu</text><text class=\"lb sm\" x=\"292\" y=\"131\" text-anchor=\"middle\">CuSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan></text></g><g data-p=\"wire\" data-on><path class=\"ln\" d=\"M71 47V34H329V47\"/></g><g data-p=\"rev\"><path class=\"flow4\" d=\"M329 47V34H71V47\"/><polygon points=\"114.5,27.5 99.5,34 114.5,40.5\" style=\"fill:var(--c4)\"/><polygon points=\"298.5,27.5 283.5,34 298.5,40.5\" style=\"fill:var(--c4)\"/><text class=\"lb sm t4\" x=\"84\" y=\"25\" text-anchor=\"middle\" style=\"font-size:16px\">e<tspan dy=\"-6.5\" style=\"font-size:12.5px\">−</tspan></text><text class=\"lb sm t4\" x=\"316\" y=\"25\" text-anchor=\"middle\" style=\"font-size:16px\">e<tspan dy=\"-6.5\" style=\"font-size:12.5px\">−</tspan></text></g><g data-p=\"src\"><rect x=\"128\" y=\"20\" width=\"144\" height=\"28\" rx=\"7\" fill=\"#fff\"/><rect class=\"s3 f3\" x=\"128\" y=\"20\" width=\"144\" height=\"28\" rx=\"7\" stroke-width=\"2.4\"/><text class=\"lb sm t3\" x=\"139\" y=\"39.5\" text-anchor=\"middle\" style=\"font-size:17px\">−</text><text class=\"lb sm t3\" x=\"261\" y=\"39.5\" text-anchor=\"middle\" style=\"font-size:17px\">+</text><text class=\"lb sm t3\" x=\"200\" y=\"39\" text-anchor=\"middle\" style=\"font-size:15px\">source : E<tspan dy=\"4.5\" style=\"font-size:12.5px\">ext</tspan></text></g><g data-p=\"bridge\" data-on><path d=\"M143 132V77Q143 67 153 67H247Q257 67 257 77V132\" fill=\"none\" stroke-width=\"14\" style=\"stroke:var(--c5)\" stroke-linejoin=\"round\"/><path d=\"M143 132V77Q143 67 153 67H247Q257 67 257 77V132\" fill=\"none\" stroke-width=\"9.4\" stroke=\"#E9DFF6\" stroke-linejoin=\"round\"/><text class=\"lb sm t5\" x=\"200\" y=\"102\" text-anchor=\"middle\">salt</text><text class=\"lb sm t5\" x=\"200\" y=\"118\" text-anchor=\"middle\">bridge</text></g><g data-p=\"znback\"><text class=\"lb sm t1\" x=\"100\" y=\"164\" text-anchor=\"middle\">Zn deposits</text></g><g data-p=\"cuout\"><text class=\"lb sm t2\" x=\"300\" y=\"164\" text-anchor=\"middle\">Cu dissolves</text></g></svg>",
+  "pot": "<svg viewBox=\"0 0 400 158\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A zinc pot holding blue copper sulphate solution\"><g data-p=\"pot\" data-on><path d=\"M114 42H286V110Q286 116 280 116H120Q114 116 114 110Z\" fill=\"#9CCDF2\"/><path d=\"M98 22H114V110Q114 116 120 116H280Q286 116 286 110V22H302V29H296V116Q296 126 286 126H114Q104 126 104 116V29H98Z\" fill=\"#C3CCD6\" stroke=\"#5F6F82\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path class=\"ln thin\" style=\"stroke:#7FB4DD\" d=\"M115 42H285\"/><path class=\"ln thin\" style=\"stroke:#8a96a3;stroke-opacity:.6\" d=\"M78 130H322\"/></g><g data-p=\"names\"><text class=\"lb sm t1\" x=\"46\" y=\"40\" text-anchor=\"middle\">zinc pot</text><path class=\"ln thin s1\" d=\"M78 36H95\"/><text class=\"lb sm\" x=\"200\" y=\"59\" text-anchor=\"middle\">CuSO<tspan dy=\"4.5\" style=\"font-size:12.5px\">4</tspan><tspan dy=\"-4.5\"> solution</tspan></text></g><g data-p=\"same\"><text class=\"lb sm t1\" x=\"46\" y=\"57\" text-anchor=\"middle\">Zn(s)</text><text class=\"lb t2\" x=\"200\" y=\"82\" text-anchor=\"middle\" style=\"font-size:18px\">Cu<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\">(aq)</tspan></text></g><g data-p=\"e0\"><text class=\"lb sm t1\" x=\"104\" y=\"148\" text-anchor=\"middle\">E°(Zn<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\">/Zn) = −0.76 V</tspan></text><text class=\"lb sm t2\" x=\"296\" y=\"148\" text-anchor=\"middle\">E°(Cu<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan><tspan dy=\"6.5\">/Cu) = +0.34 V</tspan></text></g><g data-p=\"attack\"><path d=\"M115.8 47V108Q115.8 114.2 122 114.2H278Q284.2 114.2 284.2 108V47\" fill=\"none\" stroke=\"#DE9255\" stroke-width=\"4\" stroke-linecap=\"round\"/><path class=\"ln thin s1\" style=\"stroke-width:2.2\" d=\"M120 100H144\"/><polygon points=\"139,95 147,100 139,105\" style=\"fill:var(--c1)\"/><text class=\"lb sm t1\" x=\"154\" y=\"105\" text-anchor=\"start\">Zn<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan></text><path class=\"ln thin s1\" style=\"stroke-width:2.2\" d=\"M280 100H256\"/><polygon points=\"261,95 253,100 261,105\" style=\"fill:var(--c1)\"/><text class=\"lb sm t1\" x=\"246\" y=\"105\" text-anchor=\"end\">Zn<tspan dy=\"-6.5\" style=\"font-size:12.5px\">2+</tspan></text><text class=\"lb sm t1\" x=\"104\" y=\"148\" text-anchor=\"middle\">Zn dissolves</text><text class=\"lb sm t2\" x=\"296\" y=\"148\" text-anchor=\"middle\">Cu deposits</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "cell",
+   "title": "The cell in the passage",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Draw the cell",
+     "say": [
+      {
+       "hi": "Passage ka cell: zinc rod zinc sulphate me, copper rod copper sulphate me.",
+       "dev": "पैसेज का सेल: ज़िंक रॉड ज़िंक सल्फ़ेट में, कॉपर रॉड कॉपर सल्फ़ेट में।",
+       "en": "The cell of the passage: a zinc rod in zinc sulphate, a copper rod in copper sulphate."
+      },
+      {
+       "hi": "Wire, voltmeter aur salt bridge inhe jodte hain.",
+       "dev": "वायर, वोल्टमीटर और सॉल्ट ब्रिज इन्हें जोड़ते हैं।",
+       "en": "A wire, a voltmeter and a salt bridge join them."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "cell"
+      },
+      {
+       "at": 0,
+       "type": "question"
+      },
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "zn"
+       ]
+      },
+      {
+       "at": 0.3,
+       "type": "mark",
+       "target": "zn",
+       "style": "underline"
+      },
+      {
+       "at": 0.6,
+       "type": "show",
+       "ids": [
+        "cu"
+       ]
+      },
+      {
+       "at": 0.7,
+       "type": "mark",
+       "target": "cu",
+       "style": "underline"
+      },
+      {
+       "at": 1.1,
+       "type": "show",
+       "ids": [
+        "wire"
+       ]
+      },
+      {
+       "at": 1.2,
+       "type": "mark",
+       "target": "wire",
+       "style": "underline"
+      },
+      {
+       "at": 1.5,
+       "type": "show",
+       "ids": [
+        "bridge"
+       ]
+      },
+      {
+       "at": 1.6,
+       "type": "mark",
+       "target": "sb",
+       "style": "underline"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "The anode and its sign",
+     "say": [
+      {
+       "hi": "Dono ke reduction potentials data me hain.",
+       "dev": "दोनों के रिडक्शन पोटेंशियल्स डेटा में हैं।",
+       "en": "The reduction potentials of both are in the data."
+      },
+      {
+       "hi": "To anode kaun sa rod hai, aur uska sign?",
+       "dev": "तो एनोड कौन सा रॉड है, और उसका साइन?",
+       "en": "So which rod is the anode, and what is its sign?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0.15,
+       "type": "show",
+       "ids": [
+        "e0"
+       ]
+      },
+      {
+       "at": 0.3,
+       "type": "mark",
+       "target": "ecu",
+       "style": "underline"
+      },
+      {
+       "at": 0.5,
+       "type": "mark",
+       "target": "ezn",
+       "style": "underline"
+      },
+      {
+       "at": "ok:1.05",
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "Lower reduction potential : oxidised : anode"
+      },
+      {
+       "at": "ok:1.3",
+       "type": "show",
+       "ids": [
+        "anode",
+        "flow"
+       ]
+      },
+      {
+       "at": "ok:1.4",
+       "type": "write",
+       "color": "blue",
+       "text": "Anode (−) : Zn → Zn^{2+} + 2e^{−}"
+      },
+      {
+       "at": "ok:1.75",
+       "type": "show",
+       "ids": [
+        "cathode"
+       ]
+      },
+      {
+       "at": "ok:1.8",
+       "type": "write",
+       "color": "blue",
+       "text": "Cathode (+) : Cu^{2+} + 2e^{−} → Cu"
+      },
+      {
+       "at": "ok:1.9",
+       "type": "status",
+       "text": "electrons flow from Zn to Cu",
+       "tone": "green"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "units-or-sign",
+      "prompt": "Which rod is the anode of this cell, and what is its sign?",
+      "xp": 10,
+      "options": [
+       {
+        "v": "znp",
+        "t": "Zn (+)",
+        "say": [
+         {
+          "hi": "Rod sahi; par anode electrons wire me chhodta hai, to uska sign kya hoga, phir socho.",
+          "dev": "रॉड सही; पर एनोड इलेक्ट्रॉन्स वायर में छोड़ता है, तो उसका साइन क्या होगा, फिर सोचो।",
+          "en": "The rod is right; but the anode gives electrons to the wire, so what is its sign; think again."
+         }
+        ]
+       },
+       {
+        "v": "cum",
+        "t": "Cu (−)",
+        "say": [
+         {
+          "hi": "Anode par oxidation hota hai; kis rod ka reduction potential lower hai, phir socho.",
+          "dev": "एनोड पर ऑक्सिडेशन होता है; किस रॉड का रिडक्शन पोटेंशियल लोअर है, फिर सोचो।",
+          "en": "Oxidation happens at the anode; which rod has the lower reduction potential; think again."
+         }
+        ]
+       },
+       {
+        "v": "znm",
+        "t": "Zn (−)",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi!",
+          "dev": "सही!",
+          "en": "Right!"
+         },
+         {
+          "hi": "Zinc ka reduction potential lower hai: wahi oxidise hota hai, anode, negative.",
+          "dev": "ज़िंक का रिडक्शन पोटेंशियल लोअर है: वही ऑक्सिडाइज़ होता है, एनोड, नेगेटिव।",
+          "en": "Zinc has the lower reduction potential: it is oxidised, the anode, negative."
+         }
+        ]
+       },
+       {
+        "v": "cup",
+        "t": "Cu (+)",
+        "say": [
+         {
+          "hi": "Copper ka reduction potential higher hai, woh reduce hoga; anode par kya hota hai, phir socho.",
+          "dev": "कॉपर का रिडक्शन पोटेंशियल हायर है, वो रिड्यूस होगा; एनोड पर क्या होता है, फिर सोचो।",
+          "en": "Copper has the higher reduction potential, it will be reduced; what happens at the anode; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Data me dono E° values compare karo.",
+        "dev": "डेटा में दोनों ई नॉट वैल्यूज़ कम्पेयर करो।",
+        "en": "Compare the two E° values in the data."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa",
+   "part": "a",
+   "title": "(a) The salt bridge",
+   "scenes": [
+    {
+     "id": "s03",
+     "title": "Where the anions go",
+     "say": [
+      {
+       "hi": "Part (a): salt bridge ka function.",
+       "dev": "पार्ट ए: सॉल्ट ब्रिज का फ़ंक्शन।",
+       "en": "Part (a): the function of the salt bridge."
+      },
+      {
+       "hi": "Bridge me ek salt ka solution hai: uske anions aur cations move kar sakte hain.",
+       "dev": "ब्रिज में एक सॉल्ट का सॉल्यूशन है: उसके एनायन्स और कैटायन्स मूव कर सकते हैं।",
+       "en": "The bridge holds a salt solution: its anions and cations can move."
+      },
+      {
+       "hi": "Cell chal raha hai: bridge ke anions kahan jaayenge?",
+       "dev": "सेल चल रहा है: ब्रिज के एनायन्स कहाँ जाएँगे?",
+       "en": "The cell is running: where will the anions of the bridge go?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "cell_a"
+      },
+      {
+       "at": 0,
+       "type": "question",
+       "only": 0
+      },
+      {
+       "at": 0.4,
+       "type": "mark",
+       "target": "fn",
+       "style": "highlight"
+      },
+      {
+       "at": 1.3,
+       "type": "pulse",
+       "ids": [
+        "bridge"
+       ]
+      },
+      {
+       "at": "ok:1.1",
+       "type": "show",
+       "ids": [
+        "plus"
+       ]
+      },
+      {
+       "at": "ok:1.45",
+       "type": "show",
+       "ids": [
+        "minus"
+       ]
+      },
+      {
+       "at": "ok:1.6",
+       "type": "show",
+       "ids": [
+        "ions"
+       ]
+      },
+      {
+       "at": "ok:1.8",
+       "type": "status",
+       "text": "anions → Zn side, cations → Cu side",
+       "tone": "green"
+      }
+     ],
+     "ask": {
+      "kind": "pick",
+      "device": "predict-then-see",
+      "prompt": "Tap where the anions of the salt bridge go",
+      "xp": 10,
+      "options": [
+       {
+        "v": "znsol",
+        "t": "zinc sulphate solution",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sharp!",
+          "dev": "शार्प!",
+          "en": "Sharp!"
+         },
+         {
+          "hi": "Zinc side par extra zinc ions hain: anions wahin jaate hain, solution neutral.",
+          "dev": "ज़िंक साइड पर एक्स्ट्रा ज़िंक आयन्स हैं: एनायन्स वहीं जाते हैं, सॉल्यूशन न्यूट्रल।",
+          "en": "The zinc side has extra zinc ions: the anions go there, and the solution stays neutral."
+         }
+        ]
+       },
+       {
+        "v": "cusol",
+        "t": "copper sulphate solution",
+        "say": [
+         {
+          "hi": "Copper side par copper ions decrease ho rahe hain; extra positive charge kahan hai, phir socho.",
+          "dev": "कॉपर साइड पर कॉपर आयन्स डिक्रीज़ हो रहे हैं; एक्स्ट्रा पॉज़िटिव चार्ज कहाँ है, फिर सोचो।",
+          "en": "On the copper side, copper ions are decreasing; where is the extra positive charge; think again."
+         }
+        ]
+       },
+       {
+        "v": "stay",
+        "t": "the salt bridge (they stay in it)",
+        "say": [
+         {
+          "hi": "Bridge ke ions solutions me jaate hain, tabhi charge balance hota hai; kahan, phir socho.",
+          "dev": "ब्रिज के आयन्स सॉल्यूशन्स में जाते हैं, तभी चार्ज बैलेंस होता है; कहाँ, फिर सोचो।",
+          "en": "The ions of the bridge move into the solutions, only then is the charge balanced; where; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Yaad karo: anode par kaun sa ion ban raha hai?",
+        "dev": "याद करो: एनोड पर कौन सा आयन बन रहा है?",
+        "en": "Recall: which ion is being formed at the anode?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s04",
+     "title": "The answer for (a)",
+     "say": [
+      {
+       "hi": "Likho: salt bridge ions ka flow allow karta hai, aur electrical neutrality maintain karta hai.",
+       "dev": "लिखो: सॉल्ट ब्रिज आयन्स का फ़्लो अलाउ करता है, और इलेक्ट्रिकल न्यूट्रैलिटी मेंटेन करता है।",
+       "en": "Write: the salt bridge allows the flow of ions and maintains electrical neutrality."
+      },
+      {
+       "hi": "Dhyan rakho: ions likhna, electrons nahi; yahin 1 mark kat-ta hai.",
+       "dev": "ध्यान रखो: आयन्स लिखना, इलेक्ट्रॉन्स नहीं; यहीं वन मार्क कटता है।",
+       "en": "Take care: write ions, not electrons; this is where the 1 mark is lost."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.3,
+       "type": "point",
+       "n": "(a)",
+       "text": "The salt bridge allows the **flow of ions** between the two solutions and maintains their **electrical neutrality**.",
+       "mark": "1"
+      },
+      {
+       "at": 1.3,
+       "type": "write",
+       "size": "sm",
+       "color": "red",
+       "text": "Write ions : electrons stay in the wire"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pb",
+   "part": "b",
+   "title": "(b) Galvanic to electrolytic",
+   "scenes": [
+    {
+     "id": "s05",
+     "title": "An opposing source",
+     "say": [
+      {
+       "hi": "Part (b) ke liye voltmeter hatao, aur ek external source lagao jo cell ko oppose kare.",
+       "dev": "पार्ट बी के लिए वोल्टमीटर हटाओ, और एक एक्सटर्नल सोर्स लगाओ जो सेल को अपोज़ करे।",
+       "en": "For part (b), remove the voltmeter and connect an external source that opposes the cell."
+      },
+      {
+       "hi": "Cell backwards kab chalega, aur tab kaun sa rod dissolve hoga?",
+       "dev": "सेल बैकवर्ड्स कब चलेगा, और तब कौन सा रॉड डिज़ॉल्व होगा?",
+       "en": "When will the cell run backwards, and which rod will dissolve then?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "cell_b"
+      },
+      {
+       "at": 0,
+       "type": "question",
+       "only": 1
+      },
+      {
+       "at": 0.25,
+       "type": "mark",
+       "target": "when",
+       "style": "highlight"
+      },
+      {
+       "at": 0.55,
+       "type": "show",
+       "ids": [
+        "src"
+       ]
+      },
+      {
+       "at": "ok:1.1",
+       "type": "show",
+       "ids": [
+        "rev"
+       ]
+      },
+      {
+       "at": "ok:1.2",
+       "type": "status",
+       "text": "E_{ext} > E_{cell} : electrons go Cu → Zn",
+       "tone": "green"
+      },
+      {
+       "at": "ok:1.5",
+       "type": "show",
+       "ids": [
+        "cuout"
+       ]
+      },
+      {
+       "at": "ok:1.75",
+       "type": "show",
+       "ids": [
+        "znback"
+       ]
+      }
+     ],
+     "ask": {
+      "kind": "cell",
+      "device": "where-in-grid",
+      "prompt": "When does the cell run backwards, and which rod then dissolves?",
+      "xp": 15,
+      "label": "Tap one of the 6 boxes",
+      "rows": 3,
+      "cols": 2,
+      "bracket": "none",
+      "ok": [
+       3,
+       2
+      ],
+      "value": "✓",
+      "rowh": [
+       "E_{ext} < E_{cell}",
+       "E_{ext} = E_{cell}",
+       "E_{ext} > E_{cell}"
+      ],
+      "colh": [
+       "Zn dissolves",
+       "Cu dissolves"
+      ],
+      "wrong": [
+       {
+        "cell": [
+         3,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Condition sahi; par ab zinc ions electrons lekar zinc bante hain: dissolve kaun hoga, phir socho.",
+          "dev": "कंडीशन सही; पर अब ज़िंक आयन्स इलेक्ट्रॉन्स लेकर ज़िंक बनते हैं: डिज़ॉल्व कौन होगा, फिर सोचो।",
+          "en": "The condition is right; but now zinc ions take electrons and become zinc: so which rod dissolves; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         2,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Equal par dono potentials balance: na zinc dissolve, na copper; reverse kab hoga, phir socho.",
+          "dev": "इक्वल पर दोनों पोटेंशियल्स बैलेंस: न ज़िंक डिज़ॉल्व, न कॉपर; रिवर्स कब होगा, फिर सोचो।",
+          "en": "At equal the two potentials balance: neither zinc nor copper dissolves; when does it reverse; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         2,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Equal par current zero hai: reaction sirf rukta hai; reverse kab hoga, phir socho.",
+          "dev": "इक्वल पर करंट ज़ीरो है: रिएक्शन सिर्फ़ रुकता है; रिवर्स कब होगा, फिर सोचो।",
+          "en": "At equal the current is zero: the reaction only stops; when does it reverse; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         1,
+         1
+        ],
+        "say": [
+         {
+          "hi": "Ye to cell ka apna hi reaction hai, galvanic; backwards kab chalega, phir socho.",
+          "dev": "ये तो सेल का अपना ही रिएक्शन है, गैल्वैनिक; बैकवर्ड्स कब चलेगा, फिर सोचो।",
+          "en": "That is the cell's own reaction, galvanic; when will it run backwards; think again."
+         }
+        ]
+       },
+       {
+        "cell": [
+         1,
+         2
+        ],
+        "say": [
+         {
+          "hi": "Small E external cell ko reverse nahi kar sakta; kitna E external chahiye, phir socho.",
+          "dev": "स्मॉल ई एक्सटर्नल सेल को रिवर्स नहीं कर सकता; कितना ई एक्सटर्नल चाहिए, फिर सोचो।",
+          "en": "A small E external cannot reverse the cell; how much E external is needed; think again."
+         }
+        ]
+       }
+      ],
+      "ok_say": [
+       {
+        "hi": "Bilkul sahi!",
+        "dev": "बिल्कुल सही!",
+        "en": "Exactly right!"
+       },
+       {
+        "hi": "Greater hote hi reaction reverse: copper dissolve hota hai, zinc deposit.",
+        "dev": "ग्रेटर होते ही रिएक्शन रिवर्स: कॉपर डिज़ॉल्व होता है, ज़िंक डिपॉज़िट।",
+        "en": "As soon as it is greater, the reaction reverses: copper dissolves, zinc deposits."
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Reverse me dono rods ka role exchange hota hai: ab oxidation kahan hoga?",
+        "dev": "रिवर्स में दोनों रॉड्स का रोल एक्सचेंज होता है: अब ऑक्सिडेशन कहाँ होगा?",
+        "en": "In reverse the two rods exchange roles: where does oxidation happen now?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s06",
+     "title": "The answer for (b)",
+     "say": [
+      {
+       "hi": "Part (b) ki line: jab external opposite potential, cell potential se greater ho.",
+       "dev": "पार्ट बी की लाइन: जब एक्सटर्नल ऑपोज़िट पोटेंशियल, सेल पोटेंशियल से ग्रेटर हो।",
+       "en": "The line for part (b): when the external opposite potential is greater than the cell potential."
+      },
+      {
+       "hi": "Symbols me: E external greater than E cell, 1 mark.",
+       "dev": "सिम्बल्स में: ई एक्सटर्नल ग्रेटर दैन ई सेल, वन मार्क।",
+       "en": "In symbols: E external greater than E cell, 1 mark."
+      },
+      {
+       "hi": "Sirf equal likha to galat: tab cell bas ruk jaata hai.",
+       "dev": "सिर्फ़ इक्वल लिखा तो ग़लत: तब सेल बस रुक जाता है।",
+       "en": "Writing only 'equal' is wrong: then the cell just stops."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.4,
+       "type": "point",
+       "n": "(b)",
+       "text": "When the external opposite potential is greater than the cell potential : **E_{ext} > E_{cell}**",
+       "mark": "1"
+      },
+      {
+       "at": 1.3,
+       "type": "pulse",
+       "ids": [
+        "rev"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "size": "sm",
+       "color": "red",
+       "text": "E_{ext} = E_{cell} : the reaction only stops"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pc",
+   "part": "c",
+   "title": "(c) The zinc pot",
+   "scenes": [
+    {
+     "id": "s07",
+     "title": "E°cell for the pot",
+     "say": [
+      {
+       "hi": "Part (c) me OR hai: ek hi likhna hai, yahan zinc pot wala.",
+       "dev": "पार्ट सी में ऑर है: एक ही लिखना है, यहाँ ज़िंक पॉट वाला।",
+       "en": "Part (c) has an OR: write only one, here the zinc pot one."
+      },
+      {
+       "hi": "Zinc pot me copper sulphate, yaani zinc metal aur copper ions saath.",
+       "dev": "ज़िंक पॉट में कॉपर सल्फ़ेट, यानी ज़िंक मेटल और कॉपर आयन्स साथ।",
+       "en": "Copper sulphate in a zinc pot, that is, zinc metal and copper ions together."
+      },
+      {
+       "hi": "Formula: E° cell equals E° cathode minus E° anode.",
+       "dev": "फ़ॉर्मूला: ई नॉट सेल इक्वल्स ई नॉट कैथोड माइनस ई नॉट एनोड।",
+       "en": "The formula: E° cell equals E° cathode minus E° anode."
+      },
+      {
+       "hi": "Data ki values khud rakho: E° cell kitna, aur solution store hoga ya nahi?",
+       "dev": "डेटा की वैल्यूज़ ख़ुद रखो: ई नॉट सेल कितना, और सॉल्यूशन स्टोर होगा या नहीं?",
+       "en": "Put in the values of the data yourself: what is E° cell, and can the solution be stored or not?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "pot"
+      },
+      {
+       "at": 0,
+       "type": "question",
+       "only": 2
+      },
+      {
+       "at": 0.4,
+       "type": "write",
+       "size": "sm",
+       "color": "red",
+       "text": "OR in (c) : write only one. Here : zinc pot"
+      },
+      {
+       "at": 1.25,
+       "type": "show",
+       "ids": [
+        "names"
+       ]
+      },
+      {
+       "at": 1.7,
+       "type": "show",
+       "ids": [
+        "same"
+       ]
+      },
+      {
+       "at": 2.2,
+       "type": "mark",
+       "target": "val",
+       "style": "highlight"
+      },
+      {
+       "at": 2.2,
+       "type": "show",
+       "ids": [
+        "e0"
+       ]
+      },
+      {
+       "at": 2.4,
+       "type": "write",
+       "color": "blue",
+       "text": "E°_{cell} = E°_{cathode} − E°_{anode}"
+      },
+      {
+       "at": 3.2,
+       "type": "mark",
+       "target": "ecu",
+       "style": "underline"
+      },
+      {
+       "at": 3.4,
+       "type": "mark",
+       "target": "ezn",
+       "style": "underline"
+      },
+      {
+       "at": "ok:1.1",
+       "type": "write",
+       "size": "sm",
+       "color": "blue",
+       "text": "Cathode : Cu · Anode : Zn (oxidised)"
+      },
+      {
+       "at": "ok:1.45",
+       "type": "write",
+       "color": "green",
+       "text": "E°_{cell} = 0.34 V − (−0.76 V) = +1.10 V",
+       "mark": "1"
+      },
+      {
+       "at": "ok:1.8",
+       "type": "write",
+       "size": "sm",
+       "color": "red",
+       "text": "(negative anode value : keep the bracket)"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "device": "compute",
+      "prompt": "Find E°_{cell} for the pot. Can it store the solution?",
+      "xp": 15,
+      "options": [
+       {
+        "v": "slip",
+        "t": "−0.42 V : it can be stored",
+        "say": [
+         {
+          "hi": "Anode ki value negative hai; formula ke minus ke saath woh kya banegi, phir socho.",
+          "dev": "एनोड की वैल्यू नेगेटिव है; फ़ॉर्मूला के माइनस के साथ वो क्या बनेगी, फिर सोचो।",
+          "en": "The anode value is negative; with the minus of the formula, what does it become; think again."
+         }
+        ]
+       },
+       {
+        "v": "read",
+        "t": "+1.10 V : it can be stored",
+        "say": [
+         {
+          "hi": "Value sahi hai; par positive E° cell par reaction chalta hai ya rukta hai, phir socho.",
+          "dev": "वैल्यू सही है; पर पॉज़िटिव ई नॉट सेल पर रिएक्शन चलता है या रुकता है, फिर सोचो।",
+          "en": "The value is right; but with a positive E° cell, does the reaction run or stop; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "+1.10 V : it cannot be stored",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Exactly right!"
+         },
+         {
+          "hi": "Minus ka minus plus: E° cell plus 1.10 volt.",
+          "dev": "माइनस का माइनस प्लस: ई नॉट सेल प्लस वन पॉइंट वन ज़ीरो वोल्ट।",
+          "en": "Minus of a minus is plus: E° cell is plus 1.10 volts."
+         }
+        ]
+       },
+       {
+        "v": "mag",
+        "t": "+0.42 V : it cannot be stored",
+        "say": [
+         {
+          "hi": "Verdict sahi; par zinc ki value uske minus sign ke saath rakho, phir socho.",
+          "dev": "वर्डिक्ट सही; पर ज़िंक की वैल्यू उसके माइनस साइन के साथ रखो, फिर सोचो।",
+          "en": "The verdict is right; but put in the zinc value with its minus sign; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Pehle decide karo cathode kaun hai, phir values sign ke saath rakho.",
+        "dev": "पहले डिसाइड करो कैथोड कौन है, फिर वैल्यूज़ साइन के साथ रखो।",
+        "en": "First decide which is the cathode, then put in the values with their signs."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s08",
+     "title": "The answer for (c)",
+     "say": [
+      {
+       "hi": "E° cell positive hai, to ye reaction spontaneous hai.",
+       "dev": "ई नॉट सेल पॉज़िटिव है, तो ये रिएक्शन स्पॉन्टेनियस है।",
+       "en": "E° cell is positive, so this reaction is spontaneous."
+      },
+      {
+       "hi": "Zinc dissolve hota hai aur copper deposit: pot damage ho jaata hai.",
+       "dev": "ज़िंक डिज़ॉल्व होता है और कॉपर डिपॉज़िट: पॉट डैमेज हो जाता है।",
+       "en": "Zinc dissolves and copper deposits: the pot gets damaged."
+      },
+      {
+       "hi": "Isliye last line: copper sulphate zinc pot me store nahi kar sakte.",
+       "dev": "इसलिए लास्ट लाइन: कॉपर सल्फ़ेट ज़िंक पॉट में स्टोर नहीं कर सकते।",
+       "en": "So the last line: copper sulphate cannot be stored in a zinc pot."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.5,
+       "type": "write",
+       "color": "blue",
+       "text": "Zn(s) + Cu^{2+}(aq) → Zn^{2+}(aq) + Cu(s)"
+      },
+      {
+       "at": 1.2,
+       "type": "swap",
+       "hide": [
+        "e0"
+       ],
+       "show": [
+        "attack"
+       ]
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "wrap": true,
+       "color": "green",
+       "text": "∴ E°_{cell} is positive, so the reaction is spontaneous and CuSO_4 cannot be stored in a zinc pot.",
+       "mark": "1"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "E°_{cell} = E°_{cathode} − E°_{anode}",
+  "Negative anode value : keep the bracket"
+ ],
+ "words": [
+  [
+   "galvanic cell",
+   "A cell that changes the chemical energy of a spontaneous redox reaction into electrical energy.",
+   "The Zn–Cu cell of the passage is one."
+  ],
+  [
+   "electrolytic cell",
+   "A cell in which electrical energy from outside carries out a non-spontaneous redox reaction.",
+   "Part (b) asks when the galvanic cell starts to behave like one."
+  ],
+  [
+   "electromotive force (emf)",
+   "The difference between the electrode potentials of the two electrodes of a cell, when no current is drawn.",
+   "The passage defines it; part (c) needs its standard value, E°_{cell}."
+  ],
+  [
+   "electrode potential (E°)",
+   "The standard reduction potential of an electrode, measured against the standard hydrogen electrode.",
+   "The question gives it for the copper electrode and for the zinc electrode."
+  ],
+  [
+   "spontaneous",
+   "Takes place by itself, with no energy supplied from outside.",
+   "Part (c) turns on whether the reaction in the pot is spontaneous."
+  ]
+ ],
+ "end": {
+  "title": "Zn–Cu cell: E°_{cell} = +1.10 V",
+  "answer": true,
+  "card": "ZnSO_4 in a Cu pot : E°_{cell} = −0.76 V − (+0.34 V) = −1.10 V : can be stored",
+  "card_at": 1.2,
+  "say": [
+   {
+    "hi": "Yaad rakho: cathode minus anode, negative value bracket me.",
+    "dev": "याद रखो: कैथोड माइनस एनोड, नेगेटिव वैल्यू ब्रैकेट में।",
+    "en": "Remember: cathode minus anode, the negative value in a bracket."
+   },
+   {
+    "hi": "Copper pot me zinc sulphate: E° cell negative, store ho sakta hai.",
+    "dev": "कॉपर पॉट में ज़िंक सल्फ़ेट: ई नॉट सेल नेगेटिव, स्टोर हो सकता है।",
+    "en": "Zinc sulphate in a copper pot: E° cell is negative, it can be stored."
+   }
+  ],
+  "remember_at": [
+   0.35,
+   0.8
+  ]
+ }
+}

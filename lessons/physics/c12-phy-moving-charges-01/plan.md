@@ -258,3 +258,58 @@ The range for 5 marks is 290 to 440 s (667 to 1,012 words); `validate.py` fails 
 - **Half-hidden line stubs under the pinned figure** (360x640): the bottoms of lines that have scrolled away show between the figure and the next line. The top edge of the board should mask, or fade, the whole row.
 - **Status line in a section without a figure** is not shown (found in s08 this round).
 - **Section bars are uppercase,** so "(a)" shows as "(A)" and "dB" would show as "DB". This lesson's section 3 is now "(a) Which part survives?" to avoid "DB".
+
+## Reshaped for rules version 2 (21 December 2026)
+
+Rewritten after the teachers' review (`pipeline/rules/teacher-review.md`); the script is in `reshape_rules2.py`, which rewrites `lesson.json` (question, figures and word cards are kept). Where this section and the plan above disagree, this section is what the lesson does.
+
+| | Before | After | Limit (5 marks) |
+|---|---|---|---|
+| Voice on the main path | 375 s recorded (337 s by its words) | 157 s by its words | 240 s |
+| Asks | 6: two, pick, mcq, lightning, tiles, tiles | 4: pick, tiles, mcq, tiles | 4 |
+| First ask | 40 s | 17 s | 20 s |
+| Longest talk without an ask | 90 s | 39 s | 45 s |
+| Choose-one asks | 3 of 6 | 1 of 4 (the B₀ formula) | 1 in 3 |
+| End | 31 s, three points and the wireless charger | 8 s, the trap (2R is r, not x) | 10 s |
+
+**What was cut, and why**
+- **The Riya and Aman opening** (the `two` ask, 40 s before anything was done): a gut call that earned no mark. The lesson now opens on the figure and the student predicts within 17 s which component of dB cancels (`pick` on the figure). That prediction is the 1-mark "Resolve dB" sentence of the teachers' answer.
+- **The read-the-question scene and the separate "draw the figure" scene:** the figure is built in the first 15 s while Sir says what dB is; O, R, x and the right angle appear when r² = x² + R² is written.
+- **The true or false round** on what is constant round the loop (4 cards, choose-one, no mark of its own). Sir says in one sentence what comes outside the integral and writes it.
+- **The B₀ ask stays** but as an mcq (it was tiles, twice in a row with the last ask); the cos θ ask became tiles (it was an mcq).
+- **Praise lines** were 20 to 39 words and wrote the working. Now one word and the reason (10 to 13 words); the working moved into the next scene. Nudges are 14 to 16 words and point to the figure, the Given or the last line.
+- **The ending** no longer repeats three points and the wireless-charger link; it says the one trap. The end board shows the model answer (`"end": {"answer": true}`), grouped as (a) 3 marks and (b) 2 marks.
+- **Sentences:** 27 were over 16 words; none is now.
+
+**What was added**
+- `"parts"`: (a) 3 marks, (b) 2 marks, so a student can open only part (b); the sections of (b) show the figure parts they need by themselves.
+- **Spoken steps are written (R9):** `= 4π × 10^{−7} × 1000` is its own line (Sir says "100 into 2 by 2 into 0.1, yaani 1000"); 4π ≈ 12.56 is under the figure; x² + R² = 4R² is its own line.
+- **R and r by ear:** Sir says "capital R", "small r" or "radius" wherever both come in one sentence; in the voice both letters sound the same.
+
+**The copy (marks as in the teachers' answer):** (a) dB of one element ½ · Resolve dB 1 · B = … × 2πR 1 · B = μ₀IR²/2(x² + R²)^{3/2} ½ · (b) B₀ ≈ 1.26 × 10⁻³ T 1 · x ≈ 17.3 cm 1.
+
+**Style:** hook `surprise` (every element's field is tilted, yet the net field is along the axis), opening `draw-first`, ending `recap-trap`. Devices: predict-then-see, next-step, choose-formula, compute.
+
+**Warnings left, and why**
+- `validate.py`: "= 4π × 10−7 × 100 × 2/2 × 0.1: write a fraction as {a/b}": it is written as a stacked fraction, exactly as the teachers' answer has it; the check reads the "2/2" inside it. The first version had the same warning.
+- `validate.py` (advice): 16 lines on the copy of (b) for 2 marks. The teachers' own answer has 10; the extra lines are the steps the Maths and Physics teachers asked to see written (× 1000, the cube root, the square) and the red trap line.
+- `compare.py`: same ending id (`recap-trap`) as the Dual Nature lesson. Rules version 2 asks every lesson to end on the one trap.
+
+**Numbers checked in Python** (at the top of `reshape_rules2.py`): 100 × 2 ÷ (2 × 0.1) = 1000; B₀ = 4π × 10⁻⁴ = 1.26 × 10⁻³ T; R³/(x² + R²)^{3/2} = 1/8 at x = √3 R; √3 × 10 = 17.3 cm.
+
+**Changes on 21 December (third pass: the outsider test, figures, taps)**
+- **Outsider test (R7): someone who never studied the chapter must not be able to answer from the screen.**
+  - Ask 1 (pick): dB′ of the opposite element was drawn before the ask, so the answer could be read off the two arrows. Now only dl′ and its r are drawn; where dB′ points is the student's step. dB′ and its perpendicular part appear with the right answer. Prompt: "With dl′ too, which part of dB cancels? Tap it on the figure."
+  - Ask 4 (x): the board had already reached (x² + R²)^{1/2} = 2R, so the ask was "square and subtract". Now the board stops at B/B₀ = R³/(x² + R²)^{3/2} = 1/8 and the student finds x. The wrong tiles are computed slips: 20 cm (stopped at 2R, which is r) and 26.5 cm (square root in place of the cube root: x² + R² = 8R², x = √7 R). Every step is then written in the next scene: the cube root, 2R, the red line "2R is r (dl to P), not x", the square, √3 R, 1.732 × 10 cm.
+  - Asks 2 and 3 unchanged: cos θ needs where θ sits (the angle at P inside the triangle is 90° − θ, which is the x/r trap); B₀ needs x = 0 and N turns.
+- **Tap areas:** on a 360 px phone the three targets of the pick were 41 px rings lying on the labels. `fig_loop-axis.py` now gives each arrow its own box of 74 × 72 units (50 × 49 px there) holding the arrowhead and its label; the shaft is outside the box. Label r moved nearer the loop to clear the dB⊥ box.
+- **Figure rule (nothing drawn on top of anything):** the green sum arrow 2 dBₓ used to be drawn over the dBₓ arrow; it now takes its place (a swap).
+- Voice by its words: 157 s of 240 s; first ask at 17 s.
+
+**Changes on 21 December (fourth pass: ask review 1, `review/ask-review-1.md`)**
+- **Intro and hook (fix 1):** they no longer say that the net field is along the axis. Sir asks "Poore loop ka net field kis taraf hoga?"; the first ask answers it.
+- **Ask 1 (fix 2), not as the reviewer drew it:** three faint arrows for dB′ at P could not be drawn cleanly: "parallel to dB" lies exactly on dB, and "opposite to dB" runs through P's label and r′. The ask stays "With dl′ too, which part of dB cancels?" with dB′ not drawn: the student must picture dB′ (perpendicular to its own r) to answer, and nothing on the screen says which way the net field points any more.
+- **Ask 3 (fixes 3, 4):** the student now produces the value of B₀. Before the ask the board has only the Given; Sir says the data and asks for B₀. Options, in rising order, each computed at the top of `reshape_rules2.py`: 1.26 × 10⁻⁵ T (N left out) · 4.0 × 10⁻⁴ T (2πR of the long straight wire) · 1.26 × 10⁻³ T (right) · 2.5 × 10⁻³ T (the 2 dropped). It is an option card and not tiles: four values with units do not fit four tiles at 360 px. "x = 0", "N turns", the formula, the graph and the working come after the answer.
+- **Ask 2 prompt (fix 5):** "θ is between dB and the axis. Tap the ratio equal to cos θ."
+- **Wording (fix 6):** "about" for "lagbhag".
+- By its words: 156 s of 240 s; first ask at 18 s.

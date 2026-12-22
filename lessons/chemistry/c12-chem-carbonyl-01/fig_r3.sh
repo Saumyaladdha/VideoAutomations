@@ -6,3 +6,4 @@ python3 lessons/chemistry/c12-chem-carbonyl-01/fig_post.py lessons/chemistry/c12
 # Colour pass: Acetophenone blue (1), benzoic acid orange (2), O crimson, reagents pink.
 python3 lessons/chemistry/c12-chem-carbonyl-01/fig_colour.py lessons/chemistry/c12-chem-carbonyl-01/fig_r3.svg m1=1 m2=2
 python3 lessons/chemistry/c12-chem-carbonyl-01/fig_cut.py lessons/chemistry/c12-chem-carbonyl-01/fig_r3.svg   # visual review v1 fix 3: break mark on the C(=O)-CH3 bond
+python3 lessons/chemistry/c12-chem-carbonyl-01/fig_gap.py lessons/chemistry/c12-chem-carbonyl-01/fig_r3.svg

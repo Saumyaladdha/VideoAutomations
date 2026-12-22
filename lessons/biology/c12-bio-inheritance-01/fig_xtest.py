@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Figure `xtest` for c12-bio-inheritance-01 (visual rework): the rule behind part (b), drawn before the tap.
+"""Figure `xtest` for c12-bio-inheritance-01: the rule behind part (b), drawn before the tap.
+Rules version 2 (teachers' review, 21 December 2026): simplified for a Class 12 student. The portraits are gone; the father,
+the mother and the daughter are the pedigree's own symbols (an open square, open circles).
 A father has one X and one Y; a mother has two X. A daughter gets one X from each parent, so the father's only X
 always goes to his daughter. The figure does NOT say who would be affected (that is the student's tap on the pedigree).
 It is shown as a `draw` block (in the copy), where the player's figure classes do not apply, so every style is inline,
@@ -18,9 +20,9 @@ import scene as K
 NAVY, C1, C5, C6 = K.NAVY, K.C[1], K.C[5], K.C[6]
 FONT = 'var(--chalkf)'
 SANS = 'var(--ui, sans-serif)'     # visual review fix 5: chromosome letters in the player's sans, bold, so Y never reads as a small "y"
-W, H = 400, 208
-FX, MX, DX = 50, 350, 200          # father, mother, daughter: the centres of their portraits
-PY, DY, R = 36, 146, 26            # parents' row, daughter's row, half-size of a portrait
+W, H = 400, 104                    # one row (rules v2): father, daughter, mother side by side, so the block stays short under the pinned pedigree
+FX, MX, DX = 34, 366, 200          # father, mother, daughter: the centres of their symbols
+PY, R = 44, 17                     # the row, half-size of a symbol
 f = lambda v: f'{v:.1f}'.rstrip('0').rstrip('.')
 def txt(x, y, s, col=NAVY, size=19, anchor='start', weight=400, font=FONT):
     return f'<text x="{f(x)}" y="{f(y)}" text-anchor="{anchor}" style="font:{weight} {size}px {font};fill:{col}">{s}</text>'
@@ -48,18 +50,10 @@ def chromosome(cx, cy, col, kind='X'):
     return f'<g style="filter:drop-shadow(0 1.5px 1.5px rgba(27,42,78,.25))">{o}</g>'
 
 def portrait(cx, cy, who, square):
-    """A family photo in the pedigree's own symbol: a square frame for a male, a round frame for a female."""
-    cid = f'xtest-clip-{who}'
-    shape = (f'x="{f(cx - R)}" y="{f(cy - R)}" width="{2 * R}" height="{2 * R}" rx="6"' if square else f'cx="{f(cx)}" cy="{f(cy)}" r="{R}"')
+    """The person as the pedigree draws them: an open square for a male, an open circle for a female."""
+    shape = (f'x="{f(cx - R)}" y="{f(cy - R)}" width="{2 * R}" height="{2 * R}" rx="3"' if square else f'cx="{f(cx)}" cy="{f(cy)}" r="{R}"')
     tag = 'rect' if square else 'circle'
-    face = {'father': dict(hair='short', top=6, hair_colour='black', skin='tan'),
-            'mother': dict(hair='long', top=5, hair_colour='dark', skin='medium'),
-            'daughter': dict(hair='pony', top=7, hair_colour='black', skin='medium', mood='happy')}[who]
-    r = 15 if who != "daughter" else 14.5
-    return (f'<clipPath id="{cid}"><{tag} {shape}/></clipPath>'
-            f'<{tag} {shape} style="fill:url(#xtest-sky);filter:drop-shadow(0 2px 2.5px rgba(27,42,78,.28))"/>'
-            f'<g clip-path="url(#{cid})">{K.bust(cx, cy + R + 5, r, **face)}</g>'
-            f'<{tag} {shape} style="fill:none;stroke:{C1};stroke-width:2.8"/>')
+    return f'<{tag} {shape} style="fill:#F4FAFF;stroke:{C1};stroke-width:2.8"/>'
 
 def arrow(x0, y0, x1, y1, col):
     a = math.atan2(y1 - y0, x1 - x0); L = 12
@@ -68,34 +62,31 @@ def arrow(x0, y0, x1, y1, col):
     return (f'<path d="M{f(x0)} {f(y0)}L{f(bx)} {f(by)}" style="fill:none;stroke:{col};stroke-width:2.8;stroke-dasharray:8 6;stroke-linecap:round"/>'
             f'<path d="M{f(x1)} {f(y1)}L{f(h1[0])} {f(h1[1])}L{f(h2[0])} {f(h2[1])}Z" style="fill:{col};stroke:{col};stroke-width:2;stroke-linejoin:round"/>')
 
-FXX, FYX = FX + 56, FX + 86        # the father's X and Y
-MX1, MX2 = MX - 86, MX - 56        # the mother's two X (the one nearer her goes to the daughter)
-DXL, DXR = DX - 52, DX + 52        # the daughter's two X
-CY_P, CY_D = PY - 3, DY - 3        # centre of the chromosomes in each row
+FYX, FXX = FX + 34, FX + 62        # the father's Y, then his X (the X sits nearer the daughter)
+MX2, MX1 = MX - 34, MX - 62        # the mother's two X (the one nearer the daughter goes to her)
+DXL, DXR = DX - 50, DX + 50        # the daughter's two X
+CY = PY - 2                        # centre of the chromosomes
+LY = PY + 34                       # the letters under the chromosomes
 out = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A daughter always gets one X from her father, who has only one X">']
 out.append('<defs>'
            '<linearGradient id="xtest-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8E8"/><stop offset="1" stop-color="#EEF6FD"/></linearGradient>'
-           '<linearGradient id="xtest-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE6F8"/><stop offset="1" stop-color="#F4FAFF"/></linearGradient>'
            '</defs>')
-out.append(f'<rect x="2" y="2" width="{W - 4}" height="{H - 4}" rx="14" style="fill:url(#xtest-wall)"/>')      # a soft wall behind the family
-# father: square portrait, X (teal) and Y
-out.append(portrait(FX, PY, 'father', True))
-out.append(txt(FX, PY + R + 20, 'Father', anchor='middle'))
-out.append(chromosome(FXX, CY_P, C6, 'X')); out.append(chromosome(FYX, CY_P + 4, '#56637F', 'Y'))
-out.append(letter(FXX, PY + 38, 'X', C6)); out.append(letter(FYX, PY + 38, 'Y', NAVY))
-# mother: round portrait, two X (purple)
-out.append(portrait(MX, PY, 'mother', False))
-out.append(txt(MX, PY + R + 20, 'Mother', anchor='middle'))
-out.append(chromosome(MX1, CY_P, C5, 'X')); out.append(chromosome(MX2, CY_P, C5, 'X'))
-out.append(letter(MX1, PY + 38, 'X', C5)); out.append(letter(MX2, PY + 38, 'X', C5))
-# daughter: round portrait, X from the father (teal) + X from the mother (purple)
-out.append(portrait(DX, DY, 'daughter', False))
-out.append(txt(DX, DY + R + 22, 'Daughter', anchor='middle'))
-out.append(chromosome(DXL, CY_D, C6, 'X')); out.append(chromosome(DXR, CY_D, C5, 'X'))
-out.append(letter(DXL, DY + 38, 'X', C6)); out.append(letter(DXR, DY + 38, 'X', C5))
-out.append(arrow(FXX + 4, PY + 45, DXL - 3, CY_D - 23, C6))
-out.append(arrow(MX2 - 4, PY + 45, DXR + 3, CY_D - 23, C5))
-out.append(txt(12, PY + 78, 'his only X', C6, 19))
+out.append(f'<rect x="2" y="2" width="{W - 4}" height="{H - 4}" rx="12" style="fill:url(#xtest-wall)"/>')
+# father: open square, Y and X (teal)
+out.append(portrait(FX, PY, 'father', True)); out.append(txt(FX, PY + R + 21, 'Father', anchor='middle', size=16))
+out.append(chromosome(FYX, CY + 4, '#56637F', 'Y')); out.append(chromosome(FXX, CY, C6, 'X'))
+out.append(letter(FYX, LY, 'Y', NAVY)); out.append(letter(FXX, LY, 'X', C6))
+# mother: open circle, two X (purple)
+out.append(portrait(MX, PY, 'mother', False)); out.append(txt(MX, PY + R + 21, 'Mother', anchor='middle', size=16))
+out.append(chromosome(MX1, CY, C5, 'X')); out.append(chromosome(MX2, CY, C5, 'X'))
+out.append(letter(MX1, LY, 'X', C5)); out.append(letter(MX2, LY, 'X', C5))
+# daughter: open circle, X from the father (teal) + X from the mother (purple)
+out.append(portrait(DX, PY, 'daughter', False)); out.append(txt(DX, PY + R + 21, 'Daughter', anchor='middle', size=16))
+out.append(chromosome(DXL, CY, C6, 'X')); out.append(chromosome(DXR, CY, C5, 'X'))
+out.append(letter(DXL, LY, 'X', C6)); out.append(letter(DXR, LY, 'X', C5))
+out.append(arrow(FXX + 14, CY, DXL - 13, CY, C6))
+out.append(arrow(MX1 - 14, CY, DXR + 13, CY, C5))
+out.append(txt((FXX + DXL) / 2 + 2, 17, 'his only X', C6, 16, 'middle'))
 out.append('</svg>')
 svg = ''.join(out)
 assert 'class=' not in svg

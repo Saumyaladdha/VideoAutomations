@@ -5,10 +5,7 @@
   "c12-math-determinants-01",
   "c12-math-integrals-01"
  ],
- "pattern": "T A:mcq T A:examine T A:cell A:mcq T",
+ "pattern": "T A:mcq A:examine T T T",
  "errors": [],
- "warnings": [
-  "variety: bet asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
-  "variety: device \"confidence-bet\" is in 2 of 3 lessons: choose another way to make this point"
- ]
+ "warnings": []
 }

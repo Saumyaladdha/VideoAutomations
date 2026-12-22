@@ -1,18 +1,34 @@
 {
  "lesson": "c12-hist-kinship-caste-class-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 8.0,
+  "row": 8,
+  "max_s": 360,
+  "voice_s": 159,
+  "voice_est_s": 156,
+  "recorded": 40,
+  "clips": 40,
+  "asks": 5,
+  "asks_allowed": [
+   5,
+   5
+  ],
+  "first_ask_s": 19,
+  "longest_talk_s": 42,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "scene s06 ask: prompt is long; keep the card to one short line",
+  "lesson: two \"pick\" asks in a row (s06, s07); vary the way the student answers",
+  "scene s11: about 10 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "lesson: 13 points for 8 marks: more than the teachers write (6 for 3 marks, 12 for 8). Keep the strongest and stay inside the word limit"
+ ],
  "asks": [
   [
-   "s01a",
-   "two"
-  ],
-  [
    "s01b",
-   "catch"
-  ],
-  [
-   "s03",
    "sort"
   ],
   [
@@ -24,15 +40,15 @@
    "pick"
   ],
   [
-   "s09",
-   "mcq"
+   "s07",
+   "pick"
   ],
   [
-   "s11",
-   "mcq"
+   "s09",
+   "examine"
   ]
  ],
- "pattern": "T A:two A:catch T T A:sort T T A:mcq A:pick T T T A:mcq T A:mcq",
- "speech_minutes": 10.4,
- "clips": 41
+ "pattern": "T A:sort T T T T A:mcq A:pick T A:pick T T A:examine T T",
+ "speech_minutes": 4.6,
+ "clips": 40
 }

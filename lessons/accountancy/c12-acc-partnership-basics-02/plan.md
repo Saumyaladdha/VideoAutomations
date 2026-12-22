@@ -218,3 +218,37 @@ Found by the lesson-writer on 2026-12-16. These are shared-player issues; the le
 4. **₹ torn from its amount at line ends** (round 1, screen review): a wrapped line or card could break between `₹` and the digits. This lesson writes U+00A0 (no-break space) after `₹` in every on-screen string (question card, board, copy, options, hook, end card). Player fix for every Accountancy and Economics lesson: `MX()` joins `₹` to the next digit with a no-break space. For the orchestrator to add to `pipeline/KNOWN-ISSUES.md` (the writer does not edit `pipeline/`).
 5. **Guide Q5 template** (round 1, examiner): `subjects/accountancy/guide.md` section 2, Q5, should gain the (iii) line "Profit ₹ 2,40,000 is more than the full interest of ₹ 1,50,000, so full interest is allowed.", the split s03 lines (with "appropriation") and the (iv) clause "even if the deed provides for it". Shared file: orchestrator.
 - Item 2 is worked around in this lesson (round 1): every `question` item has `"label": "CBQ · Teachers' bank"`, and the four part cards `"sub": "1 mark"`.
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers' report on this lesson (Accountancy Q2): "tap not working", "not playing properly". The pick ask had invisible 40 x 34 tap spots. The whole lesson was also over the 4-mark budget.
+
+| | before | now | budget |
+|---|---|---|---|
+| Voice on the main path | 235 s recorded | 107 s by words (VOICE02) | 210 s |
+| Asks | 6: mcq, pick, mcq with a bet, tiles, mcq, lightning | 4: pick, then the paper's MCQ for (i), (ii) and (iii) | 3 or 4 |
+| First ask | 40 s | 18 s by words | 20 s |
+| Longest talk | 47 s | 39 s by words | 45 s |
+
+**What was cut and why**
+- The opening section "You keep the books" (Tanvi and Rohan, "accountant ji", the clay-toy firm and cash-box picture) and its warm-up mcq: no mark, and a childish frame for Class 12.
+- The bet and the lightning round: gut calls that prove nothing.
+- The tiles ask on (ii) and the "which working" mcq: each part is now asked once, on a card with the paper's own options and letters.
+- Long praise lines: now a word and the reason (13 words at most); the working moved into the tell scenes s04 and s07, where it is written as Sir says it.
+- The end: 26 s cut to 8 s.
+- Part (iv) is written by Sir without an ask (after part (i) the board already says interest cannot exceed the profit, so the ask would be read off the board).
+
+**Figures: `fig_case.py` replaces `fig_firm.py`** (kept, marked superseded). Three plain bar figures to scale: `due` (interest due against profit), `flow` (the year's profit, interest first, nothing left), `big` (profit of ₹ 2,40,000, full interest, the remaining ₹ 90,000). No firm picture, no people. Every label is inside its bar or on a line of its own; what appears later (the shortfall, the limit line, the split) appears in space that was empty. The old `flow` (three boxes "Profit, 1st: interest, 2nd: the rest") gave the order of appropriation away before the ask and is gone.
+
+**The pick ask (the teachers' fault report).** Three boxes in a row of their own under the bars: ₹ 1,50,000 "the full 10%", ₹ 90,000 "the whole profit", Nil "profit too small". Each box is the tap spot: 99 x 50 px at 360 wide (the rule: at least 48), outlined by the player while the ask is open, and named on the card ("₹ 1,50,000, ₹ 90,000 or Nil"). The right box keeps a green outline afterwards.
+
+**The asks, by the outsider test (R7)**
+1. s02, pick: how much interest can the firm allow in all? Needs the chapter: interest on capital is an appropriation, allowed only up to the profit. ₹ 1,50,000 is the mistake of treating it as a charge (the firm would show a loss); Nil is the rule for a year of loss. (The first version of this ask, "tap the bar that limits the interest", had two choices and the word "limits" pointed at the smaller bar: replaced.)
+2. s03, the paper's (i): the short profit is divided in the ratio of interest due (1 : 2). ₹ 60,000 is the profit sharing ratio 2 : 1, ₹ 50,000 is Abha paid in full. Sir no longer says "in what ratio" and the due bars no longer pulse before the ask.
+3. s05, the paper's (ii): a share in profit is what is left after the appropriations; interest is not a share. Before this change Sir said "interest comes out first, only what is left is shared" and the figure showed the order, so the answer was one subtraction. Now Sir only reads the part; the reason is written after the answer.
+4. s06, the paper's (iii): the student decides that full interest is now allowed, takes it out, and shares the rest in 2 : 1. Before this change Sir said "so full interest is allowed" and the figure showed the remaining piece. ₹ 80,000 shares the whole profit, ₹ 60,000 is Abha's share, ₹ 1,30,000 adds Babita's interest.
+
+**Warning left (validate.py):** "the right answer ₹ 30,000 may already be visible before the s06 ask". The paper's own numbers repeat: ₹ 30,000 is the answer of (i) and of (iii). In (iii) it comes from a different working (₹ 2,40,000 - ₹ 1,50,000, then one-third), and part (i)'s line is in another section, off the screen.
+
+**Screens.** A line written in the last second of one ask and left without a new line in the next scene was cut off at 360 x 640 when the card closed. So the red line "Total due ... only ₹ 90,000 can be allowed" is written at the start of s03 (as Sir says it), and s04 and s07 write their first line at once.

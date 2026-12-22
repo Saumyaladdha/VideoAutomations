@@ -12,8 +12,8 @@
   "label": "Competency-based question · teachers' bank"
  },
  "style": {
-  "hook": "trap",
-  "opening": "predict-first",
+  "hook": "real-life",
+  "opening": "real-scene-first",
   "skeleton": "exam-copy",
   "exam": "copy-on-board",
   "ending": "recap-trap"
@@ -65,45 +65,40 @@
  },
  "hook": {
   "title": "Class 12 · Dual Nature · 4 marks",
-  "text": "Dim blue or bright red: which light keeps a street lamp off? The same idea decides two of the four marks."
+  "text": "A street light switches itself on at dusk. Four MCQs, one mark each, and one photon idea answers them all."
  },
  "intro": [
   {
-   "hi": "Street light ka case hai, chaar parts, har part ka ek mark.",
-   "dev": "स्ट्रीट लाइट का केस है, चार पार्ट्स, हर पार्ट का एक मार्क।",
-   "en": "A street-light case: four parts, one mark each."
-  },
-  {
-   "hi": "Par pehle, ek quick challenge!",
-   "dev": "पर पहले, एक क्विक चैलेंज!",
-   "en": "But first, a quick challenge!"
+   "hi": "Street light dusk par khud on kaise hoti hai?",
+   "dev": "स्ट्रीट लाइट डस्क पर ख़ुद ऑन कैसे होती है?",
+   "en": "How does a street light switch itself on at dusk?"
   }
  ],
  "figures": {
-  "v0nu": "<svg viewBox=\"0 0 400 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graph of stopping potential against frequency of the light for caesium: a straight line\"><g data-p=\"ax\"><path class=\"ln\" d=\"M72.00 114.00H386.00M377.00 109.50L386.00 114.00L377.00 118.50\"/><path class=\"ln\" d=\"M72.00 216.30V10.00M76.50 19.00L72.00 10.00L67.50 19.00\"/><text class=\"lb\" x=\"62.00\" y=\"28.00\" text-anchor=\"end\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">V</tspan><tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\"> (V)</tspan></text><text class=\"lb\" x=\"62.00\" y=\"120.50\" text-anchor=\"end\">0</text><text class=\"lb\" x=\"390.00\" y=\"136.00\" text-anchor=\"end\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">ν</tspan> (Hz)</text></g><g data-pick=\"tri\"><path data-p=\"line\" class=\"ray s1 dr\" pathLength=\"1\" d=\"M221.77 114.00L362.00 23.83\"/><path d=\"M221.77 114.00L362.00 23.83\" fill=\"none\" stroke=\"transparent\" stroke-width=\"26\"/></g><g data-p=\"nu0\" data-pick=\"nu0\"><circle class=\"arrow t2\" cx=\"221.77\" cy=\"114.00\" r=\"4\"/><text class=\"lb t2\" x=\"229.77\" y=\"133.00\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">ν</tspan><tspan dy=\"5\" font-size=\"15\">0</tspan></text><text class=\"lb t2\" x=\"229.77\" y=\"156.00\"><tspan font-size=\"17\">5.2 × 10</tspan><tspan dy=\"-7\" font-size=\"15\">14</tspan><tspan dy=\"7\" font-size=\"17\"> Hz</tspan></text><rect x=\"207.77\" y=\"102.00\" width=\"107.10\" height=\"60.90\" fill=\"transparent\"/></g><g data-p=\"tri\"><path class=\"ln thin s3\" stroke-dasharray=\"2 4\" d=\"M275.00 79.77H333.00V42.48\"/></g><path data-p=\"ext\" class=\"ray dash s1\" d=\"M221.77 114.00L72.00 210.30\"/><g data-p=\"icpt\" data-pick=\"icpt\"><circle class=\"arrow t5\" cx=\"72.00\" cy=\"210.30\" r=\"4\"/><text class=\"lb t5\" x=\"62.00\" y=\"216.30\" text-anchor=\"end\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">−φ</tspan><tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\" class=\"mth\" style=\"font-size:18px;fill:inherit\">/e</tspan></text><rect x=\"4.80\" y=\"188.30\" width=\"89.20\" height=\"36.00\" fill=\"transparent\"/></g><g data-p=\"trl\"><text class=\"lb t3\" x=\"283.00\" y=\"99.77\">slope = <tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">h/e</tspan></text></g></svg>",
-  "street": "<svg viewBox=\"0 0 400 232\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An evening street: a street light with a photocell on top; a girl shines a dim blue torch and a boy a bright red torch at the cell\"><g data-p=\"sky\" data-on=\"\"><defs><linearGradient id=\"street-sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#DCE5FA\"/><stop offset=\".55\" stop-color=\"#F1E8F5\"/><stop offset=\"1\" stop-color=\"#FFE9CE\"/></linearGradient><radialGradient id=\"street-glass\" cx=\".36\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".6\" stop-color=\"#E3F1FB\"/><stop offset=\"1\" stop-color=\"#C3DDF2\"/></radialGradient><linearGradient id=\"street-steel\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C3CCDA\"/><stop offset=\"1\" stop-color=\"#7C89A2\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"394\" height=\"226\" rx=\"14\" fill=\"url(#street-sky)\"/><path d=\"M34 24a12 12 0 1 0 14 17a10 10 0 0 1 -14 -17Z\" fill=\"#FFF7D6\" stroke=\"#E6D08A\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"84\" cy=\"30\" r=\"1.5\" fill=\"#F4DD98\"/><circle cx=\"300\" cy=\"46\" r=\"1.5\" fill=\"#F4DD98\"/><circle cx=\"352\" cy=\"74\" r=\"1.3\" fill=\"#F4DD98\"/><circle cx=\"20\" cy=\"76\" r=\"1.3\" fill=\"#F4DD98\"/><rect x=\"58\" y=\"148\" width=\"30\" height=\"50\" fill=\"#D9D7EF\"/><rect x=\"62\" y=\"154\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"62\" y=\"168\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"62\" y=\"182\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"90\" y=\"126\" width=\"24\" height=\"72\" fill=\"#E4DDF1\"/><rect x=\"104\" y=\"132\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"104\" y=\"146\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"104\" y=\"160\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"104\" y=\"174\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"116\" y=\"158\" width=\"34\" height=\"40\" fill=\"#D9D7EF\"/><rect x=\"120\" y=\"164\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"130\" y=\"164\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"120\" y=\"178\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"130\" y=\"178\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"152\" y=\"142\" width=\"24\" height=\"56\" fill=\"#E4DDF1\"/><rect x=\"156\" y=\"148\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"166\" y=\"148\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"156\" y=\"162\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"166\" y=\"162\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"156\" y=\"176\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"166\" y=\"176\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"252\" y=\"152\" width=\"30\" height=\"46\" fill=\"#E4DDF1\"/><rect x=\"266\" y=\"158\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"266\" y=\"172\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"284\" y=\"122\" width=\"26\" height=\"76\" fill=\"#D9D7EF\"/><rect x=\"288\" y=\"128\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"298\" y=\"128\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"288\" y=\"142\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"298\" y=\"142\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"288\" y=\"156\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"298\" y=\"156\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"288\" y=\"170\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"298\" y=\"170\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"312\" y=\"156\" width=\"34\" height=\"42\" fill=\"#E4DDF1\"/><rect x=\"326\" y=\"162\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"336\" y=\"162\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"326\" y=\"176\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"336\" y=\"176\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"346\" y=\"140\" width=\"22\" height=\"58\" fill=\"#D9D7EF\"/><rect x=\"350\" y=\"146\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"350\" y=\"160\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><rect x=\"350\" y=\"174\" width=\"4\" height=\"5\" rx=\"1\" fill=\"#FFF3C2\"/><circle cx=\"194\" cy=\"185\" r=\"13\" fill=\"#D3E7D8\"/><circle cx=\"228\" cy=\"188\" r=\"10\" fill=\"#DCEDDF\"/><path d=\"M194 198v-12M228 198v-9\" stroke=\"#B9CDBF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M3 198H397V215Q397 229 383 229H17Q3 229 3 215Z\" fill=\"#DFE4EC\"/><rect x=\"3\" y=\"198\" width=\"394\" height=\"9\" fill=\"#F3EEE3\"/><path d=\"M3 207H397\" stroke=\"#B9C2D0\" stroke-width=\"1.6\"/><path d=\"M3 198H397\" stroke=\"#1B2A4E\" stroke-width=\"2.4\"/><path d=\"M40 199.5V206M86 199.5V206M132 199.5V206M178 199.5V206M224 199.5V206M270 199.5V206M316 199.5V206M362 199.5V206\" stroke=\"#D2CBBB\" stroke-width=\"1.3\"/></g><g data-p=\"blue\"><path d=\"M80.2 130.5L209.5 37.9L202.5 28.1L74.4 122.4Z\" fill=\"#3F8FD8\" opacity=\".2\"/></g><g data-p=\"red\"><path class=\"glow\" d=\"M330.2 117.6L226.5 23.1L209.5 42.9L318.4 131.2Z\" fill=\"#F0566B\" opacity=\".42\"/><path d=\"M326.9 121.4L221.9 28.5L214.1 37.5L321.7 127.4Z\" fill=\"#FFC2C9\" opacity=\".55\"/><path class=\"ln s4\" fill=\"none\" d=\"M321.8 114.4L321.6 114.1L321.3 113.7L321.2 113.3L321.1 112.8L321 112.2L320.9 111.7L320.8 111.1L320.7 110.5L320.6 110L320.5 109.6L320.2 109.2L319.9 108.9L319.5 108.8L318.9 108.8L318.3 108.9L317.6 109.1L316.9 109.3L316.2 109.5L315.4 109.7L314.7 109.9L314 110L313.4 110.2L312.8 110.2L312.2 110.2L311.7 110.2L311.3 110L311 109.8L310.7 109.5L310.5 109.1L310.3 108.6L310.3 108.1L310.2 107.4L310.2 106.8L310.3 106.1L310.4 105.3L310.5 104.6L310.6 103.9L310.6 103.1L310.7 102.4L310.7 101.8L310.7 101.2L310.6 100.6L310.5 100.1L310.3 99.7L310 99.4L309.6 99.2L309.2 99L308.7 99L308.2 99L307.6 99L306.9 99.2L306.2 99.3L305.5 99.5L304.8 99.7L304.1 99.9L303.4 100.1L302.7 100.3L302 100.4L301.4 100.4L300.9 100.4L300.4 100.4L300.1 100L300 99.5L299.9 99L299.9 98.4L299.9 97.8L299.8 97.1L299.8 96.6L299.7 96L299.6 95.5L299.4 95.1L299.1 94.8\"/><path class=\"ln s4\" fill=\"none\" d=\"M297.9 99.3L294.6 90.9L303.4 92.9\"/><path class=\"ln s4\" fill=\"none\" d=\"M290 87L289.7 86.6L289.4 86.3L289.3 85.8L289.2 85.3L289.1 84.8L289 84.2L288.9 83.7L288.9 83.1L288.7 82.6L288.6 82.2L288.4 81.8L288 81.5L287.6 81.3L287 81.4L286.4 81.5L285.7 81.7L285 81.9L284.3 82.1L283.5 82.3L282.8 82.5L282.1 82.6L281.5 82.7L280.9 82.8L280.3 82.8L279.9 82.7L279.4 82.6L279.1 82.4L278.8 82L278.6 81.6L278.4 81.2L278.4 80.6L278.3 80L278.4 79.4L278.4 78.7L278.5 77.9L278.6 77.2L278.7 76.4L278.8 75.7L278.8 75L278.8 74.3L278.8 73.7L278.7 73.2L278.6 72.7L278.4 72.3L278.1 72L277.7 71.8L277.3 71.6L276.8 71.6L276.3 71.6L275.7 71.6L275 71.7L274.3 71.9L273.6 72.1L272.9 72.3L272.2 72.5L271.5 72.7L270.8 72.8L270.1 73L269.5 73L269 73L268.5 73L268.2 72.6L268.1 72.1L268 71.6L268 71L268 70.3L268 69.7L267.9 69.1L267.8 68.6L267.7 68.1L267.5 67.7L267.2 67.4\"/><path class=\"ln s4\" fill=\"none\" d=\"M266 71.9L262.7 63.5L271.5 65.5\"/><path class=\"ln s4\" fill=\"none\" d=\"M260.2 61.4L259.9 61.1L259.7 60.7L259.5 60.2L259.4 59.7L259.3 59.2L259.2 58.6L259.2 58.1L259.1 57.5L259 57L258.8 56.6L258.6 56.2L258.3 55.9L257.9 55.7L257.3 55.8L256.6 55.9L255.9 56.1L255.2 56.3L254.5 56.5L253.8 56.7L253.1 56.9L252.4 57L251.7 57.1L251.1 57.2L250.6 57.2L250.1 57.1L249.7 57L249.3 56.8L249 56.4L248.8 56L248.7 55.6L248.6 55L248.6 54.4L248.6 53.8L248.6 53.1L248.7 52.3L248.8 51.6L248.9 50.8L249 50.1L249 49.4L249.1 48.7L249 48.1L248.9 47.6L248.8 47.1L248.6 46.7L248.3 46.4L248 46.2L247.5 46L247.1 46L246.5 46L245.9 46L245.2 46.1L244.6 46.3L243.8 46.5L243.1 46.7L242.4 46.9L241.7 47.1L241 47.2L240.4 47.4L239.7 47.4L239.2 47.4L238.7 47.4L238.5 47L238.3 46.5L238.3 46L238.2 45.4L238.2 44.7L238.2 44.1L238.1 43.5L238.1 43L237.9 42.5L237.7 42.1L237.4 41.8\"/><path class=\"ln s4\" fill=\"none\" d=\"M236.2 46.3L232.9 37.9L241.7 39.9\"/><path class=\"ln s4\" fill=\"none\" d=\"M299.1 110.7L298.9 110.4L298.6 110L298.5 109.6L298.3 109.1L298.3 108.5L298.2 108L298.1 107.4L298 106.9L297.9 106.3L297.8 105.9L297.5 105.5L297.2 105.2L296.8 105.1L296.2 105.1L295.6 105.2L294.9 105.4L294.2 105.6L293.5 105.8L292.7 106L292 106.2L291.3 106.3L290.7 106.5L290.1 106.5L289.5 106.5L289 106.5L288.6 106.3L288.3 106.1L288 105.8L287.8 105.4L287.6 104.9L287.5 104.4L287.5 103.7L287.5 103.1L287.6 102.4L287.7 101.6L287.8 100.9L287.9 100.2L287.9 99.4L288 98.7L288 98.1L288 97.5L287.9 96.9L287.8 96.4L287.6 96L287.3 95.7L286.9 95.5L286.5 95.3L286 95.3L285.5 95.3L284.9 95.3L284.2 95.5L283.5 95.6L282.8 95.8L282.1 96L281.4 96.2L280.6 96.4L280 96.6L279.3 96.7L278.7 96.7L278.2 96.7L277.7 96.7L277.4 96.3L277.3 95.8L277.2 95.3L277.2 94.7L277.2 94.1L277.1 93.4L277.1 92.9L277 92.3L276.9 91.8L276.7 91.4L276.4 91.1\"/><path class=\"ln s4\" fill=\"none\" d=\"M275.2 95.6L271.8 87.2L280.6 89.2\"/><path class=\"ln s4\" fill=\"none\" d=\"M267.2 83.3L267 82.9L266.7 82.6L266.6 82.1L266.4 81.6L266.4 81.1L266.3 80.5L266.2 80L266.1 79.4L266 78.9L265.9 78.5L265.6 78.1L265.3 77.8L264.9 77.6L264.3 77.7L263.7 77.8L263 78L262.3 78.2L261.6 78.4L260.8 78.6L260.1 78.8L259.4 78.9L258.8 79L258.2 79.1L257.6 79.1L257.1 79L256.7 78.9L256.4 78.7L256.1 78.3L255.9 77.9L255.7 77.5L255.7 76.9L255.6 76.3L255.6 75.7L255.7 75L255.8 74.2L255.9 73.5L256 72.7L256 72L256.1 71.3L256.1 70.6L256.1 70L256 69.5L255.9 69L255.7 68.6L255.4 68.3L255 68.1L254.6 67.9L254.1 67.9L253.6 67.9L253 67.9L252.3 68L251.6 68.2L250.9 68.4L250.2 68.6L249.5 68.8L248.8 69L248.1 69.1L247.4 69.3L246.8 69.3L246.3 69.3L245.8 69.3L245.5 68.9L245.4 68.4L245.3 67.9L245.3 67.3L245.3 66.6L245.2 66L245.2 65.4L245.1 64.9L245 64.4L244.8 64L244.5 63.7\"/><path class=\"ln s4\" fill=\"none\" d=\"M243.3 68.2L239.9 59.8L248.8 61.8\"/></g><g data-p=\"pole\"><ellipse cx=\"102\" cy=\"202\" rx=\"20\" ry=\"3.2\" fill=\"#1B2A4E\" opacity=\".13\"/><path d=\"M100 192V98Q100 64 130 62L188 59\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"8.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 192V98Q100 64 130 62L188 59\" fill=\"none\" stroke=\"#9AA7BC\" stroke-width=\"4.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98.8 186V100\" fill=\"none\" stroke=\"#E3E9F2\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"92\" y=\"187\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#74819B\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><path d=\"M95 192H105\" stroke=\"#AEB9CB\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g data-p=\"lamp\"><g class=\"dep\"><path d=\"M184 60Q183 54 191 53.5L238 50.5Q252 50 254 59Q254.5 64 249 64H189Q184.5 64 184 60Z\" fill=\"url(#street-steel)\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path class=\"s7 f7\" d=\"M197 64Q222 81 247 64Z\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M207 66.4Q214 69.6 223 70\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M192 57.5L236 54.6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".7\"/></g><text class=\"lb t7\" x=\"222\" y=\"99\" text-anchor=\"middle\">lamp</text></g><g data-p=\"cell\"><rect x=\"205\" y=\"44.5\" width=\"14\" height=\"8.5\" rx=\"2\" fill=\"#5E6B86\" stroke=\"#1B2A4E\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"30\" r=\"17\" fill=\"url(#street-glass)\" fill-opacity=\".93\" stroke=\"#1B2A4E\" stroke-width=\"2.3\"/><path d=\"M212 46V38\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"212\" cy=\"36\" r=\"2.6\" fill=\"#DCE3EE\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path class=\"ln s2 bold\" fill=\"none\" d=\"M201.6 25.1A11.5 11.5 0 0 1 222.4 25.1\"/><path d=\"M200.5 22Q203 17 208 15.6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><path class=\"ln thin\" d=\"M180 15L194 21\"/><path class=\"ln thin s2\" d=\"M180 35Q190 33 199.6 25.6\"/><text class=\"lb\" x=\"177\" y=\"22\" text-anchor=\"end\">photocell</text><text class=\"lb t2\" x=\"177\" y=\"41\" text-anchor=\"end\">caesium</text></g><g data-p=\"blue\" data-pick=\"blue\"><ellipse cx=\"27\" cy=\"204\" rx=\"15\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M105.6 105.9L106 105.7L106.4 105.6L106.9 105.6L107.4 105.7L108 105.7L108.5 105.7L108.9 105.6L109.2 105.4L109.5 105.1L109.6 104.5L109.6 103.9L109.5 103.1L109.4 102.2L109.2 101.3L109.2 100.5L109.2 99.9L109.3 99.4L109.6 99.1L110 98.9L110.5 98.9L111.1 99.1L111.8 99.4L112.6 99.8L113.4 100.2L114.2 100.7L115 101.1L115.7 101.4L116.4 101.5L116.9 101.6L117.3 101.4L117.5 101.1L117.7 100.6L117.7 99.9L117.6 99.2L117.5 98.3L117.3 97.4L117.2 96.5L117 95.6L117 94.9L117 94.2L117.1 93.7L117.4 93.4L117.8 93.3L118.3 93.3L118.9 93.4L119.6 93.7L120.4 94.1L121.2 94.6L122 95L122.8 95.4L123.5 95.7L124.2 95.9L124.7 95.9L125.1 95.7L125.3 95.4L125.5 94.9L125.5 94.3L125.4 93.5L125.3 92.6L125.1 91.7L125 90.8L124.9 90.1L125 89.5L125.2 89.1L125.6 88.9L126 88.9L126.6 88.9L127.1 89L127.7 89.1L128.2 89.1L128.7 89.1L129 88.9\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M124.9 86.7L133.9 85.4L129.9 93.5\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M131.5 87.1L131.9 86.9L132.3 86.8L132.8 86.8L133.3 86.8L133.8 86.9L134.3 86.9L134.8 86.8L135.1 86.6L135.4 86.2L135.5 85.7L135.5 85.1L135.4 84.3L135.3 83.4L135.1 82.5L135.1 81.7L135.1 81.1L135.2 80.6L135.5 80.3L135.9 80.1L136.4 80.1L137 80.3L137.7 80.6L138.5 81L139.3 81.4L140.1 81.9L140.9 82.3L141.6 82.6L142.3 82.7L142.8 82.8L143.2 82.6L143.4 82.3L143.6 81.8L143.6 81.1L143.5 80.4L143.4 79.5L143.2 78.6L143.1 77.7L142.9 76.8L142.9 76.1L142.9 75.4L143 74.9L143.3 74.6L143.7 74.4L144.2 74.5L144.8 74.6L145.5 74.9L146.3 75.3L147.1 75.8L147.9 76.2L148.7 76.6L149.4 76.9L150.1 77.1L150.6 77.1L151 76.9L151.2 76.6L151.4 76.1L151.4 75.5L151.3 74.7L151.2 73.8L151 72.9L150.9 72L150.8 71.3L150.9 70.7L151.1 70.3L151.5 70.1L151.9 70.1L152.5 70.1L153 70.2L153.6 70.3L154.1 70.3L154.6 70.3L154.9 70.1\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M150.8 67.9L159.8 66.6L155.8 74.7\"/><g transform=\"translate(27 203) scale(0.74 0.74)\"><path d=\"M-11,-93C-22,-96 -27,-84 -22,-69C-19.5,-75 -17,-80 -13,-83Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5.2,-26V-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"10.34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5.2,-26V-7\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"5.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-8.5\" y=\"-13\" width=\"6.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10.1,-1Q-10.1,-6.6 -4.5,-6.6H-1.9Q3.3,-6 3.3,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.2,-26V-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"10.34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.2,-26V-7\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"5.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1.9\" y=\"-13\" width=\"6.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.3,-1Q0.3,-6.6 5.9,-6.6H8.5Q13.7,-6 13.7,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11,-42L-16,-22.5Q0,-18.5 16,-22.5L11,-42Z\" fill=\"#936B97\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#DC93C4\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-16.5\" cy=\"-44\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-73\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-9,-71H9Q13,-71 13,-66L11.5,-40Q11.5,-38 9.5,-38H-9.5Q-11.5,-38 -11.5,-40L-13,-66Q-13,-71 -9,-71Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5,-71L0,-62.5L5,-71Z\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-84\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-81C-17.5,-94 -9,-101.4 1,-101C10,-100.8 17.5,-94 14.8,-81C13.5,-87 10,-92 5,-94.4C1,-90.5 -7,-89.5 -11,-87.5C-12.5,-85.5 -13.6,-82.5 -14.8,-81Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-77.6Q2.2,-74 6,-77.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#DC93C4\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.89\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"33\" cy=\"-78\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-36 58.7 140)\" stroke=\"#1B2A4E\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"37.7\" y=\"133.5\" width=\"33\" height=\"13\" rx=\"4\" fill=\"#7DABD2\"/><rect x=\"40.7\" y=\"135.4\" width=\"26\" height=\"2.4\" rx=\"1.2\" fill=\"#FFFFFF\" opacity=\".5\" stroke=\"none\"/><path d=\"M46.7 133.5V146.5M51.7 133.5V146.5M56.7 133.5V146.5\" fill=\"none\" stroke=\"#1F6FB2\" stroke-width=\"1.5\" opacity=\".75\"/><rect x=\"59.7\" y=\"127.4\" width=\"7\" height=\"3\" rx=\"1.2\" fill=\"#1F6FB2\" stroke-width=\"1.4\"/><path d=\"M69.7 133.5L80.7 128.5V151.5L69.7 146.5Z\" fill=\"#1F6FB2\"/><ellipse cx=\"80.7\" cy=\"140\" rx=\"3.4\" ry=\"11.5\" fill=\"#D6ECFF\" stroke-width=\"1.7\"/></g><ellipse cx=\"52.6\" cy=\"144.4\" rx=\"4.4\" ry=\"3.4\" transform=\"rotate(54 52.6 144.4)\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.8\"/><text class=\"lb t1\" x=\"10\" y=\"224\">dim blue</text><rect x=\"4\" y=\"112\" width=\"116\" height=\"116\" fill=\"transparent\"/></g><g data-p=\"red\" data-pick=\"red\"><ellipse cx=\"373\" cy=\"204\" rx=\"15\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><g transform=\"translate(373 203) scale(-0.74 0.74)\"><path d=\"M-5.02,-38L-5.4,-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"13.81\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5.02,-38L-5.4,-7\" fill=\"none\" stroke=\"#4A5878\" stroke-width=\"8.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10.3,-1Q-10.3,-6.6 -4.7,-6.6H-2.1Q3.1,-6 3.1,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.02,-38L5.4,-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"13.81\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.02,-38L5.4,-7\" fill=\"none\" stroke=\"#4A5878\" stroke-width=\"8.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.5,-1Q0.5,-6.6 6.1,-6.6H8.7Q13.9,-6 13.9,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#73BCBC\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-16.5\" cy=\"-44\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-73\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-9,-71H9Q13,-71 13,-66L11.5,-40Q11.5,-38 9.5,-38H-9.5Q-11.5,-38 -11.5,-40L-13,-66Q-13,-71 -9,-71Z\" fill=\"#73BCBC\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5,-71L0,-62.5L5,-71Z\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-84\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.6,-83C-17,-94 -9,-101.4 1,-101C10,-100.8 16,-94 14.6,-85.5C11.5,-90 7,-93.6 2,-93.8C-3,-93.5 -8,-92 -10.6,-88C-12,-86 -13,-82.5 -14.6,-83Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-77.6Q2.2,-74 6,-77.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#73BCBC\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.89\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"33\" cy=\"-78\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-139.3 341.8 139.4)\" stroke=\"#1B2A4E\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"320.8\" y=\"132.9\" width=\"33\" height=\"13\" rx=\"4\" fill=\"#DF8C98\"/><rect x=\"323.8\" y=\"141.6\" width=\"26\" height=\"2.4\" rx=\"1.2\" fill=\"#FFFFFF\" opacity=\".5\" stroke=\"none\"/><path d=\"M329.8 132.9V145.9M334.8 132.9V145.9M339.8 132.9V145.9\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"1.5\" opacity=\".75\"/><rect x=\"342.8\" y=\"149\" width=\"7\" height=\"3\" rx=\"1.2\" fill=\"#C8384E\" stroke-width=\"1.4\"/><path d=\"M352.8 132.9L363.8 127.9V150.9L352.8 145.9Z\" fill=\"#C8384E\"/><ellipse cx=\"363.8\" cy=\"139.4\" rx=\"3.4\" ry=\"11.5\" fill=\"#FFE9D6\" stroke-width=\"1.7\"/></g><ellipse cx=\"347.4\" cy=\"144.3\" rx=\"4.4\" ry=\"3.4\" transform=\"rotate(-49.3 347.4 144.3)\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.8\"/><text class=\"lb t4\" x=\"390\" y=\"224\" text-anchor=\"end\">bright red</text><rect x=\"280\" y=\"112\" width=\"116\" height=\"116\" fill=\"transparent\"/></g><g data-p=\"elec\"><path class=\"flow1\" d=\"M205 22L210 34\"/><path class=\"flow1\" d=\"M212 20V32\"/><path class=\"flow1\" d=\"M219 22L214 34\"/></g></svg>",
-  "thr": "<svg viewBox=\"0 0 400 192\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Energy of one photon against the work function of caesium\"><defs><linearGradient id=\"thr-metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE8C8\"/><stop offset=\".5\" stop-color=\"#F8CF96\"/><stop offset=\"1\" stop-color=\"#EFB061\"/></linearGradient><linearGradient id=\"thr-round\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#1B2A4E\" stop-opacity=\".1\"/><stop offset=\".22\" stop-color=\"#FFFFFF\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#1B2A4E\" stop-opacity=\".2\"/></linearGradient></defs><g data-p=\"base\"><ellipse cx=\"214\" cy=\"168\" rx=\"182\" ry=\"4\" fill=\"#1B2A4E\" opacity=\".1\"/><rect x=\"36\" y=\"160\" width=\"356\" height=\"6\" rx=\"3\" fill=\"#DDE3EC\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><text class=\"lb\" x=\"40\" y=\"183\">energy of ONE photon</text></g><g data-p=\"need\"><g class=\"dep\"><path d=\"M306 160V55.7Q306 48.7 313 48.7H392V160Z\" fill=\"url(#thr-metal)\" stroke=\"#D97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M313 57.7V152\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M328 74.7h22M346 96.7h26M326 120.7h18M352 140.7h24\" fill=\"none\" stroke=\"#E09A48\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".7\"/></g><path class=\"ln dash s2 bold\" d=\"M40 48.7H306\"/><text class=\"lb t2\" x=\"40\" y=\"38.7\">φ<tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\"> = 2.14 eV</tspan></text><text class=\"lb t2\" x=\"349\" y=\"38.7\" text-anchor=\"middle\">caesium</text></g><g data-p=\"ph0\" class=\"lq\"><path class=\"s3\" d=\"M100 48.7V160A28 5 0 0 0 156 160V48.7Z\" fill=\"#A4D3BC\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M100 48.7V160A28 5 0 0 0 156 160V48.7Z\" fill=\"url(#thr-round)\"/><ellipse class=\"s3\" cx=\"128\" cy=\"48.7\" rx=\"28\" ry=\"5\" fill=\"#FFFFFF\" stroke-width=\"2.6\"/><ellipse class=\"f3\" cx=\"128\" cy=\"48.7\" rx=\"26.6\" ry=\"3.7\" opacity=\".75\"/></g><g data-p=\"ph0\"><text class=\"lb t3\" x=\"92\" y=\"110.4\" text-anchor=\"end\">hν₀</text></g></svg>",
-  "photons": "<svg viewBox=\"0 0 400 206\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Dim daylight: two photons free two electrons from the caesium plate. Brighter light of the same frequency: four photons free four electrons\"><defs><linearGradient id=\"photons-front\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F6C383\"/><stop offset=\"1\" stop-color=\"#E9A24C\"/></linearGradient><radialGradient id=\"photons-e\" cx=\".35\" cy=\".3\" r=\".75\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".45\" stop-color=\"#8DC3F0\"/><stop offset=\"1\" stop-color=\"#2F7FC4\"/></radialGradient><linearGradient id=\"photons-day\" x1=\"1\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFF4C4\"/><stop offset=\".6\" stop-color=\"#E9F4FD\"/><stop offset=\"1\" stop-color=\"#E1F0FC\"/></linearGradient></defs><g data-p=\"dim\"><rect x=\"6\" y=\"34\" width=\"188\" height=\"144\" rx=\"12\" fill=\"#E6ECF4\"/><path d=\"M6 162H194V166Q194 178 182 178H18Q6 178 6 166Z\" fill=\"#D9E1EC\" opacity=\".8\"/><g transform=\"translate(166 56) scale(0.4 0.4)\"><path d=\"M27,0L32.5,0M21.84,15.87L26.29,19.1M8.34,25.68L10.04,30.91M-8.34,25.68L-10.04,30.91M-21.84,15.87L-26.29,19.1M-27,0L-32.5,0M-21.84,-15.87L-26.29,-19.1M-8.34,-25.68L-10.04,-30.91M8.34,-25.68L10.04,-30.91M21.84,-15.87L26.29,-19.1\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"7.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"20\" fill=\"#FFD54F\" stroke=\"#D97706\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(156 61) scale(0.48 0.48)\"><path d=\"M-37,17Q-50,17 -50,5Q-50,-7 -37,-8Q-36,-24 -19,-24Q-9,-24 -3,-17Q4,-25 16,-24Q31,-23 33,-9Q50,-9 50,5Q50,17 37,17Z\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"4.58\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-30,9H24\" fill=\"none\" stroke=\"#DCEBF8\" stroke-width=\"6.67\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><ellipse cx=\"110\" cy=\"171\" rx=\"88\" ry=\"3.6\" fill=\"#1B2A4E\" opacity=\".13\"/><path d=\"M24 157H196V164Q196 168 192 168H28Q24 168 24 164Z\" fill=\"url(#photons-front)\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M24 157L34 149H186L196 157Z\" fill=\"#FEEBCB\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M44 152H134\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".9\"/><text class=\"lb\" x=\"24\" y=\"56\">dim</text><path class=\"ln s7\" fill=\"none\" d=\"M83 80L81.8 80.7L80.7 81.5L79.6 82.2L78.8 83L78.2 83.9L77.9 84.8L77.9 85.7L78.1 86.7L78.5 87.8L79.1 88.9L79.8 90L80.7 91.2L81.5 92.3L82.2 93.4L82.9 94.5L83.3 95.6L83.5 96.6L83.4 97.6L83.1 98.5L82.5 99.3L81.7 100.1L80.7 100.9L79.5 101.6L78.3 102.3L77.1 103.1L76 103.8L75 104.5L74.2 105.3L73.6 106.2L73.3 107.1L73.2 108.1L73.4 109.1L73.8 110.1L74.4 111.2L75.2 112.4L76 113.5L76.8 114.6L77.6 115.8L78.2 116.9L78.6 117.9L78.8 118.9L78.7 119.9L78.4 120.8L77.8 121.7L77 122.5L76 123.2L74.9 123.9L73.7 124.7L72.5 125.4L71.3 126.1L70.3 126.9L69.5 127.7L68.9 128.5L68.6 129.4L68.5 130.4L68.7 131.4L69.1 132.5L69.8 133.6L70.5 134.7L71.3 135.8L72.2 137L72.8 138.1L73.1 139.1L73.1 140.1L72.8 141L72.3 141.9L71.7 142.7L71 143.5L70.4 144.4L69.8 145.2L69.3 146.1L69 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M73.5 145.9L67.8 152.9L65.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M153 80L151.8 80.7L150.7 81.5L149.6 82.2L148.8 83L148.2 83.9L147.9 84.8L147.9 85.7L148.1 86.7L148.5 87.8L149.1 88.9L149.8 90L150.7 91.2L151.5 92.3L152.2 93.4L152.9 94.5L153.3 95.6L153.5 96.6L153.4 97.6L153.1 98.5L152.5 99.3L151.7 100.1L150.7 100.9L149.5 101.6L148.3 102.3L147.1 103.1L146 103.8L145 104.5L144.2 105.3L143.6 106.2L143.3 107.1L143.2 108.1L143.4 109.1L143.8 110.1L144.4 111.2L145.2 112.4L146 113.5L146.8 114.6L147.6 115.8L148.2 116.9L148.6 117.9L148.8 118.9L148.7 119.9L148.4 120.8L147.8 121.7L147 122.5L146 123.2L144.9 123.9L143.7 124.7L142.5 125.4L141.3 126.1L140.3 126.9L139.5 127.7L138.9 128.5L138.6 129.4L138.5 130.4L138.7 131.4L139.1 132.5L139.8 133.6L140.5 134.7L141.3 135.8L142.2 137L142.8 138.1L143.1 139.1L143.1 140.1L142.8 141L142.3 141.9L141.7 142.7L141 143.5L140.4 144.4L139.8 145.2L139.3 146.1L139 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M143.5 145.9L137.8 152.9L135.3 144.2\"/></g><g data-p=\"dimE\"><path class=\"ln thin s1\" d=\"M79 140l-4 6M84 142l-3.4 5.2\"/><circle cx=\"87\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M92 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M149 140l-4 6M154 142l-3.4 5.2\"/><circle cx=\"157\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M162 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><text class=\"lb sm t1\" x=\"24\" y=\"196\">2 photons → 2 electrons</text></g><g data-p=\"bri\"><rect x=\"206\" y=\"34\" width=\"188\" height=\"144\" rx=\"12\" fill=\"url(#photons-day)\"/><path d=\"M206 162H394V166Q394 178 382 178H218Q206 178 206 166Z\" fill=\"#D9E1EC\" opacity=\".8\"/><circle cx=\"366\" cy=\"56\" r=\"22\" fill=\"#FFE27A\" opacity=\".45\"/><g transform=\"translate(366 56) scale(0.53 0.53)\"><path d=\"M27,0L32.5,0M21.84,15.87L26.29,19.1M8.34,25.68L10.04,30.91M-8.34,25.68L-10.04,30.91M-21.84,15.87L-26.29,19.1M-27,0L-32.5,0M-21.84,-15.87L-26.29,-19.1M-8.34,-25.68L-10.04,-30.91M8.34,-25.68L10.04,-30.91M21.84,-15.87L26.29,-19.1\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"5.71\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"20\" fill=\"#FFD54F\" stroke=\"#D97706\" stroke-width=\"4.19\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><ellipse cx=\"310\" cy=\"171\" rx=\"88\" ry=\"3.6\" fill=\"#1B2A4E\" opacity=\".13\"/><path d=\"M224 157H396V164Q396 168 392 168H228Q224 168 224 164Z\" fill=\"url(#photons-front)\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M224 157L234 149H386L396 157Z\" fill=\"#FEEBCB\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M244 152H334\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".9\"/><text class=\"lb\" x=\"224\" y=\"56\">brighter</text><path class=\"ln s7\" fill=\"none\" d=\"M254 80L252.8 80.7L251.7 81.5L250.6 82.2L249.8 83L249.2 83.9L248.9 84.8L248.9 85.7L249.1 86.7L249.5 87.8L250.1 88.9L250.8 90L251.7 91.2L252.5 92.3L253.2 93.4L253.9 94.5L254.3 95.6L254.5 96.6L254.4 97.6L254.1 98.5L253.5 99.3L252.7 100.1L251.7 100.9L250.5 101.6L249.3 102.3L248.1 103.1L247 103.8L246 104.5L245.2 105.3L244.6 106.2L244.3 107.1L244.2 108.1L244.4 109.1L244.8 110.1L245.4 111.2L246.2 112.4L247 113.5L247.8 114.6L248.6 115.8L249.2 116.9L249.6 117.9L249.8 118.9L249.7 119.9L249.4 120.8L248.8 121.7L248 122.5L247 123.2L245.9 123.9L244.7 124.7L243.5 125.4L242.3 126.1L241.3 126.9L240.5 127.7L239.9 128.5L239.6 129.4L239.5 130.4L239.7 131.4L240.1 132.5L240.8 133.6L241.5 134.7L242.3 135.8L243.2 137L243.8 138.1L244.1 139.1L244.1 140.1L243.8 141L243.3 141.9L242.7 142.7L242 143.5L241.4 144.4L240.8 145.2L240.3 146.1L240 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M244.5 145.9L238.8 152.9L236.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M291 80L289.8 80.7L288.7 81.5L287.6 82.2L286.8 83L286.2 83.9L285.9 84.8L285.9 85.7L286.1 86.7L286.5 87.8L287.1 88.9L287.8 90L288.7 91.2L289.5 92.3L290.2 93.4L290.9 94.5L291.3 95.6L291.5 96.6L291.4 97.6L291.1 98.5L290.5 99.3L289.7 100.1L288.7 100.9L287.5 101.6L286.3 102.3L285.1 103.1L284 103.8L283 104.5L282.2 105.3L281.6 106.2L281.3 107.1L281.2 108.1L281.4 109.1L281.8 110.1L282.4 111.2L283.2 112.4L284 113.5L284.8 114.6L285.6 115.8L286.2 116.9L286.6 117.9L286.8 118.9L286.7 119.9L286.4 120.8L285.8 121.7L285 122.5L284 123.2L282.9 123.9L281.7 124.7L280.5 125.4L279.3 126.1L278.3 126.9L277.5 127.7L276.9 128.5L276.6 129.4L276.5 130.4L276.7 131.4L277.1 132.5L277.8 133.6L278.5 134.7L279.3 135.8L280.2 137L280.8 138.1L281.1 139.1L281.1 140.1L280.8 141L280.3 141.9L279.7 142.7L279 143.5L278.4 144.4L277.8 145.2L277.3 146.1L277 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M281.5 145.9L275.8 152.9L273.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M328 80L326.8 80.7L325.7 81.5L324.6 82.2L323.8 83L323.2 83.9L322.9 84.8L322.9 85.7L323.1 86.7L323.5 87.8L324.1 88.9L324.8 90L325.7 91.2L326.5 92.3L327.2 93.4L327.9 94.5L328.3 95.6L328.5 96.6L328.4 97.6L328.1 98.5L327.5 99.3L326.7 100.1L325.7 100.9L324.5 101.6L323.3 102.3L322.1 103.1L321 103.8L320 104.5L319.2 105.3L318.6 106.2L318.3 107.1L318.2 108.1L318.4 109.1L318.8 110.1L319.4 111.2L320.2 112.4L321 113.5L321.8 114.6L322.6 115.8L323.2 116.9L323.6 117.9L323.8 118.9L323.7 119.9L323.4 120.8L322.8 121.7L322 122.5L321 123.2L319.9 123.9L318.7 124.7L317.5 125.4L316.3 126.1L315.3 126.9L314.5 127.7L313.9 128.5L313.6 129.4L313.5 130.4L313.7 131.4L314.1 132.5L314.8 133.6L315.5 134.7L316.3 135.8L317.2 137L317.8 138.1L318.1 139.1L318.1 140.1L317.8 141L317.3 141.9L316.7 142.7L316 143.5L315.4 144.4L314.8 145.2L314.3 146.1L314 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M318.5 145.9L312.8 152.9L310.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M365 80L363.8 80.7L362.7 81.5L361.6 82.2L360.8 83L360.2 83.9L359.9 84.8L359.9 85.7L360.1 86.7L360.5 87.8L361.1 88.9L361.8 90L362.7 91.2L363.5 92.3L364.2 93.4L364.9 94.5L365.3 95.6L365.5 96.6L365.4 97.6L365.1 98.5L364.5 99.3L363.7 100.1L362.7 100.9L361.5 101.6L360.3 102.3L359.1 103.1L358 103.8L357 104.5L356.2 105.3L355.6 106.2L355.3 107.1L355.2 108.1L355.4 109.1L355.8 110.1L356.4 111.2L357.2 112.4L358 113.5L358.8 114.6L359.6 115.8L360.2 116.9L360.6 117.9L360.8 118.9L360.7 119.9L360.4 120.8L359.8 121.7L359 122.5L358 123.2L356.9 123.9L355.7 124.7L354.5 125.4L353.3 126.1L352.3 126.9L351.5 127.7L350.9 128.5L350.6 129.4L350.5 130.4L350.7 131.4L351.1 132.5L351.8 133.6L352.5 134.7L353.3 135.8L354.2 137L354.8 138.1L355.1 139.1L355.1 140.1L354.8 141L354.3 141.9L353.7 142.7L353 143.5L352.4 144.4L351.8 145.2L351.3 146.1L351 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M355.5 145.9L349.8 152.9L347.3 144.2\"/></g><g data-p=\"briE\"><path class=\"ln thin s1\" d=\"M250 140l-4 6M255 142l-3.4 5.2\"/><circle cx=\"258\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M263 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M287 140l-4 6M292 142l-3.4 5.2\"/><circle cx=\"295\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M300 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M324 140l-4 6M329 142l-3.4 5.2\"/><circle cx=\"332\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M337 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M361 140l-4 6M366 142l-3.4 5.2\"/><circle cx=\"369\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M374 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><text class=\"lb sm t1\" x=\"224\" y=\"196\">4 photons → 4 electrons</text></g><g data-p=\"same\"><text class=\"lb t7\" x=\"200\" y=\"22\" text-anchor=\"middle\">each photon: hν, the same</text></g></svg>",
-  "wall": "<svg viewBox=\"0 0 400 192\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Energy of one photon against the work function of caesium\"><defs><linearGradient id=\"wall-metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE8C8\"/><stop offset=\".5\" stop-color=\"#F8CF96\"/><stop offset=\"1\" stop-color=\"#EFB061\"/></linearGradient><linearGradient id=\"wall-round\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#1B2A4E\" stop-opacity=\".1\"/><stop offset=\".22\" stop-color=\"#FFFFFF\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#1B2A4E\" stop-opacity=\".2\"/></linearGradient></defs><g data-p=\"base\"><ellipse cx=\"214\" cy=\"168\" rx=\"182\" ry=\"4\" fill=\"#1B2A4E\" opacity=\".1\"/><rect x=\"36\" y=\"160\" width=\"356\" height=\"6\" rx=\"3\" fill=\"#DDE3EC\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><text class=\"lb\" x=\"40\" y=\"183\">energy of ONE photon</text></g><g data-p=\"need\"><g class=\"dep\"><path d=\"M306 160V55.7Q306 48.7 313 48.7H392V160Z\" fill=\"url(#wall-metal)\" stroke=\"#D97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M313 57.7V152\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/><path d=\"M328 74.7h22M346 96.7h26M326 120.7h18M352 140.7h24\" fill=\"none\" stroke=\"#E09A48\" stroke-width=\"1.8\" stroke-linecap=\"round\" opacity=\".7\"/></g><path class=\"ln dash s2 bold\" d=\"M40 48.7H306\"/><text class=\"lb t2\" x=\"40\" y=\"38.7\">φ<tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\"> = 2.14 eV</tspan></text><text class=\"lb t2\" x=\"349\" y=\"38.7\" text-anchor=\"middle\">caesium</text></g><g data-p=\"ph7\" class=\"lq\"><path class=\"s4\" d=\"M100 68V160A28 5 0 0 0 156 160V68Z\" fill=\"#ECAEB7\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M100 68V160A28 5 0 0 0 156 160V68Z\" fill=\"url(#wall-round)\"/><ellipse class=\"s4\" cx=\"128\" cy=\"68\" rx=\"28\" ry=\"5\" fill=\"#FFFFFF\" stroke-width=\"2.6\"/><ellipse class=\"f4\" cx=\"128\" cy=\"68\" rx=\"26.6\" ry=\"3.7\" opacity=\".75\"/></g><g data-p=\"ph7\"><text class=\"lb t4\" x=\"92\" y=\"120\" text-anchor=\"end\">1.77 eV</text></g><g data-p=\"gap\"><path class=\"ln s5 bold\" d=\"M170 48.7V68M164 48.7H176M164 68H176\"/><text class=\"lb t5\" x=\"184\" y=\"64.3\">0.37 eV short</text></g></svg>"
+  "v0nu": "<svg viewBox=\"0 0 400 229\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graph of stopping potential against frequency of the light for caesium: a straight line\"><g data-p=\"ax\"><path class=\"ln\" d=\"M72.00 114.00H386.00M377.00 109.50L386.00 114.00L377.00 118.50\"/><path class=\"ln\" d=\"M72.00 216.30V10.00M76.50 19.00L72.00 10.00L67.50 19.00\"/><text class=\"lb\" x=\"62.00\" y=\"28.00\" text-anchor=\"end\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">V</tspan><tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\"> (V)</tspan></text><text class=\"lb\" x=\"62.00\" y=\"120.50\" text-anchor=\"end\">0</text><text class=\"lb\" x=\"390.00\" y=\"136.00\" text-anchor=\"end\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">ν</tspan> (Hz)</text></g><g data-pick=\"tri\"><path data-p=\"line\" class=\"ray s1 dr\" pathLength=\"1\" d=\"M221.77 114.00L362.00 23.83\"/><path d=\"M221.77 114.00L362.00 23.83\" fill=\"none\" stroke=\"transparent\" stroke-width=\"26\"/></g><g data-p=\"nu0\" data-pick=\"nu0\"><circle class=\"arrow t2\" cx=\"221.77\" cy=\"114.00\" r=\"4\"/><text class=\"lb t2\" x=\"229.77\" y=\"133.00\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">ν</tspan><tspan dy=\"5\" font-size=\"15\">0</tspan></text><text class=\"lb t2\" x=\"229.77\" y=\"170.00\"><tspan font-size=\"17\">5.2 × 10</tspan><tspan dy=\"-7\" font-size=\"15\">14</tspan><tspan dy=\"7\" font-size=\"17\"> Hz</tspan></text><rect x=\"207.77\" y=\"102.00\" width=\"107.10\" height=\"74.90\" fill=\"transparent\"/></g><g data-p=\"tri\"><path class=\"ln thin s3\" stroke-dasharray=\"2 4\" d=\"M275.00 79.77H333.00V42.48\"/></g><path data-p=\"ext\" class=\"ray dash s1\" d=\"M221.77 114.00L72.00 210.30\"/><g data-p=\"icpt\" data-pick=\"icpt\"><circle class=\"arrow t5\" cx=\"72.00\" cy=\"210.30\" r=\"4\"/><text class=\"lb t5\" x=\"62.00\" y=\"215.30\" text-anchor=\"end\"><tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">−φ</tspan><tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\" class=\"mth\" style=\"font-size:18px;fill:inherit\">/e</tspan></text><rect x=\"4.80\" y=\"188.30\" width=\"89.20\" height=\"36.00\" fill=\"transparent\"/></g><g data-p=\"trl\"><text class=\"lb t3\" x=\"188.90\" y=\"62.00\">slope = <tspan class=\"mth\" style=\"font-size:18px;fill:inherit\">h/e</tspan></text></g></svg>",
+  "street": "<svg viewBox=\"0 0 400 232\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"An evening street: a street light with a photocell on top; a girl shines a dim blue torch and a boy a bright red torch at the cell\"><g data-p=\"sky\" data-on=\"\"><defs><linearGradient id=\"street-sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#DCE5FA\"/><stop offset=\".55\" stop-color=\"#F1E8F5\"/><stop offset=\"1\" stop-color=\"#FFE9CE\"/></linearGradient><radialGradient id=\"street-glass\" cx=\".36\" cy=\".3\" r=\".8\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".6\" stop-color=\"#E3F1FB\"/><stop offset=\"1\" stop-color=\"#C3DDF2\"/></radialGradient><linearGradient id=\"street-steel\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C3CCDA\"/><stop offset=\"1\" stop-color=\"#7C89A2\"/></linearGradient></defs><rect x=\"3\" y=\"3\" width=\"394\" height=\"226\" rx=\"14\" fill=\"url(#street-sky)\"/><path d=\"M3 198H397V215Q397 229 383 229H17Q3 229 3 215Z\" fill=\"#DFE4EC\"/><rect x=\"3\" y=\"198\" width=\"394\" height=\"9\" fill=\"#F3EEE3\"/><path d=\"M3 207H397\" stroke=\"#B9C2D0\" stroke-width=\"1.6\"/><path d=\"M3 198H397\" stroke=\"#1B2A4E\" stroke-width=\"2.4\"/><path d=\"M40 199.5V206M86 199.5V206M132 199.5V206M178 199.5V206M224 199.5V206M270 199.5V206M316 199.5V206M362 199.5V206\" stroke=\"#D2CBBB\" stroke-width=\"1.3\"/></g><g data-p=\"blue\"><path d=\"M80.2 130.5L209.5 37.9L202.5 28.1L74.4 122.4Z\" fill=\"#3F8FD8\" opacity=\".2\"/></g><g data-p=\"red\"><path class=\"glow\" d=\"M330.2 117.6L226.5 23.1L209.5 42.9L318.4 131.2Z\" fill=\"#F0566B\" opacity=\".42\"/><path d=\"M326.9 121.4L221.9 28.5L214.1 37.5L321.7 127.4Z\" fill=\"#FFC2C9\" opacity=\".55\"/><path class=\"ln s4\" fill=\"none\" d=\"M321.8 114.4L321.6 114.1L321.3 113.7L321.2 113.3L321.1 112.8L321 112.2L320.9 111.7L320.8 111.1L320.7 110.5L320.6 110L320.5 109.6L320.2 109.2L319.9 108.9L319.5 108.8L318.9 108.8L318.3 108.9L317.6 109.1L316.9 109.3L316.2 109.5L315.4 109.7L314.7 109.9L314 110L313.4 110.2L312.8 110.2L312.2 110.2L311.7 110.2L311.3 110L311 109.8L310.7 109.5L310.5 109.1L310.3 108.6L310.3 108.1L310.2 107.4L310.2 106.8L310.3 106.1L310.4 105.3L310.5 104.6L310.6 103.9L310.6 103.1L310.7 102.4L310.7 101.8L310.7 101.2L310.6 100.6L310.5 100.1L310.3 99.7L310 99.4L309.6 99.2L309.2 99L308.7 99L308.2 99L307.6 99L306.9 99.2L306.2 99.3L305.5 99.5L304.8 99.7L304.1 99.9L303.4 100.1L302.7 100.3L302 100.4L301.4 100.4L300.9 100.4L300.4 100.4L300.1 100L300 99.5L299.9 99L299.9 98.4L299.9 97.8L299.8 97.1L299.8 96.6L299.7 96L299.6 95.5L299.4 95.1L299.1 94.8\"/><path class=\"ln s4\" fill=\"none\" d=\"M297.9 99.3L294.6 90.9L303.4 92.9\"/><path class=\"ln s4\" fill=\"none\" d=\"M290 87L289.7 86.6L289.4 86.3L289.3 85.8L289.2 85.3L289.1 84.8L289 84.2L288.9 83.7L288.9 83.1L288.7 82.6L288.6 82.2L288.4 81.8L288 81.5L287.6 81.3L287 81.4L286.4 81.5L285.7 81.7L285 81.9L284.3 82.1L283.5 82.3L282.8 82.5L282.1 82.6L281.5 82.7L280.9 82.8L280.3 82.8L279.9 82.7L279.4 82.6L279.1 82.4L278.8 82L278.6 81.6L278.4 81.2L278.4 80.6L278.3 80L278.4 79.4L278.4 78.7L278.5 77.9L278.6 77.2L278.7 76.4L278.8 75.7L278.8 75L278.8 74.3L278.8 73.7L278.7 73.2L278.6 72.7L278.4 72.3L278.1 72L277.7 71.8L277.3 71.6L276.8 71.6L276.3 71.6L275.7 71.6L275 71.7L274.3 71.9L273.6 72.1L272.9 72.3L272.2 72.5L271.5 72.7L270.8 72.8L270.1 73L269.5 73L269 73L268.5 73L268.2 72.6L268.1 72.1L268 71.6L268 71L268 70.3L268 69.7L267.9 69.1L267.8 68.6L267.7 68.1L267.5 67.7L267.2 67.4\"/><path class=\"ln s4\" fill=\"none\" d=\"M266 71.9L262.7 63.5L271.5 65.5\"/><path class=\"ln s4\" fill=\"none\" d=\"M260.2 61.4L259.9 61.1L259.7 60.7L259.5 60.2L259.4 59.7L259.3 59.2L259.2 58.6L259.2 58.1L259.1 57.5L259 57L258.8 56.6L258.6 56.2L258.3 55.9L257.9 55.7L257.3 55.8L256.6 55.9L255.9 56.1L255.2 56.3L254.5 56.5L253.8 56.7L253.1 56.9L252.4 57L251.7 57.1L251.1 57.2L250.6 57.2L250.1 57.1L249.7 57L249.3 56.8L249 56.4L248.8 56L248.7 55.6L248.6 55L248.6 54.4L248.6 53.8L248.6 53.1L248.7 52.3L248.8 51.6L248.9 50.8L249 50.1L249 49.4L249.1 48.7L249 48.1L248.9 47.6L248.8 47.1L248.6 46.7L248.3 46.4L248 46.2L247.5 46L247.1 46L246.5 46L245.9 46L245.2 46.1L244.6 46.3L243.8 46.5L243.1 46.7L242.4 46.9L241.7 47.1L241 47.2L240.4 47.4L239.7 47.4L239.2 47.4L238.7 47.4L238.5 47L238.3 46.5L238.3 46L238.2 45.4L238.2 44.7L238.2 44.1L238.1 43.5L238.1 43L237.9 42.5L237.7 42.1L237.4 41.8\"/><path class=\"ln s4\" fill=\"none\" d=\"M236.2 46.3L232.9 37.9L241.7 39.9\"/><path class=\"ln s4\" fill=\"none\" d=\"M299.1 110.7L298.9 110.4L298.6 110L298.5 109.6L298.3 109.1L298.3 108.5L298.2 108L298.1 107.4L298 106.9L297.9 106.3L297.8 105.9L297.5 105.5L297.2 105.2L296.8 105.1L296.2 105.1L295.6 105.2L294.9 105.4L294.2 105.6L293.5 105.8L292.7 106L292 106.2L291.3 106.3L290.7 106.5L290.1 106.5L289.5 106.5L289 106.5L288.6 106.3L288.3 106.1L288 105.8L287.8 105.4L287.6 104.9L287.5 104.4L287.5 103.7L287.5 103.1L287.6 102.4L287.7 101.6L287.8 100.9L287.9 100.2L287.9 99.4L288 98.7L288 98.1L288 97.5L287.9 96.9L287.8 96.4L287.6 96L287.3 95.7L286.9 95.5L286.5 95.3L286 95.3L285.5 95.3L284.9 95.3L284.2 95.5L283.5 95.6L282.8 95.8L282.1 96L281.4 96.2L280.6 96.4L280 96.6L279.3 96.7L278.7 96.7L278.2 96.7L277.7 96.7L277.4 96.3L277.3 95.8L277.2 95.3L277.2 94.7L277.2 94.1L277.1 93.4L277.1 92.9L277 92.3L276.9 91.8L276.7 91.4L276.4 91.1\"/><path class=\"ln s4\" fill=\"none\" d=\"M275.2 95.6L271.8 87.2L280.6 89.2\"/><path class=\"ln s4\" fill=\"none\" d=\"M267.2 83.3L267 82.9L266.7 82.6L266.6 82.1L266.4 81.6L266.4 81.1L266.3 80.5L266.2 80L266.1 79.4L266 78.9L265.9 78.5L265.6 78.1L265.3 77.8L264.9 77.6L264.3 77.7L263.7 77.8L263 78L262.3 78.2L261.6 78.4L260.8 78.6L260.1 78.8L259.4 78.9L258.8 79L258.2 79.1L257.6 79.1L257.1 79L256.7 78.9L256.4 78.7L256.1 78.3L255.9 77.9L255.7 77.5L255.7 76.9L255.6 76.3L255.6 75.7L255.7 75L255.8 74.2L255.9 73.5L256 72.7L256 72L256.1 71.3L256.1 70.6L256.1 70L256 69.5L255.9 69L255.7 68.6L255.4 68.3L255 68.1L254.6 67.9L254.1 67.9L253.6 67.9L253 67.9L252.3 68L251.6 68.2L250.9 68.4L250.2 68.6L249.5 68.8L248.8 69L248.1 69.1L247.4 69.3L246.8 69.3L246.3 69.3L245.8 69.3L245.5 68.9L245.4 68.4L245.3 67.9L245.3 67.3L245.3 66.6L245.2 66L245.2 65.4L245.1 64.9L245 64.4L244.8 64L244.5 63.7\"/><path class=\"ln s4\" fill=\"none\" d=\"M243.3 68.2L239.9 59.8L248.8 61.8\"/></g><g data-p=\"pole\"><ellipse cx=\"102\" cy=\"202\" rx=\"20\" ry=\"3.2\" fill=\"#1B2A4E\" opacity=\".13\"/><path d=\"M100 192V98Q100 64 130 62L188 59\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"8.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 192V98Q100 64 130 62L188 59\" fill=\"none\" stroke=\"#9AA7BC\" stroke-width=\"4.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98.8 186V100\" fill=\"none\" stroke=\"#E3E9F2\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"92\" y=\"187\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#74819B\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><path d=\"M95 192H105\" stroke=\"#AEB9CB\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g data-p=\"lamp\"><g class=\"dep\"><path d=\"M184 60Q183 54 191 53.5L238 50.5Q252 50 254 59Q254.5 64 249 64H189Q184.5 64 184 60Z\" fill=\"url(#street-steel)\" stroke=\"#1B2A4E\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path class=\"s7 f7\" d=\"M197 64Q222 81 247 64Z\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M207 66.4Q214 69.6 223 70\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M192 57.5L236 54.6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\".7\"/></g><text class=\"lb t7\" x=\"222\" y=\"99\" text-anchor=\"middle\">lamp</text></g><g data-p=\"cell\"><rect x=\"205\" y=\"44.5\" width=\"14\" height=\"8.5\" rx=\"2\" fill=\"#5E6B86\" stroke=\"#1B2A4E\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"30\" r=\"17\" fill=\"url(#street-glass)\" fill-opacity=\".93\" stroke=\"#1B2A4E\" stroke-width=\"2.3\"/><path d=\"M212 46V38\" stroke=\"#1B2A4E\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"212\" cy=\"36\" r=\"2.6\" fill=\"#DCE3EE\" stroke=\"#1B2A4E\" stroke-width=\"1.6\"/><path class=\"ln s2 bold\" fill=\"none\" d=\"M201.6 25.1A11.5 11.5 0 0 1 222.4 25.1\"/><path d=\"M200.5 22Q203 17 208 15.6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><path class=\"ln thin\" d=\"M180 15L194 21\"/><path class=\"ln thin s2\" d=\"M180 35Q190 33 199.6 25.6\"/><text class=\"lb\" x=\"177\" y=\"22\" text-anchor=\"end\">photocell</text><text class=\"lb t2\" x=\"177\" y=\"41\" text-anchor=\"end\">caesium</text></g><g data-p=\"blue\" data-pick=\"blue\"><ellipse cx=\"27\" cy=\"204\" rx=\"15\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M105.6 105.9L106 105.7L106.4 105.6L106.9 105.6L107.4 105.7L108 105.7L108.5 105.7L108.9 105.6L109.2 105.4L109.5 105.1L109.6 104.5L109.6 103.9L109.5 103.1L109.4 102.2L109.2 101.3L109.2 100.5L109.2 99.9L109.3 99.4L109.6 99.1L110 98.9L110.5 98.9L111.1 99.1L111.8 99.4L112.6 99.8L113.4 100.2L114.2 100.7L115 101.1L115.7 101.4L116.4 101.5L116.9 101.6L117.3 101.4L117.5 101.1L117.7 100.6L117.7 99.9L117.6 99.2L117.5 98.3L117.3 97.4L117.2 96.5L117 95.6L117 94.9L117 94.2L117.1 93.7L117.4 93.4L117.8 93.3L118.3 93.3L118.9 93.4L119.6 93.7L120.4 94.1L121.2 94.6L122 95L122.8 95.4L123.5 95.7L124.2 95.9L124.7 95.9L125.1 95.7L125.3 95.4L125.5 94.9L125.5 94.3L125.4 93.5L125.3 92.6L125.1 91.7L125 90.8L124.9 90.1L125 89.5L125.2 89.1L125.6 88.9L126 88.9L126.6 88.9L127.1 89L127.7 89.1L128.2 89.1L128.7 89.1L129 88.9\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M124.9 86.7L133.9 85.4L129.9 93.5\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M131.5 87.1L131.9 86.9L132.3 86.8L132.8 86.8L133.3 86.8L133.8 86.9L134.3 86.9L134.8 86.8L135.1 86.6L135.4 86.2L135.5 85.7L135.5 85.1L135.4 84.3L135.3 83.4L135.1 82.5L135.1 81.7L135.1 81.1L135.2 80.6L135.5 80.3L135.9 80.1L136.4 80.1L137 80.3L137.7 80.6L138.5 81L139.3 81.4L140.1 81.9L140.9 82.3L141.6 82.6L142.3 82.7L142.8 82.8L143.2 82.6L143.4 82.3L143.6 81.8L143.6 81.1L143.5 80.4L143.4 79.5L143.2 78.6L143.1 77.7L142.9 76.8L142.9 76.1L142.9 75.4L143 74.9L143.3 74.6L143.7 74.4L144.2 74.5L144.8 74.6L145.5 74.9L146.3 75.3L147.1 75.8L147.9 76.2L148.7 76.6L149.4 76.9L150.1 77.1L150.6 77.1L151 76.9L151.2 76.6L151.4 76.1L151.4 75.5L151.3 74.7L151.2 73.8L151 72.9L150.9 72L150.8 71.3L150.9 70.7L151.1 70.3L151.5 70.1L151.9 70.1L152.5 70.1L153 70.2L153.6 70.3L154.1 70.3L154.6 70.3L154.9 70.1\"/><path class=\"ln thin s1\" fill=\"none\" d=\"M150.8 67.9L159.8 66.6L155.8 74.7\"/><g transform=\"translate(27 203) scale(0.74 0.74)\"><path d=\"M-11,-93C-22,-96 -27,-84 -22,-69C-19.5,-75 -17,-80 -13,-83Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5.2,-26V-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"10.34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5.2,-26V-7\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"5.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-8.5\" y=\"-13\" width=\"6.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10.1,-1Q-10.1,-6.6 -4.5,-6.6H-1.9Q3.3,-6 3.3,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.2,-26V-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"10.34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.2,-26V-7\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"5.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1.9\" y=\"-13\" width=\"6.6\" height=\"6\" rx=\"1.5\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.3,-1Q0.3,-6.6 5.9,-6.6H8.5Q13.7,-6 13.7,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11,-42L-16,-22.5Q0,-18.5 16,-22.5L11,-42Z\" fill=\"#936B97\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#DC93C4\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-16.5\" cy=\"-44\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-73\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-9,-71H9Q13,-71 13,-66L11.5,-40Q11.5,-38 9.5,-38H-9.5Q-11.5,-38 -11.5,-40L-13,-66Q-13,-71 -9,-71Z\" fill=\"#DC93C4\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5,-71L0,-62.5L5,-71Z\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-84\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.8,-81C-17.5,-94 -9,-101.4 1,-101C10,-100.8 17.5,-94 14.8,-81C13.5,-87 10,-92 5,-94.4C1,-90.5 -7,-89.5 -11,-87.5C-12.5,-85.5 -13.6,-82.5 -14.8,-81Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-77.6Q2.2,-74 6,-77.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#DC93C4\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.89\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"33\" cy=\"-78\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-36 58.7 140)\" stroke=\"#1B2A4E\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"37.7\" y=\"133.5\" width=\"33\" height=\"13\" rx=\"4\" fill=\"#7DABD2\"/><rect x=\"40.7\" y=\"135.4\" width=\"26\" height=\"2.4\" rx=\"1.2\" fill=\"#FFFFFF\" opacity=\".5\" stroke=\"none\"/><path d=\"M46.7 133.5V146.5M51.7 133.5V146.5M56.7 133.5V146.5\" fill=\"none\" stroke=\"#1F6FB2\" stroke-width=\"1.5\" opacity=\".75\"/><rect x=\"59.7\" y=\"127.4\" width=\"7\" height=\"3\" rx=\"1.2\" fill=\"#1F6FB2\" stroke-width=\"1.4\"/><path d=\"M69.7 133.5L80.7 128.5V151.5L69.7 146.5Z\" fill=\"#1F6FB2\"/><ellipse cx=\"80.7\" cy=\"140\" rx=\"3.4\" ry=\"11.5\" fill=\"#D6ECFF\" stroke-width=\"1.7\"/></g><ellipse cx=\"52.6\" cy=\"144.4\" rx=\"4.4\" ry=\"3.4\" transform=\"rotate(54 52.6 144.4)\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.8\"/><text class=\"lb t1\" x=\"10\" y=\"224\">dim blue</text><rect x=\"4\" y=\"112\" width=\"116\" height=\"116\" fill=\"transparent\"/></g><g data-p=\"red\" data-pick=\"red\"><ellipse cx=\"373\" cy=\"204\" rx=\"15\" ry=\"2.6\" fill=\"#1B2A4E\" opacity=\".13\"/><g transform=\"translate(373 203) scale(-0.74 0.74)\"><path d=\"M-5.02,-38L-5.4,-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"13.81\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5.02,-38L-5.4,-7\" fill=\"none\" stroke=\"#4A5878\" stroke-width=\"8.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10.3,-1Q-10.3,-6.6 -4.7,-6.6H-2.1Q3.1,-6 3.1,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.02,-38L5.4,-7\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"13.81\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.02,-38L5.4,-7\" fill=\"none\" stroke=\"#4A5878\" stroke-width=\"8.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.5,-1Q0.5,-6.6 6.1,-6.6H8.7Q13.9,-6 13.9,-1Z\" fill=\"#2A3350\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12,-66L-15.5,-55L-16.5,-44\" fill=\"none\" stroke=\"#73BCBC\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-16.5\" cy=\"-44\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-3.4\" y=\"-73\" width=\"6.8\" height=\"6\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-9,-71H9Q13,-71 13,-66L11.5,-40Q11.5,-38 9.5,-38H-9.5Q-11.5,-38 -11.5,-40L-13,-66Q-13,-71 -9,-71Z\" fill=\"#73BCBC\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-5,-71L0,-62.5L5,-71Z\" fill=\"#FFFFFF\" stroke=\"#1B2A4E\" stroke-width=\"2.16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-84\" r=\"14\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.97\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14.6,-83C-17,-94 -9,-101.4 1,-101C10,-100.8 16,-94 14.6,-85.5C11.5,-90 7,-93.6 2,-93.8C-3,-93.5 -8,-92 -10.6,-88C-12,-86 -13,-82.5 -14.6,-83Z\" fill=\"#2A2438\" stroke=\"#1B2A4E\" stroke-width=\"2.43\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6.2\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"10.6\" cy=\"-78\" r=\"2.7\" fill=\"#F3A29C\" opacity=\".6\"/><circle cx=\"-2.6\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><circle cx=\"7\" cy=\"-82.4\" r=\"1.75\" fill=\"#1B2A4E\"/><path d=\"M-1.6,-77.6Q2.2,-74 6,-77.6\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"12.01\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12,-66L22,-70.5L33,-78\" fill=\"none\" stroke=\"#73BCBC\" stroke-width=\"6.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#1B2A4E\" stroke-width=\"6.89\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33,-78L38.29,-81.61\" fill=\"none\" stroke=\"#EDBE94\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"33\" cy=\"-78\" r=\"3.7\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"2.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-139.3 341.8 139.4)\" stroke=\"#1B2A4E\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"320.8\" y=\"132.9\" width=\"33\" height=\"13\" rx=\"4\" fill=\"#DF8C98\"/><rect x=\"323.8\" y=\"141.6\" width=\"26\" height=\"2.4\" rx=\"1.2\" fill=\"#FFFFFF\" opacity=\".5\" stroke=\"none\"/><path d=\"M329.8 132.9V145.9M334.8 132.9V145.9M339.8 132.9V145.9\" fill=\"none\" stroke=\"#C8384E\" stroke-width=\"1.5\" opacity=\".75\"/><rect x=\"342.8\" y=\"149\" width=\"7\" height=\"3\" rx=\"1.2\" fill=\"#C8384E\" stroke-width=\"1.4\"/><path d=\"M352.8 132.9L363.8 127.9V150.9L352.8 145.9Z\" fill=\"#C8384E\"/><ellipse cx=\"363.8\" cy=\"139.4\" rx=\"3.4\" ry=\"11.5\" fill=\"#FFE9D6\" stroke-width=\"1.7\"/></g><ellipse cx=\"347.4\" cy=\"144.3\" rx=\"4.4\" ry=\"3.4\" transform=\"rotate(-49.3 347.4 144.3)\" fill=\"#EDBE94\" stroke=\"#1B2A4E\" stroke-width=\"1.8\"/><text class=\"lb t4\" x=\"390\" y=\"224\" text-anchor=\"end\">bright red</text><rect x=\"280\" y=\"112\" width=\"116\" height=\"116\" fill=\"transparent\"/></g><g data-p=\"elec\"><path class=\"flow1\" d=\"M205 22L210 34\"/><path class=\"flow1\" d=\"M212 20V32\"/><path class=\"flow1\" d=\"M219 22L214 34\"/></g></svg>",
+  "thr": "<svg viewBox=\"0 0 400 192\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Energy of one photon against the work function of caesium\"><defs><linearGradient id=\"thr-metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE8C8\"/><stop offset=\".5\" stop-color=\"#F8CF96\"/><stop offset=\"1\" stop-color=\"#EFB061\"/></linearGradient><linearGradient id=\"thr-round\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#1B2A4E\" stop-opacity=\".1\"/><stop offset=\".22\" stop-color=\"#FFFFFF\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#1B2A4E\" stop-opacity=\".2\"/></linearGradient></defs><g data-p=\"base\"><ellipse cx=\"214\" cy=\"168\" rx=\"182\" ry=\"4\" fill=\"#1B2A4E\" opacity=\".1\"/><rect x=\"36\" y=\"160\" width=\"356\" height=\"6\" rx=\"3\" fill=\"#DDE3EC\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><text class=\"lb\" x=\"40\" y=\"183\">energy of ONE photon</text></g><g data-p=\"need\"><g class=\"dep\"><path d=\"M306 160V55.7Q306 48.7 313 48.7H392V160Z\" fill=\"url(#thr-metal)\" stroke=\"#D97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M313 57.7V152\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/></g><path class=\"ln dash s2 bold\" d=\"M40 48.7H306\"/><text class=\"lb t2\" x=\"40\" y=\"38.7\">φ<tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\"> = 2.14 eV</tspan></text><text class=\"lb t2\" x=\"349\" y=\"38.7\" text-anchor=\"middle\">caesium</text></g><g data-p=\"ph0\" class=\"lq\"><path class=\"s3\" d=\"M100 48.7V160A28 5 0 0 0 156 160V48.7Z\" fill=\"#A4D3BC\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M100 48.7V160A28 5 0 0 0 156 160V48.7Z\" fill=\"url(#thr-round)\"/><ellipse class=\"s3\" cx=\"128\" cy=\"48.7\" rx=\"28\" ry=\"5\" fill=\"#FFFFFF\" stroke-width=\"2.6\"/><ellipse class=\"f3\" cx=\"128\" cy=\"48.7\" rx=\"26.6\" ry=\"3.7\" opacity=\".75\"/></g><g data-p=\"ph0\"><text class=\"lb t3\" x=\"92\" y=\"110.4\" text-anchor=\"end\">hν₀</text></g></svg>",
+  "photons": "<svg viewBox=\"0 0 400 206\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Dim daylight: two photons free two electrons from the caesium plate. Brighter light of the same frequency: four photons free four electrons\"><defs><linearGradient id=\"photons-front\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F6C383\"/><stop offset=\"1\" stop-color=\"#E9A24C\"/></linearGradient><radialGradient id=\"photons-e\" cx=\".35\" cy=\".3\" r=\".75\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".45\" stop-color=\"#8DC3F0\"/><stop offset=\"1\" stop-color=\"#2F7FC4\"/></radialGradient><linearGradient id=\"photons-day\" x1=\"1\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFF4C4\"/><stop offset=\".6\" stop-color=\"#E9F4FD\"/><stop offset=\"1\" stop-color=\"#E1F0FC\"/></linearGradient></defs><g data-p=\"dim\"><rect x=\"6\" y=\"34\" width=\"188\" height=\"144\" rx=\"12\" fill=\"#E6ECF4\"/><path d=\"M6 162H194V166Q194 178 182 178H18Q6 178 6 166Z\" fill=\"#D9E1EC\" opacity=\".8\"/><ellipse cx=\"110\" cy=\"171\" rx=\"88\" ry=\"3.6\" fill=\"#1B2A4E\" opacity=\".13\"/><path d=\"M24 157H196V164Q196 168 192 168H28Q24 168 24 164Z\" fill=\"url(#photons-front)\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M24 157L34 149H186L196 157Z\" fill=\"#FEEBCB\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M44 152H134\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".9\"/><text class=\"lb\" x=\"24\" y=\"56\">dim</text><path class=\"ln s7\" fill=\"none\" d=\"M83 80L81.8 80.7L80.7 81.5L79.6 82.2L78.8 83L78.2 83.9L77.9 84.8L77.9 85.7L78.1 86.7L78.5 87.8L79.1 88.9L79.8 90L80.7 91.2L81.5 92.3L82.2 93.4L82.9 94.5L83.3 95.6L83.5 96.6L83.4 97.6L83.1 98.5L82.5 99.3L81.7 100.1L80.7 100.9L79.5 101.6L78.3 102.3L77.1 103.1L76 103.8L75 104.5L74.2 105.3L73.6 106.2L73.3 107.1L73.2 108.1L73.4 109.1L73.8 110.1L74.4 111.2L75.2 112.4L76 113.5L76.8 114.6L77.6 115.8L78.2 116.9L78.6 117.9L78.8 118.9L78.7 119.9L78.4 120.8L77.8 121.7L77 122.5L76 123.2L74.9 123.9L73.7 124.7L72.5 125.4L71.3 126.1L70.3 126.9L69.5 127.7L68.9 128.5L68.6 129.4L68.5 130.4L68.7 131.4L69.1 132.5L69.8 133.6L70.5 134.7L71.3 135.8L72.2 137L72.8 138.1L73.1 139.1L73.1 140.1L72.8 141L72.3 141.9L71.7 142.7L71 143.5L70.4 144.4L69.8 145.2L69.3 146.1L69 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M73.5 145.9L67.8 152.9L65.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M153 80L151.8 80.7L150.7 81.5L149.6 82.2L148.8 83L148.2 83.9L147.9 84.8L147.9 85.7L148.1 86.7L148.5 87.8L149.1 88.9L149.8 90L150.7 91.2L151.5 92.3L152.2 93.4L152.9 94.5L153.3 95.6L153.5 96.6L153.4 97.6L153.1 98.5L152.5 99.3L151.7 100.1L150.7 100.9L149.5 101.6L148.3 102.3L147.1 103.1L146 103.8L145 104.5L144.2 105.3L143.6 106.2L143.3 107.1L143.2 108.1L143.4 109.1L143.8 110.1L144.4 111.2L145.2 112.4L146 113.5L146.8 114.6L147.6 115.8L148.2 116.9L148.6 117.9L148.8 118.9L148.7 119.9L148.4 120.8L147.8 121.7L147 122.5L146 123.2L144.9 123.9L143.7 124.7L142.5 125.4L141.3 126.1L140.3 126.9L139.5 127.7L138.9 128.5L138.6 129.4L138.5 130.4L138.7 131.4L139.1 132.5L139.8 133.6L140.5 134.7L141.3 135.8L142.2 137L142.8 138.1L143.1 139.1L143.1 140.1L142.8 141L142.3 141.9L141.7 142.7L141 143.5L140.4 144.4L139.8 145.2L139.3 146.1L139 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M143.5 145.9L137.8 152.9L135.3 144.2\"/></g><g data-p=\"dimE\"><path class=\"ln thin s1\" d=\"M79 140l-4 6M84 142l-3.4 5.2\"/><circle cx=\"87\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M92 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M149 140l-4 6M154 142l-3.4 5.2\"/><circle cx=\"157\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M162 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><text class=\"lb sm t1\" x=\"24\" y=\"196\">2 photons → 2 electrons</text></g><g data-p=\"bri\"><rect x=\"206\" y=\"34\" width=\"188\" height=\"144\" rx=\"12\" fill=\"url(#photons-day)\"/><path d=\"M206 162H394V166Q394 178 382 178H218Q206 178 206 166Z\" fill=\"#D9E1EC\" opacity=\".8\"/><ellipse cx=\"310\" cy=\"171\" rx=\"88\" ry=\"3.6\" fill=\"#1B2A4E\" opacity=\".13\"/><path d=\"M224 157H396V164Q396 168 392 168H228Q224 168 224 164Z\" fill=\"url(#photons-front)\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M224 157L234 149H386L396 157Z\" fill=\"#FEEBCB\" stroke=\"#D97706\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M244 152H334\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".9\"/><text class=\"lb\" x=\"224\" y=\"56\">brighter</text><path class=\"ln s7\" fill=\"none\" d=\"M254 80L252.8 80.7L251.7 81.5L250.6 82.2L249.8 83L249.2 83.9L248.9 84.8L248.9 85.7L249.1 86.7L249.5 87.8L250.1 88.9L250.8 90L251.7 91.2L252.5 92.3L253.2 93.4L253.9 94.5L254.3 95.6L254.5 96.6L254.4 97.6L254.1 98.5L253.5 99.3L252.7 100.1L251.7 100.9L250.5 101.6L249.3 102.3L248.1 103.1L247 103.8L246 104.5L245.2 105.3L244.6 106.2L244.3 107.1L244.2 108.1L244.4 109.1L244.8 110.1L245.4 111.2L246.2 112.4L247 113.5L247.8 114.6L248.6 115.8L249.2 116.9L249.6 117.9L249.8 118.9L249.7 119.9L249.4 120.8L248.8 121.7L248 122.5L247 123.2L245.9 123.9L244.7 124.7L243.5 125.4L242.3 126.1L241.3 126.9L240.5 127.7L239.9 128.5L239.6 129.4L239.5 130.4L239.7 131.4L240.1 132.5L240.8 133.6L241.5 134.7L242.3 135.8L243.2 137L243.8 138.1L244.1 139.1L244.1 140.1L243.8 141L243.3 141.9L242.7 142.7L242 143.5L241.4 144.4L240.8 145.2L240.3 146.1L240 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M244.5 145.9L238.8 152.9L236.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M291 80L289.8 80.7L288.7 81.5L287.6 82.2L286.8 83L286.2 83.9L285.9 84.8L285.9 85.7L286.1 86.7L286.5 87.8L287.1 88.9L287.8 90L288.7 91.2L289.5 92.3L290.2 93.4L290.9 94.5L291.3 95.6L291.5 96.6L291.4 97.6L291.1 98.5L290.5 99.3L289.7 100.1L288.7 100.9L287.5 101.6L286.3 102.3L285.1 103.1L284 103.8L283 104.5L282.2 105.3L281.6 106.2L281.3 107.1L281.2 108.1L281.4 109.1L281.8 110.1L282.4 111.2L283.2 112.4L284 113.5L284.8 114.6L285.6 115.8L286.2 116.9L286.6 117.9L286.8 118.9L286.7 119.9L286.4 120.8L285.8 121.7L285 122.5L284 123.2L282.9 123.9L281.7 124.7L280.5 125.4L279.3 126.1L278.3 126.9L277.5 127.7L276.9 128.5L276.6 129.4L276.5 130.4L276.7 131.4L277.1 132.5L277.8 133.6L278.5 134.7L279.3 135.8L280.2 137L280.8 138.1L281.1 139.1L281.1 140.1L280.8 141L280.3 141.9L279.7 142.7L279 143.5L278.4 144.4L277.8 145.2L277.3 146.1L277 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M281.5 145.9L275.8 152.9L273.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M328 80L326.8 80.7L325.7 81.5L324.6 82.2L323.8 83L323.2 83.9L322.9 84.8L322.9 85.7L323.1 86.7L323.5 87.8L324.1 88.9L324.8 90L325.7 91.2L326.5 92.3L327.2 93.4L327.9 94.5L328.3 95.6L328.5 96.6L328.4 97.6L328.1 98.5L327.5 99.3L326.7 100.1L325.7 100.9L324.5 101.6L323.3 102.3L322.1 103.1L321 103.8L320 104.5L319.2 105.3L318.6 106.2L318.3 107.1L318.2 108.1L318.4 109.1L318.8 110.1L319.4 111.2L320.2 112.4L321 113.5L321.8 114.6L322.6 115.8L323.2 116.9L323.6 117.9L323.8 118.9L323.7 119.9L323.4 120.8L322.8 121.7L322 122.5L321 123.2L319.9 123.9L318.7 124.7L317.5 125.4L316.3 126.1L315.3 126.9L314.5 127.7L313.9 128.5L313.6 129.4L313.5 130.4L313.7 131.4L314.1 132.5L314.8 133.6L315.5 134.7L316.3 135.8L317.2 137L317.8 138.1L318.1 139.1L318.1 140.1L317.8 141L317.3 141.9L316.7 142.7L316 143.5L315.4 144.4L314.8 145.2L314.3 146.1L314 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M318.5 145.9L312.8 152.9L310.3 144.2\"/><path class=\"ln s7\" fill=\"none\" d=\"M365 80L363.8 80.7L362.7 81.5L361.6 82.2L360.8 83L360.2 83.9L359.9 84.8L359.9 85.7L360.1 86.7L360.5 87.8L361.1 88.9L361.8 90L362.7 91.2L363.5 92.3L364.2 93.4L364.9 94.5L365.3 95.6L365.5 96.6L365.4 97.6L365.1 98.5L364.5 99.3L363.7 100.1L362.7 100.9L361.5 101.6L360.3 102.3L359.1 103.1L358 103.8L357 104.5L356.2 105.3L355.6 106.2L355.3 107.1L355.2 108.1L355.4 109.1L355.8 110.1L356.4 111.2L357.2 112.4L358 113.5L358.8 114.6L359.6 115.8L360.2 116.9L360.6 117.9L360.8 118.9L360.7 119.9L360.4 120.8L359.8 121.7L359 122.5L358 123.2L356.9 123.9L355.7 124.7L354.5 125.4L353.3 126.1L352.3 126.9L351.5 127.7L350.9 128.5L350.6 129.4L350.5 130.4L350.7 131.4L351.1 132.5L351.8 133.6L352.5 134.7L353.3 135.8L354.2 137L354.8 138.1L355.1 139.1L355.1 140.1L354.8 141L354.3 141.9L353.7 142.7L353 143.5L352.4 144.4L351.8 145.2L351.3 146.1L351 147\"/><path class=\"ln s7\" fill=\"none\" d=\"M355.5 145.9L349.8 152.9L347.3 144.2\"/></g><g data-p=\"briE\"><path class=\"ln thin s1\" d=\"M250 140l-4 6M255 142l-3.4 5.2\"/><circle cx=\"258\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M263 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M287 140l-4 6M292 142l-3.4 5.2\"/><circle cx=\"295\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M300 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M324 140l-4 6M329 142l-3.4 5.2\"/><circle cx=\"332\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M337 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><path class=\"ln thin s1\" d=\"M361 140l-4 6M366 142l-3.4 5.2\"/><circle cx=\"369\" cy=\"131\" r=\"6.6\" fill=\"url(#photons-e)\" stroke=\"#1F6FB2\" stroke-width=\"2\"/><path class=\"ln thin s1\" d=\"M374 124l8 -12m-7.4 3.2l7.4 -3.2l-.6 8\"/><text class=\"lb sm t1\" x=\"224\" y=\"196\">4 photons → 4 electrons</text></g><g data-p=\"same\"><text class=\"lb t7\" x=\"200\" y=\"22\" text-anchor=\"middle\">each photon: hν, the same</text></g></svg>",
+  "wall": "<svg viewBox=\"0 0 400 192\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Energy of one photon against the work function of caesium\"><defs><linearGradient id=\"wall-metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE8C8\"/><stop offset=\".5\" stop-color=\"#F8CF96\"/><stop offset=\"1\" stop-color=\"#EFB061\"/></linearGradient><linearGradient id=\"wall-round\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#1B2A4E\" stop-opacity=\".1\"/><stop offset=\".22\" stop-color=\"#FFFFFF\" stop-opacity=\".7\"/><stop offset=\".5\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#1B2A4E\" stop-opacity=\".2\"/></linearGradient></defs><g data-p=\"base\"><ellipse cx=\"214\" cy=\"168\" rx=\"182\" ry=\"4\" fill=\"#1B2A4E\" opacity=\".1\"/><rect x=\"36\" y=\"160\" width=\"356\" height=\"6\" rx=\"3\" fill=\"#DDE3EC\" stroke=\"#1B2A4E\" stroke-width=\"2.2\"/><text class=\"lb\" x=\"40\" y=\"183\">energy of ONE photon</text></g><g data-p=\"need\"><g class=\"dep\"><path d=\"M306 160V55.7Q306 48.7 313 48.7H392V160Z\" fill=\"url(#wall-metal)\" stroke=\"#D97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M313 57.7V152\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".7\"/></g><path class=\"ln dash s2 bold\" d=\"M40 48.7H306\"/><text class=\"lb t2\" x=\"40\" y=\"38.7\">φ<tspan dy=\"5\" font-size=\"15\">0</tspan><tspan dy=\"-5\"> = 2.14 eV</tspan></text><text class=\"lb t2\" x=\"349\" y=\"38.7\" text-anchor=\"middle\">caesium</text></g><g data-p=\"ph7\" class=\"lq\"><path class=\"s4\" d=\"M100 68V160A28 5 0 0 0 156 160V68Z\" fill=\"#ECAEB7\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M100 68V160A28 5 0 0 0 156 160V68Z\" fill=\"url(#wall-round)\"/><ellipse class=\"s4\" cx=\"128\" cy=\"68\" rx=\"28\" ry=\"5\" fill=\"#FFFFFF\" stroke-width=\"2.6\"/><ellipse class=\"f4\" cx=\"128\" cy=\"68\" rx=\"26.6\" ry=\"3.7\" opacity=\".75\"/></g><g data-p=\"ph7\"><text class=\"lb t4\" x=\"92\" y=\"120\" text-anchor=\"end\">1.77 eV</text></g><g data-p=\"gap\"><path class=\"ln s5 bold\" d=\"M170 48.7V68M164 48.7H176M164 68H176\"/><text class=\"lb t5\" x=\"184\" y=\"64.3\">0.37 eV short</text></g></svg>"
  },
  "sections": [
   {
    "id": "street",
-   "title": "The street lamp",
+   "title": "The photocell",
    "scenes": [
     {
      "id": "s01",
-     "title": "A street lamp",
+     "title": "A street light",
      "say": [
       {
-       "hi": "Ye case-based question ek street lamp ka hai: iske upar ek photocell laga hai, jiska cathode caesium ka hai.",
-       "dev": "ये केस-बेस्ड क्वेश्चन एक स्ट्रीट लैम्प का है, इसके ऊपर एक फ़ोटोसेल लगा है, जिसका कैथोड सीज़ियम का है।",
-       "en": "This case-based question is about a street lamp: on top of it sits a photocell with a caesium cathode."
+       "hi": "Iske photocell ka cathode caesium hai: work function 2.14 electron volt.",
+       "dev": "इसके फ़ोटोसेल का कैथोड सीज़ियम है, वर्क फ़ंक्शन टू पॉइंट वन फ़ोर इलेक्ट्रॉन वोल्ट।",
+       "en": "The cathode of its photocell is caesium: work function 2.14 electron volt."
       },
       {
-       "hi": "Jab tak light padne se current bahta hai, lamp off rehta hai.",
-       "dev": "जब तक लाइट पड़ने से करंट बहता है, लैम्प ऑफ़ रहता है।",
-       "en": "As long as light keeps a current flowing, the lamp stays off."
+       "hi": "Daylight me electrons nikalte hain, to lamp off rehta hai.",
+       "dev": "डेलाइट में इलेक्ट्रॉन्स निकलते हैं, तो लैंप ऑफ़ रहता है।",
+       "en": "In daylight electrons come out, so the lamp stays off."
       }
      ],
      "board": [
@@ -115,168 +110,36 @@
       {
        "type": "show",
        "ids": [
-        "pole"
-       ],
-       "at": 0.25
-      },
-      {
-       "type": "show",
-       "ids": [
+        "pole",
         "lamp"
        ],
-       "at": 0.4
+       "at": 0
       },
       {
        "type": "show",
        "ids": [
         "cell"
        ],
-       "at": 0.65
+       "at": 0.25
+      },
+      {
+       "type": "status",
+       "text": "caesium: φ_{0} = 2.14 eV",
+       "tone": "blue",
+       "at": 0.7
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "cell"
+       ],
+       "at": 1.2
       },
       {
        "type": "status",
        "text": "Light on the cell → current → lamp OFF",
        "tone": "blue",
-       "at": 1.3
-      }
-     ]
-    },
-    {
-     "id": "s02",
-     "title": "Which torch?",
-     "say": [
-      {
-       "hi": "Pehle ek quick challenge: ye do torch hain, ek halki blue, aur ek bahut tez red.",
-       "dev": "पहले एक क्विक चैलेंज, ये दो टॉर्च हैं, एक हल्की ब्लू, और एक बहुत तेज़ रेड।",
-       "en": "First, a quick challenge: here are two torches, one dim blue, and one very bright red."
-      },
-      {
-       "hi": "Batao, kaunsi torch lamp ko off rakhegi?",
-       "dev": "बताओ, कौनसी टॉर्च लैम्प को ऑफ़ रखेगी?",
-       "en": "Tell me, which torch will keep the lamp off?"
-      }
-     ],
-     "board": [
-      {
-       "type": "show",
-       "ids": [
-        "blue"
-       ],
-       "at": 0.55
-      },
-      {
-       "type": "show",
-       "ids": [
-        "red"
-       ],
-       "at": 0.8
-      },
-      {
-       "type": "show",
-       "ids": [
-        "elec"
-       ],
-       "at": "ans"
-      },
-      {
-       "type": "stamp",
-       "text": "Lamp stays OFF",
-       "tone": "green",
-       "at": "ok:0.5"
-      }
-     ],
-     "ask": {
-      "kind": "pick",
-      "device": "predict-then-see",
-      "prompt": "Which torch keeps the lamp OFF?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "blue",
-        "t": "Dim blue",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Sahi, halki blue light hi lamp ko off rakhti hai!",
-          "dev": "सही, हल्की ब्लू लाइट ही लैम्प को ऑफ़ रखती है!",
-          "en": "Right, it is the dim blue light that keeps the lamp off!"
-         },
-         {
-          "hi": "Par tez red kyun haar gayi?",
-          "dev": "पर तेज़ रेड क्यों हार गई?",
-          "en": "But why did the bright red lose?"
-         },
-         {
-          "hi": "Wo part (iv) me pakdenge.",
-          "dev": "वो पार्ट फ़ोर में पकड़ेंगे।",
-          "en": "We will catch that in part (iv)."
-         }
-        ]
-       },
-       {
-        "v": "red",
-        "t": "Bright red",
-        "say": [
-         {
-          "hi": "Tez light zyada strong lagti hai, par yahan brightness decide nahi karti.",
-          "dev": "तेज़ लाइट ज़्यादा स्ट्रॉन्ग लगती है, पर यहाँ ब्राइटनेस डिसाइड नहीं करती।",
-          "en": "Bright light feels stronger, but brightness does not decide it here."
-         },
-         {
-          "hi": "Ek photon ki energy kis par depend karti hai, phir socho.",
-          "dev": "एक फ़ोटॉन की एनर्जी किस पर डिपेंड करती है, फिर सोचो।",
-          "en": "Ask what the energy of one photon depends on, and think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Photon ki energy uske colour, yaani frequency, se aati hai.",
-        "dev": "फ़ोटॉन की एनर्जी उसके कलर, यानी फ़्रीक्वेंसी, से आती है।",
-        "en": "A photon gets its energy from its colour, that is, its frequency."
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "id": "case",
-   "title": "The case",
-   "scenes": [
-    {
-     "id": "s03",
-     "title": "The case",
-     "say": [
-      {
-       "hi": "Ab case padho: cathode caesium ka hai, aur uska work function 2.14 electron volt.",
-       "dev": "अब केस पढ़ो, कैथोड सीज़ियम का है, और उसका वर्क फ़ंक्शन टू पॉइंट वन फ़ोर इलेक्ट्रॉन वोल्ट।",
-       "en": "Now read the case: the cathode is caesium, and its work function is 2.14 electron volt."
-      },
-      {
-       "hi": "Dusk par current girta hai, aur lamp jal jaata hai.",
-       "dev": "डस्क पर करंट गिरता है, और लैम्प जल जाता है।",
-       "en": "At dusk the current drops, and the lamp comes on."
-      }
-     ],
-     "board": [
-      {
-       "type": "question",
-       "label": "Competency-based question",
-       "at": 0
-      },
-      {
-       "type": "mark",
-       "target": "wf",
-       "style": "underline",
-       "at": 0.6
-      },
-      {
-       "type": "mark",
-       "target": "dusk",
-       "style": "underline",
-       "at": 1.4
+       "at": 1.55
       }
      ]
     }
@@ -285,106 +148,190 @@
   {
    "id": "p1",
    "title": "(i) Threshold frequency",
+   "part": "i",
    "scenes": [
     {
-     "id": "s04",
-     "title": "Mark Kabir's copy",
+     "id": "s02",
+     "title": "Find ν₀",
      "say": [
       {
-       "hi": "Part (i): threshold frequency par photon ki energy bas utni hoti hai jitna work function.",
-       "dev": "पार्ट वन: थ्रेशोल्ड फ़्रीक्वेंसी पर फ़ोटॉन की एनर्जी बस उतनी होती है जितना वर्क फ़ंक्शन।",
-       "en": "Part (i): at the threshold frequency, a photon has exactly as much energy as the work function."
+       "hi": "Threshold frequency par photon electron ko bas nikaal paata hai.",
+       "dev": "थ्रेशोल्ड फ़्रीक्वेंसी पर फ़ोटॉन इलेक्ट्रॉन को बस निकाल पाता है।",
+       "en": "At the threshold frequency a photon can only just free an electron."
       },
       {
-       "hi": "Yaani h nu naught equal to phi naught.",
-       "dev": "यानी एच न्यू नॉट इक्वल टू फ़ाई नॉट।",
-       "en": "So h nu naught equals phi naught."
+       "hi": "Nu naught kitna aayega?",
+       "dev": "न्यू नॉट कितना आएगा?",
+       "en": "What does nu naught come to?"
+      }
+     ],
+     "board": [
+      {
+       "type": "given",
+       "given": [
+        "φ_{0} = 2.14 eV",
+        "h = 6.63 × 10^{−34} J s",
+        "1 eV = 1.6 × 10^{−19} J"
+       ],
+       "asked": [
+        "threshold frequency, ν_{0}"
+       ],
+       "at": 0.5
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "paper": true,
+      "device": "compute",
+      "prompt": "(i) The threshold frequency of caesium is about:",
+      "xp": 10,
+      "options": [
+       {
+        "v": "A",
+        "t": "(A) 2.6 × 10^{14} Hz",
+        "say": [
+         {
+          "hi": "Threshold par poora phi naught, h nu naught ke equal hai.",
+          "dev": "थ्रेशोल्ड पर पूरा फ़ाई नॉट, एच न्यू नॉट के ईक्वल है।",
+          "en": "At the threshold the whole of phi naught equals h nu naught."
+         },
+         {
+          "hi": "Phi naught joule me lo, phir socho.",
+          "dev": "फ़ाई नॉट जूल में लो, फिर सोचो।",
+          "en": "Take phi naught in joule; think again."
+         }
+        ]
+       },
+       {
+        "v": "B",
+        "t": "(B) 5.2 × 10^{14} Hz",
+        "say": [
+         {
+          "hi": "Sahi!",
+          "dev": "सही!",
+          "en": "Right!"
+         },
+         {
+          "hi": "Electron volt ko joule me badla, tabhi 5.2 aaya.",
+          "dev": "इलेक्ट्रॉन वोल्ट को जूल में बदला, तभी फ़ाइव पॉइंट टू आया।",
+          "en": "You changed electron volt to joule, and that is how 5.2 came."
+         }
+        ],
+        "ok": true
+       },
+       {
+        "v": "C",
+        "t": "(C) 7.8 × 10^{14} Hz",
+        "say": [
+         {
+          "hi": "h nu naught, phi naught ke equal hai.",
+          "dev": "एच न्यू नॉट, फ़ाई नॉट के ईक्वल है।",
+          "en": "h nu naught equals phi naught."
+         },
+         {
+          "hi": "Phi naught joule me lo, phir socho.",
+          "dev": "फ़ाई नॉट जूल में लो, फिर सोचो।",
+          "en": "Take phi naught in joule; think again."
+         }
+        ]
+       },
+       {
+        "v": "D",
+        "t": "(D) 1.0 × 10^{15} Hz",
+        "say": [
+         {
+          "hi": "Given me powers of ten dekho: minus 19 aur minus 34.",
+          "dev": "गिवन में पावर्स ऑफ़ टेन देखो, माइनस नाइनटीन और माइनस थर्टी फ़ोर।",
+          "en": "Look at the powers of ten in the Given: minus 19 and minus 34."
+         },
+         {
+          "hi": "Division dobara karo, phir socho.",
+          "dev": "डिवीज़न दोबारा करो, फिर सोचो।",
+          "en": "Do the division again; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "2.14 electron volt ko pehle joule me badlo.",
+        "dev": "टू पॉइंट वन फ़ोर इलेक्ट्रॉन वोल्ट को पहले जूल में बदलो।",
+        "en": "First change 2.14 electron volt to joule."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "The working",
+     "say": [
+      {
+       "hi": "Threshold par h nu naught, phi naught ke equal hai.",
+       "dev": "थ्रेशोल्ड पर एच न्यू नॉट, फ़ाई नॉट के ईक्वल है।",
+       "en": "At the threshold, h nu naught equals phi naught."
       },
       {
-       "hi": "Ek student, Kabir, ne ye part kiya; tum examiner ho: kaunsi line sahi, kaunsi galat?",
-       "dev": "एक स्टूडेंट, कबीर, ने ये पार्ट किया, तुम एग्ज़ामिनर हो, कौनसी लाइन सही, कौनसी गलत?",
-       "en": "A student, Kabir, did this part; you are the examiner: which line is right, and which is wrong?"
+       "hi": "Phi naught ko joule me badlo: 2.14 into 1.6 into 10 ki power minus 19.",
+       "dev": "फ़ाई नॉट को जूल में बदलो, टू पॉइंट वन फ़ोर इंटू वन पॉइंट सिक्स इंटू टेन की पावर माइनस नाइनटीन।",
+       "en": "Change phi naught to joule: 2.14 × 1.6 × 10^−19."
+      },
+      {
+       "hi": "Ye 3.42 into 10 ki power minus 19 joule hai.",
+       "dev": "ये थ्री पॉइंट फ़ोर टू इंटू टेन की पावर माइनस नाइनटीन जूल है।",
+       "en": "That is 3.42 × 10^−19 joule."
+      },
+      {
+       "hi": "h se divide karo: nu naught about 5.2 into 10 ki power 14 hertz.",
+       "dev": "एच से डिवाइड करो, न्यू नॉट अबाउट फ़ाइव पॉइंट टू इंटू टेन की पावर फ़ोर्टीन हर्ट्ज़।",
+       "en": "Divide by h: nu naught is about 5.2 × 10^14 hertz."
+      },
+      {
+       "hi": "Answer: option B, 5.2 into 10 ki power 14 hertz.",
+       "dev": "आंसर, ऑप्शन बी, फ़ाइव पॉइंट टू इंटू टेन की पावर फ़ोर्टीन हर्ट्ज़।",
+       "en": "Answer: option B, 5.2 × 10^14 Hz."
       }
      ],
      "board": [
       {
        "type": "fig",
        "fig": "thr",
-       "size": "s",
-       "at": 0.05
-      },
-      {
-       "type": "question",
-       "only": 0,
-       "label": "Competency-based question",
-       "sub": "1 mark",
-       "at": 0.1
-      },
-      {
-       "type": "mark",
-       "target": "thr",
-       "style": "highlight",
-       "at": 0.3
+       "at": 0
       },
       {
        "type": "show",
        "ids": [
-        "base"
-       ],
-       "at": 0.45
-      },
-      {
-       "type": "show",
-       "ids": [
+        "base",
         "need"
        ],
-       "at": 0.7
+       "at": 0.05
       },
       {
        "type": "show",
        "ids": [
         "ph0"
        ],
-       "at": 0.9
+       "at": 0.25
       },
       {
        "type": "write",
-       "text": "(i) hν_{0} = φ_{0}",
+       "text": "(i) hν_{0} = φ_{0} ⇒ ν_{0} = {φ_{0}/h}",
        "color": "blue",
        "eq": true,
-       "at": 1.35
-      },
-      {
-       "type": "copy",
-       "who": "Kabir",
-       "lines": [
-        "ν_{0} = {φ_{0}/h}",
-        "ν_{0} = {2.14 × 10^{−19}/6.63 × 10^{−34}}",
-        "ν_{0} ≈ 3.2 × 10^{14} Hz"
-       ],
-       "at": 2.4
+       "at": 0.4
       },
       {
        "type": "write",
-       "text": "φ_{0} is in eV, h is in J s",
+       "text": "φ_{0} is in eV, h in J s: × 1.6 × 10^{−19}",
        "color": "red",
        "size": "sm",
-       "at": "ok:0.6"
+       "at": 1.25
       },
       {
        "type": "write",
-       "text": "ν_{0} = {φ_{0}/h}",
+       "text": "ν_{0} = {2.14 × 1.6 × 10^{−19}/6.63 × 10^{−34}}",
        "color": "blue",
        "eq": true,
-       "at": "ok:0.85"
-      },
-      {
-       "type": "write",
-       "text": "= {2.14 × 1.6 × 10^{−19}/6.63 × 10^{−34}}",
-       "color": "blue",
-       "eq": true,
-       "indent": 1,
-       "at": "ok:1.2"
+       "at": 1.55
       },
       {
        "type": "write",
@@ -392,387 +339,253 @@
        "color": "blue",
        "eq": true,
        "indent": 1,
-       "at": "ok:1.7"
+       "at": 2.3
       },
       {
        "type": "write",
        "text": "ν_{0} ≈ 5.2 × 10^{14} Hz",
        "color": "blue",
        "eq": true,
-       "at": "ok:2.5"
+       "at": 3.5
       },
       {
        "type": "write",
        "text": "Answer: (B) 5.2 × 10^{14} Hz",
        "color": "green",
        "mark": "1",
-       "at": "ok:2.8"
+       "at": 4.3
       }
-     ],
-     "ask": {
-      "kind": "examine",
-      "device": "be-the-examiner",
-      "prompt": "Mark each line of Kabir’s answer",
-      "xp": 15,
-      "lines": [
-       {
-        "ok": true,
-        "say": [
-         {
-          "hi": "Line 1 wahi relation hai, h nu naught equal to phi naught, bas h se divide kiya; phir socho.",
-          "dev": "लाइन वन वही रिलेशन है, एच न्यू नॉट इक्वल टू फ़ाई नॉट, बस एच से डिवाइड किया, फिर सोचो।",
-          "en": "Line 1 is that same relation, h nu naught equal to phi naught, just divided by h; think again."
-         }
-        ]
-       },
-       {
-        "ok": false,
-        "say": [
-         {
-          "hi": "Line 2 me 2.14 electron volt joule me kaise badla, uska factor dhoondho; phir socho.",
-          "dev": "लाइन टू में, टू पॉइंट वन फ़ोर इलेक्ट्रॉन वोल्ट, जूल में कैसे बदला, उसका फ़ैक्टर ढूँढो, फिर सोचो।",
-          "en": "In line 2, look for the factor that turns 2.14 electron volt into joule; think again."
-         }
-        ]
-       },
-       {
-        "ok": false,
-        "say": [
-         {
-          "hi": "Division to theek hai, par jis line se ye answer aaya, kya wo sahi thi; phir socho.",
-          "dev": "डिवीज़न तो ठीक है, पर जिस लाइन से ये आंसर आया, क्या वो सही थी, फिर सोचो।",
-          "en": "The division is fine, but was the line this answer came from right; think again."
-         }
-        ]
-       }
-      ],
-      "ok_say": [
-       {
-        "hi": "Shabaash, tumne pakad liya: Kabir ne 1.6 chhod diya, electron volt ko joule me badla hi nahi!",
-        "dev": "शाबाश, तुमने पकड़ लिया, कबीर ने वन पॉइंट सिक्स छोड़ दिया, इलेक्ट्रॉन वोल्ट को जूल में बदला ही नहीं!",
-        "en": "Well spotted: Kabir dropped the 1.6 and never changed electron volt into joule!"
-       },
-       {
-        "hi": "Sahi copy aise banegi: 2.14 into 1.6, yaani 3.42 into 10 to the power minus 19 joule, divide by 6.63 into 10 to the power minus 34.",
-        "dev": "सही कॉपी ऐसे बनेगी, टू पॉइंट वन फ़ोर इनटू वन पॉइंट सिक्स, यानी थ्री पॉइंट फ़ोर टू इनटू टेन टू द पावर माइनस नाइनटीन जूल, डिवाइड बाय सिक्स पॉइंट सिक्स थ्री इनटू टेन टू द पावर माइनस थर्टी फ़ोर।",
-        "en": "The right copy goes like this: 2.14 times 1.6 is 3.42 × 10^−19 joule, divided by 6.63 × 10^−34."
-       },
-       {
-        "hi": "Power plus 15 banti hai, to nu naught lagbhag 5.2 into 10 to the power 14 hertz, yaani option B.",
-        "dev": "पावर प्लस फ़िफ़्टीन बनती है, तो न्यू नॉट लगभग फ़ाइव पॉइंट टू इनटू टेन टू द पावर फ़ोर्टीन हर्ट्ज़, यानी ऑप्शन बी।",
-        "en": "The power comes to plus 15, so nu naught is about 5.2 × 10^14 hertz: option B."
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Phi naught ko joule me likhne ke liye case ne kaunsa factor diya hai, wo har line me dhoondho.",
-        "dev": "फ़ाई नॉट को जूल में लिखने के लिए, केस ने कौनसा फ़ैक्टर दिया है, वो हर लाइन में ढूँढो।",
-        "en": "Look in every line for the factor the case gives to write phi naught in joule."
-       }
-      ]
-     }
+     ]
     }
-   ],
-   "part": "i"
+   ]
   },
   {
    "id": "p2",
    "title": "(ii) Slope of the graph",
+   "part": "ii",
    "scenes": [
     {
-     "id": "s05",
-     "title": "Start from Einstein",
+     "id": "s04",
+     "title": "Slope of V₀ against ν",
      "say": [
       {
-       "hi": "Ab part (ii): graph me y-axis par V naught hai, x-axis par nu, aur hume slope chahiye.",
-       "dev": "अब पार्ट टू, ग्राफ़ में वाई-ऐक्सिस पर वी नॉट है, एक्स-ऐक्सिस पर न्यू, और हमें स्लोप चाहिए।",
-       "en": "Now part (ii): the graph has V naught on the y-axis and nu on the x-axis, and we want the slope."
+       "hi": "Part two: graph me y-axis par V naught hai, x-axis par nu.",
+       "dev": "पार्ट टू, ग्राफ़ में वाई ऐक्सिस पर वी नॉट है, एक्स ऐक्सिस पर न्यू।",
+       "en": "Part two: on the graph, V naught is on the y-axis and nu on the x-axis."
       },
       {
-       "hi": "Einstein ki equation se shuru karo: e into V naught equal to h nu minus phi naught.",
-       "dev": "आइंस्टाइन की इक्वेशन से शुरू करो: ई इंटू वी नॉट इक्वल टू एच न्यू माइनस फ़ाई नॉट।",
-       "en": "Start from Einstein's equation: e times V naught equals h nu minus phi naught."
-      },
-      {
-       "hi": "Slope padhne se pehle is equation ke saath kya karoge?",
-       "dev": "स्लोप पढ़ने से पहले इस इक्वेशन के साथ क्या करोगे?",
-       "en": "Before reading the slope, what will you do with this equation?"
+       "hi": "Einstein ki photoelectric equation yaad karo: is line ka slope kya hai?",
+       "dev": "आइंस्टाइन की फ़ोटोइलेक्ट्रिक इक्वेशन याद करो, इस लाइन का स्लोप क्या है?",
+       "en": "Recall Einstein's photoelectric equation: what is the slope of this line?"
       }
      ],
      "board": [
       {
        "type": "fig",
        "fig": "v0nu",
-       "at": 0.1
+       "at": 0
       },
       {
        "type": "show",
        "ids": [
         "ax"
        ],
-       "at": 0.45
+       "at": 0.3
       },
-      {
-       "type": "write",
-       "text": "(ii) From Einstein's equation:",
-       "color": "blue",
-       "at": 1.1,
-       "size": "sm"
-      },
-      {
-       "type": "write",
-       "text": "eV_0 = hν − φ_{0}",
-       "color": "blue",
-       "at": 1.55,
-       "eq": true
-      },
-      {
-       "type": "write",
-       "text": "V_0 = ({h/e})ν − {φ_{0}/e}",
-       "color": "blue",
-       "at": "ok:1.2",
-       "eq": true
-      }
-     ],
-     "ask": {
-      "kind": "mcq",
-      "device": "next-step",
-      "prompt": "Before reading the slope, what do we do?",
-      "xp": 10,
-      "options": [
-       {
-        "v": "h",
-        "t": "Divide every term by h",
-        "say": [
-         {
-          "hi": "Divide by h karne se nu akela bachta hai, par nu to x-axis par hai.",
-          "dev": "डिवाइड बाय एच करने से न्यू अकेला बचता है, पर न्यू तो एक्स ऐक्सिस पर है।",
-          "en": "Dividing by h leaves nu alone, but nu is on the x-axis."
-         },
-         {
-          "hi": "Graph ke y-axis wali quantity akeli honi chahiye, phir socho.",
-          "dev": "ग्राफ़ के वाई ऐक्सिस वाली क्वांटिटी अकेली होनी चाहिए, फिर सोचो।",
-          "en": "The quantity on the y-axis should stand alone; think again."
-         }
-        ]
-       },
-       {
-        "v": "none",
-        "t": "Nothing: the slope is h",
-        "say": [
-         {
-          "hi": "e into V naught ek energy hai, aur energy ke graph ka slope h hota hai.",
-          "dev": "ई इनटू वी नॉट एक एनर्जी है, और एनर्जी के ग्राफ़ का स्लोप एच होता है।",
-          "en": "e times V naught is an energy, and the graph of energy has slope h."
-         },
-         {
-          "hi": "Par yahan y-axis par sirf V naught hai, phir socho.",
-          "dev": "पर यहाँ वाई ऐक्सिस पर सिर्फ़ वी नॉट है, फिर सोचो।",
-          "en": "But here only V naught is on the y-axis; think again."
-         }
-        ]
-       },
-       {
-        "v": "e",
-        "t": "Divide every term by e",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Sahi pakda, har term ko e se divide karo to V naught akela bachta hai.",
-          "dev": "सही पकड़ा, हर टर्म को ई से डिवाइड करो, तो वी नॉट अकेला बचता है।",
-          "en": "Well caught: divide every term by e and V naught stands alone."
-         },
-         {
-          "hi": "V naught equal to h by e into nu, minus phi naught by e.",
-          "dev": "वी नॉट इक्वल टू, एच बाय ई इनटू न्यू, माइनस फ़ाई नॉट बाय ई।",
-          "en": "V naught equals h by e times nu, minus phi naught by e."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "Y-axis par kaunsi quantity hai, aur equation me wo kis cheez se judi hai?",
-        "dev": "वाई ऐक्सिस पर कौनसी क्वांटिटी है, और इक्वेशन में वो किस चीज़ से जुड़ी है?",
-        "en": "Which quantity is on the y-axis, and what is it tied to in the equation?"
-       }
-      ]
-     }
-    },
-    {
-     "id": "s06",
-     "title": "Find h/e on the graph",
-     "say": [
-      {
-       "hi": "Dekho, ye line nu axis ko nu naught par chhooti hai, wahi part (i) wala 5.2 into 10 to the power 14 hertz.",
-       "dev": "देखो, ये लाइन न्यू ऐक्सिस को न्यू नॉट पर छूती है, वही पार्ट वन वाला फ़ाइव पॉइंट टू इनटू टेन टू द पावर फ़ोर्टीन हर्ट्ज़।",
-       "en": "Look, this line meets the nu axis at nu naught, the same 5.2 × 10^14 hertz from part (i)."
-      },
-      {
-       "hi": "Peeche extend karo to ye V naught axis ko minus phi naught by e par kaat-ti hai.",
-       "dev": "पीछे एक्सटेंड करो तो ये वी नॉट ऐक्सिस को माइनस फ़ाई नॉट बाय ई पर काटती है।",
-       "en": "Extend it backwards and it cuts the V naught axis at minus phi naught by e."
-      },
-      {
-       "hi": "Ab y = mx + c se milao: graph par h by e kahan dikhta hai?",
-       "dev": "अब वाई इक्वल्स एम एक्स प्लस सी से मिलाओ: ग्राफ़ पर एच बाय ई कहाँ दिखता है?",
-       "en": "Now match it with y = mx + c: where does h by e show on the graph?"
-      }
-     ],
-     "board": [
       {
        "type": "show",
        "ids": [
         "line"
        ],
-       "at": 0.2
+       "at": 1.2
       },
       {
        "type": "show",
        "ids": [
         "nu0"
        ],
-       "at": 0.55
-      },
-      {
-       "type": "show",
-       "ids": [
-        "ext"
-       ],
-       "at": 1.25
-      },
-      {
-       "type": "show",
-       "ids": [
-        "icpt"
-       ],
-       "at": 1.7
-      },
-      {
-       "type": "write",
-       "text": "This is a straight line (y = mx + c)",
-       "color": "blue",
-       "at": 2.3
-      },
-      {
-       "type": "show",
-       "ids": [
-        "tri"
-       ],
        "at": "ans"
       },
       {
        "type": "show",
        "ids": [
+        "tri",
         "trl"
        ],
-       "at": "ans"
-      },
-      {
-       "type": "write",
-       "text": "with slope {h/e}.",
-       "color": "blue",
-       "indent": 1,
-       "at": "ok:0.6"
-      },
-      {
-       "type": "write",
-       "text": "Answer: (C) {h/e}",
-       "color": "green",
-       "at": "ok:1.75",
-       "mark": "1"
+       "at": "ok:1.5"
       }
      ],
      "ask": {
-      "kind": "pick",
-      "device": "where-on-figure",
-      "prompt": "Tap where h/e shows on the graph",
+      "kind": "tiles",
+      "device": "next-step",
+      "prompt": "(ii) The slope of the V_0 against ν graph equals:",
       "xp": 10,
       "options": [
        {
-        "v": "tri",
-        "t": "the steepness",
-        "ok": true,
+        "v": "A",
+        "t": "(A) h",
         "say": [
          {
-          "hi": "Bilkul, h by e line ka slope hai, ye triangle uska rise by run hai.",
-          "dev": "बिल्कुल, एच बाय ई लाइन का स्लोप है, ये ट्राइऐंगल उसका राइज़ बाय रन है।",
-          "en": "Exactly: h by e is the slope of the line, and this triangle is its rise over run."
+          "hi": "Equation me e V naught hai, graph par akela V naught.",
+          "dev": "इक्वेशन में ई वी नॉट है, ग्राफ़ पर अकेला वी नॉट।",
+          "en": "The equation has e V naught; the graph has V naught alone."
          },
          {
-          "hi": "Minus phi naught by e to intercept hai, isliye option D galat, aur answer option C, h by e.",
-          "dev": "माइनस फ़ाई नॉट बाय ई तो इंटरसेप्ट है, इसलिए ऑप्शन डी गलत, और आंसर ऑप्शन सी, एच बाय ई।",
-          "en": "Minus phi naught by e is the intercept, so option D is wrong, and the answer is option C, h by e."
+          "hi": "Use akela karo, phir socho.",
+          "dev": "उसे अकेला करो, फिर सोचो।",
+          "en": "Get it alone; think again."
          }
         ]
        },
        {
-        "v": "icpt",
-        "t": "the intercept",
+        "v": "B",
+        "t": "(B) {e/h}",
         "say": [
          {
-          "hi": "Ye to intercept hai, minus phi naught by e; line kitni steep hai, wo nahi.",
-          "dev": "ये तो इंटरसेप्ट है, माइनस फ़ाई नॉट बाय ई, लाइन कितनी स्टीप है, वो नहीं।",
-          "en": "That’s the intercept, minus phi naught by e, not how steep the line is."
+          "hi": "Ratio flip ho gaya.",
+          "dev": "रेशियो फ़्लिप हो गया।",
+          "en": "The ratio is flipped."
          },
          {
-          "hi": "y = mx + c me m kya hai, phir socho.",
-          "dev": "वाई इक्वल्स एम एक्स प्लस सी में एम क्या है, फिर सोचो।",
-          "en": "Look at what m is in y = mx + c, and think again."
+          "hi": "Equation me nu ke saath h hai, phir socho.",
+          "dev": "इक्वेशन में न्यू के साथ एच है, फिर सोचो।",
+          "en": "In the equation, h goes with nu; think again."
          }
         ]
        },
        {
-        "v": "nu0",
-        "t": "nu naught",
+        "v": "C",
+        "t": "(C) {h/e}",
         "say": [
          {
-          "hi": "Ye nu naught hai, jahan line nu axis chhodti hai.",
-          "dev": "ये न्यू नॉट है, जहाँ लाइन न्यू ऐक्सिस छोड़ती है।",
-          "en": "That is nu naught, where the line leaves the nu axis."
+          "hi": "Bilkul!",
+          "dev": "बिल्कुल!",
+          "en": "Exactly!"
          },
          {
-          "hi": "Slope kisi ek point par nahi milta, wo poori line ki steepness hai, phir socho.",
-          "dev": "स्लोप किसी एक पॉइंट पर नहीं मिलता, वो पूरी लाइन की स्टीपनेस है, फिर सोचो।",
-          "en": "A slope isn’t found at one point; it’s the steepness of the whole line; think again."
+          "hi": "e se divide kiya, to nu ke saath h by e bacha.",
+          "dev": "ई से डिवाइड किया, तो न्यू के साथ एच बाई ई बचा।",
+          "en": "Divide by e, and h by e is left with nu."
+         }
+        ],
+        "ok": true
+       },
+       {
+        "v": "D",
+        "t": "(D) {φ_{0}/e}",
+        "say": [
+         {
+          "hi": "Is term me nu nahi hai: ye intercept hai.",
+          "dev": "इस टर्म में न्यू नहीं है, ये इंटरसेप्ट है।",
+          "en": "This term has no nu in it: it is the intercept."
+         },
+         {
+          "hi": "Slope nu wala term hai, phir socho.",
+          "dev": "स्लोप न्यू वाला टर्म है, फिर सोचो।",
+          "en": "The slope is the term with nu; think again."
          }
         ]
        }
       ],
       "hint": [
        {
-        "hi": "Nu ke saath jo number juda hai, wahi batata hai line kitni steep hai.",
-        "dev": "न्यू के साथ जो नंबर जुड़ा है, वही बताता है लाइन कितनी स्टीप है।",
-        "en": "Whatever multiplies nu tells you how steep the line is."
+        "hi": "Equation me V naught ko akela karo, phir nu ka coefficient dekho.",
+        "dev": "इक्वेशन में वी नॉट को अकेला करो, फिर न्यू का कोएफ़िशिएंट देखो।",
+        "en": "In the equation get V naught alone, then look at the coefficient of nu."
        }
       ]
      }
+    },
+    {
+     "id": "s05",
+     "title": "Write (ii)",
+     "say": [
+      {
+       "hi": "Einstein ki equation: e V naught equal to h nu minus phi naught.",
+       "dev": "आइंस्टाइन की इक्वेशन, ई वी नॉट ईक्वल टू एच न्यू माइनस फ़ाई नॉट।",
+       "en": "Einstein's equation: e V naught equals h nu minus phi naught."
+      },
+      {
+       "hi": "Har term ko e se divide karo.",
+       "dev": "हर टर्म को ई से डिवाइड करो।",
+       "en": "Divide every term by e."
+      },
+      {
+       "hi": "Ye straight line hai: slope h by e, intercept minus phi naught by e.",
+       "dev": "ये स्ट्रेट लाइन है, स्लोप एच बाई ई, इंटरसेप्ट माइनस फ़ाई नॉट बाई ई।",
+       "en": "This is a straight line: slope h by e, intercept minus phi naught by e."
+      },
+      {
+       "hi": "Answer: option C, h by e.",
+       "dev": "आंसर, ऑप्शन सी, एच बाई ई।",
+       "en": "Answer: option C, h/e."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "(ii) eV_0 = hν − φ_{0}",
+       "color": "blue",
+       "eq": true,
+       "at": 0.35
+      },
+      {
+       "type": "write",
+       "text": "V_0 = ({h/e})ν − {φ_{0}/e}",
+       "color": "blue",
+       "eq": true,
+       "at": 1.5
+      },
+      {
+       "type": "write",
+       "text": "Straight line (y = mx + c), slope = {h/e}",
+       "color": "blue",
+       "at": 2.3
+      },
+      {
+       "type": "pulse",
+       "ids": [
+        "tri"
+       ],
+       "at": 2.45
+      },
+      {
+       "type": "show",
+       "ids": [
+        "ext",
+        "icpt"
+       ],
+       "at": 2.65
+      },
+      {
+       "type": "write",
+       "text": "Answer: (C) {h/e}",
+       "color": "green",
+       "mark": "1",
+       "at": 3.3
+      }
+     ]
     }
-   ],
-   "part": "ii"
+   ]
   },
   {
    "id": "p3",
    "title": "(iii) Brighter daylight",
+   "part": "iii",
    "scenes": [
     {
-     "id": "s07",
+     "id": "s06",
      "title": "What does brighter change?",
      "say": [
       {
-       "hi": "Part (iii) me daylight brighter hoti hai, par frequency same rehti hai.",
-       "dev": "पार्ट थ्री में डेलाइट ब्राइटर होती है, पर फ़्रीक्वेंसी सेम रहती है।",
-       "en": "In part (iii) the daylight gets brighter, but the frequency stays the same."
+       "hi": "Part three: daylight brighter hui, par frequency same hai.",
+       "dev": "पार्ट थ्री, डेलाइट ब्राइटर हुई, पर फ़्रीक्वेंसी सेम है।",
+       "en": "Part three: the daylight gets brighter, but the frequency is the same."
       },
       {
-       "hi": "Yaad hai, light photons me aati hai: ek photon ki energy h nu, aur ek photon zyada se zyada ek hi electron nikaal sakta hai.",
-       "dev": "याद है, लाइट फ़ोटॉन्स में आती है, एक फ़ोटॉन की एनर्जी एच न्यू, और एक फ़ोटॉन ज़्यादा से ज़्यादा एक ही इलेक्ट्रॉन निकाल सकता है।",
-       "en": "Remember, light comes in photons: one photon carries h nu, and one photon can free at most one electron."
-      },
-      {
-       "hi": "Light bright ho jaaye, to har photon ki energy ka kya hoga?",
-       "dev": "लाइट ब्राइट हो जाए, तो हर फ़ोटॉन की एनर्जी का क्या होगा?",
-       "en": "If the light gets brighter, what happens to the energy of each photon?"
+       "hi": "Photocell me kya badlega?",
+       "dev": "फ़ोटोसेल में क्या बदलेगा?",
+       "en": "What will change in the photocell?"
       }
      ],
      "board": [
@@ -780,69 +593,159 @@
        "type": "fig",
        "fig": "photons",
        "size": "s",
-       "at": 0.05
-      },
-      {
-       "type": "question",
-       "only": 2,
-       "label": "Competency-based question",
-       "sub": "1 mark",
-       "at": 0.1
-      },
-      {
-       "type": "mark",
-       "target": "bright",
-       "style": "highlight",
-       "at": 0.6
+       "at": 0
       },
       {
        "type": "show",
        "ids": [
         "dim"
        ],
-       "at": 1.25
-      },
-      {
-       "type": "show",
-       "ids": [
-        "dimE"
-       ],
-       "at": 1.7
-      },
-      {
-       "type": "write",
-       "text": "One photon (hν) frees at most one electron",
-       "color": "blue",
-       "size": "sm",
-       "at": 1.5
-      },
-      {
-       "type": "show",
-       "ids": [
-        "same"
-       ],
-       "at": "ok:0.5"
-      },
-      {
-       "type": "write",
-       "text": "Brighter ≠ more energy per photon",
-       "color": "red",
-       "at": "ok:0.6",
-       "size": "sm"
+       "at": 0.3
       },
       {
        "type": "show",
        "ids": [
         "bri"
        ],
-       "at": "ok:1.15"
+       "at": 0.6
+      },
+      {
+       "type": "write",
+       "text": "Brighter daylight, same frequency",
+       "color": "blue",
+       "size": "sm",
+       "at": 0.75
       },
       {
        "type": "show",
        "ids": [
+        "dimE",
         "briE"
        ],
-       "at": "ok:1.55"
+       "at": "ans"
+      }
+     ],
+     "ask": {
+      "kind": "mcq",
+      "paper": true,
+      "device": "predict-then-see",
+      "prompt": "(iii) Daylight gets brighter at the same frequency:",
+      "xp": 10,
+      "options": [
+       {
+        "v": "A",
+        "t": "(A) the stopping potential increases",
+        "say": [
+         {
+          "hi": "Stopping potential photon ki energy h nu se aata hai.",
+          "dev": "स्टॉपिंग पोटेंशियल फ़ोटॉन की एनर्जी एच न्यू से आता है।",
+          "en": "The stopping potential comes from the photon energy h nu."
+         },
+         {
+          "hi": "Kya nu badla, phir socho.",
+          "dev": "क्या न्यू बदला, फिर सोचो।",
+          "en": "Ask whether nu changed; think again."
+         }
+        ]
+       },
+       {
+        "v": "B",
+        "t": "(B) the saturation current increases",
+        "say": [
+         {
+          "hi": "Shabaash!",
+          "dev": "शाबाश!",
+          "en": "Well done!"
+         },
+         {
+          "hi": "Zyada photons se zyada photoelectrons nikle, to saturation current bada.",
+          "dev": "ज़्यादा फ़ोटॉन्स से ज़्यादा फ़ोटोइलेक्ट्रॉन्स निकले, तो सैचुरेशन करंट बड़ा।",
+          "en": "More photons free more photoelectrons, so a larger saturation current."
+         }
+        ],
+        "ok": true
+       },
+       {
+        "v": "C",
+        "t": "(C) the threshold frequency decreases",
+        "say": [
+         {
+          "hi": "Threshold frequency metal ki property hai: phi naught by h.",
+          "dev": "थ्रेशोल्ड फ़्रीक्वेंसी मेटल की प्रॉपर्टी है, फ़ाई नॉट बाई एच।",
+          "en": "The threshold frequency is a property of the metal: phi naught by h."
+         },
+         {
+          "hi": "Metal wahi caesium hai, phir socho.",
+          "dev": "मेटल वही सीज़ियम है, फिर सोचो।",
+          "en": "The metal is still caesium; think again."
+         }
+        ]
+       },
+       {
+        "v": "D",
+        "t": "(D) nothing changes",
+        "say": [
+         {
+          "hi": "Brighter light me har second zyada photons aate hain.",
+          "dev": "ब्राइटर लाइट में हर सेकंड ज़्यादा फ़ोटॉन्स आते हैं।",
+          "en": "In brighter light more photons arrive every second."
+         },
+         {
+          "hi": "Kuch to badlega, phir socho.",
+          "dev": "कुछ तो बदलेगा, फिर सोचो।",
+          "en": "Something must change; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Brighter se photons ka number badla, energy nahi.",
+        "dev": "ब्राइटर से फ़ोटॉन्स का नंबर बदला, एनर्जी नहीं।",
+        "en": "Brighter changed the number of photons, not their energy."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s07",
+     "title": "Write (iii)",
+     "say": [
+      {
+       "hi": "Ek photon ki energy h nu hai, aur ek photon ek hi electron nikaalta hai.",
+       "dev": "एक फ़ोटॉन की एनर्जी एच न्यू है, और एक फ़ोटॉन एक ही इलेक्ट्रॉन निकालता है।",
+       "en": "One photon carries h nu, and one photon frees only one electron."
+      },
+      {
+       "hi": "Brighter matlab har second zyada photons: zyada photoelectrons, bada saturation current.",
+       "dev": "ब्राइटर मतलब हर सेकंड ज़्यादा फ़ोटॉन्स, ज़्यादा फ़ोटोइलेक्ट्रॉन्स, बड़ा सैचुरेशन करंट।",
+       "en": "Brighter means more photons every second: more photoelectrons, a larger saturation current."
+      },
+      {
+       "hi": "V naught aur nu naught intensity par depend nahi karte.",
+       "dev": "वी नॉट और न्यू नॉट इंटेंसिटी पर डिपेंड नहीं करते।",
+       "en": "V naught and nu naught do not depend on intensity."
+      },
+      {
+       "hi": "Answer: option B, the saturation current increases.",
+       "dev": "आंसर, ऑप्शन बी, द सैचुरेशन करंट इनक्रीज़ेज़।",
+       "en": "Answer: option B, the saturation current increases."
+      }
+     ],
+     "board": [
+      {
+       "type": "write",
+       "text": "One photon (hν) frees at most one electron",
+       "color": "blue",
+       "size": "sm",
+       "at": 0.4
+      },
+      {
+       "type": "show",
+       "ids": [
+        "same"
+       ],
+       "at": 0.25
       },
       {
        "type": "point",
@@ -850,112 +753,45 @@
        "head": "More photons per second",
        "text": "Brighter light means more photons per second, so more photoelectrons and a larger **saturation current**. V_0 and ν_{0} do not depend on intensity.",
        "quote": "brighter at the same frequency",
-       "at": "ok:1.4"
+       "at": 1.3
+      },
+      {
+       "type": "write",
+       "text": "Brighter ≠ more energy per photon",
+       "color": "red",
+       "size": "sm",
+       "at": 2.5
       },
       {
        "type": "write",
        "text": "Answer: (B) the saturation current increases",
        "color": "green",
-       "at": "ok:2.75",
        "mark": "1",
-       "wrap": true
+       "wrap": true,
+       "at": 3.3
       }
-     ],
-     "ask": {
-      "kind": "tiles",
-      "device": "what-if",
-      "prompt": "Brighter light, same frequency. The energy of each photon is…",
-      "xp": 10,
-      "options": [
-       {
-        "v": "more",
-        "t": "more",
-        "say": [
-         {
-          "hi": "Tumne brighter ko zyada energy samajh liya.",
-          "dev": "तुमने ब्राइटर को ज़्यादा एनर्जी समझ लिया।",
-          "en": "You took brighter to mean more energy."
-         },
-         {
-          "hi": "Ek photon ki energy h nu hai; usme brightness kahan hai, phir socho.",
-          "dev": "एक फ़ोटॉन की एनर्जी एच न्यू है, उसमें ब्राइटनेस कहाँ है, फिर सोचो।",
-          "en": "The energy of one photon is h nu; look for brightness in it, and think again."
-         }
-        ]
-       },
-       {
-        "v": "same",
-        "t": "same",
-        "ok": true,
-        "say": [
-         {
-          "hi": "Bilkul, nu same hai to h nu bhi same, yaani har photon ki energy utni hi rehti hai.",
-          "dev": "बिल्कुल, न्यू सेम है तो एच न्यू भी सेम, यानी हर फ़ोटॉन की एनर्जी उतनी ही रहती है।",
-          "en": "Exactly: nu is the same, so h nu is the same, and the energy of each photon stays as it was."
-         },
-         {
-          "hi": "Brighter ka matlab hai har second zyada photons, to zyada photoelectrons aur bada saturation current.",
-          "dev": "ब्राइटर का मतलब है, हर सेकंड ज़्यादा फ़ोटॉन्स, तो ज़्यादा फ़ोटोइलेक्ट्रॉन्स, और बड़ा सैचुरेशन करंट।",
-          "en": "Brighter means more photons every second, so more photoelectrons and a larger saturation current."
-         },
-         {
-          "hi": "V naught aur nu naught intensity par depend nahi karte, isliye answer option B.",
-          "dev": "वी नॉट और न्यू नॉट, इंटेंसिटी पर डिपेंड नहीं करते, इसलिए आंसर ऑप्शन बी।",
-          "en": "V naught and nu naught do not depend on intensity, so the answer is option B."
-         }
-        ]
-       },
-       {
-        "v": "less",
-        "t": "less",
-        "say": [
-         {
-          "hi": "Tum soch rahe ho ki energy zyada photons me bant jaati hai.",
-          "dev": "तुम सोच रहे हो कि एनर्जी ज़्यादा फ़ोटॉन्स में बँट जाती है।",
-          "en": "You think the energy gets shared out among more photons."
-         },
-         {
-          "hi": "Par har photon h nu leke aata hai; kya nu badla, phir socho.",
-          "dev": "पर हर फ़ोटॉन एच न्यू लेके आता है, क्या न्यू बदला, फिर सोचो।",
-          "en": "But each photon brings h nu; check whether nu changed, and think again."
-         }
-        ]
-       }
-      ],
-      "hint": [
-       {
-        "hi": "h nu me brightness kahin aati hai kya?",
-        "dev": "एच न्यू में ब्राइटनेस कहीं आती है क्या?",
-        "en": "Does brightness appear anywhere in h nu?"
-       }
-      ]
-     }
+     ]
     }
-   ],
-   "part": "iii"
+   ]
   },
   {
    "id": "p4",
    "title": "(iv) Only 700 nm light",
+   "part": "iv",
    "scenes": [
     {
      "id": "s08",
      "title": "Enough energy?",
      "say": [
       {
-       "hi": "Part (iv): ab har photon me sirf 1.77 electron volt hai.",
-       "dev": "पार्ट फ़ोर: अब हर फ़ोटॉन में सिर्फ़ वन पॉइंट सेवन सेवन इलेक्ट्रॉन वोल्ट है।",
-       "en": "Part (iv): now each photon has only 1.77 electron volt."
+       "hi": "Part four: ab sirf 700 nanometre ki light hai, har photon me 1.77 electron volt.",
+       "dev": "पार्ट फ़ोर, अब सिर्फ़ सेवन हंड्रेड नैनोमीटर की लाइट है, हर फ़ोटॉन में वन पॉइंट सेवन सेवन इलेक्ट्रॉन वोल्ट।",
+       "en": "Part four: now there is only 700 nanometre light, with 1.77 electron volt in each photon."
       },
       {
-       "hi": "Electron ko bahar aane ke liye kam se kam 2.14 electron volt chahiye.",
-       "dev": "इलेक्ट्रॉन को बाहर आने के लिए कम से कम टू पॉइंट वन फ़ोर इलेक्ट्रॉन वोल्ट चाहिए।",
-       "en": "An electron needs at least 2.14 electron volt to come out."
-      },
-      {
-       "hi": "Aur ek electron ko sirf ek photon ki energy milti hai, to batao, kya hoga?",
-       "dev": "और एक इलेक्ट्रॉन को सिर्फ़ एक फ़ोटॉन की एनर्जी मिलती है, तो बताओ, क्या होगा?",
-       "en": "And one electron gets the energy of only one photon; so tell me, what will happen?"
+       "hi": "Ye light bahut bright kar do: caesium se electrons niklenge kya?",
+       "dev": "ये लाइट बहुत ब्राइट कर दो, सीज़ियम से इलेक्ट्रॉन्स निकलेंगे क्या?",
+       "en": "Make this light very bright: will electrons come out of the caesium?"
       }
      ],
      "board": [
@@ -963,129 +799,100 @@
        "type": "fig",
        "fig": "wall",
        "size": "s",
-       "at": 0.05
-      },
-      {
-       "type": "question",
-       "only": 3,
-       "label": "Competency-based question",
-       "sub": "1 mark",
-       "at": 0.1
+       "at": 0
       },
       {
        "type": "show",
        "ids": [
         "base"
        ],
-       "at": 0.5
-      },
-      {
-       "type": "mark",
-       "target": "e700",
-       "style": "underline",
-       "at": 0.65
+       "at": 0.2
       },
       {
        "type": "show",
        "ids": [
         "ph7"
        ],
-       "at": 0.85
+       "at": 0.65
       },
       {
        "type": "show",
        "ids": [
-        "need"
-       ],
-       "at": 1.5
-      },
-      {
-       "type": "write",
-       "text": "φ_{0} = 2.14 eV (caesium)",
-       "color": "blue",
-       "size": "sm",
-       "at": 1.6
-      },
-      {
-       "type": "show",
-       "ids": [
+        "need",
         "gap"
        ],
-       "at": "ok:0.5"
-      },
-      {
-       "type": "point",
-       "n": "(iv)",
-       "head": "1.77 eV < 2.14 eV",
-       "text": "No photon has enough energy to free an electron, however bright the light.",
-       "quote": "work function 2.14 eV",
        "at": "ans"
-      },
-      {
-       "type": "write",
-       "text": "Answer: (C) no electrons are emitted",
-       "color": "green",
-       "at": "ok:2.5",
-       "mark": "1"
       }
      ],
      "ask": {
       "kind": "mcq",
-      "device": "what-if",
-      "prompt": "1.77 eV photons on caesium (2.14 eV): what happens?",
+      "paper": true,
+      "device": "why",
+      "prompt": "(iv) Only 700 nm light (photon energy ≈ 1.77 eV) falls on the cell:",
       "xp": 10,
       "options": [
        {
-        "v": "none",
-        "t": "No electron comes out",
-        "ok": true,
+        "v": "A",
+        "t": "(A) electrons are emitted with 0.37 eV",
         "say": [
          {
-          "hi": "Ekdum sahi, 1.77 electron volt 2.14 se kam hai, to koi bhi photon electron ko free nahi kar sakta.",
-          "dev": "एकदम सही, वन पॉइंट सेवन सेवन इलेक्ट्रॉन वोल्ट, टू पॉइंट वन फ़ोर से कम है, तो कोई भी फ़ोटॉन, इलेक्ट्रॉन को फ़्री नहीं कर सकता।",
-          "en": "Exactly right: 1.77 electron volt is less than 2.14, so no photon can free an electron."
+          "hi": "Ye phi naught minus photon ki energy hai.",
+          "dev": "ये फ़ाई नॉट माइनस फ़ोटॉन की एनर्जी है।",
+          "en": "This is phi naught minus the photon energy."
          },
          {
-          "hi": "Isiliye to shuru wali tez red torch lamp ko off nahi rakh paayi, aur option D bhi galat hai.",
-          "dev": "इसीलिए तो शुरू वाली तेज़ रेड टॉर्च लैम्प को ऑफ़ नहीं रख पाई, और ऑप्शन डी भी गलत है।",
-          "en": "That’s exactly why the bright red torch at the start couldn’t keep the lamp off, and option (D) is wrong too."
-         },
-         {
-          "hi": "To answer hai option C, no electrons are emitted.",
-          "dev": "तो आंसर है ऑप्शन सी, नो इलेक्ट्रॉन्स आर एमिटेड।",
-          "en": "So the answer is option C, no electrons are emitted."
+          "hi": "Kinetic energy negative nahi hoti, phir socho.",
+          "dev": "काइनेटिक एनर्जी नेगेटिव नहीं होती, फिर सोचो।",
+          "en": "Kinetic energy is never negative; think again."
          }
         ]
        },
        {
-        "v": "k037",
-        "t": "Electrons come out with 0.37 eV",
+        "v": "B",
+        "t": "(B) electrons are emitted with 1.77 eV",
         "say": [
          {
-          "hi": "Tumne 2.14 me se 1.77 minus kar diya.",
-          "dev": "तुमने टू पॉइंट वन फ़ोर में से, वन पॉइंट सेवन सेवन माइनस कर दिया।",
-          "en": "You took 1.77 away from 2.14."
+          "hi": "Bahar aane ke liye electron phi naught deta hai.",
+          "dev": "बाहर आने के लिए इलेक्ट्रॉन फ़ाई नॉट देता है।",
+          "en": "To come out, an electron gives up phi naught."
          },
          {
-          "hi": "Kinetic energy to photon energy minus work function hoti hai; wo yahan positive aati hai kya, phir socho.",
-          "dev": "काइनेटिक एनर्जी तो फ़ोटॉन एनर्जी माइनस वर्क फ़ंक्शन होती है, वो यहाँ पॉज़िटिव आती है क्या, फिर सोचो।",
-          "en": "Kinetic energy is photon energy minus work function; check whether that is positive here, and think again."
+          "hi": "Passage me caesium ka work function dekho, phir socho.",
+          "dev": "पैसेज में सीज़ियम का वर्क फ़ंक्शन देखो, फिर सोचो।",
+          "en": "Look at the work function of caesium in the passage; think again."
          }
         ]
        },
        {
-        "v": "bright",
-        "t": "Electrons come out if it is bright",
+        "v": "C",
+        "t": "(C) no electrons are emitted",
         "say": [
          {
-          "hi": "Tum soch rahe ho ki bahut saare photons milkar apni energy jod denge.",
-          "dev": "तुम सोच रहे हो कि बहुत सारे फ़ोटॉन्स मिलकर, अपनी एनर्जी जोड़ देंगे।",
-          "en": "You think many photons will add up their energy."
+          "hi": "Ekdum sahi!",
+          "dev": "एकदम सही!",
+          "en": "Exactly right!"
          },
          {
-          "hi": "Par ek electron ko ek hi photon milta hai; kya 1.77 akele kaafi hai, phir socho.",
-          "dev": "पर एक इलेक्ट्रॉन को एक ही फ़ोटॉन मिलता है, क्या वन पॉइंट सेवन सेवन अकेले काफ़ी है, फिर सोचो।",
-          "en": "But one electron gets only one photon; check whether 1.77 is enough on its own, and think again."
+          "hi": "1.77, 2.14 se kam hai: koi photon electron nahi nikaal sakta.",
+          "dev": "वन पॉइंट सेवन सेवन, टू पॉइंट वन फ़ोर से कम है, कोई फ़ोटॉन इलेक्ट्रॉन नहीं निकाल सकता।",
+          "en": "1.77 is less than 2.14: no photon can free an electron."
+         }
+        ],
+        "ok": true
+       },
+       {
+        "v": "D",
+        "t": "(D) electrons are emitted only if the light is bright",
+        "say": [
+         {
+          "hi": "Bright light me bhi har photon 1.77 ka hai.",
+          "dev": "ब्राइट लाइट में भी हर फ़ोटॉन वन पॉइंट सेवन सेवन का है।",
+          "en": "Even in bright light each photon has 1.77."
+         },
+         {
+          "hi": "Electron ek hi photon leta hai, phir socho.",
+          "dev": "इलेक्ट्रॉन एक ही फ़ोटॉन लेता है, फिर सोचो।",
+          "en": "An electron takes only one photon; think again."
          }
         ]
        }
@@ -1093,20 +900,70 @@
       "hint": [
        {
         "hi": "Ek photon ki energy ko work function se compare karo.",
-        "dev": "एक फ़ोटॉन की एनर्जी को वर्क फ़ंक्शन से कम्पेयर करो।",
+        "dev": "एक फ़ोटॉन की एनर्जी को वर्क फ़ंक्शन से कंपेयर करो।",
         "en": "Compare the energy of one photon with the work function."
        }
       ]
      }
+    },
+    {
+     "id": "s09",
+     "title": "Write (iv)",
+     "say": [
+      {
+       "hi": "1.77 electron volt, 2.14 se kam hai: 0.37 electron volt short.",
+       "dev": "वन पॉइंट सेवन सेवन इलेक्ट्रॉन वोल्ट, टू पॉइंट वन फ़ोर से कम है, ज़ीरो पॉइंट थ्री सेवन इलेक्ट्रॉन वोल्ट शॉर्ट।",
+       "en": "1.77 electron volt is less than 2.14: it is 0.37 electron volt short."
+      },
+      {
+       "hi": "Light kitni bhi bright ho, koi photon electron ko free nahi kar sakta.",
+       "dev": "लाइट कितनी भी ब्राइट हो, कोई फ़ोटॉन इलेक्ट्रॉन को फ़्री नहीं कर सकता।",
+       "en": "However bright the light, no photon can free an electron."
+      },
+      {
+       "hi": "Answer: option C, no electrons are emitted.",
+       "dev": "आंसर, ऑप्शन सी, नो इलेक्ट्रॉन्स आर एमिटेड।",
+       "en": "Answer: option C, no electrons are emitted."
+      }
+     ],
+     "board": [
+      {
+       "type": "pulse",
+       "ids": [
+        "gap"
+       ],
+       "at": 0.6
+      },
+      {
+       "type": "write",
+       "text": "One electron takes one photon: 1.77 eV",
+       "color": "blue",
+       "size": "sm",
+       "at": 0.15
+      },
+      {
+       "type": "point",
+       "n": "(iv)",
+       "head": "1.77 eV < 2.14 eV",
+       "text": "No photon has enough energy to free an electron, however bright the light.",
+       "quote": "work function 2.14 eV",
+       "at": 0.4
+      },
+      {
+       "type": "write",
+       "text": "Answer: (C) no electrons are emitted",
+       "color": "green",
+       "mark": "1",
+       "at": 2.3
+      }
+     ]
     }
-   ],
-   "part": "iv"
+   ]
   }
  ],
  "remember": [
-  "Frequency sets the energy of each photon",
   "Brighter: more photons, more current only",
-  "eV to J: multiply by 1.6 × 10^{−19}"
+  "Frequency sets the energy of each photon"
  ],
  "words": [
   [
@@ -1173,35 +1030,24 @@
  "end": {
   "title": "Brightness is not energy",
   "card": "Brighter = more current, not more energy",
-  "card_at": 2.6,
+  "card_at": 0.7,
+  "answer": true,
   "remember_at": [
-   1.3,
-   2.3,
-   3.4
+   0.5,
+   1.4
   ],
   "say": [
    {
-    "hi": "Dekho, chaaron parts ek hi photon picture se nikle.",
-    "dev": "देखो, चारों पार्ट्स एक ही फ़ोटॉन पिक्चर से निकले।",
-    "en": "See, all four parts came out of one photon picture."
+    "hi": "Yaad rakho: brightness photons ka number increase karti hai, photon ki energy nahi.",
+    "dev": "याद रखो, ब्राइटनेस फ़ोटॉन्स का नंबर इनक्रीज़ करती है, फ़ोटॉन की एनर्जी नहीं।",
+    "en": "Remember: brightness increases the number of photons, not the energy of a photon."
    },
    {
-    "hi": "Frequency har photon ki energy decide karti hai, isliye emission aur stopping potential usi par depend karte hain.",
-    "dev": "फ़्रीक्वेंसी हर फ़ोटॉन की एनर्जी डिसाइड करती है, इसलिए एमिशन और स्टॉपिंग पोटेंशियल, उसी पर डिपेंड करते हैं।",
-    "en": "Frequency decides the energy of each photon, so emission and the stopping potential depend on it."
-   },
-   {
-    "hi": "Brightness bas photons ka number hai, wo bas current badalti hai, to brighter padhkar energy mat badha dena.",
-    "dev": "ब्राइटनेस बस फ़ोटॉन्स का नंबर है, वो बस करंट बदलती है, तो ब्राइटर पढ़कर, एनर्जी मत बढ़ा देना।",
-    "en": "Brightness is just the number of photons; it changes only the current, so don't read brighter as more energy."
-   },
-   {
-    "hi": "Aur divide karne se pehle electron volt ko joule me badalna mat bhoolna.",
-    "dev": "और डिवाइड करने से पहले, इलेक्ट्रॉन वोल्ट को जूल में बदलना मत भूलना।",
-    "en": "And don't forget to change electron volt to joule before you divide."
+    "hi": "Energy sirf frequency decide karti hai.",
+    "dev": "एनर्जी सिर्फ़ फ़्रीक्वेंसी डिसाइड करती है।",
+    "en": "Only the frequency decides the energy."
    }
-  ],
-  "figure": "street"
+  ]
  },
  "parts": [
   {
@@ -1238,5 +1084,6 @@
    "title": "Only 700 nm light",
    "marks": 1
   }
- ]
+ ],
+ "rules": 2
 }

@@ -5,13 +5,10 @@
   "c12-eco-national-income-01",
   "c12-eco-national-income-02"
  ],
- "pattern": "T T A:mcq A:tiles A:catch A:two A:tiles A:mcq A:lightning",
+ "pattern": "T A:sort T A:tiles T A:mcq T A:mcq T T",
  "errors": [],
  "warnings": [
-  "variety: s04: device \"why\" does not usually suit a tiles ask (suits mcq)",
-  "variety: same chapter as c12-eco-national-income-01: shares the device(s) quick-recall, why",
-  "variety: lightning asks are in 2 of 3 lessons (budget: 1 in 3): use it only where moving or tapping really teaches",
-  "variety: device \"why\" is in 2 of 3 lessons: choose another way to make this point",
-  "variety: device \"quick-recall\" is in 2 of 3 lessons: choose another way to make this point"
+  "variety: s02: device \"predict-then-see\" does not usually suit a sort ask (suits mcq, pick, slider, estimate)",
+  "variety: s04: device \"why\" does not usually suit a tiles ask (suits mcq)"
  ]
 }

@@ -1,30 +1,40 @@
 {
  "lesson": "c12-bst-nature-of-mgmt-02",
+ "rules": 2,
+ "rules2": {
+  "marks": 3.0,
+  "row": 3,
+  "max_s": 150,
+  "voice_s": 75,
+  "voice_est_s": 72,
+  "recorded": 15,
+  "clips": 15,
+  "asks": 2,
+  "asks_allowed": [
+   2,
+   3
+  ],
+  "first_ask_s": 16,
+  "longest_talk_s": 42,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "scene s05 ask: the right answer \"Profit\" may already be visible before this ask (board line in scene s04); make sure it does not give the answer away",
-  "scene s04: about 11 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)",
+  "scene s02 ask option 2: tile text is long; tiles are for short values such as 3/2",
   "lesson: a \"quoting lines\" question should let the student find at least one line in the case: add a \"catch\" ask on the question card"
  ],
  "asks": [
   [
-   "s03",
-   "mcq"
-  ],
-  [
-   "s04",
-   "two"
-  ],
-  [
-   "s05",
+   "s02",
    "tiles"
   ],
   [
-   "s06",
-   "mcq"
+   "s03",
+   "two"
   ]
  ],
- "pattern": "T T A:mcq A:two A:tiles A:mcq T",
- "speech_minutes": 5.2,
- "clips": 24
+ "pattern": "T A:tiles A:two T T",
+ "speech_minutes": 1.9,
+ "clips": 15
 }

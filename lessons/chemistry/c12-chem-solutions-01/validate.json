@@ -1,34 +1,48 @@
 {
  "lesson": "c12-chem-solutions-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 5.0,
+  "row": 5,
+  "max_s": 240,
+  "voice_s": 152,
+  "voice_est_s": 143,
+  "recorded": 29,
+  "clips": 29,
+  "asks": 4,
+  "asks_allowed": [
+   4,
+   4
+  ],
+  "first_ask_s": 19,
+  "longest_talk_s": 42,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "scene s07 board[3]: \"For Sx : 32 × x = 256 , so x =\": three or more \"=\" on one line: one operation per line",
+  "lesson: the lesson should open with Sir talking, not with an ask"
+ ],
  "asks": [
   [
-   "s01b",
-   "examine"
+   "s01",
+   "mcq"
   ],
   [
    "s03",
-   "mcq"
-  ],
-  [
-   "s05",
    "tiles"
   ],
   [
-   "s07",
-   "estimate"
+   "s04",
+   "examine"
   ],
   [
-   "s08",
-   "catch"
-  ],
-  [
-   "s10",
-   "mcq"
+   "s06",
+   "sort"
   ]
  ],
- "pattern": "T A:examine T A:mcq T T A:tiles T A:estimate A:catch T A:mcq",
- "speech_minutes": 8.1,
- "clips": 38
+ "pattern": "A:mcq T A:tiles A:examine T A:sort T",
+ "speech_minutes": 4.2,
+ "clips": 29
 }

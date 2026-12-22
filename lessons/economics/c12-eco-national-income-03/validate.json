@@ -1,38 +1,49 @@
 {
  "lesson": "c12-eco-national-income-03",
+ "rules": 2,
+ "rules2": {
+  "marks": 6.0,
+  "row": 6,
+  "max_s": 300,
+  "voice_s": 148,
+  "voice_est_s": 143,
+  "recorded": 30,
+  "clips": 30,
+  "asks": 4,
+  "asks_allowed": [
+   4,
+   5
+  ],
+  "first_ask_s": 18,
+  "longest_talk_s": 40,
+  "choose_one": 2,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "scene s02 ask: prompt is long; keep the card to one short line",
+  "scene s04 ask option 0: tile text is long; tiles are for short values such as 3/2",
+  "scene s04 ask option 2: tile text is long; tiles are for short values such as 3/2"
+ ],
  "asks": [
   [
-   "s03",
-   "mcq"
+   "s02",
+   "sort"
   ],
   [
    "s04",
    "tiles"
   ],
   [
-   "s05",
-   "catch"
-  ],
-  [
    "s06",
-   "two"
-  ],
-  [
-   "s07",
-   "tiles"
+   "mcq"
   ],
   [
    "s08",
    "mcq"
-  ],
-  [
-   "s09",
-   "lightning"
   ]
  ],
- "pattern": "T T A:mcq A:tiles A:catch A:two A:tiles A:mcq A:lightning",
- "speech_minutes": 9.3,
- "clips": 38
+ "pattern": "T A:sort T A:tiles T A:mcq T A:mcq T T",
+ "speech_minutes": 4.0,
+ "clips": 30
 }

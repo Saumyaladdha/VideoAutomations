@@ -133,3 +133,38 @@ About 1.5 minutes. Main path, with a draft of every line counted in Python: intr
 
 ## Needs
 - Voice: s01, s02, s02_w0 (wrong cuts in the 17:54 take) and s03_ok, s04 (new text) are not recorded: on 2026-12-16 the Gemini project returned 402 "no credits left". After funds are added: `python3 pipeline/steps/step06_voice/voice.py c12-phy-electric-charges-01 --only s01,s02,s02_w0,s03_ok,s04 --force --batch 1`, then `check_speech.py`, build, test, and record the video again.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+Rewritten after the teachers' review (`pipeline/rules/teacher-review.md`); the script is in `reshape_rules2.py`, which rewrites `lesson.json` (question, figure and word cards are kept). Where this section and the plan above disagree, this section is what the lesson does.
+
+| | Before | After | Limit (1 mark) |
+|---|---|---|---|
+| Voice on the main path | about 108 s recorded (219 words) | 53 s recorded (164 words) | 75 s |
+| Asks | 3: lightning, catch, mcq | 2: lightning, mcq (the paper's options) | 1 or 2 |
+| First ask | after the opening story (not measured) | 14 s | 20 s |
+
+**What was cut, and why**
+- **The catch ask** (tap "closed conducting shell" on the question card): a third ask for one mark, and a tap on words that earned no mark of its own. Sir now writes Check A with that phrase in bold.
+- **The section that only brought the question card in** for the catch. Two sections are left: The strike, and Check A, Check R, Link.
+- **Long praise and the long ending.** After a right answer: one word and the reason (11 words). The end is the one trap (test "A because R" even when both are true) and the tip to write the option's words: 25 words.
+
+**What stays**
+- The true or false round as the first ask (14 s): the student judges A, the tempting wrong idea ("the charge passes through the person") and R before anything is written. These are Check A and Check R of the teachers' answer.
+- The last ask is the paper's own card (`"paper": true`): the four standard options (A) to (D), in order. Sir says "option A, dono true, aur R correct explanation hai": the letter with its words.
+- The end board shows the model answer (`"end": {"answer": true}`).
+
+**The copy:** Check A: true · Check R: true · the red line "Both true? Now test 'A because R'" · Link: R explains A · Answer: (A) with its words [1].
+
+**Changes on 21 December (third pass: the outsider test, figures, taps)**
+- **Outsider test (R7):** both asks stay. The true or false round needs the chapter (the charge of a conductor runs over its outer surface; the field inside a closed conducting shell is zero); the last ask is the paper's own card and needs "R explains A".
+- **Figure rule (nothing decorative, nothing behind a label):** the rain is no longer shown (its streaks ran behind "lightning" and "outer surface"); the hills, trees, tufts of grass, the two side clouds and the splashes were taken out of `fig_car.py`. Left: the storm cloud, the stroke, the car with the person inside (the question's own picture), the road and "ground". The cloud and the road are there from the first moment, so the figure never shows an empty box.
+- No word of the voice changed: the 14 clips recorded earlier stay.
+
+**Changes on 21 December (fourth pass: ask review 1, `review/ask-review-1.md`)**
+- **Order (fix 1):** the paper's four options now come first, before anything on the board says "true". The board shows only A and R as the question prints them; the student decides A, R and the link, as in the exam. Then the strike and the true or false round; Check A, Check R, Link and the answer line are written last, as the proof. This replaces "What stays" above.
+- **Nudges (fix 2):** (C) and (D) give the physics (closed conducting shell with no charge inside, electrostatic shielding; the metal body is a conductor and the charge goes over its outer surface), not "read the board". The idle hint no longer says the answer.
+- **The three statements (fixes 3, 4, 5):** "The rubber tyres are what keep the person safe." (false) · "The charge flows only over the outer surface of the metal body." (true) · "The field inside is zero only if the car is earthed." (false). They separate option (A) from (B). Prompt: "3 statements. Tap True or False for each." Sir says "check karo", not "parkho".
+- **Option (B) (fix 6):** "Both A and R are true but R is not the correct explanation of A." (it read "and R is not"). The bank prints no options for this question; the four are the standard ones.
+- **Not done:** a one-line reason after each wrong tap of the round. The player's true or false round has no line for a single card; Sir gives the reason once, after the round ("the charge went to the ground over the outer surface: the tyres play no part").
+- By its words: 64 s of 75 s; first ask at 16 s; 2 asks (mcq with the paper's options, true or false).

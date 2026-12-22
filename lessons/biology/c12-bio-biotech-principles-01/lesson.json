@@ -1,0 +1,608 @@
+{
+ "id": "c12-bio-biotech-principles-01",
+ "class": 12,
+ "subject": "Biology",
+ "chapter": "Biotechnology: Principles and Processes",
+ "topic": "Restriction enzymes and palindromic sequences",
+ "title": "Two strands: name them, find the cuts",
+ "marks": 2,
+ "pattern": "identify-from-case",
+ "format": "case",
+ "source": {
+  "board": "CBSE",
+  "year": 2026,
+  "paper": "57/1/1",
+  "qno": 19
+ },
+ "rules": 2,
+ "style": {
+  "hook": "predict",
+  "opening": "predict-first",
+  "skeleton": "exam-copy",
+  "exam": "copy-on-board",
+  "ending": "next-topic-link"
+ },
+ "question": {
+  "text": "Study the sequence of bases in a DNA molecule that is shown below and answer the questions.\n[[up|5′ – GAATTC – 3′]]\n[[low|3′ – CTTAAG – 5′]]",
+  "parts": [
+   "(a) [[name|What are such sequences called?]] [[enz|Name the enzyme]] used that recognises such nucleotide sequences.",
+   "(b) [[how|How do these enzymes function?]]"
+  ]
+ },
+ "parts": [
+  {
+   "key": "a",
+   "label": "(a)",
+   "title": "Name the sequence and the enzyme",
+   "marks": 1
+  },
+  {
+   "key": "b",
+   "label": "(b)",
+   "title": "How the enzyme works",
+   "marks": 1,
+   "carry": [
+    "From (a): palindromic sequence; enzyme EcoRI"
+   ],
+   "say": [
+    {
+     "hi": "Part (a) se: ye palindromic sequence hai, aur ise EcoRI recognise karta hai.",
+     "dev": "पार्ट ए से, ये पैलिंड्रोमिक सीक्वेंस है, और इसे ईको आर वन रेकग्नाइज़ करता है।",
+     "en": "From part (a): this is a palindromic sequence, and EcoRI recognises it."
+    }
+   ]
+  }
+ ],
+ "hook": {
+  "title": "Class 12 · Biotechnology: Principles and Processes · 2 marks",
+  "text": "Two strands, one name. Predict first: which other sequence earns the same name?"
+ },
+ "intro": [
+  {
+   "hi": "Board 2026, 2 marks: part (a) in do strands ka naam poochta hai.",
+   "dev": "बोर्ड ट्वेंटी ट्वेंटी सिक्स, टू मार्क्स: पार्ट ए, इन दो स्ट्रैंड्स का नाम पूछता है।",
+   "en": "Board 2026, 2 marks: part (a) asks the name of these two strands."
+  }
+ ],
+ "figures": {
+  "strands": "<svg viewBox=\"0 0 400 194\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The two strands of the DNA sequence in the question, base under base, with their 5 prime and 3 prime ends\"><circle data-p=\"end5\" cx=\"345.0\" cy=\"118.0\" r=\"15\" fill=\"rgba(255,213,79,.45)\" stroke=\"#E0A800\" stroke-width=\"2\"/><g data-p=\"dna\" data-on><path class=\"ln\" d=\"M75.0 49H325.0\"/><path class=\"ln\" d=\"M75.0 141H325.0\"/><path class=\"ln thin dash\" d=\"M100.0 88V102\"/><rect class=\"ln thin s1 f1\" x=\"85.0\" y=\"56.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t1\" style=\"font-size:23px\" x=\"100.0\" y=\"80.0\" text-anchor=\"middle\">G</text><rect class=\"ln thin s7 f7\" x=\"85.0\" y=\"102.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t7\" style=\"font-size:23px\" x=\"100.0\" y=\"126.0\" text-anchor=\"middle\">C</text><path class=\"ln thin dash\" d=\"M140.0 88V102\"/><rect class=\"ln thin s3 f3\" x=\"125.0\" y=\"56.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"140.0\" y=\"80.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s4 f4\" x=\"125.0\" y=\"102.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"140.0\" y=\"126.0\" text-anchor=\"middle\">T</text><path class=\"ln thin dash\" d=\"M180.0 88V102\"/><rect class=\"ln thin s3 f3\" x=\"165.0\" y=\"56.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"180.0\" y=\"80.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s4 f4\" x=\"165.0\" y=\"102.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"180.0\" y=\"126.0\" text-anchor=\"middle\">T</text><path class=\"ln thin dash\" d=\"M220.0 88V102\"/><rect class=\"ln thin s4 f4\" x=\"205.0\" y=\"56.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"220.0\" y=\"80.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s3 f3\" x=\"205.0\" y=\"102.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"220.0\" y=\"126.0\" text-anchor=\"middle\">A</text><path class=\"ln thin dash\" d=\"M260.0 88V102\"/><rect class=\"ln thin s4 f4\" x=\"245.0\" y=\"56.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"260.0\" y=\"80.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s3 f3\" x=\"245.0\" y=\"102.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"260.0\" y=\"126.0\" text-anchor=\"middle\">A</text><path class=\"ln thin dash\" d=\"M300.0 88V102\"/><rect class=\"ln thin s7 f7\" x=\"285.0\" y=\"56.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t7\" style=\"font-size:23px\" x=\"300.0\" y=\"80.0\" text-anchor=\"middle\">C</text><rect class=\"ln thin s1 f1\" x=\"285.0\" y=\"102.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t1\" style=\"font-size:23px\" x=\"300.0\" y=\"126.0\" text-anchor=\"middle\">G</text><text class=\"lb\" x=\"55.0\" y=\"79.0\" text-anchor=\"middle\">5′</text><text class=\"lb\" x=\"345.0\" y=\"79.0\" text-anchor=\"middle\">3′</text><text class=\"lb\" x=\"55.0\" y=\"125.0\" text-anchor=\"middle\">3′</text><text class=\"lb\" x=\"345.0\" y=\"125.0\" text-anchor=\"middle\">5′</text></g><g data-p=\"arrU\"><path class=\"s5 dr\" pathLength=\"1\" style=\"fill:none;stroke-width:3;stroke-linecap:round\" d=\"M85.0 33H312.0\"/><path class=\"s5\" style=\"fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round\" d=\"M306.0 27L315.0 33L306.0 39\"/></g><g data-p=\"labU\"><text class=\"lb sm t5\" x=\"200.0\" y=\"16.0\" text-anchor=\"middle\">read 5′→3′</text></g><g data-p=\"arrL\"><path class=\"s5 dr\" pathLength=\"1\" style=\"fill:none;stroke-width:3;stroke-linecap:round\" d=\"M315.0 157H88.0\"/><path class=\"s5\" style=\"fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round\" d=\"M94.0 151L85.0 157L94.0 163\"/><text class=\"lb sm t5\" x=\"200.0\" y=\"184.0\" text-anchor=\"middle\">read 5′→3′</text></g></svg>",
+  "cut": "<svg viewBox=\"0 0 400 192\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"EcoRI binds its recognition sequence and cuts each strand between G and A, leaving sticky ends\"><g data-p=\"enz\"><rect class=\"s5 f5\" style=\"stroke-width:2.4;fill-opacity:.55\" x=\"78.0\" y=\"43\" width=\"244.0\" height=\"108\" rx=\"14\"/><text class=\"lb t5\" x=\"322.0\" y=\"35.0\" text-anchor=\"end\">EcoRI</text></g><g data-p=\"joined\" data-on><path class=\"ln\" d=\"M55.0 51H345.0\"/><path class=\"ln\" d=\"M55.0 143H345.0\"/><path class=\"ln thin dash\" d=\"M100.0 90V104\"/><rect class=\"ln thin s1 f1\" x=\"85.0\" y=\"58.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t1\" style=\"font-size:23px\" x=\"100.0\" y=\"82.0\" text-anchor=\"middle\">G</text><rect class=\"ln thin s7 f7\" x=\"85.0\" y=\"104.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t7\" style=\"font-size:23px\" x=\"100.0\" y=\"128.0\" text-anchor=\"middle\">C</text><path class=\"ln thin dash\" d=\"M140.0 90V104\"/><rect class=\"ln thin s3 f3\" x=\"125.0\" y=\"58.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"140.0\" y=\"82.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s4 f4\" x=\"125.0\" y=\"104.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"140.0\" y=\"128.0\" text-anchor=\"middle\">T</text><path class=\"ln thin dash\" d=\"M180.0 90V104\"/><rect class=\"ln thin s3 f3\" x=\"165.0\" y=\"58.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"180.0\" y=\"82.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s4 f4\" x=\"165.0\" y=\"104.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"180.0\" y=\"128.0\" text-anchor=\"middle\">T</text><path class=\"ln thin dash\" d=\"M220.0 90V104\"/><rect class=\"ln thin s4 f4\" x=\"205.0\" y=\"58.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"220.0\" y=\"82.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s3 f3\" x=\"205.0\" y=\"104.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"220.0\" y=\"128.0\" text-anchor=\"middle\">A</text><path class=\"ln thin dash\" d=\"M260.0 90V104\"/><rect class=\"ln thin s4 f4\" x=\"245.0\" y=\"58.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"260.0\" y=\"82.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s3 f3\" x=\"245.0\" y=\"104.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"260.0\" y=\"128.0\" text-anchor=\"middle\">A</text><path class=\"ln thin dash\" d=\"M300.0 90V104\"/><rect class=\"ln thin s7 f7\" x=\"285.0\" y=\"58.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t7\" style=\"font-size:23px\" x=\"300.0\" y=\"82.0\" text-anchor=\"middle\">C</text><rect class=\"ln thin s1 f1\" x=\"285.0\" y=\"104.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t1\" style=\"font-size:23px\" x=\"300.0\" y=\"128.0\" text-anchor=\"middle\">G</text><text class=\"lb\" x=\"35.0\" y=\"81.0\" text-anchor=\"middle\">5′</text><text class=\"lb\" x=\"365.0\" y=\"81.0\" text-anchor=\"middle\">3′</text><text class=\"lb\" x=\"35.0\" y=\"127.0\" text-anchor=\"middle\">3′</text><text class=\"lb\" x=\"365.0\" y=\"127.0\" text-anchor=\"middle\">5′</text></g><g data-p=\"scan\"><path class=\"flow5\" d=\"M55.0 35H345.0\"/></g><g data-p=\"cutR\"><path class=\"ln s2 dash\" style=\"stroke-width:3\" d=\"M120.0 37V157\"/><text class=\"lb t2\" x=\"120.0\" y=\"177.0\" text-anchor=\"middle\">Riya</text></g><g data-p=\"cutA\"><path class=\"ln s2 dash\" style=\"stroke-width:3\" d=\"M200.0 37V157\"/><text class=\"lb t2\" x=\"200.0\" y=\"177.0\" text-anchor=\"middle\">Aman</text></g><g data-p=\"cutU\"><path class=\"ray\" d=\"M120.0 19V35\"/><path class=\"arrow\" d=\"M113.0 33L120.0 44L127.0 33Z\"/><path class=\"ray dash\" d=\"M120.0 44V97.0\"/></g><g data-p=\"cutL\"><path class=\"ray\" d=\"M280.0 175V159\"/><path class=\"arrow\" d=\"M273.0 161L280.0 150L287.0 161Z\"/><path class=\"ray dash\" d=\"M280.0 150V97.0H120.0\"/></g><g data-p=\"apart\"><path class=\"ln\" d=\"M47.0 61H110.0\"/><path class=\"ln\" d=\"M47.0 153H270.0\"/><path class=\"ln thin dash\" d=\"M92.0 100V114\"/><rect class=\"ln thin s1 f1\" x=\"77.0\" y=\"68.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t1\" style=\"font-size:23px\" x=\"92.0\" y=\"92.0\" text-anchor=\"middle\">G</text><rect class=\"ln thin s7 f7\" x=\"77.0\" y=\"114.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t7\" style=\"font-size:23px\" x=\"92.0\" y=\"138.0\" text-anchor=\"middle\">C</text><rect class=\"ln thin s4 f4\" x=\"117.0\" y=\"114.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"132.0\" y=\"138.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s4 f4\" x=\"157.0\" y=\"114.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"172.0\" y=\"138.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s3 f3\" x=\"197.0\" y=\"114.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"212.0\" y=\"138.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s3 f3\" x=\"237.0\" y=\"114.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"252.0\" y=\"138.0\" text-anchor=\"middle\">A</text><path class=\"ln\" d=\"M130.0 41H353.0\"/><path class=\"ln\" d=\"M290.0 133H353.0\"/><path class=\"ln thin dash\" d=\"M308.0 80V94\"/><rect class=\"ln thin s3 f3\" x=\"133.0\" y=\"48.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"148.0\" y=\"72.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s3 f3\" x=\"173.0\" y=\"48.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t3\" style=\"font-size:23px\" x=\"188.0\" y=\"72.0\" text-anchor=\"middle\">A</text><rect class=\"ln thin s4 f4\" x=\"213.0\" y=\"48.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"228.0\" y=\"72.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s4 f4\" x=\"253.0\" y=\"48.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t4\" style=\"font-size:23px\" x=\"268.0\" y=\"72.0\" text-anchor=\"middle\">T</text><rect class=\"ln thin s7 f7\" x=\"293.0\" y=\"48.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t7\" style=\"font-size:23px\" x=\"308.0\" y=\"72.0\" text-anchor=\"middle\">C</text><rect class=\"ln thin s1 f1\" x=\"293.0\" y=\"94.0\" width=\"30\" height=\"32\" rx=\"6\"/><text class=\"lb t1\" style=\"font-size:23px\" x=\"308.0\" y=\"118.0\" text-anchor=\"middle\">G</text><text class=\"lb\" x=\"27.0\" y=\"91.0\" text-anchor=\"middle\">5′</text><text class=\"lb\" x=\"27.0\" y=\"137.0\" text-anchor=\"middle\">3′</text><text class=\"lb\" x=\"373.0\" y=\"71.0\" text-anchor=\"middle\">3′</text><text class=\"lb\" x=\"373.0\" y=\"117.0\" text-anchor=\"middle\">5′</text></g><g data-p=\"st1\"><path class=\"ln thin s3\" d=\"M133.0 37V32H283.0V37\"/><text class=\"lb g\" x=\"208.0\" y=\"24.0\" text-anchor=\"middle\">sticky end</text></g><g data-p=\"st2\"><path class=\"ln thin s3\" d=\"M117.0 157V162H267.0V157\"/><text class=\"lb g\" x=\"192.0\" y=\"183.0\" text-anchor=\"middle\">sticky end</text></g></svg>"
+ },
+ "sections": [
+  {
+   "id": "read",
+   "title": "(a) Read both strands",
+   "part": "a",
+   "scenes": [
+    {
+     "id": "s01",
+     "title": "Where the name comes from",
+     "say": [
+      {
+       "hi": "Naam dono strands padhkar hi milta hai.",
+       "dev": "नाम, दोनों स्ट्रैंड्स पढ़कर ही मिलता है।",
+       "en": "The name comes only from reading both strands."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "question",
+       "label": "Board 2026 · 57/1/1 · Q19",
+       "sub": "2 marks"
+      },
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "strands"
+      },
+      {
+       "at": 0.2,
+       "type": "mark",
+       "target": "name",
+       "style": "highlight"
+      },
+      {
+       "at": 0.5,
+       "type": "mark",
+       "target": "up",
+       "style": "underline"
+      },
+      {
+       "at": 0.7,
+       "type": "mark",
+       "target": "low",
+       "style": "underline"
+      }
+     ]
+    },
+    {
+     "id": "s02",
+     "title": "Another such sequence",
+     "say": [
+      {
+       "hi": "Ab teen naye sequences; har ek ka sirf upper strand diya hai.",
+       "dev": "अब तीन नए सीक्वेंसेज़; हर एक का सिर्फ़ अपर स्ट्रैंड दिया है।",
+       "en": "Now three new sequences; only the upper strand of each is given."
+      },
+      {
+       "hi": "Kaunsa aisa hi sequence hai?",
+       "dev": "कौनसा ऐसा ही सीक्वेंस है?",
+       "en": "Which one is another such sequence?"
+      }
+     ],
+     "board": [
+      {
+       "at": "ok:1.2",
+       "type": "row",
+       "label": "AAGCTT: partner strand, 5′→3′",
+       "text": "AAGCTT",
+       "tone": "alt"
+      }
+     ],
+     "ask": {
+      "kind": "tiles",
+      "device": "compute",
+      "xp": 10,
+      "prompt": "Which is another such sequence? Tap one of 3 (upper strand, 5′→3′).",
+      "options": [
+       {
+        "v": "mirror",
+        "t": "GATTAG",
+        "say": [
+         {
+          "hi": "Ye ek hi strand par backwards same hai; test dono strands par hota hai, phir socho.",
+          "dev": "ये एक ही स्ट्रैंड पर बैकवर्ड्स सेम है; टेस्ट दोनों स्ट्रैंड्स पर होता है, फिर सोचो।",
+          "en": "This reads the same backwards on one strand; the test is on both strands; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "AAGCTT",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi!",
+          "dev": "सही!",
+          "en": "Right!"
+         },
+         {
+          "hi": "Iska partner strand bhi five prime se bilkul yahi padhta hai.",
+          "dev": "इसका पार्टनर स्ट्रैंड भी, फ़ाइव प्राइम से बिल्कुल यही पढ़ता है।",
+          "en": "Its partner strand, read from its 5′ end, gives exactly the same."
+         }
+        ]
+       },
+       {
+        "v": "repeat",
+        "t": "GAAGAA",
+        "say": [
+         {
+          "hi": "Ye sirf repeat hai; partner strand banao, use five prime se padho, phir socho.",
+          "dev": "ये सिर्फ़ रिपीट है; पार्टनर स्ट्रैंड बनाओ, उसे फ़ाइव प्राइम से पढ़ो, फिर सोचो।",
+          "en": "This is only a repeat; build the partner strand and read it from its 5′ end; think again."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Partner strand banao, phir use uske five prime end se padho.",
+        "dev": "पार्टनर स्ट्रैंड बनाओ, फिर उसे उसके फ़ाइव प्राइम एंड से पढ़ो।",
+        "en": "Build the partner strand, then read it from its own 5′ end."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s03",
+     "title": "Name it, name the enzyme",
+     "say": [
+      {
+       "hi": "Ab question ki site: lower strand bhi apne five prime se yahi padhta hai.",
+       "dev": "अब क्वेश्चन की साइट: लोअर स्ट्रैंड भी, अपने फ़ाइव प्राइम से यही पढ़ता है।",
+       "en": "Now the question's site: the lower strand, from its own 5′ end, reads the same."
+      },
+      {
+       "hi": "Isliye ye palindromic sequence hai: dono strands par same orientation me same.",
+       "dev": "इसलिए ये पैलिंड्रोमिक सीक्वेंस है: दोनों स्ट्रैंड्स पर, सेम ओरिएंटेशन में, सेम।",
+       "en": "So this is a palindromic sequence: the same on both strands in the same orientation."
+      },
+      {
+       "hi": "Ek hi strand ko backwards padhna, MALAYALAM ki tarah, test nahi hai.",
+       "dev": "एक ही स्ट्रैंड को बैकवर्ड्स पढ़ना, मलयालम की तरह, टेस्ट नहीं है।",
+       "en": "Reading one strand backwards, like the word MALAYALAM, is not the test."
+      },
+      {
+       "hi": "Ise restriction endonuclease recognise karta hai; is site ka enzyme EcoRI hai.",
+       "dev": "इसे रेस्ट्रिक्शन एंडोन्यूक्लिएज़ रेकग्नाइज़ करता है; इस साइट का एंज़ाइम ईको आर वन है।",
+       "en": "A restriction endonuclease recognises it; the enzyme for this site is EcoRI."
+      }
+     ],
+     "board": [
+      {
+       "at": 0.2,
+       "type": "show",
+       "ids": [
+        "arrU",
+        "labU"
+       ]
+      },
+      {
+       "at": 0.45,
+       "type": "show",
+       "ids": [
+        "arrL",
+        "end5"
+       ]
+      },
+      {
+       "at": 0.5,
+       "type": "row",
+       "label": "Upper strand, 5′→3′",
+       "text": "GAATTC"
+      },
+      {
+       "at": 0.75,
+       "type": "row",
+       "label": "Lower strand, 5′→3′",
+       "text": "GAATTC",
+       "tone": "alt"
+      },
+      {
+       "at": 1.2,
+       "type": "point",
+       "n": "(a)",
+       "head": "Palindromic sequences",
+       "mark": "½",
+       "text": "The sequence of base pairs reads the same on the two strands when the orientation of reading is kept the same."
+      },
+      {
+       "at": 2.3,
+       "type": "write",
+       "text": "Trap: not one strand read backwards",
+       "color": "red"
+      },
+      {
+       "at": 3.2,
+       "type": "mark",
+       "target": "enz",
+       "style": "highlight"
+      },
+      {
+       "at": 3.35,
+       "type": "point",
+       "head": "Restriction endonuclease (EcoRI)",
+       "mark": "½",
+       "text": "It recognises this specific palindromic nucleotide sequence in the DNA."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "title": "(b) Where EcoRI cuts",
+   "part": "b",
+   "scenes": [
+    {
+     "id": "s04",
+     "title": "Riya or Aman?",
+     "say": [
+      {
+       "hi": "Part (b): EcoRI DNA ki length inspect karta hai, phir recognition sequence par bind hota hai.",
+       "dev": "पार्ट बी: ईको आर वन, डी एन ए की लेंथ इंस्पेक्ट करता है, फिर रेकग्निशन सीक्वेंस पर बाइंड होता है।",
+       "en": "Part (b): EcoRI inspects the length of the DNA, then binds to its recognition sequence."
+      },
+      {
+       "hi": "Phir ye dono strands ko cut karta hai.",
+       "dev": "फिर ये दोनों स्ट्रैंड्स को कट करता है।",
+       "en": "Then it cuts both strands."
+      },
+      {
+       "hi": "Do students, Riya aur Aman, ne cuts aise likhe: kiske cuts sahi hain?",
+       "dev": "दो स्टूडेंट्स, रिया और अमन, ने कट्स ऐसे लिखे: किसके कट्स सही हैं?",
+       "en": "Two students, Riya and Aman, wrote the cuts like this: whose cuts are right?"
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "fig",
+       "fig": "cut"
+      },
+      {
+       "at": 0.22,
+       "type": "show",
+       "ids": [
+        "scan"
+       ]
+      },
+      {
+       "at": 0.25,
+       "type": "status",
+       "text": "Inspecting the length of the DNA",
+       "tone": "blue"
+      },
+      {
+       "at": 0.62,
+       "type": "swap",
+       "hide": [
+        "scan"
+       ],
+       "show": [
+        "enz"
+       ]
+      },
+      {
+       "at": 0.66,
+       "type": "status",
+       "text": "EcoRI binds to its recognition sequence",
+       "tone": "blue"
+      },
+      {
+       "at": 2.05,
+       "type": "show",
+       "ids": [
+        "cutR"
+       ]
+      },
+      {
+       "at": 2.1,
+       "type": "show",
+       "ids": [
+        "cutA"
+       ]
+      },
+      {
+       "at": 2.15,
+       "type": "students",
+       "students": [
+        {
+         "name": "Riya",
+         "lines": [
+          "5′– G | AATTC –3′",
+          "3′– C | TTAAG –5′"
+         ]
+        },
+        {
+         "name": "Aman",
+         "lines": [
+          "5′– GAA | TTC –3′",
+          "3′– CTT | AAG –5′"
+         ]
+        }
+       ]
+      },
+      {
+       "at": "ok:1.1",
+       "type": "swap",
+       "hide": [
+        "cutR",
+        "cutA"
+       ],
+       "show": [
+        "cutU",
+        "cutL"
+       ]
+      },
+      {
+       "at": "ok:1.3",
+       "type": "status",
+       "text": "Each strand is cut between G and A",
+       "tone": "green"
+      },
+      {
+       "at": "ok:1.45",
+       "type": "write",
+       "text": "5′– G | AATTC –3′",
+       "color": "green"
+      },
+      {
+       "at": "ok:1.75",
+       "type": "write",
+       "text": "3′– CTTAA | G –5′",
+       "color": "green"
+      }
+     ],
+     "ask": {
+      "kind": "two",
+      "device": "compare-answers",
+      "prompt": "Whose cuts are EcoRI’s cuts? Tap Riya, Aman or Neither.",
+      "xp": 15,
+      "options": [
+       {
+        "v": "riya",
+        "t": "Riya",
+        "say": [
+         {
+          "hi": "Riya ka upper cut theek hai; lower cut ke dono taraf kaunse bases hain, phir socho.",
+          "dev": "रिया का अपर कट ठीक है; लोअर कट के दोनों तरफ़ कौनसे बेसेज़ हैं, फिर सोचो।",
+          "en": "Riya's upper cut is fine; which bases lie on the two sides of her lower cut; think again."
+         }
+        ]
+       },
+       {
+        "v": "aman",
+        "t": "Aman",
+        "say": [
+         {
+          "hi": "Aman ke cuts centre par hain; EcoRI centre se thoda door cut karta hai, phir socho.",
+          "dev": "अमन के कट्स सेंटर पर हैं; ईको आर वन, सेंटर से थोड़ा दूर कट करता है, फिर सोचो।",
+          "en": "Aman's cuts are at the centre; EcoRI cuts a little away from the centre; think again."
+         }
+        ]
+       },
+       {
+        "v": "ok",
+        "t": "Neither",
+        "ok": true,
+        "say": [
+         {
+          "hi": "Sahi pakda!",
+          "dev": "सही पकड़ा!",
+          "en": "Well caught!"
+         },
+         {
+          "hi": "EcoRI dono strands ko G aur A ke beech hi cut karta hai.",
+          "dev": "ईको आर वन, दोनों स्ट्रैंड्स को, जी और ए के बीच ही कट करता है।",
+          "en": "EcoRI cuts both strands only between G and A."
+         }
+        ]
+       }
+      ],
+      "hint": [
+       {
+        "hi": "Har cut ke dono taraf wale bases dekho, dono strands par.",
+        "dev": "हर कट के दोनों तरफ़ वाले बेसेज़ देखो, दोनों स्ट्रैंड्स पर।",
+        "en": "Look at the bases on the two sides of each cut, on both strands."
+       }
+      ]
+     }
+    },
+    {
+     "id": "s05",
+     "title": "Sticky ends, then the answer",
+     "say": [
+      {
+       "hi": "Rule: cut centre se thoda door, par dono strands par same two bases ke beech.",
+       "dev": "रूल: कट सेंटर से थोड़ा दूर, पर दोनों स्ट्रैंड्स पर, सेम टू बेसेज़ के बीच।",
+       "en": "The rule: the cut is a little away from the centre, but between the same two bases on both strands."
+      },
+      {
+       "hi": "Isiliye pieces separate hote hain to overhanging stretches bachte hain: yahi sticky ends hain.",
+       "dev": "इसीलिए पीसेज़ सेपरेट होते हैं, तो ओवरहैंगिंग स्ट्रेचेज़ बचते हैं: यही स्टिकी एंड्स हैं।",
+       "en": "That is why overhanging stretches are left when the pieces separate: these are the sticky ends."
+      },
+      {
+       "hi": "Part (b) ka first point: enzyme length inspect karke recognition sequence par bind karta hai.",
+       "dev": "पार्ट बी का फ़र्स्ट पॉइंट: एंज़ाइम लेंथ इंस्पेक्ट करके, रेकग्निशन सीक्वेंस पर बाइंड करता है।",
+       "en": "The first point of part (b): the enzyme inspects the length and binds to its recognition sequence."
+      },
+      {
+       "hi": "Second point: ye dono strands ke sugar-phosphate backbones cut karta hai, aur sticky ends chhodta hai.",
+       "dev": "सेकंड पॉइंट: ये दोनों स्ट्रैंड्स के शुगर फ़ॉस्फ़ेट बैकबोन्स कट करता है, और स्टिकी एंड्स छोड़ता है।",
+       "en": "The second point: it cuts the sugar-phosphate backbones of both strands and leaves sticky ends."
+      }
+     ],
+     "board": [
+      {
+       "at": 0,
+       "type": "heading",
+       "text": "Why sticky ends form"
+      },
+      {
+       "at": 0.3,
+       "type": "write",
+       "color": "blue",
+       "wrap": true,
+       "text": "Rule: cut a little away from the centre, between the same two bases on the opposite strands"
+      },
+      {
+       "at": 1.15,
+       "type": "swap",
+       "hide": [
+        "joined",
+        "enz",
+        "cutU",
+        "cutL"
+       ],
+       "show": [
+        "apart"
+       ]
+      },
+      {
+       "at": 1.45,
+       "type": "show",
+       "ids": [
+        "st1"
+       ]
+      },
+      {
+       "at": 1.55,
+       "type": "show",
+       "ids": [
+        "st2"
+       ]
+      },
+      {
+       "at": 1.7,
+       "type": "status",
+       "text": "Overhanging stretches: sticky ends",
+       "tone": "green"
+      },
+      {
+       "at": 2.3,
+       "type": "point",
+       "n": "(b)",
+       "head": "Recognition sequence",
+       "mark": "½",
+       "text": "The enzyme inspects the length of a DNA sequence and binds to its recognition sequence."
+      },
+      {
+       "at": 3.2,
+       "type": "point",
+       "head": "Sticky ends",
+       "mark": "½",
+       "text": "It cuts each of the two strands at specific points in their sugar-phosphate backbones and leaves sticky ends."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "remember": [
+  "Palindrome: same on both strands, 5′→3′",
+  "Cut between the same two bases: sticky ends"
+ ],
+ "words": [
+  [
+   "palindromic sequence",
+   "A sequence of base pairs that reads the same on the two strands when the orientation of reading is kept the same.",
+   "The six base pairs printed in the question."
+  ],
+  [
+   "restriction endonuclease",
+   "An enzyme that recognises a specific sequence and makes cuts at specific positions within the DNA.",
+   "EcoRI is the one for this site."
+  ],
+  [
+   "recognition sequence",
+   "The specific base sequence that a restriction enzyme recognises and binds to.",
+   "Part (b): the enzyme binds here before it cuts."
+  ],
+  [
+   "sticky ends",
+   "Overhanging single-stranded stretches left on each strand after the cut.",
+   "Part (b) ends with them."
+  ],
+  [
+   "sugar-phosphate backbone",
+   "The chain of sugars and phosphates that holds the bases of one strand together.",
+   "The enzyme cuts each strand here."
+  ]
+ ],
+ "end": {
+  "title": "Palindrome, EcoRI and sticky ends",
+  "card": "Next: DNA ligase joins the sticky ends.",
+  "card_at": 1.6,
+  "answer": true,
+  "say": [
+   {
+    "hi": "Palindrome dono strands par five prime se three prime check karo.",
+    "dev": "पैलिंड्रोम दोनों स्ट्रैंड्स पर, फ़ाइव प्राइम से थ्री प्राइम चेक करो।",
+    "en": "Check a palindrome on both strands, each read from its 5′ end to its 3′ end."
+   },
+   {
+    "hi": "Same two bases ke beech cut se sticky ends bante hain.",
+    "dev": "सेम टू बेसेज़ के बीच कट से स्टिकी एंड्स बनते हैं।",
+    "en": "A cut between the same two bases gives sticky ends."
+   }
+  ],
+  "remember_at": [
+   0.4,
+   1.25
+  ]
+ }
+}

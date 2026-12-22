@@ -1,28 +1,24 @@
 #!/usr/bin/env python3
-"""The pictures of the lesson, drawn part by part (visual-first.md). Simple shapes, no people's faces, no king.
+"""The figures of the lesson, drawn part by part. Plain boxes, lines of words and one real map: no people, no icons, no stamps
+(redrawn 21 December 2026: every shape carries words of the question or of the model answer, and nothing covers anything else).
 
-test     (section 1)  the rule (a scroll, gold) against real life (a walled city, teal); huts outside the wall for
-                      Xuan Zang's example; the test arrow; the two piles Matched (green) and Broke (crimson).
-                      Parts: scroll · town · huts · test · pm · pb.
-matches  (section 2)  four green tiles, one for each of points (I) to (IV). Parts: m1 · m2 · m3 · m4.
-gotra    (section 3)  father's gotra (orange) and husband's gotra (blue); the rule arrow; the queen's name;
-                      what the queens did; some queens of the same gotra; the rule about kings.
-                      Parts: fa · hu · rule · qn · prac · same · kings.  Picks: fa · hu.
-map      (section 4, pinned at point (V)) the subcontinent of "great regional diversity", made by pipeline/tools/map.py
-                      (real boundary data, never drawn by hand): three rivers and four pins named in the answer's own words,
-                      each at a place NCERT ties it to (see MAP_PINS). Parts: outline · riv_<river> · pin_<name> · lab_<name>.
-breaks   (section 4)  four crimson tiles for points (IX) to (XII). Parts: b1 · b2 · b3 · b3s (the (XI) verdict, after the ask) · b4.
-
-meet     (section 1)  the opening scene, drawn with the scene kit: Riya (left), the scroll, Aman (right), their bubbles.
-                      Parts: riya · scroll0 · bub_r · aman · bub_a.
+meet     (section 1)  the two views of the question as two cards, in the question's own words; under each, a free line
+                      for its strong word. Parts: v1 · v2 · x1 · x2.
+matches  (section 3)  a list: the four points where practice matched the rule, each with "✓ matched", and a free line at the
+                      bottom for the verdict on the second view. Parts: hd (on) · m1 · m2 · m3 · m4 · v2x (left of the bottom line) · v1q (right of it, at the turn).
+gotra    (section 4)  father's gotra (orange) and husband's gotra (blue), the queen's name, the rule arrow and the practice
+                      arrow (each its own line), and a free line for "same gotra". Parts: fa · hu · qn · rule · prac · same.
+map      (section 5)  made by pipeline/tools/map.py (real boundary data, never drawn by hand): three ruling groups of point (VIII),
+                      each a pin at a place NCERT ties it to (see MAP_PINS). Every pin can be tapped (the pick ask).
+                      Parts: outline · pin_<name> · lab_<name>.
+breaks   (section 6)  a list: the points where practice broke the rule; (VI) to (VIII) are there from the start (already written),
+                      (IX) and (X) appear as Sir says them. Parts: hd (on) · b6 · b7 · b8 (on) · b1 · b2.
 usage: python3 fig_board.py           write fig_<name>.svg for each
        python3 fig_board.py --write   also put them into lesson.json as figures.<name>
 Standard library only."""
 import os, re, sys, json, subprocess, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, '..', '..', '..', 'pipeline', 'tools'))
-import scene as K   # the shared scene kit: Riya, Aman, the rule book (visual-first.md 0b)
 W = 400
 
 
@@ -34,193 +30,75 @@ def txt(x, y, s, cls='lb sm', anchor='middle'):
     return f'<text class="{cls}" x="{x:g}" y="{y:g}" text-anchor="{anchor}">{s}</text>'
 
 
-def house(x, base, w, cls):
-    h = w * 0.8
-    return (f'<rect class="ln {cls}" x="{x:g}" y="{base - h:g}" width="{w:g}" height="{h:g}"/>'
-            f'<path class="ln {cls}" d="M{x - 4:g} {base - h:g}L{x + w / 2:g} {base - h - w * 0.55:g}L{x + w + 4:g} {base - h:g}Z"/>')
-
-
-def hut(x, base, w, cls):
-    return (f'<path class="ln {cls}" d="M{x:g} {base:g}V{base - w * 0.5:g}L{x + w / 2:g} {base - w:g}L{x + w:g} {base - w * 0.5:g}V{base:g}Z"/>')
-
-
-def scroll(x, y, w, h, cls='s7 f7'):
-    """A palm-leaf text: a rounded strip with two rolled ends and ruled lines."""
-    out = [f'<rect class="ln {cls}" x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" rx="6"/>',
-           f'<ellipse class="ln {cls}" cx="{x:g}" cy="{y + h / 2:g}" rx="6" ry="{h / 2:g}"/>',
-           f'<ellipse class="ln {cls}" cx="{x + w:g}" cy="{y + h / 2:g}" rx="6" ry="{h / 2:g}"/>']
-    for k in range(3):
-        yy = y + h * (k + 1) / 4
-        out.append(f'<path class="ln thin s7" d="M{x + 12:g} {yy:g}H{x + w - 12:g}"/>')
-    return ''.join(out)
-
-
-# ---------------------------------------------------------------- 1. the test
-def fig_test():
-    H = 236
-    p = [svg_open(H, 'The rule in the texts against real life, and two piles: matched and broke')]
-    # the rule: a scroll on the left
-    p.append('<g data-p="scroll">' + scroll(26, 26, 110, 52)
-             + txt(81, 104, 'The rule', 'lb t7') + txt(81, 124, 'Dharmashastras', 'lb sm t7') + '</g>')
-    # real life: a walled city on the right
-    town = [f'<rect class="ln s6 f6" x="236" y="18" width="104" height="72" rx="10"/>']
-    for x in (248, 280, 312):
-        town.append(house(x, 82, 18, 's6'))
-    p.append('<g data-p="town">' + ''.join(town) + txt(288, 112, 'Real life', 'lb t6') + '</g>')
-    # huts outside the wall (Xuan Zang's example)
-    p.append('<g data-p="huts">' + hut(352, 88, 22, 's6 f6') + hut(366, 60, 18, 's6 f6')
-             + txt(374, 128, 'outside', 'lb sm t6') + txt(374, 144, 'the city', 'lb sm t6') + '</g>')
-    # the test
-    p.append('<g data-p="test"><path class="ln dash" d="M146 52H222"/><path class="arrow" d="M230 52l-10 -6v12z"/>'
-             '<circle class="ln s5 f5" cx="184" cy="52" r="13"/>' + txt(184, 58, '?', 'lb t5')
-             + txt(184, 92, 'matched', 'lb sm t5') + txt(184, 108, 'or broke?', 'lb sm t5') + '</g>')
-    # the two piles
-    def pile(x, cls, tcls, name, mark):
-        return (f'<path class="ln {cls}" d="M{x:g} 168h150l-12 52h-126z"/>'
-                + txt(x + 75, 196, name, f'lb {tcls}') + txt(x + 75, 214, mark, f'lb sm {tcls}'))
-    p.append('<g data-p="pm">' + pile(30, 's3 f3', 't3', 'Matched', '✓ the rule held') + '</g>')
-    p.append('<g data-p="pb">' + pile(220, 's4 f4', 't4', 'Broke', '✗ the rule broke') + '</g>')
-    # s02, the analogy: the school rule book says "tie every day", a real student has no tie; swapped for the piles
-    p.append(K.book(52, 226, 46, colour=4, part='rulebook'))
-    p.append('<g data-p="rbl">' + txt(84, 190, 'rule book:', 'lb sm t4', 'start') + txt(84, 208, 'tie every day', 'lb sm t4', 'start') + '</g>')
-    p.append(K.student(232, 228, 84, 'boy', part='kid'))
-    p.append('<g data-p="kidl">' + txt(258, 196, 'real life:', 'lb sm t6', 'start') + txt(258, 214, 'no tie!', 'lb sm t4', 'start') + '</g>')
-    p.append('</svg>')
-    return ''.join(p), {'scroll', 'town', 'huts', 'test', 'pm', 'pb', 'rulebook', 'rbl', 'kid', 'kidl'}, set()
-
-
-# ---------------------------------------------------------------- 0. the opening scene (s01): Riya and Aman argue over the scroll
+# ---------------------------------------------------------------- 0. the opening (s01): the text and the two views, as the question words them
 def fig_meet():
-    H = 236
-    p = [svg_open(H, 'Riya and Aman argue over a palm-leaf text: exactly how people lived, or no connection')]
-    p.append(K.student(52, 228, 124, 'girl', pose='pointing', part='riya'))
-    p.append(K.student(348, 228, 124, 'boy', pose='happy', facing='left', mood='happy', part='aman'))
-    p.append('<g data-p="scroll0">' + scroll(145, 132, 110, 52) + txt(200, 210, 'Dharmashastras', 'lb sm t7') + '</g>')
-    p.append(K.speech(116, 42, 'exactly how\npeople lived!', tail=(62, 112), colour=8, part='bub_r'))
-    p.append(K.speech(290, 52, 'no connection!', tail=(340, 112), colour=1, part='bub_a'))
+    H = 150
+    p = [svg_open(H, 'Two views about the Dharmashastras: exactly how people lived, or no connection with real life')]
+    def card(part, x, cls, tcls, name, l1, l2):
+        return (f'<g data-p="{part}"><rect class="ln {cls}" x="{x:g}" y="8" width="184" height="92" rx="10"/>'
+                + txt(x + 92, 31, name, f'lb sm {tcls}') + txt(x + 92, 58, l1, 'lb') + txt(x + 92, 83, l2, 'lb') + '</g>')
+    p.append(card('v1', 10, 's8 f8', 't8', 'First view', '“exactly how', 'people lived”'))
+    p.append(card('v2', 206, 's1 f1', 't1', 'Second view', '“no connection', 'with real life”'))
+    p.append('<g data-p="x1">' + txt(102, 126, 'too strong: “exactly”', 'lb sm t4') + '</g>')
+    p.append('<g data-p="x2">' + txt(298, 126, 'too strong: “no connection”', 'lb sm t4') + '</g>')
     p.append('</svg>')
-    return ''.join(p), {'riya', 'aman', 'scroll0', 'bub_r', 'bub_a'}, set()
+    return ''.join(p), {'v1', 'v2', 'x1', 'x2'}, set()
 
 
-# ---------------------------------------------------------------- tiles for sections 2 and 4
-def tiles(H, label, names, frame, contents, later=(), who=None):
-    """later: tiles whose sign (the verdict line) is its own part '<name>s', shown only after the student answers.
-    who: (part, name, hair, top, text) a small bust of Riya or Aman in a strip under the tiles, with a crimson verdict."""
-    extra = set()
-    if who:
-        part, nm, hair, top, text = who; TH = H; H = H + 58
-    p = [svg_open(H, label)]
-    if who:
-        if part == 'aman_x':      # s04 picks who the matched pile answers: both students, tappable; the verdict comes after
-            p.append(K.group(K.bust(40, H - 8, 15, hair='short', top=1), K.label('Aman', 72, H - 30, colour=1, anchor='start'), part='who_a', pick='aman'))
-            p.append(K.group(K.bust(352, H - 8, 15, hair='pony', top=8), K.label('Riya', 314, H - 30, colour=8, anchor='end'), part='who_r', pick='riya'))
-            p.append(K.label(text, 122, H - 30, colour=4, anchor='start', part=part))
-            extra = {part, 'who_a', 'who_r'}
+# ---------------------------------------------------------------- lists for sections 3 and 6: one line of words for each point
+def rows(label, head, hcls, items, sign, scls, verdict=None, on=(), verdict2=None):
+    """A plain list: a heading, then one row for each point (its number, a few words of the point, and its sign at the right edge).
+    Nothing is drawn on top of anything: each row has its own line, and the verdict has its own line at the bottom, empty until it is shown.
+    on: rows that are there from the start (points already written in an earlier section)."""
+    H = 36 + 26 * len(items) + (36 if verdict else 6)
+    p = [svg_open(H, label), '<g data-p="hd" data-on>' + txt(16, 26, head, f'lb {hcls}', 'start') + '</g>']
+    for k, (part, text) in enumerate(items):
+        y = 54 + 26 * k
+        p.append(f'<g data-p="{part}"' + (' data-on' if part in on else '') + '>' + txt(16, y, text, 'lb', 'start') + txt(384, y, sign, f'lb {scls}', 'end') + '</g>')
+    parts = {'hd'} | {part for part, _ in items}
+    if verdict:
+        part, text = verdict
+        if verdict2:    # two verdicts share the bottom line: one at the left edge, one at the right edge, each in its own half
+            p.append(f'<g data-p="{part}">' + txt(16, H - 12, text, 'lb t4', 'start') + '</g>'); parts.add(part)
+            part2, text2 = verdict2
+            p.append(f'<g data-p="{part2}">' + txt(384, H - 12, text2, 'lb t1', 'end') + '</g>'); parts.add(part2)
         else:
-            p.append(K.group(K.bust(40, H - 8, 15, hair=hair, top=top, mood='surprised'),
-                             K.label(nm, 72, H - 30, colour=top, anchor='start'),
-                             K.label(text, 72 + len(nm) * 7.6 + 10, H - 30, colour=4, anchor='start'), part=part))
-            extra = {part}
-        H = TH
-    xs = [8, 106, 204, 302]
-    for k, (name, (num, icon, l1, l2, sign)) in enumerate(zip(names, contents)):
-        x = xs[k]
-        p.append(f'<g data-p="{name}"><rect class="ln {frame}" x="{x}" y="10" width="90" height="{H - 20}" rx="10"/>'
-                 + txt(x + 45, 32, num, 'lb sm') + icon(x + 45, 70)
-                 + txt(x + 45, 114, l1, 'lb sm') + txt(x + 45, 132, l2, 'lb sm')
-                 + ('</g>' + f'<g data-p="{name}s">' if name in later else '') + sign(x + 45, H - 22) + '</g>')
+            p.append(f'<g data-p="{part}">' + txt(W / 2, H - 12, text, 'lb t4') + '</g>'); parts.add(part)
     p.append('</svg>')
-    return ''.join(p), set(names) | {n + 's' for n in later} | extra, {'aman', 'riya'} if 'who_a' in extra else set()
-
-
-def tick(cx, y):
-    return txt(cx, y, '✓ matched', 'lb sm t3')
-
-
-def cross(cx, y):
-    return txt(cx, y, '✗ broke', 'lb sm t4')
-
-
-def i_scroll(cx, cy):
-    return scroll(cx - 26, cy - 14, 52, 28)
-
-
-def i_line(cx, cy):          # father to son: two circles and an arrow (patriliny)
-    return (f'<circle class="ln s1 f1" cx="{cx - 22}" cy="{cy - 8}" r="11"/><circle class="ln s1 f1" cx="{cx + 22}" cy="{cy + 10}" r="9"/>'
-            f'<path class="ln s1" d="M{cx - 10} {cy - 3}L{cx + 8} {cy + 5}"/><path class="arrow" d="M{cx + 13} {cy + 8}l-11 -1l5 -8z"/>')
-
-
-def i_coins(cx, cy):         # a stack of coins
-    return ''.join(f'<ellipse class="ln s7 f7" cx="{cx}" cy="{cy + 14 - 9 * k}" rx="20" ry="6"/>' for k in range(4))
-
-
-def i_wall(cx, cy):          # a wall with a hut outside it
-    return (f'<path class="ln s6" d="M{cx - 30} {cy - 22}V{cy + 18}"/><path class="ln thin s6" d="M{cx - 30} {cy - 22}h-6M{cx - 30} {cy - 8}h-6M{cx - 30} {cy + 6}h-6"/>'
-            + hut(cx - 12, cy + 18, 30, 's6 f6'))
-
-
-def i_scales(cx, cy):        # a merchant's balance
-    return (f'<path class="ln s7" d="M{cx} {cy - 22}V{cy + 18}M{cx - 26} {cy - 14}H{cx + 26}M{cx - 14} {cy + 18}H{cx + 14}"/>'
-            f'<path class="ln s7 f7" d="M{cx - 36} {cy + 2}h20l-10 -16z"/><path class="ln s7 f7" d="M{cx + 16} {cy + 2}h20l-10 -16z"/>')
-
-
-def i_spool(cx, cy):         # a spool of silk thread
-    return (f'<rect class="ln s5 f5" x="{cx - 14}" y="{cy - 16}" width="28" height="32" rx="4"/>'
-            f'<path class="ln s5" d="M{cx - 20} {cy - 18}H{cx + 20}M{cx - 20} {cy + 18}H{cx + 20}M{cx + 14} {cy}C{cx + 30} {cy + 4} {cx + 24} {cy + 20} {cx + 36} {cy + 22}"/>')
-
-
-def i_book(cx, cy):          # an open book: one epic
-    return (f'<path class="ln s8 f8" d="M{cx} {cy - 12}C{cx - 10} {cy - 20} {cx - 26} {cy - 20} {cx - 32} {cy - 14}V{cy + 16}C{cx - 26} {cy + 10} {cx - 10} {cy + 10} {cx} {cy + 18}Z"/>'
-            f'<path class="ln s8 f8" d="M{cx} {cy - 12}C{cx + 10} {cy - 20} {cx + 26} {cy - 20} {cx + 32} {cy - 14}V{cy + 16}C{cx + 26} {cy + 10} {cx + 10} {cy + 10} {cx} {cy + 18}Z"/>')
-
-
-def i_ask(cx, cy):           # a speech bubble with a question mark
-    return (f'<path class="ln s1 f1" d="M{cx - 30} {cy - 20}h60v32h-34l-12 12v-12h-14z"/>' + txt(cx, cy + 4, '?', 'lb t1'))
+    return ''.join(p), parts, set()
 
 
 def fig_matches():
-    return tiles(170, 'Four pieces of evidence where practice matched the rule', ['m1', 'm2', 'm3', 'm4'], 's3', [
-        ('(I)', i_scroll, 'norms seen as', 'authoritative', tick),
-        ('(II)', i_line, 'patriliny', 'claimed', tick),
-        ('(III)', i_coins, 'kings, priests', 'rich: partly', tick),
-        ('(IV)', i_wall, 'chandalas', 'outside', tick)], who=('aman_x', 'Aman:', 'short', 1, '“no connection” ✗'))
+    return rows('Four pieces of evidence where practice matched the rule', 'Practice matched the rule', 't3', [
+        ('m1', '(I) norms seen as authoritative'), ('m2', '(II) dynasties claimed patriliny'),
+        ('m3', '(III) kings, priests rich (partly)'), ('m4', '(IV) chandalas outside: Xuan Zang')], '✓', 't3',
+        verdict=('v2x', 'Second view ✗'), verdict2=('v1q', '(V) First view also ✗: why?'))
 
 
 def fig_breaks():
-    return tiles(170, 'Four pieces of evidence where practice broke or questioned the rule', ['b1', 'b2', 'b3', 'b4'], 's4', [
-        ('(IX)', i_scales, 'Brahmana', 'merchant', cross),
-        ('(X)', i_spool, 'weavers took', 'other work', cross),
-        ('(XI)', i_book, 'one epic,', 'one marriage', lambda cx, y: txt(cx, y, '? suggests', 'lb sm t8')),
-        ('(XII)', i_ask, 'a chandala', 'questions', lambda cx, y: txt(cx, y, 'challenged', 'lb sm t1'))], later=('b3',),
-        who=('riya_x', 'Riya:', 'pony', 8, '“exactly” ✗'))
+    return rows('Five pieces of evidence where practice broke the rule', 'Practice broke the rule', 't4', [
+        ('b6', '(VI) queens: father’s gotra'), ('b7', '(VII) queens of the same gotra'), ('b8', '(VIII) Brahmana, mlechchha kings'),
+        ('b1', '(IX) a Brahmana merchant'), ('b2', '(X) weavers took other work')], '✗', 't4', on=('b6', 'b7', 'b8'))
 
 
-# ---------------------------------------------------------------- 3. gotra and kings
+# ---------------------------------------------------------------- 4. gotra: the rule and the practice, each with its own arrow
 def fig_gotra():
-    H = 240
-    p = [svg_open(H, "Father's gotra and husband's gotra, the queen's name, and the rule about kings")]
-    p.append('<g data-p="fa" data-pick="fa"><circle class="ln s2 f2" cx="80" cy="66" r="57"/>'
-             + txt(80, 60, "Father's", 'lb t2') + txt(80, 84, 'gotra', 'lb t2')
-             + '<rect x="20" y="6" width="120" height="120" fill="transparent"/></g>')
-    p.append('<g data-p="hu" data-pick="hu"><circle class="ln s1 f1" cx="320" cy="66" r="57"/>'
-             + txt(320, 60, "Husband's", 'lb t1') + txt(320, 84, 'gotra', 'lb t1')
-             + '<rect x="260" y="6" width="120" height="120" fill="transparent"/></g>')
-    p.append('<g data-p="qn"><rect class="ln" x="138" y="118" width="124" height="40" rx="8" fill="#fff"/>'
-             + txt(200, 144, "Queen's name", 'lb') + '</g>')
-    p.append('<g data-p="rule"><path class="ln dash s1" d="M282 112L268 120"/><path class="arrow" d="M262 124l4 -11l7 8z"/>'
-             + txt(300, 144, 'rule', 'lb sm t1', 'start') + '</g>')
-    p.append('<g data-p="prac"><path class="ln s2 bold" d="M118 112L132 120"/><path class="arrow" d="M138 124l-4 -11l-7 8z"/>'
-             + txt(100, 144, 'practice', 'lb sm t2', 'end') + '<rect class="ln s2 f2" x="138" y="118" width="124" height="40" rx="8"/>'
-             + txt(200, 144, "Queen's name", 'lb t2') + '</g>')
-    p.append('<g data-p="same"><circle class="ln s2 f2" cx="306" cy="206" r="11"/><circle class="ln s2 f2" cx="340" cy="206" r="11"/>'
-             '<path class="ln s2" d="M317 206H329"/>' + txt(323, 186, 'same gotra', 'lb sm t2')
-             + txt(323, 231, '✗ exogamy', 'lb sm t4') + '</g>')
-    p.append('<g data-p="kings"><rect class="ln s5 f5" x="12" y="172" width="236" height="60" rx="8"/>'
-             + txt(22, 191, 'Kings: only Kshatriyas?', 'lb sm t5', 'start')
-             + txt(22, 209, '✗ Shungas, Kanvas: Brahmanas', 'lb sm t4', 'start')
-             + txt(22, 226, '✗ Shakas: mlechchhas', 'lb sm t4', 'start') + '</g>')
+    """Three gotras a queen's name could come from, each a box that can be tapped (120 x 70 units: about 88 x 51 px on a 360 px phone).
+    All three are navy, so the colour does not give the answer; the practice arrow appears only after the answer."""
+    H = 206
+    p = [svg_open(H, "Father's, mother's and husband's gotra, and from which of them the queen's name was derived")]
+    def box(part, v, x, word):
+        return (f'<g data-p="{part}" data-pick="{v}"><rect class="ln" x="{x}" y="12" width="120" height="70" rx="8" fill="#fff"/>'
+                + txt(x + 60, 43, word, 'lb') + txt(x + 60, 66, 'gotra', 'lb') + '</g>')
+    p.append(box('fa', 'fa', 12, 'Father’s') + box('mo', 'mo', 140, 'Mother’s') + box('hu', 'hu', 268, 'Husband’s'))
+    p.append('<g data-p="qn"><rect class="ln" x="120" y="126" width="160" height="40" rx="8" fill="#fff"/>' + txt(200, 152, 'Queen’s name', 'lb') + '</g>')
+    p.append('<g data-p="rule"><path class="ln dash s1" d="M328 88L286 124"/><path class="ln s1" d="M296 124l-12 2l3 -11"/>'
+             + txt(322, 116, 'rule', 'lb t1', 'start') + '</g>')
+    p.append('<g data-p="prac"><path class="ln s2 bold" d="M72 88L114 124"/><path class="ln s2 bold" d="M104 124l12 2l-3 -11"/>'
+             + txt(78, 116, 'practice', 'lb t2', 'end') + '</g>')
+    p.append('<g data-p="same">' + txt(200, 192, 'Some queens: same gotra ✗ exogamy', 'lb t4') + '</g>')
     p.append('</svg>')
-    return ''.join(p), {'fa', 'hu', 'qn', 'rule', 'prac', 'same', 'kings'}, {'fa', 'hu'}
+    return ''.join(p), {'fa', 'mo', 'hu', 'qn', 'rule', 'prac', 'same'}, {'fa', 'mo', 'hu'}
 
 
 # ---------------------------------------------------------------- the turn (V): one subcontinent, far-apart regions (a real map)
@@ -232,12 +110,12 @@ ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 #   Satavahanas      Paithan (Pratishthana) on the Godavari: "parts of western India and the Deccan" (NCERT Theme 3)
 # Latitude and longitude: the towns' gazetteer figures (GeoNames / Wikipedia infobox: Patna 25.59 N 85.14 E, Junagadh 21.52 N 70.46 E,
 # Mandsaur 24.08 N 75.07 E, Paithan 19.48 N 75.38 E). Cross-check on the drawn map: Patna falls on the Ganga and Paithan on the Godavari.
-MAP_PINS = 'Shungas, Kanvas:25.61,85.14:5;Shakas:21.52,70.47:5;Mandasor:24.07,75.07:6;Satavahanas:19.48,75.38:2'
-MAP_ARGS = ['--bbox', '66,13.5,91,32', '--focus', 'India', '--pins', MAP_PINS, '--labels', '--rivers', 'Ganga,Narmada,Godavari',
-            '--max-height', '240', '--text', '20', '--pick', 'none']      # names at 20 units: readable on a 360-wide phone
-MAP_PARTS = {'outline', 'riv_ganga', 'riv_narmada', 'riv_godavari', 'lab_riv_ganga', 'lab_riv_narmada', 'lab_riv_godavari',
-             'pin_shungas_kanvas', 'lab_shungas_kanvas', 'pin_shakas', 'lab_shakas', 'pin_mandasor', 'lab_mandasor',
-             'pin_satavahanas', 'lab_satavahanas'}
+MAP_PINS = 'Shungas, Kanvas:25.61,85.14:5;Shakas:21.52,70.47:1;Satavahanas:19.48,75.38:2'
+MAP_ARGS = ['--bbox', '67.5,15,88.5,28.5', '--focus', 'India', '--pins', MAP_PINS, '--labels',
+            '--side', 'Shungas, Kanvas:left;Satavahanas:below',      # names clear of the Ganga and of the coast
+            '--max-height', '240', '--text', '20']      # names at 20 units: readable on a 360-wide phone; every pin can be tapped (the pick ask of point (VIII))
+MAP_PARTS = {'outline', 'pin_shungas_kanvas', 'lab_shungas_kanvas', 'pin_shakas', 'lab_shakas', 'pin_satavahanas', 'lab_satavahanas'}
+MAP_PICKS = {'shungas_kanvas', 'shakas', 'satavahanas'}
 
 
 def fig_map():
@@ -249,18 +127,33 @@ def fig_map():
         if r.returncode != 0:
             sys.exit('map.py failed:\n' + r.stdout + r.stderr)
         log = r.stdout + r.stderr
-        for name in ('shungas_kanvas', 'shakas', 'mandasor', 'satavahanas'):      # every pin must have fallen inside India
+        for name in ('shungas_kanvas', 'shakas', 'satavahanas'):      # every pin must have fallen inside India
             assert re.search(rf'pin_{name}\s.*in India', log), (name, log)
-        return open(out, encoding='utf-8').read().strip(), MAP_PARTS, set()
+        svg = open(out, encoding='utf-8').read().strip()
+        # During the pick ask the player draws a ring 48 px wide round every pin. On a 360 px phone that is about 37 units
+        # each way, so each name is moved clear of its own ring (and of the other rings, the coast and the frame):
+        # at least 40 units from its pin, on the side that has room.
+        pins = {m.group(1): (float(m.group(2)), float(m.group(3)))
+                for m in re.finditer(r'<g data-p="pin_(\w+)" data-pick="\w+"><circle cx="([\d.]+)" cy="([\d.]+)"', svg)}
+        assert set(pins) == {'shungas_kanvas', 'shakas', 'satavahanas'}, pins
+        place = {'shungas_kanvas': lambda x, y: (x - 40, y + 6, 'end'),       # left of the pin, over the Ganga plain
+                 'shakas': lambda x, y: (x - 12, y + 56, 'middle'),            # below, in the Arabian Sea, clear of the coast
+                 'satavahanas': lambda x, y: (x + 14, y + 56, 'middle')}            # below, in the Deccan
+        for name, f in place.items():
+            x, y, anchor = f(*pins[name])
+            svg, n = re.subn(rf'(<g data-p="lab_{name}"><text class="[^"]*") x="[\d.]+" y="[\d.]+" style="',
+                             rf'\1 x="{x:.1f}" y="{y:.1f}" style="text-anchor:{anchor};', svg)
+            assert n == 1, name
+        return svg, MAP_PARTS, MAP_PICKS
 
 
-FIGS = {'meet': fig_meet, 'test': fig_test, 'matches': fig_matches, 'gotra': fig_gotra, 'breaks': fig_breaks, 'map': fig_map}
+FIGS = {'meet': fig_meet, 'matches': fig_matches, 'gotra': fig_gotra, 'breaks': fig_breaks, 'map': fig_map}
 
 
 def check(name, svg, parts, picks):
     assert 'script' not in svg.lower() and 'foreignobject' not in svg.lower()
     h = float(re.search(r'viewBox="0 0 400 ([\d.]+)"', svg).group(1))
-    assert 150 <= h <= 240, (name, h)
+    assert 100 <= h <= 240, (name, h)
     for x, y in re.findall(r'<text[^>]* x="([\d.]+)" y="([\d.]+)"', svg):
         assert 8 <= float(x) <= W - 8 and 8 <= float(y) <= h - 8, (name, x, y)
     assert not re.search('[ऀ-ॿ]', svg), name
@@ -277,7 +170,7 @@ if __name__ == '__main__':
     if '--write' in sys.argv:
         path = os.path.join(HERE, 'lesson.json'); L = json.load(open(path))
         L.setdefault('figures', {}).update(out)
-        L['figures'].pop('reach', None)      # the drawing the map replaced
+        for old in ('reach', 'test'): L['figures'].pop(old, None)      # drawings that are no longer used
         open(path, 'w').write(json.dumps(L, ensure_ascii=False, indent=1) + '\n')
         print('figures', ', '.join(out), 'written into lesson.json')
     print('ok', {k: len(v) for k, v in out.items()})

@@ -1,38 +1,45 @@
 {
  "lesson": "c12-geo-primary-activities-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 5.0,
+  "row": 5,
+  "max_s": 240,
+  "voice_s": 105,
+  "voice_est_s": 98,
+  "recorded": 26,
+  "clips": 26,
+  "asks": 4,
+  "asks_allowed": [
+   4,
+   4
+  ],
+  "first_ask_s": 16,
+  "longest_talk_s": 32,
+  "choose_one": 2,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [],
  "asks": [
   [
    "s02",
-   "examine"
-  ],
-  [
-   "s03",
    "mcq"
   ],
   [
    "s04",
-   "mcq"
+   "tiles"
+  ],
+  [
+   "s05",
+   "two"
   ],
   [
    "s06",
-   "sort"
-  ],
-  [
-   "s07",
-   "cell"
-  ],
-  [
-   "s08",
-   "mcq"
-  ],
-  [
-   "s09",
-   "tiles"
+   "pick"
   ]
  ],
- "pattern": "T A:examine A:mcq A:mcq T T A:sort A:cell A:mcq T A:tiles",
- "speech_minutes": 8.4,
- "clips": 40
+ "pattern": "T A:mcq T A:tiles A:two A:pick T",
+ "speech_minutes": 3.2,
+ "clips": 26
 }

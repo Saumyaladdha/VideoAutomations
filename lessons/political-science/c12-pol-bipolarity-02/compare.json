@@ -5,7 +5,7 @@
   "c12-pol-bipolarity-01",
   "c12-pol-bipolarity-03"
  ],
- "pattern": "T T A:two T A:mcq A:tiles A:lightning",
+ "pattern": "T A:mcq T A:examine T",
  "errors": [],
  "warnings": []
 }

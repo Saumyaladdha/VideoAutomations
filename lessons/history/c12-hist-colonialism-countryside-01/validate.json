@@ -1,34 +1,35 @@
 {
  "lesson": "c12-hist-colonialism-countryside-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 4.0,
+  "row": 4,
+  "max_s": 210,
+  "voice_s": 67,
+  "voice_est_s": 62,
+  "recorded": 15,
+  "clips": 15,
+  "asks": 1,
+  "asks_allowed": [
+   3,
+   4
+  ],
+  "first_ask_s": 20,
+  "longest_talk_s": 47,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "rules 2: lesson: C6 1 asks for 4 marks; the table allows 3 or 4 (R6): s01b mcq. Fewer is allowed only when any further ask would fail the outsider test (R7)"
+ ],
  "asks": [
   [
    "s01b",
-   "pick"
-  ],
-  [
-   "s02",
-   "mcq"
-  ],
-  [
-   "s03",
-   "catch"
-  ],
-  [
-   "s04",
-   "mcq"
-  ],
-  [
-   "s05",
-   "examine"
-  ],
-  [
-   "s06",
    "mcq"
   ]
  ],
- "pattern": "T A:pick A:mcq A:catch A:mcq A:examine T A:mcq",
- "speech_minutes": 7.0,
- "clips": 40
+ "pattern": "T A:mcq T T T T T",
+ "speech_minutes": 1.4,
+ "clips": 15
 }

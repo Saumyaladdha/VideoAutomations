@@ -191,3 +191,37 @@ About 5.5 minutes of voice; with four asks (one a six-card sort), about 6.5 minu
 - **[player] A one-cell `reveal` for stacked compare tables** (e.g. `"cells": [[4,1]]`) would let the known side of a row be written before the ask about the other side. Used instead: the nomadic Main areas list is said in the right-answer reply as the whole row is revealed (`ok:1.0`).
 - **[player] Row ticks of a `stack` compare table** gather in one strip at the table's foot instead of beside each basis band.
 - **[guide] `subjects/geography/guide.md` §3** still says "A stacked layout for long cells is not built yet"; `schema.md` now documents `"stack": true`.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers' review (`pipeline/rules/teacher-review.md`) sets 5 marks = at most 240 s of voice and 4 asks, the first within 20 s.
+
+- **Before:** 319 s of recorded voice, 7 asks (examine, mcq, mcq, sort, cell, mcq, tiles), the first after 43 s, one talk of 75 s.
+- **Now:** about 100 s by the word count, 4 asks (mcq, tiles, two, pick), the first at about 17 s, no talk over 35 s.
+- **Cut:** Rohan's three-line copy to examine; the two separate naming asks (now one); the sort of phrases ("scientific basis",
+  "by tradition": the side is plain from the words); the cell ask; the list mcq for row 5; the tiles on Riya's repeated basis
+  (the repeated basis could be spotted from the wording alone). Rows 1 and 2 are written by Sir, with their marks.
+- **Every ask needs the chapter (the outsider test):**
+  1. mcq, the two names: transhumance is the seasonal movement, not the type; factory farming and dairy farming are the chapter's other cattle types.
+  2. tiles, row 3, asked cold (ask review 1): ranching is *capital* intensive, not land (a ranch is huge) and not labour (the mix-up with
+     intensive subsistence farming). "Fences, packing, export" is said and written only after the answer, as the reason.
+  3. two, row 4: Rohan writes "sheep against cattle" (what the cases say), Meera "a wide variety against only one type" (what the chapter says).
+  4. pick on the map, row 5: Sir names the first two regions of nomadic herding; the student taps the third among A, B, C
+     (South-west Africa; Argentina and Australia are the ranching countries students mix it with).
+- **Figures:** `fig_cases` was redrawn without clip-art (no tent, stick figure, sheep, cows, ship): two rows of boxes and arrows in the
+  question's own words, showing what moves in each case; the two names have their own free space at the right of each heading.
+  `fig_areas` (map.py): three lettered pins for the ask; the frame now starts at 130 W so that "Central China" fits to the right of its pin
+  (on the whole-world frame that name lay across India); "Argentina" no longer touches the ring around Uruguay. India keeps its official boundary.
+- **Taps:** each card says what to tap ("Tap one pair", "Tap the word", "Tap a name", "Tap A, B or C on the map").
+- The ending is a what-if for the student to think over (Peter selling milk: dairy farming), not a recap of the whole table.
+
+### After the final check (21 Dec 2026)
+
+Applied the four fixes of `review/final-check.md`; no ask was changed.
+
+1. End lines short enough to fit: "Name the type: transhumance is only a movement", "Animals row: wide variety against one type".
+2. Both tables carry the case in the column heads: "Nomadic herding (Case 1)", "Commercial livestock rearing (Case 2)", so the model answer on the end card says which case is which.
+3. s06: the line under the map reads "Named pins: areas of nomadic herding"; pins B and C leave the map half a second after the right answer (not in s07).
+4. s05: the two students' rows are on the board from the first word, so Meera's row is complete when the ask opens.
+
+Polish: the last map no longer shows the two red specks (the frame starts at 129° W, and `fig_areas.sh` drops the two pieces of the USA shading that lie west of the date line, the western Aleutians). The s04 "labour" nudge now ends "Peter ke farm par kya-kya laga hai, phir socho." (one clip, `s04_w0`, recorded again).

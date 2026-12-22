@@ -221,6 +221,9 @@ SYM_TOP, SYM_BOT = add(TOP, UP, SYM_GAP), add(BOT, DOWN, SYM_GAP)
 ELEM = math.radians(20)                                     # the thick element covers ±20° of the loop
 YD = O[1] + 38.0                                            # the x dimension line
 MID_DB, MID_DBP, MID_DBX = add(PT, U_DB, LDB / 2), add(PT, UP, (PT[1] - DBP_TIP[1]) / 2), add(PT, RIGHT, (DBX_TIP[0] - PT[0]) / 2)
+# the two cancel crosses, 65 % of the way from P to the tips of dB⊥ and dB′⊥: half-way put the lower one on the x dimension line (final check fix 2)
+CROSS_FR = 0.65
+CROSS_UP, CROSS_DN = add(PT, UP, (PT[1] - DBP_TIP[1]) * CROSS_FR), add(PT, DOWN, (DB2P_TIP[1] - PT[1]) * CROSS_FR)
 
 # labels: (class, x, y of the baseline, anchor, colour, text). Widths in LBW are the browser's (figcheck/check.js prints them).
 LB = {
@@ -245,7 +248,7 @@ LB = {
 }
 def _set(k, x, y): c = LB[k]; LB[k] = (c[0], x, y) + c[3:]
 _n = (-U_R[1], U_R[0]); _n = _n if _n[1] < 0 else (-_n[0], -_n[1])            # normal of r, pointing up
-_m = add(add(TOP, U_R, 0.47 * 2 * R), _n, 10.5); _set('r', _m[0], _m[1] + 1.0)
+_m = add(add(TOP, U_R, 0.25 * 2 * R), _n, 10.5); _set('r', _m[0], _m[1] + 1.0)      # nearer the loop, clear of the tap box of dB⊥
 TH_R, TH2_R = 22.0, 28.0
 _c = add(PT, dirv(-30), TH_R + 12.5); _set('th', _c[0], _c[1] + 5.5)          # θ: on the bisector of the angle, beyond the arc
 _c = add(TOP, dirv(46), TH2_R + 18.5); _set('th2', _c[0], _c[1] + 5.5)        # second θ: inside its angle, clear of the far half of the loop
@@ -257,11 +260,13 @@ def box(k, asc=None, desc=None):
     x0 = x if anchor == 'start' else (x - w if anchor == 'end' else x - w / 2); return (x0, y - asc, x0 + w, y + desc)
 def lab(k): c = LB[k]; return text(c[0], c[1], c[2], c[5], c[3], c[4])
 
-# tap areas of the pick ask: the outer half of each arrow + its label
+# tap areas of the pick ask (rules version 2, R4): three separate boxes, each 74 × 72 (at least 48 px on a 360 px phone, where the
+# figure is drawn at about 0.675 px a unit), each holding the head and the label of its arrow. The box alone is the tap target:
+# the shaft from P stays outside it, so the player's marker is the box and not a ring on top of a label.
 PICK = {
-    'db':  (MID_DB[0] - 8.0,  DB_TIP[1] - 12.0, box('dB')[2] + 6.0,  MID_DB[1] + 3.0),
-    'dbp': (box('dBp')[0] - 6.0, DBP_TIP[1] - 12.0, PT[0] + 11.0,    MID_DBP[1] + 3.0),
-    'dbx': (MID_DBX[0] - 8.0, PT[1] - 11.0,     max(DBX_TIP[0] + 12.0, box('dBx')[2] + 6.0), box('dBx')[3] + 5.0),
+    'db':  (226.0, 9.0, 300.0, 81.0),
+    'dbp': (134.0, 9.0, 208.0, 81.0),
+    'dbx': (226.0, 101.0, 300.0, 173.0),
 }
 
 def build():
@@ -292,13 +297,13 @@ def build():
     p.append(f'<g data-p="r"{NP}><path class="ln s2" d="M{P_(TOP)}L{P_(PT)}"/>{lab("r")}</g>')
     p.append(f'<path data-p="ra_O" class="ln thin"{NP} d="{right_angle(O, UP, RIGHT)}"/>')
     # dB and its two components: each is a tap target
-    p.append(f'<g data-p="dB" data-pick="db"><path class="ln s6" style="stroke-width:3.2" d="M{P_(PT)}L{P_(shaft_end(DB_TIP, U_DB))}"/>{head(DB_TIP, U_DB, cls='t6')}{lab("dB")}{rect(PICK["db"])}</g>')
+    p.append(f'<g data-p="dB"><path class="ln s6" style="stroke-width:3.2"{NP} d="M{P_(PT)}L{P_(shaft_end(DB_TIP, U_DB))}"/><g data-pick="db">{head(DB_TIP, U_DB, cls='t6')}{lab("dB")}{rect(PICK["db"])}</g></g>')
     p.append(f'<path data-p="ra_P" class="ln thin"{NP} d="{right_angle(PT, (-U_R[0], -U_R[1]), U_DB, 10.0)}"/>')
-    p.append(f'<g data-p="dBx" data-pick="dbx"><path class="ln s5" style="stroke-width:3" d="M{P_(PT)}L{P_(shaft_end(DBX_TIP, RIGHT, 10.0))}"/>'
-             f'{head(DBX_TIP, RIGHT, 10.0, 4.4, cls='t5')}{lab("dBx")}{rect(PICK["dbx"])}</g>')
+    p.append(f'<g data-p="dBx"><path class="ln s5" style="stroke-width:2.4;stroke-dasharray:6 4.5"{NP} d="M{P_(PT)}L{P_(shaft_end(DBX_TIP, RIGHT, 10.0))}"/>'
+             f'<g data-pick="dbx">{head(DBX_TIP, RIGHT, 10.0, 4.4, cls='t5')}{lab("dBx")}{rect(PICK["dbx"])}</g></g>')
     dash = 'stroke-width:2.4;stroke-dasharray:6 4.5'
-    p.append(f'<g data-p="dBp" data-pick="dbp"><path class="ln s5" style="{dash}" d="M{P_(PT)}L{P_(shaft_end(DBP_TIP, UP, 10.0))}"/>'
-             f'{head(DBP_TIP, UP, 10.0, 4.4, cls='t5')}{lab("dBp")}{rect(PICK["dbp"])}</g>')
+    p.append(f'<g data-p="dBp"><path class="ln s5" style="{dash}"{NP} d="M{P_(PT)}L{P_(shaft_end(DBP_TIP, UP, 10.0))}"/>'
+             f'<g data-pick="dbp">{head(DBP_TIP, UP, 10.0, 4.4, cls='t5')}{lab("dBp")}{rect(PICK["dbp"])}</g></g>')
     p.append(f'<path data-p="proj" class="ln thin" style="stroke-dasharray:2 4;stroke-opacity:.65"{NP} d="M{P_(DBP_TIP)}L{P_(DB_TIP)}L{P_(DBX_TIP)}"/>')
     p.append(f'<g data-p="th"{NP}><path class="ln thin" d="{arc_path(PT, TH_R, 0, ang(U_DB))}"/>{lab("th")}</g>')
     p.append(f'<g data-p="dl2"{NP}>{sleeve(math.pi - ELEM, math.pi + ELEM)}{sym(SYM_BOT)}'
@@ -309,7 +314,7 @@ def build():
     c = LB['dBp']
     p.append(f'<g data-p="cancel"{NP}><path class="ray dash" d="M{P_(PT)}L{P_(shaft_end(DBP_TIP, UP, 10.0))}"/>{head(DBP_TIP, UP, 10.0, 4.4)}'
              f'<path class="ray dash" d="M{P_(PT)}L{P_(shaft_end(DB2P_TIP, DOWN, 10.0))}"/>{head(DB2P_TIP, DOWN, 10.0, 4.4)}'
-             f'<path class="ray" style="stroke-width:2.8" d="{cross_mark(MID_DBP)}{cross_mark((PT[0], 2 * PT[1] - MID_DBP[1]))}"/>'
+             f'<path class="ray" style="stroke-width:2.8" d="{cross_mark(CROSS_UP)}{cross_mark(CROSS_DN)}"/>'
              f'{text(c[0], c[1], c[2], c[5], c[3], RED)}</g>')
     # the green arrow lies on dB_x: a board-coloured strip first covers the blue arrowhead under it, so no blue edge shows beside the green
     p.append(f'<g data-p="sum"{NP}><path style="fill:none;stroke:{BOARD};stroke-width:10.5" d="M{f1(DBX_TIP[0] - 11.5)} {f1(PT[1])}H{f1(DBX_TIP[0] + 1.5)}"/>'
@@ -408,6 +413,11 @@ def check(svg):
           f'cos(dB, r) = {cosang(v_db, v_r):+.5f}, cos θ = {v_db[0] / math.hypot(*v_db):.4f}')
     print('tap areas: ' + ' · '.join(f'{k} {PICK[k][2] - PICK[k][0]:.0f}×{PICK[k][3] - PICK[k][1]:.0f} centre ({ctr[k][0]:.0f}, {ctr[k][1]:.0f})' for k in ks)
           + ' · centre distances ' + ', '.join(f'{ks[i]}–{ks[j]} {math.dist(ctr[ks[i]], ctr[ks[j]]):.0f}' for i in range(3) for j in range(i + 1, 3)))
+    # the cancel crosses: symmetric about the axis, the lower one clear of the x dimension line (its ticks reach YD + 5) by 6 px or more
+    ok(abs((CROSS_UP[1] + CROSS_DN[1]) / 2 - PT[1]) < 1e-9 and CROSS_UP[0] == CROSS_DN[0] == PT[0], 'the cancel crosses are not symmetric about the axis')
+    ok(CROSS_DN[1] - 5.5 - (YD + 5) >= 6, f'the lower cancel cross is {CROSS_DN[1] - 5.5 - (YD + 5):.1f} px from the x dimension line')
+    ok(CROSS_DN[1] + 5.5 <= DB2P_TIP[1] - 10 - 2 and CROSS_UP[1] - 5.5 >= DBP_TIP[1] + 10 + 2, 'a cancel cross touches an arrowhead')
+    print(f'cancel crosses at y = {CROSS_UP[1]:.1f} and {CROSS_DN[1]:.1f}; the lower one is {CROSS_DN[1] - 5.5 - (YD + 5):.1f} px clear of the x dimension line')
     print('all checks on the written SVG passed')
 
 if __name__ == '__main__':

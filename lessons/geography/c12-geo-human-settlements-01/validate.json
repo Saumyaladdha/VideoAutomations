@@ -1,30 +1,37 @@
 {
  "lesson": "c12-geo-human-settlements-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 3.0,
+  "row": 3,
+  "max_s": 150,
+  "voice_s": 76,
+  "voice_est_s": 66,
+  "recorded": 18,
+  "clips": 18,
+  "asks": 2,
+  "asks_allowed": [
+   2,
+   3
+  ],
+  "first_ask_s": 11,
+  "longest_talk_s": 40,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [],
  "asks": [
   [
    "s02",
-   "lightning"
-  ],
-  [
-   "s03",
-   "pick"
-  ],
-  [
-   "s04",
    "tiles"
   ],
   [
-   "s05",
-   "catch"
-  ],
-  [
-   "s07",
+   "s04",
    "mcq"
   ]
  ],
- "pattern": "T A:lightning A:pick A:tiles A:catch T A:mcq",
- "speech_minutes": 5.9,
- "clips": 31
+ "pattern": "T A:tiles T A:mcq T T",
+ "speech_minutes": 1.9,
+ "clips": 18
 }

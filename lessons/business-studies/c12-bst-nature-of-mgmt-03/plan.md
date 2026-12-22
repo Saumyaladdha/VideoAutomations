@@ -217,3 +217,22 @@ The sections above describe the first plan; the lesson now runs as below (`make_
 - **Device of the sort:** `given-or-asked` is the one device `variety.py` lists for a sort; here it means "which box does each card belong to". The old `predict-then-see` warned and was shared with lesson 01.
 - **Figures:** six (`meera`, `copy`, `goal`, `day`, `orgs`, `world`). `orgs` is all gold so no colour hints at a bin; `world` shows the same five lettered dots in a line (India) and round a circle (Japan).
 - **Length:** 763 words, about 332 s on the main path; every gap between student actions is 75 to 84 words (33 to 37 s).
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+What the teachers said (docs/teacher-review-2026-12.md): too long (314 s) and too many asks (7) for a 6-mark answer; several asks were quick recall; the exam answer was not on the screen as a student writes it. What the ask review said (review/ask-review-1.md): the India and Japan ask could be answered from what Sir had already said; small faults in the other four.
+
+The lesson now, and why:
+
+- **Asks 7 → 4:** unite the efforts (mcq, two options), the book's order of the functions (order), one after another or simultaneously (tiles), spot the slip (mcq). Cut: the lightning round, the pick on Meera's day, and the India and Japan ask (Sir now states that line and it is written in point (iii)).
+- **Voice 314 s → about 135 s** (limit 300 s). First ask within 20 s (was 32 s). The opening story of Meera is gone; `fig_meera` is not used.
+- **Ask 1** (s02): two options only, "Sets the organisation's goals" against "Unites the efforts of different individuals towards them". The option nobody chooses was dropped. Before the ask the figure shows the target alone; the individuals and their arrows appear after the answer.
+- **Ask 2** (s04): Sir gives "Planning" as the first function; the student places the other four (slots titled "Planning, then …").
+- **Ask 3** (s05): "How does a manager perform the five functions?" One after another / Simultaneously. The order ask just before it makes "one after another" the natural wrong answer; the book's keyword is on the right tile. Two tiles, because a third (the level mix-up, written in full) does not fit a phone tile and "Simultaneously" breaks in a row of three. The diary of Meera's day (the model answer's example) appears after the answer.
+- **Ask 4** (s07): the board heading says where the line was written ("A student wrote under (iii) All pervasive") and so does the card. Options in words: "It belongs to multi-dimensional" / "It belongs to group activity" / "No slip: NCERT's line for (iii)" (one line each, so the red line stays visible above the card on a phone).
+- **Each part ends with its exam answer:** the heading as printed and the teachers' model answer under it, word for word (checked against question.json), with "2" marks beside it and one keyword underlined.
+- **One point block for each part.** The end card's "Model answer" shows only board lines that carry a mark. So each part's answer is one `point` of 327 to 404 characters carrying mark 2: longer than the 200 characters the subject guide suggests for a block, and the reason for the validator's advice "part (i): only 1 line on the copy for 2 marks". A `heading` "The exam answer" before each point keeps it from being cut off under the figure on a phone.
+- **Figures redrawn** (`fig_mgmt.py`): no people and no building icons. `goal`: the target, then four dots ("individuals") with dashed arrows each its own way, then all arrows on the target. `day`: the five function chips, the loop, the diary as three boxes of words. `orgs`: "Management" on top with a line down to Firm, School, Hospital, Party; economic, social, political appear in their own space under the boxes when Sir names them.
+
+Validator warnings that stay, on purpose: "tile text is long" twice (the book's keyword must be on the tile; the 360×640 screenshot shows both tiles in full) and the C8 advice explained above.

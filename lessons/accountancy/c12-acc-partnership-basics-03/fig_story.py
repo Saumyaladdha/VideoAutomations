@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Figures for c12-acc-partnership-basics-03 (visual rework, pipeline/rules/visual-first.md).
+"""PARTLY SUPERSEDED (21 Dec 2026, rules version 2): `firm`, `charge` and `ladder` now come from fig_plain.py (no people, house or money bag; nothing drawn over anything). Do not run this file with --write: it would put the old drawings back. `timeline` and `split` in lesson.json are plain versions of the ones below.
+
+Figures for c12-acc-partnership-basics-03 (visual rework, pipeline/rules/visual-first.md).
 
   firm      the situation, drawn part by part in the opening (pinned in section "read"): the firm GreenLeaf Organics and
             the three partners, then Aarav's loan of Rs 1,00,000 (the opening guess is asked on these parts only); the

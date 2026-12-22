@@ -222,3 +222,31 @@ Nothing asked is visible before its ask: point 1 and point 3 appear at `"ans"`, 
 
 - **A three-box `sort` does not fit the ask card.** The player lays the boxes out in a two-column grid, so "Leave it out" goes to a second row; with the praise bubble open it was cut off at the bottom at all three sizes (390×844, 360×640 and 1280×720), even with four short cards. Dropping "Help with nuclear energy" (note 4 of section 9) would save one chip row in one box, not the height of a whole box. The writer used the nearest correct block: a two-box sort ("India benefits" / "Russia benefits") with the four facts of point 3 ("Oil for its needs", "Market for its arms", "A cryogenic rocket", "Nuclear energy help"). The before-1991 trap stays taught in A1 (Riya's Bhilai fact) and in the ending. A player change that would bring the 1971 card back: lay out three bins in three columns (or let the ask card body grow) when `bins.length === 3`.
 - Writer's other changes from the plan: long ask scenes were split so each ask has at most four set-up sentences (validate rule): s02 "Two answers" / s03 "Riya or Aman?", s04 "The opening line" / s05 "The world they want", s07 "Point 2: the fact" / s08 "What Examine wants"; the sort scene (s09) carries the caution and the rule. A2's device is `predict-then-see` (the student picks the idea in plain words, then Sir shows NCERT's term "multipolar"), because `why` was already used in the chapter's lesson 02; `compare-answers` (A1) and `predict-then-see` on the sort stay as section 6 justifies.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The plan above describes the first version (8 asks, about 6 minutes, two students' answers as the hook). It was reshaped to the teachers' rules version 2 (`pipeline/rules/teacher-review.md`); `make_lesson.py` and `fig_v2.py` are the source now.
+
+- **Length:** 6 marks, budget 300 s and 4 or 5 asks. Now 4 asks; first ask at about 18 s; no talk over 45 s.
+- **Style:** hook trap · opening wrong-answer-first · parts exam-copy · writeup copy-on-board · ending exam-tip (the chapter's other two lessons use predict and surprise).
+- **Asks, each needs the chapter (the outsider test):**
+  1. s02 `mcq` "All three are true. Which one earns marks in this answer?" Needs: Bhilai aid and trade in Indian currency belong to the USSR years; the 80 agreements are with Russia. This is the trap of the question.
+  2. s05 `pick` on the figure "tap the world order both countries want". Needs: the shared vision is a multipolar world (point 1).
+  3. s06 `mcq` "Collective security: what does it mean?" Needs: the book's meaning, against bloc alliances and one superpower.
+  4. s09 `sort` "Who benefits?" Needs: who gains what in point 3 (Russia a market for arms; India oil, nuclear energy, the cryogenic rocket).
+- **The copy:** an opening line, the teachers' three points word for word (each one `point`, 2 marks, written as Sir says it), a closing line; the end card shows the model answer with 6 of 6.
+- **Cut:** the two students' answers and their faces (clip-art people); the bet; the catch ask (unclear what to tap, and guessable); the examine ask and both tiles asks (they read the answer off the board); the "what must point 2 still say" ask (guessable); the fourth-reason sort box; the long recap. The warning "any three: a fourth reason earns no marks" stays as one red line.
+- **Figures:** `time` redrawn (three fact cards, a time line cut at December 1991, the result labels in their own free space); `worlds` and `gains` simplified; `twoway` unchanged. Nothing covers anything else in any state.
+
+### After ask review 1 (21 December 2026)
+
+- Now 3 asks (mcq, tiles, sort). `validate.py` reports one error for this, "3 asks for 6 marks; the table allows 4 or 5": R7 says an ask that fails the outsider test is removed even if the lesson then has fewer asks than the table.
+- s05 is a `tiles` ask on the book's term: Unipolar / Multipolar / Non-aligned. Four tiles break their words at 360 px, so Bipolar is not a tile; the three pictures (unipolar, bipolar, multipolar) appear after the answer.
+- The collective-security ask is gone; its line is a blue note written as Sir says point 1.
+- The sort has three cards: "Oil and nuclear energy", "A market for arms", "Cryogenic rocket", each with its own pointer. The proposed card "Most military hardware → India benefits" was not used: in NCERT and in the teachers' answer that sentence stands under "Russia benefits", so its box can be argued both ways.
+- Years are digits in `hi`; praise is a plain word with the reason.
+
+### After the final check (21 December 2026)
+
+- `time` figure: the three fact labels have equal gaps, no outline (they must not look like buttons), and the figure is packed to 178 high so that at 360x640 the question and the three facts are whole above the ask card (`"focus": "when"` on the ask; prompt "Which fact earns marks in this answer?"; option B is "More than 80 agreements" so each option is one line).
+- s05 hint replaced (the old one pointed at Non-aligned). The opening and closing lines carry `"answer": true`, so the end Model answer is the whole copy. `gains` chips are written in full words on three rows. s09 prompt: "Who benefits from each fact: India or Russia?".

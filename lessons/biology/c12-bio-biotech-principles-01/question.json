@@ -1,0 +1,45 @@
+{
+ "id": "c12-bio-biotech-principles-01",
+ "class": 12,
+ "subject": "Biology",
+ "chapter": "Biotechnology: Principles and Processes",
+ "chapter_n": 9,
+ "marks": 2,
+ "source_text": "Competency-based question · teachers' bank",
+ "bank": "data/sme-cbq/chapters/biology/ (the teachers' chapter-wise CBQ bank)",
+ "qno": "19",
+ "pages": null,
+ "type": "Applied",
+ "pattern": "identify-from-case",
+ "format": "case",
+ "why_picked": "A Board 2026 question that prints a real recognition site (GAATTC over CTTAAG) and asks the student to name it, name the enzyme and say how the enzyme works. Restriction enzymes and palindromes are the first idea asked from this chapter, and both marks can be found on the printed sequence itself, so it suits a short model lesson under rules version 2.",
+ "challenge": "The student must read the lower strand from its own 5′ end to see why the sequence is palindromic (not read one strand backwards), and must place the cut on each strand between the same two bases, G and A, to see why sticky ends form. The two strands need their bases exactly one under the other, with the 5′ and 3′ ends, the two cut sites and the overhanging ends, drawn as a computed figure.",
+ "question": {
+  "text": "Q19. Study the sequence of bases in a DNA molecule that is shown below and answer the questions.\n5′ – GAATTC – 3′\n3′ – CTTAAG – 5′\n(a) What are such sequences called? Name the enzyme used that recognises such nucleotide sequences.\n(b) How do these enzymes function?",
+  "options": [],
+  "parts": [
+   "(a) What are such sequences called? Name the enzyme used that recognises such nucleotide sequences.",
+   "(b) How do these enzymes function?"
+  ]
+ },
+ "text": "Q19. Study the sequence of bases in a DNA molecule that is shown below and answer the questions.\n5′ – GAATTC – 3′\n3′ – CTTAAG – 5′\n(a) What are such sequences called? Name the enzyme used that recognises such nucleotide sequences.\n(b) How do these enzymes function?",
+ "model_answer": [
+  {
+   "line": "(a) Palindromic sequences; restriction endonuclease (EcoRI)",
+   "part": "(a)",
+   "mark": "1"
+  },
+  {
+   "line": "(b) The enzyme inspects the length of a DNA sequence and binds to its recognition sequence. It cuts each of the two strands at specific points in their sugar-phosphate backbones and leaves sticky ends.",
+   "part": "(b)",
+   "mark": "1"
+  }
+ ],
+ "answer_tables": [],
+ "figure_needs": [
+  "No picture in the paper: the sequence is printed as two lines of text. For the lesson, a computed SVG of the double-stranded site 5′– GAATTC –3′ over 3′– CTTAAG –5′ (bases one under the other), then the EcoRI cut between G and A on each strand and the two sticky ends, as in NCERT Class 12 Biology Figure 9.1."
+ ],
+ "input_file": "data/picks/chapters/biology.json",
+ "bank_id": "bio-ch09-q019",
+ "paper": "Board 2026, 57/1/1 Q19"
+}

@@ -157,3 +157,20 @@ Not in the lesson, on purpose: the mechanism of any reaction, the colour of the 
 ## Needs
 
 - The SMILES figures are about 520 units wide with text of 11 to 12 units, so on a phone the compound names and arrow labels show at about 8 px, below the 15 px that the figure guide asks for. All of them were still readable at 360 × 640 in the screenshots. The fix belongs in the shared `smiles.py`, which a single lesson does not change.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`) and the ask review (`review/ask-review-1.md`, verdict PASS). The question and the model answer are unchanged.
+
+- **Length:** 268 s of voice → 149 s recorded on the main path, 139 s of speech (limit 150 s for 3 marks). **Asks:** 4 (two, mcq, order, tiles) → 3 (sort, mcq, tiles). First ask at 78 s → 18 s. Longest talk 78 s → 45 s (the limit).
+- **Cut:** the two-students ask and the order ask (the exam lines are now written once, as the copy), the long reading of the question before the first ask, the recap at the end.
+- **Ask 1 (sort):** the three groups (–CHO, C=O, CH_3CO–) go into "A has it" or "A does not". The figure shows only the results of the tests; which group each test detects comes from the chapter. The cards are not in the order of the tubes.
+- **Ask 2 (mcq):** which product is the yellow precipitate B (C_6H_5COONa, CH_3I, CHI_3). Sir no longer describes the two products before the ask; that the sodium salt stays dissolved is said in the praise.
+- **Ask 3 (tiles):** how many I_2 react with one molecule of A (1, 3, 3/2). Counting the iodine atoms of CHI_3 gives 3/2; 3 needs the substitution step, where the second iodine of each I_2 ends in NaI. The earlier ask ("how many NaOH for the Na on the right?") was only counting and was removed (the outsider test); Sir now counts the sodium himself and writes "Na : 1 + 3 = 4, so 4NaOH".
+- **Feedback:** praise is one word and the reason (15 words at most); each nudge points to a test tube or a line and ends "phir socho". The end is the two things to remember: B is CHI_3, and 3I_2 with 4NaOH.
+- **Board:** the teachers' answer line for line: A, B, C at ½ each, then the three reactions at ½ each. Each equation is one marked line (wrapped), so the model answer on the end board shows every equation whole (`end.answer`). The side workings Sir speaks are written: C_8H_8O − CH_3CO = C_6H_5, the substitution of 3 H by I, the sodium count.
+- **Figures:** `fig_clues` now shows only the four test tubes: the tiled wall, the bench and the wooden rack are gone (they carried nothing from the question), and each tick or cross sits in its own free space beside the mouth of its tube. In the three reaction figures the conditions over the arrow were lifted clear of the arrowhead (`fig_gap.py`, the last line of each `fig_rN.sh`).
+- **Taps:** every prompt says what to do ("Does A have the group? Tap a group, then tap its box", "Tap the product that is the yellow precipitate B", "Tap the number of I_2 molecules that react with one molecule of A").
+- **Small screen:** in s04 the marks on the question card were removed: at 360x640 they pulled the view up to the card and a line sat under the subtitles.
+- **No guessing:** no confidence step and no estimate (the user's instruction for Chemistry).
+- **Validator warnings kept:** "the lesson should open with Sir talking" (the first ask must come within 20 s); "leave a space between a number and its unit" on the formula C_6H_3(NO_2)_2 (a formula, not a value with a unit). `compare.py`: sort asks are now in 2 of the 4 Chemistry lessons (budget 1 in 3).

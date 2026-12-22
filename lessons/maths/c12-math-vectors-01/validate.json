@@ -1,8 +1,28 @@
 {
  "lesson": "c12-math-vectors-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 2.0,
+  "row": 2,
+  "max_s": 120,
+  "voice_s": 68,
+  "voice_est_s": 67,
+  "recorded": 18,
+  "clips": 18,
+  "asks": 2,
+  "asks_allowed": [
+   2,
+   2
+  ],
+  "first_ask_s": 16,
+  "longest_talk_s": 43,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "scene s06: about 12 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+  "scene s05 board[5]: \"(i : 8+1 = 9, j : −2+2 = 0, k \": three or more \"=\" on one line: one operation per line",
+  "rules 2: the lesson: C8 16 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
   [
@@ -10,15 +30,11 @@
    "mcq"
   ],
   [
-   "s04",
+   "s03",
    "examine"
-  ],
-  [
-   "s07",
-   "mcq"
   ]
  ],
- "pattern": "T A:mcq T A:examine T T A:mcq T",
- "speech_minutes": 3.6,
- "clips": 24
+ "pattern": "T A:mcq A:examine T T T",
+ "speech_minutes": 2.1,
+ "clips": 18
 }

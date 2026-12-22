@@ -1,24 +1,40 @@
 {
  "lesson": "c12-math-integrals-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 1.0,
+  "row": 1,
+  "max_s": 75,
+  "voice_s": 73,
+  "voice_est_s": 72,
+  "recorded": 16,
+  "clips": 16,
+  "asks": 2,
+  "asks_allowed": [
+   1,
+   2
+  ],
+  "first_ask_s": 19,
+  "longest_talk_s": 28,
+  "choose_one": 0,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "lesson: 3 asks for 1 marks (expected 1 to 2)"
+  "scene s04 ask: the last spoken sentence before an ask should be the question itself",
+  "rules 2: the lesson: C8 24 lines on the copy for 1 mark: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
   [
    "s02",
-   "two"
-  ],
-  [
-   "s04",
    "tiles"
   ],
   [
-   "s05",
+   "s04",
    "mcq"
   ]
  ],
- "pattern": "T A:two T A:tiles A:mcq T",
- "speech_minutes": 2.9,
- "clips": 22
+ "pattern": "T A:tiles T A:mcq T",
+ "speech_minutes": 2.1,
+ "clips": 16
 }

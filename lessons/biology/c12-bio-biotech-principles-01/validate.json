@@ -1,0 +1,37 @@
+{
+ "lesson": "c12-bio-biotech-principles-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 2.0,
+  "row": 2,
+  "max_s": 120,
+  "voice_s": 90,
+  "voice_est_s": 90,
+  "recorded": 16,
+  "clips": 16,
+  "asks": 2,
+  "asks_allowed": [
+   2,
+   2
+  ],
+  "first_ask_s": 14,
+  "longest_talk_s": 41,
+  "choose_one": 1,
+  "alt_parts": []
+ },
+ "errors": [],
+ "warnings": [],
+ "asks": [
+  [
+   "s02",
+   "tiles"
+  ],
+  [
+   "s04",
+   "two"
+  ]
+ ],
+ "pattern": "T A:tiles T A:two T",
+ "speech_minutes": 2.3,
+ "clips": 16
+}

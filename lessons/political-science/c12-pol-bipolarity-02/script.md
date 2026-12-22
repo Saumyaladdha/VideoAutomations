@@ -9,251 +9,166 @@ Subject: Political Science · pattern: opinion-or-evaluation · format: points
 Can Shock Therapy be called the best way to make transition from authoritarian socialist system to liberal capitalist system after the disintegration of Soviet Union? Explain.
 
 
-**Hook on the question screen:** You know what Shock Therapy was. This question does not ask that. Your answer’s first word decides both marks.
+**Hook on the question screen:** You know what Shock Therapy was. This question does not ask that. It asks you to judge it: a verdict, with its reason.
 
 ## Intro (question screen)
 
-> **Is answer ka pehla word hi decide karta hai ki marks milenge ya nahi.**  
-> _The very first word of this answer decides whether the marks come or not._
-> **Wo word kya hoga, aaj tum khud decide karoge.**  
-> _What that word will be, today you will decide yourself._
+> **Yahan Shock Therapy ko judge karna hai: verdict, phir reasons.**  
+> _Here you have to judge Shock Therapy: a verdict, then reasons._
 
-## 1. Where, and when
+## 1. After December 1991
 
-### s00 · Fifteen republics
+### s01 · What it was  (8 s)
 
-> **December unnees sau ikyaanve me Soviet Union toota: pandrah republics, pandrah alag desh.**  
-> _In December 1991 the Soviet Union broke up: fifteen republics, fifteen separate countries._
-> **Inme sabse bada, Russia.**  
-> _The biggest of them: Russia._
+> **1991 ke baad Russia, Central Asia aur east Europe ka transition model: Shock Therapy.**  
+> _After 1991, the model of transition in Russia, Central Asia and east Europe: Shock Therapy._
 
 **Board**
 
 - *sentence 0* — figure "region"
-- *sentence 0.38* — figure shows c_soviet_union
-- *sentence 0.46* — figure shows lab_c_soviet_union
-- *sentence 0.68* — figure swaps ['c_soviet_union', 'lab_c_soviet_union'] → ['c_russia', 'c_central_asia', 'c_baltic', 'c_west', 'c_caucasus']
-- *sentence 0.85* — status line "December 1991: 15 republics, 15 countries"
-- *sentence 1.5* — figure shows lab_c_russia
-- *sentence 1.62* — pulses c_russia
+- *sentence 0.05* — figure shows c_soviet_union, lab_c_soviet_union
+- *sentence 0.3* — figure swaps ['c_soviet_union', 'lab_c_soviet_union'] → ['c_russia', 'c_central_asia', 'c_baltic', 'c_west', 'c_caucasus']
+- *sentence 0.4* — figure shows lab_c_russia
+- *sentence 0.5* — figure shows lab_c_central_asia
+- *sentence 0.75* — note "Shock Therapy (NCERT)"
 
-## 2. Best way, or not?
+## 2. The opening line
 
-### s01 · The overnight switch  (19 s)
+### s02 · Which opening line?  (6 s)
 
-> **Russia me factories state ki thin, aur Ivan jaisi families ko state ka welfare milta tha.**  
-> _In Russia the factories belonged to the state, and families like Ivan's got welfare from the state._
-> **Phir ek hi jhatke me sab private ownership aur free trade ko de diya gaya, isi ko Shock Therapy kehte hain.**  
-> _Then, in one jolt, everything was handed over to private ownership and free trade; this is called Shock Therapy._
-
-**Board**
-
-- *sentence 0* — figure "switch"
-- *sentence 0.05* — question card
-- *sentence 0.2* — figure shows left
-- *sentence 0.7* — figure shows wel
-- *sentence 1.03* — underline "when" in the question
-- *sentence 1.15* — figure shows bolt
-- *sentence 1.4* — figure shows right
-- *sentence 1.6* — figure shows trade
-- *sentence 1.7* — highlight "ask" in the question
-- *sentence 1.9* — underline "cmd" in the question
-
-### s02 · Meera or Kabir?  (7 s)
-
-> **Meera aur Kabir ne side le li, dono copies padho.**  
-> _Meera and Kabir have taken sides; read both copies._
-> **Shock Therapy ko sahi judge kisne kiya?**  
-> _Who has judged Shock Therapy correctly?_
+> **Question poochta hai: can it be called the best way?**  
+> _The question asks: can it be called the best way?_
+> **To kaunsi opening line fit hoti hai?**  
+> _So which opening line fits?_
 
 **Board**
 
-- *sentence 0.1* — two answers: Meera: Yes, it can. / It brought / private ownership / and free trade / at once. | Kabir: No, it cannot. / Its results: ruin / for the economies / and the people.
-- *during the praise 1.4* — pulses right, trade
+- *sentence 0* — question card
+- *sentence 0.45* — highlight "ask" in the question
+- *on the right answer* — writes "No, Shock Therapy cannot be called the best way of transition," (wraps)
+- *on the right answer* — writes "because it brought ruin to the economies and disaster upon the people of the region." (wraps) (indent 1)
 
-**Ask (two):** Who has judged Shock Therapy correctly?
+**Ask (mcq):** Which opening line fits this question?
 
-- ❌ **Meera**
-  > **Meera ne wo likha jo Shock Therapy karna chahti thi, private ownership aur free trade.**  
-  > _Meera wrote what Shock Therapy set out to do: private ownership and free trade._
-  > **Par uske baad asal me hua kya, wo dekho, phir socho.**  
-  > _But look at what actually happened after it; think again._
+- ❌ **Yes: it brought private ownership and free trade quickly**
+  > **Ye Shock Therapy ka plan tha.**  
+  > _That was the plan of Shock Therapy._
+  > **Best way result se judge hota hai; result kya nikla, phir socho.**  
+  > _The best way is judged by its result; recall the result; think again._
 
-- ✅ **Kabir**
-  > **Sahi faisla!**  
-  > _The right verdict!_
-  > **Meera ne picture ka plan likha, Kabir ne result dekha.**  
-  > _Meera wrote the plan in the picture; Kabir looked at the result._
-  > **Best way ka faisla result se hota hai, plan se nahi.**  
-  > _Whether it is the best way is decided by the result, not by the plan._
+- ✅ **No: it brought ruin to the economies and disaster upon the people**
+  > **Sahi decision!**  
+  > _The right call!_
+  > **Verdict No, aur reason Shock Therapy ka result: ruin aur disaster.**  
+  > _The verdict is No, and the reason is a result of Shock Therapy: ruin and disaster._
 
-- ❌ **Both**
-  > **Dono side likhna safe lagta hai, par can it be called ek hi side maangta hai.**  
-  > _Writing both sides feels safe, but 'can it be called' wants one side._
-  > **To kaunsi side, phir socho.**  
-  > _So which side should it be; think again._
+- ❌ **No: the Soviet system was bureaucratic and authoritarian**
+  > **Ye sach hai, par disintegration se pehle ka hai.**  
+  > _This is true, but it is from before the disintegration._
+  > **Question Shock Therapy ko judge karta hai, phir socho.**  
+  > _The question judges Shock Therapy; think again._
+
+- ❌ **Yes: by 1999 Russia’s real GDP was above its 1989 level**
+  > **Russia ka real GDP gira tha, badha nahi; phir socho.**  
+  > _Russia's real GDP fell, it did not rise; think again._
 
 - **Hint (if idle):**
-  > **Plan ek cheez hai aur result doosri, best way kaun decide karega?**  
-  > _The plan is one thing and the result another: which of them decides the best way?_
+  > **Pehle verdict socho, phir uska reason: Shock Therapy ka result.**  
+  > _First the verdict, then its reason: a result of Shock Therapy._
 
 
-## 3. The verdict line
+## 3. Two reasons, two marks
 
-### s03 · Write the verdict  (12 s)
+### s03 · What Explain wants  (10 s)
 
-> **To Kabir ka faisla hi copy ki pehli line hai, likho.**  
-> _So Kabir's verdict is the first line of the copy; write it._
-> **Likho: pehle No, phir kyun: economies ki ruin aur logon par disaster.**  
-> _Write it: No first, then why: ruin to the economies and disaster upon the people._
-
-**Board**
-
-- *sentence 0.2* — figure "verdict"
-- *sentence 1.05* — figure shows st
-- *sentence 1.15* — writes "No, Shock Therapy cannot be called the best way of transition, because it brought ruin to the economies" (wraps)
-- *sentence 1.55* — figure shows eco
-- *sentence 1.75* — writes "and disaster upon the people of the region." (wraps) (indent 1)
-- *sentence 1.85* — figure shows ppl
-
-### s04 · Which two reasons  (13 s)
-
-> **Ab Explain: do marks, to do reasons.**  
-> _Now Explain: two marks, so two reasons._
-> **Par koi bhi do sach facts likh do, to dono marks nahi milte.**  
-> _But writing any two true facts does not earn both marks._
-> **To batao, kaunsa pair dono marks dilayega?**  
-> _So tell me: which pair will earn both marks?_
+> **Verdict line par mark nahi hai; marks do reasons par hain.**  
+> _The verdict line carries no mark; the marks are on the two reasons._
+> **Explain ka matlab: Shock Therapy ke do results, jo No prove karein.**  
+> _Explain means two results of Shock Therapy that prove the No._
 
 **Board**
 
-- *during the praise 1.3* — pulses eco
-- *during the praise 1.8* — pulses ppl
+- *sentence 1.3* — writes "Explain = 2 results that prove the ‘No’"
 
-**Ask (mcq):** Which pair of reasons earns both marks?
+### s04 · Be the examiner  (8 s)
 
-- ❌ **Industries sold cheap + ‘the largest garage sale in history’**
-  > **Dono baatein sach hain, par kya ye do alag cheezein hain, ya ek hi sale ke do naam?**  
-  > _Both are true, but are they two different things, or two names for one sale?_
-  > **Ek idea do baar likhne se do reasons nahi bante, phir socho.**  
-  > _Writing one idea twice does not make two reasons; think again._
-
-- ❌ **A stagnant Soviet economy + Gorbachev’s reforms**
-  > **Stagnant economy aur Gorbachev ke reforms, dono December unnees sau ikyaanve se pehle ke hain.**  
-  > _A stagnant economy and Gorbachev's reforms both belong to the years before December 1991._
-  > **Question kehta hai after the disintegration, phir socho.**  
-  > _The question says after the disintegration; think again._
-
-- ✅ **The ruble fell sharply + people pushed into poverty**
-  > **Bahut khoob!**  
-  > _Very well done!_
-  > **Ruble economy ki side hai, poverty logon ki.**  
-  > _The ruble is the economy's side, poverty the people's._
-  > **Verdict ke dono halves ko apna reason mila.**  
-  > _Each half of the verdict got its own reason._
-
-- **Hint (if idle):**
-  > **Verdict line me do cheezein hain, economies aur people, kaunsa pair dono ko chhoota hai?**  
-  > _The verdict line names two things, the economies and the people: which pair touches both?_
-
-
-## 4. One reason for each mark
-
-### s05 · Point 1  (24 s)
-
-> **Pehla reason economy ka: number one, heading Economic collapse, aur industries throwaway prices par bikin.**  
-> _The first reason is the economy's: number one, the heading Economic collapse, and the industries were sold at throwaway prices._
-> **Garage sale wala phrase single quote marks me.**  
-> _The garage sale phrase goes in single quote marks._
-> **Aur ruble ki value sharply giri.**  
-> _And the value of the ruble fell sharply._
-> **Ab socho, unnees sau ninyaanve me Russia ka real GDP, unnees sau navaasi ke mukaable kahan tha?**  
-> _Now think: where was Russia's real GDP in 1999, compared with 1989?_
+> **Ek student, Meera, ne chaar reasons likhe hain.**  
+> _A student, Meera, has written four reasons._
+> **Examiner bano: kaunse reasons Shock Therapy ke results hain?**  
+> _Be the examiner: which reasons are results of Shock Therapy?_
 
 **Board**
 
-- *sentence 0* — figure "result"
-- *sentence 0.35* — point 1. **Economic collapse:** · The large state-controlled industries were sold at throwaway prices in what was called ‘the largest garage sale in history’.
-- *sentence 0.8* — figure shows fac
-- *sentence 2.4* — figure shows rub
-- *during the praise 1.35* — figure shows gdp
-- *during the praise 2.3* — writes "The value of the ruble fell sharply, and Russia’s real GDP in 1999 was below what it was in 1989." (wraps)  **[1]**
+- *sentence 0.2* — Meera’s answer: 1. Severe consumer shortages / 2. The ruble fell sharply / 3. Rise of nationalism / 4. Welfare system destroyed
 
-**Ask (tiles):** Russia’s real GDP in 1999, against 1989?
+**Ask (examine):** Result of Shock Therapy? ✓ if it is, ✗ if it is not
 
-- ❌ **Above**
-  > **Private ownership se growth ki ummeed thi, par heading kya hai, Economic collapse.**  
-  > _Private ownership was expected to bring growth, but the heading is Economic collapse._
-  > **Collapse ke baad GDP upar kaise hoga, phir socho.**  
-  > _How can GDP be higher after a collapse; think again._
+- line 1: ✗ wrong
+  > **Consumer shortages Soviet system ki problem thi, Shock Therapy se pehle; phir socho.**  
+  > _Consumer shortages were a problem of the Soviet system, before Shock Therapy; think again._
 
-- ✅ **Below**
-  > **Sahi andaaza!**  
-  > _A right guess!_
-  > **Collapse ka saboot yahi hai: unnees sau ninyaanve ka real GDP, unnees sau navaasi se neeche.**  
-  > _This is the proof of the collapse: real GDP in 1999 below 1989._
-  > **Likho, aur years swap mat karna.**  
-  > _Write it, and do not swap the years._
+- line 2: ✓ right
+  > **Ruble kab giri: Shock Therapy ke time, ya usse pehle?**  
+  > _When did the ruble fall: during Shock Therapy, or before it?_
+  > **Line two dobara dekho, phir socho.**  
+  > _Look at line 2 again; think again._
 
-- ❌ **Same**
-  > **Industries sasti bikin, ruble gira, to kya economy wahin ruki reh sakti thi?**  
-  > _The industries were sold cheap and the ruble fell: could the economy just stay where it was?_
-  > **Collapse me GDP kidhar jaata hai, phir socho.**  
-  > _Which way does GDP go in a collapse; think again._
+- line 3: ✗ wrong
+  > **Nationalism ne Soviet Union ko toda; wo disintegration ka cause hai, phir socho.**  
+  > _Nationalism broke the Soviet Union; it is a cause of the disintegration; think again._
 
-- **Hint (if idle):**
-  > **Heading Economic collapse hai, collapse me GDP upar jaata hai ya neeche?**  
-  > _The heading is Economic collapse: in a collapse, does GDP go up or down?_
+- line 4: ✓ right
+  > **Welfare system kab destroy hua: Shock Therapy me, ya pehle?**  
+  > _When was the welfare system destroyed: under Shock Therapy, or before?_
+  > **Line four dobara dekho, phir socho.**  
+  > _Look at line 4 again; think again._
 
-
-### s06 · Point 2  (22 s)
-
-> **Ab doosra reason logon ka, Ivan ki family ka: number two, heading Social hardship.**  
-> _Now the second reason, the people's, Ivan's family's: number two, the heading Social hardship._
-> **Welfare system destroy hua, subsidies withdraw hui, aur bade sections poverty me chale gaye.**  
-> _The welfare system was destroyed, subsidies were withdrawn, and large sections were pushed into poverty._
-> **Ek jhatke me neeche koodna, ya stairs se utarna: a gradual change would have been better.**  
-> _Jumping down in one go, or taking the stairs: a gradual change would have been better._
-> **Ab ek quick round, true ya false?**  
-> _Now a quick round: true or false?_
-
-**Board**
-
-- *sentence 0.45* — figure shows fam
-- *sentence 1.0* — point 2. **Social hardship:** · The old system of social welfare was destroyed, government subsidies were withdrawn and large sections of people were pushed into poverty. A gradual change would have been better.  **[1]**
-- *sentence 1.25* — figure shows wel
-- *sentence 1.8* — figure shows pov
-- *sentence 2.1* — draw {"fig": "gradual"}
-
-**Ask (lightning):** True or false?
-
-- False: Shock Therapy was a slow, step-by-step change.
-- True: A ‘Can … be called’ answer starts with Yes or No.
-- False: Listing what Shock Therapy planned proves it worked.
-- False: Two facts about the same sale earn both marks.
 - **When done:**
-  > **Shabaash, plan aur result ka farq pakka!**  
-  > _Well done: the plan and the result are firmly apart now!_
+  > **Sahi.**  
+  > _Right._
+  > **Line two aur four results hain; one aur three disintegration ke causes.**  
+  > _Lines 2 and 4 are results; lines 1 and 3 are causes of the disintegration._
 
+- **Hint (if idle):**
+  > **Socho: kaunsi lines Soviet Union tootne se pehle ki hain?**  
+  > _Think: which lines are from before the Soviet Union broke up?_
+
+
+### s05 · The two points  (28 s)
+
+> **Point one, heading Economic collapse: valuable industries throwaway prices par biki.**  
+> _Point one, the heading Economic collapse: valuable industries were sold at throwaway prices._
+> **Book ise largest garage sale in history kehti hai, quote marks me likho.**  
+> _The book calls it the largest garage sale in history; write it in quote marks._
+> **Ruble sharply giri.**  
+> _The ruble fell sharply._
+> **1999 ka real GDP 1989 se neeche raha.**  
+> _The real GDP of 1999 stayed below that of 1989._
+> **Point two, heading Social hardship: welfare system destroyed, subsidies withdrawn, log poverty me.**  
+> _Point two, the heading Social hardship: the welfare system destroyed, subsidies withdrawn, people in poverty._
+> **Last sentence: a gradual change would have been better.**  
+> _The last sentence: a gradual change would have been better._
+
+**Board**
+
+- *sentence 0.25* — point 1. **Economic collapse:** · The large state-controlled industries were sold at throwaway prices in what was called ‘the largest garage sale in history’. The value of the ruble fell sharply, and Russia’s real GDP in 1999 was below what it was in 1989.  **[1]**
+- *sentence 1.6* — writes "‘…’ quote marks: the book’s own phrase"
+- *sentence 4.05* — point 2. **Social hardship:** · The old system of social welfare was destroyed, government subsidies were withdrawn and large sections of people were pushed into poverty. A gradual change would have been better.  **[1]**
 
 ## End
 
-> **Dekha, faisla bhi tumhara tha, aur reasons bhi.**  
-> _See, the verdict was yours, and so were the reasons._
-> **Can it be called ho, to pehla word Yes ya No.**  
-> _When it says 'can it be called', the first word is Yes or No._
-> **Do marks, to do kinds ke reasons: economy aur log.**  
-> _Two marks, so reasons of two kinds: the economy and the people._
-> **Challenge: agar question hota, explain any two consequences of Shock Therapy, to kya copy No se shuru hoti, khud socho?**  
-> _A challenge to think over yourself: if the question were 'Explain any two consequences of Shock Therapy', would the copy begin with No?_
+> **Yaad rakho: can it be called ho, to pehle verdict, uske reason ke saath.**  
+> _Remember: when it says 'can it be called', the verdict comes first, with its reason._
+> **Phir do alag kind ke reasons: economy, aur people.**  
+> _Then two reasons of two different kinds: the economy, and the people._
 
-**Remember:** ‘Can … be called’: Yes or No comes first · Two reasons of two kinds: economy, people
+**Remember:** ‘Can … be called’: the verdict first, with its reason · Two reasons of two kinds: economy, people
 
 ## Word cards
 
-- **Shock Therapy** — The sudden, complete switch of the post-communist countries to a capitalist economy. _The model of transition this question asks you to judge._
+- **Shock Therapy** — The model of transition in Russia, Central Asia and east Europe, influenced by the World Bank and the IMF. _The model this question asks you to judge._
 - **transition** — The change from one system to another. _Here, from the socialist system to the capitalist system._
 - **authoritarian socialist system** — One party in control, and the state owning the industries and the land. _The Soviet system before December 1991._
 - **liberal capitalist system** — Private ownership, free markets and free trade. _The system the post-communist countries moved to._
 
-_Total voice: 4.1 minutes in 21 clips._
+_Total voice: 2.4 minutes in 18 clips._

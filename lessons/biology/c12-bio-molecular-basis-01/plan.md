@@ -235,3 +235,37 @@ NCERT (`python3 pipeline/tools/ncert.py text BIO12L 5 --grep "RNA polymerase als
 - The two tags of the figure are 1.4 times larger (fig_fork.py, FS_TAG 34).
 - Main path: 229 words, about 100 s.
 
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`; Biology: "a bit lengthy, lacks engagement, can be concise"; "glitch in voice while tapping some options") and the outsider test added the same day (R7: a person who has not studied the chapter must not be able to answer an ask from the screen). The sections above describe the first version; this section says what the lesson is now. `lesson.json` is written by `make_lesson.py`.
+
+| | Before | Now | Budget (1 mark) |
+|---|---|---|---|
+| Voice, main path | 115 s recorded (93 s by its words) | 60 s by its words | 75 s |
+| Asks | 3: catch, tiles, mcq with a bet | 2: pick, mcq (the paper's own options) | 1 or 2 |
+| First ask | 26 s | 16 s | 20 s |
+| Longest talk | 45 s | 32 s | 45 s |
+
+**The lesson now:** one sentence on the question card (R's direction is marked, not judged) → the fork with only the two templates and their ends → ask 1: tap the template on which the new strand is built continuously → the two new strands appear → ask 2: the paper's four options, lettered (A) to (D) as printed → only now the directions of synthesis, "R says" against "Built", and the red cross → the exam answer in three points, the marked option line last → end: the one trap.
+
+**The two asks and the chapter knowledge each needs (the outsider test)**
+
+| Ask | What the student does | What it needs from the chapter | What is not on the screen before it |
+|---|---|---|---|
+| 1 `pick` | taps the left or the right template strand | DNA polymerase polymerises only 5′→3′ and the strands are anti-parallel, so synthesis is continuous only on the template with polarity 3′→5′ | no new strand, no direction of synthesis, no rule in Sir's words |
+| 2 `mcq`, the paper's options | marks (A) to (D) | the direction of polymerisation (R says 3′→5′) and how an Assertion–Reason pair is judged | Sir does not say "A is true" or "R is false"; "Built: 5′→3′" and "R says: 3′→5′" appear only after the answer |
+
+The first rules-2 version failed this test: Sir said "the template's lower end is 3′" and "anti-parallel" and then asked for the 5′ end (read off the screen), and before the option card he said "A true" while the figure showed "Built 5′→3′" against "R says 3′→5′". Both asks were replaced. The hook no longer says that the Reason is the weak one. After the ask review (`review/ask-review-1.md`, verdict PASS, both polish points applied) Sir no longer reads A off the figure before the option card ("look at the two new strands", then "judge both yourself"), and the card's prompt says what to do and how many choices there are: "Judge A and R: tap one of the 4".
+
+**What was cut, and why**
+- The opening story with the two students' cards (Riya and Aman): it took the first 20 s before the student did anything, and the teachers asked for a Class 12 register (R6, R8).
+- The `catch` ask on the question card: a warm-up that earned no mark (R7).
+- The `tiles` ask on the direction and the bet on the option card: the card is now the paper's own MCQ, the four options with the paper's letters (`"paper": true`, R3); Sir names the answer by its words and its letter.
+- Praise and nudges: each cut to one short line (15 and 18 words at most); every nudge ends "phir socho" (R8).
+- The end: 2 sentences, about 8 s, the one trap (R8). The end board draws the model answer (`"end": {"answer": true}`, R10).
+
+**What stayed:** the question and the teachers' model answer word for word; NCERT's replicating fork with our large labels; the three points and the answer line with its 1 mark.
+
+**Figure:** the red mark on R's claim was a stroke through the label "3′→5′". It is now a red cross in its own free space under the label, so nothing in the figure covers anything else (`fig_fork.py`). The two tap spots sit on the two template strands, at the same height, far apart.
+
+**Variety:** hook `trap`, opening `read-and-mark`, ending `exam-tip`; devices `where-on-figure` (pick) and `next-step` (the paper's MCQ).

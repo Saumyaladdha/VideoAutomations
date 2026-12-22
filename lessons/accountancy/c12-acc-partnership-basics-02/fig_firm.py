@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Figures for c12-acc-partnership-basics-02 (Abha and Babita's clay toy firm), drawn part by part.
+"""SUPERSEDED (21 Dec 2026, rules version 2): the lesson now uses fig_case.py (plain bars, no firm picture). Kept only as a record; fig_firm.svg and fig_loss.svg are not used by lesson.json.
+
+Figures for c12-acc-partnership-basics-02 (Abha and Babita's clay toy firm), drawn part by part.
 
   firm  the opening picture: the two partners with their capital as bars, the deed (10% p.a.) and the profit box (the opening ask: whose claim stands, Abha's or Babita's)
   due   part (i): interest due ₹ 1,50,000 against the profit ₹ 90,000, then two ways to share the ₹ 90,000 (Rohan's 2 : 1, the dues' 1 : 2)

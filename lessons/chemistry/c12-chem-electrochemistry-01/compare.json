@@ -1,0 +1,12 @@
+{
+ "lesson": "c12-chem-electrochemistry-01",
+ "chapter": "Electrochemistry",
+ "compared_with": [
+  "c12-chem-carbonyl-01",
+  "c12-chem-d-block-01",
+  "c12-chem-solutions-01"
+ ],
+ "pattern": "T A:tiles A:pick T A:cell T A:mcq T",
+ "errors": [],
+ "warnings": []
+}

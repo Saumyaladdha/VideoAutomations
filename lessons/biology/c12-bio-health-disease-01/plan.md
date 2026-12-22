@@ -186,3 +186,41 @@ Found by the writer while testing; the lesson uses the nearest correct workaroun
 2. **A plain `mcq` with four short options is cut off.** The card height counts text lines, not options: with a 31-character prompt the fourth option ("Mast cells") was below the card at 390×844, and with three short options side by side the buttons overflowed at 360×640 ("Macrophages" cut). Workaround: the prompt is "Which cells produce antibodies in our blood?" (44 characters), which opens the taller card; all four options fit at every size.
 3. **The source chip pushes the marks chip off the card.** With the label "Competency-based question · teachers' bank" the "2 marks" chip on the question card is cut at the right edge on phones ("2 M"). Not changed: the label is the one `question.json` gives.
 3. **A `status` line in a section with no figure shows nothing.** Found in round 1, when s05 moved to its own section "The cells" (no figure) so that the MCQ card no longer covers its answer line at 360×640: the two status lines "(b): R ✓ symbol ✓ cells ?/✓" were not drawn and the board was empty while Sir spoke. Workaround: a `note` "Part (b): three things" (Region R ✓, Symbol H_2L_2 ✓, Cells that make it: ?) at 0.3 of s05. Player fix: draw the status line under the section heading when the section has no figure.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`; Biology: "a bit lengthy, lacks engagement, can be concise"; "Q2: on a wrong guess for the number of chains in an antibody it says correct"), the outsider test added the same day (R7: a person who has not studied the chapter must not be able to answer an ask from the screen) and the ask review (`review/ask-review-1.md`, verdict FIX, fixes 1, 2, 4 and 5 applied). The sections above describe the first version; this section says what the lesson is now. `lesson.json` is written by `make_lesson.py`.
+
+| | Before | Now | Budget (2 marks) |
+|---|---|---|---|
+| Voice, main path | 159 s recorded (141 s by its words) | 69 s by its words | 120 s |
+| Asks | 4: estimate, pick, lightning, mcq | 2: pick, examine | 2 |
+| First ask | 30 s | 17 s | 20 s |
+| Longest talk | 42 s | 29 s | 45 s |
+
+**The lesson now:** one sentence on what the two parts ask → ask 1, before any name is on the board: an antigen binds to this antibody, tap where it binds (P, Q or R) → the label "Antigen-binding site" at the tip → (a) Sir writes P and Q in NCERT's words (two small chains: light; two longer chains: heavy), with the mark → (b) ask 2: the student is the examiner of a part (b) of three lines (the figure is drawn small here so that all three lines stay above the card at 360×640) → Sir writes the correct (b) in three points with their marks → end: the one trap.
+
+**The two asks and the chapter knowledge each needs (the outsider test)**
+
+| Ask | What the student does | What it needs from the chapter | What is not on the screen before it |
+|---|---|---|---|
+| 1 `pick` | taps P, Q or R: where the antigen binds | the antigen binds at the tip of the arm of the Y, the antigen-binding site (NCERT Figure 7.4) | no name is on the figure: only the Y and the three pointers |
+| 2 `examine` | marks three lines ✓ or ✗: "R – Antigen-binding site" (right), "Symbol: HL" (wrong), "Produced by T-lymphocytes" (wrong) | NCERT: four peptide chains, two light and two heavy, "hence represented as H_2L_2"; B-lymphocytes produce antibodies, "T-cells themselves do not secrete antibodies but help B cells to produce them" | the symbol and the cells are not written or said before the ask |
+
+Two earlier rules-2 versions failed this test. First: Sir read out "small chains are light chains" and asked for the light chain, then the student counted chains for H_2L_2. Second: after "heavy chains and light chains" anyone taps the short chain, and with the chain names on the board "Antigen-binding site" was the only option that was a region. The ask review replaced both.
+
+**What was cut, and why**
+- The guess "How many chains make one Y?" (`estimate`): this is the ask the teacher reported. A number of chains is a plain fact and cannot be reasoned out by guessing (R7), and no far-off guess can now be called correct (R1).
+- The opening story (Riya's cold and the "army" of antibodies, 19 s before the question) and its picture `army`: cartoon framing for a student of 17 (R8, R12). The figure files stay in the folder but are not used.
+- The true-or-false round on R (`lightning`) and the `mcq` on the cells: the cells are now judged by the student in the examine (R7).
+- NCERT's Figure 7.4 as a second figure (`ncert74`): the question's own Y now carries every name; one figure keeps the screen clean (R12).
+- Praise and nudges: one short line each, ending "phir socho" (R8).
+- The end: 2 sentences, about 9 s (R8). The end board draws the model answer (`"end": {"answer": true}`, R10).
+
+**What stayed:** the question, its Y-shaped figure exactly as the paper draws it, and the teachers' model answer word for word. Marks: (a) 1; (b) 1, written as three points: R ½, the symbol and the cells together ½ (the symbol line has no chip of its own and stays in the end model answer; the final check asked for no quarter marks) (the teachers give 1 mark for the whole of (b); the split is our sample, chosen so that each of the three points carries a mark and all three show on the end board).
+
+**Taps (R4):** the three tap spots sit where the pointers P, Q and R end on the drawing; the player rings each and gives it a 48 px tap area. They were on the letters at first, and the ring's centre dot hid the letter, so a student could not see which ring was P, Q or R; now each letter stays readable beside its ring. The prompt says exactly what to do: "An antigen binds to this antibody. Tap where it binds: P, Q or R."
+
+**Hook:** "Part (b) asks three things for one mark. Most students write only one of them." (true to the analysis: the usual loss in (b) is a missing item; the examine tests the two items that go missing).
+
+**Variety:** hook `common-mistake`, opening `read-and-mark`, ending `recap-trap`; devices `where-on-figure` (pick) and `be-the-examiner` (examine).

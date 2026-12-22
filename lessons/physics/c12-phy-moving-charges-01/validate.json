@@ -1,38 +1,48 @@
 {
  "lesson": "c12-phy-moving-charges-01",
+ "rules": 2,
+ "rules2": {
+  "marks": 5.0,
+  "row": 5,
+  "max_s": 240,
+  "voice_s": 155,
+  "voice_est_s": 161,
+  "recorded": 29,
+  "clips": 29,
+  "asks": 4,
+  "asks_allowed": [
+   4,
+   4
+  ],
+  "first_ask_s": 18,
+  "longest_talk_s": 37,
+  "choose_one": 1,
+  "alt_parts": []
+ },
  "errors": [],
  "warnings": [
-  "scene s10 board[0]: \"= 4π × 10−7 × 100 × 2/2 × 0.1\": write a fraction as {a/b} so it is stacked, not a/b on one line",
-  "lesson: two \"tiles\" asks in a row (s09, s12); vary the way the student answers",
-  "scene s02: about 12 s of talk with nothing new on the board: write, draw, mark or glow something in it (a frozen picture in the video)"
+  "scene s07 board[6]: \"= 4π × 10−7 × 100 × 2/2 × 0.1\": write a fraction as {a/b} so it is stacked, not a/b on one line",
+  "rules 2: part (b): C8 16 lines on the copy for 2 marks: an exam answer is about two lines a mark (R10)"
  ],
  "asks": [
   [
    "s02",
-   "two"
+   "pick"
   ],
   [
-   "s05",
-   "pick"
+   "s04",
+   "tiles"
   ],
   [
    "s06",
    "mcq"
   ],
   [
-   "s07",
-   "lightning"
-  ],
-  [
-   "s09",
-   "tiles"
-  ],
-  [
-   "s12",
+   "s08",
    "tiles"
   ]
  ],
- "pattern": "T A:two T T A:pick A:mcq A:lightning T A:tiles T T A:tiles T",
- "speech_minutes": 8.2,
- "clips": 32
+ "pattern": "T A:pick T A:tiles T A:mcq T A:tiles T",
+ "speech_minutes": 4.2,
+ "clips": 29
 }

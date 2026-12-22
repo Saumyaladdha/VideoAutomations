@@ -165,3 +165,33 @@ Player items from the round-1 screen review (shared player, not changed here; fo
 - The question-card head should wrap the marks under the source tag instead of running past the card edge (every bank lesson uses the long label).
 - Inline maths and mark spans in the question card need `white-space: nowrap`, so `4\hat{i}−\hat{j}+5\hat{k}` does not break after the 4 at 390.
 - Sub-part headings show as "(III) (A)" because of the shared `.slab` uppercase rule; they should keep their own case "(iii) (a)".
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`). The Maths teacher named this lesson's fault: Sir added the three columns aloud (8 + 1, −2 + 2, 10 − 1) and only the result was written; "internal division, so plus" was spoken and not written. The lesson declares `"rules": 2`. This section replaces what sections 4 to 8 above say about the scenes, the asks and the figure.
+
+| | Before | Now | Limit for 2 marks |
+|---|---|---|---|
+| Voice on the main path | 160 s | 68 s recorded (67 s by its words) | 120 s |
+| Asks | 3 (mcq, examine, mcq) | 2 (mcq as a prediction on paper, examine) | 2 |
+| First ask | after 34 s | after 16 s | 20 s |
+| Longest talk | 46 s | 43 s | 45 s |
+
+What was cut, and why:
+- **The opening warm-up ask** and **the last ask "divide by 3"**: the second only finished arithmetic that Sir had set up, which anyone can do without the chapter (the outsider test, R7).
+- **Long praise** (up to 16 s) cut to one word and the reason; the working is written in the next scene (R8, R9).
+- **The ending** cut from 23 s to two sentences: the trap, and the what-if (ratio 1:2).
+
+The asks, in the order the independent ask review asked for (`review/ask-review-1.md`):
+1. **s02, mcq (predict-then-see), 16 s in.** The board holds only the figure (P, Q, O, R, "2 parts", "1 part"; no numbers on the vectors) and "Let p = …, q = …". No formula is written yet. Prompt: "Find R on paper, then tap its position vector (one of 4)". Options: 3î + 3k̂ (right); 2î + ĵ + k̂ (the 2 put on p: a point one third of the way, near P); (5/2)î + (1/2)ĵ + 2k̂ (the mid-point); 7î − 4ĵ + 11k̂ (external division). Each wrong option is computed in `make_lesson.py` and its place on the line PQ is asserted. The praise does not say the formula.
+2. **s03, examine (be-the-examiner).** Aman's three lines: "m : n = PR : RQ = 2 : 1" (right), "internal division, so +" (right), "r = (2p + 1·q)/(2 + 1)" (wrong: the 2 is on p). The student marks each line and taps "Done marking". The hook and intro are neutral and do not say which line is wrong.
+Then Sir writes every step (s04 formula, s05 working, s06 the "Hence" line).
+
+What was added to the board (R9): the section formula with m = 2, n = 1; "(internal division, so + above and below)"; "(R is nearer Q, so 2 goes with q)"; 2q = 2(4i − j + 5k) = 8i − 2j + 10k; 1·p; "(below : 2+1 = 3)"; i : 8+1 = 9, j : −2+2 = 0, k : 10−1 = 9; (9î + 0ĵ + 9k̂)/3; "(9/3 = 3, 0/3 = 0 : 0j is not written)"; and the closing "Hence, …" line with its mark. The copy holds every line of the teachers' model answer in their order (`make_lesson.py` asserts it); `end.answer` shows the model answer on the end board.
+
+After the final check (`review/final-check.md`): the idle hint of the examine ask no longer names line 3 ("Teeno lines figure se milao: ratio, sign, aur number kis vector par hai?"); the side workings of s05 are bracketed notes ("(2q = 2(4i − j + 5k) = 8i − 2j + 10k)", "(1·p = i + 2j − k)", "(i : 8+1 = 9, j : −2+2 = 0, k : 10−1 = 9)"), so the "=" chain reads straight down; and the Let line, the "Position vector of R…" line and the four "=" lines are flagged `"answer": true`, so the end Model answer is the teachers' full answer.
+
+The figure `route` (redrawn for the figure rule): only what the question needs: P, Q, the segment, the two cut marks, R, "2 parts" and "1 part" brackets, O with the arrows p and q, and after the answer the dashed arrow r with "r = 3î + 3k̂" in a place kept free for it. The drone, the station and the scenery of the old drawing are gone. `fig_route.py` checks that labels are at least 8 units apart (6 px on a 360 px screen), that no line crosses a label, and that the answer's place is empty before it appears. The drawing keeps an empty band of 14 units at its top, so the player's "Earlier boards" chip never sits on the "2 parts" label.
+
+Style: hook `common-mistake`, opening `read-and-mark`, ending `what-if-challenge`; asks `mcq` (predict-then-see) and `examine` (be-the-examiner). `validate.py` 0 errors, `compare.py` passes, the three screen tests pass.

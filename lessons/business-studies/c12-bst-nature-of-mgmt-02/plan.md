@@ -114,3 +114,25 @@ None. No figure, no table, no number to work on ("within two years" is a detail 
 ## Needs
 
 - **[player] `peek()` does not scroll inside a question card taller than the board** (screen review round 1, problem 1). In s01 the case card (159 words) is taller than the board at 360x640 and 1280x720, so the ask line and its two `mark` highlights (`obj`, `ql`) stayed under Sir's caption strip. Worked around in the lesson with a short `write` under the card at s01 3.4 ("Quoting lines = case's exact words in \" \""), which makes `ensure()` scroll the ask line into view. The player fix (let `peek()` reach a marked piece inside a tall card, count the caption strip as covering the board, add a tall-case-plus-mark case to `pipeline/tests/all-blocks/`) belongs in `pipeline/KNOWN-ISSUES.md`, next to the existing "Ask card hides the marked cells of a tall question card" item; the writer does not edit `pipeline/`.
+
+
+## Reshaped for rules version 2 (21 December 2026)
+
+What the teachers said (docs/teacher-review-2026-12.md): the question and its three-point answer were judged good; the lesson was too long for 3 marks (188 s, the first ask after 61 s) and the praise lines were speeches. What the ask review said (review/ask-review-1.md): in two asks Sir or the figure gave the answer away.
+
+The lesson now, and why:
+
+- **Asks 4 → 3**: name the objective of the first line (tiles), whose copy gets the mark (two), where the "It was a big incentive" line belongs (tiles). Cut: the last MCQ (which line to quote for Growth; Sir now dictates point 3 with its "...") and the "how sure are you" bet.
+- **Voice 188 s → about 100 s** (limit 150 s). First ask within 20 s (was 61 s).
+- **Ask 1** (s02): Sir does not name the set of three objectives before it. The prompt quotes the key words: "'… earning enough revenue to cover the costs.' Which objective?" Tiles: Profit / Survival / Efficiency. Profit and Efficiency are the real pulls of "cover the costs". The review asked for a fourth tile, Growth; four word tiles break in the middle of a word on a 360 px phone, and the review itself calls Growth "not a real mistake", so it was left out. The Revenue and Costs bars appear only after the answer.
+- **Ask 2** (s03): Riya's and Aman's copies are equally long and both state the objective ("So the business continues to exist."); only the quoted line differs. The note on "quoting lines" is not on the board before the ask.
+- **Ask 3** (s04): Sir no longer says that the company started making profits, and the second picture's bars are not shown. The case card is on the board with the "It was a big incentive…" line underlined; the student reads what "It" stands for in the case and rejects "Personal". Bars and the name "Profit" appear after the answer.
+- **s05** says growth the book's way: measured by the increase in sales, employees, products and capital investment.
+- **The copy is the teachers' model answer, word for word:** the opening line and three points (heading, the case's line in quotation marks, one sentence), 1 mark each. `end.answer` is on.
+- **Figure redrawn** (`fig_story.py`): no cartoon rooms or faces. Three plain boxes headed with the case's time words (Since inception, Slowly, Within two years). A box appears only together with its content, and the space under each box is kept for the objective's name, which appears after the student has given it. The first section (the two scenes before any answer) has no figure.
+
+Validator warnings that stay, on purpose:
+
+- "tile text is long" (Efficiency, 10 letters): the 360×640 screenshot shows the three tiles in full.
+- "the right answer Profit may already be visible": the opening line of the model answer names all three objectives; it does not say which line belongs to which.
+- "a quoting-lines question should have a catch": the user found the tap-a-phrase ask confusing in lesson 01, and the case is 159 words. The quote is practised by the two-copies ask instead.

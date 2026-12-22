@@ -181,3 +181,40 @@ The first ask comes about 40 s after "Solve with Sir". Timed items with a senten
 - When Ask 1's card (prompt + four options) opens, the player keeps the last written block (Check (R)) in view above it, so on a phone (360×640 and 390×844) the Assertion line sits above the visible area. The player could keep the last `mark` target on the question card in view when an ask card opens (content review round 1, fix 3). For now the prompt carries the Assertion's claim. For pipeline/KNOWN-ISSUES.md.
 - The question card's marks badge is pushed outside the card's right border by the long source label ("Competency-based question · teachers' bank") at 360, 390 and 1280 (the same for every bank question). The card head should wrap the marks under the tag. This lesson now gives the `question` item a shorter `label` ("Assertion–Reason · teachers' bank"), and the marks fit. The badge also reads "1 MARKS" (it should be "1 MARK"). For pipeline/KNOWN-ISSUES.md.
 - Ask option badges are lettered A to D even when the ask's options are not the question's printed options. In Ask 1 the right badge is "C" on a question whose answer is D, so a student could carry "C" into the copy (content review round 1, fix 4). Badges 1 to 4, or none, would suit such asks. For pipeline/KNOWN-ISSUES.md.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+Rules: `pipeline/rules/teacher-review.md`. No History teacher has reviewed yet, so the common rules from the other subjects' teachers apply.
+
+| | Before | After | Limit (1 mark) |
+|---|---|---|---|
+| Voice on the main path | 116 s recorded | 47 s by its words, 49 s recorded | 75 s |
+| Asks | 3: pick, mcq, mcq | 2: sort, the paper's own mcq | 1 or 2 |
+| First ask | about 45 s | 16 s | 20 s |
+| Longest talk | about 45 s (up to the first ask) | 19 s by its words, 20 s recorded | 45 s |
+
+What was cut, and why:
+- **The story opening** (a peasant walks out: "smart move ya galti?") and the names Neha and Rohan. R8: Class 12 register; the question's own two statements open the lesson.
+- **The pick on the picture** ("who competes for the peasant?"). R7: a warm-up that earned no mark. Its idea, that (R) is true, is now one card of the sort.
+- **The separate mcq on the verdict on (A)** became the sort: the student judges the two halves of (R) and the claim of (A) as true or false. These are the two checks the copy shows before the option.
+- **The last ask is the paper's own MCQ** (`"paper": true`): the four options in the paper's words, letters and order (R3). Sir names the answer by its words and its letter: "option D: (A) is false, but (R) is true".
+- **Feedback.** Each line after a right answer is one sentence of 15 words at most; each nudge is one sentence that points to a check on the board and ends "phir socho" (R8). The end is two sentences: the trap, and "write the full option with its letter".
+- **The end board** shows the model answer (`"end": {"answer": true}`): "Ans. D. (A) is false, but (R) is true." with its mark.
+
+Kept: the figure of the flight (village, panchayat, the land and the landholders who want workers), the two checks and the link in the bank's own sentences, one section (the checks stay in view above the option card).
+
+## Second pass, same day: the outsider test, the figure rule, ask review 1
+
+This section replaces what the section above says about the asks and the figure. The lesson is rebuilt by `patch_r7.py` (run on the first rules-2 lesson) and then `python3 fig_flight.py --write`.
+
+| | First rules-2 version | Now | Limit (1 mark) |
+|---|---|---|---|
+| Voice on the main path | 49 s recorded | 41 s recorded, and 8.5 s for the end (rules2.py: 45 s) | 75 s |
+| Asks | 2: sort, the paper's own mcq | 1: sort | 1 or 2 |
+| First ask | 16 s | 17 s | 20 s |
+| Longest talk | 20 s | 28 s | 45 s |
+
+- **The paper's own mcq is removed (outsider test, R7).** After the sort the board reads "Check (R): true" and "Check (A): false", so option D could be read off the screen. Sir now writes the link and the answer line himself: "Ans. D. (A) is false, but (R) is true."
+- **The one ask (sort, 3 cards under True or False)** needs the chapter: land was easy to get and landholders competed for labour, so desertion was an effective weapon. The hook and the intro no longer say which statement is false.
+- **Ask review 1** (`review/ask-review-1.md`): fix 1, the prompt is "Put each of the 3 statements under True or False."; fix 2, the cards carry their statement: "(R) Easy land", "(R) Labour competition", "(A) Desertion ineffective" (shorter than the reviewer's wording, because a 360 px phone shows two rows of cards and the reviewer's three need three); fix 3, "village" and "cultivation" in Sir's Hinglish.
+- **The figure** is redrawn as a plain diagram: no people, no icons, no stamp, no picture swap. A "Village" box, the cause above it, the panchayat below it, the arrow "desert", two boxes in the words of (R), and the verdict on its own line at the bottom, empty until it is shown.

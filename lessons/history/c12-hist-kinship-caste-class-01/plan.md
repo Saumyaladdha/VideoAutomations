@@ -278,3 +278,68 @@ Nothing asked is visible before its ask: points (V), (VII) and (XI) and the thre
 - The sort card at 360×640 holds only two rows of chips below its two boxes while Sir's feedback is shown: a sort of five or six full-phrase cards cannot be shown on the small phone without scrolling inside the card.
 - [player] The question card's source tag (`.chip`, `white-space:nowrap` in a flex row, `player.css`) pushes the marks chip out of the card when the source label is long: "8 MARKS" was cut off or hidden at all three sizes. This lesson now uses a short header (`"label": "Competency-based question", "sub": "8 marks"`). The same finding is open in c12-hist-peasants-zamindars-01, c12-math-vectors-01 and c12-math-determinants-01; it belongs in `pipeline/KNOWN-ISSUES.md` (not edited by the lesson-writer, which never edits `pipeline/`).
 - [player] Round 1: with a nudge bubble showing ("No problem!" + one line), the sort card at 360×640 clips the bottom of its second chip row by a few pixels (`test/360x640-wrong/26_hidden.png`: "Brahmana trader", "Kings shown rich"). `test.js --wrong --size 360x640` flags it as "card: Brahmana trader" in 4 of 5 runs (it passed once, and passed in round 0, because the check is timed against the bubble's growth). No lesson-level change removes it: four cards always need two chip rows, and the nudge is already one line. The sort card's body (`.frame.asking[data-sz="l"] .low`, 330–390 px at small sizes) needs about 8 px more, or the bubble needs to shrink while a sort is open.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+Rules: `pipeline/rules/teacher-review.md`. No History teacher has reviewed yet, so the common rules from the other subjects' teachers apply. The rewrite is `reshape_rules2.py` (the spoken lines and the board) and `fig_board.py` (the figures); run both to rebuild `lesson.json`.
+
+| | Before | After | Limit (8 marks) |
+|---|---|---|---|
+| Voice on the main path | 448 s recorded (421 s by its words) | 175 s by its words | 360 s |
+| Asks | 7: two, catch, sort, mcq, pick, mcq with a bet, mcq | 5: catch, sort, mcq, examine, mcq | 5 |
+| First ask | 38 s | 18 s | 20 s |
+| Longest talk | 89 s | 41 s | 45 s |
+
+The lesson is far under 360 s because five asks and the 45 s limit on a stretch of talk allow six stretches at most; twelve points, an opening and a conclusion are spread over them, so Sir says the idea of each point in one sentence and the board holds the bank's full sentence (guide, section 4: "what to cut").
+
+The five asks, each on a step the copy rewards or on the trap:
+1. **catch** (trap-word, 18 s): the word that makes the first view too strong, "exactly". The trap of the question.
+2. **sort** (predict-then-see): four pieces of evidence into "Matched the rule" and "Broke the rule". This is the test every point of the answer uses.
+3. **mcq** (next-step): how point (V) must begin, the turn of the answer.
+4. **examine** (be-the-examiner): three lines of a student's point (XI); the line "This proves it was common in India" is the slip. The careful words "suggests" and "may have been" are where the half mark is lost.
+5. **mcq** (next-step): the conclusion after "Thus,".
+
+Two of five are choose-one (the rule allows two); two are panels (sort, examine; the rule allows two for 8 marks).
+
+What was cut, and why:
+- **The gut call "Who is right?"** (the `two` ask). R7: a warm-up that proved nothing; the catch on "exactly" is now the first ask.
+- **The pick on the gotra figure** (father's or husband's gotra). R7: a plain fact with two choices. Sir now says it in one sentence and point (VI) is written; the figure stays.
+- **The bet on point (XI)** became the examine ask (R7: build, mark or tap, not choose).
+- **The school rule book and the tie** (an analogy), **the cartoon students Riya and Aman**, their names and their speech bubbles. R8 and R12: Class 12 register. The two views are now two cards in the question's own words ("First view", "Second view", as the model answer calls them), and the verdict lines read "Second view: “no connection” ✗" and "First view: “exactly” ✗".
+- **The long praise lines** that taught the next step (up to 57 words). Each is now one sentence of 15 words at most; the reason for the turn is on the map before the ask, and point (V) is written at the answer.
+- **The reading of the points aloud**, the recap "Hook: 4 matched, 8 broke", and the what-if ending (the 3-mark variant). The end is two sentences: test the strong words; write your stand after "Thus,".
+- **Mandasor's pin** on the map is not shown (Sir does not name it there); the rivers and the three pins he names are.
+
+The copy (unchanged words, the bank's order): the two opening sentences now carry ½ each (the sample split is still 1 + 12 × ½ + 1 = 8), so both show in the model answer on the end board; the conclusion is one `point` with no number, head "Thus, both views are one-sided." and the bank's two closing sentences as its text, mark 1 (guide, section 2: a longer sentence becomes a `point` with no `n`). `validate.py` warns "13 points for 8 marks" because of that point: the bank's twelve numbered points are all there and the thirteenth is the conclusion.
+
+Terms (R11): "patriliny" (descent from father to son) and "polyandry" (one woman, several husbands) are said with their meaning; "exogamy: marriage outside the gotra" is written beside point (VII) and has a word card.
+
+`compare.py` passes with warnings only: catch, sort and examine are also in the other two History lessons (three lessons in the subject so far), and the ending "recap-trap" is also in the 1-mark lesson.
+
+## Second pass, same day: the outsider test, the figure rule, ask review 1
+
+This section replaces what the section above says about the asks and the figures. Rebuild with `python3 reshape_rules2.py && python3 fig_board.py --write`.
+
+| | First rules-2 version | Now | Limit (8 marks) |
+|---|---|---|---|
+| Voice on the main path | 175 s by its words | about 166 s recorded, and 10 s for the end (rules2.py: 159 s) | 360 s |
+| Asks | 5: catch, sort, mcq, examine, mcq | 5: sort, mcq, pick, pick, examine | 5 |
+| First ask | 18 s | 19 s by its words (21 s recorded, to the end of the question) | 20 s |
+| Longest talk | 41 s | 42 s | 45 s |
+
+The five asks and the chapter knowledge each needs (no ask can be answered from the screen):
+1. **s01b sort** (predict, then see): Xuan Zang's report and the dynasties' descent matched the rule; the Shunga and Kanva kings and Charudatta's trade broke it. Needs the four cases of the chapter. The catch on the word "exactly" is gone: the word was on the screen.
+2. **s05 mcq** (why): why the texts could not shape everyone's life. Right: the Brahmanas' influence was not all-pervasive (regional diversity, difficult communication). Wrong: "written long after these dynasties ended" (the Manusmriti was compiled between c. 200 BCE and 200 CE) and "Buddhism had replaced Brahmanical ideas everywhere" (the Buddhists critiqued the varna order). Sir says and the figure shows that the first view is also not correct; the student gives the reason.
+3. **s06 pick** on three boxes (father's, mother's, husband's gotra): the names of many Satavahana queens were derived from the father's gotra. The rule (husband's) and the kings' metronymics (mother's) are the real mistakes.
+4. **s07 pick** on the map (Shungas and Kanvas, Shakas, Satavahanas): the Shakas were regarded as mlechchhas.
+5. **s09 examine** (three lines of a student's point (XI)): the term is polyandry, not polygyny; one epic suggests, it does not prove; "Brahmanas may have disapproved" is right.
+
+One of five is choose-one. The conclusion ask is removed (the options gave it away); Sir writes "Thus, both views are one-sided." himself.
+
+Ask review 1 (`review/ask-review-1.md`): fix 1, s05 is the reason ask above, each option and nudge checked against NCERT Theme 3; fix 2, the s06 prompt says "derived"; fix 3, the s06 hint is "Kings mother ke naam se jaane gaye; queens ka case alag hai."; fix 4, s06 is no longer an mcq. The reviewer asked for tiles; History's profile does not allow tiles (a validator error), so s06 is a pick on the three boxes of the figure.
+
+Figures (the figure rule), all drawn by `fig_board.py`: no people, no icons, no stamps, no empty boxes.
+- `meet`: the two views as two cards in the question's words, and a line under each for "too strong".
+- `matches` and `breaks`: plain lists, one row a point with its sign at the right edge. The bottom line of `matches` is reserved: "Second view ✗" at its left, and at the turn "(V) First view also ✗: why?" at its right.
+- `gotra`: three boxes that can be tapped (all the same colour, so the colour does not answer), the queen's name, the rule arrow, and the practice arrow that appears only after the answer; the verdict has its own line.
+- `map`: India's official outline from the shared map tool, three pins. Each name is moved at least 40 units from its pin, because the player draws a ring 48 px wide round every pin during the pick ask and the ring covered the names.

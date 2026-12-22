@@ -10,7 +10,7 @@
   "c12-tir-bulb-tank-01",
   "c12-tir-three-liquids-01"
  ],
- "pattern": "T A:lightning A:catch A:mcq T",
+ "pattern": "T A:mcq A:lightning T",
  "errors": [],
  "warnings": []
 }

@@ -5,9 +5,7 @@
   "c12-pol-bipolarity-02",
   "c12-pol-bipolarity-03"
  ],
- "pattern": "T A:pick A:order A:mcq",
+ "pattern": "T A:order T",
  "errors": [],
- "warnings": [
-  "variety: pick asks are in 2 of 3 lessons (budget: 1 in 2): use it only where moving or tapping really teaches"
- ]
+ "warnings": []
 }

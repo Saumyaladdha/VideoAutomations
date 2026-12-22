@@ -3,9 +3,10 @@
 
   meera  the opening picture: Meera the manager, her team of four, the heaters her company sells
   copy   one point on the exam copy: heading, two or three sentences, example; the 2-mark bracket (built by Sir; the bracket is the surprise)
-  goal   four people pulling in their own directions, the target (the goals), then all arrows on the target; a success meter
-  day    the five functions as chips, the "again and again, together" loop, a manager's day (pick: when is he controlling?)
-  orgs   a school, a hospital, a party office and a business firm (sort: economic, social, political); one neutral gold so no colour hints at a bin
+  goal   four individuals (plain dots) pulling in their own directions, the target (the goals), then all arrows on the target; a success meter
+  day    the five functions as chips, the "again and again, together" loop, the manager's day as three boxes of words
+  orgs   Management on top, a line down to a firm, a school, a hospital and a party (boxes of words); under them economic, social, political
+  (redrawn 21 Dec 2026: no people or building icons, every later part has its own empty space, nothing drawn over a label)
   world  India and Japan with the same five functions, the way differs in a line vs a circle (a draw in the copy, after the answer)
 
 Colours (figure-guide.md): the five functions keep 1 blue, 2 orange, 3 green, 5 purple, 6 teal in `day` and `world`.
@@ -84,29 +85,32 @@ def fig_meera():
 
 
 def fig_goal():
-    H = 214; TX, TY = 318, 96; b = []
-    b.append('<g data-p="ppl" class="dep">' + ''.join(person(x, y, c) for x, y, c in PEOPLE) + '</g>')
-    # each one in his own direction (dashed)
+    """Four individuals (plain dots, no people drawn), each first pulling his own way (dashed), then all efforts on the one target."""
+    H = 156; TX, TY, R = 318, 72, 36; b = []
+    DOTS = [(30, 22, 1), (30, 54, 3), (30, 86, 5), (30, 118, 6)]          # x, y, colour
+    OWN = [(92, 8), (100, 66), (86, 108), (98, 126)]                      # where each one pulls on his own
+    b.append('<g data-p="ppl">' + ''.join(f'<circle class="ln s{c} f{c}" cx="{x}" cy="{y}" r="8"/>' for x, y, c in DOTS)
+             + '<text class="lb sm" x="8" y="149">individuals</text></g>')
     sc = []
-    for (x, y, c), (ex, ey) in zip(PEOPLE, SCAT):
-        sc.append(arrow(x + 18, y + 14, ex, ey, f's{c}').replace('class="ln ', 'class="ln dash ', 1))
+    for (x, y, c), (ex, ey) in zip(DOTS, OWN):
+        sc.append(arrow(x + 12, y, ex, ey, f's{c}').replace('class="ln ', 'class="ln dash ', 1))
     b.append('<g data-p="sc">' + ''.join(sc) + '</g>')
     # the target: the organisation's basic goals
-    b.append(f'<g data-p="tgt" class="dep"><circle class="ln s4 f4" cx="{TX}" cy="{TY}" r="42"/><circle class="ln s4" cx="{TX}" cy="{TY}" r="27" style="fill:#fff"/>'
-             f'<circle class="ln s4 f4" cx="{TX}" cy="{TY}" r="12"/><text class="lb t4" x="{TX}" y="{TY - 50}" text-anchor="middle">Goals</text></g>')
-    b.append(f'<text data-p="hx" class="lb sm t4" x="{TX}" y="{TY + 62}" text-anchor="middle">5,000 heaters</text>')
+    b.append(f'<g data-p="tgt"><circle class="ln s4 f4" cx="{TX}" cy="{TY}" r="{R}"/><circle class="ln s4" cx="{TX}" cy="{TY}" r="23" style="fill:#fff"/>'
+             f'<circle class="ln s4 f4" cx="{TX}" cy="{TY}" r="10"/><text class="lb t4" x="{TX}" y="{TY - R - 8}" text-anchor="middle">Goals</text></g>')
+    b.append(f'<text data-p="hx" class="lb sm t4" x="{TX}" y="{TY + R + 17}" text-anchor="middle">5,000 heaters</text>')
     # all efforts on the target
     un = []
-    for x, y, c in PEOPLE:
-        x1, y1 = x + 18, y + 14; a = math.atan2(TY - y1, TX - x1)
-        un.append(arrow(x1, y1, TX - 44 * math.cos(a), TY - 44 * math.sin(a), f's{c}'))
+    for x, y, c in DOTS:
+        x1, y1 = x + 12, y; a = math.atan2(TY - y1, TX - x1)
+        un.append(arrow(x1, y1, TX - (R + 3) * math.cos(a), TY - (R + 3) * math.sin(a), f's{c}'))
     b.append('<g data-p="un">' + ''.join(un) + '</g>')
-    # success = how far the goals are achieved: a meter under the target
-    MX, MY, MW = 236, 186, 156
-    b.append(f'<g data-p="bar"><rect class="ln thin" x="{MX}" y="{MY}" width="{MW}" height="16" rx="8" style="fill:#fff"/>'
-             f'<rect class="f3" x="{MX + 2}" y="{MY + 2}" width="{round(MW * .72)}" height="12" rx="6"/>'
-             f'<text class="lb sm t3" x="{MX - 6}" y="{MY + 14}" text-anchor="end">success</text></g>')
-    return svg(H, 'Four people working towards the organisation\'s goals', b)
+    # success = how far the goals are achieved: a meter under the target, in its own space
+    MX, MY, MW = 236, 136, 156
+    b.append(f'<g data-p="bar"><rect class="ln thin" x="{MX}" y="{MY}" width="{MW}" height="14" rx="7" style="fill:#fff"/>'
+             f'<rect class="f3" x="{MX + 2}" y="{MY + 2}" width="{round(MW * .72)}" height="10" rx="5"/>'
+             f'<text class="lb sm t3" x="{MX - 6}" y="{MY + 13}" text-anchor="end">success</text></g>')
+    return svg(H, 'Four individuals working towards the organisation\'s goals', b)
 
 
 # ------------------------------------------------------------ day: the five functions and a manager's day
@@ -114,49 +118,50 @@ FUN = [('Plan', 1), ('Organise', 2), ('Staff', 3), ('Direct', 5), ('Control', 6)
 
 
 def fig_day():
-    H = 228; b = []; cw, gap, x0, y0 = 70, 6, 13, 10
+    """The five functions as chips; under them the space of the loop ("together, again and again"); then one day of a manager as
+    three plain boxes of words (no icons), and under each box the space of the function's name."""
+    H = 178; b = []; cw, gap, x0, y0 = 70, 6, 13, 8
     for i, (t, c) in enumerate(FUN):
         x = x0 + i * (cw + gap)
-        b.append(f'<g data-p="c{i + 1}"><rect class="ln s{c} f{c}" x="{x}" y="{y0}" width="{cw}" height="32" rx="7"/>'
-                 f'<text class="lb sm t{c}" x="{x + cw / 2}" y="{y0 + 22}" text-anchor="middle">{t}</text></g>')
+        b.append(f'<g data-p="c{i + 1}"><rect class="ln s{c} f{c}" x="{x}" y="{y0}" width="{cw}" height="30" rx="7"/>'
+                 f'<text class="lb sm t{c}" x="{x + cw / 2}" y="{y0 + 21}" text-anchor="middle">{t}</text></g>')
     # again and again, all together: the loop back from Control to Plan
     xr, xl = x0 + 4 * (cw + gap) + cw / 2, x0 + cw / 2
-    b.append(f'<g data-p="loop"><path class="ln s7 bold dr" pathLength="1" d="M{f(xr)} 46C{f(xr)} 80 {f(xl)} 80 {f(xl)} 52"/>'
-             f'<path class="t7" d="M{f(xl)} 44L{f(xl - 6)} 55L{f(xl + 6)} 55Z"/>'
-             f'<text class="lb t7" x="200" y="96" text-anchor="middle">together, again and again</text></g>')
-    # one day of a manager
-    b.append('<g data-p="tl"><path class="ln" d="M30 148H370"/><text class="lb sm" x="200" y="126" text-anchor="middle">One day of a manager</text></g>')
-    T = [('m', 70, 'Morning', 'plans next month', 'Planning', 1), ('a', 200, 'Afternoon', 'recruits staff', 'Staffing', 3), ('e', 330, 'Evening', "checks output", 'Controlling', 6)]
+    b.append(f'<g data-p="loop"><path class="ln s7 dr" pathLength="1" d="M{f(xr)} 40C{f(xr)} 62 {f(xl)} 62 {f(xl)} 48"/>'
+             f'<path class="t7" d="M{f(xl)} 40L{f(xl - 5)} 49L{f(xl + 5)} 49Z"/>'
+             f'<text class="lb sm t7" x="200" y="76" text-anchor="middle">together, again and again</text></g>')
+    # one day of the manager: three boxes of words
+    b.append('<g data-p="tl"><text class="lb sm b" x="200" y="98" text-anchor="middle">One day of manager Meera</text></g>')
+    T = [('m', 70, 'Morning', 'plans next month', 'Planning', 1), ('a', 200, 'Afternoon', 'recruits staff', 'Staffing', 3), ('e', 330, 'Evening', 'checks output', 'Controlling', 6)]
     for k, x, t, what, fn, c in T:
-        icon = {'m': f'<path class="ln s7 f7" d="M{x - 13} 148A13 13 0 0 1 {x + 13} 148Z"/>',
-                'a': f'<circle class="ln s7 f7" cx="{x}" cy="148" r="11"/>',
-                'e': f'<circle class="ln s1 f1" cx="{x}" cy="148" r="11"/><circle cx="{x + 6}" cy="143" r="9" style="fill:#fff"/>'}[k]
-        b.append(f'<g data-p="{k}" data-pick="{k}">{icon}<text class="lb sm" x="{x}" y="178" text-anchor="middle">{t}</text>'
-                 f'<text class="lb sm" x="{x}" y="196" text-anchor="middle">{what}</text>'
-                 f'<rect x="{x - 60}" y="132" width="120" height="70" fill="transparent"/></g>')
-        b.append(f'<text data-p="k{k}" class="lb sm t{c}" x="{x}" y="218" text-anchor="middle">= {fn}</text>')
-    return svg(H, 'The five functions of management and one day of a manager', b)
+        b.append(f'<g data-p="{k}"><rect class="ln thin" x="{x - 58}" y="106" width="116" height="44" rx="8" style="fill:#fff"/>'
+                 f'<text class="lb sm" x="{x}" y="124" text-anchor="middle">{t}</text>'
+                 f'<text class="lb sm" x="{x}" y="142" text-anchor="middle">{what}</text></g>')
+        b.append(f'<text data-p="k{k}" class="lb sm t{c}" x="{x}" y="170" text-anchor="middle">= {fn}</text>')
+    return svg(H, 'The five functions of management and one day of a manager: morning, afternoon, evening', b)
 
 
 # ------------------------------------------------------------ orgs: every organisation, India and Japan
-def building(k, x, c, name, roof):
-    """A small building 70 wide, base at y 96; roof: 'tri', 'flat', 'flag' or 'chim'."""
-    y0, w, h = 62, 70, 52
-    top = {'tri': f'<path class="ln s{c} f{c}" d="M{x - 6} {y0}L{x + w / 2} {y0 - 24}L{x + w + 6} {y0}Z"/>',
-           'flat': f'<rect class="ln s{c}" x="{x + 26}" y="{y0 - 22}" width="18" height="18" style="fill:#fff"/><path class="ln s{c}" d="M{x + 35} {y0 - 19}V{y0 - 7}M{x + 29} {y0 - 13}H{x + 41}"/>',
-           'flag': f'<path class="ln s{c}" d="M{x + 35} {y0}V{y0 - 30}"/><path class="ln s{c} f{c}" d="M{x + 35} {y0 - 30}H{x + 55}L{x + 50} {y0 - 24}L{x + 55} {y0 - 18}H{x + 35}"/>',
-           'chim': f'<rect class="ln s{c} f{c}" x="{x + 48}" y="{y0 - 22}" width="12" height="22"/><path class="ln s{c} dash" d="M{x + 54} {y0 - 26}Q{x + 62} {y0 - 34} {x + 56} {y0 - 40}"/>'}[roof]
-    win = ''.join(f'<rect class="ln thin s{c}" x="{x + 10 + j * 20}" y="{y0 + 10}" width="12" height="12" style="fill:#fff"/>' for j in range(3))
-    return (f'<g data-p="{k}" class="dep">{top}<rect class="ln s{c} f{c}" x="{x}" y="{y0}" width="{w}" height="{h}" rx="3"/>{win}'
-            f'<rect class="ln s{c}" x="{x + 28}" y="{y0 + 30}" width="14" height="22" style="fill:#fff"/>'
-            f'<text class="lb t{c}" x="{x + w / 2}" y="{y0 + h + 26}" text-anchor="middle">{name}</text></g>')
-
-
 def fig_orgs():
-    H = 156; b = []   # all four in one neutral gold: a colour must not hint at the sort's bins (Economic / Social / Political)
-    for k, x, c, name, roof in (('sch', 16, 7, 'School', 'tri'), ('hos', 114, 7, 'Hospital', 'flat'), ('par', 212, 7, 'Party', 'flag'), ('firm', 310, 7, 'Firm', 'chim')):
-        b.append(building(k, x, c, name, roof))
-    return svg(H, 'A school, a hospital, a party office and a business firm', b)
+    """Management on top, one line down to each of four organisations (plain boxes of words, no buildings), and under the boxes the
+    space of the three kinds: economic, social, political. One neutral gold for all four boxes."""
+    H = 124; bw, y0, bh = 82, 56, 30; gapx = (384 - 4 * bw) / 3; b = []
+    xs = [8 + i * (bw + gapx) for i in range(4)]; cx = [x + bw / 2 for x in xs]
+    b.append('<g data-p="mg" data-on><rect class="ln s1 f1" x="8" y="6" width="384" height="26" rx="6"/>'
+             '<text class="lb t1" x="200" y="25" text-anchor="middle">Management</text></g>')
+    for k, x, name in zip(('firm', 'sch', 'hos', 'par'), xs, ('Firm', 'School', 'Hospital', 'Party')):
+        b.append(f'<g data-p="{k}"><path class="ln thin" d="M{f(x + bw / 2)} 32V{y0}"/>'
+                 f'<rect class="ln s7 f7" x="{f(x)}" y="{y0}" width="{bw}" height="{bh}" rx="5"/>'
+                 f'<text class="lb sm t7" x="{f(x + bw / 2)}" y="{y0 + 20}" text-anchor="middle">{name}</text></g>')
+    yb = y0 + bh
+    b.append(f'<g data-p="ce"><path class="ln thin" d="M{f(cx[0])} {yb + 4}V{yb + 10}"/>'
+             f'<text class="lb sm" x="{f(cx[0])}" y="{yb + 27}" text-anchor="middle">economic</text></g>')
+    mid = (cx[1] + cx[2]) / 2
+    b.append(f'<g data-p="cs"><path class="ln thin" d="M{f(cx[1])} {yb + 4}V{yb + 10}H{f(cx[2])}V{yb + 4}"/>'
+             f'<text class="lb sm" x="{f(mid)}" y="{yb + 27}" text-anchor="middle">social</text></g>')
+    b.append(f'<g data-p="cp"><path class="ln thin" d="M{f(cx[3])} {yb + 4}V{yb + 10}"/>'
+             f'<text class="lb sm" x="{f(cx[3])}" y="{yb + 27}" text-anchor="middle">political</text></g>')
+    return svg(H, 'Management is needed by a business firm, a school, a hospital and a political party', b)
 
 
 C = {1: '#1F6FB2', 2: '#D97706', 3: '#1E8C5A', 5: '#7A4FB0', 6: '#0E8C8C'}          # the player's palette, written out:

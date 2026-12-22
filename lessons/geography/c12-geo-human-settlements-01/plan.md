@@ -115,7 +115,7 @@ Three sections, one per sub-part; four scenes; three asks (one a sub-part, `form
 
 ## 5. Hook, intro and end
 
-- **Title** (header, ≤ 32): `Towns fell, people rose` (23).
+- **Title** (header, ≤ 32): `Twelve fewer towns in 1911` (26; was `Towns fell, people rose`, which named the answer).
 - **Hook** (`trap`): card title "Class 12 · Human Settlements · 3 marks"; text: "Twelve towns vanished in 1911. Did the urban population fall too? One little word, 'so', decides a mark here. Try it yourself first!"
 - **Intro** (2 sentences, reassuring, no "Aaj hum padhenge"): "Ghabrao mat, table wala question lagta bada hai, par har part ek column ka hai." "Ek chhota sa word, 'so', ek mark le jaata hai: chalo, saath me pakadte hain."
 - **End** (`exam-tip`), title "Quote the cells, with their units". Sir says three sentences, the points written as he says them (`remember_at`, one per sentence):
@@ -193,3 +193,40 @@ About 3.5 minutes of voice; with three asks, near 4.5 minutes of video. If a dra
 - At 360×640 the four-option answer card of asks 1 and 3 covers the table rows; the student has to scroll the board up to see the cells. At 390×844 the rows show above the card.
 - (Round 1, screen review) When an ask card opens after a question card that is taller than the board, the view jumps to the card's top and hides the cells Sir has just marked: in s04 the decennial growth rows 1921 to 1951 at 390×844 and the whole table body at 360×640; in s02 the table body at 360×640. `ensure()` should keep the last marked piece in view (as `peek()` does). The `question` block has no "table only" option (`only` works on `subs`, not `parts` + `table`). Lesson fallback used: the s04 prompt names the column ("Decennial growth, 1911 to 1951: …") and the options are shorter. Logged in `pipeline/KNOWN-ISSUES.md`.
 - (Round 1, screen review) The "Earlier boards · N" pill overlaps the top line of text at 360×640, and the end card opens before the `remember` tips are written. Logged in `pipeline/KNOWN-ISSUES.md`.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers' review (`pipeline/rules/teacher-review.md`) sets 3 marks = at most 150 s of voice and 2 or 3 asks, the first within 20 s.
+
+- **Before:** 223 s of recorded voice, 5 asks (lightning, pick, tiles, catch, mcq), the first after 40 s.
+- **Now:** 93 s of recorded voice on the main path, 2 asks (tiles, mcq), the first at 13 s. One section a part; each ends with its exam line and its mark.
+- **Cut:** the lightning warm-up; the pick of four column pictures (`fig_cols`, decorative icons); the catch on the question's
+  table (19 px cells); every ask that only reads a figure off the table (the outsider test): "which cell tests Rohan's claim",
+  "which answer has both the trend and a reason". 4.3 has no ask: its trend is read off the bars and its reason is a plain
+  NCERT fact, and "migration" as a wrong option would have been marked wrong although it is true.
+- **Ask 1 (4.1, tiles):** 6.45, 41.42 or 59.5. The definition of the level of urbanisation is *not* on the board before the ask:
+  the student must know it is the percentage of urban population to total population (not the growth column), and that the
+  rise is a difference in percentage points (not the 59.5 per cent rise). The definition and the working are written after.
+- **Ask 2 (4.2, mcq, the decision the part is marked for; changed after the ask review, `review/ask-review-1.md`):**
+  "Is Rohan correct? Tap the reason from the table." It is asked before Sir reads the 1911 rows. The two wrong options are the two
+  columns that really fell in 1911: the towns (Rohan's own reason; towns are not people) and the level of urbanisation
+  (10.84 to 10.29: a share, not the population). The student must know that the level is a share. The proof (−12, +0.35%, −0.55)
+  and Sir's lines come after the answer. The first version of this ask ("the urban population rose, yet its level fell: why?")
+  failed the review: the prompt and the definition on the board left one option. That idea is now one blue line under point 4.2,
+  with no ask; `make_lesson.py` checks it from the table's own figures (total population +5.7 per cent against +0.35).
+- **Figures:** `fig_ba` lost its two clip-art icons (houses, people) and gained the third row (level of urbanisation 10.84% to 10.29%);
+  each change (−12, +0.35%, −0.55) has its own column on the right, free from the start. `fig_gr` lost its houses icon.
+- **Taps:** "By how many percentage points did the level rise? Tap a value." and "Is Rohan correct? Tap the reason from the table."
+  The excerpt of the table (ask 1) and the three rows of 1911 (ask 2) stay in view above the card at 360 x 640.
+- compare.py warns that the lesson has no signature interaction (pick, catch, two…): the ones the old lesson had were the asks that failed the outsider test.
+
+### After the final check (21 Dec 2026)
+
+Applied the four fixes of `review/final-check.md` and its two polish points.
+
+1. s04 (4.2): before the ask the board holds only Rohan's claim as one written line and the question's own two rows ("From the table: 1901 and 1911", all five columns). Prompt: "Is Rohan correct? Tap your verdict and the column that decides it." Options: "Yes, by the Towns/UAs column" · "No, by the Urban population column" (right) · "Yes, by the % of total population column". No option carries a figure. The two nudges and the hint are the checker's. Figure `ba` and its three rows come only after the right answer; the change marks stay in s05.
+2. Title: "Twelve fewer towns in 1911" (the old title named the answer).
+3. s04 praise: the English of "Wah!" is "Right!".
+4. End lines: "Level of urbanisation: a share, not a count"; the end card line is "The level is a share of the total population."
+
+Polish: `fig_ba` writes the level's change as "−0.55 points" (two lines); the s02 hint is now a question ("Level kis cheez ka percentage hai? Us column ki do figures lo.").

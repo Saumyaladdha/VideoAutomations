@@ -1,0 +1,32 @@
+{
+ "intake": {
+  "state": "done",
+  "at": "2026-12-21T16:25:33",
+  "note": "chemistry.json"
+ },
+ "validate": {
+  "state": "done",
+  "at": "2026-12-21T19:44:43",
+  "note": "0 errors, 0 warnings"
+ },
+ "compare": {
+  "state": "done",
+  "at": "2026-12-21T19:14:25",
+  "note": "3 peers, 0 errors, 0 warnings"
+ },
+ "build": {
+  "state": "done",
+  "at": "2026-12-21T19:44:43",
+  "note": "31 clips, 59 with audio"
+ },
+ "voice": {
+  "state": "done",
+  "at": "2026-12-21T17:46:51",
+  "note": "31 of 31 clips, 229 s"
+ },
+ "speech": {
+  "state": "done",
+  "at": "2026-12-21T17:47:31",
+  "note": "0 wrong (0 cut), 0 unchecked, 0 without a current recording"
+ }
+}

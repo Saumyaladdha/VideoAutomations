@@ -155,3 +155,26 @@ Gaps between asks stay at 25 to 45 s; s04's set-up is the longest (six sentences
 ## Needs
 
 - `subjects/economics/checks.py` should read part labels from `question.subs` too, so that a two-part answer can use the small per-part card (`{"type": "question", "only": k}`).
+
+## Reshaped for rules version 2 (21 December 2026)
+
+The teachers' review (`pipeline/rules/teacher-review.md`) set 300 s of voice and 4 or 5 asks for a 6-mark question, and the Economics teacher wrote of this lesson: "fine (tap on figure: confusion)". An independent ask review (`review/ask-review-1.md`) then asked for the changes marked "review" below. What changed, and why:
+
+- **Voice:** 333 s on the main path before, 145 s now as recorded (limit 300 s). The first ask moved from 83 s to 18 s; the longest stretch of talk fell from 83 s to about 42 s.
+- **Asks: 7 → 4.** Before: mcq, tiles, catch, two, tiles, mcq with a bet, lightning. Now: `sort`, `tiles`, `mcq`, `mcq`.
+  - Cut: the `catch` ("tap the word in the question"). This is the tap the teacher found confusing, and the tap itself earned no mark.
+  - Cut: the `two` ask on two students' first lines, the closing true-or-false round (`lightning`) and the bet. None earned a mark.
+  - Cut (review): the ask on the counter-case numbers. Sir writes the counter-case himself (GDP +5%, population +7%, GDP per head = 105 ÷ 107 ≈ 0.98 < 1).
+- **The outsider test (R7).** Each ask is a step that needs the chapter, and nothing on the screen gives the answer away.
+  - `sort` (first ask): "Is this spending counted in national income (expenditure method)? Put each item in its box." Four items into Counted and Not counted, before either precaution is taught. It needs final against intermediate expenditure, and a payment for a service against a transfer.
+  - `tiles` (review): "Which payment is left out for the same reason as the old-age pension?" Scholarship (right), Doctor's salary, Used car. The figure shows the salary with "classes" coming back and the pension with "nothing in return"; the student carries the reason to a new case. The term "transfer payments" and point 2 are written after the answer, in the book's words. (The tiles say "Doctor's salary" and "Used car" so that three tiles fit one row at 360 wide.)
+  - `mcq` (review): the verdict, asked before the formula GDP ÷ population is written. "Defend or refute: choose your first line." The nudge points to the word "always".
+  - `mcq` (review): "Which of these raises GDP but can lower welfare?" A factory that pollutes a river (right), A mother teaching her own child, An old-age pension. It needs what is inside GDP and what is not. It comes before the village so that the marked point on distribution is the last line of part (ii).
+- **Side working (review, R9):** "₹ 10,00,000 ÷ 100 homes = ₹ 10,000" is written beside the village figure.
+- **Cut for the register (R8, R12):** the "you are the national income officer" role-play, the desk figure with the bills and the leader's speech. The lesson opens on the question's own words.
+- **Cut as side topics:** the retired employee's pension against the old-age pension; the long end that repeated the lesson (47 s → two sentences).
+- **Figures.** In the chain figure the label "counted twice" has its own line above the arrow. The share figure no longer has an "Each gets ?" box. Nothing covers anything else at 360 wide.
+- **Board (R9, R10):** each of the five marked blocks is complete by itself, so the end card (`end.answer`) shows the whole model answer by part. The teachers' words are unchanged.
+- **Parts:** the lesson declares its two parts, (i) and (ii), 3 marks each.
+- **Feedback (R8):** every right-answer line is one word and the reason; every nudge is one sentence ending "phir socho"; hints are at most 11 words.
+- **Style:** hook `predict`, opening `predict-first`, ending `what-if-challenge` (lessons 01 and 02 use other choices). `compare.py` passes with warnings that are kept on purpose: `predict-then-see` on a `sort` and `why` on `tiles` name what the student does there.

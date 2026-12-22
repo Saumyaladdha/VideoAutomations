@@ -159,3 +159,47 @@ Inside 200 to 320 s (fail above about 358 s). The writer keeps the main path und
 ## Needs
 
 - The player puts short mcq options side by side only when there are at most three; four short options become a list whose last row is hidden under the card on small and wide screens (see the note above).
+
+## Reshaped for rules version 2 (21 December 2026)
+
+Rules: `pipeline/rules/teacher-review.md`. No History teacher has reviewed yet, so the common rules from the other subjects' teachers apply.
+
+| | Before | After | Limit (4 marks) |
+|---|---|---|---|
+| Voice on the main path | 217 s recorded | 118 s by its words | 210 s |
+| Asks | 6: pick, mcq, catch, mcq, examine, mcq | 4: mcq, catch, examine, mcq | 3 or 4 |
+| First ask | 40 s | 18 s | 20 s |
+| Longest talk | 48 s | 36 s | 45 s |
+
+What was cut, and why:
+- **The pick "Tap the man whose handwriting is on the receipt".** R7: a warm-up before the first part; it earned no mark. The first ask is now part (5.1) itself.
+- **The mcq "How much hire in one year?"** Plain arithmetic is not asked (R7). Sir works it out and every step is written (R9): the rate in the source's words, "the hire thereof: one hire for the set", `4 × 12 = 48`, then "Rs 48 in a year" in the answer point.
+- **The long read of the source.** Sir no longer reads the narration; two sentences set the deed (sold, then hired back) and the marks on the source show the phrases.
+- **Praise and nudges.** Every line after a right answer is one sentence of 15 words at most, and the answer point with its mark is written as he says it. Every nudge is one sentence that points to a line of the deed or the figure and ends "phir socho" (R8).
+- **The end** is two sentences (the 1-mark parts from the source's own words; the 2-mark part needs a chapter point). The end board shows the model answer, part by part, 4 of 4 marks (`"end": {"answer": true}`).
+
+Kept: one ask a part, on the step that earns its mark: (5.1) what the words reveal (mcq), (5.2) the reason found in the source (catch), (5.3) (I) the receipt clause (the student marks Neha's three lines as the examiner), (5.3) (II) the complaint from the chapter (mcq). Two of four asks are choose-one, which the rule allows for four asks. The figures (before and after the deed, the year's hire, the receipt, the map of the Bombay Deccan) are unchanged.
+
+## Second pass, same day: the outsider test, the figure rule, ask review 1
+
+This section replaces what the section above says about the asks and the figures. The lesson is written by `reshape_r7.py` (sections, figures and the check that the four points are the bank's own sentences); `make_lesson.py` is the old generator and is not to be run.
+
+| | First rules-2 version | Now | Limit (4 marks) |
+|---|---|---|---|
+| Voice on the main path | 118 s by its words | 82 s recorded, and 8 s for the end | 210 s |
+| Asks | 4: mcq, catch, examine, mcq | 2: pick, mcq | 3 or 4; fewer when a further ask would fail the outsider test (R7) |
+| First ask | 18 s | 19 s by its words (21 s recorded, to the end of the question) | 20 s |
+| Longest talk | 36 s | 45 s | 45 s |
+
+Ask review 1 (`review/ask-review-1.md`) failed all three asks of the version before this one: each could be answered by reading the source or the board. What was done, fix by fix:
+
+1. **s06 (mcq, "why")**: every option is now a statement about receipts, so the word cannot decide. Right: "Moneylenders refused to give receipts". Wrong: "Receipts showed a smaller sum than was paid" (the chapter says fictitious figures were entered in bonds) and "Receipts were in a script the ryot could not read" (the chapter says ryots signed bonds without knowing what was in them). Checked against NCERT Theme 9 (Part III), the ryots' petitions to the Deccan Riots Commission.
+2. **The pick "Who could enforce the deed?" is removed.** Sir writes the court sentence of point (II) himself.
+3. **The map scene is cut** (it earned no mark and brought in 1875).
+4. **The sort on (5.1) is removed.** Sir writes (5.1) and says why it earns the mark: it states the peasant's condition and does not repeat the quotation.
+5. **New first ask: the year's hire**, before Sir sets it up. The reviewer asked for tiles; History's profile does not allow tiles (a validator error), so it is a **pick** on four boxes of the figure: Rs 48 (right), Rs 96 (Rs 4 for each carriage), Rs 192 (for each bullock), Rs 288 (for each of the six things). Each wrong value is a real misreading of "the hire thereof". Sir then writes "the hire thereof: one hire for the set" and `4 × 12 = 48`.
+6. Not needed: the scenes whose Hindi words were to change are removed.
+
+The two asks and what each needs: **s01b pick** needs the deed's clause read as one hire for the whole set (the student produces Rs 48; nothing is set up for them); **s06 mcq** needs the chapter (what the ryots' petitions said about receipts).
+
+Figures (the figure rule): all four are plain boxes and lines drawn by `reshape_r7.py`, no people or icons, nothing over anything else, a result line with its own empty space until it is shown: `hire` (the two phrases of the deed, four amount boxes that can be tapped, the working), `same` (before the debt and after the deed), `year` (twelve months of Rs 4), `rcpt` (payment, receipt, and three lines: no receipt no claim, the ryots' complaint, the court). The map and the court figure are gone.

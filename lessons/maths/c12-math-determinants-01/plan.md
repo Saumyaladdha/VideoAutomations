@@ -178,3 +178,40 @@ Inside the 320 s limit with about 45 s to spare. Where the writer must hold the 
 - **[player] QHEAD does not wrap** (screen review, round 1). A long `source.label` chip pushes "4 marks" past the card's edge at 360 and 390. This lesson works around it with the card label "Case-based · teachers' bank" (the `source.label` stays exactly as `question.json` gives it). Every bank lesson has the same long label, so `QHEAD` should wrap the marks under the chip.
 - **[player] Half a matrix left under a pinned figure** (screen review, round 1). When the board glides under a pinned figure it can leave one row of a multi-row block visible below the caption. This lesson avoids it by giving s09 its own section with no figure; the glide should move whole blocks out of sight.
 - **Round 1 changes to the plan:** s09 is now its own section "The inverse and the sign of |A|" (no figure), and the adj A line is written at its start; s03 has a sticky note "Matrix A" (not part of the copy) while sentence 1 plays.
+
+## Reshaped for rules version 2 (21 December 2026)
+
+After the teachers' review (`pipeline/rules/teacher-review.md`; Maths: "solutions are all correct, but many things spoken were not written; every step of the solution should be written"; all subjects: too long, too many easy asks, long feedback). The lesson declares `"rules": 2`. This section replaces what sections 4 to 8 above say about the scenes, the asks and the figures.
+
+| | Before | Now | Limit for 4 marks |
+|---|---|---|---|
+| Voice on the main path | 304 s | 137 s recorded (130 s by its words) | 210 s |
+| Asks | 5 (estimate, mcq, mcq, pick, mcq) | 4 (cell, mcq on paper, tiles, mcq) | 3 or 4 |
+| First ask | after 31 s | after 19 s | 20 s |
+| Longest talk | 116 s | 43 s | 45 s |
+
+What was cut, and why:
+- **The shop story and the estimate ask** (guess a price): a warm-up that earned no mark (R7, R12).
+- **Sir reading out all nine cofactors**: the 116 s talk. He now says one or two of a row and writes all of them; the student works one out.
+- **The `pick` ask on the adjoint figure** and the long praise after every ask (R8). Praise is one word and the reason; one nudge ending "phir socho".
+- **The ending** cut to two sentences (the trap: columns of cofactors become rows of adj A).
+
+The asks, after the independent ask review (`review/ask-review-1.md`): each comes before Sir writes the line or says the rule, and the written working that follows is the proof.
+1. **s02, cell (where-in-grid), part (i).** Before "one row for each bill" is said: "Vikram bought 3 instrument boxes. Tap the cell of A where this 3 goes". Right: row 2, column 3. Wrong cells answered: row 3, column 2 (a bill taken as a column) and row 1, column 3. The three bills stand side by side in the figure, so A cannot be read off it. This is the build ask of the lesson. (The review offered a choice of three whole matrices; three 3 × 3 matrices do not fit the card on a 360 × 640 screen, so the same decision is asked on the empty grid.)
+2. **s04, mcq on paper (compute), part (ii).** The board holds only the heading and |A|. "Expand |A| along row 1 on paper, then tap its value (one of 4)": −22 (right); 8 (middle term taken +); −28 (last term taken −); 22 (each minor as bc − ad). All four are computed and asserted in `make_lesson.py`.
+3. **s07, tiles (units-or-sign), part (iii).** After Sir does A21 and A22: "Work out the cofactor A23 on paper. Tap its value (one of 3)": −7 (right); 7 (sign missed); −13 (A32, row and column swapped). The sign row and the shading for A23 appear only after the answer.
+4. **s09, mcq (next-step), adj A.** Before "transpose" is said or written: "Tap row 1 of adj A (one of 3)": −2, −10, 8 (right); −2, −5, 3 (row 1 of the cofactors copied); −2, 10, 8 (signs dropped). The figure then shows column 1 of the cofactors becoming row 1 of adj A.
+
+What was added to the board (R9): the three equations before the matrix equation; "(A : one row a bill; columns x, y, z)"; the sign note for row 1; the three 2 × 2 determinants and the products inside each (1×4−3×2, …) before the teachers' line; −10−15+3; "since |A| ≠ 0, A⁻¹ exists"; the definition of a cofactor; all nine cofactors with their products, for example A21 = −(3×4−1×2) = −(12−2) = −10; "(adj A : transpose of the cofactor matrix)"; the formula A⁻¹ = adj A / |A|. Every line of the teachers' model answer is on the copy in their order and words (`make_lesson.py` asserts it); `end.answer` shows the model answer with "Marks: 4 of 4".
+
+Figures (redrawn for the figure rule: nothing covers anything, no decoration, every shape carries information from the question):
+- `three`: the three bills side by side as plain text columns, with "1 pen = ₹ x", "1 bag = ₹ y", "1 box = ₹ z" above. The shop scene and the bills table are gone.
+- `expand`: |A| with the signs of row 1; the element in use is highlighted and its row and column are shaded behind the numbers (no cross-out lines over them); the 2 × 2 minor is drawn at the right in its own place.
+- `minor`: A with the three sign rows, each in its own cells; the same highlight and shading for the cofactor in use; no captions.
+- `adj`: the cofactor matrix and adj A side by side; column 1 of the cofactors is highlighted with row 1 of adj A, then rows 2 and 3 fill in. No tap cells.
+- `three`, `expand` and `minor` keep an empty band of 14 units at the top, so the player's "Earlier boards" chip never sits on a label.
+- `fig_shop.svg` and `fig_bills.svg` are no longer used and were removed from the folder.
+
+Accepted warnings: nine "three or more =" warnings on the cofactor lines (the review asked for the products in the written line) and the "lines on the copy" advice (the teacher asked for every step).
+
+Style: hook `real-life`, opening `real-scene-first`, ending `exam-tip`. `validate.py` 0 errors, `compare.py` passes, the three screen tests pass.
